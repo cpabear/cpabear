@@ -536,7 +536,7 @@ The knowledge requirement of the §6695(g) due diligence rules lets a preparer r
 
 ### Other Penalties {/* #other-penalties */}
 
-- **Aiding and abetting an understatement (§6701).** Anyone, not only a preparer, who helps prepare a return or other document knowing it will be used to understate tax owes **\$1,000** per document (**\$10,000** if it relates to a corporation's tax).
+- **Aiding and abetting an understatement (§6701).** Anyone, not only a preparer, who helps prepare a return or other document knowing it will be used to understate tax owes **\$1,000** per document (**\$10,000** if it relates to a corporation's tax). Several documents for the same taxpayer and tax period bring only one penalty.
 - **Disclosing or using return information without consent.** The civil penalty (§6713) is **\$250** per disclosure, up to **\$10,000** a year. Knowing or reckless disclosure is also a misdemeanor (§7216), punishable by a fine of up to **\$1,000**, up to **1 year** in prison, or both.
 
 > **Example:** Derek, a preparer, shares a client's income information with a mortgage broker without the client's written consent. Derek faces a \$250 civil penalty under §6713 and possible criminal prosecution under §7216.

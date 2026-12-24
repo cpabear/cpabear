@@ -1,0 +1,992 @@
+{
+  "chapter": "bar-foreign-currency-remeasurement-and-consolidation",
+  "cards": [
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim",
+      "hash": "a139b46199de",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a second bookkeeper who had sat in the subsidiary since its first day, writing down every deal in dollars. What would that set of books say?\n\nThe machine would show the dollars it cost on the day it was bought, and that number would never move with the exchange rate. The pesos in the bank would have to be counted again each time the rate changed, because a peso buys more or fewer dollars today than it did yesterday. Remeasurement rebuilds those books after the fact.",
+          "followups": [
+            "When is this method used?",
+            "Where do its gains and losses go?",
+            "Which rate applies to revenues?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s Mexican subsidiary, whose functional currency is the dollar, bought land for MXN 1,000,000 when the peso was worth $0.060. It also holds MXN 200,000 in cash. The peso is now worth $0.050.\n\n- **Land:** MXN 1,000,000 × $0.060 = **$60,000**, the same as on the day it was bought\n- **Cash:** MXN 200,000 × $0.050 = **$10,000**, what the pesos are worth today\n\nIf the subsidiary had kept dollar books all along, they would show exactly these two amounts. Translation would have shown the land at $50,000.",
+          "followups": [
+            "What if the subsidiary owed pesos instead?",
+            "What if its functional currency were the peso?",
+            "How would depreciation on a building be remeasured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a U.S. company buys two identical machines on the same day for the same number of dollars, one for a plant in Texas and one for its assembly plant in Mexico. They should look the same on its books.\n\nIf the Mexican one followed the exchange rate, it would shrink whenever the peso fell, and its depreciation with it. The Mexican plant would seem cheaper to run than the Texas one only because of the currency. Managers who moved production on that evidence would be chasing a saving that does not exist.",
+          "followups": [
+            "What are monetary items?",
+            "How does this compare with the current rate method?",
+            "Why does the gain or loss reach net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-aim.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates",
+      "hash": "db56b1981141",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one thing about each item: is it a fixed number of pesos?\n\nA receivable of 100,000 pesos is exactly that, and so is a loan. When the peso moves, what they are worth in dollars moves with it. Inventory is goods. Prepaid insurance is coverage. Deferred revenue is work you still owe a customer. None of these is a number of pesos to be paid or collected, so their dollar amounts were settled on the day the money changed hands.",
+          "followups": [
+            "Why is deferred revenue nonmonetary?",
+            "What about shares held at fair value?",
+            "Which rate does common stock take?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s subsidiary keeps its books in a local currency (LCU), and the dollar is its functional currency. One LCU was worth $0.40 when it bought its inventory and paid its rent, and it is worth $0.30 now.\n\n| Item | LCU | Rate | Dollars |\n| --- | ---: | --- | ---: |\n| Receivables | 100,000 | $0.30 | $30,000 |\n| Long-term debt | 250,000 | $0.30 | $75,000 |\n| Inventory at cost | 80,000 | $0.40 | $32,000 |\n| Prepaid rent | 10,000 | $0.40 | $4,000 |\n\nThe first two will be settled in LCU, so today's rate applies. The last two are goods and a right to use space, already paid for.",
+          "followups": [
+            "Does the subsidiary gain or lose from the falling LCU?",
+            "What if the inventory had to be written down?",
+            "Which rates would translation use here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deferred revenue is where the mistake hurts. It sits among the liabilities, so it is easily moved at the current rate like a loan. Say a subsidiary owes customers work it collected LCU 500,000 for, and the LCU drops by $0.10. Treating that as a debt creates a $50,000 gain, straight in net income.\n\nNo such gain exists: the subsidiary still owes the same work. Shareholders would be told of a profit that came from sorting one item into the wrong group, and it would reverse as the work was done.",
+          "followups": [
+            "What makes the remeasurement gain or loss arise?",
+            "How are prepaid expenses charged to income later?",
+            "Are fixed assets ever at the current rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-balance-sheet-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates",
+      "hash": "4aedecfa67d6",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some expenses are this year's money going out: wages, rent, electricity. They happen all year, so the average rate fits.\n\nOthers are old purchases being used up. Depreciation is a slice of a building bought years ago. Cost of goods sold is inventory leaving the shelf. The dollars for those were spent when the asset was bought, at that day's rate. Using up a $90,000 building over time has to add up to $90,000 of expense, so each slice takes the building's own rate.",
+          "followups": [
+            "How is cost of goods sold worked out in pieces?",
+            "Which rates does translation use for these?",
+            "What about a loss on selling equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s subsidiary keeps its books in a local currency (LCU) and is remeasured into dollars. This year's average rate is $0.70.\n\n| Expense | LCU | Rate | Dollars |\n| --- | ---: | --- | ---: |\n| Wages | 200,000 | $0.70, average | $140,000 |\n| Building depreciation | 50,000 | $0.90, when bought | $45,000 |\n| Patent amortization | 10,000 | $0.80, when bought | $8,000 |\n\nAt the average rate, depreciation would come out at $35,000. That is $10,000 too low, and the building's dollar cost would never be fully charged to the years that used it.",
+          "followups": [
+            "What if the building were replaced this year?",
+            "Which rate applies to the subsidiary's interest expense?",
+            "How would the wages differ under translation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a country whose currency has been falling, the average rate makes old assets look cheap to use up. Depreciation and cost of goods sold come out too low, and the subsidiary's margins look better than they are.\n\nA manager who sets prices from those margins may charge less than the goods really cost in dollars, and lose money on every sale while the report shows a profit. The parent feels it later, when it has to send dollars to replace the machines and the stock.",
+          "followups": [
+            "Does the error show up in the remeasurement gain?",
+            "Which rate applies to the ending inventory?",
+            "When are all expenses at the average rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold",
+      "hash": "3ccaeec1fe54",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The goods sold this year were not all bought at once. Some were on the shelf when the year began, bought when one LCU cost 50 cents. Most were bought during the year at 48 cents. And some of what was bought is still there, from late in the year, at 45 cents.\n\nSo no single rate fits. Put dollars on each batch at the rate of its own day, then do the usual sum: what you had, plus what you bought, less what is left.",
+          "followups": [
+            "What if purchases were bunched in one month?",
+            "What is cost of goods sold in LCU?",
+            "How would translation handle this instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Beginning inventory at its own rate.** 10,000 × $0.50 = $5,000.\n2. **Purchases at the rate when they were made.** 40,000 × $0.48 = $19,200.\n3. **Ending inventory at its own rate.** 8,000 × $0.45 = $3,600, the same amount that goes on the remeasured balance sheet.\n4. **Combine them.** $5,000 + $19,200 - $3,600 = **$20,600**.\n\nThe slip is to find cost of goods sold in LCU first, 10,000 + 40,000 - 8,000 = 42,000, and multiply it by one rate. At $0.48, that gives $20,160, because it ignores the older goods bought at a higher rate and the later ones at a lower rate.",
+          "followups": [
+            "Where does the $440 difference end up?",
+            "What if ending inventory's NRV were lower?",
+            "Which rate applies to the sales revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Multiplying the 42,000 LCU of goods sold by one rate, $0.48, would understate the cost by $440. The odd thing is that net income may still come out right, because the remeasurement gain or loss is a balancing figure and absorbs the error. What goes wrong is the story: gross profit is too high, and the currency gets the blame for the difference.\n\nThat matters to anyone judging the managers. They control what they pay for goods and what they charge. They do not control the exchange rate, so mixing the two rewards or punishes them for the wrong thing.",
+          "followups": [
+            "How is the remeasurement gain or loss found?",
+            "Why does ending inventory keep its historical rate?",
+            "Is the remeasurement gain shown separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates",
+      "hash": "884e887f8d8f",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Whose machine is it, in money terms?\n\nIf the subsidiary is a foreign business that lives in its own currency, the machine is a foreign asset. Its value in dollars follows the rate, so you convert it at today's rate, and its depreciation at the year's average. If the subsidiary really lives in dollars, the machine cost a certain number of dollars on the day it was bought, and that is settled. Debt is a fixed number of local currency units either way, so it always follows today's rate.",
+          "followups": [
+            "What decides which method applies?",
+            "How do the two methods treat inventory?",
+            "Do revenues differ between the methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "A subsidiary has a machine with a net book value of LCU 100,000, on which it charged LCU 10,000 of depreciation this year, and a loan of LCU 60,000. The rate was $0.50 when the machine was bought, $0.44 on average this year, and $0.40 at year-end.\n\n| | Translation | Remeasurement |\n| --- | ---: | ---: |\n| Machine | $40,000 | $50,000 |\n| Depreciation | $4,400 | $5,000 |\n| Loan | $24,000 | $24,000 |\n\nThe currency has fallen, so translation shows a smaller machine and a smaller expense. The loan is the same under both.",
+          "followups": [
+            "Where does the $10,000 difference on the machine go?",
+            "What if the currency had risen instead?",
+            "What rate applies to accumulated depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Return on assets is profit divided by assets, and this choice moves both. When a currency falls, translation shrinks the plant and its depreciation. The subsidiary then looks more productive than it would with the plant at its original dollar cost, which is what remeasurement shows.\n\nAn analyst comparing two foreign subsidiaries has to know which method each one used, or the better score may only reflect the bookkeeping. And a company that applied the wrong method to a large plant would misstate its assets, its expenses, and the place where the exchange effect is reported.",
+          "followups": [
+            "Which ratios does translation keep unchanged?",
+            "When is remeasurement required regardless of the indicators?",
+            "Which method sends the effect to OCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.translation-vs-remeasurement-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction",
+      "hash": "271c3a5e96dd",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you owe someone pesos and pesos get cheaper, that is good news for you: it takes fewer dollars to pay them off. If you are holding pesos, it is bad news. This subsidiary owes more pesos than it holds, so the good news wins.\n\nThe gain goes to net income because the subsidiary is really part of the parent's dollar business. It is as if the parent itself had borrowed the pesos.",
+          "followups": [
+            "What if monetary assets and liabilities were equal?",
+            "Does inventory affect the direction?",
+            "Which way does translation go in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s Mexican subsidiary, whose functional currency is the dollar, holds MXN 300,000 in cash and receivables and owes MXN 800,000. It is a net debtor of MXN 500,000, and the amounts do not change during the year.\n\n- **The peso falls** from $0.060 to $0.050. The net debt costs MXN 500,000 × $0.010 = **$5,000 less**, a gain in net income.\n- **The peso rises** from $0.060 to $0.063. The net debt costs MXN 500,000 × $0.003 = **$1,500 more**, a loss.\n\nThe subsidiary's land and equipment play no part in either result.",
+          "followups": [
+            "What if the subsidiary held more pesos than it owed?",
+            "How do purchases during the year change the result?",
+            "Why isn't this gain in OCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This tells a treasurer how to protect a subsidiary in a country with a weak currency. Leaving piles of local cash there loses money as the currency falls. Borrowing locally to pay local bills does the opposite, or at least balances the cash.\n\nIt also explains a result that puzzles investors: the currency crashes, and the subsidiary reports a gain. They should not take that as a sign that the business is thriving. The gain comes from owing money that lost value, and it will turn into a loss if the currency recovers.",
+          "followups": [
+            "What is the net monetary position?",
+            "How do I compute the gain directly?",
+            "Can the parent hedge this exposure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-gain-direction.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug",
+      "hash": "3ab6d7947db6",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The left side of the balance sheet, less the debts, says the business is worth $500,000 on its dollar books. The equity accounts say $515,000. The accounts have to agree, and what is missing is the effect of the exchange rate on the money the subsidiary holds and owes.\n\nEquity has to come down by $15,000, so it is a loss. Under this method, that loss is part of the year's income. The subsidiary earned $75,000 from its business and lost $15,000 on currency, which leaves $60,000.",
+          "followups": [
+            "What are ending retained earnings here?",
+            "What if net assets had been $530,000?",
+            "Why isn't the $15,000 reported in OCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up equity before the currency effect.** $200,000 + $240,000 + $75,000 = $515,000.\n2. **Compare it with net assets.** $515,000 - $500,000 = $15,000. Equity is too high, so the missing item is a $15,000 **loss**.\n3. **Put it in net income.** $75,000 - $15,000 = **$60,000**.\n4. **Check.** Ending retained earnings are $240,000 + $60,000 = $300,000, and with $200,000 of stock, equity is $500,000, which matches net assets.\n\nTwo slips are common. One is to report the $15,000 in OCI, as translation would. The other is to add it, which gives $90,000. If net assets are smaller than equity, value has been lost.",
+          "followups": [
+            "How could I confirm the $15,000 directly?",
+            "How would a $20,000 dividend change this?",
+            "What does the loss say about the monetary position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who stops at $75,000, or sends the $15,000 to OCI, overstates the subsidiary's net income by a quarter. That figure flows into the parent's earnings, and from there into bonuses, covenants, and the share price.\n\nIt is still worth showing the two parts to management. The $75,000 says how the business did. The $15,000 is the cost of holding or owing foreign money while the rate moved, which the treasurer can do something about. A single figure of $60,000 would hide which of the two needs attention.",
+          "followups": [
+            "What causes a remeasurement loss?",
+            "Can errors hide in this balancing figure?",
+            "Is the loss reversed if the rate recovers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position",
+      "hash": "5656130de0e1",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Only something that is a count of foreign money can win or lose when that money changes in value: cash, receivables, and debts. A machine or a shelf of goods was turned into dollars on the day it was bought, and it stays there.\n\nSo line up the foreign money you have against the foreign money you owe. The difference is what is at risk. Translation sees things differently: the whole business is foreign, so everything it owns, less what it owes, rides on the rate.",
+          "followups": [
+            "Which liabilities are not monetary?",
+            "Is a positive position good when the currency falls?",
+            "How do changes during the year count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' subsidiary holds LCU 400,000 of cash and receivables, LCU 300,000 of inventory, and LCU 900,000 of equipment, and owes LCU 700,000. The LCU falls by $0.10, and nothing else changes.\n\n- **Remeasured:** the net monetary position is 400,000 - 700,000 = LCU 300,000 owed. Owing a falling currency brings a **$30,000 gain** in net income.\n- **Translated:** net assets are 1,600,000 - 700,000 = LCU 900,000. They lose 900,000 × $0.10 = **$90,000** in OCI.\n\nThe same company and the same fall in the rate give a gain under one method and a loss under the other.",
+          "followups": [
+            "How can both results be right?",
+            "What if the subsidiary paid off its debt?",
+            "What decides which method applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A treasurer who wants to protect the parent from exchange rates has to know what is exposed. For a remeasured subsidiary, that is only the net of its foreign cash, receivables, and debts. Hedge the whole business instead, buildings included, and the hedge is far too large. When the rate moves, it produces losses that nothing offsets, and they reach net income.\n\nKnowing the base also makes the fix cheap. If the subsidiary owes about as much local money as it holds, the exposure nearly disappears, with no contract to pay for.",
+          "followups": [
+            "How do I compute the gain or loss from this?",
+            "Is inventory at fair value or NRV exposed?",
+            "What is a net investment hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.net-monetary-position.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation",
+      "hash": "90b918ef1ee9",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow each peso from the day it joined the pile until year-end.\n\nThe subsidiary began by owing 1,000,000 pesos, and the peso lost a full cent over the year. Owing something that shrinks is good: $10,000 saved. Then it collected 400,000 pesos when they were worth 5.6 cents each, and by year-end they were worth 5 cents. Holding something that shrinks is bad: $2,400 lost. Put together, it is $7,600 better off.",
+          "followups": [
+            "What if it had spent the pesos on equipment?",
+            "What if the peso had risen all year?",
+            "Why don't the collections lose the full cent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The opening debt, exposed all year.** MXN 1,000,000 × ($0.060 - $0.050) = $10,000. It owed a falling currency, so this is a gain.\n2. **The pesos collected, exposed from then on.** MXN 400,000 × ($0.056 - $0.050) = $2,400. It held a falling currency, so this is a loss.\n3. **Net them.** $10,000 - $2,400 = **$7,600 gain**, in net income.\n4. **Check.** The debt began at $60,000, and the collections were worth $22,400, so $37,600 should be left. The MXN 600,000 still owed is worth only $30,000, which is $7,600 less.\n\nThe slip is to net the pesos first and apply the full fall to MXN 600,000, for $6,000. The collections were not there all year.",
+          "followups": [
+            "How would I find this as a balancing figure?",
+            "What if collections came in evenly all year?",
+            "Where does the $7,600 go under translation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A balancing figure tells you that currency added $7,600. This calculation tells you why, and what to do next. The debt earned $10,000 as the peso fell. The cash piling up from customers gave $2,400 of it back. A treasurer reading that would pay down peso bills with the cash, or send it home sooner.\n\nIt is also a test of the rest of the work. If the balancing figure says something other than $7,600, then a rate on inventory, depreciation, or equipment is wrong, and net income is wrong with it.",
+          "followups": [
+            "Which items never appear in this calculation?",
+            "How does a dividend to the parent enter it?",
+            "Is this method used for translation as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value",
+      "hash": "dbc94a61b18b",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask of every number on the books: on what day was this price true?\n\nA machine's cost was true on the day it was bought, so it goes with that day's rate. A share price taken on December 31 is true on December 31, so it goes with December 31's rate. Price and rate have to come from the same day, or the answer is a dollar amount that never existed. That is why the method is called temporal: it is about time.",
+          "followups": [
+            "Does this make the shares a monetary item?",
+            "How does inventory at NRV fit in?",
+            "Where do changes in the shares' value go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s subsidiary, whose functional currency is the dollar, bought shares for LCU 200,000 when the LCU was worth $0.50, so they cost $100,000. At year-end, their fair value is LCU 240,000, and the LCU is worth $0.40.\n\nYear-end price, year-end rate: 240,000 × $0.40 = **$96,000**\n\nIn local currency, the shares went up by 20%. In dollars, they are worth $4,000 less than they cost. Pairing the new price with the old rate would give 240,000 × $0.50 = $120,000, an amount nobody could have sold them for on any day.",
+          "followups": [
+            "What if the shares were carried at cost?",
+            "What if the LCU had risen to $0.60?",
+            "Which rate would translation use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use the purchase-date rate out of habit, and the balance sheet shows an investment at more than anyone would pay. When the local currency has fallen, the error always flatters: a real loss in dollars can be reported as a gain, in net income.\n\nThe parent's shareholders care about dollars. If the subsidiary's shares have gone up 20% in a currency that lost 20% of its value, the parent is slightly poorer, and the statements ought to say so. A manager praised for that \"gain\" might be encouraged to buy more.",
+          "followups": [
+            "Which nonmonetary items keep historical rates?",
+            "How is a write-down tested in dollars?",
+            "Are bonds held at fair value treated this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.nonmonetary-at-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars",
+      "hash": "9bc81d5ec3a5",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In local money, the goods can be sold for more than they cost, so nothing seems wrong. But this subsidiary really runs on dollars. It put $50,000 into these goods, and the local currency has lost value since then. Selling them now would bring in local money worth only $46,200.\n\nThat is a loss of $3,800 for a business that counts in dollars. Local books cannot see it, because on them the cost and the selling price are both in the same falling currency.",
+          "followups": [
+            "What if the LCU had risen instead?",
+            "Could the reverse happen, with a write-down only locally?",
+            "Where is the $3,800 loss reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost in dollars, at the historical rate.** LCU 100,000 × $0.50 = $50,000.\n2. **Net realizable value in dollars, at the current rate.** LCU 110,000 × $0.42 = $46,200.\n3. **Compare.** NRV is lower, so write the goods down by $50,000 - $46,200 = **$3,800**. The loss goes to net income.\n\nTwo slips both lead to no write-down. One is to test in local currency, where 110,000 is more than 100,000. The other is to convert the cost at today's rate as well: 100,000 × $0.42 = $42,000. The cost was fixed on the purchase date, and only the selling value is a price of today.",
+          "followups": [
+            "At what exchange rate would no write-down be needed?",
+            "What is the journal entry?",
+            "What amount does the inventory carry afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager reading local reports may think that this stock is profitable and buy more of it. In dollars, each sale returns less than was spent. The longer that goes unseen, the more dollars the parent sinks into goods that cannot earn them back.\n\nOn the statements, skipping the test in dollars leaves inventory $3,800 too high and this year's income too high by the same amount. The loss then turns up next year as a poor margin on the sales, and someone else may be blamed for it.",
+          "followups": [
+            "Would translation need a write-down here?",
+            "Why does the cost keep its historical rate?",
+            "What if the local books had recorded a write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition",
+      "hash": "2a469b6a88a8",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Prices that double in about three years mean that money is losing half of what it can buy in that time. A currency like that is a poor ruler. Measure a building with it, and the building seems to change size every month.\n\nThe accounting needs a point at which to stop trusting the ruler, and about 100% over three years is that point. It is a guide, not a cliff. A country at 95% and speeding up is in the same trouble as one at 101%.",
+          "followups": [
+            "How do I combine three years of inflation rates?",
+            "What happens to the accounting past this point?",
+            "What if inflation later falls back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has subsidiaries in three countries. It compares each country's price index with a level of 100 three years ago:\n\n- **First country:** the index is 215. Prices rose 115%, so the economy is **highly inflationary**.\n- **Second country:** the index is 140, up 40%. It is **not**.\n- **Third country:** the index is 196, up 96%, and each year has been worse than the last. The figure is approximately 100%, and the trend points up, so Kodiak would have good reason to treat it as **highly inflationary** as well.",
+          "followups": [
+            "Which method does Kodiak use for the first country?",
+            "What if the third country's inflation were slowing down?",
+            "Does the subsidiary's own price growth matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Crossing this line moves a subsidiary's exchange effects from OCI to net income. A company that is slow to notice keeps losses on its local cash away from earnings, while its buildings melt away on the balance sheet. Investors see a decent profit and a shrinking plant, and neither is right.\n\nBecause it is a guide and not an exact limit, a company cannot sit at 98% and claim that nothing has changed. It has to look at the direction as well, and a careful parent watches each country's figures before the year is over.",
+          "followups": [
+            "What happens to the CTA when the line is crossed?",
+            "Why does translation fail in such an economy?",
+            "Who decides whether an economy qualifies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding",
+      "hash": "2f746d964536",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each year's inflation works on prices that have already gone up. Take something that cost 100 at the start. After the first year it costs 125. The next 30% is on 125, not on 100, so it goes to 162.50. The last 25% takes it to about 203.\n\nIt now costs more than twice as much, so inflation over the three years is a little over 100%. Adding 25, 30, and 25 treats every rise as if it started from the original 100, and it misses the rises on top of rises.",
+          "followups": [
+            "Does the order of the three years matter?",
+            "What single yearly rate gives 100% in three years?",
+            "Which method applies once the economy qualifies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn each rate into a growth factor.** 25% becomes 1.25, and 30% becomes 1.30.\n2. **Multiply them.** 1.25 × 1.30 = 1.625, and 1.625 × 1.25 = 2.03.\n3. **Take off the starting 1.** 2.03 - 1 = 1.03, or **103%**.\n4. **Compare with the guide.** It is above approximately 100% over three years, so the economy is **highly inflationary**.\n\nThe trap is the simple sum, 25% + 30% + 25% = 80%, which looks safely under the line. The gap between adding and compounding grows with the rates, so it matters most in the very countries where this test comes up.",
+          "followups": [
+            "What if the third year were only 20%?",
+            "Would 26% a year for three years qualify?",
+            "What changes on the subsidiary's statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The arithmetic decides the method. A parent that stops at 80% goes on translating: every building is converted at the latest rate, and the exchange losses go to OCI. At 103%, the subsidiary has to be remeasured, and the losses on its local cash belong in net income.\n\nSo adding instead of compounding could keep a large loss out of earnings and shrink real buildings to a fraction of their cost. No one would have intended to mislead anyone. A single wrong operation in a side calculation would do it.",
+          "followups": [
+            "What is the \"disappearing plant\" problem?",
+            "Is 100% an exact cutoff?",
+            "How often should the test be made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method",
+      "hash": "f10d0cf1cdfd",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A warehouse bought for 4,000,000 local units stays on the local books at 4,000,000, however little those units come to be worth. Convert that old price at today's rate, and the warehouse seems to melt along with the money. But the warehouse is still there.\n\nSo the local currency is set aside. The books are redone in dollars, which hold their value better, using the rate on the day each asset was bought. It does not matter that the subsidiary's customers and costs are all local.",
+          "followups": [
+            "What counts as highly inflationary?",
+            "Which items still take the current rate?",
+            "What if the economy settles down later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s subsidiary works in an economy that has been highly inflationary for years. It bought land for LCU 4,000,000 when the LCU was worth $0.20, so the land cost $800,000. It also owes LCU 1,000,000. This year the LCU falls from $0.08 to $0.05.\n\n- **Land:** it stays at **$800,000**. At the current rate, it would show as 4,000,000 × $0.05 = $200,000.\n- **Debt:** 1,000,000 × ($0.08 - $0.05) = **$30,000 gain**, in net income.\n\nThe subsidiary's customers are all local, but that does not change the method.",
+          "followups": [
+            "What if the economy had only just become highly inflationary?",
+            "What if the subsidiary held cash instead of debt?",
+            "Where would the effect go under translation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Under translation, the parent's balance sheet would show a sound plant worth less every quarter, with depreciation shrinking to almost nothing. Profits would look excellent, because the real cost of the plant had dropped out of them. An owner might even sell the plant for far too little on the strength of that figure.\n\nRemeasurement keeps the original dollars in view. It also puts the cost of holding local cash, which can be severe when prices are doubling, into net income, where shareholders and managers will see it and act.",
+          "followups": [
+            "Do the functional currency indicators still matter here?",
+            "What happens to an existing CTA?",
+            "How do I test for high inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary",
+      "hash": "fd3d397359f5",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Until yesterday this subsidiary was translated; from today it is remeasured. Two leftovers need a home.\n\nThe old CTA is the record of past exchange effects. The parent still owns the business, so nothing about them has become final, and they stay where they are. The buildings and equipment need a dollar cost to start from. The simplest honest figure is the one already on last period's balance sheet, so that is frozen and used from here on. Earlier years are not touched.",
+          "followups": [
+            "What happens when the economy recovers?",
+            "Where do new exchange effects go after the change?",
+            "What about the subsidiary's cash and debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Year 3, Bear Co.'s subsidiary has equipment of LCU 5,000,000, translated at $0.06 to $300,000, and a CTA that is a $70,000 debit. The equipment was bought when the LCU was worth $0.09. From January 1, Year 4, the economy is highly inflationary, and by the end of Year 4 the LCU is worth $0.03.\n\n- **Equipment:** its basis stays at **$300,000**, less depreciation from then on. It is neither $150,000 at the new rate nor $450,000 at the original one.\n- **CTA:** it stays at a **$70,000 debit** until Bear Co. sells or liquidates the subsidiary.",
+          "followups": [
+            "How is Year 4 depreciation on the equipment figured?",
+            "What if Bear Co. sells the subsidiary in Year 5?",
+            "Which rate applies to equipment bought in Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Changing a method should not create a profit or a loss. If the CTA were released, years of old currency losses would hit net income at a time when the parent had sold nothing. If the equipment went back to the rate on the day it was bought, assets would jump because of a rule and not because of anything that happened.\n\nCarrying both figures forward avoids that. An investor can compare this year with last year and know that the difference comes from the business and the currency, not from the switch.",
+          "followups": [
+            "Why aren't earlier years restated?",
+            "How is this like a change in functional currency?",
+            "When does the CTA finally reach net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.becoming-highly-inflationary.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion",
+      "hash": "bcb83a1364f3",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three currencies, three roles. The subsidiary writes in francs, lives in euros, and reports to a parent that uses dollars.\n\nFirst, fix the books: work out what they would have said if they had been kept in euros. For a business that lives in euros, holding francs is a real risk, so gains and losses on them are part of its income. Then take the finished euro statements and express them in dollars, as you would for any euro business. That second effect is only on paper, so it goes to OCI.",
+          "followups": [
+            "Why can't I go straight from francs to dollars?",
+            "Which rate translates the remeasurement gain?",
+            "What if the parent also used the euro?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s Swiss subsidiary starts the year with 100,000 francs of cash and stock issued that day, and does nothing else. The franc goes from €1.00 to €1.05. The euro goes from $1.20 to $1.10 and averages $1.15.\n\n1. **Remeasure into euros.** The cash goes from €100,000 to €105,000, a **€5,000 gain** in net income.\n2. **Translate into dollars.** Net assets are €105,000 × $1.10 = $115,500. Stock is €100,000 × $1.20 = $120,000, and income is €5,000 × $1.15 = $5,750, together $125,750. The difference, **$10,250**, is a loss in OCI.",
+          "followups": [
+            "How can I check the $10,250 directly?",
+            "What does Polar add to consolidated net income?",
+            "What if the subsidiary had also owned a building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two exchange rates moved, and they are different kinds of news. If the franc rises against the euro, a business that lives in euros really gains on its francs. If the euro falls against the dollar, only the parent's view of the business has changed.\n\nJump straight from francs to dollars and the two are blended. A real gain and a paper loss might nearly cancel, and the statements would suggest that currencies had hardly mattered. Net income and OCI would both be wrong, and a treasurer trying to decide which currency to hedge would have nothing to go on.",
+          "followups": [
+            "What happens if I translate first by mistake?",
+            "How is the functional currency chosen here?",
+            "How often do both steps apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.two-step-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order",
+      "hash": "9e9c87f30999",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot add things up until they are of the same kind. So first the subsidiary's statements are put under the same rules as the parent's, then into the same money. Only then can the two sets be added together.\n\nEliminations come after that because they cancel one company's amount against the other's, and pounds cannot be canceled against dollars. Splitting the result with the outside owners comes last, since there has to be a result before anyone can share it.",
+          "followups": [
+            "When can the second step be skipped?",
+            "Does goodwill go through these steps too?",
+            "Which exchange rate measures an intercompany profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. owns 80% of a U.K. subsidiary that keeps pound books under IFRS, and the pound is its functional currency.\n\n1. **Conform:** reverse an upward revaluation of its land, which U.S. GAAP does not allow.\n2. **Remeasure:** nothing to do, since the books are already in the functional currency.\n3. **Translate** into dollars: net income of $100,000 and a $10,000 translation loss.\n4. **Combine and eliminate:** cancel a $50,000 loan between the two.\n5. **Attribute:** outsiders own 20%, so they get $20,000 of the income and bear $2,000 of the translation loss.",
+          "followups": [
+            "What if the subsidiary kept its books in euros?",
+            "What if the loan did not agree in dollars?",
+            "How much comprehensive income goes to the outsiders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Do the steps out of order and small differences appear that nobody can explain. Try to cancel an intercompany loan before translating, and a loan that is really equal on both sides leaves a remainder, which someone will be tempted to bury in an expense account.\n\nConforming last is worse. If the subsidiary's land had been written up under other rules, the extra amount would be translated along with everything else, and it would inflate assets, the CTA, and the outsiders' share. Each correction would then have to be made in several places instead of one.",
+          "followups": [
+            "Why is an intercompany exchange gain not eliminated?",
+            "What is attributed to the noncontrolling interest?",
+            "Where do acquisition fair value adjustments come in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill",
+      "hash": "9e0c0b7dad22",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill from buying a euro business is itself worth €200,000. It belongs to that business, so it lives in euros like everything else there. When the euro is worth fewer dollars, so is the goodwill.\n\nThe business has not become any weaker. Its customers, brand, and staff are what they were, and the goodwill is still €200,000. Only the price of a euro has changed. So the $20,000 is a currency effect that waits in equity, and it may come back if the euro recovers.",
+          "followups": [
+            "Can this goodwill also be impaired?",
+            "Do fair value adjustments follow the same rule?",
+            "What happens to the $20,000 if the business is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What it was first reported at.** €200,000 × $1.30 = $260,000.\n2. **What it is reported at now.** €200,000 × $1.20 = **$240,000**. The goodwill belongs to the euro subsidiary, so it takes the current rate like its other assets.\n3. **The decline.** $260,000 - $240,000 = $20,000. In euros, nothing changed, so this is a **translation adjustment in OCI**, spread over the years in which the rate fell.\n\nOne slip is to leave the goodwill at $260,000, as if it belonged to the parent. The other is to charge the $20,000 to earnings as an impairment.",
+          "followups": [
+            "How would half the goodwill being impaired change this?",
+            "What if the euro had risen to $1.40?",
+            "What amount appears if the dollar is functional?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Call the $20,000 an impairment and three things go wrong. Net income falls, although the business is as strong as ever. Investors take it as an admission that the parent overpaid. And an impairment of goodwill cannot be reversed, so when the euro recovers, the statements have no simple way to show it.\n\nIgnoring the decline misleads as well. The parent would go on showing the original $260,000 for something that now converts to $240,000, and its foreign business would look safer from currency swings than it is.",
+          "followups": [
+            "How is goodwill tested for impairment?",
+            "Why does remeasurement keep the historical rate?",
+            "Can the parent hedge the exposure from goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain",
+      "hash": "24965668cfc7",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a parent lends to its own subsidiary, the loan cancels out in consolidation: the group owes itself nothing. It seems that any gain on the loan should cancel too.\n\nIt does not, because the gain did not come from the other company. It came from the exchange rate. One of the two had to hold or owe a currency that was not its own, and when the loan is repaid, the group really will end up with more or fewer dollars. Only when nobody plans to repay it does the loan act like invested capital, and then the effect goes to OCI.",
+          "followups": [
+            "What makes a loan long-term investment in nature?",
+            "Which company records the gain?",
+            "Is the loan itself still eliminated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries lends £100,000 to its U.K. subsidiary, whose functional currency is the pound, to be repaid in six months. By year-end, the pound has gone from $1.20 to $1.25.\n\nPanda's receivable grows from $120,000 to $125,000, so it records a **$5,000 gain**. The subsidiary's payable, translated at $1.25, is $125,000 as well. The two $125,000 balances cancel in consolidation, and the $5,000 gain **stays in net income**.\n\nIf repayment were not planned or anticipated in the foreseeable future, the $5,000 would go to OCI instead.",
+          "followups": [
+            "What if the loan had been made in dollars?",
+            "What if Panda later decided to collect the loan?",
+            "What happens to interest on the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Large groups lend huge sums between their own companies. A swing in rates can add or remove millions from net income with no outsider involved, and a reader who assumes that internal items always cancel will not understand where it came from.\n\nThe exception is tempting. In a year of losses, a company might call every loan \"long-term\" to move them to OCI. So the claim has to match what the company does: a loan that is repaid every spring is not a permanent investment. If the label is false, reported earnings hide a real cost.",
+          "followups": [
+            "Why must the balances agree in dollars first?",
+            "Do trade balances qualify for the exception?",
+            "When would the OCI amount reach net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain.card-example": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-balance-exchange-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate",
+      "hash": "a3b34a9fb009",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent bought these goods from its own subsidiary, so the group has not earned anything yet. The profit has to come out until an outsider buys them.\n\nHow many dollars of profit are in there? As many as went in on the day of the sale. The parent paid in euros worth $1.20 and wrote the goods into its stock at that dollar cost, and there they have stayed. The euro's later fall did not change what is on the parent's shelf, so it does not change what has to be taken out.",
+          "followups": [
+            "What happens once the parent sells the goods?",
+            "What if several sales were made in the year?",
+            "Does this rule cover sales from parent to subsidiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the profit still on the shelf.** All of the goods are unsold, so it is the full €15,000.\n2. **Choose the rate.** Use the rate on the date of the sale, $1.20, because that is when the profit became part of the parent's dollar cost.\n3. **Multiply.** €15,000 × $1.20 = **$18,000**, removed from inventory and from consolidated profit.\n\nThe slip is to use the year-end rate, since the goods are on the year-end balance sheet: €15,000 × $1.10 = $16,500. That leaves $1,500 of the group's own profit in inventory.",
+          "followups": [
+            "What is the journal entry?",
+            "What if a third of the goods had been sold?",
+            "What rate applies if sales are spread evenly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If too little is eliminated, a group earns a profit by selling to itself. At the year-end rate, only $16,500 would come out, and the $1,500 left behind would sit in inventory and in income with no customer behind it. In a group that ships goods across borders every day, such leftovers add up, and lenders who take inventory as security would be lending against profit that nobody has paid for.\n\nA fixed rate also keeps the work stable. If the amount moved with the exchange rate, it would have to be recomputed at every report, though nothing had happened to the goods.",
+          "followups": [
+            "What cost does the inventory carry after the elimination?",
+            "Is the noncontrolling interest affected by this?",
+            "Which other eliminations need an exchange rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear",
+      "hash": "ef84abc65c30",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent's story with this company starts on October 1. Whatever the euro did before then was the old owners' affair.\n\nOn that day, €500,000 of net assets came in at $1.20, and by year-end each euro had lost 5 cents. The €20,000 earned since then came in at about $1.18, so those euros lost only 3 cents. Add the two losses together. Nothing earned from January to September counts as the group's income, because the parent paid for it as part of the price.",
+          "followups": [
+            "What was the CTA on October 1?",
+            "Is goodwill included in the €500,000?",
+            "How would a full-year average rate mislead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net assets acquired, exposed since October 1.** €500,000 × ($1.20 - $1.15) = $25,000 loss.\n2. **Income since then, recorded at its own average.** €20,000 × ($1.18 - $1.15) = $600 loss.\n3. **Add them.** $25,000 + $600 = **$25,600 loss** in OCI.\n4. **Check with the totals.** Year-end net assets are €520,000 × $1.15 = $598,000. The parent put in $600,000 and added income of €20,000 × $1.18 = $23,600, together $623,600. That is $25,600 more.\n\nThe slip is to start from January 1, using that day's rate or the full year's income. The group's CTA starts at zero on the acquisition date.",
+          "followups": [
+            "What does the group report as net income from this?",
+            "What if the euro had risen after October 1?",
+            "What rate applies to the subsidiary's own stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Start the clock on January 1 and the parent claims nine months of results that it did not own. If the euro had fallen steadily all year, the group would report a currency loss that had really fallen on the sellers, and it would count the old owners' profit as its own.\n\nThe error would last. The CTA stays in equity until the business is sold, so the starting point set in the first year is carried for as long as the parent owns it. A wrong one would distort the gain or loss on the sale, perhaps ten years later.",
+          "followups": [
+            "How are fair value adjustments translated at acquisition?",
+            "What happens to this CTA on a sale?",
+            "When does the subsidiary's income start to count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-plain": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-steps": 1,
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-matters": 1
+      }
+    }
+  ]
+}

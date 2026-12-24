@@ -1,0 +1,428 @@
+{
+  "chapter": "aud-forming-an-opinion-and-reporting",
+  "cards": [
+    {
+      "question": "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion",
+      "hash": "1fbb94e96c5e",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After months of detailed work, the auditor steps back from the desk and looks at the whole. The first question is about its own work: did we do enough to say anything at all? The rest are about the statements. Are the errors that management left in small enough? Do its judgment calls all lean the same way? Were the rules followed? And taken as a whole, does this give a true picture?\n\nThe last two are separate because statements can follow each rule and still leave a reader with the wrong idea, for example when an important fact is buried in a crowded note.",
+          "followups": [
+            "What else happens at the completion stage?",
+            "What if one answer is no?",
+            "How can reasonable estimates show bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "At the end of the audit of Grizzly Inc., the auditor goes down the list. The evidence is complete. The uncorrected errors total $40,000 against materiality of $250,000. The policies and notes follow GAAP.\n\nOn the third question, the auditor stops. The credit loss allowance, the warranty liability, and the equipment lives are each at the most favorable end of the reasonable range, and in earlier years they were in the middle. No single one is wrong, but together they add $230,000 to income in a year when a bonus depends on it.\n\nThe auditor does not sign yet. It takes the pattern back to management and to those charged with governance.",
+          "followups": [
+            "What could Grizzly do to resolve the concern?",
+            "Is a pattern of bias the same as fraud?",
+            "How do the $40,000 of errors fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each part of an audit can pass by itself while the whole fails. The person testing receivables finds a small error, the person testing warranties finds another, and both write \"immaterial.\" If nobody adds them up, or notices that every estimate moved the same way in a year when profit was tight, the report calls the statements fair and an investor pays for earnings that were assembled from small favors.\n\nThe step back also catches gaps in the auditor's own work while there is still time. Finding out that a key account was barely tested is embarrassing in March. Finding out in a lawsuit is far worse.",
+          "followups": [
+            "What does the final analytical review add?",
+            "Who on the team forms the opinion?",
+            "Which opinion follows from too little evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.factors-in-forming-the-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.first-year-split-opinions",
+      "hash": "7959e879cc04",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A new auditor arrives after the year has begun and never saw what was on the shelves on day one. That opening count does not affect the closing balance sheet, which shows only what is there at the end. But the income statement measures the year's **change**, so if the starting point is unknown, the profit is unknown.\n\nIt is like joining someone on a hike halfway. You can say exactly where they ended up. You cannot say how far they walked. One statement can be supported and the other cannot, so each gets the answer it deserves.",
+          "followups": [
+            "Why is the cash flow statement affected too?",
+            "Could the income statement be qualified instead?",
+            "How might the auditor verify opening inventory after all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. hires its first auditor in March of Year 1. Nobody independent saw the January 1 inventory, recorded at $800,000, and the old count sheets are gone.\n\nThe auditor observes the December 31 count, so the closing balance sheet is well supported: **unmodified opinion**.\n\nCost of sales starts with that $800,000. If the true figure was $700,000, cost of sales is $100,000 too high and income before tax $100,000 too low. The auditor cannot tell, and at Kodiak's thin margins the possible effect runs through the whole income statement. So it **disclaims** on income, retained earnings, and cash flows.",
+          "followups": [
+            "Will Year 2 have the same problem?",
+            "What does the report look like with two opinions?",
+            "Would a smaller inventory lead to a clean opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forcing one answer onto everything would waste good evidence or hide a gap. A disclaimer on all of the statements would tell the bank that nothing is known, though the closing balance sheet is solid and is what the bank lends against. A clean opinion on all of them would tell investors that the profit figure had been checked when it had not.\n\nSplitting the opinion lets a growing company use its first audit. The balance sheet can support a loan now, and next year, with a verified opening balance, the income statement can earn a clean opinion too.",
+          "followups": [
+            "How is this different from a piecemeal opinion?",
+            "Why is opening inventory the usual cause?",
+            "Can other opening balances cause a split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.first-year-split-opinions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.piecemeal-opinion",
+      "hash": "bdd90930f170",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a restaurant review that says, \"Do not eat here,\" and then adds, \"but the soup is excellent.\" Many readers would remember the soup.\n\nAn auditor who says that the statements as a whole are unfair, or that it cannot give an opinion on them, may not go on in the same report to praise one part. A reader could seize on the good news, and management certainly would. The one clean line would soften a conclusion that was meant to stop people relying on the statements.",
+          "followups": [
+            "Why are split opinions in a first audit allowed?",
+            "Can the auditor report on the element separately?",
+            "Does this rule apply to a qualified opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s auditor cannot get evidence about receivables, inventory, or debt, and will disclaim an opinion on the statements as a whole. Cub's owner asks, \"At least say that the cash balance is right. You confirmed it with the bank.\"\n\nThe auditor did confirm it, and the cash is right. The answer is still no. A sentence giving a clean opinion on cash, inside a report that disclaims on everything, would be a **piecemeal opinion**.\n\nThe auditor can explain in the basis section why evidence was lacking for the other accounts, without giving an opinion on the one that checked out.",
+          "followups": [
+            "Could the auditor report on cash in another document?",
+            "What if only inventory lacked evidence?",
+            "What does a disclaimer say to readers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company with an adverse opinion badly needs something good to show its bank. Given one clean sentence, it would quote that sentence. The loan officer might read \"cash and equipment are fairly stated\" and lend, never taking in that the auditor had said the statements as a whole mislead.\n\nThe rule also protects the meaning of the severe opinions. They are supposed to end the conversation about relying on these statements. If they came with a list of exceptions, readers would start treating \"not fairly presented\" as a mixed review.",
+          "followups": [
+            "What counts as an element of the statements?",
+            "When may a separate report on one element be issued?",
+            "Does this rule cover adverse opinions and disclaimers alike?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.piecemeal-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.single-statement-engagement",
+      "hash": "9410ac482f93",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is a difference between being asked to check one room and being locked out of the others. If the client wants only the balance sheet checked, and the auditor can open every drawer it needs for that job, nothing has been held back. The job is just smaller.\n\nA scope limitation is about evidence the auditor **needs and cannot get**. Here the auditor can get everything that the balance sheet requires, so it can finish the work and, if all is well, give a clean opinion on that one statement.",
+          "followups": [
+            "What would turn this into a scope limitation?",
+            "Is materiality the same as for a full audit?",
+            "Does the auditor still look at income statement records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-example.v1",
+          "preset": "card-example",
+          "text": "A buyer is thinking of acquiring Koala Co., which is private, and wants an audited balance sheet at June 30. It does not need the other statements. Koala engages the auditor for that alone.\n\nThe auditor counts inventory, confirms receivables and debt, and looks at July receipts and payments. Koala opens every record, including sales files the auditor uses to check cutoff. The opinion on the balance sheet is **unmodified**.\n\nNow suppose that Koala had refused to let the auditor confirm the receivables. The engagement would still cover one statement, but this would be a real limitation on its scope.",
+          "followups": [
+            "What would the opinion be after the refusal?",
+            "Which standard covers single-statement audits?",
+            "Could the buyer ask for even less than a balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating a narrow request as a scope limitation would punish people for asking for only what they need. The buyer would receive a qualified opinion or a disclaimer on a perfectly sound balance sheet, take fright, and lower its price or walk away.\n\nThe mistake can run the other way too. If an auditor accepts \"we only need the balance sheet\" as a reason not to see the sales records, it may miss sales recorded early that inflate receivables. The report may cover one statement, but the evidence behind it has to come from wherever it lies.",
+          "followups": [
+            "Why would someone want only one statement audited?",
+            "Can the income statement be audited alone?",
+            "What happens if a problem is found outside the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.single-statement-engagement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.element-materiality",
+      "hash": "1cc1b2cfead9",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.element-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Materiality depends on what the reader is looking at. A $5,000 mistake disappears in the accounts of a large company. Put that company's one small royalty schedule on a page by itself, and the same $5,000 may be the biggest thing on it.\n\nSo when the auditor reports on a single account, it uses a finer sieve. The amounts it could pass over in the full audit now count, which means larger samples and closer checks on that account than anyone needed before.",
+          "followups": [
+            "Can the auditor reuse work from the full audit?",
+            "How does the auditor choose the lower amount?",
+            "Who asks for an audit of one account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.element-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries makes toys under a license. In the audit of its complete statements, materiality was $500,000. The auditor noticed that royalties might be understated by about $90,000 and accepted the difference as immaterial.\n\nNow the licensor wants an audited schedule of the $1,200,000 of royalties owed to it. For that schedule, the auditor sets materiality at $40,000. The $90,000 is suddenly more than twice the limit.\n\nThe auditor has to go back, examine many more sales reports, and settle the difference. The earlier clean opinion on the complete statements does not carry over to the schedule.",
+          "followups": [
+            "What if Panda will not correct the $90,000?",
+            "Was the auditor wrong to accept the $90,000 before?",
+            "Could the schedule get a clean opinion after correction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.element-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person reading a single-account report has money riding on that account. A licensor paid from a royalty schedule does not care that an error is tiny compared with the licensee's total assets. It is being shorted by that amount.\n\nAn auditor who carries the old materiality over would sign off on a schedule with an error far larger than its reader would accept. It would also be underpricing the job: a client who expects \"just one account\" to be quick and cheap may be surprised by how much testing it takes, and it is better to say so at the start.",
+          "followups": [
+            "Is a single statement also given its own materiality?",
+            "Does higher precision mean larger samples?",
+            "Can a complete audit's report mention the element?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.element-materiality.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.element-materiality.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.element-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.element-after-disclaimer",
+      "hash": "f59eae70d07a",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.element-after-disclaimer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor has said that it cannot give an opinion on the statements. Someone still needs one small item checked, and the auditor can check it. Is that contradictory?\n\nNot if the good news cannot be mistaken for a verdict on the whole. So it goes in its own report, kept apart from the disclaimer, and it covers something small. A clean opinion on nearly everything, or on a whole balance sheet, would amount to taking the disclaimer back through a side door. And of course the law has to allow it.",
+          "followups": [
+            "Why is a whole statement always a major portion?",
+            "How is this different from a piecemeal opinion?",
+            "What if the two reports go in one booklet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.element-after-disclaimer.card-example.v1",
+          "preset": "card-example",
+          "text": "A flood destroyed most of Koala Co.'s sales and inventory records, and its auditor disclaims an opinion on the complete statements. Koala is private.\n\nIts landlord asks for an audited schedule of the $150,000 that Koala spent on improving the building. Koala's total assets are $9,000,000, the invoices survived, and nothing in the law stands in the way. The auditor can audit the schedule and give an **unmodified opinion** in a separate report that is not published with the disclaimer.\n\nKoala's bank then asks for the same favor on the balance sheet. That is refused, because a full statement is always treated as a major portion.",
+          "followups": [
+            "What if the schedule covered $6,000,000 of the assets?",
+            "What materiality applies to the landlord's schedule?",
+            "Could the bank accept a schedule of one account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.element-after-disclaimer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These conditions balance two people's interests. A landlord or a licensor may need one figure confirmed and should not be stuck because an unrelated part of the client's records was lost.\n\nLenders and investors need to be safe from the opposite: a company with a disclaimer collecting clean reports on receivables, then inventory, then debt, and presenting the stack as if it were an audit. If the auditor allowed that, a bank could end up lending on statements that nobody was able to support, while holding a folder full of clean opinions.",
+          "followups": [
+            "Do the same conditions follow a qualified opinion?",
+            "Which standard governs reports on single elements?",
+            "How does the auditor judge what is a major portion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.element-after-disclaimer.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.element-after-disclaimer.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.element-after-disclaimer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor",
+      "hash": "5ed7deb1abce",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A contractor building a house can bring in outside electricians in two ways. In the first, they work under the contractor, who plans the work, checks it, and answers for it. The owner hears only the contractor's name. In the second, a separate firm does the wiring under its own contract and signs its own certificate, and the contractor tells the owner, \"Someone else did that part, and here is how big it was.\"\n\nA **component auditor** is the first kind, part of the team. A **referred-to auditor** is the second, standing behind its own report.",
+          "followups": [
+            "Who decides which approach to use?",
+            "Does referring to another auditor modify the opinion?",
+            "Can the referred-to auditor be named?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is private and owns two companies that other firms audit.\n\n**Kodiak Co.** For the group audit, the group auditor tells the other firm which risks to test and what materiality to use, then reviews its files. That firm is a **component auditor**. The group report does not mention it.\n\n**Cub Co.** already has its own audit for its bank. The group auditor reads that firm's report, checks that the firm is independent and competent, and relies on the report without directing the work. That firm is a **referred-to auditor**. The group report says that other auditors audited Cub and that it represents 15% of the group's total assets and 12% of its revenue.",
+          "followups": [
+            "What must be true before making reference to Cub's auditor?",
+            "What if Cub's auditor were not independent?",
+            "Who answers for an error found at Kodiak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the group collapses because of a fraud at one subsidiary, everyone will ask which auditor was responsible for it. The group report should already have answered. Silence means that the group auditor took responsibility for everything, so it had better have directed and reviewed the work.\n\nThe dangerous case is the one in between: the group auditor neither supervises the other firm nor mentions it. Then nobody has checked the work, and investors have been told, by omission, that the group auditor stands behind it.",
+          "followups": [
+            "How is a component auditor's work supervised?",
+            "What is component performance materiality for?",
+            "How do the rules differ for an issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.reference-and-the-opinion",
+      "hash": "b7441cb0deaa",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Saying who did which part of the work is not the same as saying that something is wrong. A \"modified\" opinion warns that the statements are misstated or could not be fully checked. Here everything was checked, just by two firms.\n\nThe extra sentences are there for honesty about responsibility: another firm audited this subsidiary, and it makes up 20% of the group's assets. The size is included so that a reader can see how much of the audit rests on the other firm's report.",
+          "followups": [
+            "What if the other auditor's opinion was itself modified?",
+            "Is the other firm named?",
+            "When would the group report not mention the other firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is private. Its subsidiary in Oregon, with 12% of total assets and 15% of revenue, is audited by another firm. The group auditor decides to make reference to that firm's report.\n\nBear's group report says that other auditors audited the subsidiary, gives those two percentages, and states an **unmodified opinion** on the group statements.\n\nBear's banker calls: \"Our loan requires a clean opinion. Is this one?\" It is. The phrase \"except for the effects of,\" which marks a qualified opinion, appears nowhere. The report divides the work, not the conclusion.",
+          "followups": [
+            "What would make Bear's opinion qualified?",
+            "Does the group auditor still do any work on the subsidiary?",
+            "Is there a limit on how much others may audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender who mistakes the reference for a qualification may call a loan or demand a higher rate from a group with nothing wrong. A group auditor who makes the same mistake may avoid making reference to keep the report \"clean,\" and end up taking responsibility for work it never supervised.\n\nLeaving out the percentage would hurt in another way. \"Part of the group was audited by others\" could mean 2% or 60%, and an investor needs to know which before deciding how much weight to give the other firm's reputation.",
+          "followups": [
+            "Who is responsible for the 20%?",
+            "What does the group auditor check about the other firm?",
+            "What if the subsidiary uses a different accounting framework?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility",
+      "hash": "92ac5f71f6a2",
+      "answers": [
+        {
+          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When two firms share the audit of a public company, the signing firm can go one of two ways: take the other firm under its supervision and answer for everything, or draw a line and tell readers where it is.\n\nIf it draws the line, the report has to say two things: that responsibility is divided, and how big the other firm's share is. One without the other would not help. Knowing that there is a second auditor means little until you know whether it checked a corner of the company or half of it.",
+          "followups": [
+            "Which PCAOB standard covers this?",
+            "Can a firm sign if others audited most of the company?",
+            "Does dividing responsibility modify the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is public. Another firm audits its Canadian subsidiary, which has $120 million of the group's $800 million of total assets, or 15%, and 20% of its revenue.\n\nThe lead auditor chooses to divide responsibility. Its report states that the other auditors audited the subsidiary, that its opinion rests on their report for those amounts, and that the subsidiary represents 15% of total assets and 20% of revenue.\n\nIf the lead auditor had instead planned the other firm's procedures and reviewed its working papers, it would be supervising that work. The report would then make no reference to the other firm.",
+          "followups": [
+            "How is this handled for a private group?",
+            "What does supervision of the other firm involve?",
+            "What makes the lead auditor's share sufficient?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors in a global company often assume that the big firm whose name is on the report looked at everything. If a subsidiary's sales turn out to be false and the report never said that a different firm had audited them, those investors were misled about who was watching.\n\nStating the size also exposes a problem that would otherwise stay hidden. If the report has to say that others audited 70% of the assets, the audit committee will ask whether the signing firm did enough to be the lead auditor at all, and that is a question worth asking before the opinion is issued.",
+          "followups": [
+            "Who decides whether a firm can serve as lead auditor?",
+            "What does the auditor tell the audit committee about other firms?",
+            "What if the referred-to auditor made a mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-plain": 1,
+        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-matters": 1
+      }
+    }
+  ]
+}

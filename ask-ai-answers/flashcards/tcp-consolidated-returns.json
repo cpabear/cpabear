@@ -1,0 +1,992 @@
+{
+  "chapter": "tcp-consolidated-returns",
+  "cards": [
+    {
+      "question": "tcp-consolidated-returns.affiliated-group-tests",
+      "hash": "7ef19c7e6d58",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.affiliated-group-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A parent and a subsidiary may share one tax return only when the parent owns nearly all of the subsidiary. The law asks two questions about that ownership: who makes the decisions (votes) and who would get the money (value). A company can issue shares that carry votes but little value, or value without votes, so passing one test says nothing about the other.\n\n\"Directly\" applies to the top of the structure. The parent itself must hold 80% of at least one subsidiary, so there is a real parent in charge. Further down, the members can add their holdings together to reach 80%.",
+          "followups": [
+            "Does nonvoting preferred stock count in the value test?",
+            "Can two members combine their shares to reach 80%?",
+            "What happens if ownership later drops below 80%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.affiliated-group-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Builders has voting common stock worth $600,000 and nonvoting common stock worth $400,000. Bear Co. owns 90% of the voting shares and 60% of the nonvoting shares, directly.\n\n- **Vote:** 90%, which passes.\n- **Value:** (90% × $600,000) + (60% × $400,000) = $780,000, which is 78% of $1,000,000. That fails.\n\nDen Builders cannot join Bear's consolidated return, although Bear controls every vote that matters. Buying another $20,000 of either class would bring the value to exactly 80% and make Den Builders a member.",
+          "followups": [
+            "What if the nonvoting shares were plain preferred stock?",
+            "When would Den Builders become a member after the purchase?",
+            "Which form reports each member's ownership percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.affiliated-group-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Falling short by one point costs the whole benefit. Suppose a parent earns $800,000 and its subsidiary loses $500,000. With 80% of the vote and value, the group pays tax on $300,000. At 79%, the parent pays tax on all $800,000, and the subsidiary's loss waits for the subsidiary's own future income. At 21%, the difference is $105,000 of tax this year.\n\nThe value test is where groups slip. A company that raises money by issuing nonvoting common stock keeps all its votes and may not notice that its share of the value has dropped below 80%.",
+          "followups": [
+            "Which corporations can never be members, whatever the ownership?",
+            "Can stock owned by an individual count toward 80%?",
+            "Is the group required to file a consolidated return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.affiliated-group-tests.card-plain": 1,
+        "tcp-consolidated-returns.affiliated-group-tests.card-example": 1,
+        "tcp-consolidated-returns.affiliated-group-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.combined-member-ownership",
+      "hash": "e7fa4e263b8c",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.combined-member-ownership.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two separate checks here. First, is there a real parent? Polar holds 90% of Cub Supply in its own name, so yes, and Cub Supply is in the group.\n\nOnce Cub Supply is in, its holdings count as the group's. Polar alone has only 30% of Honey Supply, and Cub Supply alone has only 55%, and neither is close to 80%. But the question for a lower company is how much the members own **together**, the way two family members might pool their shares to control a business. Together they own 85%, so Honey Supply joins too.",
+          "followups": [
+            "What if Polar owned only 75% of Cub Supply?",
+            "Do members have to combine both votes and value?",
+            "What if Cub Supply were a foreign corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.combined-member-ownership.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Assume each percentage is of both the votes and the value.\n\n1. **Find the parent's direct holding.** The common parent must itself own at least 80% of one corporation. Polar owns 90% of Cub Supply, so Cub Supply is a member.\n2. **Add up the members' holdings in the next company.** Polar owns 30% of Honey Supply and Cub Supply, now a member, owns 55%: 30% + 55% = 85%. That is at least 80%, so Honey Supply is a member too.\n\n**Both can join.** The usual slip is to multiply down the chain, as if only Polar's economic share counted: 30% + (90% × 55%) = 79.5%, which wrongly fails. The law adds the full holdings of each member.",
+          "followups": [
+            "Why is Cub Supply's 55% not reduced to 49.5%?",
+            "What if Cub Supply sold a tenth of its shares?",
+            "Would Honey Supply's whole income go on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.combined-member-ownership.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss the combined ownership and Honey Supply gets left off the return, which is not a choice the group has. Once a group files a consolidated return, every includible corporation that meets the 80% test must be on it. If Honey Supply files by itself, its tax is still computed on a consolidated basis, so the separate return has to be undone.\n\nIt works in reverse too. If Honey Supply loses $200,000, a group that overlooks it pays tax on $200,000 it could have offset, or $42,000 at 21%.",
+          "followups": [
+            "What happens if a member files its own return?",
+            "When does Honey Supply become a member?",
+            "Does the outside 15% owner get any say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.combined-member-ownership.card-plain": 1,
+        "tcp-consolidated-returns.combined-member-ownership.card-steps": 1,
+        "tcp-consolidated-returns.combined-member-ownership.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.brother-sister-corporations",
+      "hash": "9944a1ec8443",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.brother-sister-corporations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A consolidated return is a family return with a rule about who heads the family: it has to be a corporation. Dana owns both companies, but Dana is a person and files a Form 1040. Neither company owns any of the other, so they sit side by side with no corporation above them.\n\nThat is why they are called brother and sister corporations. They share an owner but have no corporate parent, so each files its own Form 1120, and one company's loss cannot reduce the other's income.",
+          "followups": [
+            "What if Dana put both under a holding corporation?",
+            "Could a partnership be the common parent?",
+            "What if one corporation bought the other's stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.brother-sister-corporations.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava owns 100% of two C corporations. This year Kodiak Co. earns $300,000 and Koala Co. loses $100,000.\n\nThey cannot file together. Kodiak pays 21% × $300,000 = $63,000, and Koala carries its $100,000 loss forward to use against its own later income.\n\nNow suppose Kodiak Co. itself had owned 100% of Koala Co. all year, and Ava owned only Kodiak. Kodiak would be a common parent, and a consolidated return would tax $200,000, for $42,000. Same owner, same businesses, $21,000 less tax this year: the difference is a **corporation** at the top.",
+          "followups": [
+            "Could Koala's old loss be used after a restructuring?",
+            "When would the new parent's group begin?",
+            "Would sales between the two companies still be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.brother-sister-corporations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner with one profitable company and one struggling one naturally expects the loss to help. It does not. The profitable company owes tax on all its income while the other's loss sits unused, and if the struggling company closes, that loss may never be used at all.\n\nA preparer who files the two together has filed an invalid return: the profitable company understated its tax and owes it with interest. Structure has to be settled before the losses arise, because a parent placed over the companies later brings them into a group only from then on.",
+          "followups": [
+            "What limits losses that a member brings into a group?",
+            "Does a common parent need to run a business?",
+            "What are the drawbacks of filing a consolidated return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.brother-sister-corporations.card-plain": 1,
+        "tcp-consolidated-returns.brother-sister-corporations.card-example": 1,
+        "tcp-consolidated-returns.brother-sister-corporations.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.nonincludible-corporations",
+      "hash": "cd8f8ce48261",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.nonincludible-corporations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Consolidation blends several corporations into one taxpayer that pays the ordinary 21% corporate tax. That works only if every member is taxed in the ordinary way, and the corporations listed here are not. An S corporation passes its income to its shareholders, an exempt organization mostly pays nothing, RICs and REITs deduct what they distribute, and a foreign corporation is largely outside the U.S. system.\n\nMixing them in would let income or losses slip between two sets of rules. So they stay out, even when the parent owns 100% of the stock.",
+          "followups": [
+            "How does a foreign subsidiary's income reach the parent?",
+            "Can the group choose to include a life insurance company?",
+            "Does a nonincludible corporation break the chain below it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.nonincludible-corporations.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. earns $600,000. It owns 100% of two companies: Cub Supply, a domestic C corporation that loses $100,000, and Polar SARL, a French corporation that loses $250,000.\n\nBoth meet the 80% test easily, but only Cub Supply is includible. Polar's group reports $600,000 - $100,000 = **$500,000**. The French loss stays outside the return, although Polar bears all of it as the owner.\n\nIf Polar SARL in turn owned a domestic corporation, that company would be left out as well, because no includible member would own its stock.",
+          "followups": [
+            "Would a profit at Polar SARL be taxed to Polar?",
+            "What if Polar held that domestic company directly instead?",
+            "Does Form 851 still have to be filed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.nonincludible-corporations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The error usually runs in the taxpayer's favor: someone nets a foreign subsidiary's loss against domestic income because the parent owns all of it. A $250,000 loss included by mistake understates tax by 21% × $250,000 = $52,500, and the group owes that later with interest.\n\nIt also affects how a business is set up. A new venture that is expected to lose money at first helps the group's tax bill only if it is held in an includible corporation. Placing it in a foreign one shuts those losses out of the consolidated return.",
+          "followups": [
+            "Why are S corporations excluded?",
+            "What are the ownership tests for includible corporations?",
+            "How are dividends from a nonmember treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.nonincludible-corporations.card-plain": 1,
+        "tcp-consolidated-returns.nonincludible-corporations.card-example": 1,
+        "tcp-consolidated-returns.nonincludible-corporations.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.form-851-vs-form-1122",
+      "hash": "dc7886b15f12",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.form-851-vs-form-1122.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One form is a roster and the other is a signature. Form 851 tells the IRS who is in the group right now and how the ownership adds up to 80%. Members come and go and percentages move, so the roster is needed with every return.\n\nForm 1122 is each subsidiary's agreement to be taxed as part of the group, which includes being answerable for the whole group's tax. That agreement is given once, when the group starts. A company that joins later is swept in automatically, so there is nothing for it to sign.",
+          "followups": [
+            "Does the common parent sign a Form 1122?",
+            "Who signs the consolidated Form 1120?",
+            "What does a company that joins in Year 2 file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.form-851-vs-form-1122.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. and its two subsidiaries file their first consolidated return for Year 1. The parent's Form 1120 has one Form 851 attached and **two** Forms 1122, one from each subsidiary.\n\nIn Year 2, Grizzly buys all the stock of Honey Supply. The Year 2 return again carries a Form 851, which now lists Honey Supply as well. It carries **no** Form 1122, even for the newcomer, because the group already filed a consolidated return for Year 1.",
+          "followups": [
+            "Which part of Honey Supply's year goes on the return?",
+            "What does Form 851 say about estimated tax?",
+            "When is the first consolidated return due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.form-851-vs-form-1122.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The first-year consents are the evidence that the group chose to consolidate and that each subsidiary accepted the consequences, including liability for the other members' tax. Leave one out and the group invites a dispute over whether its election was valid, possibly after the deadline to fix it has passed.\n\nForm 851 is where the IRS checks the 80% tests and matches estimated payments to the members that made them. If payments made under a subsidiary's own identification number are not listed, the group can be billed for tax it already paid.",
+          "followups": [
+            "When must the group pay estimated tax as one corporation?",
+            "Can a subsidiary refuse to consent?",
+            "What does several liability mean for a new member?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.form-851-vs-form-1122.card-plain": 1,
+        "tcp-consolidated-returns.form-851-vs-form-1122.card-example": 1,
+        "tcp-consolidated-returns.form-851-vs-form-1122.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.consolidated-election-binding",
+      "hash": "80c00ce7dff6",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.consolidated-election-binding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Filing together is a package deal. A group cannot bring in the subsidiary with losses and leave out the one it would rather keep separate: every corporation that qualifies is in, from the day it becomes a member until the day it stops being one.\n\nThe group makes the choice simply by filing a consolidated return on time, and it can change its mind only until that deadline. After that, there is no yearly decision. Consolidated returns continue, good years and bad, until the IRS agrees there is good cause to stop.",
+          "followups": [
+            "What counts as good cause for stopping?",
+            "What if a member files its own return anyway?",
+            "How does a single corporation get out of the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.consolidated-election-binding.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a calendar-year parent, has three wholly owned domestic subsidiaries. For Year 1 it wants to consolidate with two of them and let the third save its losses for its own future income. It cannot: all three go on the return or none do.\n\nPanda extends its return to October 15, Year 2, and files a consolidated return in September with all three. Until October 15 it could still withdraw and file separately. From then on the group is committed. In Year 5, when separate returns would save tax, Panda must still consolidate, because a lower bill elsewhere is not a change in the law that hurts the group.",
+          "followups": [
+            "Would selling the third subsidiary get it out?",
+            "Which forms does the first return need?",
+            "Does each subsidiary have to use Panda's tax year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.consolidated-election-binding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A group that elects to use one year's loss is signing up for many years of consequences: tracking intercompany gains and stock basis, one shared tax year, and shared liability. The first-year saving should be weighed against all of that, because there is no exit when the arithmetic turns.\n\nThe deadline cuts the other way. If the parent files on time but separately and lets the due date pass, the year is lost. A subsidiary's $400,000 loss that could have saved the parent 21% × $400,000 = $84,000 now waits for the subsidiary's own profits.",
+          "followups": [
+            "What are the main advantages of consolidating?",
+            "How long is the extension for the return?",
+            "Can a company that left come back later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.consolidated-election-binding.card-plain": 1,
+        "tcp-consolidated-returns.consolidated-election-binding.card-example": 1,
+        "tcp-consolidated-returns.consolidated-election-binding.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.consolidation-pros-and-cons",
+      "hash": "09cc751ad75d",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.consolidation-pros-and-cons.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Consolidating treats a set of companies as one business. That helps where they pull in different directions: a loss in one shelters profit in another today, and moving goods around inside the group creates no tax until they leave it, just as moving stock between two stores of one company would not.\n\nBeing one business has a price. Losses on sales inside the group are held back just like gains, the members answer for each other's tax, and the arrangement cannot be switched off when it stops helping.",
+          "followups": [
+            "When does a deferred intercompany gain get taxed?",
+            "Which limits are computed on group totals?",
+            "How does the parent's basis in subsidiary stock change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.consolidation-pros-and-cons.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. earns $500,000 a year. Its wholly owned subsidiary, Honey Supply, loses $200,000.\n\n- **Separate returns:** Kodiak pays 21% × $500,000 = $105,000, and Honey Supply carries its loss forward.\n- **Consolidated:** 21% × $300,000 = $63,000, so the group keeps **$42,000** this year.\n\nThe saving is mostly timing, since Honey Supply could have used the loss later against its own profits. In return, Honey Supply becomes liable for Kodiak's tax, and Kodiak must keep consolidating in later years. If Honey Supply expected large profits next year, the gain from electing would be small.",
+          "followups": [
+            "How much is getting the deduction a year earlier worth?",
+            "What happens to Honey Supply's losses if it is sold?",
+            "Would Kodiak pay tax on dividends from Honey Supply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.consolidation-pros-and-cons.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The advantages arrive in the first year and the costs arrive later, so a decision made on this year's numbers alone can disappoint. A parent that saves $42,000 now may find, when it sells the subsidiary, that years of deferred gains come due at once.\n\nOutsiders are affected as well. A lender to a healthy subsidiary, or a buyer of it, is exposed to the tax bill of every other member for the years it was in the group, whatever the subsidiary's own books say. That exposure lowers the price unless the seller covers it.",
+          "followups": [
+            "Can the group stop consolidating after a few years?",
+            "Does a tax-sharing agreement limit the liability?",
+            "Why do most groups that qualify still elect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.consolidation-pros-and-cons.card-plain": 1,
+        "tcp-consolidated-returns.consolidation-pros-and-cons.card-example": 1,
+        "tcp-consolidated-returns.consolidation-pros-and-cons.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.several-liability",
+      "hash": "6577139439f6",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.several-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine friends who share a restaurant bill on terms that let the restaurant collect the whole amount from any one of them. A friend who stopped by for a single drink is still on the hook for everything.\n\nThat is how a consolidated group owes its tax. The IRS sees one return and one bill, and any corporation that was a member for even part of the year can be made to pay all of it. What the members agree among themselves decides only who may ask whom for repayment afterward. The IRS is not a party to that deal.",
+          "followups": [
+            "Does the liability cover years before the member joined?",
+            "What is a tax-sharing agreement used for?",
+            "Can a buyer of the subsidiary protect itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.several-liability.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Supply was a member of the Grizzly group from January 1 through the end of February, when it was sold to Polar Inc. The group's tax for the year is $900,000, and Cub Supply's two months of income account for $15,000 of it.\n\nGrizzly goes bankrupt without paying. The IRS may collect the **full $900,000** from Cub Supply, although $885,000 of it relates to businesses Cub Supply never ran, much of it earned after Cub Supply had left. A tax-sharing agreement that limited Cub Supply to $15,000 gives it only a claim against Grizzly, which cannot pay.",
+          "followups": [
+            "How could Polar have protected itself in the purchase?",
+            "Is Cub Supply liable for the following year too?",
+            "Where does Cub Supply report income after the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.several-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whoever buys a subsidiary out of a consolidated group buys this exposure with it. The subsidiary's own books may show every tax bill paid, yet it can be asked for the entire tax of every year in which it was a member, including audit adjustments that surface long after the sale.\n\nA buyer who misses this can lose more than the purchase price to someone else's tax. That is why buyers check the health of the whole selling group, not only the target, and ask for an indemnity or hold back part of the price.",
+          "followups": [
+            "Why can't the members contract out of this?",
+            "Does a member of two groups owe for both?",
+            "Who deals with the IRS on behalf of the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.several-liability.card-plain": 1,
+        "tcp-consolidated-returns.several-liability.card-example": 1,
+        "tcp-consolidated-returns.several-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.consolidated-return-extension",
+      "hash": "c23cd14e8e39",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.consolidated-return-extension.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Because the group is treated as one taxpayer, it needs only one request for more time. The parent sends it, attaches a list of the members, and everyone on the return is covered for six more months.\n\nTwo things are outside that request. The first is money: the tax is still due on the original date, so the parent has to estimate it and pay. The second is a company that has left. Its months after leaving go on its own return, which the parent has nothing to do with, so it has to ask for its own extension.",
+          "followups": [
+            "What is the extended due date for a calendar-year group?",
+            "Who else besides the parent can act for the group?",
+            "When must the group pay estimated tax as one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.consolidated-return-extension.card-example.v1",
+          "preset": "card-example",
+          "text": "The Bear Co. group uses the calendar year. By April 15, Year 2, Bear files one Form 7004 with a list of its four members, so the Year 1 return is due October 15, Year 2. Bear expects tax of $250,000 for Year 1 and has paid $200,000. It must send the other **$50,000 by April 15**, or interest and penalties run from that date.\n\nDen Builders left the group on August 31, Year 1, and has a separate return for September through December. Bear's Form 7004 does not extend that return, so Den Builders files a Form 7004 of its own.",
+          "followups": [
+            "What if Bear files its return before April 15?",
+            "Where is Den Builders' income through August 31 reported?",
+            "Does the extension delay the consolidated return election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.consolidated-return-extension.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company most likely to be hurt is the one that just left. For years its parent handled every filing, so its new owners may assume the old group's extension still covers it. It does not, and the short-period return goes in late, with penalties on whatever tax it shows.\n\nFor the group, the trap is cash. A parent that treats the extension as six more months to pay owes interest and late-payment penalties on the whole group's balance, which can be far larger than any one member's tax.",
+          "followups": [
+            "When is the former member's separate return due?",
+            "Does the extension give more time to elect consolidation?",
+            "What information about each member goes with Form 7004?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.consolidated-return-extension.card-plain": 1,
+        "tcp-consolidated-returns.consolidated-return-extension.card-example": 1,
+        "tcp-consolidated-returns.consolidated-return-extension.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.joining-midyear",
+      "hash": "1f90e42b6c1a",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.joining-midyear.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The purchase draws a line through the new company's year. Everything it earned up to the end of that day happened under its old owner, so it goes on the old return. Everything after belongs to the buyer's group.\n\nThe line falls at the end of the day so that a single day never has to be shared between two returns. \"Actual results\" means the company closes its books on that date, rather than guessing that nine-twelfths of the year's income came in the first nine months. The result is two returns for one calendar year.",
+          "followups": [
+            "What does the ratable election change?",
+            "What if the new member had a different tax year?",
+            "Can the group use the new member's old losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.joining-midyear.card-example.v1",
+          "preset": "card-example",
+          "text": "The Bear Co. group, on the calendar year, buys all of Den Builders at May 31, Year 1. Den Builders was a stand-alone, calendar-year C corporation. Its books show income of $100,000 for January through May and $320,000 for June through December.\n\n- **Separate return, January 1 to May 31:** $100,000.\n- **Bear group's return, from June 1:** $320,000.\n\nSplitting the $420,000 evenly by month would put $175,000 on the separate return, which is wrong here because no ratable election was made. Den Builders' busy season came after the sale, so that income is the group's.",
+          "followups": [
+            "How would a ratable election allocate the $420,000?",
+            "What is never spread under a ratable election?",
+            "When is Den Builders' short-period return due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.joining-midyear.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides whose income pays the tax and whose losses can be used. A $100,000 loss the company runs up in the months after it joins offsets the group's income right away, worth $21,000. The same loss a month before joining stays on the company's own return and enters the group only under strict limits.\n\nBuyers and sellers therefore negotiate over the closing date, and over who pays the tax on the months before it. Overlook the short return, and the new subsidiary has an unfiled return that its new owner inherits.",
+          "followups": [
+            "What limits apply to losses from before joining?",
+            "Does the new member need to file Form 1122?",
+            "Is the new member liable for the whole year's tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.joining-midyear.card-plain": 1,
+        "tcp-consolidated-returns.joining-midyear.card-example": 1,
+        "tcp-consolidated-returns.joining-midyear.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.leaving-the-group",
+      "hash": "559a949dc512",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.leaving-the-group.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While a company is in the group, a profit on selling something to another member is put on hold, because from the outside nothing has been sold. Once the company leaves, the two sides are strangers, so the hold ends and the group reports the profit just before the door closes.\n\nLosses work like a shared pantry. Each member's losses went into the common supply, and the group gets to use the supply through the end of that year. Whatever is left of the departing member's part then goes home with it.",
+          "followups": [
+            "How is each member's share of a loss worked out?",
+            "Is the deferred gain taxed to the member that left?",
+            "What happens if two members leave together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.leaving-the-group.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. once sold land to its subsidiary Cub Supply at an $80,000 gain, which was deferred. At the end of Year 3, Polar sells all of its Cub Supply stock to an outsider. Cub Supply still holds the land.\n\n- **The land gain:** Polar's $80,000 goes on the group's Year 3 return, although the land itself was never sold.\n- **The losses:** After the group's Year 3 income is computed, $300,000 of consolidated NOLs remain, and one-third of them came from Cub Supply. So **$100,000** leaves with Cub Supply, and the group keeps $200,000.",
+          "followups": [
+            "What basis does Cub Supply have in the land?",
+            "Can Cub Supply's new owner use the $100,000 freely?",
+            "What if the group's Year 3 income absorbed all the losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.leaving-the-group.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A parent that prices the sale of a subsidiary on the stock alone can be surprised by a second tax bill. Deferred gains of $80,000 add 21% × $80,000 = $16,800 of tax in the year of the sale, and no cash comes in with them.\n\nThe buyer has its own trap. Losses attributed to the subsidiary at signing may be gone by year-end, because the group uses what it needs first. A buyer who paid for a $300,000 loss and receives $100,000 has overpaid, unless the contract addresses it.",
+          "followups": [
+            "How does Section 382 affect the buyer?",
+            "Does the subsidiary stay liable for the group's tax?",
+            "How soon could the subsidiary rejoin the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.leaving-the-group.card-plain": 1,
+        "tcp-consolidated-returns.leaving-the-group.card-example": 1,
+        "tcp-consolidated-returns.leaving-the-group.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.rejoining-a-group",
+      "hash": "3353707b45fe",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.rejoining-a-group.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation that leaves is locked out for about five years. Sixty full months have to pass after the tax year in which it left, and it can come back in the 61st.\n\nThe wait stops companies from using membership as a switch. If a corporation could step out and back in at will, a group could drop a member for a year when separate filing gave a better answer, then bring it back when it had losses to share. Five years outside makes leaving a real decision rather than a tax move.",
+          "followups": [
+            "Can the IRS waive the waiting period?",
+            "Does the wait apply to joining a different group?",
+            "What return does the corporation file in the meantime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.rejoining-a-group.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells 30% of Koala Co. to investors on December 31, Year 1, the last day of the group's tax year. Its ownership falls to 70%, so Koala leaves the group. In Year 3, Grizzly buys the 30% back.\n\nGrizzly owns 100% again, but Koala cannot rejoin the consolidated return yet. The first month after the tax year it left is January, Year 2. The 60th is December, Year 6, and the 61st is **January, Year 7**. Until then, Koala files its own Form 1120 unless the IRS waives the wait.",
+          "followups": [
+            "Can Koala's losses offset Grizzly's income during the wait?",
+            "What if Koala had left in the middle of Year 1?",
+            "Would dividends from Koala to Grizzly be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.rejoining-a-group.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A brief dip below 80% can cost years of benefits. A parent that sells a small stake to raise cash, planning to buy it back soon, may not realize that the subsidiary is shut out until the 61st month. If the subsidiary then loses $200,000 a year, none of it offsets the parent's income, which costs the parent $42,000 of tax a year at 21% until the subsidiary returns or earns enough to use the losses itself.\n\nRaising the money by issuing plain nonvoting preferred stock instead would have kept the group intact, because that stock is left out of the 80% tests.",
+          "followups": [
+            "What makes preferred stock count as plain preferred?",
+            "What happens to deferred gains when it leaves?",
+            "Does the parent's ownership still matter during the wait?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.rejoining-a-group.card-plain": 1,
+        "tcp-consolidated-returns.rejoining-a-group.card-example": 1,
+        "tcp-consolidated-returns.rejoining-a-group.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.separate-taxable-income-exclusions",
+      "hash": "c5aed187da47",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.separate-taxable-income-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most of each member's income can simply be added up. These five items are held out because each has a limit or a netting rule, and the answer changes depending on whether you apply it company by company or once to everybody.\n\nTake capital losses. A corporation can use them only against capital gains. Applied alone, a member with a loss and no gain gets nothing. Applied to the group, that loss meets another member's gain. Since the group is one taxpayer, the second way is the right one, so these items wait until all the members' amounts are on the table.",
+          "followups": [
+            "What are the intercompany adjustments in the second step?",
+            "Why is the NOL deduction taken last?",
+            "Which dividends qualify for the group's deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.separate-taxable-income-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "The Polar group has two members and no intercompany transactions:\n\n- **Polar Inc.:** operating income $400,000, capital loss $30,000\n- **Cub Supply:** operating income $100,000, capital gain $50,000\n\nSeparate taxable incomes leave out the capital items: $400,000 + $100,000 = $500,000. The capital items are then netted for the group: $50,000 - $30,000 = $20,000. Consolidated taxable income is **$520,000**, and the tax is 21% × $520,000 = $109,200.\n\nComputed company by company, Polar's capital loss would be stuck this year, and the group would report $550,000.",
+          "followups": [
+            "What if the group had a net capital loss?",
+            "Where would a charitable gift by Polar go?",
+            "Would an intercompany dividend change the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.separate-taxable-income-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving these items inside each member's figures gives the wrong tax in both directions. Trapping one member's $30,000 capital loss while taxing another's gain overpays $6,300. Letting each member take its own charitable deduction can claim too much or too little, because a member with a loss has no income to measure a limit against.\n\nIt also breaks the carryforwards. A capital loss or NOL that the group really used this year would still be sitting on a member's schedule, waiting to be deducted a second time.",
+          "followups": [
+            "How are the charitable limits measured for a group?",
+            "Is the business interest limit computed for the group too?",
+            "What happens to a member's share when it leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.separate-taxable-income-exclusions.card-plain": 1,
+        "tcp-consolidated-returns.separate-taxable-income-exclusions.card-example": 1,
+        "tcp-consolidated-returns.separate-taxable-income-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.partly-owned-member",
+      "hash": "ceec994b0a63",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.partly-owned-member.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The 80% test is a gate, not a measuring cup. It decides whether the subsidiary comes in. Once it is in, all of it is in, just as a hired player's every goal counts for the team.\n\nFinancial statements do the same with revenue and expenses, but then carve out the outside owners' share of profit at the bottom. The tax return has no such line. The outside 15% still own their shares and may receive dividends, but the income is taxed once, in full, on the group's return.",
+          "followups": [
+            "Does the same rule apply to a member's loss?",
+            "Who pays the tax on the outsiders' share?",
+            "What if ownership were 79% instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.partly-owned-member.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. earns $500,000 and owns 80% of Cub Co., which loses $100,000. The other 20% belongs to outside investors.\n\nThe group deducts **all $100,000**, not $80,000: consolidated taxable income is $500,000 - $100,000 = $400,000, and the tax is $84,000. The outside investors bear a fifth of the loss economically, but they get no deduction for it, since Cub Co. is a corporation.\n\nIf Grizzly owned 79%, Cub Co. would not be a member, and none of the loss would reach the return.",
+          "followups": [
+            "How does the loss affect Grizzly's basis in Cub Co.?",
+            "How would the consolidated financial statements show this?",
+            "What happens to the loss if Cub Co. leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.partly-owned-member.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who comes from financial reporting may take only the parent's percentage. Here that would report 85% × $200,000 = $170,000, leaving out $30,000 of income and understating tax by $6,300. The group owes it back with interest.\n\nWith a loss member the same mistake costs the group money: it would give up part of a deduction it is entitled to. The outside shareholders should care too. The subsidiary's income is taxed on a return they do not control, and their company is liable for the whole group's tax.",
+          "followups": [
+            "How do tax and book consolidation differ?",
+            "What percentage tests make a subsidiary a member?",
+            "Can minority shareholders block the consolidated return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.partly-owned-member.card-plain": 1,
+        "tcp-consolidated-returns.partly-owned-member.card-example": 1,
+        "tcp-consolidated-returns.partly-owned-member.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.group-capital-netting",
+      "hash": "51139af5b892",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.group-capital-netting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Gains and losses on business property like buildings and equipment get gentle treatment: if the year nets to a gain, the gain is treated like an investment gain, and if it nets to a loss, the loss is an ordinary deduction. So the group first pools those items to see which way they come out.\n\nThey come out ahead by $50,000. That matters for Bear Co., because a corporation can use a capital loss only against capital gains. Its subsidiaries' property gain gives its $40,000 loss something to absorb, and only $10,000 is left to tax.",
+          "followups": [
+            "What if the property items had netted to a loss?",
+            "Does depreciation recapture come out first?",
+            "Why do prior Section 1231 losses matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.group-capital-netting.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net the group's §1231 items.** All members count together: $60,000 - $10,000 = $50,000.\n2. **Decide its character.** It is a net gain, and there are no §1231 losses in the last five years to turn it into ordinary income. So the $50,000 is treated as a long-term capital gain.\n3. **Net it with the group's capital items.** Bear Co.'s capital loss joins here: $50,000 - $40,000 = **$10,000** of consolidated capital gain net income.\n\nThe usual slip is to stop at each company. Bear Co. alone has a $40,000 capital loss and no gains, so it looks as if the loss must carry over and $50,000 is taxed. The netting belongs to the group.",
+          "followups": [
+            "What if Bear's capital loss were $70,000?",
+            "How would a $20,000 prior loss change the result?",
+            "What tax rate applies to the $10,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.group-capital-netting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Netting across the group saves 21% × $40,000 = $8,400 this year. Left on Bear Co.'s own books, the loss could be carried back 3 years or forward 5, and it would expire if Bear had no capital gains in that window.\n\nThe mistake in the other direction is costlier. If the group's capital items net to a loss, that loss cannot touch operating income. A preparer who deducts it anyway understates the group's taxable income, and the group pays the tax later with interest.",
+          "followups": [
+            "How does a net capital loss carryback work?",
+            "Who keeps the capital loss if a member leaves?",
+            "Can the group time a sale to use a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.group-capital-netting.card-plain": 1,
+        "tcp-consolidated-returns.group-capital-netting.card-steps": 1,
+        "tcp-consolidated-returns.group-capital-netting.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.group-charitable-deduction",
+      "hash": "42fd75b84645",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.group-charitable-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Since 2026, a corporation's giving has to clear a hurdle before it counts: the first 1% of its income given away earns no deduction. There is also a ceiling at 10%.\n\nA consolidated group is one taxpayer, so it jumps the hurdle once. It does not matter which company wrote the checks. Pool the gifts, which come to $60,000, take off the first $10,000, and deduct the rest. The ceiling of $100,000 is well above the gifts, so it takes nothing away here.",
+          "followups": [
+            "Does the $10,000 below the floor carry forward?",
+            "What is left out of adjusted CTI?",
+            "What if the gifts were more than $100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.group-charitable-deduction.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pool the gifts.** $40,000 + $20,000 = $60,000 for the group.\n2. **Check the cap.** 10% × $1,000,000 = $100,000. The gifts are below it, so all $60,000 stays in play.\n3. **Take off the floor.** 1% × $1,000,000 = $10,000, and only the giving above it is deductible: $60,000 - $10,000 = **$50,000**.\n\nA common slip is to charge the $10,000 floor to each giver, which gives $60,000 - $20,000 = $40,000 and shorts the group by $10,000. The other is to forget the floor and deduct all $60,000, which was right only for tax years beginning before 2026.",
+          "followups": [
+            "What would the deduction be on $120,000 of gifts?",
+            "Does an NOL carryforward change the base?",
+            "Is the charitable deduction taken before the dividends-received deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.group-charitable-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The floor is a real cost of giving. The first $10,000 of this group's gifts saves no tax, which is $2,100 at 21%, and it is gone for good unless the gifts also exceed the 10% cap.\n\nThat is a reason to think about timing. At this income, two yearly gifts of $50,000 lose $10,000 to the floor each time, so $80,000 is deductible in all. One gift of $100,000 loses the $10,000 only once and stays within the cap, so $90,000 is. The charity receives the same amount either way.",
+          "followups": [
+            "What happens to gifts above the cap?",
+            "When is a gift by an accrual-basis member deductible?",
+            "Which other limits are measured on group income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.group-charitable-deduction.card-plain": 1,
+        "tcp-consolidated-returns.group-charitable-deduction.card-steps": 1,
+        "tcp-consolidated-returns.group-charitable-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.cnol-attribution",
+      "hash": "ae200cb94111",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.cnol-attribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two subsidiaries lost $400,000 between them, and the parent's $100,000 of income soaked up part of it. What is left, $300,000, belongs to the group. But the group keeps a record of whose loss it is, in case someone leaves.\n\nThe fair way to split it is by who caused it. Subsidiary A lost three dollars for every one B lost, so A gets three-quarters of what remains. The parent's income is not credited to either one in particular: it shrinks both shares evenly.",
+          "followups": [
+            "Can the group use the loss without tracking shares?",
+            "What if the parent had a loss as well?",
+            "What if Subsidiary B had broken even?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.cnol-attribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the group's loss.** $100,000 - $300,000 - $100,000 = -$300,000, so the consolidated NOL is $300,000.\n2. **Add up the separate losses.** Only the members with losses count: $300,000 + $100,000 = $400,000.\n3. **Work out each fraction.** A: $300,000 ÷ $400,000 = 75%. B: $100,000 ÷ $400,000 = 25%.\n4. **Apply them to the consolidated NOL.** A: 75% × $300,000 = **$225,000**. B: 25% × $300,000 = **$75,000**. Together they make $300,000.\n\nThe slip is to hand each subsidiary its full separate loss. That totals $400,000, or $100,000 more than the group has, because the parent's income already used that part.",
+          "followups": [
+            "What if the parent's income were $200,000?",
+            "How is the split updated as the loss is used?",
+            "Would A take $225,000 if it left next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.cnol-attribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The number becomes real when a subsidiary is sold. Someone buying Subsidiary B may look at its own books, see a $100,000 loss, and pay for it. Only $75,000 can come along, and less if the group uses some before year-end. The missing $25,000 is worth 21% × $25,000 = $5,250.\n\nThe seller needs the split as well. The share that leaves is gone from the group's carryforward, and a group that keeps deducting it has claimed the same loss as the buyer.",
+          "followups": [
+            "Does Section 382 limit the buyer's use of it?",
+            "What happens to losses used in the departure year?",
+            "Do capital losses get split the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.cnol-attribution.card-plain": 1,
+        "tcp-consolidated-returns.cnol-attribution.card-steps": 1,
+        "tcp-consolidated-returns.cnol-attribution.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.srly-limit",
+      "hash": "64de8dedca4e",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.srly-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The new member arrives with an old loss from before it belonged to the group. The rules let that loss help only its own future: it can offset income that this company itself earns inside the group, not the income of its new relatives.\n\nSo the group's $800,000 is mostly beside the point. This member brought in $200,000 of it, and that is the pool its old loss can work against. The usual rule that newer losses cover at most 80% of income applies to that smaller pool, which leaves $160,000.",
+          "followups": [
+            "What happens to the $340,000 not used?",
+            "Does the member's contribution add up over several years?",
+            "Why does no Section 382 limit apply here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.srly-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the income the loss can work against.** The loss arose before the company joined, so only its own contribution counts: $200,000, not the group's $800,000.\n2. **Apply the 80% limit to that contribution.** The loss is from after 2017: 80% × $200,000 = **$160,000**.\n3. **Check the other ceilings.** The group's own limit is 80% × $800,000 = $640,000, and the loss available is $500,000. Both are higher, so $160,000 stands.\n4. **Carry the rest.** $500,000 - $160,000 = $340,000 remains, usable only against this member's later contributions.\n\nThe slip is to stop at the group's limit and deduct the entire $500,000.",
+          "followups": [
+            "What if the member contributes a loss next year?",
+            "What if the loss were from before 2018?",
+            "How much tax does the $160,000 save?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.srly-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If old losses could be used freely, a profitable group could collect companies for their losses alone. Tying the loss to the company's own income removes that prize: the loss is worth only what the company would have made of it anyway.\n\nA group that misses the rule here deducts $500,000 instead of $160,000. The extra $340,000 understates tax by $71,400, which comes back with interest. It also matters in planning: the loss is used faster if the new member itself becomes more profitable, not if its parent does.",
+          "followups": [
+            "When does Section 382 replace this limit?",
+            "Does the rule cover capital loss carryovers too?",
+            "Can the member take the unused loss if it leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.srly-limit.card-plain": 1,
+        "tcp-consolidated-returns.srly-limit.card-steps": 1,
+        "tcp-consolidated-returns.srly-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.srly-vs-section-382",
+      "hash": "79713209579d",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.srly-vs-section-382.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both rules guard against the same thing, buying a company for its old losses, but they do it differently. SRLY says the losses may offset only that company's own income. Section 382 says they may be used only at a slow yearly pace based on what the company was worth when it changed hands.\n\nA full purchase would trip both alarms at once. Two limits for one event would be overkill, so when the change of ownership and the joining happen close together, the law keeps Section 382 and silences SRLY.",
+          "followups": [
+            "How is the Section 382 limit computed?",
+            "What counts as an ownership change?",
+            "What if the company joins a year after the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.srly-vs-section-382.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries brings two loss corporations into its group. The stock of each is worth $1,000,000, and suppose the long-term tax-exempt rate is 3.5%.\n\n- **Cub Co.:** Panda buys 100% from strangers in one day. That is an ownership change, and Cub Co. joins at once, so only **Section 382** applies: $1,000,000 × 3.5% = $35,000 a year.\n- **Honey Supply:** Panda has owned 75% for ten years and buys another 10%. Ownership moved only 10 points, so there is no ownership change. Only **SRLY** applies: Honey Supply's loss can offset only the income Honey Supply contributes.",
+          "followups": [
+            "What if Honey Supply contributes $100,000 this year?",
+            "How long would Cub Co.'s loss take to use?",
+            "Does the 80% limit still apply to both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.srly-vs-section-382.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two limits can be far apart, so choosing the wrong one misstates the deduction in either direction. Take a $2,000,000 company that earns $300,000 in its first year. Section 382 at 3.5% allows $70,000. SRLY would allow 80% × $300,000 = $240,000. Using SRLY after a full purchase overstates the deduction by $170,000, or $35,700 of tax.\n\nHow the deal is made therefore changes what the losses are worth. A buyer that has long owned 70% can add 15% to its stake without triggering the Section 382 cap, while an outsider buying the same company cannot.",
+          "followups": [
+            "Why did Congress limit bought losses at all?",
+            "Does Section 382 also apply to capital losses?",
+            "What happens to an unused Section 382 limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.srly-vs-section-382.card-plain": 1,
+        "tcp-consolidated-returns.srly-vs-section-382.card-example": 1,
+        "tcp-consolidated-returns.srly-vs-section-382.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.cnol-deduction-computation",
+      "hash": "c6a058909149",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.cnol-deduction-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The group has more than enough old losses to wipe out this year's income, but the law does not let it. For losses from after 2017, a loss can cover at most 80% of a year's income, so at least a fifth is always taxed.\n\nOne-fifth of $450,000 is $90,000, and that is what the group pays 21% on. The loss it could not use is not wasted. The $140,000 left over waits for a later year, with no expiration date.",
+          "followups": [
+            "What if the loss were only $300,000?",
+            "Could the group carry the loss back instead?",
+            "Does the 80% limit apply to losses before 2018?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.cnol-deduction-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the limit.** The loss is from 2024, so it can offset at most 80% of income before the deduction: 80% × $450,000 = $360,000.\n2. **Compare it with the loss on hand.** The group has $500,000, which is more, so the deduction is $360,000.\n3. **Compute taxable income.** $450,000 - $360,000 = **$90,000**.\n4. **Compute the tax.** 21% × $90,000 = **$18,900**.\n5. **Carry the rest forward.** $500,000 - $360,000 = **$140,000**.\n\nThe usual slip is to take 80% of the loss instead of the income: 80% × $500,000 = $400,000. The limit always measures income.",
+          "followups": [
+            "What happens if income is $100,000 next year?",
+            "Is the charitable deduction taken before this one?",
+            "How would the $140,000 be split among members?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.cnol-deduction-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A group with half a million dollars of losses still owes $18,900. An owner who assumed the losses would cover everything may have made no estimated payments, and then faces a penalty on top of the tax.\n\nThe carryforward matters just as much. Reporting that all of the loss was used throws away $140,000, worth $29,400 of future tax at 21%. A buyer or lender looking at the group's losses should read them the same way: they lower future tax, but in a year with income they never bring it to zero.",
+          "followups": [
+            "How long can the $140,000 be carried forward?",
+            "Who takes the carryforward if a member leaves?",
+            "How does the group pay estimated tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.cnol-deduction-computation.card-plain": 1,
+        "tcp-consolidated-returns.cnol-deduction-computation.card-steps": 1,
+        "tcp-consolidated-returns.cnol-deduction-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-consolidated-returns.section-382-in-a-group",
+      "hash": "44314e61ba3b",
+      "answers": [
+        {
+          "id": "tcp-consolidated-returns.section-382-in-a-group.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company with old losses is bought, the law asks what a buyer could have earned by putting the purchase price in safe tax-free bonds. That modest yearly return is how much of the old loss the buyer may use each year.\n\nSloth cost $2,000,000, and at 3.5% such bonds would pay $70,000. So $70,000 of the loss counts this year, even though Sloth earned $300,000 and the group earned $500,000. The loss is still there, but it comes out through a narrow pipe.",
+          "followups": [
+            "Can the unused $530,000 be used later?",
+            "Why is the SRLY limit switched off here?",
+            "What if Sloth had been bought midyear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.section-382-in-a-group.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See which limit applies.** Buying all of Sloth is an ownership change, and Sloth joined the group right away. Under the overlap rule, only Section 382 applies.\n2. **Compute it.** Value of the stock times the long-term tax-exempt rate: $2,000,000 × 3.5% = **$70,000**.\n3. **Check the group's own limit.** 80% × $500,000 = $400,000, which is higher, and the NOL is $600,000. The smallest figure, $70,000, is the deduction.\n4. **Carry the rest.** $600,000 - $70,000 = $530,000.\n\nThe tempting wrong answer is 80% × $300,000 = $240,000, the SRLY limit on Sloth's own income. That limit is turned off here.",
+          "followups": [
+            "What is consolidated taxable income after the deduction?",
+            "What if Sloth had joined without an ownership change?",
+            "Would a higher purchase price raise the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-consolidated-returns.section-382-in-a-group.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A $600,000 loss looks like $126,000 of tax savings at 21%, and a seller may try to charge for it. At $70,000 a year, it saves only $14,700 a year and takes nearly nine years to use up. Dollars that arrive that slowly are worth much less today.\n\nA buyer who misses the limit pays too much for the company, then deducts too much. Claiming $300,000 instead of $70,000 in the first year understates tax by $48,300, which the group pays back with interest.",
+          "followups": [
+            "What triggers an ownership change?",
+            "How do buyers put a value on acquired losses?",
+            "Does the remaining loss ever expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-consolidated-returns.section-382-in-a-group.card-plain": 1,
+        "tcp-consolidated-returns.section-382-in-a-group.card-steps": 1,
+        "tcp-consolidated-returns.section-382-in-a-group.card-matters": 1
+      }
+    }
+  ]
+}

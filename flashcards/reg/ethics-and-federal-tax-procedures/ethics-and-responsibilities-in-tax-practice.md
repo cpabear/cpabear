@@ -441,8 +441,8 @@ Penalty for aiding an understatement: who owes it?
 
 **Anyone**, not only a preparer, who helps prepare a document knowing it will be used to understate tax.
 
-- Individual: **\$1,000** per document
-- Corporation: **\$10,000** per document
+- Document relates to a corporation's tax: **\$10,000**
+- To anyone else's: **\$1,000**
 
 ## unauthorized-disclosure
 title: Disclosing client tax information

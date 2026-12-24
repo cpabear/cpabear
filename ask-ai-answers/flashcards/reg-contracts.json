@@ -1,0 +1,1885 @@
+{
+  "chapter": "reg-contracts",
+  "cards": [
+    {
+      "question": "reg-contracts.common-law-vs-ucc",
+      "hash": "5e570617529c",
+      "answers": [
+        {
+          "id": "reg-contracts.common-law-vs-ucc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two rulebooks for contracts, and the subject of the deal picks which one you open. If you can load it on a truck, such as steel, chairs, or milk, you are selling goods, and Article 2 applies. If you are hiring someone's work or buying land, the older judge-made rules apply.\n\nMerchants trade goods quickly and often on messy paperwork, so Article 2 is more forgiving. The common law is stricter about matching terms and about giving something for each promise.",
+          "followups": [
+            "What if a contract covers both goods and services?",
+            "Which common law rules does Article 2 change?",
+            "Does Article 2 apply only to merchants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.common-law-vs-ucc.card-example.v1",
+          "preset": "card-example",
+          "text": "After signing two contracts, Kodiak Co. gets two requests for another $500, each because costs have risen. It agrees to both in signed emails and gets nothing in return.\n\n- **Cub Painting** is painting Kodiak's office. This is a service, so the common law applies. Cub took on no new duty, and Kodiak does **not** owe the extra $500.\n- **Grizzly Supply** is selling Kodiak $4,000 of paint. This is a sale of goods. Under the UCC, a good-faith change needs no new consideration, so Kodiak **does** owe the extra $500.",
+          "followups": [
+            "What if Cub had added a second coat?",
+            "Why does the UCC drop the consideration requirement?",
+            "Did the paint contract need to be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.common-law-vs-ucc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Open the wrong rulebook and every later answer can be wrong. A roofer whose customer has agreed to a higher price may assume that it is binding, as it would be for a sale of shingles, then finish the job and be paid the old price. A buyer of goods who thinks that a small difference in a reply prevents a contract may find that it has bought a truckload.\n\nThe money goes to whichever side knew which law applied. That is why the first question about any deal is what was sold, before anyone looks at what was said.",
+          "followups": [
+            "How does acceptance differ under the UCC?",
+            "What standard of performance applies to goods?",
+            "Which law governs an employment contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.common-law-vs-ucc.card-plain": 1,
+        "reg-contracts.common-law-vs-ucc.card-example": 1,
+        "reg-contracts.common-law-vs-ucc.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.bilateral-vs-unilateral",
+      "hash": "2f8e6f1f5852",
+      "answers": [
+        {
+          "id": "reg-contracts.bilateral-vs-unilateral.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"I'll pay you $50 if you promise to mow my lawn on Friday\" asks for your word. The moment you give it, we both owe something. That is **bilateral**.\n\n\"I'll pay $50 to whoever finds my cat\" does not want anyone's word. It wants the cat. Nobody has to look, and nobody is paid for trying. The contract appears only when the cat does. That is **unilateral**. Since the searcher is taking a risk with no promise from anyone, the law will not let the offer be pulled away in the middle of the job.",
+          "followups": [
+            "Which type is more common in business?",
+            "Can someone quit partway through a unilateral contract?",
+            "When can the offeror still revoke?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.bilateral-vs-unilateral.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava puts up a poster: \"$200 to whoever returns my lost dog.\" Ben tells Ava, \"I promise I'll find it.\" Riley sees the poster, says nothing, and brings the dog home.\n\nRiley gets the $200. Ben's promise created nothing, because the poster asked for an act. Ben also owes Ava nothing for giving up after an hour.\n\nNow suppose that Ava had offered Ben $60 to search on Saturday afternoon, and Ben had agreed. That is a promise for a promise. If Ben stays home on Saturday, Ben has broken a contract.",
+          "followups": [
+            "What if Ava took down the poster while Riley searched?",
+            "What if Riley had never seen the poster?",
+            "What damages could Ava claim from Ben?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.bilateral-vs-unilateral.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference decides who is committed, and when. A company that offers a $1,000 bonus \"to anyone who completes the course\" has no contract with an employee who merely signs up, but it cannot cancel the bonus on the last day to avoid paying someone who has nearly finished. That person must be given a reasonable time to complete it.\n\nThe person doing the work should notice the other side. Until the act is done, there is nothing to collect. Someone who does ninety percent of the job and stops has earned no part of the reward.",
+          "followups": [
+            "How long is a reasonable time to finish?",
+            "How is an offer normally revoked?",
+            "What counts as starting the act?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.bilateral-vs-unilateral.card-plain": 1,
+        "reg-contracts.bilateral-vs-unilateral.card-example": 1,
+        "reg-contracts.bilateral-vs-unilateral.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.void-voidable-unenforceable",
+      "hash": "9d5bb33113cd",
+      "answers": [
+        {
+          "id": "reg-contracts.void-voidable-unenforceable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three contracts can all fail, but for different reasons.\n\nA **void** one was never alive. No one can enforce it, and nobody can rescue it. A **voidable** one is alive, but one person holds an off switch, usually because the law wants to protect them. If they never use it, the contract carries on. An **unenforceable** one is a real agreement that a court will not help with, often because the paperwork is missing. If both sides keep their word anyway, all is well.",
+          "followups": [
+            "Which defenses make a contract void?",
+            "Can an unenforceable contract be fixed later?",
+            "What does \"executed\" mean for a contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.void-voidable-unenforceable.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes three deals in one week.\n\n- It agrees to buy laptops that both sides know are stolen: **void**. Neither side can sue over it.\n- It sells a laptop on credit to Sam, who is 16: **voidable**. Sam may cancel or may keep the deal. Cub, an adult business, has no such choice.\n- It agrees over the phone to buy a small lot: **unenforceable**. If the seller backs out, a court will not make the sale happen. But if the seller hands over the deed and Cub pays, the sale stands.",
+          "followups": [
+            "Until when can Sam cancel?",
+            "What would make the lot purchase enforceable?",
+            "What if only one side knew about the theft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.void-voidable-unenforceable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label tells you who holds the power and what to do next. With a voidable contract, the protected person has to act. One who learns of a lie and keeps using the goods for months may lose the right to cancel. With a void contract, there is nothing to cancel, and no amount of waiting makes it good.\n\nWith an unenforceable one, a single signature may be all that is missing. A buyer who thinks an oral land deal is \"void\" and walks away, or thinks it is safe and does nothing, can lose the property either way.",
+          "followups": [
+            "When does fraud make a contract void?",
+            "Which contracts need a signed writing?",
+            "What does a minor owe after canceling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.void-voidable-unenforceable.card-plain": 1,
+        "reg-contracts.void-voidable-unenforceable.card-example": 1,
+        "reg-contracts.void-voidable-unenforceable.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.quasi-contract",
+      "hash": "ce2424e874b6",
+      "answers": [
+        {
+          "id": "reg-contracts.quasi-contract.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sit down in a barber's chair, and you have agreed to pay for a haircut, though nobody mentioned money. Your actions made the agreement. That is a contract **implied in fact**, as real as a signed one.\n\nA **quasi-contract** is different: there was no agreement at all. But one person ended up with something valuable at another's expense, and keeping it for free would be unfair. So a court orders payment. The word \"contract\" is borrowed. It is really a rule about fairness.",
+          "followups": [
+            "How is the amount owed in quasi-contract measured?",
+            "What does unjust enrichment mean?",
+            "Can there be quasi-contract when a real contract exists?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.quasi-contract.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Landscaping has trimmed Dana's hedges each spring for three years and been paid each time. This spring the crew arrives, Dana waves, and they trim. A contract is **implied in fact**, and Dana owes the usual price.\n\nThe next week, the crew plants $900 of shrubs in Dana's yard by mistake; they were meant for a neighbor. Dana realizes this, watches from the window, and says nothing. There was no agreement, but Dana knowingly took the benefit. A court may order Dana to pay the reasonable value in **quasi-contract**.",
+          "followups": [
+            "What if Dana had been away that day?",
+            "What if Dana had told the crew to stop?",
+            "Is the reasonable value always the contract price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.quasi-contract.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without quasi-contract, a person who did honest work by mistake, or under a deal that fell apart, would have no claim at all, and the other side would keep the value for free. A doctor who treats an unconscious patient could not send a bill.\n\nIt also stops short. The court awards the reasonable value of the benefit, not the price someone hoped for. A business that could have made a contract and did not bother may recover less than its normal charge, or nothing if the other side never had a fair chance to refuse.",
+          "followups": [
+            "Can an unlicensed worker use quasi-contract?",
+            "How do courts read conduct as agreement?",
+            "What makes enrichment unjust?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.quasi-contract.card-plain": 1,
+        "reg-contracts.quasi-contract.card-example": 1,
+        "reg-contracts.quasi-contract.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.valid-contract-elements",
+      "hash": "be58ecf1e650",
+      "answers": [
+        {
+          "id": "reg-contracts.valid-contract-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law does not enforce every promise, only bargains. The four elements ask whether there was one.\n\nDid both sides agree to the same thing? Did each give something to get something? Were both able to understand and be bound by it? And is it something the law allows? A gift fails the second question. A deal with a young child fails the third. A deal to commit a crime fails the last. A deal that passes all four is binding, and it usually does not even have to be written down.",
+          "followups": [
+            "When must a contract be in writing?",
+            "Does the exchange have to be fair?",
+            "What happens if one element is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.valid-contract-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. offers Alex, an adult designer, $4,000 to build a website, and Alex accepts. They agreed (**assent**), each gives something (**consideration**), both can contract (**capacity**), and websites are lawful (**legality**). It is a contract.\n\nA week later, Bear's owner tells a neighbor, \"You're a good friend, so I'll give you $4,000,\" and the neighbor says, \"I accept.\" There is agreement, capacity, and nothing illegal. But the neighbor gives nothing in return. With no consideration, it is a promised gift, and the neighbor cannot sue for it.",
+          "followups": [
+            "What if the neighbor spent money relying on the promise?",
+            "What if Alex were 17?",
+            "Which element does an illegal website fail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.valid-contract-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People act on promises: they turn down other work, order materials, or hire staff. If one element is missing, that spending may not come back. A contractor who starts a job on \"we'll work out the price later\" may find that there was never enough agreement to sue on.\n\nEach element also gives a different way out, and to a different person. Lack of capacity helps only the protected party, while illegality leaves both sides with nothing. Knowing which one is missing tells you who can still insist on the deal.",
+          "followups": [
+            "What makes an offer definite enough?",
+            "Who can cancel for lack of capacity?",
+            "What does not count as consideration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.valid-contract-elements.card-plain": 1,
+        "reg-contracts.valid-contract-elements.card-example": 1,
+        "reg-contracts.valid-contract-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.offer-requirements",
+      "hash": "a269695529c6",
+      "answers": [
+        {
+          "id": "reg-contracts.offer-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An offer hands the other person a loaded pen: if they say yes, you are bound. So the law checks that you really meant to hand it over.\n\nYou must sound like someone making a deal, judged by how a sensible listener would take your words, not by your private thoughts. You must be clear enough that a yes means something. And the person must actually have heard it from you. A store's flyer usually is not an offer, because it invites the whole town to come and talk, and the store cannot sell to everyone.",
+          "followups": [
+            "Which terms must an offer include?",
+            "Can an advertisement ever be an offer?",
+            "What if the offer was made as a joke?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.offer-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Painting emails Koala Co.: \"We will paint your three offices for $6,000, starting March 1. Let us know by Friday.\" Koala replies, \"Agreed.\" There is a contract. The email named the work, the price, and the date, and it was sent to Koala as a deal to accept.\n\nGrizzly's website also says, \"Offices painted from $1,500 each.\" Panda Industries writes back, \"We accept, for two offices.\" There is no contract. The website gave no dates or details and spoke to everyone, so it was an invitation. Panda has made the offer, and Grizzly may accept or decline.",
+          "followups": [
+            "What if Koala had replied on Monday?",
+            "What if Koala had asked for a lower price?",
+            "Does an offer have to be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.offer-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every price list were an offer, a store with ten discounted televisions and a hundred customers would break ninety contracts by noon. Treating advertisements as invitations keeps that from happening.\n\nThe other side is the danger for people who write casually. A quick email with a price, a quantity, and a date can be an offer even if the sender thought of it as \"only an idea,\" because the reader's reasonable understanding is what counts. The sender may be held to it, or pay the difference to a buyer who said yes.",
+          "followups": [
+            "How can a sender avoid making an offer?",
+            "How long does an offer last?",
+            "What does judged objectively mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.offer-requirements.card-plain": 1,
+        "reg-contracts.offer-requirements.card-example": 1,
+        "reg-contracts.offer-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.ways-an-offer-ends",
+      "hash": "1a067041ca03",
+      "answers": [
+        {
+          "id": "reg-contracts.ways-an-offer-ends.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An offer is an open door, and it does not stay open forever. The person who made it can close it (**revocation**). The person who received it can turn away or ask for a different door (**rejection or counteroffer**). Time can close it (**lapse**). Or events can: someone dies, loses capacity, or the thing being sold is destroyed.\n\nOnce it is closed, saying \"yes\" does nothing. At most, that yes is a new offer going the other way. So with any acceptance, first ask whether there was still an offer to accept.",
+          "followups": [
+            "When does a revocation take effect?",
+            "How long is a reasonable time?",
+            "Does an option contract end the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.ways-an-offer-ends.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan writes to Polar Inc., offering to sell a lot for $80,000 and to keep the offer open until June 30. On June 10, Morgan dies. On June 15, Polar mails its acceptance, not having heard the news.\n\nThere is no contract. Morgan's death ended the offer on June 10, though the deadline was weeks away and nobody had told Polar.\n\nIf Polar had mailed its acceptance on June 9, a contract would have existed before Morgan died. Morgan's estate would have to sell the lot to Polar for $80,000.",
+          "followups": [
+            "What if Polar had paid to keep the offer open?",
+            "What if the lot had flooded instead?",
+            "Why does the contract survive but not the offer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.ways-an-offer-ends.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who thinks an offer is still open may cancel other plans, arrange a loan, and turn down a second-best deal, all for a contract that cannot be formed. The loss is theirs, because an offer promises very little until it is accepted.\n\nThe person who made the offer can be surprised as well. One who forgets about an old quote and never revokes it may receive a yes weeks later. If the time was still reasonable, they are bound at the old price. A stated deadline protects both sides from guessing.",
+          "followups": [
+            "What makes a promise to hold an offer binding?",
+            "Does asking a question reject an offer?",
+            "Which events end an offer automatically?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.ways-an-offer-ends.card-plain": 1,
+        "reg-contracts.ways-an-offer-ends.card-example": 1,
+        "reg-contracts.ways-an-offer-ends.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.promise-to-keep-offer-open",
+      "hash": "11ca38ab7c6b",
+      "answers": [
+        {
+          "id": "reg-contracts.promise-to-keep-offer-open.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"I'll hold this for you until Friday\" sounds like a commitment. Legally, it is a promise with nothing given for it, and the common law does not enforce free promises. So Kodiak can change its mind on Wednesday, as long as Polar has not yet accepted.\n\nIf Polar pays something for the waiting time, the picture changes. Now Polar has bought a product, namely time to decide, and Kodiak must deliver it. That is an **option contract**: a small contract whose whole purpose is to keep a larger offer alive.",
+          "followups": [
+            "How much must be paid for an option?",
+            "Does the UCC treat merchants differently?",
+            "When does Kodiak's revocation take effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.promise-to-keep-offer-open.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben offers to sell Mira a cabin for $150,000 and says, \"I'll keep this open for 30 days.\" On day 10, someone offers Ben $170,000, and Ben tells Mira that the deal is off. Mira had not accepted, so Mira has **no claim**.\n\nChange one fact: Mira paid Ben $500 for the 30 days. Ben cannot revoke. If Mira accepts on day 25, Ben must sell for $150,000 or answer for the breach, even with $170,000 waiting. If Mira decides not to buy, Ben keeps the $500.",
+          "followups": [
+            "Can Mira sell the option to someone else?",
+            "Would Ben's death end the option?",
+            "What if Mira had accepted on day 9?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.promise-to-keep-offer-open.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who relies on a free promise carries all the risk of the waiting period. Polar may spend thousands on an inspection and a loan application, and Kodiak can still sell to someone else the day before Polar is ready.\n\nA modest payment moves the risk to the seller. That is why buyers of land or businesses often pay for an option before they spend money on checking the property. For the seller, the lesson runs the other way: once the payment is accepted, a better offer from a third person cannot be taken until the period ends.",
+          "followups": [
+            "What is the merchant firm offer rule?",
+            "Could promissory estoppel help Polar here?",
+            "What damages follow if an option is broken?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.promise-to-keep-offer-open.card-plain": 1,
+        "reg-contracts.promise-to-keep-offer-open.card-example": 1,
+        "reg-contracts.promise-to-keep-offer-open.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.counteroffer",
+      "hash": "37a3ca50f135",
+      "answers": [
+        {
+          "id": "reg-contracts.counteroffer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The client used the word \"accepted,\" but what counts is the message, not the label. Bear asked, \"Will you pay $9,000?\" and the answer was, \"I'll pay $8,500.\" That is a no with a new proposal attached.\n\nAnd a no is final. It knocks the first offer off the table, so when the client comes back with $9,000, there is nothing left to accept. The client is now the one making an offer, and Bear can say yes, no, or \"our price has gone up.\"",
+          "followups": [
+            "Does asking a question count as a counteroffer?",
+            "Does the UCC follow the mirror image rule?",
+            "What if Bear starts the work anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.counteroffer.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Roofing offers to repair Koala Co.'s roof for $7,000, to be paid on completion. Koala replies, \"We accept. We'll pay 60 days after completion.\"\n\nThe price matches, but the payment term does not. That is a **counteroffer**, so there is no contract, and Kodiak may take another job instead.\n\nSuppose Koala had written, \"We accept. If you could start early next week, that would be great.\" That is an unconditional yes with a polite request beside it. The contract is formed on Kodiak's terms, and Kodiak may turn down the early start.",
+          "followups": [
+            "What if Kodiak had answered \"60 days is fine\"?",
+            "Can silence accept a counteroffer?",
+            "What if this were a sale of shingles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.counteroffer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Haggling has a price that people forget. A client who tries for $500 off gives up the right to the $9,000 deal, and if Bear has since found a better customer, the client has lost the contract altogether.\n\nSafer ways exist. Asking, \"Is there any room on the price?\" is only a question and leaves the offer open. For the business that made the offer, the rule is useful: after a reply that changes the terms, it is free to reprice or walk away, and need not wonder whether it is still bound.",
+          "followups": [
+            "How else can an offer end?",
+            "What makes an acceptance unconditional?",
+            "When does a counteroffer take effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.counteroffer.card-plain": 1,
+        "reg-contracts.counteroffer.card-example": 1,
+        "reg-contracts.counteroffer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.mailbox-rule",
+      "hash": "4a292782266a",
+      "answers": [
+        {
+          "id": "reg-contracts.mailbox-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When people deal by mail or message, there is a gap between sending and reading. Someone has to bear the uncertainty, and the law chose the person who made the offer.\n\nSo a yes counts as soon as it is **sent**. The one who accepts can rely on having a deal and start to act. Everything that takes something away or starts something new, such as \"I withdraw,\" \"no thanks,\" or \"how about this instead,\" counts only when it **arrives**. Nobody should lose an offer because of a letter they have not seen.",
+          "followups": [
+            "What if the acceptance is lost in the mail?",
+            "Can the offer require that acceptance be received?",
+            "What counts as an authorized means?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.mailbox-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. offers by letter to do consulting work for Koala Co.\n\n- May 3: Grizzly mails a revocation.\n- May 4: Koala, unaware, mails its acceptance.\n- May 5: the revocation reaches Koala.\n- May 6: the acceptance reaches Grizzly.\n\nThere is a contract, formed on **May 4**. The revocation was sent first but had no effect until May 5, a day too late.\n\nIf Koala had waited until the evening of May 5 to mail its acceptance, the offer would already have ended, and there would be no contract.",
+          "followups": [
+            "What if Koala had phoned on May 6 to back out?",
+            "What if the offer had said \"reply must reach us\"?",
+            "When would a rejection by Koala count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.mailbox-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both sides may honestly believe opposite things for a day or two. Grizzly thinks it withdrew in time and takes on another client. Koala thinks it has a deal and lets another consultant go. The rule says whose belief wins, and the loser pays for the plans it made.\n\nThe person making the offer carries this risk but can also remove it, by writing that an acceptance counts only when received. One who wants to cancel should phone rather than mail, because the only thing that matters is getting there before the other side says yes.",
+          "followups": [
+            "Why does the rule favor the person accepting?",
+            "What ends an offer besides revocation?",
+            "Does the rule cover counteroffers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.mailbox-rule.card-plain": 1,
+        "reg-contracts.mailbox-rule.card-example": 1,
+        "reg-contracts.mailbox-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.not-consideration",
+      "hash": "0e5693a36c43",
+      "answers": [
+        {
+          "id": "reg-contracts.not-consideration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Consideration means trading: I do this **because** you do that. Two kinds of promises look like trades and are not.\n\nIf you helped me last month and I now promise to pay you, my promise did not get me anything. You had already helped. And if you are already bound to paint my house for $5,000, your saying \"I'll paint it if you pay $6,000\" gives me nothing that I did not have. In both cases, one side gives something new and the other gives only what was already done or already owed.",
+          "followups": [
+            "Would a small extra duty be enough?",
+            "Does the UCC follow the same rule?",
+            "Can promissory estoppel rescue such a promise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.not-consideration.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Builders agrees to build a deck for Ava for $8,000. Halfway through, it says it needs $9,500, and Ava agrees. Kodiak does exactly the work it had promised. Ava owes only **$8,000**, because building the deck was a preexisting duty.\n\nIf Kodiak had also agreed to add a railing that was not in the plan, that new duty would be consideration, and Ava would owe $9,500.\n\nAfter the job, a delighted Ava promises a $300 bonus. That is past consideration, and Kodiak cannot sue for it.",
+          "followups": [
+            "What if Kodiak had hit unexpected rock?",
+            "What if Ava had already paid the $9,500?",
+            "What if this were a sale of lumber?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.not-consideration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule protects a customer in a weak position. With half a roof missing, an owner will agree to almost any price. If that promise were binding, contractors could bid low, tear the roof off, and then name their real price.\n\nIt has a cost for honest contractors as well. One whose expenses really have risen, and whose customer willingly agrees to pay more, cannot collect the extra unless something new was given for it. Adding a small task, or an earlier finish date, turns a hopeful promise into money that can be collected.",
+          "followups": [
+            "How does this rule affect settling a debt?",
+            "Does duress also apply in this situation?",
+            "Why do courts ignore whether a price is fair?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.not-consideration.card-plain": 1,
+        "reg-contracts.not-consideration.card-example": 1,
+        "reg-contracts.not-consideration.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.promissory-estoppel",
+      "hash": "61bacc133b2d",
+      "answers": [
+        {
+          "id": "reg-contracts.promissory-estoppel.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ordinarily, a promise made for nothing in return is not enforceable. But suppose someone makes you a serious promise, knowing that you will act on it. You do, and you give something up. Then they say, \"Sorry, there was no contract.\"\n\nPromissory estoppel lets a court answer, \"You may not say that now.\" It does not pretend that there was a bargain. It looks at the damage your reliance caused and asks whether fairness can be served in any way other than holding the person to their word.",
+          "followups": [
+            "What is consideration, in ordinary contracts?",
+            "How much can the promisee recover?",
+            "What makes reliance something to be expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.promissory-estoppel.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. tells Dana, a long-time employee, \"In thanks for your years here, we will pay you $1,000 a month whenever you retire.\" Dana gives up a well-paid job and retires. After a year, Cub stops paying.\n\nThe past work is no consideration, so there is no ordinary contract. But Cub should have expected Dana to rely on the promise, Dana gave up a salary because of it, and it may be too late to find another job. A court can enforce the promise.\n\nIf Cub had withdrawn it while Dana was still working, Dana would have given up nothing, and the claim would fail.",
+          "followups": [
+            "What if Dana had planned to retire anyway?",
+            "Why is past work not consideration?",
+            "Would a vague promise have been enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.promissory-estoppel.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People quit jobs, move house, and turn down other offers on the strength of someone's word. When the word turns out to have no contract behind it, they bear the whole loss unless this doctrine applies.\n\nFor the person or company making promises, it is a warning. \"It was only a statement of our intentions\" may not hold if the statement was specific and someone reasonably changed their life because of it. But the doctrine is a safety net, not a plan. The person relying has to prove real harm, and may recover less than was promised.",
+          "followups": [
+            "How does this differ from quasi-contract?",
+            "Can it enforce a promised gift to charity?",
+            "Can it replace a missing option payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.promissory-estoppel.card-plain": 1,
+        "reg-contracts.promissory-estoppel.card-example": 1,
+        "reg-contracts.promissory-estoppel.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.settling-debt-for-less",
+      "hash": "a52452b10988",
+      "answers": [
+        {
+          "id": "reg-contracts.settling-debt-for-less.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You owe me $12,000 today, and we both know it. You hand me $9,000 and I say, \"Fine, we're square.\" What did I get for letting go of the other $3,000? Nothing. You only paid part of what you already owed. So my promise is not binding, and I can still ask for the rest.\n\nIf we truly disagree about what you owe, we each give something up when we settle. You might have won and paid less. I might have won and collected more. That swap is a real bargain, and it ends the matter.",
+          "followups": [
+            "What if the debtor paid early?",
+            "What counts as an honest dispute?",
+            "What if the debtor gave property instead of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.settling-debt-for-less.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Classify the debt.** It is due, fixed in amount, and not disputed, so it is **liquidated**.\n2. **Look for consideration.** The debtor paid $9,000 that it already owed. That is a preexisting duty, so the promise to forgive the rest is not binding.\n3. **Find the balance.** $12,000 - $9,000 = **$3,000** can still be recovered.\n4. **Change the facts.** With a good-faith dispute, the debt is **unliquidated**. Each side gives up a claim, the settlement binds, and the creditor recovers **$0** more.\n\nThe usual slip is to treat the words \"in full payment\" as decisive. They settle a disputed debt, but not one that both sides agree is owed.",
+          "followups": [
+            "What if the $9,000 was paid a week early?",
+            "What if the creditor put the promise in writing?",
+            "How is this related to accord and satisfaction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.settling-debt-for-less.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A debtor who thinks that a discounted payment wiped the slate clean may spend the $3,000 and then be sued for it. To be safe, the debtor has to bring something new: pay before the due date, for example, or hand over property in place of cash.\n\nA creditor should notice what a dispute does. One who accepts $9,000 from a customer that honestly claims the work was defective has given up the rest for good. If the creditor wants to keep fighting over $12,000, it should not take the smaller sum as a settlement.",
+          "followups": [
+            "What is a preexisting duty?",
+            "Can a made-up dispute make the settlement binding?",
+            "When does an accord discharge a debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.settling-debt-for-less.card-plain": 1,
+        "reg-contracts.settling-debt-for-less.card-steps": 1,
+        "reg-contracts.settling-debt-for-less.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.minors-and-necessaries",
+      "hash": "ba37e2850783",
+      "answers": [
+        {
+          "id": "reg-contracts.minors-and-necessaries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law lets young people out of their bargains, because adults could too easily take advantage of them. But if that were the whole rule, no landlord or grocer would deal with a teenager who needs a room or a meal.\n\nThe compromise is that a minor can cancel, but must pay for the basics they actually used. They pay what those things were **worth**, not whatever they agreed to pay, in case the price was unfair. And they pay only for what they received, not for what was still to come.",
+          "followups": [
+            "What counts as a necessary?",
+            "Can the adult cancel the contract too?",
+            "What happens after the minor turns 18?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.minors-and-necessaries.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai, who is 17 and lives alone, signs a one-year lease at $900 a month. Similar rooms rent for $800. After two months, Kai moves out and disaffirms the lease.\n\nHousing is a necessary, so Kai owes its reasonable value for the time it was used: 2 × $800 = **$1,600**. Kai does not owe the contract rate of $900, and owes nothing for the ten months left on the lease.\n\nKai had also agreed to buy a $500 game console, not yet delivered. A console is not a necessary, so Kai can cancel that and owe nothing.",
+          "followups": [
+            "What if Kai had stayed until after turning 18?",
+            "What if Kai had lied about being 17?",
+            "What must Kai do with goods already received?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.minors-and-necessaries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A business that sells to a minor on credit carries a risk it cannot fix with careful drafting. The customer can enjoy the deal if it goes well and cancel it if it does not, while the business is held to its word. That is why a car dealer asks for a parent's signature.\n\nFor the young person, the necessaries rule prevents a harsher outcome. If a landlord could collect nothing, few would rent to a 17-year-old who had nowhere else to go. If it could collect the whole lease, the protection would be meaningless.",
+          "followups": [
+            "What if a parent also signs the contract?",
+            "Who else may avoid contracts for lack of capacity?",
+            "Is a minor's contract void or voidable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.minors-and-necessaries.card-plain": 1,
+        "reg-contracts.minors-and-necessaries.card-example": 1,
+        "reg-contracts.minors-and-necessaries.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.regulatory-vs-revenue-license",
+      "hash": "4a9a975b07e0",
+      "answers": [
+        {
+          "id": "reg-contracts.regulatory-vs-revenue-license.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the license is for. Some licenses say, \"This person passed a test, and you can trust them with your wiring or your lawsuit.\" Others say only, \"This person paid the city $50.\"\n\nIf someone skips the first kind, the public loses its protection, so the courts refuse to help them collect a cent, even for good work. If someone skips the second kind, the city is short $50, and nobody was put at risk. The customer still has to pay, and the city can collect its fee and a penalty.",
+          "followups": [
+            "How do I tell which kind a license is?",
+            "Can the unlicensed worker recover the cost of materials?",
+            "Can the customer enforce the contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.regulatory-vs-revenue-license.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben rewires Polar Inc.'s shop for $7,000. The state requires electricians to pass an exam, and Ben never did. The wiring is excellent. Polar refuses to pay, and Ben **cannot recover**, because the license exists to protect the public.\n\nDana paints a sign for the same shop for $1,500. The city requires every business to buy a $50 permit, which anyone can get by paying, and Dana forgot. Dana **can recover** the $1,500. The city may still charge Dana the $50 and a penalty.",
+          "followups": [
+            "What if Ben got the license after finishing?",
+            "What if Polar knew that Ben was unlicensed?",
+            "What if the wiring had been faulty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.regulatory-vs-revenue-license.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The result can look brutal. Someone buys the materials, spends weeks on a job, does it well, and is paid nothing, while the customer keeps the finished work. The law accepts that unfairness on purpose, because the prospect of losing the whole fee is what keeps unqualified people from practicing.\n\nIt reaches the professions too, such as law and accounting. One who lets a required license lapse and keeps working may be unable to collect fees for that period. Checking the renewal date is cheaper than any lawsuit.",
+          "followups": [
+            "Which occupations usually need regulatory licenses?",
+            "Is an unlicensed contract void or unenforceable?",
+            "Can quasi-contract help an unlicensed worker?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.regulatory-vs-revenue-license.card-plain": 1,
+        "reg-contracts.regulatory-vs-revenue-license.card-example": 1,
+        "reg-contracts.regulatory-vs-revenue-license.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.noncompete-enforceability",
+      "hash": "869691f430cc",
+      "answers": [
+        {
+          "id": "reg-contracts.noncompete-enforceability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Courts dislike promises not to compete, because the public benefits when people work and rivals open shops. They allow one only when it protects something real that changed hands.\n\nIf I buy your bakery, I am paying partly for your loyal customers. If you open next door the following week, you take back what you sold me. A limited promise to stay away is fair. But it has to be attached to a real deal, and it must last no longer and reach no farther than that protection needs.",
+          "followups": [
+            "Why are courts stricter with employees?",
+            "What does \"ancillary\" mean?",
+            "Do all states enforce these agreements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.noncompete-enforceability.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. buys Ava's bakery for $300,000. Ava agrees not to open another bakery within 10 miles for three years. The promise is part of a genuine sale, and it is limited to the area and time in which Ava could win back the old customers. Most courts would **enforce** it.\n\nIf the promise had covered the whole country for 25 years, it would go far beyond the bakery's customers and would likely fail as **unreasonable**.\n\nIf Grizzly had simply paid a rival bakery $20,000 to stay closed, buying nothing else, that bare promise would be **unenforceable**.",
+          "followups": [
+            "Would the court shorten a promise that is too long?",
+            "What if Ava had been an employee instead?",
+            "What can Grizzly recover if Ava breaks the promise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.noncompete-enforceability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a buyer, much of the price of a small business is goodwill. If the covenant fails because it was drafted too broadly, the seller can reopen across the street, and the customers that the buyer paid for walk over. Asking for too much can leave the buyer with nothing.\n\nFor an employee, the question is whether they can earn a living. Someone may turn down a good job because of a clause that no court in their state would enforce, or accept one and be sued over a clause that is perfectly valid.",
+          "followups": [
+            "Which employer interests count as legitimate?",
+            "What makes a geographic area reasonable?",
+            "Can a former employee use customer lists?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.noncompete-enforceability.card-plain": 1,
+        "reg-contracts.noncompete-enforceability.card-example": 1,
+        "reg-contracts.noncompete-enforceability.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.fraud-inducement-vs-execution",
+      "hash": "979d5ebdeb26",
+      "answers": [
+        {
+          "id": "reg-contracts.fraud-inducement-vs-execution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In one case, you know you are signing a contract, but you were lied to about why it is a good idea. You did agree, on false information. So the law gives you the choice: keep the deal or cancel it.\n\nIn the other, you do not even know that it is a contract. Someone says, \"Just sign here for the delivery,\" and the paper is a loan. You never agreed to anything, so there is nothing to cancel. The first is a bad yes. The second is no yes at all.",
+          "followups": [
+            "What must be proved for fraud in the inducement?",
+            "What if I signed without reading the document?",
+            "Can the deceived party also recover damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.fraud-inducement-vs-execution.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam sells Koala Co. a printing press for $20,000 and says that it has never been repaired, knowing that it was rebuilt twice. Koala believed this and had no reason to doubt it. This is fraud in the **inducement**. The contract is voidable: Koala may cancel and get its money back, or keep the press.\n\nThe same week, a courier asks a Koala employee to \"sign for this package.\" The page is really a $9,000 service contract, disguised so that nobody would notice. This is fraud in the **execution**. The contract is void, and Koala owes nothing.",
+          "followups": [
+            "What if Sam honestly believed the press was original?",
+            "What if Koala kept using the press for a year?",
+            "Could Koala claim punitive damages from Sam?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.fraud-inducement-vs-execution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference shows up in what the victim has to do. After fraud in the inducement, the contract is alive until the victim cancels it. Someone who learns of the lie and carries on using the goods may be treated as having accepted the deal, and lose the way out.\n\nAfter fraud in the execution, there was never a contract, so delay does not create one. A person who receives bills on a document that they were tricked into signing can refuse to pay. Knowing which kind of trick was used tells the victim how urgent the matter is.",
+          "followups": [
+            "What does justifiable reliance mean?",
+            "How does innocent misrepresentation compare?",
+            "What does rescission give back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.fraud-inducement-vs-execution.card-plain": 1,
+        "reg-contracts.fraud-inducement-vs-execution.card-example": 1,
+        "reg-contracts.fraud-inducement-vs-execution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.duress-undue-influence",
+      "hash": "bad87ff37970",
+      "answers": [
+        {
+          "id": "reg-contracts.duress-undue-influence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A yes counts only if it was freely given and not based on something false. These are three ways in which it goes wrong.\n\nWith **duress**, someone was frightened into it. With **undue influence**, nobody threatened anything, but a person they depended on leaned on them unfairly. With **innocent misrepresentation**, both sides acted in good faith, but one relied on a fact that was untrue. In each case, the person who was wronged may cancel. When someone physically moves your hand to sign, there was no yes at all, so that contract is void.",
+          "followups": [
+            "What makes a threat improper?",
+            "Why are there no damages for innocent misrepresentation?",
+            "Which relationships raise undue influence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.duress-undue-influence.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan, who is elderly, depends on a nephew, Alex, for care and money matters. Alex keeps repeating that Morgan \"can't manage alone\" until Morgan sells Alex a $300,000 house for $120,000. Alex made no threat, but used a position of trust unfairly. This is **undue influence**, and Morgan may cancel.\n\nIf Alex had said, \"Sign, or I will burn the house down,\" it would be **duress**. Morgan could cancel for that too.\n\nIf a stranger had bought it at a fair price after honestly misstating a zoning fact that mattered to Morgan, Morgan could **rescind** but not collect damages.",
+          "followups": [
+            "Can Morgan's family cancel for Morgan?",
+            "What if Morgan waited five years to object?",
+            "Would hard bargaining count as duress?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.duress-undue-influence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people who need these rules often cannot protect themselves: a frightened tenant, or a parent who trusts the child who manages the bank account. Without a way to cancel, a signature obtained that way would transfer the house for good.\n\nThe label also decides how much comes back. With an innocent misstatement, the parties return what they exchanged, and that is all. If the speaker knew the statement was false, it is fraud, and the victim may claim damages too. And because most of these contracts stand until someone acts, staying silent leaves the bad deal in place.",
+          "followups": [
+            "How does fraud differ from innocent misrepresentation?",
+            "What does voidable mean in practice?",
+            "When is a contract void for duress?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.duress-undue-influence.card-plain": 1,
+        "reg-contracts.duress-undue-influence.card-example": 1,
+        "reg-contracts.duress-undue-influence.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.mutual-vs-unilateral-mistake",
+      "hash": "18974d69ccf3",
+      "answers": [
+        {
+          "id": "reg-contracts.mutual-vs-unilateral-mistake.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you add up your own numbers wrongly and offer me a price, I had no part in the error. I accepted in good faith, so you are held to it. Otherwise, no bid could be trusted.\n\nIt changes if I could see that you had slipped. Snapping up an offer that is obviously a mistake is not good faith. And if **both** of us were wrong about something basic, such as whether the thing we are trading still exists, then neither of us agreed to the deal we actually have, and the one it hurts may call it off.",
+          "followups": [
+            "How low must a bid be to raise suspicion?",
+            "What counts as a basic fact of the deal?",
+            "Is a mistake about value enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.mutual-vs-unilateral-mistake.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries asks for bids on a roof. Four builders bid between $88,000 and $92,000.\n\nKodiak Builders, which made an addition error, bids $84,000. Nothing about that looks strange, so when Panda accepts, Kodiak is **bound**, and absorbs the shortfall.\n\nSuppose that Kodiak's error had produced a bid of $24,000. Beside the others, that is plainly a mistake, and Panda should have known it. Kodiak may **avoid** the contract.\n\nAnd if Panda and Kodiak had both believed that the building was standing, when it had burned down overnight, the mistake would be mutual.",
+          "followups": [
+            "What if Panda had pointed out the low price first?",
+            "Does it matter how careless Kodiak was?",
+            "What if Kodiak found the error before Panda accepted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.mutual-vs-unilateral-mistake.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missing zero or a skipped line can turn a profitable job into a large loss, and the contractor usually pays for it. Customers need to rely on the bids they accept, since they turn other bidders away. So checking the arithmetic before sending is the only sure protection.\n\nA customer who thinks it has caught a bargain should be careful too. If a price is absurdly low beside the others, accepting it quickly does not lock it in. The contractor may walk away, and by then the other bidders may have taken other work.",
+          "followups": [
+            "Which mistakes make a contract voidable?",
+            "Can a bidder withdraw before acceptance?",
+            "How does fraud differ from mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.mutual-vs-unilateral-mistake.card-plain": 1,
+        "reg-contracts.mutual-vs-unilateral-mistake.card-example": 1,
+        "reg-contracts.mutual-vs-unilateral-mistake.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.statute-of-frauds-categories",
+      "hash": "23ed1c0974ae",
+      "answers": [
+        {
+          "id": "reg-contracts.statute-of-frauds-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most deals can be made by talking. A few are so important, so long, or so easy to lie about that the law wants to see a signed paper first.\n\nSomeone could falsely claim that you promised to sell your house, to pay a stranger's debt, or to employ them for five years. With so much at stake, one person's word against another's is not enough. The six categories are the kinds of promises where false claims would do the most harm. The paper need not be fancy. It has to show the deal and carry the right signature.",
+          "followups": [
+            "Whose signature is needed?",
+            "What happens to an oral contract on this list?",
+            "Which exceptions allow an oral contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.statute-of-frauds-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries makes four deals by phone, with nothing in writing.\n\n- Consulting for six months at $40,000: **enforceable**. It is a service that can be done within a year, and the price does not matter.\n- Consulting for a fixed two years at $10,000: **not enforceable**. It cannot be performed within a year.\n- A desk for $450: **enforceable**. It is under $500.\n- A desk for $600: **not enforceable** without a writing or an exception.\n\nThe $40,000 deal needs no paper, and the $600 one does. The kind of promise comes first, and the price matters only for goods.",
+          "followups": [
+            "What if the $600 desk had been delivered and accepted?",
+            "What if Panda had signed an email about it?",
+            "Does an oral contract that is performed still count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.statute-of-frauds-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A handshake can cost someone the whole deal. A buyer agrees by phone to purchase a shop, spends money on plans, and then learns that the seller has taken a better offer. The agreement was real, and both sides know it, but a court will not enforce it.\n\nPeople also make the opposite error and assume that nothing oral binds them. A company that hires a consultant over lunch for six months, then says, \"We never signed anything,\" is likely to lose. Knowing the short list tells you when to insist on paper and when your word is already enough.",
+          "followups": [
+            "What must the writing contain?",
+            "Does an email satisfy the requirement?",
+            "How does part performance save a land deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.statute-of-frauds-categories.card-plain": 1,
+        "reg-contracts.statute-of-frauds-categories.card-example": 1,
+        "reg-contracts.statute-of-frauds-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.statute-of-frauds-signer",
+      "hash": "f06b9cf1d4f7",
+      "answers": [
+        {
+          "id": "reg-contracts.statute-of-frauds-signer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The signature works like a confession. If you signed a paper saying that you agreed to sell, you cannot later say that no such deal was made. But your signature proves nothing about me.\n\nSo the court looks at the person who is trying to get out of the deal and asks, \"Did **you** sign something?\" If only the seller signed, the buyer can hold the seller to the bargain, while the seller cannot hold the buyer. It looks lopsided, and it is. The one who signed carries the risk.",
+          "followups": [
+            "Does the writing have to be a formal contract?",
+            "How could the seller get protection?",
+            "What if the seller already gave up possession?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.statute-of-frauds-signer.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. and Riley agree by phone that Riley will consult for Bear for a fixed two years. That cannot be performed within a year, so a signed writing is needed. Riley sends Bear a signed letter setting out the terms. Bear never replies.\n\nIf Riley backs out, Bear can enforce the contract, because **Riley signed**.\n\nIf Bear backs out, Riley cannot, because Bear signed nothing. Had Bear answered with a signed note saying \"agreed,\" each could enforce the contract against the other.",
+          "followups": [
+            "What if Bear let Riley start work?",
+            "Would an unsigned draft be enough?",
+            "What if the consulting were for six months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.statute-of-frauds-signer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sending a signed confirmation and waiting politely for an answer is a common way to end up tied to a deal that the other side can leave. If the price of the land rises, the buyer insists on the seller's signature. If it falls, the buyer walks off, and the seller has no paper to show.\n\nThe fix takes a minute: do not treat the deal as closed until you hold the **other** side's signature. Your own copy with your own name on it protects them, not you.",
+          "followups": [
+            "Which contracts need this signed writing?",
+            "Can later conduct replace the missing signature?",
+            "Does the UCC have an exception between merchants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.statute-of-frauds-signer.card-plain": 1,
+        "reg-contracts.statute-of-frauds-signer.card-example": 1,
+        "reg-contracts.statute-of-frauds-signer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.one-year-rule",
+      "hash": "60c12825571c",
+      "answers": [
+        {
+          "id": "reg-contracts.one-year-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would expect a lifetime promise to need paper more than a short one. The rule asks a narrower question: could this contract be **completed** within a year, however unlikely that is?\n\nA promise to care for someone for life is complete when that life ends, and sadly, that could be next month. So it falls outside the rule. A promise to work for exactly three years cannot be completed in one, because its own terms forbid it. Only the second needs a writing. Think about what is possible, not what is probable.",
+          "followups": [
+            "When does the year start counting?",
+            "Does a contract with no end date need a writing?",
+            "What if the job takes longer than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.one-year-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes two oral agreements with Sam on October 1.\n\n- Sam will renovate Polar's warehouse. Everyone expects it to take three years, but the contract sets no minimum time. A huge crew could, in theory, finish within a year. **No writing is needed.**\n- Sam will manage Polar's store for one year, starting January 1. The year runs from the day the contract is made, so the work would end 15 months later. It cannot be completed within a year. **A writing is needed.**\n\nThe project that will really last three years needs no paper, and the one-year job does.",
+          "followups": [
+            "What if the store job had started on October 1?",
+            "What if either side could cancel on 30 days' notice?",
+            "Whose signature would the store contract need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.one-year-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An employer that hires someone for \"a year, starting next month\" on a handshake may be surprised that a court will not hold either side to it. The new manager who moved across the country for the job may have no contract to enforce.\n\nIt cuts the other way too. A business that dismisses a caretaker or a long-term contractor, and says that \"nothing that long counts unless it's written,\" may find that the oral deal was binding all along. The length people had in mind is not the test. The words they used are.",
+          "followups": [
+            "Which other contracts need a writing?",
+            "Can reliance save an oral one-year contract?",
+            "Does a renewal option change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.one-year-rule.card-plain": 1,
+        "reg-contracts.one-year-rule.card-example": 1,
+        "reg-contracts.one-year-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.part-performance-land",
+      "hash": "16229e0365aa",
+      "answers": [
+        {
+          "id": "reg-contracts.part-performance-land.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Land deals need a signed paper so that nobody can invent one. But sometimes what people did proves the deal better than paper could.\n\nStrangers do not move into a house and put on a new roof unless they believe they have bought it, and an owner does not stand by and let them unless there was a sale. That is the kind of evidence courts accept. A payment alone says much less. It might have been a deposit or a loan, and it can be handed back, leaving nobody worse off.",
+          "followups": [
+            "What counts as a substantial improvement?",
+            "What does the court order if the buyer wins?",
+            "Does the seller have to consent to the possession?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.part-performance-land.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana orally agrees to sell Ben a cottage for $90,000. Ben pays $10,000 and, with Dana's consent, moves in and replaces the roof. Then someone offers Dana $110,000, and Dana says, \"We never signed anything.\"\n\nBen took possession, paid part of the price, and improved the property. A court would likely enforce the contract and order Dana to transfer the cottage for the remaining $80,000.\n\nIf Ben had only paid the $10,000 and stayed in a rented apartment, Dana could usually refund it and sell to the other buyer.",
+          "followups": [
+            "What if Ben had already been renting the cottage?",
+            "What if Dana had not known about the roof?",
+            "What would a signed note from Dana have changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.part-performance-land.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the exception, the Statute of Frauds would become a tool for the dishonest. A seller could watch a buyer spend months repairing a house, then point to the missing paper and keep both the house and the repairs.\n\nBut a buyer should not count on it. The exception asks for much more than a payment, and a person who has paid a large deposit and done nothing else may lose the property to a higher bidder and get back only the deposit. One signed page would have given complete protection from the first day.",
+          "followups": [
+            "What must the signed writing say?",
+            "Why is money alone not enough?",
+            "What is specific performance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.part-performance-land.card-plain": 1,
+        "reg-contracts.part-performance-land.card-example": 1,
+        "reg-contracts.part-performance-land.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.main-purpose-rule",
+      "hash": "ad2f106cb89b",
+      "answers": [
+        {
+          "id": "reg-contracts.main-purpose-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"If my friend doesn't pay you, I will\" is the kind of thing people say out of kindness, without thinking hard. The law wants it in writing before it costs them money.\n\nBut when a business says, \"Keep delivering, and we'll cover their bill,\" it is not being kind. It needs those deliveries, and it is buying something for itself. A person bargaining for their own benefit knows what they are doing, so there is less need for paper to slow them down. Ask who the promise was really meant to help.",
+          "followups": [
+            "What is a surety?",
+            "What if the promise helps both parties?",
+            "Which other contracts need a writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.main-purpose-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan tells a landlord over the phone, \"If my cousin Jordan doesn't pay the $3,000 rent, I will.\" Morgan gains nothing from it. This is a surety's promise, it must be in writing, and the landlord **cannot enforce** it.\n\nKoala Co. is waiting for Cub Builders to finish its new store. Cub's electrician stops work over an unpaid $8,000 bill. Koala tells the electrician, \"Finish the job. If Cub doesn't pay you, we will.\" Koala's main purpose is to open its own store on time, so the oral promise is **enforceable**.",
+          "followups": [
+            "What if Koala had told Cub instead of the electrician?",
+            "What if Morgan lived with Jordan?",
+            "Can Koala recover the $8,000 from Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.main-purpose-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who is anxious to keep a project moving can put the company on the hook for someone else's debt in a single phone call. \"We never signed a guarantee\" will not help if the promise was made to serve the company's own business.\n\nFor a supplier, the rule decides whether it is safe to resume shipping. A promise from a customer that needs the goods may be good without paper, but a promise from a friend of the debtor is not. When the amount is large, the supplier should ask for a signature and not have to argue about anyone's purpose later.",
+          "followups": [
+            "Whose signature would make a surety's promise enforceable?",
+            "How do courts find the main purpose?",
+            "What are a surety's rights after paying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.main-purpose-rule.card-plain": 1,
+        "reg-contracts.main-purpose-rule.card-example": 1,
+        "reg-contracts.main-purpose-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.parol-evidence-rule",
+      "hash": "15849c66dae5",
+      "answers": [
+        {
+          "id": "reg-contracts.parol-evidence-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When people finally sign, they are saying, \"This paper is the deal.\" All the earlier talk, the offers, half-promises, and \"don't worry about that clause,\" has been boiled down into it. If either side could reopen that talk in court, signing would settle nothing.\n\nA change made **afterward** is another matter. It was not part of the talk that the paper replaced. The paper settled the deal as it stood that day, and the parties are free to make a new one the next month. So earlier and same-day side deals are barred, and later ones are not.",
+          "followups": [
+            "What if the writing leaves out an important term?",
+            "Does the rule cover earlier written agreements?",
+            "Can a contract forbid oral changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.parol-evidence-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. signs a six-month cleaning contract with Cub Co. at $1,200 a month. It states that it is the complete agreement.\n\nBefore signing, Cub's salesperson had said that window washing was included. The contract says nothing about windows. Polar **cannot** use that earlier statement to add the service.\n\nA month later, the two agree over the phone that Cub will also wash the windows for $100 more a month. Polar **can** prove that agreement, because it was made after the writing.",
+          "followups": [
+            "What if the salesperson had lied to win the contract?",
+            "What if the contract had not said it was complete?",
+            "Did the phone change need consideration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.parol-evidence-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People often sign a contract that does not match what they were told, trusting the salesperson's word. When the promised extra does not arrive, they find that the court will not even hear about it. The customer pays for a service without the feature that sold them on it.\n\nThe protection is simple: if a promise matters, get it into the document before you sign. For the business that drafted the contract, the rule gives certainty, since it does not have to defend against every remark that an employee is said to have made.",
+          "followups": [
+            "What is an integrated contract?",
+            "What exceptions let in earlier talks?",
+            "How does this differ from the Statute of Frauds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.parol-evidence-rule.card-plain": 1,
+        "reg-contracts.parol-evidence-rule.card-example": 1,
+        "reg-contracts.parol-evidence-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.parol-evidence-exceptions",
+      "hash": "46db7cb6ea8a",
+      "answers": [
+        {
+          "id": "reg-contracts.parol-evidence-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rule says that you may not use old conversations to **rewrite** the contract. The exceptions cover cases where nobody is rewriting it.\n\nIf you were tricked or forced into signing, you are attacking the contract, not editing it. If a word could mean two things, someone has to explain which one was meant. If the deal was never supposed to start until something happened, you are saying that it has not begun. And if the paper was only part of the deal, the rest was never replaced. In each case, the old talk answers a question that the paper cannot.",
+          "followups": [
+            "What makes a term ambiguous?",
+            "What is a condition precedent?",
+            "How do courts tell whether a writing is complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.parol-evidence-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. signs a consulting contract with Ava for $30,000. Before signing, both agreed out loud that it would take effect only if Bear's bank approved a loan. The contract does not mention this. The bank refuses, and Ava sues for the fee.\n\nBear **may** prove the conversation. The loan was a condition that had to be met before the contract took effect.\n\nSuppose Bear says instead, \"Ava also agreed to do it for $25,000.\" That contradicts a clear term of the final writing. No exception fits, and the evidence is **barred**.",
+          "followups": [
+            "What if the contract said \"no conditions apply\"?",
+            "What if the $25,000 deal came after signing?",
+            "What if the fee had been written unclearly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.parol-evidence-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the first exception, a swindler could protect a lie by adding a line saying that \"this is the entire agreement.\" Victims would have a signed paper against them and no way to tell the court how it was obtained.\n\nThe exceptions keep the rule honest, but they do not repair carelessness. A buyer who simply forgot to include an agreed discount will usually find that none of them fits. Before spending money on a lawsuit, the question to ask is, \"Am I explaining this contract, attacking it, or trying to change it?\" The last one loses.",
+          "followups": [
+            "What does the basic rule bar?",
+            "Can fraud be proved with emails sent before signing?",
+            "Are later changes covered by the rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.parol-evidence-exceptions.card-plain": 1,
+        "reg-contracts.parol-evidence-exceptions.card-example": 1,
+        "reg-contracts.parol-evidence-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.intended-vs-incidental-beneficiary",
+      "hash": "8209174dee00",
+      "answers": [
+        {
+          "id": "reg-contracts.intended-vs-incidental-beneficiary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people make a deal, and a third person stands to gain from it. Can the third one sue if the deal is broken?\n\nIt depends on whether they were the **point** of the deal or simply nearby. If I pay a florist to send flowers to you, you are the reason for the contract. If the shop next to you hoped to sell you a vase for them, that is luck, not a right. Almost every contract helps somebody by chance, and the courts would never finish if all of them could sue.",
+          "followups": [
+            "When do a beneficiary's rights vest?",
+            "Can the parties change the deal before vesting?",
+            "Does the beneficiary have to be named?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.intended-vs-incidental-beneficiary.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. pays Cub Painting $5,000 to paint the house of Dana, an employee who is retiring, as a gift. Cub never shows up.\n\nDana is an **intended beneficiary**. The whole purpose was to benefit Dana, so once those rights have vested, Dana can enforce the contract against Cub.\n\nBen lives next door and is about to sell. A freshly painted neighbor would have helped the price. Ben is an **incidental beneficiary**. Nobody made this contract for Ben, so Ben has no claim, however real the loss.",
+          "followups": [
+            "Could Grizzly sue Cub too?",
+            "What if Grizzly and Cub cancel before Dana knows?",
+            "Could Dana sue Grizzly over the gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.intended-vs-incidental-beneficiary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A supplier that a contract says must be paid directly has a second party to pursue if the money does not arrive. A supplier that merely expected to be paid out of the project's money does not. The wording of someone else's contract can decide whether an unpaid bill is ever collected.\n\nIt also protects the people who sign. A company that cancels a stadium does not have to answer to every cafe that expected more customers. Its liability stays with the parties to the deal and the few whom the deal was meant to serve.",
+          "followups": [
+            "What wording shows an intent to benefit someone?",
+            "How does this differ from an assignment?",
+            "Is a life insurance beneficiary an intended one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.intended-vs-incidental-beneficiary.card-plain": 1,
+        "reg-contracts.intended-vs-incidental-beneficiary.card-example": 1,
+        "reg-contracts.intended-vs-incidental-beneficiary.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.rights-not-assignable",
+      "hash": "ceaca1d728d8",
+      "answers": [
+        {
+          "id": "reg-contracts.rights-not-assignable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A right to be paid is property, much like a coupon. You can usually hand it to someone else, and the person who owes the money loses nothing by paying a different name.\n\nIt stops being fair in three cases: when the two sides agreed not to allow it, when the switch would make the other side's job harder or riskier than what it signed up for, and when the right was really about **you**. Even a proper handover gives the new holder only what you had. If the debtor had a complaint against you, it can raise it against them.",
+          "followups": [
+            "Does the debtor have to consent to an assignment?",
+            "Why does notice to the debtor matter?",
+            "Can duties be transferred the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.rights-not-assignable.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley finishes a $6,000 job for Polar Inc. and assigns the payment to a bank. That works: Polar owes the same amount and merely pays someone else. If the work was defective and Polar is entitled to $1,000 off, the bank gets only $5,000, because it stands in Riley's shoes.\n\nPolar then sells a quiet warehouse to a fireworks company and tries to assign its fire insurance along with it. That fails without the insurer's consent. Insuring a fireworks store is a very different risk from the one the insurer priced.",
+          "followups": [
+            "What if Riley's contract had banned assignment?",
+            "What if Polar had already paid Riley?",
+            "Can the bank recover the missing $1,000 from Riley?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.rights-not-assignable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Businesses sell their receivables to raise cash, and banks lend against them. That works only because most payment rights can be transferred. A lender that skips reading the underlying contracts may find a clause that forbids assignment, or a customer with a valid complaint, and collect less than it paid for.\n\nFor the party that owes performance, the exceptions are a shield. An insurer or a personal trainer should not wake up bound to a riskier or entirely different person because the original customer sold the contract.",
+          "followups": [
+            "Which rights are too personal to assign?",
+            "What defenses can be raised against the assignee?",
+            "What is the difference between assignment and delegation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.rights-not-assignable.card-plain": 1,
+        "reg-contracts.rights-not-assignable.card-example": 1,
+        "reg-contracts.rights-not-assignable.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.delegation-vs-novation",
+      "hash": "b118ebf15ee0",
+      "answers": [
+        {
+          "id": "reg-contracts.delegation-vs-novation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can ask someone else to do your chore, but if it does not get done, you are the one who promised. That is a **delegation**: the work moves, and the responsibility stays.\n\nTo be truly out, you need the person you promised to agree to take the other one **instead of** you. That three-way agreement is a **novation**. It ends the old contract and starts a new one. And if you were chosen for your own talent, as with a portrait painter, you cannot send a substitute at all.",
+          "followups": [
+            "Can a contract forbid delegation?",
+            "Does the customer's silence count as a novation?",
+            "Can the original party recover from the delegate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.delegation-vs-novation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Builders has a $40,000 contract to renovate Panda Industries' office. Kodiak is overbooked and hands the job to Cub Builders. Panda says, \"Fine, as long as it gets done.\" Cub walks away with half of it unfinished.\n\nPanda can hold **Kodiak** responsible. It allowed the substitute, but never agreed to let Kodiak go.\n\nHad all three agreed that Cub would take Kodiak's place and that Kodiak was released, that would be a **novation**. Panda's only claim would be against Cub.",
+          "followups": [
+            "Can Panda also sue Cub under the delegation?",
+            "What if Kodiak had been hired for its owner's skill?",
+            "Does a novation have to be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.delegation-vs-novation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A business owner who sells the company and passes its contracts to the buyer often believes that the obligations have gone with it. Years later the buyer defaults, and the old owner is asked to perform or pay, because the customers never released them.\n\nFor the customer, agreeing to a novation gives something up. It trades a party it knows for one it may not, and loses the right to go back to the first if the new one fails. Before signing a release, it should be at least as sure of the newcomer as it was of the original.",
+          "followups": [
+            "How does an assignment of rights work?",
+            "Which duties are too personal to delegate?",
+            "How does novation discharge a contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.delegation-vs-novation.card-plain": 1,
+        "reg-contracts.delegation-vs-novation.card-example": 1,
+        "reg-contracts.delegation-vs-novation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.payment-after-assignment",
+      "hash": "c8cfc3f95c06",
+      "answers": [
+        {
+          "id": "reg-contracts.payment-after-assignment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Koala owes money and is ready to pay. All that matters is whether it could have known whom to pay.\n\nIf nobody told Koala that the debt had been sold, paying Cub was the sensible thing to do, and the law treats the debt as settled. The bank could have spoken up and did not, so chasing Cub is its problem. Once Koala has been told, paying Cub is like handing your rent to a former landlord. You have paid someone, but not the one you owe, and the real one can still ask for it.",
+          "followups": [
+            "Who should send the notice?",
+            "What if Koala doubts that the notice is genuine?",
+            "Did Koala have to agree to the assignment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.payment-after-assignment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See who holds the right.** Cub's assignment to the bank took effect as soon as it was made, so the $15,000 belongs to the bank, whether or not Koala knows.\n2. **No notice.** Until Koala is told, paying Cub discharges the debt: $15,000 - $15,000 = **$0** still owed. The bank collects from Cub.\n3. **Notice first.** After notice, payment to Cub does not count. Koala still owes the bank **$15,000**, and has paid out $15,000 + $15,000 = $30,000 in all. It would have to recover the first payment from Cub.\n\nThe slip is to ask whether Koala **agreed** to the assignment. Its consent is not needed. What matters is whether notice arrived before the payment.",
+          "followups": [
+            "What if Koala had paid only $5,000 before notice?",
+            "What if Cub's work had been defective?",
+            "What if Cub is insolvent when the bank collects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.payment-after-assignment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule puts a $15,000 loss on whoever could most easily have prevented it. Before notice, that is the bank, which knew about the assignment and kept quiet. If Cub spends the money, the bank may never see it. A lender that buys receivables therefore writes to the customers on the first day.\n\nAfter notice, it is the customer. An accounts payable clerk who files the letter and pays the old address out of habit can cost the company the same bill twice. The notice should go straight to whoever changes vendor payment details.",
+          "followups": [
+            "What makes a contract right assignable?",
+            "Which defenses can Koala still use against the bank?",
+            "Does the bank owe Koala any duty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.payment-after-assignment.card-plain": 1,
+        "reg-contracts.payment-after-assignment.card-steps": 1,
+        "reg-contracts.payment-after-assignment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.substantial-performance",
+      "hash": "4d68d5db1858",
+      "answers": [
+        {
+          "id": "reg-contracts.substantial-performance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Almost no building is finished perfectly. If one crooked shelf let an owner refuse to pay for an entire house, owners would go looking for crooked shelves.\n\nSo if the builder did what was essentially promised, and did it honestly, the builder is paid the price less what it costs to put the small things right. The owner gets a house and the money to fix the shelf. When the failure goes to the heart of the deal, as with a house that has no roof, that is a **material breach**, and the owner may refuse to pay and sue.",
+          "followups": [
+            "How do courts tell minor from material?",
+            "What if the builder cut corners on purpose?",
+            "Does the same rule apply to goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.substantial-performance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that the rule applies.** This is a construction contract, so common law governs. The defects are minor and the builder acted in good faith, so it has **substantially performed**.\n2. **Start from the price.** The owner got what it bargained for in essence, so the builder is entitled to the $50,000 price.\n3. **Take off the damages.** Fixing the defects costs $2,000: $50,000 - $2,000 = **$48,000**.\n\nThis assumes that the owner has paid nothing yet. If it had already paid $30,000, the builder would collect the remaining $48,000 - $30,000 = $18,000.\n\nOne slip is to say that the builder gets nothing because the work is imperfect. That is closer to the perfect tender rule for sales of goods.",
+          "followups": [
+            "What if the repairs would cost $30,000?",
+            "What is the perfect tender rule?",
+            "What if the builder had stopped halfway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.substantial-performance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the rule, a $2,000 flaw could cost the builder $50,000, and the owner would get a building for free. With it, the flaw costs what it costs to repair.\n\nAn owner who does not know this may refuse to pay anything, believing that a scratched door breaks the contract. Then the owner becomes the one in breach. The right move is to hold back the repair cost and pay the rest. A builder who knowingly swaps in cheaper materials cannot count on this protection, because it is meant for honest work.",
+          "followups": [
+            "What does a material breach allow the owner to do?",
+            "What does good faith mean here?",
+            "How are other contract damages measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.substantial-performance.card-plain": 1,
+        "reg-contracts.substantial-performance.card-steps": 1,
+        "reg-contracts.substantial-performance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.anticipatory-repudiation",
+      "hash": "08bdadbbc7e5",
+      "answers": [
+        {
+          "id": "reg-contracts.anticipatory-repudiation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your caterer calls in June and says, \"We won't be doing your September wedding.\" Must you wait until September, stand in an empty hall, and only then say that the contract was broken?\n\nNo. The caterer has already told you how it ends. The law lets you treat the promise as broken today, hire someone else, and sue without waiting for the date. But the message has to be clear. \"We're having staffing problems\" is worrying news, not a refusal, and acting on it as if it were could put **you** in breach.",
+          "followups": [
+            "Can the repudiating party change its mind?",
+            "What if I choose to wait for the due date?",
+            "Can conduct count as repudiation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.anticipatory-repudiation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. hires Cub Events to run a conference on September 10 for $12,000. On July 1, Cub emails, \"We will not be able to run your conference. We have taken another booking.\"\n\nThat is a clear refusal before performance is due. Grizzly may hire another company for $15,000 right away and sue Cub in July for the extra $3,000.\n\nHad Cub written, \"We're short of staff but are working on it,\" Grizzly could not treat the contract as broken. If it had hired someone else and refused to go ahead with Cub, Grizzly might have owed damages.",
+          "followups": [
+            "What if Cub apologized on July 2 and offered to perform?",
+            "What if the replacement had cost $11,000?",
+            "Must Grizzly look for a reasonable price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.anticipatory-repudiation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Time is what the injured party gains. Two months before the date, a replacement may be available at a fair price. Two days before, there may be none at any price. Being free to act at once keeps the loss small, and that helps the breaching party too, since it pays the damages.\n\nThe costly mistakes are at the two extremes. One is to do nothing after a plain refusal and let avoidable losses pile up. The other is to treat a complaint or a request for more time as a refusal, cancel, and become the party that broke the contract.",
+          "followups": [
+            "How does the duty to mitigate fit in?",
+            "What is a material breach?",
+            "What damages can be claimed before the due date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.anticipatory-repudiation.card-plain": 1,
+        "reg-contracts.anticipatory-repudiation.card-example": 1,
+        "reg-contracts.anticipatory-repudiation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.discharge-by-agreement",
+      "hash": "f0745fff566b",
+      "answers": [
+        {
+          "id": "reg-contracts.discharge-by-agreement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people made the contract, so the same two can unmake it. They have three ways to do so.\n\nThey can simply call it off, with each letting the other go. They can swap one of the players, so that a new person takes on the promise and the old one is free. Or they can agree to settle for something different, and the matter closes once that is delivered. In each, both sides give something up, usually the right to the other's performance, and that is what makes the new agreement binding.",
+          "followups": [
+            "What if one side has already performed?",
+            "When does each of these end the old duty?",
+            "Can one side cancel alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.discharge-by-agreement.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Painting has agreed to paint Bear Co.'s store in June for $6,000.\n\n- In May, both decide to call it off. That is **mutual rescission**: Koala need not paint, and Bear need not pay.\n- Or all three agree that Cub Painting will do the job in Koala's place. That is a **novation**, and Koala is out.\n- Or Koala paints the store, Bear is short of cash, and Koala agrees to take a used van instead of the money. When Bear hands over the van, there is **accord and satisfaction**, and the $6,000 is gone.",
+          "followups": [
+            "What if Bear never delivers the van?",
+            "What if Koala had already painted half the store?",
+            "What if Bear had not agreed to use Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.discharge-by-agreement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Loose endings cause expensive arguments. One party says, \"We agreed to drop it,\" the other says, \"We agreed to postpone,\" and a contract that everyone thought was dead comes back with a claim attached.\n\nEach method also ends the old duty at a different moment. After a rescission or a novation, it is gone at once. After an accord, it is only paused, and a creditor who has been promised a van still has a claim if the van never comes. Someone who believes they are free too early may be sued on the original contract.",
+          "followups": [
+            "How does an accord differ from a novation?",
+            "What other ways discharge a contract?",
+            "Should a cancellation be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.discharge-by-agreement.card-plain": 1,
+        "reg-contracts.discharge-by-agreement.card-example": 1,
+        "reg-contracts.discharge-by-agreement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.accord-vs-satisfaction",
+      "hash": "6d81d51a2abb",
+      "answers": [
+        {
+          "id": "reg-contracts.accord-vs-satisfaction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An **accord** is a promise to settle: \"Give me your old truck, and we'll call it even.\" **Satisfaction** is the truck arriving. Until it does, nothing is even.\n\nThe old debt sits on a shelf in the meantime. The creditor cannot collect it while the debtor still has time to deliver. If the truck comes, the debt is thrown away. If it does not, the creditor can take the debt back down off the shelf, or insist on the truck, whichever suits it better. The debtor broke the second promise, so the creditor chooses.",
+          "followups": [
+            "How is this different from a novation?",
+            "Can the creditor back out before the truck is due?",
+            "Does the accord need consideration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.accord-vs-satisfaction.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan owes Polar Inc. $10,000. They agree that Jordan will hand over a delivery truck by June 1 instead.\n\n- **May 15:** Polar cannot sue for the $10,000. The accord has suspended it.\n- **June 1, truck delivered:** satisfaction. Jordan owes nothing, even if the truck later turns out to be worth only $9,000.\n- **June 1, no truck:** Polar may sue for the original $10,000, or sue on the promise to deliver the truck. If the truck is worth $11,000, Polar may prefer the second.",
+          "followups": [
+            "Can Polar recover both the money and the truck?",
+            "What if Jordan delivers on June 5?",
+            "What if the $10,000 had been in dispute?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.accord-vs-satisfaction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Debtors tend to relax as soon as the settlement is signed. But signing discharges nothing. A debtor who agreed to pay $7,000 by Friday to settle a larger claim, and pays the following Wednesday, may find that the creditor is suing for the full original amount.\n\nFor the creditor, the gap between accord and satisfaction is a safeguard. It can offer generous terms without losing its claim if the debtor fails again. A creditor who signs a novation by mistake loses that safeguard, because the old debt disappears the moment the new agreement is made.",
+          "followups": [
+            "When does a settlement for less bind the creditor?",
+            "What does \"suspended\" mean for the old debt?",
+            "What are the other ways to discharge by agreement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.accord-vs-satisfaction.card-plain": 1,
+        "reg-contracts.accord-vs-satisfaction.card-example": 1,
+        "reg-contracts.accord-vs-satisfaction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.discharge-by-law",
+      "hash": "e934b4e54a33",
+      "answers": [
+        {
+          "id": "reg-contracts.discharge-by-law.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes a contract ends although nobody agreed to end it and nobody finished it. The law steps in, because holding people to it would be senseless or unfair.\n\nThe hall burned down. The work was made a crime. The claim got too old. The debtor went through bankruptcy. Or one side secretly rewrote the paper, and so lost the right to rely on it. What these have in common is that the law, not the parties, closes the contract. A deal that has merely become unpleasant or less profitable is not on the list.",
+          "followups": [
+            "How bad must things get for impracticability?",
+            "Does a rise in costs ever excuse performance?",
+            "What counts as a material alteration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.discharge-by-law.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. agrees to treat Polar Inc.'s fields with a certain chemical for $8,000. A month later, a new law bans the chemical. The contract is **discharged**: Cub need not break the law, and Polar need not pay.\n\nSuppose instead that the chemical stays legal, but its price rises and Cub will lose $500 on the job. Nothing is discharged. Cub took the risk that its costs might change, and must perform or pay damages.\n\nIf Cub had quietly changed \"$8,000\" to \"$9,000\" on the signed contract, that **material alteration** would discharge Polar.",
+          "followups": [
+            "What if the chemical's price had risen a hundredfold?",
+            "What if Polar had already paid a deposit?",
+            "Could the parties agree on a different chemical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.discharge-by-law.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who assumes that \"circumstances changed, so I'm excused\" may simply stop performing and be sued for breach. Higher costs, a lost customer, or a bad year are the risks a contract is meant to assign, and courts leave them where they fell.\n\nThe other direction costs money too. A creditor who waits too long loses the right to sue when the statute of limitations runs, although the debt was perfectly real. And a business that \"corrects\" a signed contract without asking may hand the other side a complete way out.",
+          "followups": [
+            "When does the statute of limitations run?",
+            "Which debts does bankruptcy discharge?",
+            "How does frustration of purpose differ from impossibility?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.discharge-by-law.card-plain": 1,
+        "reg-contracts.discharge-by-law.card-example": 1,
+        "reg-contracts.discharge-by-law.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.impossibility-vs-frustration",
+      "hash": "8dc17178f23a",
+      "answers": [
+        {
+          "id": "reg-contracts.impossibility-vs-frustration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions separate them. Can it still be done? And if so, is there still any point?\n\nThe room is there, the door opens, and the window looks out on the street. So performance is **possible**. But nobody rents that room at that price for the wallpaper. The concert was the whole reason, both sides knew it, and it vanished through nobody's fault. That is **frustration of purpose**.\n\nIf the building had burned down, there would be no room to rent, and the ground would be **impossibility**.",
+          "followups": [
+            "Must both parties know about the purpose?",
+            "What if the cancellation was foreseeable?",
+            "Does the renter get a deposit back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.impossibility-vs-frustration.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. charters a bus for $3,000 to take its customers to Bear's air show, and the contract says so. A storm forces the show to be canceled. The bus can still make the trip, but there is nothing to see. **Frustration of purpose** may discharge the contract.\n\nIf the contract was for one particular vintage bus, and it was destroyed by fire the night before, the ground would be **impossibility**.\n\nIf the show goes ahead, but only half of Kodiak's customers sign up, there is no discharge at all. The trip is less worthwhile, not pointless.",
+          "followups": [
+            "What if the show were postponed by a week?",
+            "What if the bus company did not know the purpose?",
+            "What if Kodiak had caused the cancellation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.impossibility-vs-frustration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong ground can lose a good case. A renter who argues impossibility will be told, correctly, that the room was available, and may be ordered to pay. The same renter who shows that the canceled event was the known purpose of the contract may owe nothing.\n\nIt protects owners from the opposite claim. A customer who simply loses interest, or whose plans change for private reasons, cannot call that frustration. The event has to be unforeseen, and it has to destroy the main purpose. Otherwise every rental would depend on the renter's mood.",
+          "followups": [
+            "What is commercial impracticability?",
+            "Could the contract itself cover cancellation?",
+            "What else discharges a contract by law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.impossibility-vs-frustration.card-plain": 1,
+        "reg-contracts.impossibility-vs-frustration.card-example": 1,
+        "reg-contracts.impossibility-vs-frustration.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.compensatory-vs-consequential",
+      "hash": "eebfb97e36df",
+      "answers": [
+        {
+          "id": "reg-contracts.compensatory-vs-consequential.card-plain.v1",
+          "preset": "card-plain",
+          "text": "**Compensatory** damages fix the hole left by the broken promise itself. If a replacement costs $1,500 more, you get $1,500.\n\n**Consequential** damages are the ripples: the sales you missed or the customer who left, because the promise was broken. Ripples can spread a long way, so the law stops them at what the other side could have seen coming when it signed. A supplier can price a risk it knows about. It cannot be made to pay for a disaster that you never mentioned.",
+          "followups": [
+            "How do I prove that a loss was foreseeable?",
+            "When are the damages limited by mitigation?",
+            "Can a contract exclude consequential damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.compensatory-vs-consequential.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. agrees to install Polar's bakery oven by June 1 for $4,000, and is told that the bakery opens that day. Cub does not show up. Polar pays another installer $5,500 and opens a week late.\n\n- Extra cost: $5,500 - $4,000 = **$1,500**, compensatory.\n- Lost profit for the week, $3,000: **consequential**, and recoverable, because Cub knew the opening date.\n- A $50,000 television deal that depended on the opening, which Polar never mentioned: **not recoverable**.\n\nPolar can claim $1,500 + $3,000 = $4,500.",
+          "followups": [
+            "What if Polar had mentioned the television deal afterward?",
+            "What if another installer had been free on June 1?",
+            "Could Polar claim punitive damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.compensatory-vs-consequential.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The ripple losses are often far larger than the contract. A late $4,000 oven can cost a bakery its opening week. If the bakery kept quiet about the date, it bears that loss itself, however clearly the installer was at fault.\n\nSo it pays to say, in writing and before signing, what depends on the promise. The other side can then charge more, buy insurance, or decline the job. A supplier who hears such a warning should take it seriously, because from that moment, it may be answering for much more than its fee.",
+          "followups": [
+            "When must the loss have been foreseeable?",
+            "How do liquidated damages avoid this argument?",
+            "Is lost profit always consequential?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.compensatory-vs-consequential.card-plain": 1,
+        "reg-contracts.compensatory-vs-consequential.card-example": 1,
+        "reg-contracts.compensatory-vs-consequential.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.liquidated-damages",
+      "hash": "b2ef6551233d",
+      "answers": [
+        {
+          "id": "reg-contracts.liquidated-damages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some losses are real but hard to put a number on. What does one day's delay on a new shop cost? Rather than argue later, the parties agree on a figure now: $500 a day. If the delay happens, nobody has to prove the loss.\n\nCourts accept that when the figure is an honest estimate. They reject it when the figure is a club. A clause that charges $20,000 a day for a $500 problem is there to frighten, and contract law pays people back. It does not punish.",
+          "followups": [
+            "Who decides whether the amount is reasonable?",
+            "What happens if the clause is struck down?",
+            "Can the injured party claim more than the clause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.liquidated-damages.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries hires Kodiak Builders to finish a showroom by May 1. Lost sales from a delay would be hard to measure, and Panda's best guess is $400 to $600 a day. The contract sets liquidated damages at $500 a day.\n\nKodiak finishes 10 days late. It owes 10 × $500 = **$5,000**, and Panda does not need to prove its lost sales.\n\nHad the clause said $20,000 a day, a court would likely call it a **penalty** and strike it. Panda could still sue, but would have to prove what the delay really cost.",
+          "followups": [
+            "What if Panda lost nothing during the delay?",
+            "What if the actual loss were $9,000?",
+            "Who has to show that the amount is a penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.liquidated-damages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A good clause saves both sides a costly fight. The builder knows what a late day costs and can price it. The owner is paid without opening its books to show sales it never made.\n\nGreed undoes it. An owner who insists on an enormous figure, thinking that it gives extra protection, may end up with none, because a court voids the clause and leaves the owner to prove a loss that was hard to prove in the first place. For the party paying, a signature is not always the end of the matter: an excessive amount can be challenged.",
+          "followups": [
+            "Why must actual damages be hard to estimate?",
+            "Does keeping a deposit count as liquidated damages?",
+            "What are compensatory damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.liquidated-damages.card-plain": 1,
+        "reg-contracts.liquidated-damages.card-example": 1,
+        "reg-contracts.liquidated-damages.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.specific-performance",
+      "hash": "b06c0193400d",
+      "answers": [
+        {
+          "id": "reg-contracts.specific-performance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money solves most broken contracts. If one seller will not deliver office chairs, take the cash and buy the same chairs from someone else.\n\nBut no amount of money buys the identical lakefront lot or the one surviving copy of a painting. When nothing else will do, a court can order the seller to hand it over. The court stops short of ordering a **person** to work. Forcing someone to sing or build against their will comes too close to servitude, and a judge can hardly check whether they are singing their best.",
+          "followups": [
+            "Why is land always treated as unique?",
+            "Can a seller of land get specific performance?",
+            "What remedy is left for broken service contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.specific-performance.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava signs a contract to sell Ben a lakefront lot for $200,000, then changes plans and refuses. Every piece of land is considered unique, so Ben can ask the court to order the transfer. Ben pays the $200,000 and gets the lot.\n\nBen also has a contract with a band to play at the housewarming. The band cancels. However special the band is, a court will **not** order it to play, because that is a personal service. Ben can recover money damages, such as the extra cost of hiring another band.",
+          "followups": [
+            "What if Ava had already sold the lot to someone else?",
+            "What if Ben would rather have money?",
+            "Could the court stop the band playing elsewhere?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.specific-performance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If money were the only remedy, a seller could always buy the way out of a sale. When a better offer came in, the seller would pay the first buyer some damages and keep the difference. For someone who has chosen a home or a site for a business, that would be a poor substitute.\n\nAsking for the wrong remedy wastes time and money. A buyer who demands an order for goods that any store carries will be sent away with damages. An employer cannot use a court to keep a star employee at the desk, and should plan for the loss instead.",
+          "followups": [
+            "When are money damages adequate?",
+            "What other remedies are there for breach?",
+            "How does part performance lead to this remedy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.specific-performance.card-plain": 1,
+        "reg-contracts.specific-performance.card-example": 1,
+        "reg-contracts.specific-performance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.mitigation-damages",
+      "hash": "cab65dc069c5",
+      "answers": [
+        {
+          "id": "reg-contracts.mitigation-damages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The painter broke the promise, so the painter should pay for what that cost. But the owner cannot run up the bill on purpose or through indifference.\n\nThe same job was available for $33,000. Choosing to spend $38,000 was the owner's decision, not the painter's doing. So the painter pays the gap that nobody could avoid, and the owner pays for the preference. The law calls this **mitigation**: after a breach, behave as you would if the money were your own.",
+          "followups": [
+            "What if the $33,000 painter had bad reviews?",
+            "What if no other painter was available?",
+            "Who has to prove a failure to mitigate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.mitigation-damages.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the unavoidable loss.** A replacement of equal quality was available at $33,000, against a contract price of $30,000: $33,000 - $30,000 = **$3,000**.\n2. **Find what the owner really lost.** It paid $38,000 - $30,000 = $8,000 more than planned.\n3. **Remove what it could have avoided.** Turning down the equal bid added $38,000 - $33,000 = $5,000.\n4. **Check.** $8,000 - $5,000 = $3,000, the same answer.\n\nThe slip is to award the full $8,000 because that is what the owner paid. Another is to award the whole $33,000. The owner was always going to pay $30,000 for the painting, so only the extra is a loss.",
+          "followups": [
+            "What if the $33,000 bid was for poorer work?",
+            "What if the owner had already paid a deposit?",
+            "Can the owner add lost rent during the delay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-contracts.mitigation-damages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who is angry at the painter may hire the most expensive replacement and send over the bill, expecting to be repaid in full. In this case, that costs the owner $5,000.\n\nThe duty also reduces waste. A broken contract should not become a reason for spending more than needed, or for letting a leak run while the lawyers argue. The practical step is to get a few bids after a breach and keep them. They show that the replacement was reasonable, and they answer the painter's first objection.",
+          "followups": [
+            "When could punitive damages be added?",
+            "Does the duty to mitigate apply to employees?",
+            "How does foreseeability limit damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-contracts.mitigation-damages.card-plain": 1,
+        "reg-contracts.mitigation-damages.card-steps": 1,
+        "reg-contracts.mitigation-damages.card-matters": 1
+      }
+    }
+  ]
+}

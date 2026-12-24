@@ -1,0 +1,992 @@
+{
+  "chapter": "bar-research-and-development-costs",
+  "cards": [
+    {
+      "question": "bar-research-and-development-costs.research-vs-development",
+      "hash": "65c1f350d6b5",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.research-vs-development.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Research asks, \"How does this work?\" Development asks, \"Now that we know, what can we build with it?\" One looks for new knowledge; the other turns knowledge into a design somebody could make.\n\nFor the books, the difference hardly matters, because both get the same treatment: the money is an expense when it is spent. Most projects fail or change course, and nobody can say on the day of an experiment whether it will ever earn a dollar. So the company does not record an asset and hope. It takes the cost now.",
+          "followups": [
+            "When does development end and production begin?",
+            "What if a project looks certain to succeed?",
+            "Does this rule cover software development?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.research-vs-development.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. spends $70,000 studying how a mountain moss survives freezing. That is **research**: it is after knowledge, with no product in view yet.\n\nNext, it spends $110,000 designing and testing a coating for airplane wings based on what it learned. That is **development**.\n\nBoth are expensed as incurred, so Koala reports R&D expense of $70,000 + $110,000 = **$180,000**, though the coating looks promising.\n\nOnce Koala makes cans of the coating to sell, the cost of making them is no longer R&D. It is inventory.",
+          "followups": [
+            "What if the coating is patented?",
+            "Would a lab microscope be expensed too?",
+            "Where does Koala disclose the $180,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.research-vs-development.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because everything is expensed, a company's best work can make it look poor. A drug developer may report losses for ten years while building something worth billions, and nothing of it appears among its assets. A lender who looks only at the balance sheet will miss it.\n\nThe alternative is worse for investors, though. If managers could decide which projects were \"promising\" enough to be assets, failing ones would stay on the books until the money ran out. Expensing everything takes away that judgment, and the total is disclosed so that readers can weigh it themselves.",
+          "followups": [
+            "How do analysts adjust for expensed R&D?",
+            "What must be disclosed about R&D?",
+            "How does heavy R&D affect return on assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.research-vs-development.card-plain": 1,
+        "bar-research-and-development-costs.research-vs-development.card-example": 1,
+        "bar-research-and-development-costs.research-vs-development.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.rd-on-balance-sheet",
+      "hash": "48a79ad26b54",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.rd-on-balance-sheet.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Almost nothing spent on R&D becomes an asset. There are three exceptions, and each has a reason.\n\nA machine that will be useful after this project ends is worth something even if the project fails. A half-finished project that came with a whole company was paid for, at a price two parties agreed on. And software has its own rules, which allow some costs to be recorded as an asset once the work is far enough along. Everything else, from lab salaries to failed samples, goes straight to expense.",
+          "followups": [
+            "What if a purchased patent serves one project only?",
+            "When do software costs start being capitalized?",
+            "How is each asset expensed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-on-balance-sheet.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. looks at this year's R&D spending.\n\n- **Microscope, $90,000:** it will be used on many projects. **Asset**, depreciated over its life.\n- **Lab salaries, $60,000:** **expense**.\n- **Custom rig built for one experiment, $40,000:** no other use. **Expense**, even though it will last for years.\n- **A half-finished sensor project,** worth $500,000, which came with a company Grizzly bought: **asset**, at fair value.\n\nSo $90,000 + $500,000 = $590,000 goes on the balance sheet, and $100,000 plus the microscope's depreciation goes to R&D expense.",
+          "followups": [
+            "What if Grizzly had bought only the sensor project?",
+            "What if the rig could be reused later?",
+            "Is the sensor project amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-on-balance-sheet.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing the short list helps in both directions. Someone who believes that all R&D is expensed will write off a $90,000 microscope that will serve for years, understating assets and this year's profit. Someone who thinks that useful things are assets will capitalize lab salaries, and carry a pile of hopes on the balance sheet.\n\nThe second error is the one that hurts investors. When the project fails, the \"asset\" disappears in a single write-off, and earlier years turn out to have been less profitable than reported. A list this short leaves little room for wishful thinking.",
+          "followups": [
+            "Which of the three is most often misapplied?",
+            "How would an auditor test capitalized R&D items?",
+            "Do other countries' rules capitalize development costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.rd-on-balance-sheet.card-plain": 1,
+        "bar-research-and-development-costs.rd-on-balance-sheet.card-example": 1,
+        "bar-research-and-development-costs.rd-on-balance-sheet.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.prototype-and-pilot-plant",
+      "hash": "7feb986ca0b0",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.prototype-and-pilot-plant.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Building something does not make it an asset. The question is why it was built.\n\nA prototype is built to find out whether the idea works. A pilot plant is a small trial run to find out whether the thing can be made at all. Both exist to learn something, so they are part of the experiment. A real factory exists to turn out goods for sale. It may be new and exciting, but nobody builds it to answer a scientific question, so it is ordinary property or an ordinary start-up cost.",
+          "followups": [
+            "How small must a pilot plant be?",
+            "What if the prototype is later sold?",
+            "How are factory start-up costs treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.prototype-and-pilot-plant.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is developing an electric snowplow.\n\n- **A working prototype, $80,000:** R&D expense.\n- **A pilot plant, $300,000,** to try out the assembly method. It makes a handful of plows a month, far too few to be economical, and will be scrapped afterward: R&D expense.\n- **A full-size factory, $4,000,000:** property, plant, and equipment, not R&D.\n- **Getting the factory's lines running, $150,000:** an expense, but not R&D.\n\nR&D expense for these items is $80,000 + $300,000 = **$380,000**.",
+          "followups": [
+            "What if the pilot plant could serve other projects?",
+            "Where is the $150,000 reported?",
+            "What if the prototype test failed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.prototype-and-pilot-plant.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes sit side by side here. Because a pilot plant has walls and machines, a bookkeeper may capitalize it with the factory and hide the cost of an experiment among long-lived assets. Because a new factory is part of an \"innovative\" launch, a manager may call its start-up R&D.\n\nThe second error makes a company look more inventive than it is. Investors reward R&D spending as a bet on future products, and a business that adds its factory start-up costs to the total is claiming credit for ideas when it has only added capacity.",
+          "followups": [
+            "How can readers judge a company's true R&D effort?",
+            "When does commercial production begin?",
+            "Are idle factory costs ever R&D?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.prototype-and-pilot-plant.card-plain": 1,
+        "bar-research-and-development-costs.prototype-and-pilot-plant.card-example": 1,
+        "bar-research-and-development-costs.prototype-and-pilot-plant.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.tools-and-dies",
+      "hash": "384c34f2646c",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.tools-and-dies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A mold gives a product its shape. Designing one can be an invention or just another day at the plant.\n\nIf nobody knows yet how to make a mold that does the job, and engineers have to work out something new, the design is part of discovering how to make the product. If it is the same kind of mold as always with a slightly different shape, there is nothing to discover. It is the everyday cost of running a factory. The object may look the same in both cases, so ask how much was unknown when the work began.",
+          "followups": [
+            "Who decides whether the technology is new?",
+            "Is building the mold treated like designing it?",
+            "What if a routine design goes wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.tools-and-dies.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes metal water bottles. This year it designs two molds.\n\n- **A mold for a titanium bottle, $45,000.** Titanium sticks to ordinary molds, so Kodiak's engineers develop a new cooling method to make it work. New technology: **R&D expense**.\n- **A mold for the summer edition, $6,000.** It is the usual steel mold with a mountain pressed into the side. Routine: a **manufacturing** cost, not R&D.\n\nThe same team did both jobs in the same month. The accounting follows the work, not the department.",
+          "followups": [
+            "How is the $6,000 accounted for?",
+            "What if the titanium mold is reused for years?",
+            "What records would support the split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.tools-and-dies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Toolmaking goes on all year in most factories, so a loose definition could move large sums. Call routine dies R&D, and the cost of goods looks lower than it is; the pricing team, working from that cost, may sell the product for too little.\n\nMiss a truly new tool, and the opposite happens: the cost of an experiment ends up in the cost of ordinary products, and a sound product line looks as if it is losing money. Asking whether the technology is new puts each cost with the decision it belongs to.",
+          "followups": [
+            "How do these costs reach inventory?",
+            "What other manufacturing costs look like R&D?",
+            "Does the answer change once production starts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.tools-and-dies.card-plain": 1,
+        "bar-research-and-development-costs.tools-and-dies.card-example": 1,
+        "bar-research-and-development-costs.tools-and-dies.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.alternative-future-use",
+      "hash": "50ba68961541",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.alternative-future-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the project fails tomorrow. Is the thing you bought still worth having?\n\nIf yes, because another project or the regular business could use it, it is an asset like any other, and each year only the part used up is an expense. If no, its value depends entirely on an experiment that may come to nothing, so it is treated like the experiment: expensed at once. How sturdy it is does not matter. A machine that will run for 20 years, but can do only one test, has no future without that test.",
+          "followups": [
+            "What if another use is only a vague possibility?",
+            "Does resale value count as an alternative use?",
+            "What if the item's use changes later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.alternative-future-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. buys two licenses for its food lab, each for $100,000 with a five-year life.\n\n- **A license to a preserving method** that it will use in this project, two others, and its regular jam line. It has alternative future uses, so Cub capitalizes it. Only the lab uses it this year, so $100,000 ÷ 5 = **$20,000** is R&D expense.\n- **A license to a flavor formula** that fits only the drink now being tested. It has no other use, so all **$100,000** is R&D expense now.\n\nSame price and life, but a difference of $80,000 in this year's profit.",
+          "followups": [
+            "What if the drink becomes a success?",
+            "What happens if the first license loses its value?",
+            "Is unused lab material tested the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.alternative-future-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the test, a company could buy a very specialized machine, spread its cost over ten years, and carry it as an asset long after the project had died. With it, the cost of a gamble shows up when the gamble is made.\n\nIt also shapes what managers buy. A flexible machine costs little against this year's profit; a single-purpose one hits it in full. That should not decide the purchase, but whoever approves the budget needs to know it, or a sensible $500,000 test rig could push the company below a loan covenant without warning.",
+          "followups": [
+            "How do companies document an alternative use?",
+            "Can a manager influence this classification?",
+            "Does the test apply to leased equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.alternative-future-use.card-plain": 1,
+        "bar-research-and-development-costs.alternative-future-use.card-example": 1,
+        "bar-research-and-development-costs.alternative-future-use.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.rd-equipment-computation",
+      "hash": "3dc824b80522",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.rd-equipment-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two machines, one simple question each: will it still be useful when this project is over?\n\nThe first will not. Its only purpose is the current experiment, so its whole price is part of the experiment's cost, today. That it could physically run for four years is beside the point. The second can move on to other projects. The company owns something with lasting value, so only the part used up this year counts as R&D. That is why the cheaper machine takes the bigger bite out of this year's profit.",
+          "followups": [
+            "What is Year 2's R&D expense?",
+            "What if the second machine were bought in July?",
+            "Which machine appears on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-equipment-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test the first machine.** It serves only the current project, so it has no alternative future use. The full cost is expensed: **$120,000**.\n2. **Test the second.** Later projects can use it, so it is an asset. A full year of depreciation is $200,000 ÷ 5 = **$40,000**, and that is R&D expense because the machine is used in R&D.\n3. **Add them:** $120,000 + $40,000 = **$160,000**.\n\nAt year-end, the balance sheet shows the second machine at $200,000 - $40,000 = $160,000, and nothing for the first.\n\nThe slip is to depreciate both: $120,000 ÷ 4 + $40,000 = $70,000. The first machine's life never enters the calculation.",
+          "followups": [
+            "What entry records the first machine's purchase?",
+            "What if the second had a $20,000 residual value?",
+            "What if the second machine is later scrapped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-equipment-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Depreciate both, and the company reports $70,000 instead of $160,000, so profit is $90,000 too high, with a machine on the books that nobody else could use or buy. When the project ends, the remainder has to be written off, and the people who relied on last year's profit, or lent against the equipment, learn that it had no value.\n\nThe numbers also help with planning. A research head who knows that the single-purpose machine costs its full $120,000 in January can defend the budget before the year starts, not explain it afterward.",
+          "followups": [
+            "How does each machine affect cash flow?",
+            "Could the company redesign the first machine for reuse?",
+            "How would the total differ over five years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.rd-equipment-computation.card-plain": 1,
+        "bar-research-and-development-costs.rd-equipment-computation.card-steps": 1,
+        "bar-research-and-development-costs.rd-equipment-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.rd-included-costs",
+      "hash": "0852305c1f78",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.rd-included-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "R&D costs more than test tubes. It includes the people in the lab, the outside experts hired to help, and a fair share of what it takes to keep the lab running, such as power, rent, and supplies.\n\nThe line is drawn at costs that would be there anyway and have no clear link to the lab. The chief executive cares about new products, but the chief executive's salary runs the whole company. If you cannot explain how a cost helps the research, it does not belong in the total.",
+          "followups": [
+            "How is a reasonable allocation worked out?",
+            "What about someone who splits time with production?",
+            "Is depreciation on the lab building included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-included-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is developing a lighter skate blade. Its ledger shows:\n\n- Engineers' salaries and benefits: $360,000\n- A university paid to test the metal: $40,000\n- The lab's share of rent and electricity, by floor space: $15,000\n- The finance director's salary: $180,000\n\nR&D expense is $360,000 + $40,000 + $15,000 = **$415,000**. The university's work counts, although Polar's staff did not do it, because it was done for Polar's own project. The finance director's salary stays in general and administrative expense: it has no clear link to the skate blade.",
+          "followups": [
+            "What if the director spent a month managing the lab?",
+            "How is the university's work treated by the university?",
+            "What if the test were paid for in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-included-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors compare R&D spending between rivals to guess who will have better products in five years. If one company leaves out its outside labs and another adds half of its head office, the comparison says nothing.\n\nWithin a company, a total that is too low makes projects look cheaper than they are, so managers approve more than the business can carry. A total swollen with office overhead can get a good project killed. The indirect share is the soft spot, since it rests on an estimate, and that is why it has to be reasonable and clearly related.",
+          "followups": [
+            "Which allocation bases suit a research lab?",
+            "Do R&D tax credits use the same costs?",
+            "Are recruiting costs for scientists included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.rd-included-costs.card-plain": 1,
+        "bar-research-and-development-costs.rd-included-costs.card-example": 1,
+        "bar-research-and-development-costs.rd-included-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.nonrefundable-advance",
+      "hash": "9e259e57c093",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.nonrefundable-advance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has paid, and it cannot get the money back. Still, it has not used what it paid for. The lab owes it $65,000 of tests, and a right to future work is worth something, just as a paid-up train ticket is before the trip.\n\nSo the payment starts as an asset and turns into expense as the lab does the work. If the trip is called off and the ticket cannot be returned, it has become worthless, and the rest is an expense right away.",
+          "followups": [
+            "What if the payment were refundable?",
+            "What if the lab goes out of business?",
+            "Is the prepaid balance current or noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.nonrefundable-advance.card-example.v1",
+          "preset": "card-example",
+          "text": "On October 1, Grizzly Inc. pays a university a nonrefundable $120,000 for a study.\n\n- **By December 31,** the university has done $30,000 of the work. Grizzly expenses **$30,000** and still has $90,000 of prepaid R&D.\n- **By the end of February,** another $20,000 is done, and Grizzly expenses that too. Then it cancels the project. No more work will come, so the last $120,000 - $30,000 - $20,000 = **$70,000** is expensed at once:\n\n```journal\nDr. Research and development expense[x] 70,000\nCr. Prepaid research and development[a] 70,000\n```",
+          "followups": [
+            "What if Grizzly only paused the project?",
+            "How does Grizzly know how much work is done?",
+            "What if the university finished the study early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.nonrefundable-advance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expensing the check on the day it clears would let a company choose its R&D expense by choosing when to pay. Prepay a lab in December of a strong year, and next year looks better without any change in the work.\n\nThe rule ties the cost to the testing itself. It also asks for a regular, awkward check: does anyone still expect this work to be done? Prepaid balances for quietly abandoned projects are easy to overlook, and an investor would be counting as an asset a check that bought nothing.",
+          "followups": [
+            "Who should review prepaid R&D balances?",
+            "How are milestone payments to labs treated?",
+            "How does this compare with prepaid insurance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.nonrefundable-advance.card-plain": 1,
+        "bar-research-and-development-costs.nonrefundable-advance.card-example": 1,
+        "bar-research-and-development-costs.nonrefundable-advance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.rd-classification-scenario",
+      "hash": "ff481b74a28e",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.rd-classification-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a product's life in stages. First someone is figuring out whether it can work and how to build it. Then the factory makes it, checks it, and fixes problems. Then someone sells it.\n\nR&D is only the first stage. The prototype test belongs there, because the answer is still unknown. Checking finished goods and smoothing out the line belong to making. Asking shoppers whether they like it belongs to selling. All four may carry the word \"test\", but only one of them is an experiment on the design.",
+          "followups": [
+            "Can a cost move from one stage to another?",
+            "What if testing sends the design back?",
+            "Where is market testing reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-classification-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes kayaks. This quarter it pays for three jobs:\n\n- **Designing and tank-testing two new hull shapes, $30,000.** It wants to learn which one is faster and still stable. This is **R&D**.\n- **Finding out why the molding machine keeps jamming, $8,000.** The kayaks are already in production, so this is troubleshooting, a cost of operations.\n- **New colors for spring, $5,000.** A seasonal change to an existing product, not a new or significantly improved one.\n\nR&D expense is **$30,000**, not $43,000, though engineers did all three jobs.",
+          "followups": [
+            "What if the jam led to a new molding process?",
+            "Where do the other two costs go?",
+            "What if a customer paid for the hull tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-classification-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each wrong label sends a cost to the wrong decision. Quality control filed under R&D makes the product look cheaper to produce than it is, so it gets priced too low. Market testing filed there makes the launch look cheaper and the lab more expensive.\n\nCompanies also have a reason to stretch the label. R&D sounds like investment in the future, while marketing and factory costs sound like overhead, so a bigger R&D figure flatters. A shareholder reading \"we doubled our R&D\" deserves to know that it did not come from renaming shop-floor costs.",
+          "followups": [
+            "How do these labels change gross margin?",
+            "What documents help classify a test?",
+            "Do tax rules use the same categories?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.rd-classification-scenario.card-plain": 1,
+        "bar-research-and-development-costs.rd-classification-scenario.card-example": 1,
+        "bar-research-and-development-costs.rd-classification-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.costs-that-are-not-rd",
+      "hash": "5fa669bc76c1",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.costs-that-are-not-rd.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Plenty of clever work around a product is not research. These activities have something in common: the hard question has already been answered. The product exists and can be made, and now it is being checked, tweaked, sold, or protected.\n\nA baker who invents a new kind of bread is experimenting. One who tastes each batch, makes star shapes in December, or asks customers what they like is running a bakery. The work may take skill and cost a lot, but nobody is discovering how to make the bread.",
+          "followups": [
+            "What if a routine change becomes a real improvement?",
+            "How are these costs reported instead?",
+            "Is troubleshooting ever R&D?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.costs-that-are-not-rd.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. makes ski boots and has two engineering jobs.\n\n- **A hotel chain wants its rental boots a little wider, $12,000.** Bear knows how to do that and only adapts an existing product to one customer. **Not R&D**.\n- **A boot that heats itself, $95,000.** Bear has to work out how to fit a battery and wiring that survive snow and hard use. That is the design and testing of a significantly improved product. **R&D expense**.\n\nBoth jobs use the same designers and the same workshop. Only the second set out to solve a problem Bear could not already solve.",
+          "followups": [
+            "Where would the $12,000 be reported?",
+            "What if the hotel boot needed a new material?",
+            "Does the size of the cost matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.costs-that-are-not-rd.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The excluded costs often happen next to real research, done by the same people, so they slip in easily. When they do, the R&D figure grows, and cost of sales or marketing shrinks. Gross margin improves on paper, and an investor may pay for efficiency that is only a labeling choice.\n\nSome of these costs may even belong on the balance sheet. Production equipment and patent legal fees can be assets, so calling them R&D and expensing them understates profit and leaves something the company owns out of its books.",
+          "followups": [
+            "Which of these costs can be capitalized?",
+            "How should shared engineers track their time?",
+            "What would an auditor look at here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.costs-that-are-not-rd.card-plain": 1,
+        "bar-research-and-development-costs.costs-that-are-not-rd.card-example": 1,
+        "bar-research-and-development-costs.costs-that-are-not-rd.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.patent-legal-work",
+      "hash": "a914f228c214",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.patent-legal-work.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Inventing something and protecting it are two different jobs. Scientists do the first, lawyers the second.\n\nThe inventing is R&D, and its cost is expensed because nobody knows whether it will lead anywhere. By the time lawyers file for a patent, there is an invention to protect, and what they obtain is a legal right that can be used, sold, or licensed. That right is an asset, so the cost of getting it may be recorded as one. The lawyers discovered nothing, so their fee is not research.",
+          "followups": [
+            "How long is a patent amortized?",
+            "What if the patent application is rejected?",
+            "How are the costs of defending a patent treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.patent-legal-work.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. spends $500,000 in its lab on a longer-lasting battery, then pays $25,000 to lawyers for the patent application.\n\n- The $500,000 is **R&D expense**.\n- The $25,000 is a legal cost, and Polar capitalizes it as the **patent**. Over a ten-year useful life, that is $25,000 ÷ 10 = $2,500 of amortization a year.\n\nSo the balance sheet shows a $25,000 patent on an invention that cost $525,000. A rival that bought the same patent for $2,000,000 would show $2,000,000. The gap comes from the rules, not from the battery.",
+          "followups": [
+            "Why can't Polar add the lab costs back later?",
+            "What if a court rules the patent invalid?",
+            "Where does patent amortization appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.patent-legal-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting legal fees as R&D is usually a small error in dollars, but it tells two wrong stories: the company seems to spend more on discovery than it does, and the one part of the patent that may be recorded as an asset is missing.\n\nIt also helps a reader to know what the patent line is not. A $25,000 patent may protect a product that earns millions, because it holds only the filing cost, not the invention's value. A buyer or a lender who takes the figure at face value will badly misjudge what the company owns.",
+          "followups": [
+            "How would a buyer value the patent instead?",
+            "Why is a purchased patent recorded at a higher amount?",
+            "Are trademark legal fees treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.patent-legal-work.card-plain": 1,
+        "bar-research-and-development-costs.patent-legal-work.card-example": 1,
+        "bar-research-and-development-costs.patent-legal-work.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.rd-expense-computation",
+      "hash": "6bce38cb4518",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.rd-expense-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Go down the list and ask of each cost: did it help find out how to make the product work?\n\nThe lab staff, yes. The materials they used up, yes. The outside lab, yes as well: it does not matter whose building the test took place in, since the answer was for this company's project. Market research, no. It finds out whether people will buy the product, which is a selling question. That cost is still an expense this year, but on a different line.",
+          "followups": [
+            "What if some materials were left over?",
+            "Where is the market research reported?",
+            "What if the outside lab were paid in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-expense-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the costs.** Salaries, materials used in experiments, and an outside lab's testing for the company's own project are R&D. Market research is a selling and marketing cost.\n2. **Add the ones that count:** $200,000 + $50,000 + $30,000 = **$280,000**.\n3. **Place the rest.** The $40,000 is expensed too, as marketing.\n\nTotal expense for the year is $320,000 either way, so the sort changes where the cost appears and not net income.\n\nThere are two slips. One is to include market research, for $320,000. The other is to leave out the outside lab because employees did not do the work, for $250,000.",
+          "followups": [
+            "What if $60,000 of equipment were added?",
+            "How would allocated overhead change the total?",
+            "Which of these costs could ever be an asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-expense-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company must disclose its total R&D cost for each period, and analysts use that figure to judge how hard it is working on new products. At $320,000 instead of $280,000, its effort looks 14% bigger than it was, for surveys that taught nobody how to build anything.\n\nLeaving out the outside lab causes trouble inside the company. If work sent out never appears in the project's cost, managers will think that outsourcing saves money, and the next budget will be too small for the same amount of research.",
+          "followups": [
+            "Which ratios use R&D expense?",
+            "How can companies compare projects fairly?",
+            "Does it matter when the lab's bill arrives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.rd-expense-computation.card-plain": 1,
+        "bar-research-and-development-costs.rd-expense-computation.card-steps": 1,
+        "bar-research-and-development-costs.rd-expense-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.rd-for-others",
+      "hash": "bd2f26d810f5",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.rd-for-others.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Whose experiment is it? If a client pays for the work and owns whatever comes out of it, the company is not gambling on a new idea. It is selling its skills, like a builder who puts up a house for someone else.\n\nSo the lab's costs are the cost of doing that job, set against the fee the client pays. The scientists may do exactly what they do on the company's own projects. What changes is who takes the risk and who keeps the result.",
+          "followups": [
+            "What if the company keeps some of the rights?",
+            "When is the contract revenue recognized?",
+            "How does the client record its payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-for-others.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s food lab works on two projects this year.\n\n- **For Panda Industries.** Panda pays a fixed $150,000 and owns the results. Cub's costs are $110,000. Cub reports $150,000 of revenue and $110,000 of cost of contract services, a gross profit of **$40,000**.\n- **For itself.** Cub spends $60,000 on its own gluten-free pasta. That is **$60,000** of R&D expense.\n\nCub's R&D expense is $60,000, not $170,000. On the other side of the contract, Panda reports its payments to Cub as its own R&D expense, because the project is Panda's.",
+          "followups": [
+            "What if Cub used shared lab equipment?",
+            "What if Panda paid only if the project succeeded?",
+            "How is overhead split between the projects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.rd-for-others.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing the two hides whether the contract business makes money. If the client's $110,000 sits in R&D, the $150,000 of revenue seems to have no cost, and managers may cut the price of the next job to win it, without knowing where the loss begins.\n\nInvestors get a false picture as well: the company appears to be spending heavily on its own future, though the results belong to somebody else. A lab that lives on client work will not own the next product, and its shareholders ought to be able to see that.",
+          "followups": [
+            "How would a reader spot this misclassification?",
+            "Which contract terms show who owns the results?",
+            "Could the same work be counted twice as R&D?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.rd-for-others.card-plain": 1,
+        "bar-research-and-development-costs.rd-for-others.card-example": 1,
+        "bar-research-and-development-costs.rd-for-others.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.funding-arrangement",
+      "hash": "12954bf134f8",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.funding-arrangement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Somebody gives the company money for a project. Is it a loan or a fee? Ask what happens if the project fails.\n\nIf the company has to pay the money back anyway, it borrowed. The research is its own gamble, paid for with borrowed money, so it has a debt and an R&D expense. If it owes nothing when the project fails, the funders took the gamble. They have, in effect, hired the company to do research for them, and the money is payment for that service.",
+          "followups": [
+            "What if only half must be repaid on failure?",
+            "How is the money recorded in the second case?",
+            "Can the written terms be overruled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.funding-arrangement.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. receives $400,000 from outside investors to develop a snow sensor and spends $350,000 on the work this year.\n\n- **Deal A: repay $400,000 in three years, whatever happens.** Kodiak records a **liability** of $400,000 and R&D expense of $350,000. It carries the whole risk.\n- **Deal B: pay the investors only if the sensor works.** The investors carry the risk, so Kodiak treats the arrangement as a **contract to perform services**. The $400,000 is for the work, and the $350,000 is the cost of doing it, not Kodiak's own R&D.",
+          "followups": [
+            "When would Kodiak recognize the $400,000 as revenue?",
+            "What if the investors were Kodiak's owners?",
+            "What if the sensor fails under Deal A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.funding-arrangement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company short of money would like to describe a loan as \"partner funding\", because the debt then vanishes from the balance sheet and the research seems to cost it nothing. Its bank, setting the next credit limit, would not know that $400,000 is already owed.\n\nThe question about failure cuts through the wording. It also protects companies that really did pass on the risk: they should not have to report a debt that they will never pay if things go badly. The people who supplied the money can also see whether they are lenders or gamblers.",
+          "followups": [
+            "How do such arrangements affect debt covenants?",
+            "What terms reveal a hidden loan?",
+            "Is interest recorded on this kind of liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.funding-arrangement.card-plain": 1,
+        "bar-research-and-development-costs.funding-arrangement.card-example": 1,
+        "bar-research-and-development-costs.funding-arrangement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.repayment-presumed",
+      "hash": "4b1493ac6e5c",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.repayment-presumed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The contract says, \"You only repay if it works.\" These four situations say, \"Don't believe it.\"\n\nPerhaps the company has already told people it will pay regardless. Perhaps not paying would hurt it so badly that it would never dare. Perhaps the money came from an insider it would not let down. Or perhaps the project was already finished, so there was no risk left to pass on. In each case, the money will almost surely be repaid, whatever the paper says, so it is treated as the loan it really is.",
+          "followups": [
+            "What evidence could overcome the presumption?",
+            "Is one condition enough on its own?",
+            "What counts as a severe economic penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.repayment-presumed.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. receives $600,000 from outside investors for a new engine. The agreement says it repays only if the engine works.\n\nThere is one more clause: if Grizzly does not repay, the investors take over the rights to its best-selling pump, which earns far more than $600,000. No sensible company would let that happen. Grizzly would pay even if the engine failed, so the **severe economic penalty** condition is met. Grizzly records a **liability** of $600,000.\n\nWithout that clause, with unrelated investors and the work only beginning, none of the four conditions would hold, and the risk would really be the investors'.",
+          "followups": [
+            "Where do Grizzly's engine costs go?",
+            "What if the pump were nearly worthless?",
+            "What if Grizzly had finished the engine already?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.repayment-presumed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lawyers can write \"no obligation to repay\" into any agreement. If that sentence were enough, a company could borrow for research and keep the debt out of sight, and its lenders would find out when cash went to investors they had never heard of.\n\nThe four conditions look at how people really behave. They are most useful to an auditor or a credit analyst, who can ask concrete questions: who are these funders, what happens if you don't pay, and how far along was the project? The answers are much harder to dress up than a contract clause.",
+          "followups": [
+            "How would an auditor find these conditions?",
+            "Which condition is hardest to detect?",
+            "Must these arrangements be disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.repayment-presumed.card-plain": 1,
+        "bar-research-and-development-costs.repayment-presumed.card-example": 1,
+        "bar-research-and-development-costs.repayment-presumed.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.related-party-funding",
+      "hash": "7a153ca9f038",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.related-party-funding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On paper, Polar owes nothing if the project fails. But look at who is on the other side: a partnership that belongs to the person who controls Polar. If things go wrong, would that person let the partnership lose $300,000 when a word from them could have Polar pay it back? Probably not.\n\nSo the books assume that the money will be repaid. It is recorded like a loan, and what Polar spends on the project is its own research cost. Only strong evidence could change that.",
+          "followups": [
+            "What evidence would rebut the presumption?",
+            "What if the funder owned only 2% of Polar?",
+            "What happens to the liability if the project fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.related-party-funding.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. receives $200,000 to develop a new oven from a company owned by its founder, who also holds 70% of Cub. Repayment is due only if the oven works. Cub spends $150,000 this year.\n\nThe founder is on both sides, and nothing rebuts the presumption, so Cub records:\n\n- a **liability** of $200,000 for the cash received, and\n- **R&D expense** of $150,000 for the work.\n\nHad the money come from unrelated investors with none of the other three conditions present, Cub would have treated the arrangement as a contract to perform services for them.",
+          "followups": [
+            "Must Cub disclose the related party relationship?",
+            "What if the founder waives repayment later?",
+            "What if an independent board approved the terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.related-party-funding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The controlling owner can write both halves of the agreement. If the wording were trusted, that owner could move cash into the company, have it reported as payment for services, and make a business with no outside customers look profitable just before a bank or a new investor arrives.\n\nMinority shareholders would be hurt most: they would see healthy numbers now, and later watch $300,000 leave for the majority owner's partnership. Recording a liability on the first day tells everyone that the company expects to pay it back, and to whom it is tied.",
+          "followups": [
+            "Why are related party deals treated with caution?",
+            "How does this liability affect Polar's debt ratios?",
+            "Would a guarantee from the shareholder change anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.related-party-funding.card-plain": 1,
+        "bar-research-and-development-costs.related-party-funding.card-example": 1,
+        "bar-research-and-development-costs.related-party-funding.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.iprd-business-combination",
+      "hash": "668ba0cd6302",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.iprd-business-combination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you buy a whole company, you often get a project that is not finished. You paid for it as part of the price, so it goes on your books at what it is worth, like the buildings and the customers.\n\nIt is an odd kind of asset: nobody knows yet whether it will work, so nobody can say how long it will last. Until that is settled, the cost is not spread over any number of years. It just sits there and is checked for a loss in value, until the project is finished or given up.",
+          "followups": [
+            "How often is it tested for impairment?",
+            "What about money spent on the project afterward?",
+            "Why is an asset acquisition treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-business-combination.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries buys a robotics company, a business, for $5,000,000. Among its assets is a half-built robot arm with a fair value of $700,000. The arm's design is useful for nothing else.\n\nIf Panda had been developing the arm itself, all the cost would have been expensed. Because the project came with a business, Panda records an intangible asset of **$700,000**, indefinite-lived. There is no amortization while work goes on, only an impairment test at least once a year.\n\nIf the arm is finished in two years, Panda starts amortizing it then, over its useful life.",
+          "followups": [
+            "What if the arm is abandoned next year?",
+            "How does the $700,000 affect goodwill?",
+            "Are Panda's own costs added to the asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-business-combination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a drug or technology deal, the unfinished projects can be the main reason for the purchase. If their cost were expensed on the closing date, the buyer would report a huge loss for getting what it wanted. If they were left inside goodwill, shareholders could not see what had been bought, or notice when it failed.\n\nA separate asset keeps the bet in view. When a trial goes badly, the write-off names the project, and investors can judge whether management paid too much. That is harder to see when everything is one large goodwill number.",
+          "followups": [
+            "How is the fair value of a project estimated?",
+            "Why does this differ from internal R&D?",
+            "What should investors watch after such a deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.iprd-business-combination.card-plain": 1,
+        "bar-research-and-development-costs.iprd-business-combination.card-example": 1,
+        "bar-research-and-development-costs.iprd-business-combination.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.iprd-asset-acquisition",
+      "hash": "b6b37dde5241",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.iprd-asset-acquisition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the buyer gets a project, not a company: a formula or a set of test results, without the people and processes that make up a business. That is much like buying supplies for its own lab, so the lab's rule applies.\n\nIf the project is good for only one thing, and that one thing may fail, the price is an R&D expense today. If it can also help in other work, it has value whatever happens to this project, so it is an asset, and its cost is spread over the time it is used.",
+          "followups": [
+            "How do I tell a business from assets?",
+            "Why isn't it an indefinite-lived asset here?",
+            "Are the legal fees expensed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-asset-acquisition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. pays $250,000 for an unfinished seed-coating formula. No staff, lab, or processes come with it, so this is an asset acquisition.\n\n- **The formula works only for the wheat product Kodiak has in mind.** No alternative future use: R&D expense of **$250,000** on the day of purchase.\n- **The formula can also be used in Kodiak's corn and barley projects.** Kodiak capitalizes the $250,000. With a five-year life, it amortizes $250,000 ÷ 5 = **$50,000** a year.\n\nHad Kodiak bought the whole seed company instead, the formula would be an asset at fair value in either case.",
+          "followups": [
+            "What if other uses are found a year later?",
+            "What if the price included some equipment?",
+            "What entry records the purchase in the first case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-asset-acquisition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A biotech company can buy the rights to one drug for hundreds of millions of dollars and show the entire price as an expense that day. An investor who does not know the rule may read it as a disaster, when the company has just bought its most promising product.\n\nStructure matters for the same reason. Buying the drug alone hits profit at once; buying the company around it does not. Management should not choose a deal for its accounting, but boards and lenders with profit-based covenants need to know which effect is coming before they sign.",
+          "followups": [
+            "How do analysts treat this one-time charge?",
+            "What is the screen for a single main asset?",
+            "How does this charge affect loan covenants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.iprd-asset-acquisition.card-plain": 1,
+        "bar-research-and-development-costs.iprd-asset-acquisition.card-example": 1,
+        "bar-research-and-development-costs.iprd-asset-acquisition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.iprd-completed-or-abandoned",
+      "hash": "0662ab534aec",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.iprd-completed-or-abandoned.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While the project was unfinished, nobody could say how long it would be useful, so its $600,000 just waited on the balance sheet. Then the uncertainty ends, one way or the other.\n\nIf it works, there is a product with a life of about 12 years, and the cost is spread over the years that earn from it. If it is dropped, there is nothing left to earn from, so all of it goes at once. Either way, the $600,000 becomes an expense. What differs is whether anything comes in to set against it.",
+          "followups": [
+            "When exactly is a project complete?",
+            "What if an impairment was recorded earlier?",
+            "What if the project is only delayed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-completed-or-abandoned.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**If the project is completed**\n\n1. The asset changes from indefinite-lived to finite-lived, so amortization starts at completion.\n2. Yearly amortization: $600,000 ÷ 12 = **$50,000**.\n\n**If it is abandoned**\n\n3. No future benefit is left, so the full carrying amount, **$600,000**, is written off at once.\n\nTwo slips are common. One is to amortize during development: until the project is finished, the asset is tested for impairment and not amortized. The other is to count the 12 years from the acquisition instead of from completion. If the project is finished partway through a year, the first year gets only part of the $50,000.",
+          "followups": [
+            "What entry records the write-off?",
+            "What if it is completed on July 1?",
+            "What if fair value had already fallen to $480,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-completed-or-abandoned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The day of completion quietly starts a cost of $50,000 a year, so a company has a reason to call a project \"still in progress\" a little too long. The day of abandonment brings $600,000 at once, so there is an even stronger reason to keep a dead project officially alive.\n\nInvestors pay for both delays: they see profit without the cost, or an asset with nothing behind it. A useful check is to ask what is being spent. A project with no budget and no staff has been abandoned, whatever the annual report calls it.",
+          "followups": [
+            "What signs show that a project was abandoned?",
+            "How does amortization affect the product's margin?",
+            "Can an abandoned project be sold instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.iprd-completed-or-abandoned.card-plain": 1,
+        "bar-research-and-development-costs.iprd-completed-or-abandoned.card-steps": 1,
+        "bar-research-and-development-costs.iprd-completed-or-abandoned.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.iprd-later-costs-and-impairment",
+      "hash": "e57a9cfbb60e",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate things happened. The company kept working on the project it had bought, and spent $150,000. That is ordinary research, so it is an expense like any other. It does not make the asset bigger.\n\nMeanwhile, the project itself lost value. It is on the books at $700,000, but a buyer would pay only $620,000, so the books come down by $80,000. The $900,000 the project may bring in over many years does not help, because for this kind of asset the only question is what it is worth today.",
+          "followups": [
+            "Can the $80,000 be reversed later?",
+            "What if fair value were $750,000?",
+            "Why do undiscounted cash flows matter for other assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Expense the work done.** The $150,000 spent on completing the project is **R&D expense**. It is not added to the asset, so the carrying amount stays $700,000.\n2. **Compare carrying amount with fair value,** the only step: $700,000 - $620,000 = **$80,000** impairment loss.\n3. **New carrying amount:** $700,000 - $80,000 = $620,000.\n\nTogether, the two reduce income by $230,000, on two separate lines.\n\nTwo slips are common. The first is to add the $150,000 to the asset. The second is to run the test for finite-lived assets: since $900,000 is more than $700,000, it would show no loss. That recoverability step does not apply while the project is indefinite-lived.",
+          "followups": [
+            "What entry records the impairment loss?",
+            "What happens once the project is completed?",
+            "What events call for a test before year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the $150,000 could be added to the asset, a troubled project would look better the more it cost. A company could pour money in, report no expense, and show a growing asset whose real value was falling. Both rules push the other way: spending is a cost, and value is checked against the market.\n\nSkipping the undiscounted test also brings bad news sooner. A buyer of the shares would otherwise see $700,000 on the balance sheet for a project worth $620,000, supported only by hopes about cash many years away.",
+          "followups": [
+            "How do companies estimate this fair value?",
+            "Why does the test change after completion?",
+            "What does repeated impairment say about the deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-plain": 1,
+        "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-steps": 1,
+        "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-research-and-development-costs.iprd-asset-group",
+      "hash": "31ba8eb3d9eb",
+      "answers": [
+        {
+          "id": "bar-research-and-development-costs.iprd-asset-group.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One price bought two things, and the lawyers' bill was part of getting them. So the full cost is $550,000, and it has to be shared.\n\nThe equipment is worth 40% of the package and the research 60%, so they share the cost the same way, even though each ends up a little above its own value. There is no \"extra\" to put in goodwill, because goodwill belongs to buying a business. Then each part follows its own rule: the equipment is an asset, and research that is good for nothing else is an expense today.",
+          "followups": [
+            "What if the price were below total fair value?",
+            "How would a business combination treat the legal fees?",
+            "What if the research had other uses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-asset-group.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total cost, with the legal fees:** $520,000 + $30,000 = $550,000.\n2. **Total fair value:** $200,000 + $300,000 = $500,000.\n3. **Shares:** equipment $200,000 ÷ $500,000 = 40%, research 60%.\n4. **Allocate the cost.** Equipment: 40% × $550,000 = **$220,000**. Research: 60% × $550,000 = **$330,000**.\n5. **Classify.** The equipment is an asset. The research has no alternative future use, so its share is R&D expense at once.\n\nThe slips come from using business combination habits: recording the items at fair value, expensing the legal fees separately, and sending the extra $20,000 to goodwill. In an asset acquisition, the whole cost lands on the assets.",
+          "followups": [
+            "What if a patent were part of the package?",
+            "How is the equipment depreciated?",
+            "What if the research could be used elsewhere?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-research-and-development-costs.iprd-asset-group.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides how much of the price hits profit today. Every dollar assigned to the equipment is spread over years; every dollar assigned to the research is gone at once. A company worried about this year's result would love to call the equipment worth more, so the shares have to rest on fair values someone can check.\n\nInventing goodwill would be worse. It would leave an asset on the books that stands for nothing, never amortized by a public company, until a later year took the loss that belonged to this one.",
+          "followups": [
+            "Who should estimate the fair values?",
+            "How is it decided that this isn't a business?",
+            "How does the split affect cash flow reporting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-research-and-development-costs.iprd-asset-group.card-plain": 1,
+        "bar-research-and-development-costs.iprd-asset-group.card-steps": 1,
+        "bar-research-and-development-costs.iprd-asset-group.card-matters": 1
+      }
+    }
+  ]
+}

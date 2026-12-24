@@ -1,0 +1,992 @@
+{
+  "chapter": "reg-tax-computation-and-credits",
+  "cards": [
+    {
+      "question": "reg-tax-computation-and-credits.marginal-vs-average-rate",
+      "hash": "aabd44daadec",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.marginal-vs-average-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Income tax fills buckets. The first $12,000 goes into a bucket taxed at 10%, and only what spills over goes into the next one, taxed at 12%. Reaching the second bucket never changes the tax on the first.\n\nThat gives two honest answers to \"what is your tax rate?\" The rate on the last bucket you reached is 12%, and it tells you what the next dollar will cost. The rate over everything is a blend of the two buckets, so it falls between 10% and 12%. Here it is 11.25%.",
+          "followups": [
+            "Can the average rate ever equal the marginal rate?",
+            "How many tax brackets are there?",
+            "Do these brackets apply to long-term capital gains?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.marginal-vs-average-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax the first bracket.** 10% × $12,000 = $1,200.\n2. **Find what falls in the next one.** $32,000 - $12,000 = $20,000.\n3. **Tax that part.** 12% × $20,000 = $2,400.\n4. **Add them.** $1,200 + $2,400 = **$3,600**.\n5. **Marginal rate.** The next dollar would still fall in the 12% bracket, so it is **12%**.\n6. **Average rate.** $3,600 ÷ $32,000 = **11.25%**.\n\nThe slip is to apply 12% to the whole $32,000, which gives $3,840. That taxes the first $12,000 at a rate that never applied to it.",
+          "followups": [
+            "What would the tax be on $60,000?",
+            "What if some of the income were qualified dividends?",
+            "How does filing status change the brackets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.marginal-vs-average-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People turn down overtime because \"it will push me into a higher bracket.\" It never leaves them worse off by itself: only the dollars inside the new bracket are taxed at the new rate, so a $1,000 raise here costs $120 and leaves $880.\n\nDecisions about the next dollar need the marginal rate. A $1,000 deduction saves this person $120, not the $112.50 that the average rate suggests. The average rate answers a different question: how much of the whole year's income went to tax. Mixing the two leads to bad estimates of what a raise, a deduction, or a second job is worth.",
+          "followups": [
+            "Is a credit's value affected by the marginal rate?",
+            "Are the bracket amounts the same every year?",
+            "Can a raise reduce credits as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.marginal-vs-average-rate.card-plain": 1,
+        "reg-tax-computation-and-credits.marginal-vs-average-rate.card-steps": 1,
+        "reg-tax-computation-and-credits.marginal-vs-average-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.qualified-dividend-stacking",
+      "hash": "e0eb82533051",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.qualified-dividend-stacking.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Qualified dividends get a kinder set of rates, starting at 0%. But the 0% rate is only for people whose income is below a certain level, so the law has to decide which income is counted first.\n\nIt puts wages and other ordinary income at the bottom of the stack and the dividends on top. Here ordinary income fills the space up to $44,000. That leaves $6,000 of room under the $50,000 line for dividends taxed at 0%. The rest of the dividends stick out above the line and are taxed at 15%.",
+          "followups": [
+            "What rate applies to nonqualified dividends?",
+            "Do long-term capital gains stack the same way?",
+            "When does the 20% rate apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.qualified-dividend-stacking.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Put ordinary income first.** It takes up the first $44,000.\n2. **Measure the room left at 0%.** $50,000 - $44,000 = $6,000.\n3. **Tax the dividends that fit.** $6,000 × 0% = $0.\n4. **Tax the rest at 15%.** $16,000 - $6,000 = $10,000, and $10,000 × 15% = **$1,500**.\n\nTotal taxable income is $44,000 + $16,000 = $60,000, which is $10,000 over the line, so the same $10,000 shows up either way.\n\nOne slip is to tax all $16,000 at 15%, for $2,400, because total income is above $50,000. Another is to start with the dividends and tax none of them.",
+          "followups": [
+            "What if ordinary income were $52,000?",
+            "How is the $44,000 of ordinary income taxed?",
+            "What if the dividends were not qualified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.qualified-dividend-stacking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taxing all of the dividends at 15% overcharges this person by $900. The opposite mistake, thinking that dividends are free because ordinary income is below the line, leaves $1,500 unpaid.\n\nThe stacking also creates a hidden cost. If this person, in the 12% bracket, earns $1,000 more in wages, they owe $120 on the wages, and the wages push $1,000 of dividends from 0% to 15%, for another $150. The raise really costs 27%. A retiree deciding how much to withdraw from an IRA faces the same trade, and the bracket table alone would not show it.",
+          "followups": [
+            "Which gains have rates above 20%?",
+            "Are short-term gains stacked on top too?",
+            "Does stacking apply under the AMT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.qualified-dividend-stacking.card-plain": 1,
+        "reg-tax-computation-and-credits.qualified-dividend-stacking.card-steps": 1,
+        "reg-tax-computation-and-credits.qualified-dividend-stacking.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.amt-formula",
+      "hash": "e78bc74c90ee",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.amt-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government runs two tax systems side by side. The regular one allows many breaks. The other one, the AMT, takes several of them away, gives most people one large exemption in exchange, and uses just two rates.\n\nYou figure your tax both ways and pay whichever is higher. The AMT line on the return is only the difference between them, added on top of the regular tax. Most people never see it, because the exemption covers what was added back. It bites those with big deductions or special income that the second system refuses to ignore.",
+          "followups": [
+            "Which items are added back?",
+            "When does the exemption phase out?",
+            "Can AMT paid be recovered later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.amt-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira files single, with regular taxable income of $150,000, regular tax of $28,600, and $90,000 of AMT adjustments. Suppose the exemption is $90,000 and there are no capital gains.\n\n- **AMTI:** $150,000 + $90,000 = $240,000\n- **After the exemption:** $240,000 - $90,000 = $150,000\n- **Tentative minimum tax:** 26% × $150,000 = $39,000\n- **AMT:** $39,000 - $28,600 = **$10,400**\n\nMira pays $28,600 of regular tax plus $10,400 of AMT, $39,000 in all. If the regular tax had been $40,000, the AMT would be zero, and Mira would simply pay the $40,000.",
+          "followups": [
+            "What if part of Mira's income were long-term gain?",
+            "What could produce $90,000 of adjustments?",
+            "When does the 28% rate start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.amt-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a second look, someone could pile up enough breaks to pay almost nothing on a large income. The AMT sets a floor, and the taxpayer who doesn't see it coming pays the difference.\n\nThe steps matter because the tentative tax is not the AMT. In a case where the tentative tax is $39,000 and the regular tax is $28,600, confusing the two adds $39,000 to the bill instead of $10,400. Forgetting the exemption does similar damage: at 26%, each $10,000 of exemption left out adds $2,600. A person planning a large option exercise or a big deduction should run both systems before December, not in April.",
+          "followups": [
+            "Why do capital gains keep their lower rates?",
+            "What is the minimum tax credit?",
+            "Is the AMT exemption the same for joint filers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.amt-formula.card-plain": 1,
+        "reg-tax-computation-and-credits.amt-formula.card-example": 1,
+        "reg-tax-computation-and-credits.amt-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.amt-disallowed-deductions",
+      "hash": "14dfa7af1399",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.amt-disallowed-deductions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The AMT keeps some tax breaks and strikes out others. Gifts to charity and the interest on a loan that bought your home stay. The standard deduction and the deduction for state and local taxes go.\n\nBond interest needs a closer look. When a city borrows for its own needs, the interest is tax-free under both systems. When it borrows on behalf of private businesses, such as for an airline's terminal, the interest is free under the regular tax but counted by the AMT. The regular tax tolerates that break, and the second system does not.",
+          "followups": [
+            "What other items are added back?",
+            "Are these add-backs permanent or timing differences?",
+            "Is all home mortgage interest allowed for the AMT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.amt-disallowed-deductions.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben has regular taxable income of $150,000 after itemizing. The year included:\n\n| Item | Amount | Added back? |\n|---|---:|---|\n| State and local taxes deducted | $20,000 | Yes |\n| Interest on the loan that bought the home | $12,000 | No |\n| Charitable gifts | $8,000 | No |\n| Private activity bond interest | $3,000 | Yes |\n| City general obligation bond interest | $5,000 | No |\n\nBen's AMTI is $150,000 + $20,000 + $3,000 = **$173,000**. Whether any AMT is due depends on what is left after the exemption, but only two of the five items move Ben toward it.",
+          "followups": [
+            "What if Ben had taken the standard deduction?",
+            "Would incentive stock options change Ben's AMTI?",
+            "Can Ben get these add-backs back in later years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.amt-disallowed-deductions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors buy municipal bonds for tax-free income, and some private activity bonds pay a bit more. For someone who owes AMT, that extra is an illusion: at 26%, $10,000 of the interest costs $2,600, which no one mentioned when the bond was sold.\n\nThese add-backs never reverse. AMT caused by the timing of a stock option can come back later as a credit, but AMT caused by state taxes, the standard deduction, or private bond interest is gone for good. A taxpayer who assumes that every AMT dollar will return some day is counting on money that isn't coming.",
+          "followups": [
+            "What is the difference between exclusion and deferral items?",
+            "How does the minimum tax credit work?",
+            "Does the exemption cover small add-backs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.amt-disallowed-deductions.card-plain": 1,
+        "reg-tax-computation-and-credits.amt-disallowed-deductions.card-example": 1,
+        "reg-tax-computation-and-credits.amt-disallowed-deductions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.iso-bargain-element",
+      "hash": "d2227379d981",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.iso-bargain-element.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An employee buys company stock for $10 a share when it is worth $35. They are $25,000 better off on paper, but they haven't sold anything. The regular tax waits and says nothing until the stock is sold.\n\nThe AMT does not wait. It treats the $25,000 discount as income in the year of the purchase, if the employee still owns the shares on December 31. If they sell before the year ends, the regular tax picks up the income that same year, so there is no gap left for the AMT to fill.",
+          "followups": [
+            "What is the basis of the shares for the AMT?",
+            "What happens when the shares are finally sold?",
+            "Do other stock options work this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.iso-bargain-element.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Discount per share.** $35 - $10 = $25.\n2. **Bargain element.** 1,000 × $25 = **$25,000**.\n3. **Check the shares at year-end.** They are still held, so the full $25,000 is added to regular taxable income in figuring AMTI.\n\nThe regular tax counts nothing at exercise. That leaves two basis figures for later: 1,000 × $10 = $10,000 for the regular tax, and $10,000 + $25,000 = $35,000 for the AMT.\n\nA frequent slip is to use the stock's price at year-end. The adjustment is fixed at exercise, so if the stock falls to $15 by December, it is still $25,000.",
+          "followups": [
+            "What if half the shares were sold in November?",
+            "How much AMT could $25,000 cause?",
+            "What if the shares are later sold at $50?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.iso-bargain-element.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Employees have owed tax on wealth they never touched. If the exemption is already used up, $25,000 at 26% is $6,500 of AMT, with no sale to pay it from. If the stock then crashes in January, the bill stays the same and the shares may not be worth enough to cover it.\n\nKnowing the rule in time gives the employee choices: exercise fewer shares, exercise early in the year and watch the price, or sell some before December 31. The AMT paid can return as a credit in later years, but only to someone who keeps track of it.",
+          "followups": [
+            "How is the minimum tax credit used later?",
+            "Why does selling in the same year avoid the adjustment?",
+            "Does the AMT exemption cover small exercises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.iso-bargain-element.card-plain": 1,
+        "reg-tax-computation-and-credits.iso-bargain-element.card-steps": 1,
+        "reg-tax-computation-and-credits.iso-bargain-element.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.credit-vs-deduction",
+      "hash": "a3be60e46fb1",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.credit-vs-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A deduction is a discount on the income you are taxed on. A credit is a discount on the tax itself, like money off at the register.\n\nWith a 24% rate, removing $1,000 from your income saves the 24 cents that each of those dollars would have cost, or $240. A $1,000 credit comes straight off the bill, so it saves the full $1,000. The deduction is also worth more to people with high rates, while the credit is worth the same to everyone who owes enough tax to use it.",
+          "followups": [
+            "What if I owe less tax than the credit?",
+            "Which expenses can be either a credit or a deduction?",
+            "How do phase-outs reduce a credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.credit-vs-deduction.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Credit.** It comes off the tax directly, so the saving is **$1,000**.\n2. **Deduction.** It lowers taxable income by $1,000, and that income would have been taxed at 24%: $1,000 × 24% = **$240**.\n3. **Compare.** $1,000 - $240 = $760 in favor of the credit.\n\nTurned around, a deduction would have to be about $4,167 to match the credit, since $1,000 ÷ 24% = $4,166.67.\n\nUse the marginal rate here, not the average one, because the deduction removes the last dollars of income. And remember that a nonrefundable credit saves the full amount only if there is at least $1,000 of tax to reduce.",
+          "followups": [
+            "What would the deduction save at a 12% rate?",
+            "What if the $1,000 deduction crosses two brackets?",
+            "Are refundable credits worth more than nonrefundable ones?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.credit-vs-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It's deductible\" makes spending sound free. For someone in the 24% bracket, a $1,000 deductible purchase still costs $760, so buying something unneeded for the deduction loses money.\n\nThe difference also decides real choices on the return. Foreign taxes, for example, can be taken as a credit or a deduction. On $1,000 of foreign tax, picking the deduction when the credit is fully available gives up $760. And for lawmakers it decides who gains: a deduction gives the most to people with the highest rates, while a credit gives a cashier and a surgeon the same amount.",
+          "followups": [
+            "Which credits can produce a refund?",
+            "Does a deduction help someone who owes no tax?",
+            "Are all deductions worth the marginal rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.credit-vs-deduction.card-plain": 1,
+        "reg-tax-computation-and-credits.credit-vs-deduction.card-steps": 1,
+        "reg-tax-computation-and-credits.credit-vs-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.refundable-vs-nonrefundable",
+      "hash": "ce4bdc0e3b07",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.refundable-vs-nonrefundable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A nonrefundable credit works like a store coupon. It can bring the price down to zero, but the store won't hand you cash for the part you didn't use. A refundable credit works like a gift card that pays out what is left.\n\nSo for people who owe plenty of tax, the two feel the same. For people who owe little or none, they are worlds apart: one is worth nothing, and the other arrives as a check. A few nonrefundable credits do let you save the unused part for a later year.",
+          "followups": [
+            "Which nonrefundable credits carry forward?",
+            "Which credits are partly refundable?",
+            "Which kind is subtracted from the tax first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.refundable-vs-nonrefundable.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex owes $600 of tax before credits and had no tax withheld.\n\n**With a $1,000 nonrefundable credit,** such as the lifetime learning credit, the tax drops to $0. The other $400 is lost, since that credit has no carryforward.\n\n**With a $1,000 refundable credit,** such as the premium tax credit, the first $600 pays the tax, and Alex gets a **$400 refund**.\n\nFor Jordan, who owes $5,000, either credit is worth the same $1,000. The difference shows only when the tax is smaller than the credit.",
+          "followups": [
+            "What if Alex had both credits?",
+            "Would withholding change Alex's refund?",
+            "What if the credit were 40% refundable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.refundable-vs-nonrefundable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Congress makes a credit refundable when it wants the money to reach people who earn too little to owe tax. If the earned income credit stopped at zero tax, it would miss many of the workers it was written for.\n\nFor a family, the label settles whether to expect a check. Someone with $300 of tax and a $2,000 nonrefundable credit saves $300, not $2,000, and should not spend the difference in advance. People with no tax at all sometimes skip filing altogether, and leave behind a refundable credit that would have been paid to them in cash.",
+          "followups": [
+            "Is the child tax credit refundable?",
+            "How much of the adoption credit is refundable?",
+            "How are refundable credits treated on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.refundable-vs-nonrefundable.card-plain": 1,
+        "reg-tax-computation-and-credits.refundable-vs-nonrefundable.card-example": 1,
+        "reg-tax-computation-and-credits.refundable-vs-nonrefundable.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.refundable-credits",
+      "hash": "cb3d4a056174",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.refundable-credits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each of these credits has a purpose, and the purpose hints at whether it pays out in cash. The earned income credit tops up low wages, and the premium tax credit helps people buy health insurance. Both have to reach people who may owe no tax, so both are paid in full.\n\nThe credits for night classes, child care, and an older dependent are meant to trim the bill of someone who already owes. Once the bill is zero, they stop. A few others sit in between, with part paid out and the rest used only against tax.",
+          "followups": [
+            "How much of the American opportunity credit is refundable?",
+            "What is the refundable part of the child tax credit called?",
+            "Can unused adoption credit be carried forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.refundable-credits.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley owes $700 of tax before credits and qualifies for two of them: a $900 lifetime learning credit and a $1,300 premium tax credit, none of it paid in advance.\n\nThe lifetime learning credit is nonrefundable. It wipes out the $700, and the other $200 is lost.\n\nThe premium tax credit is refundable. No tax is left for it to reduce, so Riley receives the whole **$1,300**, plus any tax withheld during the year.\n\nHad both been nonrefundable, Riley would owe nothing and receive nothing.",
+          "followups": [
+            "What if the premium credit was paid in advance?",
+            "Would an American opportunity credit have helped Riley more?",
+            "Why isn't the $200 carried forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.refundable-credits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting a credit wrongly changes the refund by its full unused amount. A parent with no tax and $1,200 of child and dependent care credit gets nothing from it, whatever the day care cost. If a preparer promises a $1,200 check, the client finds out only when it does not come.\n\nIt matters even more in the other direction. The earned income credit can be worth thousands of dollars to a family, and it is paid even if no tax was owed or withheld. A worker who doesn't file because \"I don't owe anything\" gives that money up.",
+          "followups": [
+            "What happens to excess advance premium credit?",
+            "Who can claim the earned income credit?",
+            "In what order are the two kinds applied?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.refundable-credits.card-plain": 1,
+        "reg-tax-computation-and-credits.refundable-credits.card-example": 1,
+        "reg-tax-computation-and-credits.refundable-credits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.credit-order-computation",
+      "hash": "6c19dceaade3",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.credit-order-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Use the coupons first and the cash last. Nonrefundable credits are coupons, good only against the tax bill, so they are applied while there is still a bill to pay. Refundable credits work like money already paid in, so whatever isn't needed comes back.\n\nIn this case the coupons were worth more than the bill. They covered all $1,500, and $500 of them went to waste. With nothing left to pay, the $800 of \"cash\" is returned untouched.",
+          "followups": [
+            "What if the $2,000 of credits had a carryforward?",
+            "Where does withholding fit in?",
+            "How is a partly refundable credit split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.credit-order-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Apply the nonrefundable credits.** $1,500 of tax less up to $2,000 of credits is $0. Only $1,500 is used.\n2. **See what is lost.** $2,000 - $1,500 = $500, with no carryforward.\n3. **Treat the refundable credits as payments.** Payments of $800 less tax of $0 = a refund of **$800**.\n\nThe slip is to add the credits together: $2,000 + $800 - $1,500 = $1,300. That would pay out the $500 of nonrefundable credit in cash, which is the one thing it can't do.\n\nAny tax withheld would simply be added to the $800.",
+          "followups": [
+            "What if the tax had been $2,300?",
+            "What if $300 had been withheld?",
+            "What if the refundable credits were applied first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.credit-order-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The order helps the taxpayer. If the $800 of refundable credits were used first, they would cut the tax to $700, the nonrefundable credits would finish it off, and there would be no refund at all. Using the credits that can't be paid out first saves the ones that can.\n\nIt also shows where money is slipping away. This family wastes $500 of credit because its tax is too low. If part of it came from an expense whose timing they control, such as a tuition payment, making it in a year with more tax would turn the waste into savings.",
+          "followups": [
+            "Which nonrefundable credits are lost if unused?",
+            "Which nonrefundable credits have a carryforward?",
+            "Are advance premium credits handled the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.credit-order-computation.card-plain": 1,
+        "reg-tax-computation-and-credits.credit-order-computation.card-steps": 1,
+        "reg-tax-computation-and-credits.credit-order-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.child-tax-credit-phase-out",
+      "hash": "2a894b9489a5",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The child tax credit shrinks for higher incomes, and it does so in stair steps rather than smoothly. Each time income climbs another $1,000 past the line, $50 of the credit goes. Setting foot on a step costs the whole $50, even if you are only a few dollars onto it.\n\nThis parent is $11,300 over the $200,000 line: eleven full steps, and $300 onto the twelfth. That counts as twelve, so $600 of the credit is gone.",
+          "followups": [
+            "What is the line for married couples?",
+            "At what income is the credit gone?",
+            "Is part of the remaining credit refundable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Excess over the threshold.** $211,300 - $200,000 = $11,300.\n2. **Count the steps.** $11,300 ÷ $1,000 = 11.3, which rounds **up** to 12.\n3. **Reduction.** 12 × $50 = $600.\n4. **Credit allowed.** $2,200 - $600 = **$1,600**.\n\nRounding down is the usual slip: 11 steps give a $550 reduction and a $1,650 credit. So does treating the rule as a flat 5%, which gives $565. The words \"or part of $1,000\" mean that any leftover amount counts as a whole step.\n\nCheck the filing status before starting, since a joint return would have no reduction at this income.",
+          "followups": [
+            "What if MAGI were exactly $211,000?",
+            "What if there were two children?",
+            "What if the child had turned 17 this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For parents above the line, extra income costs more than the bracket says. Every $1,000 takes $50 of credit, so the true rate is 5 points higher than the one in the table. With one child and a $2,200 credit, it is all gone once MAGI passes $243,000.\n\nThe $200,000 line is written into the statute and does not rise with inflation, so raises push more families over it each year. A parent whose paycheck still assumes the full credit has too little withheld, and finds out in April. A year-end bonus is a common cause.",
+          "followups": [
+            "What counts in MAGI for this credit?",
+            "Does the $500 credit phase out too?",
+            "Why do some thresholds never change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-plain": 1,
+        "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-steps": 1,
+        "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.credit-for-other-dependents",
+      "hash": "a69abb8c4867",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.credit-for-other-dependents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The larger child credit is for young children, and it ends in the year a child turns 17. Families still support other people, though: teenagers, college students, aging parents. For each of them there is a smaller, flat credit of $500.\n\nIt is a consolation prize with a catch. It can lower the tax you owe, but it can't be paid out as a refund. Age is measured on December 31, so a child who turns 17 in the last week of the year counts as 17 for the whole year.",
+          "followups": [
+            "What if a young child has no Social Security number?",
+            "What if a 17-year-old turns 18 next year?",
+            "Does this credit phase out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.credit-for-other-dependents.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam files as head of household, with MAGI of $90,000, and supports three dependents: a child age 12, a child who turned 17 in October, and Sam's mother. Suppose the child tax credit is $2,200.\n\n- **The 12-year-old:** $2,200, assuming a valid Social Security number.\n- **The 17-year-old:** $500, because the child was not under 17 at year-end.\n- **Sam's mother:** $500.\n\nSam's credits come to $2,200 + $500 + $500 = **$3,200**. If Sam's tax were only $700, the $500 credits could do no more than help bring it to zero.",
+          "followups": [
+            "What if the older child had turned 17 in January?",
+            "Which part of Sam's credits could be refunded?",
+            "What if Sam's MAGI were $205,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.credit-for-other-dependents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A birthday can raise a family's tax by $1,700. In the year a child turns 17, a $2,200 credit becomes $500, and nothing about the family's income or costs has changed. Parents who never updated their withholding find the shortfall when they file.\n\nPeople also miss the $500 itself. Someone who supports an elderly parent may never think of a \"child\" credit and leave it unclaimed every year. The opposite mistake, claiming the larger credit for a 17-year-old, brings a notice asking for the $1,700 back with interest.",
+          "followups": [
+            "When does the child tax credit phase out?",
+            "Is a college student eligible for the $500 credit?",
+            "Can the $500 credit ever be refunded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.credit-for-other-dependents.card-plain": 1,
+        "reg-tax-computation-and-credits.credit-for-other-dependents.card-example": 1,
+        "reg-tax-computation-and-credits.credit-for-other-dependents.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.care-credit-qualifying-individual",
+      "hash": "10c706acd4e7",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This credit is for a cost of going to work. If you could not hold a job without paying somebody to watch your child, that payment is almost a work expense, and the law gives part of it back.\n\nThat explains both limits. The person has to need looking after: a child under 13, or a spouse or dependent who can't care for themselves. And the care has to free you to work or to look for work. A sitter on a Tuesday afternoon while you are in the office counts. The same sitter on a Saturday night out does not.",
+          "followups": [
+            "Which kinds of care count?",
+            "How much of the cost is counted?",
+            "What if one spouse is a student?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava is a single parent who works full time and pays for three things:\n\n- $2,400 for after-school care for a 9-year-old: **counts**, since the child is under 13 and Ava is at work.\n- $700 for evening sitters while Ava goes out with friends: **does not count**, because it has nothing to do with work.\n- $1,500 for a day program for a healthy 14-year-old: **does not count**, because the child is too old.\n\nAva's expenses for the credit are $2,400. If Ava also paid an aide to stay with a disabled father who is Ava's dependent, that would count too.",
+          "followups": [
+            "What rate applies to Ava's $2,400?",
+            "What if Ava were looking for a job?",
+            "Does employer assistance reduce the $2,400?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Working parents of young children may spend thousands of dollars before they earn the first one. At a 35% rate, $3,000 of day care returns $1,050, which can decide whether a second job is worth taking.\n\nTwo groups tend to get it wrong. Some claim everything they paid a sitter, evenings and weekends included, and have to repay part of the credit when asked for records. Others never claim at all, because they think it is only for children. Someone who pays for care of a disabled spouse in order to keep a job qualifies, and may be missing it every year.",
+          "followups": [
+            "Is this credit refundable?",
+            "Must both spouses work to claim it?",
+            "What does the credit rate depend on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-plain": 1,
+        "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-example": 1,
+        "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.care-credit-expense-limit",
+      "hash": "a5382da1dc2a",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.care-credit-expense-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The credit returns part of what you spend on care so that you can work, but it won't count spending without end. Three ceilings apply, and the lowest one wins: what you really paid, a set limit for the number of children, and what the lower-paid parent earned.\n\nThe last one follows from the purpose. If one parent earns $5,000, care that costs $9,000 isn't mainly paying for that job, so only $5,000 of it is counted. The credit is then a percentage of that amount.",
+          "followups": [
+            "What if the lower earner is a full-time student?",
+            "How is the 35% rate set?",
+            "Do the limits rise with three children?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.care-credit-expense-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What was paid:** $9,000.\n2. **The dollar limit** for two or more children: $6,000.\n3. **The lower-earning spouse's income:** $5,000.\n4. **Take the smallest:** $5,000.\n5. **Apply the rate:** $5,000 × 35% = **$1,750**.\n\nThe slip is to stop at the $6,000 limit, which gives $2,100. On a joint return, always look at both spouses' earnings, because the smaller one can be the real ceiling.\n\nA second slip is to use the couple's combined income of $90,000. Combined income helps set the rate, not the expense limit.",
+          "followups": [
+            "What if there were only one child?",
+            "What if the lower earner made $30,000?",
+            "What if the employer paid $2,000 of the care?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.care-credit-expense-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A part-time job can come with a disappointing sum. This couple pays $9,000 for care so that one of them can earn $5,000, and the credit gives back only $1,750. Someone who expected 35% of $9,000, or $3,150, planned on $1,400 that will never arrive.\n\nThe ceiling works against another surprise as well. Money that an employer's plan pays tax-free toward care reduces what counts here, so the same $5,000 of day care can't earn both benefits. A family with access to such a plan has to choose, and its tax rate decides which choice is better.",
+          "followups": [
+            "Which kinds of care expenses qualify?",
+            "How low can the credit rate go?",
+            "What if one spouse had no earnings at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.care-credit-expense-limit.card-plain": 1,
+        "reg-tax-computation-and-credits.care-credit-expense-limit.card-steps": 1,
+        "reg-tax-computation-and-credits.care-credit-expense-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.qualifying-care-expenses",
+      "hash": "c2fcfbf99f41",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.qualifying-care-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the money is buying: someone to look after the child while you work, or something else. A day camp and a preschool mainly watch the child during working hours, so they count.\n\nAn overnight camp goes past what a job requires, since nobody works through the night all week, so none of it counts. School from kindergarten on is education, which parents pay for whether or not they work. What a child needs around the school day is different: before-school and after-school programs are care, and they do count.",
+          "followups": [
+            "Does a nanny at home count?",
+            "Can part of an overnight camp's cost count?",
+            "Is private kindergarten ever allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.qualifying-care-expenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira, a single parent with a full-time job and AGI of $60,000, pays for two children:\n\n- $4,000 for preschool for the 4-year-old: **counts**\n- $1,500 for summer day camps for the 8-year-old: **counts**\n- $2,000 for an overnight soccer camp: **does not count**\n- $6,000 of tuition for second grade: **does not count**\n\nThe qualifying total is $4,000 + $1,500 = $5,500, under the $6,000 limit for two children. At a 35% rate, Mira's credit is $5,500 × 35% = **$1,925**, although the bills came to $13,500.",
+          "followups": [
+            "What if the 8-year-old attended an after-school program?",
+            "What if Mira paid $3,000 for day camps?",
+            "Why is Mira's rate 35%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.qualifying-care-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Parents choose summer plans partly on cost, and the tax result differs sharply. At a 35% rate, $2,000 of day camp returns $700, while $2,000 of overnight camp returns nothing.\n\nSchool bills need splitting. A private school may charge one amount for tuition and after-school care together, and only the care counts. A parent who claims the whole bill has to repay part of the credit with interest, and one who claims none of it loses money too. A separate line on the invoice solves both problems, so it is worth asking the school for one.",
+          "followups": [
+            "What are the dollar limits on expenses?",
+            "Can payments to a relative qualify?",
+            "Up to what age does a child count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.qualifying-care-expenses.card-plain": 1,
+        "reg-tax-computation-and-credits.qualifying-care-expenses.card-example": 1,
+        "reg-tax-computation-and-credits.qualifying-care-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.care-paid-to-relatives",
+      "hash": "d4d281474b51",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.care-paid-to-relatives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying a grandparent to mind the kids is a real cost. Paying your spouse, or your own 16-year-old, mostly moves money around inside one household. The law gives credit for the first and not for the second.\n\nThe line is drawn by who depends on whom. Spouses, anyone you or your spouse can claim as a dependent, and your own child under 19 are treated as part of the household. A grandparent who supports themselves is on the other side of the line, even if they live in the spare bedroom.",
+          "followups": [
+            "What about paying a niece or an aunt?",
+            "Is a 20-year-old child ever allowed?",
+            "Does it matter if the grandparent lives with us?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.care-paid-to-relatives.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, a single parent, works full time and needs after-school care for a 6-year-old. During the year, Dana pays:\n\n- $1,500 to Dana's own 17-year-old, who watches the child on Mondays and Tuesdays\n- $2,500 to Dana's mother, who lives with them but supports herself and is not Dana's dependent\n\nOnly the **$2,500** counts. The older child is under 19, so the $1,500 is out, even though the work was real and the pay was fair.\n\nIf Dana's mother were Dana's dependent, her $2,500 would not count either, and there would be no credit.",
+          "followups": [
+            "What credit does Dana get on the $2,500?",
+            "What if the older child were 19 and self-supporting?",
+            "What if Dana paid an unrelated neighbor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.care-paid-to-relatives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Otherwise a family could call an allowance \"child care\" and collect up to half of it from the government. The rule closes that door, and it catches some honest families along the way.\n\nTake a parent in the 35% range who pays a teenage daughter $3,000 to watch her little brother. The parent expects $1,050 and gets nothing. The same $3,000 paid to a grandparent who is not a dependent would have earned the whole credit. The choice has to be made before the money is spent, and an improper claim must be repaid with interest.",
+          "followups": [
+            "What is the most that could count for one child?",
+            "Does it matter where the care takes place?",
+            "Do preschool payments count as care?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.care-paid-to-relatives.card-plain": 1,
+        "reg-tax-computation-and-credits.care-paid-to-relatives.card-example": 1,
+        "reg-tax-computation-and-credits.care-paid-to-relatives.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.student-spouse-deemed-income",
+      "hash": "671548e40d28",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.student-spouse-deemed-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The care credit is limited by what the lower-paid parent earns. A parent in school full time earns nothing, so the credit would vanish just when the family needs day care most. To prevent that, the law pretends that the student has a small paycheck: $250 a month with one child in care, or $500 with two or more.\n\nThe paycheck is imaginary. Nobody pays tax on it and nobody receives it. It only sets the ceiling. Ten months of school with two children makes the ceiling $5,000.",
+          "followups": [
+            "What if the student also has a part-time job?",
+            "Does this apply to a disabled spouse?",
+            "What if both spouses are students?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.student-spouse-deemed-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that the spouse is a student.** Full time for 10 months is more than the five-month minimum.\n2. **Choose the monthly amount.** Two children means $500.\n3. **Multiply.** 10 × $500 = **$5,000**.\n\nThe $5,000 then competes with the other limits. If the couple paid at least $5,000 for care, and the other spouse earned more than that, the expenses that count are the smallest of the amount paid, the $6,000 limit, and $5,000. At a 35% rate, $5,000 gives a $1,750 credit.\n\nOne slip is to use $250 because there is one student. The amount depends on the number of people in care, not the number of students.",
+          "followups": [
+            "What would the answer be with one child?",
+            "What if the couple paid only $4,000 for care?",
+            "What if the student were enrolled for only four months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.student-spouse-deemed-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a family living on one income while the other parent retrains, this rule is the whole credit. Without it, the student's $0 of earnings would limit the expenses to $0. With it, two children in day care can bring $1,750 at a 35% rate.\n\nEnrollment details decide the result. A spouse who studies full time for only four months does not count as a student, and one who drops to part time gets nothing for those months. Preparers who see no W-2 for one spouse often skip the credit without asking what that spouse did all year, and the client loses it.",
+          "followups": [
+            "Do the deemed amounts rise with inflation?",
+            "What if the spouse is disabled rather than a student?",
+            "How do the three expense limits fit together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.student-spouse-deemed-income.card-plain": 1,
+        "reg-tax-computation-and-credits.student-spouse-deemed-income.card-steps": 1,
+        "reg-tax-computation-and-credits.student-spouse-deemed-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.earned-income-credit-rules",
+      "hash": "e03ecf02f1e6",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.earned-income-credit-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The earned income credit adds to the pay of people who work for low wages. Because it is meant for them, there are guards at the door.\n\nOne is for people with no children: they must be at least 25 and not yet 65, which keeps out most students and retirees. Someone who is 23 can qualify with a child, but not without one. The other guard looks at savings. A person with small wages but a lot of interest, dividends, or gains isn't who the credit is for, and going over the limit ends it completely, not bit by bit.",
+          "followups": [
+            "Does a 23-year-old parent qualify?",
+            "What decides the size of the credit?",
+            "Can married people filing separately claim it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.earned-income-credit-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the investment income limit is $12,000.\n\n**Kai** is 23, single, has no children, and earned $14,000. The wages are low enough, but Kai is under 25, so there is **no credit**. With a qualifying child, Kai's age would not matter.\n\n**Riley** is 34, has one qualifying child, and earned $20,000, but also received $13,000 of interest and dividends. That is over the limit, so Riley gets **no credit** at all, not a smaller one.\n\nHad Riley's investment income been $11,000, this limit would not stand in the way.",
+          "followups": [
+            "What if Kai turns 25 this year?",
+            "Does Riley still get the child tax credit?",
+            "What kinds of income count as investment income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.earned-income-credit-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a family with children, the credit can be worth several thousand dollars, paid in cash even if no tax is owed. That makes the investment limit a cliff. A worker who sells inherited stock for a gain a few dollars over the limit loses the entire credit for the year, and could have kept it by selling part of the stock in January.\n\nThe age rule matters to young workers who hear that \"low earners get a refund\" and count on it. At 23 with no child, the answer is zero, and a claim made anyway will be rejected or have to be repaid.",
+          "followups": [
+            "Why is the credit refundable?",
+            "Does filing status affect who qualifies?",
+            "What happens to the credit as wages rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.earned-income-credit-rules.card-plain": 1,
+        "reg-tax-computation-and-credits.earned-income-credit-rules.card-example": 1,
+        "reg-tax-computation-and-credits.earned-income-credit-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.american-opportunity-credit",
+      "hash": "2abed74bb2e5",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.american-opportunity-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government pays for the start of college generously and then more thinly: all of the first $2,000, a quarter of the next $2,000, and nothing after that. So a family gets most of the benefit from a modest bill, and spending more than $4,000 on one student adds nothing.\n\nIt also shares the credit with families who owe little tax. Forty cents of every credit dollar can be paid out even if no tax is owed. The other sixty can only reduce tax.",
+          "followups": [
+            "Which expenses count for this credit?",
+            "How many years can a student use it?",
+            "At what income does it phase out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.american-opportunity-credit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check eligibility.** A full-time sophomore is in the first four years and at least half time, and MAGI of $60,000 is below the $80,000 where the phase-out starts.\n2. **First $2,000 at 100%:** $2,000.\n3. **The rest at 25%:** $3,600 - $2,000 = $1,600, and 25% × $1,600 = $400.\n4. **Total credit:** $2,000 + $400 = **$2,400**.\n5. **Refundable part:** 40% × $2,400 = **$960**. The other $1,440 is nonrefundable.\n\nOne slip is to call $1,000 refundable automatically. That is only the maximum, reached when the credit is the full $2,500.",
+          "followups": [
+            "What if expenses were $5,000?",
+            "What if MAGI were $85,000?",
+            "What happens to the $1,440 if no tax is owed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.american-opportunity-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Families with little or no tax often assume that a tax credit can't help them. This one can: even if the parent owes nothing, $960 comes back as a refund. If they don't file, it is lost.\n\nThe formula also shows where a dollar does the most good. At $3,600 of expenses, another $400 of required books raises the credit by $100, to the $2,500 maximum, and books count even when bought from another store. Beyond $4,000, more spending adds nothing. Parents who forget the bookstore receipts leave that money behind.",
+          "followups": [
+            "How does the credit compare with the lifetime learning credit?",
+            "Do scholarships reduce the expenses?",
+            "What identification numbers must be on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.american-opportunity-credit.card-plain": 1,
+        "reg-tax-computation-and-credits.american-opportunity-credit.card-steps": 1,
+        "reg-tax-computation-and-credits.american-opportunity-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.aotc-vs-llc",
+      "hash": "047d05047c13",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.aotc-vs-llc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One credit is built for a young person working toward a degree, and the other for anybody who takes a class at any age. The first is generous but picky: four years only, at least half time, and in a degree program. The second is smaller and easygoing: one evening course is enough, for as many years as you like.\n\nThey also count differently. The first is figured separately for each student, so two children in college can mean two credits. The second has one ceiling for the whole tax return, however many people study.",
+          "followups": [
+            "Can one return claim both credits?",
+            "What are the income limits for each?",
+            "Does a drug conviction affect either credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.aotc-vs-llc.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, a single parent with MAGI of $70,000, claims two children in their first years of college as dependents. Each studies full time and has $4,000 of qualified expenses. Jordan also takes one evening course for work, which costs $1,500.\n\n- **AOTC for the children:** $2,000 + (25% × $2,000) = $2,500 each, or $5,000 in all, because the limit is per student.\n- **LLC for Jordan:** 20% × $1,500 = **$300**. One course is not half time, so the AOTC is out.\n\nWith the LLC alone, the three students together would have $9,500 of expenses and a credit of only $1,900.",
+          "followups": [
+            "How much of Jordan's AOTC is refundable?",
+            "What if one child were in a fifth year?",
+            "What if Jordan's MAGI were $95,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.aotc-vs-llc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong one costs real money. For a first-year student with $10,000 of expenses, the AOTC gives $2,500, of which $1,000 comes back even if no tax is owed. The LLC gives $2,000 at most, and nothing to a family with no tax.\n\nThe AOTC also runs out. A student who has used it for four years can't claim it for a fifth, and a return that tries will have the $2,500 taken back. The LLC is there for the years after that: a last semester, graduate school, or a course that keeps someone employable.",
+          "followups": [
+            "What counts as qualified expenses for each?",
+            "Do both need the taxpayer's Social Security number?",
+            "Who claims the credit for a dependent student?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.aotc-vs-llc.card-plain": 1,
+        "reg-tax-computation-and-credits.aotc-vs-llc.card-example": 1,
+        "reg-tax-computation-and-credits.aotc-vs-llc.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses",
+      "hash": "18e328fa09ec",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The credit rewards what the family itself pays for school. If the government or a scholarship already covered part of the bill tax-free, the family didn't bear that part, so it does not count.\n\nA loan is different, because it has to be paid back. A gift from a grandparent is the family's own money once it is given, and so are savings. Those dollars count even though they didn't come out of this year's paycheck. Only the Pell grant is truly someone else paying the bill.",
+          "followups": [
+            "Does a taxable scholarship reduce the expenses?",
+            "What about tuition paid by an employer?",
+            "Can money from a 529 plan count too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the bill:** $12,000.\n2. **Sort the sources.** The $3,000 Pell grant is tax-free educational assistance. The gift, the loan, and the savings are the family's own resources.\n3. **Subtract only the tax-free aid:** $12,000 - $3,000 = **$9,000**.\n\nAdding up the other three sources gives the same answer: $2,000 + $5,000 + $2,000 = $9,000.\n\nThe slip is to subtract the $2,000 gift because it also came from somebody else, which gives $7,000. A gift is not educational assistance, and it leaves the expenses alone. Subtracting the loan is the same kind of mistake.",
+          "followups": [
+            "What credit would $9,000 of expenses produce?",
+            "What if the employer had paid $4,000?",
+            "When do expenses paid by a loan count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both mistakes move the credit. With the lifetime learning credit, $9,000 of expenses gives 20% × $9,000 = $1,800. A family that ignores the grant claims $2,000 and has to give $200 back. One that wrongly takes out the gift, the loan, and the savings as well is left with nothing to claim.\n\nBorrowers often lose out through timing. They wait to claim the tuition until they start repaying the loan, years after leaving school, when no credit is allowed. The year that counts is the one in which the loan money paid the school.",
+          "followups": [
+            "Which education credit is better for this student?",
+            "Do veterans' benefits reduce the expenses?",
+            "Why can't a 529 distribution use the same expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses.card-plain": 1,
+        "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses.card-steps": 1,
+        "reg-tax-computation-and-credits.tax-free-aid-reduces-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-tax-computation-and-credits.education-credit-claimant",
+      "hash": "091edded7c97",
+      "answers": [
+        {
+          "id": "reg-tax-computation-and-credits.education-credit-claimant.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One student, one credit, one person who takes it. The law gives it to whoever claims the student as a dependent, and it doesn't matter whose bank account paid the school.\n\nSo if a daughter pays her own tuition from a summer job while her father claims her, the law pretends that he paid it. That can feel unfair to the one who wrote the check. But the alternative would be two people claiming the same $4,000, or endless arguments over whose dollars went to tuition.",
+          "followups": [
+            "What if nobody claims the student as a dependent?",
+            "Does the parent need the student's information?",
+            "What if a grandparent pays the school directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.education-credit-claimant.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, 20, is a full-time college sophomore who pays $4,000 of tuition from summer wages. Sam, a single parent with MAGI of $70,000, claims Riley as a dependent.\n\nSam is treated as having paid the $4,000 and takes an American opportunity credit of $2,000 + (25% × $2,000) = **$2,500**. Riley files a return for the summer job and gets **no** education credit.\n\nIf Riley were self-supporting, and Sam did not claim Riley, the credit would be Riley's to take, subject to Riley's own income and tax.",
+          "followups": [
+            "What if Sam's MAGI were $95,000?",
+            "Does Riley's own income affect Sam's credit?",
+            "How much of Sam's credit is refundable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-tax-computation-and-credits.education-credit-claimant.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Students often file first, using simple software, and take the credit for tuition they really did pay. The parent then claims the same student, and the two returns collide. One of them has to be amended, and the student may have already spent a refund that must be repaid.\n\nA second problem is quieter. If the parent who claims the student earns too much for the credit, nobody gets it: up to $2,500 disappears for that year, since the student can't take it either. Families should settle who claims the student before anyone files.",
+          "followups": [
+            "When does the parent's income end the credit?",
+            "Which education credit would the parent claim?",
+            "What if the student took out a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-tax-computation-and-credits.education-credit-claimant.card-plain": 1,
+        "reg-tax-computation-and-credits.education-credit-claimant.card-example": 1,
+        "reg-tax-computation-and-credits.education-credit-claimant.card-matters": 1
+      }
+    }
+  ]
+}

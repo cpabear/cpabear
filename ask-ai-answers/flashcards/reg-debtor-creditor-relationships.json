@@ -1,0 +1,1415 @@
+{
+  "chapter": "reg-debtor-creditor-relationships",
+  "cards": [
+    {
+      "question": "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection",
+      "hash": "88dbcdce82c6",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both people say, \"I'll pay if they don't.\" The difference is how hard the lender has to try first.\n\nA **surety** has in effect signed the loan too. If a payment is missed, the lender can phone the surety the next morning, and \"go and ask the borrower\" is no answer. A **guarantor of collection** has promised much less: come to me only after you have chased the borrower and come up empty. One stands beside the borrower, and the other stands at the end of a long line.",
+          "followups": [
+            "Which one is a guarantor of payment closer to?",
+            "What proves that the creditor failed to collect?",
+            "Does the promise have to be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. borrows $30,000 from Bear Bank and misses the payment due on June 1.\n\nIf Riley signed as **surety**, the bank can demand the money from Riley on June 2. It need not write to Cub again, sue Cub, or warn Riley first.\n\nIf Riley signed as **guarantor of collection**, the bank has to go after Cub first, for example by winning a judgment and finding nothing to seize. That could take a year. Only then does Riley have to pay, and only what the bank could not get from Cub.",
+          "followups": [
+            "What if Riley's document says \"guarantor of payment\"?",
+            "Can Riley recover the money from Cub?",
+            "What if Cub is already bankrupt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who helps a relative get a loan often believes that they are a backup, to be called only if all else fails. If the form says \"surety\" or \"guarantor of payment,\" they are first in line with the borrower and may have to find $30,000 within days, even though the borrower has money.\n\nFor the lender, the wording decides what the promise is worth. A guaranty of collection may bring nothing until a lawsuit has run its course, and the costs of that lawsuit come first. A single phrase separates quick payment from a long wait.",
+          "followups": [
+            "What rights does a surety have after paying?",
+            "Which defenses can a surety raise?",
+            "What does primarily liable mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-plain": 1,
+        "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-example": 1,
+        "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.suretys-rights",
+      "hash": "e8c3a4a51f8d",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.suretys-rights.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A surety agrees to pay someone else's debt, not to give the borrower a present. The four rights help put the cost back where it belongs.\n\nBefore paying, the surety can ask a court to make the borrower pay what is due. After paying, it can bill the borrower. It can also take the lender's place and use whatever security the lender held. And if others signed as well, it can make them carry their share. One comes before payment, two are against the borrower, and one is against the fellow signers.",
+          "followups": [
+            "Which of these rights exist before payment?",
+            "What does \"step into the creditor's shoes\" mean?",
+            "How are co-sureties' shares worked out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.suretys-rights.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai signs as surety for Ava's $20,000 loan, which is also secured by Ava's boat. Ava stops paying, and Kai pays the bank the full $20,000.\n\nKai may demand **reimbursement** from Ava, but Ava has no cash. So **subrogation** is what helps: Kai now holds the bank's rights in the boat and can have it sold toward the $20,000, ahead of Ava's unsecured creditors.\n\nThere is no **contribution**, because nobody else signed. And **exoneration** is no longer useful. That was the step to take while the debt was due and Kai had not yet paid.",
+          "followups": [
+            "What if the boat brings only $12,000?",
+            "What if Dana had been a co-surety?",
+            "What if Kai had paid only half?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.suretys-rights.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The right to be repaid is only as good as the borrower's bank account, and a borrower who has defaulted seldom has much in it. A surety who knows only about reimbursement may end up as one more unpaid creditor.\n\nSubrogation is what turns that around. If the lender held a lien on equipment worth $15,000, the surety who paid can use it. A surety who does not ask what collateral the loan had may leave $15,000 on the table, while other creditors divide what should have come to them.",
+          "followups": [
+            "What if the creditor gave the collateral back?",
+            "Does a guarantor have these rights too?",
+            "What happens to these rights in the debtor's bankruptcy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.suretys-rights.card-plain": 1,
+        "reg-debtor-creditor-relationships.suretys-rights.card-example": 1,
+        "reg-debtor-creditor-relationships.suretys-rights.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.defenses-surety-cannot-use",
+      "hash": "c4d695cb7a5e",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.defenses-surety-cannot-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Why does a lender ask for a surety? Because the borrower might be young, broke, or bankrupt. If those same facts let the surety off, the promise would vanish exactly when it was needed. So they stay the borrower's private excuses.\n\nDefenses about the **deal** are different. If the debt was already paid, or the goods never came, nothing is owed, and a surety cannot owe more than the debt itself. Ask whether the defense says \"this person can't be made to pay\" or \"this money isn't owed.\" The surety can use only the second kind.",
+          "followups": [
+            "Which defenses belong to the surety alone?",
+            "What if the creditor tricked the surety into signing?",
+            "Must the creditor tell the surety about a default?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.defenses-surety-cannot-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells $4,000 of music equipment on credit to Sam, who is 17. Riley signs as surety. Sam disaffirms the contract because of age.\n\nSam is free, but Riley is **not**. Sam's age is personal to Sam, and it is probably why Panda wanted Riley's signature. Riley owes the $4,000. The answer would be the same if Sam had gone bankrupt.\n\nSuppose instead that Panda never delivered the equipment. Then nothing is owed for it. That is a defense on the contract itself, and Riley **can** use it.",
+          "followups": [
+            "Can Riley recover the $4,000 from Sam?",
+            "What if the equipment arrived broken?",
+            "What if Panda never told Riley that Sam stopped paying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.defenses-surety-cannot-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who sign for a friend often assume that the friend's bankruptcy will clear the debt for both. It clears it for the friend. The lender then turns to the surety for the whole balance, and the surety's claim against the friend may be wiped out along with the rest.\n\nFor lenders, this is the entire value of a surety. A business that extends credit to a young customer or a shaky company can do so because the surety cannot borrow the customer's excuses. If it could, the business would have to refuse the sale.",
+          "followups": [
+            "Which changes to the debt release a surety?",
+            "What happens if the creditor releases the debtor?",
+            "How does exoneration protect a surety early on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.defenses-surety-cannot-use.card-plain": 1,
+        "reg-debtor-creditor-relationships.defenses-surety-cannot-use.card-example": 1,
+        "reg-debtor-creditor-relationships.defenses-surety-cannot-use.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.modification-without-surety-consent",
+      "hash": "334e5c6923b1",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.modification-without-surety-consent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A surety agreed to stand behind **one particular** debt. If the lender and the borrower quietly change it, the surety is being asked to stand behind something it never agreed to.\n\nHow strictly that is judged depends on why the surety signed. A friend who signed as a favor gets full protection: change the deal in a way that matters, and the friend is out. A company that charges a fee for taking such risks is held to more. It must put up with changes that do not make its position materially riskier, because risk is the business it is in.",
+          "followups": [
+            "What kinds of change raise the risk materially?",
+            "Can a surety agree to changes in advance?",
+            "What if the creditor gives up collateral?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.modification-without-surety-consent.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owes Bear Bank $50,000. Two parties back the loan: Ben, a friend of the owner, for nothing, and Kodiak Surety Co., for a fee. Without asking either, the bank gives Polar three more months to pay.\n\n- **Ben is fully released.** Ben was unpaid, and the due date that Ben agreed to back has changed.\n- **Kodiak is still bound** if Polar is as sound as before, because the extra time did not materially increase Kodiak's risk.\n\nHad the bank also raised the loan to $90,000 without consent, Kodiak's risk would have grown sharply, and it would be released too.",
+          "followups": [
+            "What if Ben had agreed to the extension?",
+            "Does Ben's release affect Kodiak's share?",
+            "What if the change had lowered the interest rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.modification-without-surety-consent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender being kind to a struggling borrower can destroy its own safety net. It extends the due date, feels generous, and learns when the borrower finally fails that the friend who guaranteed the loan no longer owes anything. The fix is one signature: get the surety's consent before changing the terms.\n\nFor an unpaid surety, the rule can save a house or a pension. Before paying a demand, it is worth asking whether the loan is still the one they signed for. If it was reworked without them, they may owe nothing.",
+          "followups": [
+            "What other defenses does a surety have?",
+            "What happens when the creditor releases a co-surety?",
+            "Is a paid surety the same as an insurer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.modification-without-surety-consent.card-plain": 1,
+        "reg-debtor-creditor-relationships.modification-without-surety-consent.card-example": 1,
+        "reg-debtor-creditor-relationships.modification-without-surety-consent.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.co-surety-contribution",
+      "hash": "5d6f9d22d60c",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.co-surety-contribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three people promised to back the same loan, but not equally. A put up the most and C the least. When the loan fails, it is fair that each carries a slice that matches the size of the promise.\n\nThe lender does not have to care about those slices. It can take everything from A, who promised the full amount. Contribution is how the three sort it out afterward: A keeps its own slice and collects the other slices from the people who agreed to carry them.",
+          "followups": [
+            "Why can the lender collect it all from A?",
+            "What if B cannot pay?",
+            "What if the lender had released C?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.co-surety-contribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the maximums.** $90,000 + $60,000 + $30,000 = $180,000.\n2. **Find each fraction.** A is $90,000 of the $180,000, or one half. B is $60,000 of it, or one third. C is $30,000 of it, or one sixth.\n3. **Apply them to the loan.** A bears $90,000 ÷ 2 = $45,000. B bears $90,000 ÷ 3 = **$30,000**. C bears $90,000 ÷ 6 = **$15,000**.\n4. **Check.** A paid $90,000 and gets back $30,000 + $15,000 = $45,000, which leaves A with exactly its own $45,000 share.\n\nTwo slips are common: splitting the loan equally, at $30,000 each, and asking B for its $60,000 maximum. The maximums only set the proportions.",
+          "followups": [
+            "What if the unpaid balance were only $36,000?",
+            "What if A had paid only $40,000?",
+            "Can A also recover from the borrower?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.co-surety-contribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A has paid $90,000 for a loan it did not take out. Without contribution, B and C would escape simply because the lender picked A first, and lenders usually pick the richest. A surety who does not know about this right may bear $45,000 that belongs to others.\n\nIt also tells people what they are signing. Backing \"up to $30,000\" of a $90,000 loan sounds small, but the lender could still demand the full $30,000 from C, leaving C to collect the excess over its $15,000 share from the other two.",
+          "followups": [
+            "What are a surety's other rights?",
+            "How does releasing a co-surety affect the rest?",
+            "Can the co-sureties agree on different shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.co-surety-contribution.card-plain": 1,
+        "reg-debtor-creditor-relationships.co-surety-contribution.card-steps": 1,
+        "reg-debtor-creditor-relationships.co-surety-contribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.classifying-collateral",
+      "hash": "3edb60d77906",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.classifying-collateral.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Article 9 does not ask, \"What is it?\" It asks, \"What is this debtor doing with it?\" The same refrigerator changes class as it changes hands.\n\nIn the showroom it is there to be sold, so it is **inventory**. In a family's kitchen it is **consumer goods**. In an office break room it is part of running a business, so it is **equipment**. When a store sells it on credit and keeps a lien, the debtor is the buyer, and the buyer's use is the one that counts.",
+          "followups": [
+            "What is the fourth class of goods?",
+            "What if the buyer uses it for both home and work?",
+            "How are raw materials classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.classifying-collateral.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Electronics has a shipment of identical laptops, and sells two on credit, keeping a security interest in each.\n\n- The ones on the shelf are Koala's **inventory**.\n- Riley, a lawyer, buys one for the law office: **equipment**.\n- Mira buys one for the family to use at home: **consumer goods**.\n- The one at Koala's checkout counter, used to ring up sales, is Koala's own **equipment**.\n\nThe class has consequences. Koala's interest in Mira's laptop is perfected automatically. For Riley's, Koala has to file.",
+          "followups": [
+            "What if Mira later uses the laptop for a business?",
+            "What if Koala leased the laptops out?",
+            "Which priority rule applies to Riley's laptop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.classifying-collateral.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A store that gets the class wrong can lose its collateral. If it sells a $3,000 refrigerator to an office and does nothing further, thinking that \"household appliances are perfected automatically,\" its interest is unperfected. If the office goes bankrupt, the trustee takes the refrigerator, and the store lines up with the unsecured creditors.\n\nLenders face the same risk with priorities. The steps that put a late lender first for equipment are not the ones needed for inventory. The class has to be settled first, by asking the buyer how the goods will be used.",
+          "followups": [
+            "Which class allows automatic perfection?",
+            "How do the PMSI rules differ by class?",
+            "Do these classes apply to accounts receivable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.classifying-collateral.card-plain": 1,
+        "reg-debtor-creditor-relationships.classifying-collateral.card-example": 1,
+        "reg-debtor-creditor-relationships.classifying-collateral.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.attachment-requirements",
+      "hash": "06d058f377b4",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.attachment-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Attachment is the moment a lender's claim on specific property becomes real against the borrower. Three things have to line up, and each answers a natural question.\n\nHas the lender given anything? If no loan was made, there is nothing to secure. Does the borrower have the property? You cannot pledge what is not yours. Is there proof that the borrower agreed? Either a signed paper says so, or the lender is already holding the item, which speaks for itself. Whichever comes last sets the date.",
+          "followups": [
+            "What counts as giving value?",
+            "Can the agreement cover property bought later?",
+            "Does attachment protect against other creditors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.attachment-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. plans to buy a used truck.\n\n- June 1: Grizzly signs a security agreement giving Bear Bank an interest in the truck.\n- June 3: the bank lends Grizzly $25,000.\n- June 8: Grizzly buys the truck.\n\nThe interest attaches on **June 8**. Until then, Grizzly had no rights in the truck, although the paper was signed and the money lent.\n\nIf Grizzly had owned the truck all along, attachment would have come on June 3, when the bank gave value. Had it never signed anything and kept the truck itself, there would be no security interest at all.",
+          "followups": [
+            "What if the bank had promised the loan on June 1?",
+            "When would the interest be perfected?",
+            "What if Grizzly had handed the truck to the bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.attachment-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender with a missing step has only a promise to pay. It cannot repossess the truck, because the debtor never effectively pledged it, and it shares with the general creditors if the debtor fails. A $25,000 loan that everyone believed was secured turns out not to be.\n\nThe weak spot is usually the paper. A handshake that \"the truck is your security\" does nothing if the debtor keeps the truck. For the debtor, the same rule is protection: nobody can seize property on the strength of a claim that it was once mentioned as collateral.",
+          "followups": [
+            "What must the security agreement describe?",
+            "How is a financing statement different from this agreement?",
+            "What does an after-acquired property clause do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.attachment-requirements.card-plain": 1,
+        "reg-debtor-creditor-relationships.attachment-requirements.card-example": 1,
+        "reg-debtor-creditor-relationships.attachment-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.attachment-vs-perfection",
+      "hash": "e25f55e5ed92",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.attachment-vs-perfection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Attachment is a private matter between two people: you borrowed from me, and if you do not pay, I may take the machine. You know it, because you signed it.\n\nNobody else knows. The next lender sees an unburdened machine and lends against it. **Perfection** is how I tell the world, usually by a public filing. Once I have done that, others lend with their eyes open, and my claim holds against them. Without it, my claim is good against you, but it can lose to someone who had no warning.",
+          "followups": [
+            "What are the ways to perfect?",
+            "Can an unperfected creditor still repossess?",
+            "Which third parties does perfection protect against?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.attachment-vs-perfection.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Bank lends Cub Co. $40,000. Cub signs a security agreement covering its printing press. The bank forgets to file.\n\nIf Cub stops paying, the bank can take the press from Cub, because its interest **attached**.\n\nBut suppose Cub files for bankruptcy first. The trustee represents the creditors, and an unperfected interest does not hold up against the trustee. The bank loses its claim to the press and becomes an unsecured creditor for $40,000. A timely filing would have saved it.",
+          "followups": [
+            "What if the bank files the day after the bankruptcy?",
+            "What if another lender had filed on the press?",
+            "What if the bank had held the press itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.attachment-vs-perfection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An unperfected lender feels safe for years. The borrower pays, the paperwork sits in a drawer, and nothing goes wrong. The mistake appears only when the borrower fails, and by then other creditors or a trustee are at the door. A forgotten filing can turn a fully secured $40,000 loan into a few cents on the dollar.\n\nThe rule is fair to those others. They looked at the public record, saw nothing, and lent their money. Between a lender that kept its claim secret and one that relied on the record, the secret one bears the loss.",
+          "followups": [
+            "When does perfection happen if filing comes first?",
+            "Who wins between two unperfected creditors?",
+            "What does an unsecured creditor receive in bankruptcy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.attachment-vs-perfection.card-plain": 1,
+        "reg-debtor-creditor-relationships.attachment-vs-perfection.card-example": 1,
+        "reg-debtor-creditor-relationships.attachment-vs-perfection.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.security-interest-in-proceeds",
+      "hash": "caa7b1d60957",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A lender to a store knows that the goods will be sold. That is the point of a store. If its claim ended with each sale, its security would shrink every day the business did well.\n\nSo the claim follows the value. The boat leaves with the customer, and the lender's interest moves to whatever came in for it: a check, a deposit, or a trade-in. Nobody has to write this into the agreement, because it happens by law, as long as the money can still be traced back to the goods.",
+          "followups": [
+            "What happens if the money is mixed with other cash?",
+            "Does the customer take the goods free of the lien?",
+            "Is an account receivable also proceeds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Boats' inventory is subject to Bear Bank's perfected interest. The agreement says nothing about proceeds. Mira buys a boat for $18,000, giving Kodiak a $13,000 check and an old boat worth $5,000.\n\nMira owns the new boat free of the bank's interest. The bank's interest now covers the **check** and the **old boat**, because both are proceeds. If Kodiak deposits the check, it reaches the deposit too, as long as the money can be identified.\n\nWhen Kodiak fails the next week, the bank has a claim to that $18,000 of value ahead of the unsecured creditors.",
+          "followups": [
+            "What if Kodiak had already spent the $13,000?",
+            "What if the bank's interest had not been perfected?",
+            "What if Mira had bought on credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders finance showrooms full of goods that are meant to disappear. Without a claim on the proceeds, a dealer could sell everything on Saturday, bank the money, and leave the lender with an empty lot. Few would lend on those terms, and dealers would have much less to sell.\n\nThe weak point is tracing. A dealer in trouble may pour the sale money into a general account and pay the rent with it. Once the lender can no longer show which dollars came from its goods, its secured claim fades. That is why lenders often insist on a separate account.",
+          "followups": [
+            "What does identifiable mean?",
+            "Why do ordinary buyers take goods free of the lien?",
+            "How are deposit accounts themselves perfected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-plain": 1,
+        "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-example": 1,
+        "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.filing-before-attachment",
+      "hash": "0d1b682881dc",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.filing-before-attachment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Filing puts a sign on the fence that says, \"Bear Bank has a claim here.\" You may put up the sign before you have the claim. But the sign cannot make a claim that does not exist yet.\n\nSo on May 1, the public has a warning and the lender has nothing to protect. On May 10, the money and the signature arrive, the claim comes into being, and because the sign is already up, it is protected at once. Perfection needs both, so it dates from whichever comes second.",
+          "followups": [
+            "Why would a lender file early?",
+            "Which date decides priority against another lender?",
+            "What if the loan is never made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.filing-before-attachment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. applies to Bear Bank for a loan on its equipment. Bear Bank files on **March 1**, but the loan and the agreement come only on March 20. Meanwhile, Kodiak Bank lends on the same equipment and files on March 10.\n\nBear Bank is perfected on March 20, and Kodiak Bank on March 10. Yet **Bear Bank has priority**, because the test between them is the first to file **or** perfect, and Bear filed on March 1.\n\nKodiak could have seen that filing before it lent. An early filing reserves a place in line.",
+          "followups": [
+            "What if Bear Bank had filed on March 15?",
+            "What if neither bank had filed?",
+            "Can Polar object to a filing before the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.filing-before-attachment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender that lends first and files later leaves a gap. During it, another lender can file and move ahead, or the borrower can go bankrupt while the interest is unperfected, and the money is already out the door. Filing first closes the gap at almost no cost.\n\nFor the next lender, the lesson is to search the records and take every filing seriously, even if the borrower says, \"That loan never went through.\" If it goes through next week, the earlier filing still wins, and the newcomer is second for collateral that may cover only one loan.",
+          "followups": [
+            "What three things make an interest attach?",
+            "What does a financing statement contain?",
+            "Can perfection happen without filing at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.filing-before-attachment.card-plain": 1,
+        "reg-debtor-creditor-relationships.filing-before-attachment.card-example": 1,
+        "reg-debtor-creditor-relationships.filing-before-attachment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.money-and-deposit-accounts",
+      "hash": "615a81845134",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.money-and-deposit-accounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All four methods do one job: they let the world know, or make it obvious, that someone has a claim. The right method depends on how the property behaves.\n\nA machine sits still, so a public filing works. Cash moves from hand to hand with no record, so the only convincing sign is that the lender is holding it. A bank account cannot be held at all, so the lender needs power over it, which is **control**. And for a family's new sofa, the law spares the seller the trouble and perfects it by itself.",
+          "followups": [
+            "How does a lender get control of an account?",
+            "Which method is best for accounts receivable?",
+            "When is automatic perfection not available?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.money-and-deposit-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Bank lends to Panda Stores, taking three things as collateral: the inventory, the cash in the safe, and a savings account that Panda keeps at another bank. It files one financing statement listing all three.\n\n- **Inventory:** perfected by the filing.\n- **Cash:** not perfected. Bear Bank would have to take possession of it.\n- **Savings account:** not perfected. Bear Bank needs control of the account.\n\nIf Panda fails, Bear Bank can rely on its interest in the inventory, but it may lose the cash and the account to the trustee.",
+          "followups": [
+            "What if the account were at Bear Bank itself?",
+            "What if the account held money from inventory sales?",
+            "Does possession also work for the inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.money-and-deposit-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A filing that lists everything looks complete, and that is the trap. Cash and bank balances are often the most valuable collateral, since they need not be sold, and they are the ones a filing does not cover. A lender finds this out when the borrower is bankrupt and the trustee takes the account.\n\nBorrowers feel the effect too. A lender that insists on control can see, and may be able to freeze, the account that pays the wages. Knowing why the lender asks for it helps the borrower see what it is giving up.",
+          "followups": [
+            "Which method covers cryptocurrency?",
+            "What does perfection protect against?",
+            "Are sale proceeds in an account covered another way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.money-and-deposit-accounts.card-plain": 1,
+        "reg-debtor-creditor-relationships.money-and-deposit-accounts.card-example": 1,
+        "reg-debtor-creditor-relationships.money-and-deposit-accounts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.pmsi-automatic-perfection",
+      "hash": "24604f7e1f80",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A furniture store may sell hundreds of sofas a month on credit. If it had to file a public notice for each one, the paperwork could cost more than the profit. And nobody checks public records before lending against a family's sofa anyway.\n\nSo the law gives the seller a shortcut: if your credit bought a household item, your claim is perfected at once. For business goods, other lenders do check the records, so a filing is needed. For cars there is already a record, the title, and that is where the lien goes.",
+          "followups": [
+            "What makes a security interest a purchase money one?",
+            "Can a bank hold a PMSI, or only a store?",
+            "Is automatic perfection good against everyone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Appliances sells three things on credit, with signed security agreements.\n\n- A $1,200 refrigerator to Ava, for the kitchen at home: consumer goods. Koala is **perfected at once**, with no filing.\n- The same refrigerator to Bear Co., for its break room: equipment. Koala **must file**.\n- Koala's old delivery car to Ava, for family use: the car has a certificate of title, so the lien must be **noted on the title**.\n\nIf Koala does nothing more in any of the three, only the first is protected.",
+          "followups": [
+            "What if Ava sells the refrigerator to a neighbor?",
+            "What if Ava lied about using it at home?",
+            "What if a bank had lent Ava the $1,200?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The shortcut keeps household credit cheap, but it has a hole. If Ava sells the refrigerator to a neighbor who knows nothing of the lien and wants it for personal use, the neighbor takes it free, unless the store filed. For a $1,200 item, a store may accept that. For a $15,000 piano, a filing is worth the fee.\n\nThe larger losses come from stretching the shortcut. A seller of office machines that thinks it is protected automatically has no claim against the buyer's trustee, and may recover almost nothing on goods that it could have taken back.",
+          "followups": [
+            "What is a consumer-to-consumer sale?",
+            "How does a PMSI in equipment get priority?",
+            "What decides whether goods are consumer goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-plain": 1,
+        "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-example": 1,
+        "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.first-to-file-or-perfect",
+      "hash": "5373f79f58bb",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.first-to-file-or-perfect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two lenders were promised the same machine, and there is not enough machine for both. Who goes first?\n\nThe law rewards the one who warned the world. If both gave notice, the earlier notice wins, because the later lender could have looked and seen it. If only one gave notice, that one wins. If neither did, both were careless, and there is nothing to separate them except whose claim came into being first. So look for public notice before anything else, and compare private dates only when there is none.",
+          "followups": [
+            "What if the first lender filed before lending?",
+            "How does a purchase money interest change this?",
+            "Does knowing about the other lender matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.first-to-file-or-perfect.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. pledges the same $30,000 machine to two lenders. Neither has a purchase money interest.\n\n- January 5: Bank A lends, and Grizzly signs an agreement. A does not file.\n- February 10: Bank B lends, and Grizzly signs. B does not file either.\n\nAt this point, **A** has priority, because both are unperfected and A attached first.\n\n- February 12: Bank B files. Now **B** wins, as the only perfected party.\n- February 15: Bank A files. Both are perfected, but B filed first, so **B still wins**.\n\nA lent first and lost its place by waiting.",
+          "followups": [
+            "What does Bank A receive if the machine sells for $30,000?",
+            "What if Bank A had taken possession of the machine?",
+            "What if Grizzly filed for bankruptcy on February 11?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.first-to-file-or-perfect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Being second often means getting nothing. If the collateral brings $30,000 and the first lender is owed $28,000, the second lender sees $2,000, however large its loan was.\n\nThat is why a careful lender searches the filings before it lends, and files its own notice the same day, if not earlier. The rule also makes the search reliable. If an unfiled agreement from last year could jump ahead of a filed one, nobody could trust the public record, and every loan against business property would cost more to cover the risk.",
+          "followups": [
+            "Can a lender agree to go second?",
+            "How early can a creditor file?",
+            "Who wins against a buyer of the goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.first-to-file-or-perfect.card-plain": 1,
+        "reg-debtor-creditor-relationships.first-to-file-or-perfect.card-example": 1,
+        "reg-debtor-creditor-relationships.first-to-file-or-perfect.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment",
+      "hash": "75629772bffd",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A lender already has a claim on everything the company owns, now or later. A seller then supplies something new on credit. It seems fair that the seller should come first on the very thing it supplied, since without it, the company would not have the item at all.\n\nThe conditions differ because the goods differ. A machine arrives once and stays, so 20 days to file does no harm. Inventory comes and goes, and the earlier lender keeps advancing money against it. That lender has to be warned **before** it lends more on goods it does not come first on.",
+          "followups": [
+            "What makes an interest a PMSI?",
+            "What happens if the seller misses the deadline?",
+            "Which rule applies to consumer goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Bank has a perfected interest in all of Cub Co.'s inventory and equipment, now owned or later acquired. On June 1, Panda Supply delivers two things to Cub on credit and keeps a security interest in each: bicycles for resale and a forklift for the warehouse. Panda files on June 12 and tells no one.\n\n- **Forklift** (equipment): filed 11 days after delivery, within 20. **Panda comes first.**\n- **Bicycles** (inventory): Panda had to be perfected by June 1 and to have notified Bear Bank. It did neither. **Bear Bank comes first.**",
+          "followups": [
+            "What if Panda had filed on June 25?",
+            "What if Panda had filed on May 30 without notice?",
+            "Is Panda's interest in the bicycles still worth anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A supplier that ships $50,000 of goods on credit may assume that it can take them back if the store fails. If it files a week after delivery, or never writes to the store's bank, the bank's older claim covers those goods too. The supplier ends up having paid to increase the bank's security.\n\nBanks count on the notice for the opposite reason. If the store's shelves are full, a bank may lend more, believing that the goods stand behind its loan. The letter tells it which ones do not.",
+          "followups": [
+            "When is a PMSI perfected automatically?",
+            "What does an after-acquired property clause cover?",
+            "What is the usual priority rule without a PMSI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-plain": 1,
+        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-example": 1,
+        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.ordinary-course-buyer",
+      "hash": "5dc8e5c55afe",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.ordinary-course-buyer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody walks into a shop and asks to see its loan documents. You choose a piano, pay, and take it home, and you expect it to be yours.\n\nThe shop's lender knows this too. It lent money so that the shop could buy goods and **sell** them, so it can hardly complain when that happens. The law gives you the piano free of the shop's debts and leaves the lender with a claim on the money you paid. Everyone gets what they bargained for, as long as the shop hands over the cash.",
+          "followups": [
+            "What does \"ordinary course\" mean?",
+            "What if I knew that the shop had a lender?",
+            "Does this protect someone who buys from a neighbor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.ordinary-course-buyer.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Bank has a perfected interest in everything that Kodiak Music owns. Ben buys a piano from the showroom for $6,000. A month later Kodiak defaults, and the bank comes looking for its collateral.\n\nBen **keeps the piano**. It was sold in the normal way from Kodiak's inventory, and Kodiak itself had created the lien. The bank's claim is to the $6,000, if it can be traced.\n\nSuppose Ben had instead bought Kodiak's used delivery van. Kodiak is not in the business of selling vans, so Ben is not a buyer in the ordinary course, and the lien can follow the van.",
+          "followups": [
+            "What if Kodiak had not delivered the piano yet?",
+            "What if a customer had pledged the piano before trading it in?",
+            "How should Ben have checked on the van?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.ordinary-course-buyer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this rule, a family could pay for a piano and lose it to the store's bank a month later, through no fault of theirs. Shoppers would have to search public filings before every large purchase, and retail trade would slow to a crawl.\n\nFor lenders, it moves the risk to the cash. A bank financing a dealer has to watch the sales money, because the goods themselves are gone for good once they are sold. A dealer that sells the stock and keeps quiet about it leaves the bank, not the customers, with the loss.",
+          "followups": [
+            "How does the lender reach the proceeds?",
+            "What are the consumer-to-consumer sale rules?",
+            "Does it matter that the lien was perfected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.ordinary-course-buyer.card-plain": 1,
+        "reg-debtor-creditor-relationships.ordinary-course-buyer.card-example": 1,
+        "reg-debtor-creditor-relationships.ordinary-course-buyer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.default-repossession-limits",
+      "hash": "91ce91bf996a",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.default-repossession-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a borrower stops paying, the lender may help itself to the collateral, but it may not act like a bandit or a careless owner.\n\nIt can take the truck quietly, but not with threats or by force. It cannot sell it to a friend for a song, because the price decides how much the borrower still owes. And it must say that a sale is coming, so that the borrower can find a better buyer or the money. Until the sale, paying off everything owed brings the property back.",
+          "followups": [
+            "What counts as a breach of the peace?",
+            "What makes a sale commercially reasonable?",
+            "Can the lender keep the collateral instead of selling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.default-repossession-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. defaults with $12,000 still owed on a truck worth $15,000. Bear Finance's agent finds it in an open lot at night and drives it away. No confrontation, so **no breach of the peace**. Had Cub's owner been standing in front of it, objecting, the agent would have had to leave and go to court.\n\nThe next morning, Bear sells the truck to its manager's cousin for $2,000 and tells Cub afterward. That fails twice: no notice, and not **commercially reasonable**.\n\nWith proper notice, Cub could have redeemed the truck by paying the $12,000 plus Bear's expenses.",
+          "followups": [
+            "What can Cub claim for the improper sale?",
+            "Could Cub redeem by paying only the missed payments?",
+            "Who gets the money if the truck sells for $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.default-repossession-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bad sale hurts the borrower twice. It loses property worth $15,000 and is then told that it still owes $10,000, because the truck \"only brought $2,000.\" The rules on notice and price keep a lender from creating that debt by its own carelessness.\n\nLenders pay for shortcuts as well. One whose agent shoves a borrower aside may face a claim for damages, and one that skips the notice can lose some or all of its right to collect what remains. An hour saved on the paperwork can cost more than the truck.",
+          "followups": [
+            "How are the sale proceeds divided?",
+            "What is a deficiency?",
+            "What special rule protects consumers who paid 60%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.default-repossession-limits.card-plain": 1,
+        "reg-debtor-creditor-relationships.default-repossession-limits.card-example": 1,
+        "reg-debtor-creditor-relationships.default-repossession-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.repossession-sale-proceeds",
+      "hash": "6b3161f4c56a",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lender's claim was only ever for what it was owed. The collateral was a guarantee, not a prize.\n\nSo the sale money goes through a short line. First come the costs of taking and selling the property, because without them there would be no sale. Then comes the loan. If anything is left, it is Panda's, since it was Panda's property that was sold. If the money had run out before the loan was paid, Panda would still owe the rest, because pledging property does not cancel the promise to pay.",
+          "followups": [
+            "What if a second lender had a claim too?",
+            "Why do the costs come before the loan?",
+            "What if the sale price was unfairly low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pay the costs first.** Repossession and sale cost $3,000: $46,000 - $3,000 = $43,000 left.\n2. **Pay the secured loan.** $43,000 - $40,000 = **$3,000**.\n3. **Give the rest to the debtor.** No junior secured party has made a demand, so Panda receives the $3,000 **surplus**.\n\nTo see the other outcome, suppose that the sale had brought $38,000. After costs, $38,000 - $3,000 = $35,000 goes to the loan, and Panda owes a **deficiency** of $40,000 - $35,000 = $5,000.\n\nThe usual slip is to compare the sale price with the loan directly and report a $6,000 surplus. The costs come off the top, so in effect the debtor pays them.",
+          "followups": [
+            "What if a junior creditor had demanded $2,000?",
+            "Can the lender keep the surplus as a fee?",
+            "What if Panda goes bankrupt owing the $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A debtor who has lost its equipment may be too discouraged to ask what it sold for. If it does not ask, a $3,000 surplus can go unnoticed. The money belongs to the debtor, and a lender that keeps it has taken more than it was owed.\n\nThe other mistake is to hand back the property and think that the debt is over. \"I gave them the truck\" does not end the loan. If the sale falls short, the borrower can still be sued for the difference, with no truck to show for it.",
+          "followups": [
+            "When can a lender keep the collateral in full satisfaction?",
+            "What makes a sale commercially reasonable?",
+            "Can the debtor stop the sale by paying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-plain": 1,
+        "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-steps": 1,
+        "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.involuntary-petition-creditors",
+      "hash": "f04b8d9635f1",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Creditors can sometimes push a debtor into bankruptcy, which is a drastic thing to do to someone. The headcount keeps a single angry creditor from doing it alone when many others are content to wait.\n\nIf there are a lot of creditors, at least three have to agree. If there are only a few, asking for three could make it impossible, so one will do. In both cases, enough money must be at stake, and the debtor generally has to be failing to pay its bills. A farmer or a charity cannot be forced in at all.",
+          "followups": [
+            "What is the minimum amount of the claims?",
+            "Which claims do not count toward the minimum?",
+            "Can creditors force a Chapter 13 case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has stopped paying its bills. It has 15 creditors. Polar Inc., owed $30,000 with no collateral, wants to force it into Chapter 7. Polar's claim is above the minimum on its own, but with 12 or more creditors, **two more must join**.\n\nIf Cub had only nine creditors, Polar could file **alone**.\n\nNow suppose that Polar's $30,000 is secured by equipment worth $28,000. Only the $2,000 above the collateral's value counts as unsecured, which is below the minimum. Even with nine creditors, Polar could not file by itself.",
+          "followups": [
+            "What if Cub disputes Polar's bill?",
+            "What if Cub were a nonprofit school?",
+            "What happens to Cub once the petition is filed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a debtor is paying one favorite creditor and stripping out its assets, waiting is dangerous. An involuntary petition stops the drain and lets a trustee recover some of what has gone, so all creditors share. Creditors who do not know that they need two partners may lose weeks to a petition that is thrown out, while the assets disappear.\n\nFor the debtor, the numbers are protection. News of a petition alone can scare off customers and suppliers. A business should not have to face that because one supplier with a grievance decided to make trouble.",
+          "followups": [
+            "What is a preference?",
+            "What does the automatic stay stop?",
+            "Can the debtor convert the case to Chapter 11?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-plain": 1,
+        "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-example": 1,
+        "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.automatic-stay-exceptions",
+      "hash": "4217aaf7f070",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Filing for bankruptcy blows a whistle, and everyone chasing the debtor for money has to stop where they are. That gives the debtor room to breathe, and it keeps the fastest creditor from grabbing everything.\n\nBut the whistle is about **debts**. It does not excuse a crime, so a prosecutor can carry on. And it does not leave a child without support while the paperwork is sorted out. Those two matter more than an orderly line of creditors, so they go on as if nothing had been filed.",
+          "followups": [
+            "When does the stay begin?",
+            "Can a secured creditor get permission to go ahead?",
+            "Which debts does the discharge later wipe out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan files for bankruptcy on Monday. That week:\n\n- A lender had planned to auction Jordan's house on Tuesday. It must **stop**.\n- A credit card company has a lawsuit set for Wednesday. It must **stop**.\n- Jordan's former spouse is collecting unpaid child support. That may **continue**.\n- Jordan is on trial for stealing from an employer. The trial **continues**.\n\nThe lender and the card company have not lost their claims. They have to bring them to the bankruptcy case and wait for their turn there.",
+          "followups": [
+            "What if the auction had taken place on Sunday?",
+            "Can the employer sue Jordan for the stolen money?",
+            "What if a creditor calls Jordan anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The timing can save a home. A petition filed on Monday stops a sale set for Tuesday, and one filed on Wednesday is too late. The stay needs no judge's order, which is why it works so quickly.\n\nA creditor that keeps calling, or lets a repossession go ahead because \"it was already scheduled,\" breaks federal law and can be made to pay for the harm. And a debtor who hopes that bankruptcy will pause child support is mistaken. Missing those payments will still bring enforcement, stay or no stay.",
+          "followups": [
+            "Which collection steps does the stay halt?",
+            "Does child support survive the discharge?",
+            "Does the stay protect a surety who signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-plain": 1,
+        "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-example": 1,
+        "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.chapters-7-11-13",
+      "hash": "2084127cc514",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.chapters-7-11-13.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each chapter answers a different question about a debtor who cannot pay.\n\nIs it time to stop? **Chapter 7** sells what there is, shares out the money, and closes the book. Is there a business worth saving? **Chapter 11** lets it keep running while it works out new terms with its creditors. Does a person have a steady paycheck that could pay off much of this over time? **Chapter 13** lets them keep their property and pay from future wages. One looks at what the debtor owns, and the other two at what it can still earn.",
+          "followups": [
+            "Which chapters can creditors force on a debtor?",
+            "Can an individual use Chapter 11?",
+            "What is a debtor in possession?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.chapters-7-11-13.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs a hotel that covers its daily costs but cannot meet the payments on an old loan. The business works, but the debt does not. **Chapter 11** lets Kodiak keep operating while it proposes a plan to restructure the loan.\n\nIf the hotel lost money every night even without the loan, there would be nothing to save, and **Chapter 7** would sell it off.\n\nDana, who works at the hotel, has a regular salary and is five months behind on a mortgage. **Chapter 13** lets Dana keep the house and catch up through a plan of three to five years. Kodiak, a company, could not use Chapter 13.",
+          "followups": [
+            "What if Dana lost the job during the plan?",
+            "What does a Chapter 7 trustee do with exempt property?",
+            "Who approves Kodiak's plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.chapters-7-11-13.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong chapter can lose what the debtor was trying to keep. Someone with home equity above the exemption who files under Chapter 7 may see the trustee sell the house, when a Chapter 13 plan would have let them keep it. A business that waits until the cash is gone may have nothing left to reorganize, so jobs that Chapter 11 could have saved are lost.\n\nCreditors see it from the other side. In a liquidation, they get a share of what the assets bring today. In a plan, they may get more, but later, and only if the debtor keeps earning.",
+          "followups": [
+            "What does the means test decide?",
+            "Does Chapter 7 give a corporation a discharge?",
+            "What property enters a Chapter 13 estate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.chapters-7-11-13.card-plain": 1,
+        "reg-debtor-creditor-relationships.chapters-7-11-13.card-example": 1,
+        "reg-debtor-creditor-relationships.chapters-7-11-13.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.means-test",
+      "hash": "57f5fc524a5f",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.means-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Chapter 7 wipes out debts quickly. That is meant for people who truly cannot pay, not for people who would rather not.\n\nThe means test sorts them. First, income: someone at or below the state's middle is let through. Above it, the question becomes how much is left after living costs, and whether that could repay a real part of the debts. If it could, the person is generally sent to Chapter 13, to pay what they can over a few years. The test is only for **individuals** whose debts are mostly personal ones.",
+          "followups": [
+            "Does the test apply to business debts?",
+            "What happens if the debtor fails it?",
+            "Can the presumption of abuse be overcome?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.means-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people want to file under Chapter 7.\n\n- **Ava** owes mostly on credit cards and earns well above the state median. After living costs, Ava could repay a good part of the debts. Ava does not pass and is steered to **Chapter 13**.\n- **Ben** has the same debts but earns less than the median. Ben does not face the test and may use Chapter 7.\n- **Mira** earns as much as Ava, but nearly all of Mira's debts come from a failed restaurant. They are not primarily consumer debts, so the test **does not apply**.",
+          "followups": [
+            "What if Ava's rent were very high?",
+            "What does Ava keep under Chapter 13?",
+            "What if Mira had run up credit cards as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.means-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The result can be worth tens of thousands of dollars. In Chapter 7, a debtor's future wages are out of reach, and most debts are gone in months. In Chapter 13, the same debtor may pay from every paycheck for up to five years.\n\nFor creditors, the test is what stops a high earner from running up cards and walking away. For someone considering bankruptcy, it means that the plan should not be built on Chapter 7 until income has been compared with the state median. Finding out after filing wastes fees and time.",
+          "followups": [
+            "What did the 2005 bankruptcy law change?",
+            "What is exempt property?",
+            "How long does a Chapter 13 plan last?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.means-test.card-plain": 1,
+        "reg-debtor-creditor-relationships.means-test.card-example": 1,
+        "reg-debtor-creditor-relationships.means-test.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.property-acquired-after-filing",
+      "hash": "1e49ea2e0e24",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.property-acquired-after-filing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Chapter 7 takes a photograph on the filing date. What the debtor owns in the picture goes to creditors, and what comes afterward is a fresh start. So new wages and a new lottery win belong to the debtor.\n\nThree kinds of property would be easy to game, though. A person who expects an inheritance, a divorce settlement, or a life insurance payment could file a week before it arrives. So for those three, the law keeps the shutter open for another **180 days**.",
+          "followups": [
+            "When exactly is the debtor \"entitled\" to an inheritance?",
+            "What if the lottery ticket was bought before filing?",
+            "Can the debtor claim an exemption for the inheritance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.property-acquired-after-filing.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam files under Chapter 7 on March 1. On July 15, Sam's parent dies, and Sam is the beneficiary of a $50,000 life insurance policy. In June, Sam had also earned a $4,000 bonus for work done that month.\n\nJuly 15 is 136 days after filing, inside the 180. The **$50,000 goes to the estate**, even if the insurer pays in November. The $4,000 bonus came from work done after filing, so Sam **keeps** it.\n\nIf the parent had died on October 15, 228 days after filing, Sam would keep the insurance money too.",
+          "followups": [
+            "What if Sam had filed under Chapter 13?",
+            "What if the bonus was for work done in February?",
+            "Must Sam tell the trustee about the policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.property-acquired-after-filing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone in the middle of a bankruptcy who inherits $50,000 may take it for a rescue, pay off a relative, and buy a car. If the death came within 180 days of filing, that money belonged to the creditors, and hiding or spending it can cost the debtor the discharge itself.\n\nThe date that counts is when the right arose, not when the check arrives, so a slow estate does not help. For creditors, these three exceptions are sometimes the only real money in the case.",
+          "followups": [
+            "What else is in the bankruptcy estate?",
+            "When can a discharge be denied?",
+            "Why are later wages left alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.property-acquired-after-filing.card-plain": 1,
+        "reg-debtor-creditor-relationships.property-acquired-after-filing.card-example": 1,
+        "reg-debtor-creditor-relationships.property-acquired-after-filing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.undersecured-creditor",
+      "hash": "4bb05b6d2fe2",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank was promised the equipment, and it gets the whole value of the equipment before anyone else. But the promise covers only what the equipment is worth. It cannot stretch to money that the equipment does not contain.\n\nSo the loan splits in two. Up to $35,000, the bank is a secured creditor at the front of the line. For the other $15,000, it is one more creditor with an unpaid bill, and stands with the rest behind the priority claims. That second part may bring very little.",
+          "followups": [
+            "What if the equipment were worth $60,000?",
+            "Who decides what the collateral is worth?",
+            "Can the $15,000 be discharged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the secured part.** It is limited to the collateral's value, so the bank gets **$35,000** from the equipment, ahead of all others.\n2. **Find the shortfall.** $50,000 - $35,000 = **$15,000**. This becomes a general unsecured claim.\n3. **Put it in line.** The $15,000 waits behind priority claims, such as support, administrative expenses, wages, and certain taxes, and then shares with the other general creditors.\n\nSuppose general creditors end up receiving 20 cents on the dollar. The bank would get 20% × $15,000 = $3,000 more, for $35,000 + $3,000 = $38,000 in all.\n\nThe slip is to treat the whole $50,000 as secured because a lien exists. A lien is worth no more than the property under it.",
+          "followups": [
+            "What if the general creditors receive nothing?",
+            "What if a surety had guaranteed the loan?",
+            "What if the bank had never perfected its interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender who says, \"We're secured,\" may be only partly right. Equipment that was worth $60,000 when the loan was made may bring $35,000 a few years later, and the gap is then nearly as risky as a loan with no collateral at all. That is why lenders keep checking values and ask for a cushion.\n\nThe other creditors gain from the split. If the bank could claim its full $50,000 first, it would reach into money meant for employees and suppliers. Instead, it has to stand in line for the last $15,000 like everyone else.",
+          "followups": [
+            "In what order are unsecured claims paid?",
+            "How does the shortfall affect preference rules?",
+            "What is a fully secured creditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.undersecured-creditor.card-plain": 1,
+        "reg-debtor-creditor-relationships.undersecured-creditor.card-steps": 1,
+        "reg-debtor-creditor-relationships.undersecured-creditor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.priority-of-unsecured-claims",
+      "hash": "b115a5b466ce",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is not enough money for everyone, so the law forms a line, and the order says something about who can least afford to lose.\n\nA former spouse and children come first. Next are the people who run the case, because without them nothing would be collected for anybody. Then workers who have not been paid for recent work. Then certain taxes. Ordinary lenders and suppliers come last: they chose to give credit and could have asked for security. Each group is paid in full before the next one sees a dollar.",
+          "followups": [
+            "Where do secured creditors fit in?",
+            "What happens within a class if money runs short?",
+            "What about customers who paid deposits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-example.v1",
+          "preset": "card-example",
+          "text": "After the secured creditors have taken their collateral, the trustee of Cub Co. has $60,000. The claims are:\n\n- Trustee's and lawyers' fees: $15,000\n- Wages from the last two months, all within the cap: $20,000\n- Priority taxes: $10,000\n- General creditors: $75,000\n\nThe first three classes are paid in full: $15,000 + $20,000 + $10,000 = $45,000. That leaves $60,000 - $45,000 = $15,000 for general claims of $75,000, so each general creditor gets **20 cents on the dollar**. A supplier owed $5,000 receives $1,000.",
+          "followups": [
+            "What if the trustee had only $30,000?",
+            "What if some wages were above the cap?",
+            "Would a tax from ten years ago have priority?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A supplier deciding whether to ship on credit to a shaky customer should picture this line. Its $5,000 invoice comes after the lawyers, the staff, and the tax authorities, and often gets nothing. Asking for cash on delivery, or for a security interest, takes it out of the line altogether.\n\nFor employees, the ranking can be the difference between a paycheck and a loss. But it reaches only wages earned within 180 days before filing, and only up to a cap. Anyone who let a boss run months behind, or who was owed a very large sum, joins the general creditors for the rest.",
+          "followups": [
+            "How are administrative expenses defined?",
+            "Which taxes receive priority?",
+            "How is an undersecured creditor's shortfall ranked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-plain": 1,
+        "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-example": 1,
+        "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.nondischargeable-debts",
+      "hash": "2637f33ea1e7",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.nondischargeable-debts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bankruptcy forgives most debts, but some have a reason not to be forgiven.\n\nSome protect people who depend on the debtor, such as children owed support. Some would reward bad behavior: a debt from a fraud, from hurting someone on purpose, or from a fine. Some are owed to the public, such as recent taxes and most student loans. And one is about fair play: a creditor who was never listed had no chance to take part, so the debt survives. If nobody was cheated and nobody special was hurt, the debt usually goes.",
+          "followups": [
+            "Which income taxes can be discharged?",
+            "What counts as undue hardship for student loans?",
+            "Can a debtor choose to keep paying a debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.nondischargeable-debts.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley receives a Chapter 7 discharge with these debts outstanding:\n\n- $18,000 of credit card debt from ordinary spending: **gone**.\n- $9,000 of overdue child support: **still owed**.\n- A $500 fine to the city: **still owed**.\n- A $4,000 medical bill that Riley forgot to list in the schedules: **still owed**.\n\nMedical bills are normally wiped out. This one survives because the hospital was left off the list. Riley leaves the case owing $9,000 + $500 + $4,000 = $13,500, and $4,000 of it could have been avoided with one more line on a form.",
+          "followups": [
+            "What if Riley had lied to get the credit cards?",
+            "Can Riley add the hospital later?",
+            "What if Riley's debts included a car accident claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.nondischargeable-debts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone whose debts are mostly student loans and child support may go through bankruptcy, damage their credit for years, and come out owing nearly the same amount. Sorting the debts first shows what a filing would really achieve.\n\nFor creditors, the list is a second chance. A lender that was deceived into making a loan does not have to accept a share of the leftovers. It can argue that the debt came from fraud and go on collecting after the case ends. A creditor that says nothing, because it assumes that everything is wiped out, gives that up.",
+          "followups": [
+            "How does losing one debt's discharge differ from losing all?",
+            "What is a reaffirmation agreement?",
+            "Do business debtors face the same list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.nondischargeable-debts.card-plain": 1,
+        "reg-debtor-creditor-relationships.nondischargeable-debts.card-example": 1,
+        "reg-debtor-creditor-relationships.nondischargeable-debts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.discharge-denied",
+      "hash": "881ea00d96b6",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.discharge-denied.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A discharge is a fresh start for an honest person who has run out of money. These are the cases where that description does not fit.\n\nA company is not a person. It needs no fresh start, because it simply closes, and its debts are left with an empty shell. A debtor who hid property or gave it away to cheat creditors was not honest. And someone who had a clean slate less than eight years ago cannot keep coming back for another. For them, **every** debt survives, not just a few.",
+          "followups": [
+            "How is this different from a nondischargeable debt?",
+            "What happens to the debtor's property anyway?",
+            "When does the 8 years begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.discharge-denied.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan owes $80,000 on credit cards and files under Chapter 7. A few weeks earlier, Morgan signed a boat over to a friend for $1, to keep it from creditors, and did not mention this in the papers. The trustee finds out.\n\nThe court can deny the discharge. Morgan's other property is still sold to pay creditors, and Morgan still owes **everything** that remains of the $80,000. Without the boat, those credit card debts would have been wiped out.\n\nIf the debtor had been Morgan's company, it would have received no discharge even with spotless records.",
+          "followups": [
+            "Can the trustee get the boat back?",
+            "What if Morgan had reported the transfer honestly?",
+            "Can Morgan file again later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.discharge-denied.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Denial is the worst result a bankruptcy can bring. The debtor loses the property that can be sold and keeps the debts. Hiding a $5,000 boat to save it can cost $80,000 of relief, so full disclosure is nearly always the cheaper choice.\n\nBusiness owners should notice the first item. When a corporation goes through Chapter 7, it gets no discharge, and an owner who personally guaranteed its loans is still bound by those guarantees. The owner may need a case of their own to deal with them.",
+          "followups": [
+            "What counts as a fraudulent transfer?",
+            "Can a corporation get relief under Chapter 11?",
+            "Which single debts survive an ordinary discharge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.discharge-denied.card-plain": 1,
+        "reg-debtor-creditor-relationships.discharge-denied.card-example": 1,
+        "reg-debtor-creditor-relationships.discharge-denied.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.taxes-that-survive-discharge",
+      "hash": "3245ce8c29c2",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Old income taxes can sometimes be forgiven, but the government gets a fair chance to collect first. If the return was due less than about three years ago, that chance has not run out, so the tax stays.\n\nThe second kind is about honesty. If you never filed, or filed a false return, you kept the government from knowing what you owed. You cannot hide a tax for ten years and then say that it is too old to collect. So an honest, old tax may go, while a recent or hidden one does not.",
+          "followups": [
+            "Does the 3-year period run from the due date?",
+            "Are payroll taxes treated the same way?",
+            "What other debts survive a discharge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana files for bankruptcy on June 1, Year 6, owing income tax for three years.\n\n- **Year 1:** the return was due in April of Year 2, more than four years before the bankruptcy, and was filed honestly and on time. It is generally old enough to be **discharged**.\n- **Year 4:** the return was due in April of Year 5, a little over a year before. The tax **survives**.\n- **Year 2:** Dana never filed a return. The tax **survives**, although it is older than Year 4's.\n\nAge helps Dana only for a year in which an honest return was filed.",
+          "followups": [
+            "What if Dana had waited until Year 9 to file?",
+            "Do penalties on these taxes survive as well?",
+            "What if Dana's Year 1 return had been fraudulent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Timing can be worth the entire tax bill. Someone who files for bankruptcy in March, when a large tax turns three years old in April, may carry that debt for years when a month's patience could have ended it.\n\nNot filing is the more expensive mistake. People who cannot pay sometimes skip the return, thinking that it keeps them out of sight. In bankruptcy it does the opposite: the tax they did not report is the one that never becomes old enough to discharge. Filing honestly, even without the money, keeps the chance of a later discharge open.",
+          "followups": [
+            "Which taxes are paid as priority claims?",
+            "Is there a time limit when no return is filed?",
+            "Can the IRS collect during the automatic stay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-plain": 1,
+        "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-example": 1,
+        "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.preference-elements",
+      "hash": "fefe3625bd77",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.preference-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business that is about to fail often pays the people it likes or fears: a relative, or the supplier who shouts the loudest. That money comes out of everyone else's share.\n\nThe preference rule rewinds the last 90 days and asks whether one creditor jumped the line. Was it being paid for an old debt? Was the debtor already broke? Did it get more than its fair share in a liquidation would have been? If so, the money comes back and is shared. Insiders, who see trouble coming first, are checked for a full year.",
+          "followups": [
+            "Who counts as an insider?",
+            "Did the creditor have to know about the insolvency?",
+            "What happens to the creditor's claim afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.preference-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is insolvent and months behind on a $20,000 bill from Polar Inc., which has no collateral and no connection with Cub. On May 1, Cub pays it in full. On June 15, 45 days later, Cub files under Chapter 7, and the unsecured creditors are set to receive 10 cents on the dollar.\n\nAll four elements are met: an old debt, an insolvent debtor, within 90 days, and $20,000 where a liquidation would have paid $2,000. The trustee can recover the **$20,000**, and Polar then shares with the others.\n\nHad Cub paid on February 1, 134 days before filing, Polar could have kept it.",
+          "followups": [
+            "What if Polar were owned by Cub's president?",
+            "What if Polar had held a lien on Cub's equipment?",
+            "What if Cub had paid cash for new supplies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.preference-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A supplier that finally gets a late bill paid may have to return the money months after spending it, though it did nothing wrong. That shock is the price of equal treatment. Without the rule, a failing company could choose who gets paid, and the quiet creditors would share an empty box.\n\nIt also discourages the race that destroys businesses. If grabbing money at the last minute can be undone, creditors have less reason to pounce at the first sign of trouble. And owners who repay their own loans to the company first can be made to give it back.",
+          "followups": [
+            "Which payments are not preferences?",
+            "How is a fraudulent transfer different?",
+            "What does the presumption of insolvency do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.preference-elements.card-plain": 1,
+        "reg-debtor-creditor-relationships.preference-elements.card-example": 1,
+        "reg-debtor-creditor-relationships.preference-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.payments-not-preferences",
+      "hash": "87b9ee2a7a5e",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.payments-not-preferences.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A preference takes something away from the other creditors. Ask of each payment: were they worse off afterward?\n\nWhen a fully secured bank is paid, the debt falls and the bank's claim on the collateral falls with it. That value was never going to the others. When goods are paid for at the door, money goes out and goods of equal value come in. The pile is the same size. But when an old, unsecured bill is paid, money leaves and nothing comes in. Only that one makes the pile smaller for everyone else.",
+          "followups": [
+            "What if the bank's collateral is worth less than its loan?",
+            "How soon must payment be made to count as contemporaneous?",
+            "What are the elements of a preference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.payments-not-preferences.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is insolvent. In the month before filing, it makes two payments.\n\nIt pays Bear Bank $5,000 on a $10,000 loan. The loan is secured by a machine worth only $6,000, so the bank is **not** fully secured. The payment can leave the bank with more than it would have received in Chapter 7, so it may be a preference. If the machine were worth $12,000, it would be safe.\n\nIt also buys $2,000 of lumber and pays as the truck is unloaded: **no preference**. Had the lumber come on credit and been paid for a month later, the payment would have been on an existing debt.",
+          "followups": [
+            "Can Bear Bank keep its lien on the machine?",
+            "What if Bear Bank were an insider?",
+            "What if the $5,000 had been paid 100 days before filing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.payments-not-preferences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company in trouble needs suppliers more than ever, and they will deal with it only if their payment is safe. Because cash on delivery cannot be clawed back as a preference, a nervous supplier has a way to keep shipping, and the company has a chance to survive.\n\nA supplier who instead accepts a check for last quarter's invoices takes a real risk, since the trustee can demand it back. For a lender, the protection depends on the value of its collateral. If that has slipped below the loan, payments that looked secure can be reopened.",
+          "followups": [
+            "How far back can the trustee look?",
+            "What happens to a creditor who returns a preference?",
+            "Does a security interest given for an old debt count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.payments-not-preferences.card-plain": 1,
+        "reg-debtor-creditor-relationships.payments-not-preferences.card-example": 1,
+        "reg-debtor-creditor-relationships.payments-not-preferences.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-debtor-creditor-relationships.fraudulent-transfer",
+      "hash": "fb5bf2e896ed",
+      "answers": [
+        {
+          "id": "reg-debtor-creditor-relationships.fraudulent-transfer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A person facing creditors might give the house to a cousin or \"sell\" a truck for a few dollars, then say, \"I own nothing.\" The rule lets the trustee bring that property back.\n\nIt works in two ways. If the point was to cheat creditors, the intent is enough. But intent is hard to prove, so there is a second test that needs none: if you were insolvent and gave away value without getting fair value in return, your creditors paid for your generosity. Whether you meant harm does not matter.",
+          "followups": [
+            "How is this different from a preference?",
+            "What is reasonably equivalent value?",
+            "What happens to the person who received the property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.fraudulent-transfer.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is insolvent and sells a truck worth $30,000 to a cousin for $5,000. Fourteen months later, Morgan files for bankruptcy. Morgan says it was a family favor and never thought of creditors.\n\nThe trustee can still undo the sale. Morgan was insolvent, received far **less than reasonably equivalent value**, and the sale falls within two years of filing.\n\nIf Morgan had sold the truck to a stranger for $29,500, the creditors would have lost almost nothing, and the sale would stand. If the sale had been 30 months before filing, it would be outside this look-back.",
+          "followups": [
+            "What if Morgan had been solvent but hiding assets?",
+            "Does the cousin get the $5,000 back?",
+            "Could Morgan lose the discharge over this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-debtor-creditor-relationships.fraudulent-transfer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Gifts are the innocent version of the problem. An insolvent parent who pays for a wedding or gives a child a car may see nothing wrong in it, and the child may have to return it, or its value, to a trustee a year later.\n\nThe deliberate version costs the debtor far more. Beyond losing the property, a debtor who moved assets to dodge creditors can be refused a discharge, and then owes every debt anyway. For creditors, the two-year look-back is often the only way to find out where the money went.",
+          "followups": [
+            "When can the court deny a discharge?",
+            "Which transfers count as preferences?",
+            "Where does recovered property go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-debtor-creditor-relationships.fraudulent-transfer.card-plain": 1,
+        "reg-debtor-creditor-relationships.fraudulent-transfer.card-example": 1,
+        "reg-debtor-creditor-relationships.fraudulent-transfer.card-matters": 1
+      }
+    }
+  ]
+}

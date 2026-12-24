@@ -307,7 +307,7 @@ The charitable deduction covers gifts to the organizations listed in §170(c): �
 A **§527 political organization** is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.
 
 - Its **exempt function** income (contributions, membership dues, and political fundraising proceeds) is not taxed.
-- Its other income, such as investment income, **is** taxed at the highest corporate rate.
+- Its other income, such as investment income, **is** taxed at the highest corporate rate, after the costs of earning it and a \$100 specific deduction.
 - Contributions to it are **not** deductible as charitable contributions, and they are not subject to gift tax.
 
 > **Example:** Derek contributes \$10,000 to the Ursa Political Action Committee, a §527 organization supporting candidates for local office. Derek cannot deduct the contribution. The PAC pays no tax on the \$10,000, but if it earns \$2,500 of interest on its bank account, that interest is taxable.

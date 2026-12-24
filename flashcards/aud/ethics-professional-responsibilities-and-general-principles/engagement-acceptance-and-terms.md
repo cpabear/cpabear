@@ -195,7 +195,7 @@ Annual engagement letter: nonissuer vs. issuer
 
 ???
 
-**Nonissuer: no.** Each year the auditor assesses whether the terms need revising and whether to remind the entity of them.
+**Nonissuer: no.** Each year the auditor assesses whether the terms need revising. If not, it reminds management of them and documents the reminder.
 
 **Issuer: yes.** The auditor establishes the terms with the audit committee and provides it an engagement letter every year.
 

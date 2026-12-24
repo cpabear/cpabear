@@ -1,0 +1,1462 @@
+{
+  "chapter": "bar-costing-methods",
+  "cards": [
+    {
+      "question": "bar-costing-methods.product-vs-period-costs",
+      "hash": "44dcc258aaf1",
+      "answers": [
+        {
+          "id": "bar-costing-methods.product-vs-period-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money spent building a chair has not been used up yet. It has turned into something on a shelf: wood, the carpenter's hours, and a slice of the factory's rent are now a chair. So those costs wait on the balance sheet as inventory and become an expense only when the chair is sold.\n\nMoney spent on the sales office or the accounting team builds nothing you could put on a shelf, so it is an expense right away.\n\nWhat matters is where the cost arises, not what it is called. Depreciation on a factory saw is a product cost; depreciation on the office computers is a period cost.",
+          "followups": [
+            "Is the factory supervisor's salary a product cost?",
+            "What happens to product costs if nothing is sold?",
+            "How do costs move from raw materials to finished goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.product-vs-period-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "In December, Bear Co. pays $10,000 of rent on its factory and $4,000 on its sales office. The factory makes 100 tables that month, and none are sold until January.\n\nThe $4,000 is December's expense. The $10,000 is not: it becomes part of the cost of the 100 tables, $100 each, and sits in Finished Goods at year-end.\n\nIn January, 60 tables are sold. Now 60 × $100 = **$6,000** of that December factory rent becomes cost of goods sold, and $4,000 stays in inventory with the other 40 tables.",
+          "followups": [
+            "What other costs would be in each table?",
+            "Where would the factory's electricity bill go?",
+            "What if some tables were unfinished in December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.product-vs-period-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting a cost in the wrong group moves profit between periods. Suppose a manager treats office salaries as a factory cost. In a month when goods pile up unsold, part of those salaries hides in inventory, so profit looks better than it was and the balance sheet shows an asset that is really money already spent.\n\nA lender who counts inventory as collateral is misled twice, once by the profit and once by the asset. The opposite mistake, expensing factory costs at once, makes a busy production month look like a loss and makes each unit seem cheaper to build than it is.",
+          "followups": [
+            "How does this affect the price set for a product?",
+            "Which selling costs are easiest to mistake for overhead?",
+            "Does total expense come out the same eventually?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.product-vs-period-costs.card-plain": 1,
+        "bar-costing-methods.product-vs-period-costs.card-example": 1,
+        "bar-costing-methods.product-vs-period-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.prime-vs-conversion-cost",
+      "hash": "0de17e0d2a7d",
+      "answers": [
+        {
+          "id": "bar-costing-methods.prime-vs-conversion-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are two ways of looking at the same product. **Prime cost** covers what goes straight into it: the material and the hands that shape it. **Conversion cost** covers what it takes to turn the material into something finished: those same hands, plus the factory around them, with its power, rent, and supervisors.\n\nLabor belongs in both views, because workers go directly into the product and also do the converting. Add the two together and labor is counted twice. To reach the full product cost, add overhead to prime cost, or add materials to conversion cost.",
+          "followups": [
+            "Why does process costing lump labor and overhead together?",
+            "Are indirect materials part of prime cost?",
+            "Can I find direct labor from prime and conversion cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.prime-vs-conversion-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. builds a canoe with $300 of direct materials, $200 of direct labor, and $150 of overhead. The canoe costs $650.\n\n- Prime cost: $300 + $200 = **$500**\n- Conversion cost: $200 + $150 = **$350**\n\nTogether they come to $850, which is $200 more than the canoe cost. That $200 is the labor, counted in both. This also gives a quick way to find a missing number: prime cost plus conversion cost, minus total product cost, is always direct labor.",
+          "followups": [
+            "What if I know only prime cost and total cost?",
+            "Where would varnish and screws go in this example?",
+            "Which of these costs are traced to the canoe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.prime-vs-conversion-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers use conversion cost to judge what the factory itself adds, apart from the price of materials. If the price of steel jumps, prime cost rises though the plant is run just as well as before; conversion cost shows whether labor and overhead are under control.\n\nIt also drives process costing, where labor and overhead usually enter evenly as units move along and so share one calculation. A manager who adds prime and conversion cost to get a unit's cost counts labor twice, quotes a price that is too high, and loses the order to a competitor with the same costs.",
+          "followups": [
+            "How is conversion cost spread over unfinished units?",
+            "Why are materials counted separately in process costing?",
+            "What makes conversion cost per unit go up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.prime-vs-conversion-cost.card-plain": 1,
+        "bar-costing-methods.prime-vs-conversion-cost.card-example": 1,
+        "bar-costing-methods.prime-vs-conversion-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.cost-of-goods-manufactured",
+      "hash": "de4165dfcf9a",
+      "answers": [
+        {
+          "id": "bar-costing-methods.cost-of-goods-manufactured.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the factory floor as a room. Some half-built goods worth $40,000 were in it when the period began. During the period $240,000 of materials, labor, and overhead came in. At the end, half-built goods worth $50,000 are still there. Whatever is no longer in the room must have left as finished goods.\n\nThe room ended a little fuller than it started, by $10,000, so $10,000 less went out than came in. That is why the goods finished cost $230,000 although $240,000 was spent.",
+          "followups": [
+            "Where does the finished goods balance come in?",
+            "Why use applied overhead and not actual overhead?",
+            "What if ending work in process were zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.cost-of-goods-manufactured.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the costs put in this period.** $100,000 + $80,000 + $60,000 = $240,000.\n2. **Add the cost already in process at the start.** $40,000 + $240,000 = $280,000. This is the cost of everything the factory worked on.\n3. **Take out what is still unfinished.** $280,000 - $50,000 = **$230,000**, the cost of goods manufactured.\n\nA quick check: work in process grew by $10,000, so the answer has to be $10,000 less than the $240,000 added.\n\nThe usual slips are swapping the two inventory balances, which gives $250,000, and bringing in finished goods inventory, which belongs in the next step, cost of goods sold.",
+          "followups": [
+            "How do I go from here to cost of goods sold?",
+            "What if the problem gives actual overhead too?",
+            "What entry records the goods finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.cost-of-goods-manufactured.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who divides the period's $240,000 of spending by the units finished gets a unit cost that is too high, because part of that money is still sitting in half-built goods. Prices and bids built on it are too high as well.\n\nThe number is also a link in a chain: it feeds cost of goods sold, and through it, profit. If the $50,000 of unfinished work is left out, the cost of the goods finished is overstated by $50,000 and the asset vanishes from the balance sheet, so owners and lenders see a factory that seems to cost more and own less than it does.",
+          "followups": [
+            "What tells me how much cost is still in process?",
+            "Can cost of goods manufactured exceed the costs added?",
+            "Who relies on the work in process balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.cost-of-goods-manufactured.card-plain": 1,
+        "bar-costing-methods.cost-of-goods-manufactured.card-steps": 1,
+        "bar-costing-methods.cost-of-goods-manufactured.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.cost-of-goods-sold-from-manufactured",
+      "hash": "36cf371453d5",
+      "answers": [
+        {
+          "id": "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of a shop's shelf. It held $60,000 of finished goods at the start, the factory added $500,000 more, and $80,000 is left at the end. What is gone was sold: $480,000.\n\nThe factory finished more than customers bought, so the shelf got fuller by $20,000. Those goods have been paid for but not sold, and their cost waits in inventory until they are. A manufacturer works this out just as a store does, except that the cost of goods it made takes the place of purchases.",
+          "followups": [
+            "What if finished goods had gone down instead?",
+            "Does over- or underapplied overhead change this number?",
+            "Where do selling costs go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the goods available for sale.** Start with what was on the shelf and add what the factory finished: $60,000 + $500,000 = $560,000.\n2. **Take out what was not sold.** $560,000 - $80,000 = **$480,000**, the cost of goods sold.\n\nTo check it, look at the change in inventory: $80,000 - $60,000 = $20,000 more on the shelf, so cost of goods sold must be $20,000 less than the $500,000 finished.\n\nThe common slip is to move that $20,000 the wrong way and answer $520,000. When inventory grows, some of what was made was not sold, so the cost of what was sold is the smaller number.",
+          "followups": [
+            "How was the $500,000 computed in the first place?",
+            "What would the entry for the goods sold look like?",
+            "How would underapplied overhead change the $480,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A factory that builds up stock has not lost money by doing so. Charge the full $500,000 against sales, and the company reports $20,000 too little profit and leaves $20,000 of real goods off its balance sheet.\n\nThe error is more dangerous the other way around. When a company sells down its stock, cost of goods sold is higher than the cost of goods manufactured, and leaving out the drop in inventory makes profit look better than it was. An owner might pay out that profit, or a bank might lend against it, in a year when the company was really emptying its warehouse.",
+          "followups": [
+            "What does a growing finished goods balance tell an analyst?",
+            "How do production levels affect profit under absorption costing?",
+            "Which inventory accounts feed cost of goods sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-plain": 1,
+        "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-steps": 1,
+        "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.overtime-premium",
+      "hash": "a25674b8ba42",
+      "answers": [
+        {
+          "id": "bar-costing-methods.overtime-premium.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A worker who stays late earns extra for each overtime hour. Which job should pay that extra? Usually it is only luck that one job was on the bench at 6 p.m. and another at 10 a.m. Overtime was needed because the shop as a whole had more work than regular hours could hold, so every job shares the cost through overhead.\n\nA rush order is different. If one customer wants delivery early and that is the reason people stayed late, that customer's job caused the cost and should carry it.\n\nOnly the premium, the extra pay, is treated this way. The regular rate for those hours is still direct labor.",
+          "followups": [
+            "How is idle time treated?",
+            "What if I charge a customer for the rush?",
+            "How does the premium get into the overhead rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.overtime-premium.card-example.v1",
+          "preset": "card-example",
+          "text": "A Grizzly Inc. welder earns $30 an hour, with time and a half for overtime. This week the welder works 44 hours on jobs, 4 of them overtime.\n\n- Regular rate for all the hours: 44 × $30 = $1,320, **direct labor** on the jobs worked.\n- Premium: 4 × $15 = $60, **manufacturing overhead**.\n\nThe trailer that happened to be welded on Friday evening is charged $30 an hour, the same as Monday's.\n\nNow suppose a customer had asked for the trailer a week early, and the 4 hours were worked for that reason. The $60 goes on that trailer's job instead.",
+          "followups": [
+            "What if the welder waited 2 hours for steel?",
+            "Should the rush customer be billed for the $60?",
+            "What entry records the premium?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.overtime-premium.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charge the premium to whatever was on the bench after hours, and two identical jobs show different costs because of the time of day. A manager reading the cost sheets might raise the price of a perfectly good product or turn down the next order for it.\n\nThe opposite mistake lets a demanding customer off the hook. If a true rush order's premium goes into overhead, every other customer's job absorbs it, the rush job looks more profitable than it was, and the shop agrees to the next rush at the same price. Under a contract that pays cost plus a fee, the wrong customer would be billed.",
+          "followups": [
+            "How do I tell whether one order caused the overtime?",
+            "Does charging premiums to overhead raise the rate for everyone?",
+            "What other labor costs count as overhead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.overtime-premium.card-plain": 1,
+        "bar-costing-methods.overtime-premium.card-example": 1,
+        "bar-costing-methods.overtime-premium.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.normal-costing",
+      "hash": "e329becc60bc",
+      "answers": [
+        {
+          "id": "bar-costing-methods.normal-costing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some costs of a job can be seen as they happen. You can count the boards used and the hours worked, so those go on the job at what they really cost. You cannot see how much of the factory's electricity or rent one job used, and the bills for the year are not all in yet.\n\nSo normal costing mixes the two: real numbers where they exist, and a steady rate set in advance where they do not. The price of that shortcut is that the overhead charged to jobs will not quite match the bills, and the difference has to be cleaned up at year-end.",
+          "followups": [
+            "Why not wait for actual overhead?",
+            "How is the predetermined rate computed?",
+            "What happens to the difference at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.normal-costing.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. finishes Job 12 in March. Requisitions show $2,000 of lumber, and time records show 30 labor hours at $25. The overhead rate, set in January, is $20 per labor hour.\n\n- Direct materials, actual: $2,000\n- Direct labor, actual: 30 × $25 = $750\n- Overhead, applied: 30 × $20 = $600\n\nJob 12 costs **$3,350**. A large heating bill in March does not change it, because the $600 depends only on the hours worked.\n\nUnder standard costing, Kodiak would instead charge the lumber and labor it expected Job 12 to need, and report the differences as variances.",
+          "followups": [
+            "What if Kodiak based overhead on machine hours?",
+            "Which parts of Job 12's cost could turn out wrong?",
+            "What would the standard cost version look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.normal-costing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shop has to bid, bill, and value its inventory long before the year's overhead is known. If it waited for actual overhead, it would learn in January what its June jobs cost.\n\nUsing each month's actual overhead would be worse. The same table would cost more in a month with a big heating bill, or in a slow month when the same rent is spread over fewer hours. A manager who trusted those swings would quote high exactly when the shop is short of work and needs the order. One rate for the year keeps identical jobs at comparable costs, for a small correction at the end.",
+          "followups": [
+            "What makes a good allocation base?",
+            "How large does the year-end correction usually get?",
+            "When is standard costing a better choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.normal-costing.card-plain": 1,
+        "bar-costing-methods.normal-costing.card-example": 1,
+        "bar-costing-methods.normal-costing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.overhead-rate-estimated-vs-actual",
+      "hash": "355be7c8c733",
+      "answers": [
+        {
+          "id": "bar-costing-methods.overhead-rate-estimated-vs-actual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two steps, taken at different times. In January nobody knows what the year will bring, so the rate is one guess divided by another, and then it is locked for the year.\n\nWhen a job is done, there is no need to guess how many hours it took: the time records say so. So the job is charged the locked rate times its real hours.\n\nWhat the factory actually spends on overhead is tracked separately. It meets the applied amount only at year-end, when the two are compared to see how good the January guess was.",
+          "followups": [
+            "Can the rate be changed during the year?",
+            "Where is actual overhead recorded?",
+            "What if hours are far from the estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.overhead-rate-estimated-vs-actual.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. estimates $200,000 of overhead and 10,000 machine hours for the year, so its rate is $200,000 ÷ 10,000 = $20 an hour.\n\nJob 8 was bid at 40 machine hours but uses 45. It is charged 45 × $20 = **$900**: the estimated rate, the actual hours.\n\nAt year-end, overhead turns out to be $210,000 and hours 10,200. Job 8 still shows $900. Polar applied 10,200 × $20 = $204,000 to all its jobs, so the $6,000 that no job was charged is dealt with separately, as underapplied overhead.",
+          "followups": [
+            "How would Polar dispose of the $6,000?",
+            "What would the rate have been using actual amounts?",
+            "Why not go back and correct Job 8?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.overhead-rate-estimated-vs-actual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a job that was planned at 40 hours takes 60, and overhead is charged on the planned 40. The cost sheet then hides a third of the overhead that the job really drew on. The manager sees a healthy margin, never asks why the job ran long, and bids the next one just as low.\n\nMixing up the first step hurts in another way. A rate built from actual amounts cannot exist until the year is over, so jobs finished in March would have no overhead cost, and no reliable profit, for months. Estimates in the rate make costs available on time; actual hours keep them honest.",
+          "followups": [
+            "Which allocation base should a company pick?",
+            "How does a bad estimate affect all jobs at once?",
+            "What does underapplied overhead say about the estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.overhead-rate-estimated-vs-actual.card-plain": 1,
+        "bar-costing-methods.overhead-rate-estimated-vs-actual.card-example": 1,
+        "bar-costing-methods.overhead-rate-estimated-vs-actual.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.job-cost-with-applied-overhead",
+      "hash": "8649453a2989",
+      "answers": [
+        {
+          "id": "bar-costing-methods.job-cost-with-applied-overhead.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two of the job's costs can be seen directly: $5,000 of materials and $4,000 of labor. The third, its share of rent, power, and supervision, cannot, so the company uses a rule of thumb: every dollar of direct labor brings 75 cents of factory cost along with it.\n\nThis job used $4,000 of labor, so it takes on $3,000 of overhead. Add the three pieces and spread them over the 100 units, and each one costs $120. A quarter of that is an estimate, not something anyone measured.",
+          "followups": [
+            "Why base overhead on labor cost?",
+            "What if the rate were per labor hour?",
+            "Where do these costs sit until the units sell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.job-cost-with-applied-overhead.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Apply the overhead.** The rate is a percentage of direct labor cost, so multiply it by the job's labor: 75% × $4,000 = $3,000.\n2. **Add the three product costs.** $5,000 + $4,000 + $3,000 = **$12,000**.\n3. **Spread the total over the units.** $12,000 ÷ 100 = **$120 a unit**.\n\nWatch the base. Applying 75% to materials and labor together (75% × $9,000 = $6,750) charges the job for something the rate was never built on. The other slip is to stop at materials and labor, $90 a unit, and leave overhead out.",
+          "followups": [
+            "What would selling and shipping costs do to the $120?",
+            "How would I use this to set a price?",
+            "What if actual overhead turned out higher?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.job-cost-with-applied-overhead.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out overhead and a unit seems to cost $90. A price of $110 then looks like a $20 profit on each unit, when at a cost of $120 it loses $10. Win a large order at that price and the loss grows with every unit shipped.\n\nThe job cost sheet is also what supports the balance sheet. Until the 100 units are sold, their $12,000 is inventory, and once they are, it is cost of goods sold. A job cost that is wrong therefore spreads to the price quoted, the inventory a lender counts on, and the profit reported on the sale.",
+          "followups": [
+            "What if this job uses mostly machines, little labor?",
+            "How are job cost sheets tied to work in process?",
+            "Should a price ever be set below $120?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.job-cost-with-applied-overhead.card-plain": 1,
+        "bar-costing-methods.job-cost-with-applied-overhead.card-steps": 1,
+        "bar-costing-methods.job-cost-with-applied-overhead.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.materials-requisition-entry",
+      "hash": "9d8132e1e0a4",
+      "answers": [
+        {
+          "id": "bar-costing-methods.materials-requisition-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everything leaves the same storeroom, but it goes to two places. The $50,000 of materials was issued for particular jobs, so those jobs are charged for it directly. Nobody can say how much glue or sandpaper each job used, and measuring it would cost more than it is worth, so the $4,000 goes into the pool of general factory costs.\n\nThe jobs still pay for the glue in the end. The overhead rate was set high enough to cover supplies like these, so each job gets its share when overhead is applied.",
+          "followups": [
+            "What makes a material direct or indirect?",
+            "When is overhead applied to the jobs?",
+            "How is indirect labor recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.materials-requisition-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what left the storeroom.** $50,000 + $4,000 = $54,000, a credit to Raw Materials.\n2. **Charge the direct materials to jobs.** $50,000 is a debit to Work in Process.\n3. **Send the supplies to the overhead account.** The $4,000 cannot be traced to a job, so it is a debit to Manufacturing Overhead.\n\n```journal\nDr. Work in Process[a] 50,000\nDr. Manufacturing Overhead[clr] 4,000\nCr. Raw Materials[a] 54,000\n```\n\nThe tempting mistake is to debit Work in Process for all $54,000. The predetermined rate already includes the cost of supplies, so the jobs would pay for the glue twice: once here and again when overhead is applied.",
+          "followups": [
+            "What entry applies overhead to the jobs?",
+            "What if some materials are returned to the storeroom?",
+            "What entry recorded buying the materials?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.materials-requisition-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the $4,000 of supplies straight into Work in Process and two things go wrong at once. The jobs are charged for the same glue twice, since the overhead rate covers it too, so they look less profitable than they are.\n\nMeanwhile, the overhead account is missing $4,000 of real cost. At year-end the plant will seem to have applied more than it spent, or to have fallen short by less than it did. A manager could take that as a sign that overhead is under control and set next year's rate too low, when the only thing that happened was a posting error.",
+          "followups": [
+            "What if a minor material is easy to trace?",
+            "How does this error show up at year-end?",
+            "What does a materials requisition show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.materials-requisition-entry.card-plain": 1,
+        "bar-costing-methods.materials-requisition-entry.card-steps": 1,
+        "bar-costing-methods.materials-requisition-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.over-or-underapplied",
+      "hash": "27dde06637bb",
+      "answers": [
+        {
+          "id": "bar-costing-methods.over-or-underapplied.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In January the company figured that each machine hour would bring $20 of overhead with it. It then ran 26,000 hours and charged its jobs $20 for each, or $520,000. The bills came to $530,000. So $10,000 of real cost never landed on any job, which is what underapplied means.\n\nThe $500,000 estimate has done its work once the rate is set. The plant ran more hours than planned, so it was always going to charge, and probably spend, more than that.",
+          "followups": [
+            "Is underapplied overhead a debit or a credit balance?",
+            "What does the company do with the $10,000?",
+            "Would fewer machine hours have changed the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.over-or-underapplied.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set the rate from the two estimates.** $500,000 ÷ 25,000 hours = $20 a machine hour.\n2. **Apply overhead on the actual hours.** 26,000 × $20 = $520,000.\n3. **Compare with what was really spent.** $530,000 - $520,000 = $10,000. Less was applied than was spent, so overhead is **underapplied by $10,000**.\n\nThe trap is to compare the $530,000 with the $500,000 estimate, which gives $30,000. The extra 1,000 hours charged jobs another 1,000 × $20 = $20,000, and that covers all but $10,000 of the overrun.",
+          "followups": [
+            "What entry closes the $10,000?",
+            "What if actual hours had been 27,000?",
+            "Why isn't the rate based on 26,000 hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.over-or-underapplied.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Until the $10,000 is dealt with, every job of the year is costed a little too low, and so are inventory and cost of goods sold. Ignore it, and reported profit includes money that was spent on the factory but never charged to anything.\n\nHow the gap is measured matters to the people being judged on it. Set $530,000 against the $500,000 estimate, and the plant manager seems to have overspent by $30,000. Yet the plant also ran 1,000 more hours than planned. The jobs worked in those hours carried $20,000 of overhead, so only $10,000 needs explaining.",
+          "followups": [
+            "Can underapplied overhead come from low volume alone?",
+            "How does closing it affect net income?",
+            "When must the balance be prorated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.over-or-underapplied.card-plain": 1,
+        "bar-costing-methods.over-or-underapplied.card-steps": 1,
+        "bar-costing-methods.over-or-underapplied.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.debit-balance-in-overhead",
+      "hash": "fb746d320aa2",
+      "answers": [
+        {
+          "id": "bar-costing-methods.debit-balance-in-overhead.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The overhead account is a holding place. Real factory bills go in on the debit side, and the amounts charged to jobs come out on the credit side. If something is left on the debit side at year-end, more went in than came out: the jobs were charged too little.\n\nThat missing cost still has to go somewhere. Most of those jobs have been sold, so it is usually added to cost of goods sold, which lowers the year's profit. The profit shown until then was a bit too generous, because the jobs seemed cheaper than they were.",
+          "followups": [
+            "What does a credit balance do to income?",
+            "When would part of the balance go to inventory?",
+            "Does a debit balance mean the plant overspent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.debit-balance-in-overhead.card-example.v1",
+          "preset": "card-example",
+          "text": "Over the year, Panda Industries debits Manufacturing Overhead for $90,000 of actual costs and credits it for $84,000 applied to jobs. The account ends with a **$6,000 debit balance**, which is underapplied overhead. The amount is immaterial, so Panda closes it to cost of goods sold:\n\n```journal\nDr. Cost of Goods Sold[x] 6,000\nCr. Manufacturing Overhead[clr] 6,000\n```\n\nIncome before tax falls by $6,000. Had Panda applied $95,000 instead, the account would have a $5,000 credit balance, and closing it would lower cost of goods sold and raise income by $5,000.",
+          "followups": [
+            "What if the $6,000 were material?",
+            "What could have caused the $6,000 shortfall?",
+            "Does the balance ever carry into next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.debit-balance-in-overhead.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Read the balance backward and the correction goes the wrong way: a $6,000 debit balance taken out of cost of goods sold instead of added to it leaves income wrong by $12,000.\n\nThe balance also warns managers during the year. A growing debit means that monthly profit is flattering, because jobs are leaving the plant undercosted, and that a charge is building up for December. It does not prove that anyone overspent. Rent and depreciation do not shrink when orders do, so a quiet year with fewer hours leaves some of them uncharged. Cutting maintenance would be the wrong cure for a shortage of orders.",
+          "followups": [
+            "How can I separate a spending problem from low volume?",
+            "Should prices be raised when overhead is underapplied?",
+            "Is Manufacturing Overhead on the balance sheet at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.debit-balance-in-overhead.card-plain": 1,
+        "bar-costing-methods.debit-balance-in-overhead.card-example": 1,
+        "bar-costing-methods.debit-balance-in-overhead.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.disposing-of-overhead-balance",
+      "hash": "ae5eabe92fd9",
+      "answers": [
+        {
+          "id": "bar-costing-methods.disposing-of-overhead-balance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The overhead rate was a little off, so every job worked on this year carries slightly the wrong cost. Those jobs are now in three places: some still being built, some finished on the shelf, and some sold.\n\nThe precise fix is to correct all three. When the amount is too small to matter, there is a shortcut: put all of it in cost of goods sold, where most of the jobs have ended up anyway.\n\nRaw materials get nothing, because overhead is charged only once work begins. Materials in the storeroom were never given a wrong share.",
+          "followups": [
+            "Why is applied overhead the best basis?",
+            "Can total ending balances be used instead?",
+            "How do I decide what counts as material?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.disposing-of-overhead-balance.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. ends the year with overhead underapplied by $40,000, a material amount. The year's applied overhead of $500,000 sits in three accounts:\n\n| Account | Applied overhead | Share | Gets |\n|---|---:|---:|---:|\n| Work in Process | $50,000 | 10% | $4,000 |\n| Finished Goods | $150,000 | 30% | $12,000 |\n| Cost of Goods Sold | $300,000 | 60% | $24,000 |\n\nThis year's cost of goods sold rises by $24,000. The other $16,000 waits in inventory until those jobs are sold.\n\nHad the balance been only $400, Kodiak would simply add it to cost of goods sold.",
+          "followups": [
+            "What entry records this proration?",
+            "How would the answer change if overhead were overapplied?",
+            "What happens to the $16,000 next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.disposing-of-overhead-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a large underapplied balance goes entirely to cost of goods sold while much of the year's output is still on hand. This year is charged for goods nobody has bought yet, so its profit is too low, and next year's is too high when those goods sell at a cost that was never corrected. With overapplied overhead, the same shortcut inflates this year's profit instead.\n\nThat can decide whether a manager earns a bonus or a company meets a profit target set by its lender. For a small balance, the shortcut saves work and misleads no one.",
+          "followups": [
+            "Which way does overapplied overhead move income?",
+            "How does inventory level affect the choice?",
+            "What is the entry for an immaterial balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.disposing-of-overhead-balance.card-plain": 1,
+        "bar-costing-methods.disposing-of-overhead-balance.card-example": 1,
+        "bar-costing-methods.disposing-of-overhead-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.prorating-overapplied-overhead",
+      "hash": "34f4b5688e78",
+      "answers": [
+        {
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This year's jobs were charged $30,000 more overhead than the factory really spent, so every one of them looks a bit too expensive. The company now gives that money back, and it goes wherever the overcharged jobs are.\n\nMost of them, holding 70% of the overhead, have been sold, so most of the refund lowers cost of goods sold. The rest goes to jobs on the shelf and jobs still being built. The overhead account has $30,000 left on its credit side, so a debit of $30,000 brings it to zero.",
+          "followups": [
+            "How does this entry change net income?",
+            "What would the entry be for underapplied overhead?",
+            "Why does raw materials get no share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide the direction.** Overapplied means a credit balance in the overhead account, so clear it with a debit of $30,000 and credit the accounts that were overcharged.\n2. **Split the $30,000 by where the applied overhead sits.**\n   - Work in Process: 10% × $30,000 = $3,000\n   - Finished Goods: 20% × $30,000 = $6,000\n   - Cost of Goods Sold: 70% × $30,000 = $21,000\n3. **Check the total.** $3,000 + $6,000 + $21,000 = $30,000.\n\n```journal\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 3,000\nCr. Finished Goods[a] 6,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nThe usual slip is to reverse the entry. Debits to the three accounts belong to **underapplied** overhead, when jobs were charged too little.",
+          "followups": [
+            "What if the $30,000 were immaterial?",
+            "How much does income rise from this entry?",
+            "What if only total account balances were given?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Close all $30,000 to cost of goods sold, and this year's profit goes up by $30,000 rather than $21,000. The extra $9,000 belongs to goods that have not been sold, and inventory stays overstated by the same $9,000.\n\nAn investor would see earnings improved by a bookkeeping shortcut, and next year would quietly pay it back when those overcosted goods are sold. Because an overapplied balance always raises income, there is a temptation to call a large one immaterial and take it all at once. Prorating keeps the correction with the goods it belongs to.",
+          "followups": [
+            "What might cause overhead to be overapplied?",
+            "Could a high rate be set on purpose?",
+            "When does the $9,000 reach income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.prorating-overapplied-overhead.card-plain": 1,
+        "bar-costing-methods.prorating-overapplied-overhead.card-steps": 1,
+        "bar-costing-methods.prorating-overapplied-overhead.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.departmental-vs-plantwide-rates",
+      "hash": "ca91d796de2d",
+      "answers": [
+        {
+          "id": "bar-costing-methods.departmental-vs-plantwide-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One rate for the whole plant is like splitting a restaurant bill evenly. That is fair when everyone orders about the same. When one person has steak and another has soup, the soup eater pays for part of the steak.\n\nDepartments are the menu here. Time in a machining department, full of costly equipment, is expensive; time in an assembly department is cheap. If each job visits the departments in the same mix, the average rate works out. If some jobs live in machining and others in assembly, only separate rates charge each one for what it used.",
+          "followups": [
+            "How is a departmental rate computed?",
+            "What allocation base suits each department?",
+            "How is this different from activity-based costing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.departmental-vs-plantwide-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc., overhead costs $40 per machine hour in Cutting and $5 per labor hour in Finishing. One plantwide rate would be $20 per labor hour.\n\n- **Job A** uses 10 machine hours and 5 labor hours, all in Cutting. Departmental: 10 × $40 = $400. Plantwide: 5 × $20 = $100.\n- **Job B** uses 10 labor hours, all in Finishing. Departmental: 10 × $5 = $50. Plantwide: 10 × $20 = $200.\n\nThe plantwide rate makes the machine-heavy job look cheap and the hand-finished one look costly. The two jobs use the departments in very different proportions, which is exactly when separate rates are worth having.",
+          "followups": [
+            "What if every job used both departments equally?",
+            "Is total overhead charged the same under both approaches?",
+            "Where do maintenance department costs go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.departmental-vs-plantwide-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With one average rate, the shop slowly fills with the wrong work. Jobs that lean on expensive machines look cheap, so they are quoted low and win. Simple assembly jobs look expensive, are quoted high, and go to a competitor. Each quarter the mix shifts further toward jobs that do not cover their real cost.\n\nIt is hard to notice, because the plant's total overhead is the same either way; only the split among jobs is wrong. Managers see profit shrinking while every cost sheet shows a margin. Separate rates cost a little more bookkeeping and show which customers are paying their way.",
+          "followups": [
+            "How could a manager spot this problem?",
+            "When is a plantwide rate good enough?",
+            "Would activity-based costing fix it better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.departmental-vs-plantwide-rates.card-plain": 1,
+        "bar-costing-methods.departmental-vs-plantwide-rates.card-example": 1,
+        "bar-costing-methods.departmental-vs-plantwide-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.direct-vs-step-down",
+      "hash": "71baa0df422b",
+      "answers": [
+        {
+          "id": "bar-costing-methods.direct-vs-step-down.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Maintenance fixes things for everyone, including Personnel, which makes no products. Its $80,000 has to end up in the departments that do.\n\nThe **direct method** pretends Personnel used no maintenance and splits the bill between Machining and Assembly alone. The **step-down method** admits that Personnel used some, gives it $16,000, and lets Personnel pass that on when its own turn comes.\n\nSo the $24,000 under step-down is not all that Machining will bear. More of the maintenance cost reaches it later, inside Personnel's allocation.",
+          "followups": [
+            "Which service department should go first?",
+            "What is the reciprocal method?",
+            "Do both methods allocate the same total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.direct-vs-step-down.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Direct method**\n\n1. Leave out Personnel's hours: 3,000 + 5,000 = 8,000 production hours.\n2. Machining's share is 3,000 ÷ 8,000, or 3/8: $80,000 × 3/8 = **$30,000**. Assembly gets the other $50,000.\n\n**Step-down method**\n\n1. Count everyone still to be served: 2,000 + 3,000 + 5,000 = 10,000 hours.\n2. Machining's share is 3/10: $80,000 × 3/10 = **$24,000**. Personnel gets $80,000 × 2/10 = $16,000, and Assembly $40,000.\n3. Personnel later allocates its own costs plus the $16,000 to Machining and Assembly. None goes back to Maintenance.\n\nThe common slip is to use 10,000 hours under the direct method. That leaves $16,000 with Personnel, where it never reaches a product.",
+          "followups": [
+            "What base would Personnel's costs be allocated on?",
+            "What if Personnel were allocated first?",
+            "How do these amounts enter the departmental rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.direct-vs-step-down.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These dollars end up in each production department's overhead rate, and from there in the cost of every job. If Machining is given too little of the maintenance bill, machine-heavy jobs look cheaper than they are and get priced that way, while Assembly's jobs carry the difference.\n\nIt also decides what managers are held responsible for. Ignoring Personnel's 2,000 hours makes its services look cheaper than they are, a poor starting point for deciding whether to buy them outside. No method changes the $80,000 itself: a department that looks better after a change of method has saved the company nothing.",
+          "followups": [
+            "Which method is the most accurate?",
+            "Why not just expense service department costs?",
+            "Can the order of allocation change a job's cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.direct-vs-step-down.card-plain": 1,
+        "bar-costing-methods.direct-vs-step-down.card-steps": 1,
+        "bar-costing-methods.direct-vs-step-down.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.job-order-or-process",
+      "hash": "f482968e3323",
+      "answers": [
+        {
+          "id": "bar-costing-methods.job-order-or-process.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask whether a customer could point to their own piece of the output. A law firm's client can: that is my case, and these are the hours spent on it. So can the city that ordered a bridge. Costs are collected for each one, because each one is different.\n\nNobody can point to their own gallon of paint or bottle of soda. Every unit is the same and they flow without a break, so there is nothing to gain from tracking them one by one. The company adds up a department's costs for the month and divides by the units.",
+          "followups": [
+            "Can one company use both systems?",
+            "How are half-finished units counted in process costing?",
+            "What is the main cost in a law firm's job?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.job-order-or-process.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs two businesses.\n\nIts print shop makes wedding invitations to order. One couple wants 200 cards on heavy cotton paper; another wants 80 with gold foil. Each order gets a cost sheet for its paper, press time, and overhead, and each has its own cost. That is **job order costing**.\n\nIts mill grinds flour all day. In June the milling department spends $90,000 and turns out 300,000 pounds, with nothing left in process: $90,000 ÷ 300,000 = $0.30 a pound, the same for every bag. That is **process costing**.",
+          "followups": [
+            "What if the mill had unfinished flour at month-end?",
+            "How is overhead charged to an invitation order?",
+            "Which system would a bakery use for custom cakes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.job-order-or-process.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Average the costs of a bridge builder's five contracts, and the one that is losing money disappears into the average. The company bids on another just like it, and it cannot show a customer whose contract pays for costs what that one bridge cost.\n\nGo the other way, and a bottler that kept a cost sheet for each case would pay clerks to write down the same number all day. Tracking costs one job at a time is worth its price only when jobs differ. The system should follow the work: separate records where each order has its own cost, averages where every unit shares one.",
+          "followups": [
+            "How does each system handle overhead?",
+            "Which system fits identical items made in batches?",
+            "What records does process costing need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.job-order-or-process.card-plain": 1,
+        "bar-costing-methods.job-order-or-process.card-example": 1,
+        "bar-costing-methods.job-order-or-process.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.units-started-and-completed",
+      "hash": "5b3e674ae078",
+      "answers": [
+        {
+          "id": "bar-costing-methods.units-started-and-completed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The units finished this month come from two groups. Some were already half-built when the month began, and the rest were both begun and finished within it.\n\nHere 17,000 units were finished. The 3,000 left over from last month went out first, so the other 14,000 are the ones that did their whole trip through the department this month. You can see it from the other side too: 18,000 were started, 4,000 of those are still here, and so 14,000 made it all the way.",
+          "followups": [
+            "Which method needs units started and completed?",
+            "What if some units were spoiled?",
+            "How do these units become equivalent units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.units-started-and-completed.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the units to account for.** 3,000 + 18,000 = 21,000.\n2. **Take out those still unfinished.** 21,000 - 4,000 = **17,000 completed**.\n3. **Take out those that were not started this month.** 17,000 - 3,000 = **14,000 started and completed**.\n\nCheck it from the units started: 18,000 - 4,000 = 14,000.\n\nThe slip to avoid is using 17,000 as started and completed in a FIFO computation. The 3,000 beginning units would then be counted as a full month's work, and their finishing work would be counted again on top.",
+          "followups": [
+            "How does weighted average use the 17,000?",
+            "What costs do the 3,000 beginning units carry?",
+            "What if ending units were 4,000 at 25% complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.units-started-and-completed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything after this rests on the count of units. FIFO gives the 14,000 a full unit of work each and the 3,000 only the work it took to finish them. Treat all 17,000 as started and completed, and the department seems to have done work that was really done last month. Cost per unit comes out too low, and the units still in process are valued too low with it.\n\nThe count is a control as well. Units on hand plus units started must equal units finished plus units left. When they do not, a manager has units that were spoiled, stolen, or miscounted, and wants to know before pricing them.",
+          "followups": [
+            "How do spoiled units fit into the count?",
+            "What are the other steps of the production report?",
+            "Why is weighted average less sensitive to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.units-started-and-completed.card-plain": 1,
+        "bar-costing-methods.units-started-and-completed.card-steps": 1,
+        "bar-costing-methods.units-started-and-completed.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.weighted-average-vs-fifo",
+      "hash": "82797e11cac4",
+      "answers": [
+        {
+          "id": "bar-costing-methods.weighted-average-vs-fifo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every month starts with some units left half-built from the month before. The question is what to do with the work and the money already in them.\n\n**Weighted average** pours everything into one pot: last month's costs and work go in with this month's, and every unit comes out at the same average. **FIFO** keeps last month's part in a separate envelope. It asks only what was done and spent this month, and it hands the envelope on with the old units when they are finished.\n\nIf a month begins with nothing in process, the two give the same answer.",
+          "followups": [
+            "Which method is easier to compute?",
+            "How do the equivalent units differ?",
+            "When do the two methods give very different answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.weighted-average-vs-fifo.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. begins May with 100 units that are 50% converted and carry $400 of conversion cost. In May it spends $4,500 more, completes 500 units, and has none left in process.\n\n- **Weighted average** counts all 500 units and all the cost: ($400 + $4,500) ÷ 500 = **$9.80**.\n- **FIFO** leaves out the 50 equivalent units done in April (100 × 50%) and April's $400: $4,500 ÷ 450 = **$10.00**.\n\nApril's work cost $400 ÷ 50 = $8.00 a unit. Weighted average mixes that cheaper work into May's figure, and FIFO does not.",
+          "followups": [
+            "What does FIFO do with April's $400?",
+            "What if there were no beginning units?",
+            "How would units left at month-end be costed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.weighted-average-vs-fifo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When costs are rising, the choice moves profit from one period to another. FIFO values the units still in process at this month's higher costs and sends the older, cheaper costs out with the units finished, so cost of goods sold is lower for now. Weighted average spreads the old costs over everything. Total cost is the same either way.\n\nAn analyst comparing two manufacturers, or a lender looking at one, can take that difference for better management. It is largest when beginning inventory is big and prices move fast. With small inventories and steady prices, the simpler weighted average gives nearly the same numbers.",
+          "followups": [
+            "Which method suits judging a department's month?",
+            "What happens to ending inventory when costs are falling?",
+            "Is this the same as FIFO for merchandise inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.weighted-average-vs-fifo.card-plain": 1,
+        "bar-costing-methods.weighted-average-vs-fifo.card-example": 1,
+        "bar-costing-methods.weighted-average-vs-fifo.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.weighted-average-equivalent-units",
+      "hash": "6b15cfbb00df",
+      "answers": [
+        {
+          "id": "bar-costing-methods.weighted-average-equivalent-units.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two half-built units took as much work as one finished unit. Equivalent units use that idea to turn partly finished goods into whole ones.\n\nAll 8,000 completed units count in full. The 2,000 still in process got every bit of their materials on day one, so for materials they count as 2,000. They have had only half their labor and overhead, so for conversion they count as 1,000.\n\nWeighted average does not care whether some of the work on the completed units was done last month. It is all in the pot.",
+          "followups": [
+            "How would FIFO change these numbers?",
+            "What if materials were added at the end?",
+            "What costs do I divide by these units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.weighted-average-equivalent-units.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the completed units.** They are finished in every respect, so 8,000 for materials and 8,000 for conversion.\n2. **Add the ending units for materials.** Materials went in at the start, so all 2,000 have them: 8,000 + 2,000 = **10,000**.\n3. **Add the ending units for conversion.** They are half converted: 2,000 × 50% = 1,000, and 8,000 + 1,000 = **9,000**.\n\nThe usual slip is to use 50% for materials too, which gives 9,000 for both. The percentage measures conversion only; materials follow the point at which they are added. If a question gives a percentage for beginning work in process, leave it alone here.",
+          "followups": [
+            "What if materials are added halfway through the process?",
+            "How do I assign costs to the ending units?",
+            "What would the FIFO numbers need that is missing here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.weighted-average-equivalent-units.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Equivalent units are the bottom of a fraction, so an error there changes the cost of every unit. Say this department spent $90,000 on conversion. Over 9,000 equivalent units, that is $10 each. Count the half-built units as whole, and it becomes $90,000 ÷ 10,000 = $9.\n\nThe company now believes that it can convert a unit for $9, prices to suit, and gives away $1 on every unit it sells. The units on the floor are misvalued as well: counted as whole, they take on $18,000 of conversion cost, when only $10,000 of work has gone into them.",
+          "followups": [
+            "Who estimates how complete the ending units are?",
+            "What if ending units are counted as zero?",
+            "How does this affect cost of goods sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.weighted-average-equivalent-units.card-plain": 1,
+        "bar-costing-methods.weighted-average-equivalent-units.card-steps": 1,
+        "bar-costing-methods.weighted-average-equivalent-units.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.fifo-equivalent-units",
+      "hash": "3b595cceaefc",
+      "answers": [
+        {
+          "id": "bar-costing-methods.fifo-equivalent-units.card-plain.v1",
+          "preset": "card-plain",
+          "text": "FIFO asks a simple question: how much work did we do **this month**? There were three kinds.\n\nFirst, the crew finished 1,000 units left from last month. Those were already 30% done, so only 70% was this month's work, worth 700 whole units. Then it built 7,000 units from beginning to end. Last, it took 2,000 more halfway, worth 1,000.\n\nThat adds up to 8,700 units' worth of work, although 8,000 units went out the door. The 300 units' worth done last month is left to last month.",
+          "followups": [
+            "What would weighted average give here?",
+            "Do materials follow the same three steps?",
+            "Which costs are divided by the 8,700?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.fifo-equivalent-units.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Finish the beginning units.** They arrived 30% converted, so 70% was left: 1,000 × 70% = 700.\n2. **Count the units started and completed.** Of the 8,000 completed, 1,000 came from last month: 8,000 - 1,000 = 7,000.\n3. **Add the work on the ending units.** 2,000 × 50% = 1,000.\n4. **Total.** 700 + 7,000 + 1,000 = **8,700**.\n\nTo check, start from weighted average: 8,000 + 1,000 = 9,000. Take out last month's work, 1,000 × 30% = 300, and you are back at 8,700.\n\nThe classic slip is using 30% in step 1, which gives 8,300. FIFO wants the work **remaining**, not the work already done.",
+          "followups": [
+            "What if the 30% were the work remaining?",
+            "How do I compute the cost per unit from here?",
+            "What are the equivalent units for materials?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.fifo-equivalent-units.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the department spent $87,000 on conversion this month. The true cost is $87,000 ÷ 8,700 = $10.00 an equivalent unit. Use 30% instead of 70% for the beginning units, and it becomes $87,000 ÷ 8,300, or about $10.48.\n\nThe plant did nothing differently, but its manager now has to explain an overrun that never happened. Managers who know that the figure is unreliable stop acting on it, and then real overruns slip through. The error also raises the value of the units still in process, since each is costed at the inflated rate.",
+          "followups": [
+            "Why do managers prefer FIFO for control?",
+            "What if beginning units are counted at 100%?",
+            "How are the beginning units costed under FIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.fifo-equivalent-units.card-plain": 1,
+        "bar-costing-methods.fifo-equivalent-units.card-steps": 1,
+        "bar-costing-methods.fifo-equivalent-units.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.cost-per-equivalent-unit",
+      "hash": "baaad70282ec",
+      "answers": [
+        {
+          "id": "bar-costing-methods.cost-per-equivalent-unit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both methods divide money by work, but they draw the line in different places.\n\nWeighted average takes all the money, last month's $12,000 and this month's $88,000, and all the work that it paid for. FIFO takes this month's money and this month's work, and nothing else.\n\nThe answers differ because last month was cheaper. It paid $12,000 for 2,000 units' worth of work, or $6 each, while this month's work cost $11 each. Weighted average's $10 is a blend of the two. FIFO's $11 is what it costs to do the work now.",
+          "followups": [
+            "Where does the $12,000 go under FIFO?",
+            "Which figure is better for setting next month's budget?",
+            "What would make the two answers equal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.cost-per-equivalent-unit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Weighted average: pool the costs.** $12,000 + $88,000 = $100,000. The equivalent units include last month's work, so its cost belongs here too.\n2. **Divide.** $100,000 ÷ 10,000 = **$10.00**.\n3. **FIFO: take this period's cost alone,** $88,000, because its equivalent units count only this period's work.\n4. **Divide.** $88,000 ÷ 8,000 = **$11.00**.\n\nThe slip is to mix the two: all the cost over FIFO's units gives $100,000 ÷ 8,000 = $12.50, which matches neither method. Under FIFO, the $12,000 is not lost. It goes out with the beginning units when they are completed.",
+          "followups": [
+            "How do I cost the units transferred out?",
+            "How do I cost ending work in process?",
+            "What does the 2,000-unit difference represent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.cost-per-equivalent-unit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say the budget for this month was $10 a unit. Weighted average reports exactly $10, and everyone relaxes. FIFO shows that the department is now spending $11, about 10% over.\n\nA company that quotes prices from the blended figure is selling tomorrow's work at a cost it can no longer achieve, and it finds out only as the cheap old costs drop out of the average. For reporting inventory, either method is acceptable. For deciding what to charge, or whom to ask about rising costs, the mixed number arrives too late.",
+          "followups": [
+            "How long does weighted average hide a cost increase?",
+            "Does choosing FIFO change total cost?",
+            "What could cause conversion cost to jump?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.cost-per-equivalent-unit.card-plain": 1,
+        "bar-costing-methods.cost-per-equivalent-unit.card-steps": 1,
+        "bar-costing-methods.cost-per-equivalent-unit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.transferred-in-cost",
+      "hash": "063a2f76deac",
+      "answers": [
+        {
+          "id": "bar-costing-methods.transferred-in-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To the second department on the line, the goods arriving from the first are like a delivery from a supplier. They come through the door complete with their cost so far, and work begins on them after that.\n\nSo the cost of the earlier department behaves like a material added at the very start. A unit that is barely begun here still carries all of it, because it could not be here without it. Only this department's own labor and overhead depend on how far along the unit is.",
+          "followups": [
+            "Does the first department have transferred-in cost?",
+            "How does it affect equivalent units?",
+            "What entry moves cost between departments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.transferred-in-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s Assembly Department receives units from Molding at $12 each and adds conversion cost of $5 per equivalent unit, but no materials. At month-end, 500 units in Assembly are 40% converted.\n\n- Transferred-in: all 500 units have it. 500 × $12 = $6,000\n- Conversion: 500 × 40% = 200 equivalent units. 200 × $5 = $1,000\n\nEnding work in process is **$7,000**. Multiply the $12 by 200 instead of 500, and $3,600 of Molding's cost would be missing from units that are plainly sitting on the floor.",
+          "followups": [
+            "What if Assembly added materials at the end?",
+            "What will a finished unit cost here?",
+            "How would FIFO treat beginning transferred-in cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.transferred-in-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "By the last department, most of a product's cost may have come from the departments before it. Forget it, and the unit cost covers only the final step: a frozen dessert would seem to cost what freezing costs, with the cream free. Any price based on that loses money.\n\nA subtler mistake is to scale it by the percentage of completion, as if a unit 40% through this department carried 40% of the earlier cost. That makes the goods on the floor look too cheap and the finished goods too dear, so inventory and profit are too low until the units are completed and sold.",
+          "followups": [
+            "How do costs flow through three or more departments?",
+            "Who is responsible for a rise in transferred-in cost?",
+            "Is transferred-in cost included in conversion cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.transferred-in-cost.card-plain": 1,
+        "bar-costing-methods.transferred-in-cost.card-example": 1,
+        "bar-costing-methods.transferred-in-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.weighted-average-to-fifo",
+      "hash": "5d4832a24ac5",
+      "answers": [
+        {
+          "id": "bar-costing-methods.weighted-average-to-fifo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Weighted average gives credit for all the work in the units, including what was done last month. FIFO gives credit only for this month's. So the only gap between them is last month's work on the units that were half-built at the start.\n\nWork that out and take it away, and you have FIFO. There is no need to rebuild the count from the beginning.\n\nThe trap is in the wording. \"Units 30% complete\" tells you the work already done; \"30% still to be done\" means that 70% was done, and that 70% is what you subtract.",
+          "followups": [
+            "Does the same shortcut work for materials?",
+            "Can I go from FIFO back to weighted average?",
+            "What if there was no beginning inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.weighted-average-to-fifo.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has 12,000 weighted average equivalent units of conversion. It began the month with 1,500 units that were 20% converted.\n\nLast month's work: 1,500 × 20% = 300. FIFO: 12,000 - 300 = **11,700**.\n\nHad the facts said that the 1,500 units still **needed** 20% of their conversion, 80% would have been done already: 1,500 × 80% = 1,200, and FIFO would be 12,000 - 1,200 = **10,800**.\n\nFor materials added at the start, the beginning units had all of theirs last month, so the whole 1,500 comes off.",
+          "followups": [
+            "Which costs go with the 11,700 units?",
+            "How do I check this the long way?",
+            "Will FIFO units always be the smaller number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.weighted-average-to-fifo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two reports on the same month can show different output, say 9,000 units of work and 8,700. Without this bridge, a manager may suspect a counting error or argue over which is right. With it, the gap has a name: 300 units of work that belong to last month.\n\nReading the percentage the wrong way does real damage. Take 5,000 beginning units that were 20% done. The right amount to subtract is 1,000. Subtract 4,000, and this month's work is understated by 3,000 units, so its cost per unit jumps and a department that ran well is called inefficient.",
+          "followups": [
+            "Why keep two methods if one step converts them?",
+            "How does the cost per unit change between them?",
+            "Which method should managers be judged on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.weighted-average-to-fifo.card-plain": 1,
+        "bar-costing-methods.weighted-average-to-fifo.card-example": 1,
+        "bar-costing-methods.weighted-average-to-fifo.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.fifo-performance-measure",
+      "hash": "a7de5b29c585",
+      "answers": [
+        {
+          "id": "bar-costing-methods.fifo-performance-measure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To judge how a department did in June, look only at what it did in June. Some of the units on the floor on June 1 carry work from May, at May's costs. Weighted average stirs those in, so its June figure is partly a grade for May.\n\nFIFO leaves May out. It divides June's spending by June's work, which is the same thing the June budget describes. If the two differ, something happened in June that is worth asking about.",
+          "followups": [
+            "When would the two methods agree?",
+            "What does FIFO do with last month's costs?",
+            "Is weighted average wrong for financial reporting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.fifo-performance-measure.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. budgets $8.00 of conversion cost per equivalent unit for March. In March it spends $84,000 and does 10,000 equivalent units of work. The units on hand on March 1 held another 2,000 equivalent units, done in February for $12,000.\n\n- **FIFO:** $84,000 ÷ 10,000 = $8.40, or $0.40 over budget.\n- **Weighted average:** ($84,000 + $12,000) ÷ 12,000 = $8.00, exactly on budget.\n\nFebruary's cheap work, at $6.00 a unit, hides March's overrun completely. Only FIFO tells the manager to look into it.",
+          "followups": [
+            "What if February had been the expensive month?",
+            "How would I split the overrun into price and efficiency?",
+            "What happens to the averages in April?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.fifo-performance-measure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A blended figure can praise or blame the wrong people. If last month was cheap, this month's waste is hidden and the machine that needs repair keeps running. If last month was costly, a crew that has just improved still looks over budget, and may be told to change what it is doing right.\n\nEither way, the signal comes late, once the old costs have worked their way out of the average. The distortion grows with the size of beginning inventory, so a department with a lot of half-finished work on the first of the month has the most to gain from FIFO.",
+          "followups": [
+            "Can a company report one method and manage with another?",
+            "What else besides cost should a manager watch?",
+            "How do standard costs fit with process costing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.fifo-performance-measure.card-plain": 1,
+        "bar-costing-methods.fifo-performance-measure.card-example": 1,
+        "bar-costing-methods.fifo-performance-measure.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.normal-vs-abnormal-spoilage",
+      "hash": "c31010e0f51d",
+      "answers": [
+        {
+          "id": "bar-costing-methods.normal-vs-abnormal-spoilage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A baker expects a few cookies in every batch to burn. That is part of what it costs to bake, so the good cookies carry it. Dropping a whole tray on the floor is different: it is not a cost of baking cookies, it is an accident.\n\nFactories draw the same line. The few units lost even when everything runs well are **normal**, and the units that pass inspection absorb their cost. Losses beyond that, from a breakdown or careless work, are **abnormal**. They add nothing to the good units, so they are charged to the period as a loss.",
+          "followups": [
+            "Who decides what level of spoilage is normal?",
+            "Are spoiled units counted in equivalent units?",
+            "What happens if spoiled units can be sold as scrap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.normal-vs-abnormal-spoilage.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. makes glass jars at $3 each and expects spoilage of 4% of the good jars. This month 5,000 jars pass the final inspection and 260 are cracked.\n\n- Normal: 4% × 5,000 = 200 jars, 200 × $3 = $600. This joins the cost of the good jars.\n- Abnormal: 260 - 200 = 60 jars, 60 × $3 = $180. This is a **loss** this month.\n\nThe good jars go to finished goods at (5,000 × $3) + $600 = $15,600, or $3.12 each. The $0.12 is the price of making glass, where some always cracks.",
+          "followups": [
+            "What if only 150 jars had cracked?",
+            "What entry records this month's jars?",
+            "Would the answer change if inspection came earlier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.normal-vs-abnormal-spoilage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If abnormal spoilage were tucked into inventory, a machine breakdown would show up on the balance sheet as an asset. Investors would see goods worth more than they are and no sign of trouble, and the cost would surface months later, when the goods were sold. A separate loss puts the problem in front of managers while they can still fix it.\n\nThe opposite mistake hides the everyday cost of production. Call normal spoilage a loss, and each good unit looks cheaper to make than it is, so the price may not cover the waste that comes with every batch.",
+          "followups": [
+            "Could a manager set the normal rate too high?",
+            "How does abnormal spoilage differ from a price variance?",
+            "Does normal spoilage affect ending work in process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.normal-vs-abnormal-spoilage.card-plain": 1,
+        "bar-costing-methods.normal-vs-abnormal-spoilage.card-example": 1,
+        "bar-costing-methods.normal-vs-abnormal-spoilage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.spoilage-entry",
+      "hash": "b6284120f4e6",
+      "answers": [
+        {
+          "id": "bar-costing-methods.spoilage-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Of the 10,500 units inspected, 500 failed. The company expected some to fail, 3 for every 100 good ones, so 300 failures are just part of making 10,000 good units. The other 200 should not have happened.\n\nThe cost follows that split. The good units carry their own cost plus that of the 300 expected failures, which makes them $10.30 each instead of $10. The 200 unexpected failures bought nothing, so their $2,000 goes straight to a loss. All $105,000 leaves work in process, because every unit is now either finished or scrapped.",
+          "followups": [
+            "Why is the 3% taken on good units?",
+            "What if fewer than 300 units had failed?",
+            "Where does the loss appear on the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.spoilage-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the spoiled units.** 10,500 - 10,000 = 500.\n2. **Split them.** Normal is 3% × 10,000 = 300, so abnormal is 500 - 300 = 200.\n3. **Cost the good units with their normal spoilage.** (10,000 + 300) × $10 = $103,000 to Finished Goods.\n4. **Cost the abnormal units.** 200 × $10 = $2,000, a loss.\n5. **Clear Work in Process.** 10,500 × $10 = $105,000.\n\n```journal\nDr. Finished Goods[a] 103,000\nDr. Loss from Abnormal Spoilage[lo] 2,000\nCr. Work in Process[a] 105,000\n```\n\nThe common slip is taking 3% of the 10,500 inspected, which gives 315. The rate here is stated as a percentage of **good** units.",
+          "followups": [
+            "What is the cost per good unit now?",
+            "What if inspection were halfway through the process?",
+            "What if normal spoilage were 5%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.spoilage-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Send the whole $105,000 to Finished Goods, and the good units cost $10.50 each instead of $10.30. The $2,000 loss disappears from this month's results and comes back later, hidden in cost of goods sold. Nobody asks what ruined 200 units, so it may well happen again.\n\nA manager might also raise the price to recover the $10.50, and customers would be paying for a mishap. Leaving out the $3,000 of normal spoilage is no better: at $10.00 a unit, the company would forget that it always has to make about 103 units to deliver 100.",
+          "followups": [
+            "How could the plant reduce normal spoilage?",
+            "Does the loss reduce this period's income?",
+            "How would the entry change with no abnormal spoilage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.spoilage-entry.card-plain": 1,
+        "bar-costing-methods.spoilage-entry.card-steps": 1,
+        "bar-costing-methods.spoilage-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.joint-cost-nrv-allocation",
+      "hash": "d20abf5f0590",
+      "answers": [
+        {
+          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One process makes both products at once, so no one can say what either cost by itself. The company needs some fair way to share the $90,000, and here it uses what each product is worth once the extra work is paid for.\n\nProduct A brings in $100,000 but needs $20,000 more spent on it, so it really contributes $80,000. B contributes $40,000 as it stands. A is worth twice as much, so it carries twice the cost. In both cases the share is 75% of the product's value, so neither is made to look better or worse than the other.",
+          "followups": [
+            "When would physical units be used instead?",
+            "Why take out the $20,000 before comparing?",
+            "What makes something a by-product rather than a joint product?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find each product's net realizable value.** A: $100,000 - $20,000 = $80,000. B sells at split-off with no further cost: $40,000.\n2. **Add them.** $80,000 + $40,000 = $120,000.\n3. **Share the joint cost in that proportion.**\n   - A: $90,000 × 80/120 = **$60,000**\n   - B: $90,000 × 40/120 = **$30,000**\n4. **Check.** $60,000 + $30,000 = $90,000.\n\nThe usual slip is to compare the selling prices, $100,000 and $40,000. That gives A too much, about $64,286, because part of its price is earned by the $20,000 of work done after split-off.",
+          "followups": [
+            "What is A's total cost, including the $20,000?",
+            "What if B weighed far more than A?",
+            "Should this allocation decide whether to process A further?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The method can make a product look like a loser when it is not. Share the cost by weight, and a heavy, cheap product may be handed more cost than it sells for. A manager who then tries to drop it finds that the joint process still costs $90,000 and still produces it; only the revenue is gone.\n\nSharing by value avoids false losses of that kind. It also sets the inventory cost of each product, and so the profit reported as each one sells. What it cannot do is show what a product truly costs alone, so it should not drive decisions about keeping or processing one.",
+          "followups": [
+            "Which costs do matter for processing further?",
+            "How do physical units compare with value-based methods?",
+            "Can a joint product be sold below its allocated cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.joint-cost-nrv-allocation.card-plain": 1,
+        "bar-costing-methods.joint-cost-nrv-allocation.card-steps": 1,
+        "bar-costing-methods.joint-cost-nrv-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.sell-or-process-further",
+      "hash": "26958888a811",
+      "answers": [
+        {
+          "id": "bar-costing-methods.sell-or-process-further.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The choice starts from where the company stands now, with the product in hand. It can take $50,000 today, or spend $15,000 more and take $68,000. The extra work brings in $18,000 and costs $15,000, so it is worth $3,000.\n\nThe $40,000 spent earlier does not enter into it. That money is gone whether the product is sold now or later, just as what you paid for a house does not tell you whether a new kitchen will pay for itself.",
+          "followups": [
+            "What if processing further cost $20,000?",
+            "Why allocate joint costs at all, then?",
+            "What other factors might a manager weigh?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.sell-or-process-further.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the added revenue.** $68,000 - $50,000 = $18,000.\n2. **Take off the cost of the extra work.** $18,000 - $15,000 = $3,000.\n3. **Decide.** The result is positive, so **process further**; profit rises by $3,000.\n\nYou can check it with the joint cost included, as long as it is on both sides. Sell now: $50,000 - $40,000 = $10,000. Process further: $68,000 - $15,000 - $40,000 = $13,000. The difference is still $3,000.\n\nThe slip is to put the $40,000 on one side only. Then processing further seems to bring in $13,000 against $50,000, and a profitable step is turned down.",
+          "followups": [
+            "At what processing cost would the answer flip?",
+            "Would the joint cost allocation method change the answer?",
+            "What if the processed units might not all sell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.sell-or-process-further.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Allocated joint cost has a way of sneaking into this decision. A report shows a product carrying $40,000 of it, the extra processing seems to earn too little to cover that, and the manager sells at split-off. The company gives up $3,000 every time, and nothing in the accounts ever shows it.\n\nThe error runs the other way too. A manager may keep refining a product \"to recover\" its share of the joint cost, spending $15,000 to gain $12,000. The money already spent cannot be recovered by spending more. What counts is what the next step adds and what it costs.",
+          "followups": [
+            "What other costs are irrelevant to a decision?",
+            "Is there an opportunity cost in processing further?",
+            "Is a joint cost ever relevant to a decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.sell-or-process-further.card-plain": 1,
+        "bar-costing-methods.sell-or-process-further.card-steps": 1,
+        "bar-costing-methods.sell-or-process-further.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.by-product-methods",
+      "hash": "463befe217fc",
+      "answers": [
+        {
+          "id": "bar-costing-methods.by-product-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sawmill is in business to make lumber, but it gets sawdust whether it wants it or not, and someone will pay a little for it. When should that little bit count?\n\nThe **production method** counts it as soon as it comes off the saw. The sawdust goes into inventory at what it should bring in, and the lumber's cost drops by the same amount. The **sales method** waits: nothing is recorded until a buyer pays, and then the cash is a small extra.\n\nEither way, the sawdust gets no share of the cost of cutting logs, because nobody cuts logs to get sawdust.",
+          "followups": [
+            "How do I tell a by-product from a joint product?",
+            "What NRV is used if it needs more work?",
+            "What happens to profit when the by-product is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.by-product-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s mill spends $100,000 on a run of logs. It yields lumber, plus sawdust that will sell for $3,000 after $500 of bagging, an NRV of $2,500.\n\n- **Production method:** when the run ends, Grizzly records $2,500 of sawdust inventory and assigns only $100,000 - $2,500 = **$97,500** to the lumber.\n- **Sales method:** the lumber carries the full **$100,000**, and the sawdust is not recorded. When it is bagged and sold, the net $2,500 is other income or a reduction of cost of goods sold.\n\nIf everything is sold in the same period, profit is the same under both.",
+          "followups": [
+            "What if the sawdust sells next year?",
+            "What if there were two grades of lumber?",
+            "What if the sawdust sold for less than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.by-product-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference is timing, and it shows at year-end. Under the production method, the lumber costs less from the day it is cut, and the by-product is on the balance sheet. Under the sales method, a pile of sawdust can sit in the yard with no value in the books, and its income appears whenever someone decides to sell it.\n\nThat leaves managers room to hold the pile for a weak month and sell it then. The amounts are small by definition, so the main products' costs barely move. If the proceeds become large, the \"by-product\" has turned into a joint product and should carry some of the cost.",
+          "followups": [
+            "Which method matches cost and revenue better?",
+            "What if a by-product's value grows over time?",
+            "How are joint products' costs allocated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.by-product-methods.card-plain": 1,
+        "bar-costing-methods.by-product-methods.card-example": 1,
+        "bar-costing-methods.by-product-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.fifo-materials-equivalent-units",
+      "hash": "7f15dbc5feb9",
+      "answers": [
+        {
+          "id": "bar-costing-methods.fifo-materials-equivalent-units.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here a unit gets its materials the moment it enters the department. So the units that got materials this month are exactly the ones that entered this month: 10,000.\n\nThe 2,000 units already on the floor got theirs last month. They may need a lot more labor, but not one more ounce of material, so FIFO gives this month no credit for them. Weighted average does count them, because it adds up all the work in the units no matter when it was done.",
+          "followups": [
+            "What if materials were added at the end?",
+            "How does conversion differ for the beginning units?",
+            "Which costs go over the 10,000 units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.fifo-materials-equivalent-units.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the ending units.** 2,000 + 10,000 - 10,500 = 1,500.\n2. **Beginning units:** they had all their materials already, so 2,000 × 0% = 0.\n3. **Started and completed:** 10,500 - 2,000 = 8,500, all with this month's materials.\n4. **Ending units:** materials went in at the start, so all 1,500 count.\n5. **Total:** 0 + 8,500 + 1,500 = **10,000**, which matches the units started.\n\nWeighted average is 10,500 + 1,500 = 12,000. The 2,000 difference is last month's materials.\n\nThe slip is to give the beginning units their unfinished conversion percentage here. That percentage is about labor and overhead, not materials.",
+          "followups": [
+            "When does this shortcut stop working?",
+            "How would FIFO conversion units be computed?",
+            "What if some units were spoiled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.fifo-materials-equivalent-units.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say the month's materials cost $50,000. Over the 10,000 units that received them, that is $5.00 each. Divide by 12,000 instead, without bringing in last month's cost, and it drops to about $4.17.\n\nA purchasing manager would seem to have found a bargain, or the crew to have cut waste, and neither is true. Next month's materials budget would be set too low, and prices with it. The units count and the cost have to cover the same work: this month's cost over this month's units, or all the cost over all the units.",
+          "followups": [
+            "What cost would weighted average put over 12,000?",
+            "Can rising material prices hide in the average?",
+            "How are ending units' materials valued under FIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.fifo-materials-equivalent-units.card-plain": 1,
+        "bar-costing-methods.fifo-materials-equivalent-units.card-steps": 1,
+        "bar-costing-methods.fifo-materials-equivalent-units.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-costing-methods.conversion-cost-in-ending-wip",
+      "hash": "0b1677cf3e54",
+      "answers": [
+        {
+          "id": "bar-costing-methods.conversion-cost-in-ending-wip.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are 1,500 units still on the floor, but they are only 60% of the way through. In labor and overhead they hold as much work as 900 finished units would. The month's work cost $5 per finished unit's worth, so $4,500 of the month's conversion cost is sitting in those units.\n\nThe other $49,500 belongs to the units that were finished. The unfinished ones also hold materials, which are costed separately, so $4,500 is not the whole value of what is on the floor.",
+          "followups": [
+            "How do I cost the materials in those units?",
+            "Where does the rest of the $54,000 go?",
+            "What if the units were 40% converted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.conversion-cost-in-ending-wip.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cost of one equivalent unit.** $54,000 ÷ 10,800 = $5.00. FIFO uses only the cost added this period.\n2. **Turn the ending units into equivalent units.** 1,500 × 60% = 900.\n3. **Multiply.** 900 × $5.00 = **$4,500**.\n\nThe common slip is to multiply all 1,500 units by $5.00, which gives $7,500 and pays for work that has not been done. The other is to forget that materials have their own cost per unit and their own count: if they went in at the start, all 1,500 units have them in full.",
+          "followups": [
+            "How would weighted average change the $5?",
+            "What cost do the completed units carry?",
+            "What happens to this $4,500 next month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-costing-methods.conversion-cost-in-ending-wip.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cost that stays in ending inventory is cost that has not reached the income statement. Value these units as if they were finished, at $7,500, and inventory is $3,000 too high while the goods sent on are $3,000 too cheap. Profit is overstated once those goods are sold.\n\nThe weak point is the 60%, which someone on the floor estimates. Call the units 90% complete, and more of the month's cost stays on the balance sheet, though nothing has changed in the plant. A manager under pressure to meet a profit goal knows that, which is why auditors go and look at half-built goods.",
+          "followups": [
+            "How is percentage of completion estimated in practice?",
+            "What does overstating completion do to unit cost?",
+            "Does the error reverse in the next period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-costing-methods.conversion-cost-in-ending-wip.card-plain": 1,
+        "bar-costing-methods.conversion-cost-in-ending-wip.card-steps": 1,
+        "bar-costing-methods.conversion-cost-in-ending-wip.card-matters": 1
+      }
+    }
+  ]
+}

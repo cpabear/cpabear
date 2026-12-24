@@ -344,7 +344,7 @@ Partners and S corporation shareholders report their share of entity items in th
 | December 31, 2026 | 2026 return |
 | January 31, 2027 (fiscal-year partnership) | 2027 return |
 
-An S corporation generally must use a calendar year. A partnership generally must use the tax year of its majority partners, but it may elect a fiscal year under §444, limited to a three-month deferral and conditioned on a required payment.
+An S corporation generally must use a calendar year. A partnership generally must use the tax year of its majority partners. Either one may elect a fiscal year under §444, limited to a three-month deferral and conditioned on a required payment.
 
 <MultipleChoice id="MCQ-REG-00511">
 

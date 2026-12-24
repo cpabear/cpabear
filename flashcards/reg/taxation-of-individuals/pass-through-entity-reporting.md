@@ -158,7 +158,7 @@ Required tax year: S corp vs. partnership
 - **S corporation:** the calendar year.
 - **Partnership:** the tax year of its **majority partners**.
 
-A partnership may elect a fiscal year instead, limited to a **three-month deferral** and conditioned on a required payment.
+Either may elect a fiscal year instead, limited to a **three-month deferral** and conditioned on a required payment.
 
 ## partner-interest-ends
 title: Partner who sells out midyear

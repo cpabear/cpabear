@@ -1,0 +1,1086 @@
+{
+  "chapter": "aud-compliance-with-laws-and-regulations",
+  "cards": [
+    {
+      "question": "aud-compliance-with-laws-and-regulations.direct-effect-laws",
+      "hash": "7b5385244594",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.direct-effect-laws.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some laws work like a recipe for a number. Tax law tells a company how to figure the tax it owes. A government contract's cost rules say which costs it can bill. Follow the law, and you get the right amount. Break it, and the amount in the statements is wrong.\n\nSince the law and the number are tied together, the auditor cannot check one without the other. So these laws get the full treatment that inventory or receivables would get: real evidence, not just a question to the CFO. No legal training is needed to redo the calculation.",
+          "followups": [
+            "Which laws usually have a direct effect?",
+            "How does an auditor test compliance with tax law?",
+            "What do auditors do about other laws?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.direct-effect-laws.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. repairs ships under a federal contract that pays its allowable costs plus a fee. The contract does not allow entertainment costs.\n\nThe auditor picks 40 costs billed during the year and compares each with the contract. Two of them, $18,000 in all, are for a party. Polar was not entitled to bill that money, so revenue and receivables are overstated by at least $18,000, before asking how many of the untested costs have the same problem.\n\nThe breach and the misstatement are one and the same finding, which is why the auditor tested the costs and did not settle for asking about them.",
+          "followups": [
+            "How would the auditor estimate the error in untested costs?",
+            "What if the $18,000 is not material?",
+            "Is a workplace safety rule in this contract different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.direct-effect-laws.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If auditors treated tax or pension law as somebody else's subject, large parts of the statements would go unchecked. A company could use the wrong tax rate, or skip contributions that a pension law requires, and the auditor's file would say only \"management believes it complies.\"\n\nThe harm is direct. Net income is overstated, a liability is missing, and the lender's ratios are wrong on the day the report is signed. When the tax authority later sends a bill, the auditor cannot say that the problem was outside the job. The amount was in the statements, and the opinion covered it.",
+          "followups": [
+            "What evidence is enough for a direct-effect law?",
+            "Who is responsible for complying with these laws?",
+            "What happens if the client will not correct the amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.direct-effect-laws.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.direct-effect-laws.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.direct-effect-laws.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.other-laws-responsibility",
+      "hash": "1b4d5f878169",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restaurant has to follow fire codes, health codes, hiring laws, parking rules, and hundreds more. None of them tells it what profit to report. An auditor who tried to check them all would never finish, and would need to be a fire inspector and a lawyer besides.\n\nSo the standards ask for something smaller and definite: put the question to the people in charge, read what the regulators have written to them, and keep your eyes open. If a violation is big enough to bring a fine or shut the doors, it has probably left a trail in one of those places. The auditor never promises to have found every one.",
+          "followups": [
+            "What are the two specified procedures?",
+            "Why do these laws matter to the statements at all?",
+            "What does staying alert involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs a paint factory under environmental and worker safety rules.\n\nThe auditor asks the plant director and the audit committee chair whether Grizzly complies and whether it has received any notices. Then the auditor reads the year's letters from the environmental agency. One, dated August 14, demands a cleanup expected to cost $2,000,000. That goes straight to the question of a liability.\n\nThe auditor does not take water samples or check whether workers wear goggles. If a storage tank is leaking and nobody at Grizzly or the agency knows it, the audit may well miss it, and the auditor has still done what the standard asks.",
+          "followups": [
+            "What if management denied receiving any letters?",
+            "Must the $2,000,000 be accrued?",
+            "What other audit work might reveal a violation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The lower duty protects against two opposite mistakes. If the auditor had to detect every violation of every law, audits would cost several times as much, and firms would refuse clients in heavily regulated industries. If the auditor had no duty at all, a letter threatening to close the plant could sit in a drawer while lenders read a clean report.\n\nPeople outside often assume that a clean opinion means the company obeys the law. It does not say that. A buyer who relies on it that way may discover a polluted site after closing, and learn that nobody was hired to look for one.",
+          "followups": [
+            "Why is an audit unlikely to catch every violation?",
+            "How do direct-effect laws differ?",
+            "What must the auditor do after finding a violation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.classify-laws",
+      "hash": "206413557ae1",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.classify-laws.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask of each law: does it tell the accountant what to write down? If it does, it is direct.\n\nIncome tax law answers the question \"how much tax?\" ERISA, the pension law, answers \"how much must go into the plan, and what must be disclosed?\" Both lead to a number on the page.\n\nA safety law answers \"should there be a guard on that saw?\" The anti-bribery law, the FCPA, answers \"may we pay this official?\" Neither one gives the accountant a figure. They come up only after someone breaks them and a bill arrives.",
+          "followups": [
+            "Where do data privacy laws belong?",
+            "Are government contract cost rules direct?",
+            "Does breaking an indirect law ever create a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.classify-laws.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs a trucking company. Sort four rules that apply to it.\n\n- Payroll tax withholding on drivers' wages: **direct**. It sets the liability recorded every payday.\n- Limits on how many hours a driver may work: **other**. No amount depends on them.\n- The cost rules in a state grant that pays for new trucks: **direct**. They decide how much grant revenue Panda may recognize.\n- The operating license from the transport agency: **other**, although losing it could end the business.\n\nThe license shows that \"other\" does not mean unimportant. It means that the law does not set an amount.",
+          "followups": [
+            "How would the auditor test the payroll tax withholding?",
+            "What procedures apply to the operating license?",
+            "What happens if Panda loses the license?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.classify-laws.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides how much work gets done. Put ERISA in the wrong group, and the auditor asks one question about pensions and moves on, while a required contribution of $400,000 is missing from the liabilities.\n\nPut safety rules in the wrong group, and the team spends weeks on goggles and fire exits, billing the client for work that says nothing about any amount in the statements. Time is limited, so those weeks come from somewhere, usually from the accounts where a misstatement really could be hiding. The people reading the report lose in both cases.",
+          "followups": [
+            "What is the practical test for sorting a law?",
+            "What does the auditor do for laws in the other group?",
+            "Does the PCAOB use the same two groups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.classify-laws.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.classify-laws.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.classify-laws.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.noncompliance-definition",
+      "hash": "509852d235c8",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company breaks the law when someone acting for it breaks the law. It does not matter whether they meant to, or whether they did something forbidden or failed to do something required. Forgetting to file a permit counts, and so does paying a bribe.\n\nWhat does not count is what people do on their own account. If the sales director is caught speeding on holiday, that is the director's problem. The question to ask is whose business was being done at the time, not whose name is on the ticket.",
+          "followups": [
+            "Can an honest mistake be noncompliance?",
+            "What if the employee broke the law to help the company?",
+            "Who is responsible for the company's compliance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Four things happen at Koala Co. this year.\n\n- A driver tips waste oil into a river to save time on a delivery route. This is **noncompliance**: it was done on Koala's work.\n- The office forgets to renew a food license. This is **noncompliance**, though nobody meant it.\n- A consultant pays an official to speed up a building permit for Koala. This is **noncompliance**, since it was done on Koala's behalf.\n- The controller hides income from a home rental on a personal tax return. This is **not** Koala's noncompliance.\n\nThe controller's tax problem may still make the auditor think harder about the controller's honesty, but it creates no fine for Koala.",
+          "followups": [
+            "What would the auditor do about the unlicensed food sales?",
+            "Could the waste oil create a liability for Koala?",
+            "Does the consultant's payment bring other concerns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Drawing the line too narrowly lets companies hide behind intent. \"It was an oversight\" would remove an expired permit from the auditor's list, and the fine that follows would surprise everyone.\n\nDrawing it too widely turns the auditor into a judge of private lives. An auditor who reported a manager's divorce or parking tickets to the board would waste its time and break trust for nothing. The definition keeps attention on acts that can cost the company money, which is what an investor needs to know: a $500,000 penalty comes out of the company's cash, however innocent the mistake was.",
+          "followups": [
+            "What makes some noncompliance clearly inconsequential?",
+            "Which violations must be communicated to governance?",
+            "Does the PCAOB use a similar definition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance",
+      "hash": "8fbbe319d75e",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine trying to find out whether your neighbor breaks the law by reading their bank statements. You would learn some things. But running a red light leaves no record there, a deliberate crime would be disguised, and for some odd payments you would not know whether a law was broken at all.\n\nAuditors face the same three problems. Much lawbreaking never touches the books. When it does, someone may be hiding it. And \"is this illegal?\" is in the end a question for a court, not for an accountant. A careful audit can be done properly and still miss something serious.",
+          "followups": [
+            "Which laws are easiest for an auditor to test?",
+            "Does missing noncompliance mean the audit failed?",
+            "What does the auditor do when an act seems illegal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., three problems exist in the same year, and the audit finds none of them.\n\nA plant lets staff work without the required safety training. No entry in the ledger shows it. A manager and a supplier have agreed on false invoices to cover illegal waste dumping, and each backs up the other's story. And Kodiak shares customer data with a partner. The auditor reads the contract and sees nothing wrong, but a lawyer would argue that it breaks a privacy law.\n\nThe first left **no trace**, the second was **concealed**, and the third needed a **legal judgment**.",
+          "followups": [
+            "Which procedures might have caught one of these?",
+            "Would a letter from Kodiak's lawyers help?",
+            "What if the supplier's story had changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who loses money after a scandal will ask, \"Where were the auditors?\" Sometimes that is a fair question, and sometimes the fine came from a safety breach no ledger could have shown. Knowing the limits lets investors, regulators, and courts tell the two apart.\n\nIt also warns the auditor against comfort. Since collusion and forged papers can defeat good procedures, finding nothing is weak evidence that there is nothing. A board that treats the audit as its legal compliance check will leave the real job undone, and the company pays the penalty when an inspector gets there first.",
+          "followups": [
+            "Who is responsible for legal compliance?",
+            "What signs suggest hidden noncompliance?",
+            "Does the limit apply to direct-effect laws too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.why-audits-miss-noncompliance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.detection-limits",
+      "hash": "f584d28a32de",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.detection-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An accountant looks at a company through its records, a bit like seeing a street through one window. Whatever happens in front of the window is easy to see. Whatever happens around the corner is not.\n\nA false tax return is right in front of the glass: the tax expense is in the ledger, and it can be recalculated. A factory venting fumes at night is around the corner. No invoice shows it, and even if the auditor smelled something, telling whether a limit was broken takes an engineer and a lawyer. Distance hurts twice, since the act is harder to see and harder to recognize.",
+          "followups": [
+            "Which illegal acts sit close to the statements?",
+            "When does a distant act finally reach the statements?",
+            "What can the auditor do about distant acts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.detection-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Compare two violations at Bear Co.\n\nBear bills a government agency for 1,000 hours of work when its time sheets show 860. The auditor is already testing that revenue, pulls the time sheets, and sees the difference of 140 hours.\n\nBear also ignores a rule on how long truck drivers must rest. The drivers' logs are kept at a depot, the wages paid are correct, and no account looks odd. The auditor has no reason to open the logs, and might not know the rule if they did.\n\nThe second violation could bring a fine as large as the first, but the auditor is far less likely to come across it.",
+          "followups": [
+            "What would the auditor do about the 140 hours?",
+            "Could a regulator's letter reveal the driver violation?",
+            "Is the overbilling a direct-effect issue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.detection-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is the reason a clean opinion should not be read as a clean bill of legal health. The auditor's view is strongest where money changes hands and weakest on the shop floor.\n\nA bank that lends to a chemical company needs to understand that, or it will skip its own environmental review because \"they were audited.\" If a leak comes to light later, the loan is at risk and the audit report never promised otherwise. For the auditor, it explains why letters from regulators are worth reading: they are one of the few places where a distant act comes close enough to see.",
+          "followups": [
+            "What limits an audit's ability to find concealed acts?",
+            "What does the auditor ask management about compliance?",
+            "Does the auditor need to hire legal experts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.detection-limits.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.detection-limits.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.detection-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.specified-procedures",
+      "hash": "494271cba8dd",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.specified-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To find out whether a driver is in trouble with the law, you could ask, and you could look at the mail from the traffic court. That covers most of what can be learned without following the car around.\n\nThose are the auditor's two steps. **Ask** the managers and the board whether the company follows its laws and whether anyone has said otherwise. Then **read** what the regulators sent, because letters are written by people with no reason to protect the company. The second checks the first. After that, the auditor keeps noticing things while doing everything else.",
+          "followups": [
+            "Which other procedures can bring violations to light?",
+            "What if management's answer conflicts with a letter?",
+            "Why are these two enough for indirect laws?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.specified-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment runs concert halls that need liquor licenses. The auditor asks the general manager and the audit committee chair about compliance. Both say that everything is in order.\n\nThe auditor then asks for all correspondence with the state liquor commission. One letter from May warns that two sales to minors were recorded, and that a third would put the license at risk.\n\nNobody lied, exactly: the manager thought a warning was not worth mentioning. The letter changes the picture. The auditor now asks what the loss of a license would do to Cub, and whether something needs to be disclosed.",
+          "followups": [
+            "How could losing the license affect the report?",
+            "Should this be communicated to governance?",
+            "Does the auditor have to contact the commission directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.specified-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An inquiry on its own depends on the honesty and memory of the person answering. The letter file is where a $1,200,000 proposed penalty shows up with a date on it.\n\nSkip the file, and the auditor may accept \"no known violations\" from a manager who is worried about a bonus. The penalty is then missing from the notes, and a supplier extends credit to a company about to pay out a year's profit. Because these two steps are the least the auditor must do for such laws, leaving one out is also hard to defend: there is no larger test to fall back on.",
+          "followups": [
+            "What does the auditor do after finding a notice?",
+            "What indicators should the auditor stay alert for?",
+            "Is a written representation about compliance needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.specified-procedures.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.specified-procedures.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.specified-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws",
+      "hash": "8fce830eac67",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A grant is money with strings attached: spend it on these things, and we will pay. Every dollar spent on something else is a dollar the grantor does not owe.\n\nSo whether a cost was allowed decides whether the grant revenue is real, and the auditor has to see for themselves. That means picking actual costs, reading the grant's terms, and matching the two. Asking the program director, \"Did you follow the rules?\" would be like checking a till by asking the cashier whether it balances.",
+          "followups": [
+            "What makes a cost allowable?",
+            "What if some tested costs are not allowable?",
+            "Would the auditor also inspect the grantor's letters?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a $900,000 state grant to train workers. The terms allow instructors' pay and materials but not office furniture or meals.\n\nThe auditor selects 50 costs charged to the grant and reads the invoice for each against the terms. Forty-seven are fine. Three fail: a $6,000 conference table and two catering bills for $1,500 together.\n\nThose $7,500 of costs should not support grant revenue. The auditor then considers how much might be wrong among the costs not selected, and whether Koala may have to pay some money back.",
+          "followups": [
+            "How is this different from testing a safety law?",
+            "How are errors in a sample projected?",
+            "Would these findings go to governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Grant money can be taken back. If an organization charges costs that the terms do not allow, the agency can demand repayment, and the revenue already reported was never earned.\n\nAn auditor who treats grant rules as background law asks a question, reads a few letters, and finds nothing, because the agency has not looked yet either. The statements go out showing $900,000 of revenue. Two years later, a government reviewer rejects $200,000 of it, and the organization has already spent the cash. Testing the costs in the year they are charged leaves time to fix the coding or set money aside.",
+          "followups": [
+            "What other direct-effect laws are tested this way?",
+            "How do single audits report on grant compliance?",
+            "Which accounts are affected by an unallowable cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.testing-direct-effect-laws.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance",
+      "hash": "b5a824035aae",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bribe has to be disguised as something, and the disguises are few. It becomes a \"consulting fee\" with no consulting in it. It is tucked into an agent's commission that is far too big. It hides in a price that makes no sense, so the extra can flow to someone. Or it moves in cash, or through an account with a number and no name, so nobody can follow it.\n\nWhat ties the four together is that the payment does not fit what the company got for it. There may be a good explanation. The auditor's job is to ask for it and see whether it holds up.",
+          "followups": [
+            "What does the auditor do after spotting such a payment?",
+            "Which other indicators does the standard list?",
+            "Why are payments to tax havens a concern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. buys gravel from a small supplier at $42 a ton. Three other suppliers sell the same gravel nearby for about $25. Grizzly bought 10,000 tons this year.\n\nThe extra is $17 a ton, or $170,000. Purchases well above market are on the list, so the auditor asks why. The purchasing manager mentions quality. The auditor asks for the bids and finds none, then learns that the supplier belongs to a city inspector's brother.\n\nThat is still not proof of a bribe. It is enough to find out what the inspector approves for Grizzly, and to raise the matter with management.",
+          "followups": [
+            "What would a satisfactory explanation look like?",
+            "Who should the auditor tell if the manager is involved?",
+            "How could this affect the financial statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These payments usually sit in plain accounts such as selling expense, and each one has an invoice. A staff member who checks only that the amount on the invoice matches the ledger will pass every one.\n\nIf the payments were bribes, the company may face penalties many times their size, and could lose the contracts it won with them. Investors reading steady foreign sales growth have no idea that it rests on something illegal. Jumping to the opposite conclusion hurts too: accusing a client over a large but honest commission can end the relationship and leave the auditor with nothing to show.",
+          "followups": [
+            "What is the FCPA about?",
+            "How does the auditor judge whether a commission is excessive?",
+            "When does a suspicion have to be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance",
+      "hash": "3e34aa2e2534",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine paying a real estate agent three times the normal fee, on the sale of land to a town, with a bill that says only \"services.\" You would wonder where the rest of the money went.\n\nThat is all the auditor knows so far: the fee is triple the usual 4%, a foreign government is on the other side, and nobody has said what the agent did. It may be a bribe passed through the agent. It may be a hard market where agents charge more. The auditor does not have to decide which today, only to find out enough to know what it could do to the statements.",
+          "followups": [
+            "What information would the auditor ask for?",
+            "Which law covers bribes to foreign officials?",
+            "Is this a direct-effect law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pays its sales agents about $2,000 for each machine sold. The auditor finds $35,000 paid to an agent for one machine sold to a port authority abroad. The invoice reads \"for assistance.\"\n\nThe auditor asks for the agent's contract, any report of the work, and who approved the amount. The sales director says that the agent arranged customs clearance and storage for five months. The storage bills support $31,000 of it.\n\nWhat looked like a bribe was mostly a badly described cost. Had there been no bills and no answer, the auditor would have gone on to the possible fines and to the audit committee.",
+          "followups": [
+            "What if the storage bills turned out to be fake?",
+            "Should the remaining $4,000 be followed up?",
+            "How would the auditor document this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two wrong turns are possible here. The first is to accept \"that's how business is done there\" and move on. If the payment was a bribe, the company faces fines and may lose the contract, and next year's revenue forecast is built on sand. Readers of the statements learn this from a news report.\n\nThe second is to announce that the client committed a crime. The auditor is not a court, and a wrong accusation can damage innocent people. Treating the payment as a question that needs an answer avoids both, and leaves a record showing that somebody asked.",
+          "followups": [
+            "Who decides whether the payment was illegal?",
+            "What could this mean for management's representations?",
+            "Would Section 10A apply if this were an issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.first-response",
+      "hash": "024a10fc6df7",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.first-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor has come across something that might be illegal. It may turn out to be a misunderstanding, or it may be the edge of something large, so the first step is to learn the facts: what happened, who was involved, and how did it come about?\n\nOnly then does the second question make sense: what could it cost? There could be a fine, a lawsuit, or something that readers of the statements need to be told. Going straight to \"how much?\" without the facts gives a guess. Going straight to the board gives it a rumor.",
+          "followups": [
+            "What happens after these two steps?",
+            "Where does the auditor get this information?",
+            "Does the auditor need a lawyer at this stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.first-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Reading Bear Co.'s mail file, the auditor finds a notice that a warehouse stored chemicals without a permit.\n\n**Understanding it:** the auditor learns that the permit lapsed on March 1, that the chemicals stayed until July 15, and that the warehouse manager knew. **Finding out the effect:** Bear's lawyer expects a fine between $40,000 and $90,000. A neighbor has also threatened to sue over a contaminated well.\n\nNow there is something concrete to discuss with management: a likely fine to accrue, and a possible claim to disclose. An hour earlier there was only a letter.",
+          "followups": [
+            "What amount would Bear accrue for the fine?",
+            "How should the neighbor's threat be treated?",
+            "Does the manager's knowledge change anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.first-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Acting too early and acting too late both have a price. An auditor who confronts management with half the facts will hear a smooth answer and have no way to test it. One who writes the matter down \"for follow-up at year-end\" may find the emails gone.\n\nGetting the facts and the likely cost first means that the conversation is about something specific, and that the statements end up with a figure someone can support. Without it, the notes might say \"the company is subject to various regulations,\" and a lender would never learn that a fine and a lawsuit were already on their way.",
+          "followups": [
+            "What are the remaining steps in the response?",
+            "When does the auditor speak to those charged with governance?",
+            "What if management refuses to provide information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.first-response.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.first-response.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.first-response.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion",
+      "hash": "e1aaede9cd3b",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The talk with management does not close the matter. You now know something about this company that you did not know when you planned the audit, so ask what else it changes.\n\nIf a manager hid a violation, what about the other things that manager told you? If a permit was missed because nobody was watching, what else is nobody watching? Then write it all down: what happened, who said what, and what you decided. Memory fades, and the file has to show someone who was not there how you got to your answer.",
+          "followups": [
+            "What makes a representation less reliable?",
+            "Who might read the documentation later?",
+            "When does the auditor consider withdrawing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries admits that it underpaid overtime at one factory and agrees to accrue $300,000. The CFO had first told the auditor that no such claims existed.\n\nThe auditor does not stop at the entry. The CFO's written statement about other claims now gets checked against letters from Panda's lawyers. The risk assessment for payroll at the other three factories goes up, and the auditor tests overtime there too.\n\nThe file records the first denial, the later admission, the meeting on February 9, and the reasons for the extra testing. A reviewer could follow the whole story without asking anyone.",
+          "followups": [
+            "What if the other factories had the same problem?",
+            "Would this be communicated to the board?",
+            "Does the CFO's first denial suggest involvement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The accrual settles one liability. It does nothing about the three factories nobody looked at, or about the answers already accepted from a CFO who left something out. Carry on with the original plan, and the same weakness can put a larger hole in the statements the bank receives.\n\nThe writing down protects the auditor and the public alike. If the matter ends in court, \"we discussed it and were satisfied\" is worth little without notes of what was said and why. It also helps next year's team, who would otherwise take the CFO's word all over again.",
+          "followups": [
+            "What are the first three steps in the response?",
+            "How does noncompliance change the risk assessment?",
+            "What does the predecessor tell a successor about this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.after-noncompliance-discussion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.management-involved",
+      "hash": "18a5b47f643a",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the person selling you a house hid a leaking roof, you would not just knock the price of a roof off your offer. You would wonder about the wiring, the plumbing, and every \"it's fine\" you heard on the tour.\n\nThe people running the company have told the auditor many things that are hard to check: that all the debts are listed, that nothing is pledged, that no one is suing. If those same people took part in breaking the law, all of it needs a second look. The auditor also has to ask a harder question: can we work for these people at all?",
+          "followups": [
+            "When would the auditor actually withdraw?",
+            "Who should the auditor report this to?",
+            "Can other evidence replace management's representations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s president approved payments to a building inspector to pass an unsafe store. The auditor finds the emails.\n\nThe payments come to $15,000, which is small. But the president also signed the letter saying that Kodiak has disclosed all known violations. That letter was false, and the auditor can no longer lean on the rest of it, including the statement that no other claims are pending.\n\nIf the board removes the president and opens the records, the audit may go on with much more outside evidence. If it does nothing, the auditor considers whether to withdraw.",
+          "followups": [
+            "How would the auditor reach the board here?",
+            "Does the small amount matter in this case?",
+            "What if the president is also the sole owner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every audit leans on people inside the company, because some facts exist only in their heads. When they turn out to have broken the law, that support gives way, and an auditor who keeps standing on it may sign an opinion with nothing underneath.\n\nThere is also the question of whose name is being borrowed. A dishonest owner gets value from a respected firm's report, and can use it to raise money from people who trust that firm. Staying on without rethinking lends out that trust. The investors lose their money, and the firm has to explain the emails it had already read.",
+          "followups": [
+            "What is the next higher level of authority?",
+            "How does involvement affect the assessed fraud risk?",
+            "What does the AICPA Code require about noncompliance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.management-involved.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.management-involved.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.management-involved.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.communicating-to-governance",
+      "hash": "1a25037a67c8",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The board answers for whether the company obeys the law, so it needs to know when the company has not. The auditor passes along everything except the truly trivial, such as a late fee of a few dollars.\n\n\"It is too small to change the financial statements\" is not a reason to keep quiet. That test is for the numbers, and this is about conduct. A modest fine can point to a habit that will cost far more next time. And if the violation looks both deliberate and large, the auditor does not wait for the usual end-of-audit meeting, but speaks up as soon as it can be done.",
+          "followups": [
+            "What does clearly inconsequential mean?",
+            "What if the board itself is involved?",
+            "Does the auditor tell anyone outside the company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-example.v1",
+          "preset": "card-example",
+          "text": "Materiality for Cub Co.'s audit is $400,000. The auditor comes across three matters.\n\n- A $60 parking ticket on a delivery van. This is **clearly inconsequential**, and it is not raised.\n- A $25,000 fine for overloading trucks. It is far below materiality, but it is not trivial, so the board **hears about it**.\n- Signs that a director deliberately sold $700,000 of banned goods. This is intentional and material, so the board hears **as soon as practicable**, not at the closing meeting.\n\nApplying materiality as the test would have left the second one out.",
+          "followups": [
+            "Could many small fines together matter?",
+            "Which board members hear about the director?",
+            "Must the communication be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A $25,000 fine does not move the numbers, but it can tell a board that nobody checks truck weights. Next time the overloaded truck may be in an accident, and the bill may have two more zeros on it.\n\nIf auditors held back everything below materiality, directors would learn about small warnings only after they had grown into large ones, and would be entitled to ask why the auditor had said nothing. Passing on every parking ticket would fail them in another way, by burying the one line that needed a decision. The low bar, with trivial items left out, keeps the useful warnings visible.",
+          "followups": [
+            "How does this differ from reporting employee fraud?",
+            "What happens if the board ignores the warning?",
+            "Does the rule change for a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.next-higher-level",
+      "hash": "c1f5547c90bb",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would not report a dishonest manager to that same manager. You would go to whoever the manager answers to.\n\nFor an auditor, that often means skipping past the CEO to the audit committee, whose members do not run the business day to day. At a small company, there may be nobody above the person involved: the owner is the president, the board, and the suspect. The auditor cannot invent someone to tell, and is not free to call the police or the bank either, because of the duty to keep client matters confidential. So the sensible step is to ask a lawyer what the options are.",
+          "followups": [
+            "What legal options might the lawyer discuss?",
+            "Is withdrawing possible when no higher level exists?",
+            "What if only one director is involved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-example.v1",
+          "preset": "card-example",
+          "text": "At Grizzly Inc., the auditor suspects that the CFO arranged illegal payments to a customs officer. The CEO approved them. Neither is the right person to tell, so the auditor goes to the **audit committee**, whose three members are outsiders.\n\nAt Kodiak Co., the sole owner is also the only director and appears to have dumped waste illegally. There is no one above the owner. The auditor speaks to the firm's **legal counsel** before deciding what to do, which may include withdrawing.\n\nThe two companies have the same kind of problem. What differs is whether anyone inside can still act on it.",
+          "followups": [
+            "Could the auditor report Kodiak to a regulator?",
+            "What if Grizzly's audit committee does nothing?",
+            "Does Section 10A apply to these companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Telling the wrong person can do real damage. A CEO who learns that the auditor has found the payments has time to move money, coach witnesses, and lose files before any director hears of it. The auditor has technically \"communicated,\" and nothing good has come of it.\n\nGoing one level up puts the facts with someone who can hire investigators or fire the people involved. When there is no such level, acting alone is risky for the auditor, who might breach confidentiality by saying too much or fail a legal duty by saying too little. An hour with a lawyer costs far less than either mistake.",
+          "followups": [
+            "Which matters must be communicated to governance?",
+            "How does involvement affect management's representations?",
+            "When can the auditor speak to outsiders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.next-higher-level.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions",
+      "hash": "b44bd4248f0b",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A CPA keeps a client's secrets, much as a doctor keeps a patient's. Finding something illegal does not by itself undo that promise, so the auditor normally tells the company's own board and no one outside.\n\nThe exceptions are cases where someone else has a recognized claim to know. The next auditor is about to step into the same job, and the client agrees to the conversation. A court demands it. The government is paying, so its audit rules call for a report. Or the company is public, and a federal law sets out exactly how word reaches the SEC.",
+          "followups": [
+            "Can the auditor simply call the police?",
+            "What if the client refuses permission to answer a successor?",
+            "How does the Section 10A process work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "An auditor finds that Panda Industries, a private company, broke a chemical storage law. Who may be told?\n\n- The local newspaper asks. **No.**\n- Panda's bank asks for \"anything we should know.\" **No**, unless Panda agrees.\n- A new audit firm, bidding for next year's work, asks with Panda's written permission. **Yes.**\n- A court issues a subpoena for the working papers. **Yes**, the auditor may be compelled to provide them.\n\nIf the same breach had happened on a project paid for by a federal grant and covered by a single audit, the auditing rules might also call for telling the funding agency.",
+          "followups": [
+            "Must the successor auditor ask about noncompliance?",
+            "What can Panda's bank do to learn more?",
+            "What if Panda were a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients hand over payroll files, contracts, and emails because they expect them to stay private. If auditors called a regulator whenever something looked wrong, clients would stop being open with them, and audits would find less.\n\nSilence with no exceptions would be just as harmful. A dishonest company could fire the auditor who found the problem and hire another who knows nothing. Taxpayers could fund a grant whose rules are being ignored. The four exceptions keep the door closed for ordinary matters and open it where secrecy would hurt someone the law has decided to protect. An auditor who guesses wrong either way can be sued.",
+          "followups": [
+            "Who hears about noncompliance inside the entity?",
+            "Do NOCLAR rules let a CPA report outside?",
+            "What do government auditing standards add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.outside-reporting-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.section-10a-trigger",
+      "hash": "96f4f3970df3",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 10A works like a ladder. The auditor starts at the bottom, with management and the audit committee, and most problems get fixed there. Only if they do not does the auditor climb.\n\nThree things have to be true for the next rung, a report straight to the full board. The violation is big. The people in charge had a fair chance to deal with it and did not. And it is now serious enough that the auditor expects to change the report or quit over it. All three are needed, so a large violation that management promptly corrects stops at the lower rung.",
+          "followups": [
+            "What must the board do after getting the report?",
+            "What counts as appropriate remedial action?",
+            "Does Section 10A cover private companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a public company, broke export rules on $30,000,000 of sales. The auditor tells management and the audit committee.\n\n**Version one:** within weeks, Polar stops the shipments, reports itself to the authorities, dismisses the manager, and records the expected penalty. The act is material, but the company has acted. No report to the board is triggered.\n\n**Version two:** three months pass. The CEO says that \"everyone in the industry does it,\" and the directors take no action. The auditor expects to issue an adverse opinion or resign. Now all three conditions are met, and the auditor reports its conclusions directly to the board.",
+          "followups": [
+            "How soon does the SEC hear in version two?",
+            "What if the violation were immaterial?",
+            "Why might the opinion be adverse here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors in a public company have no seat at the table when the auditor and management argue over an illegal act. With no set process, an auditor could lose that argument, resign quietly, and leave shareholders to find out on their own.\n\nThe conditions make sure that the heavy step is used for the right cases. If every violation went to the board under this process, companies would treat it as routine. If only the auditor's private judgment decided, some would never dare to use it. A clear test takes away the excuse to wait, and tells directors who ignore a material violation that the SEC is next.",
+          "followups": [
+            "What are the two deadlines after the board report?",
+            "Can the auditor just resign instead?",
+            "Who is told first under Section 10A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.section-10a-deadline",
+      "hash": "3e36deb5b53b",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a parent telling a teenager, \"You have until tomorrow to tell your grandmother you broke the window. Show me the message. If I don't see it, I'll tell her myself.\"\n\nThe company gets the first chance to tell the SEC, and it has one business day. The copy sent to the auditor is the proof. If no copy arrives in that time, the auditor does not send reminders or wait for the next meeting, but sends its own report to the SEC. Walking away from the client does not help either, since the duty stays with the auditor who found the problem.",
+          "followups": [
+            "What triggers the auditor's report to the board?",
+            "Is this an exception to client confidentiality?",
+            "What does the auditor's report to the SEC contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a public company, gets its auditor's Section 10A report on Thursday, June 4.\n\nBear's board has one business day, so its notice to the SEC is due on Friday, June 5, with a copy to the auditor by then. Friday ends and no copy has come. A director emails, \"We are still discussing it with counsel.\"\n\nThat is not a copy of a notice. The weekend does not count, so on Monday, June 8, the auditor furnishes its own report to the SEC. If the firm had resigned over the weekend, it would still have to do so.",
+          "followups": [
+            "What if the copy arrived on Friday afternoon?",
+            "Why was the auditor reporting to the board at all?",
+            "Could the auditor also issue a modified opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Time works in favor of whoever wants to hide something. Two quiet weeks are enough for executives to sell their shares and for investors to keep buying at a price that ignores the bad news.\n\nThe one-day limit takes that time away, and the backup duty means that the news does not depend on the honesty of the people who failed to act in the first place. An auditor who misses the deadline, or thinks that resigning ends the matter, leaves shareholders in the dark and faces the SEC on its own account, for a failure that a single delivery would have avoided.",
+          "followups": [
+            "What are the three conditions for the board report?",
+            "What role does the audit committee play before this?",
+            "Which other situations allow outside reporting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine",
+      "hash": "8f63350dbb3e",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor's opinion grades the financial statements, not the company's behavior. A company can break the law, own up to it, record the fine, and get a clean opinion, because the statements tell the truth.\n\nThe trouble starts when the fine is left out. Now the statements show less debt than the company really has, and by an amount big enough to matter. The auditor has to say so. If the damage is confined to that fine and its effects, the opinion is qualified (\"fine except for this\"). If it spoils the statements as a whole, it is adverse.",
+          "followups": [
+            "What makes a misstatement pervasive?",
+            "What if the auditor cannot tell whether a fine is owed?",
+            "When is a fine recorded rather than disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies are each fined $1,000,000 for pollution. The amount is material to both.\n\nKoala Co. records the $1,000,000 as a liability and explains the case in its notes. The auditor disapproves of the pollution, perhaps, but the statements are right: **unmodified opinion**.\n\nCub Co. refuses to record its fine, saying that it \"will probably be forgotten.\" Liabilities are too low and income is too high by $1,000,000. The auditor issues a **qualified** opinion, since the problem is limited to one liability and the expense that goes with it. If the missing fine had turned a reported profit into a loss and wiped out Cub's equity, an **adverse** opinion might be needed.",
+          "followups": [
+            "What would the qualified report say about the fine?",
+            "Could the pollution also raise going concern doubt?",
+            "What if Cub agrees to record the fine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers sometimes expect the auditor to punish a lawbreaker with a bad opinion. If that were the practice, companies that confessed would be treated like companies that hid, and none would have a reason to confess. Keeping the opinion tied to the statements rewards honest accounting.\n\nThe other half protects lenders. A clean opinion over an unrecorded $1,000,000 fine tells a bank that the company can carry more debt than it can. The bank lends, the fine comes due, and the cash meant for loan payments goes to the state. A modified opinion is the warning that would have changed the decision.",
+          "followups": [
+            "How does the auditor decide whether a fine is probable?",
+            "What does a disclaimer mean instead?",
+            "What if management agrees to record the fine late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.opinion-uncorrected-fine.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.opinion-scope-limitation",
+      "hash": "c157e41421bd",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is a difference between \"this is wrong\" and \"I was not able to find out.\" An adverse opinion says the first. A person who has not been able to look cannot honestly say it.\n\nIf a key witness has left the country, or the records are missing, the auditor does not know whether a law was broken or what it might cost. The honest report says there is a gap. If the gap is important but contained, the opinion is qualified: fine, except for this one thing we could not check. If it could affect everything, the auditor gives no opinion at all, which is a disclaimer.",
+          "followups": [
+            "When would the auditor choose a disclaimer over qualified?",
+            "What if management caused the gap on purpose?",
+            "What if the auditor found a known unrecorded fine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. may have shipped goods to a banned country through a dealer. The dealer has closed, its records are gone, and Grizzly's own shipping files for those months were lost in a flood.\n\nThe auditor tries other routes: bank receipts, the freight company, Grizzly's lawyers. None of them settles where the goods went.\n\nThe possible penalty is material but would affect only one liability and its disclosure, so the auditor issues a **qualified opinion** because of the limitation. An adverse opinion would claim that the statements are misstated, and nobody knows that. If those files had been needed to support most of Grizzly's sales, a **disclaimer** would fit better.",
+          "followups": [
+            "What if the freight company's records proved the shipment?",
+            "What wording explains the limitation in the report?",
+            "Would the auditor tell the audit committee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong one misinforms people who are about to act. An adverse opinion with no known error can cut off a company's credit over something that may never have happened. A clean opinion, given because \"we found nothing wrong,\" hides the fact that the auditor could not look.\n\nA buyer reading a scope limitation knows what to do: ask for the missing records, hold back part of the price, or hire an investigator. That is only possible when the report says plainly that the evidence was not there. The auditor is protected too, since the report claims no more than was known.",
+          "followups": [
+            "Which opinions go with a known misstatement?",
+            "Can other procedures make up for missing records?",
+            "Does a scope limitation affect management's representations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.license-loss-and-report",
+      "hash": "458735b71812",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.license-loss-and-report.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bus company with no permit to carry passengers owns a lot of parked buses. Its income stops, while its rent and loan payments go on.\n\nSo a legal problem that looks like paperwork can decide whether the business will still be here in a year. If the auditor has serious doubt about that, readers need to see it in a place of its own in the report. It does not mean that the numbers are wrong, and the opinion can still be clean. It means that the numbers assume a company that keeps going, and there is a real question about that.",
+          "followups": [
+            "Is the opinion modified in this case?",
+            "What might remove the auditor's doubt?",
+            "What must management disclose about the doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.license-loss-and-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Clinics runs three urgent care centers. In November, the state health board starts proceedings to take away its license after repeated safety failures. The centers earn all of Cub's $9,000,000 of revenue.\n\nThe auditor reads the letters, talks to Cub's lawyers, and looks at management's plan, which is to appeal. The lawyers give the appeal a poor chance, and Cub has two months of cash.\n\nThe auditor concludes that there is **substantial doubt**. Cub explains the situation fully in its notes, so the opinion stays unmodified, and the report adds a **separate section on going concern**.",
+          "followups": [
+            "What if Cub had refused to disclose the proceedings?",
+            "What if only one center's license were at risk?",
+            "How would the report look under PCAOB standards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.license-loss-and-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lost license barely shows in the numbers at first. There may be no fine to accrue, and last year's profit looks as good as ever. An auditor who asks only \"is there a liability?\" can miss that the company is about to have no income.\n\nThe people hurt are those who deal with it next. A supplier ships $200,000 of goods on credit, or a landlord signs a five-year lease, and the tenant closes in March. A section with its own heading is hard to overlook, and it lets them ask for cash up front while they still can.",
+          "followups": [
+            "What procedures would uncover a license problem?",
+            "How far ahead does the going concern evaluation look?",
+            "Does the auditor predict that the company will fail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.license-loss-and-report.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.license-loss-and-report.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.license-loss-and-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.accruing-a-fine",
+      "hash": "c4b4d29cea5b",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kodiak knows a bill is coming, but not how big. It will be at least $200,000, whatever happens, so that much is as good as owed today. Anything above that is a maybe.\n\nWhen no figure in the range is better than another, the books carry the part that is certain to be in it, the bottom. The rest goes into words, so that readers know it could get worse. Kodiak wrote down only $50,000, which is less than even the best outcome, so its liability is too small by the difference.",
+          "followups": [
+            "What if one amount in the range were most likely?",
+            "Why not accrue the midpoint?",
+            "What happens if Kodiak will not correct it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide whether to accrue.** The fine is probable and a range can be estimated, so a liability is required.\n2. **Pick the amount.** No figure in the range is a better estimate than another, so use the minimum, $200,000.\n3. **Compare with the books.** Kodiak recorded $50,000: $200,000 - $50,000 = $150,000. The liability is **understated by $150,000**, and so is the expense.\n4. **Work out the disclosure.** Kodiak could still lose more than the accrual: $700,000 - $200,000 = **$500,000**.\n\nThe usual slip is to measure the extra loss from the $50,000 Kodiak booked, which gives $650,000. Measure it from the amount that should be accrued. Another is to accrue the midpoint, $450,000, which U.S. GAAP does not use here.",
+          "followups": [
+            "What correcting entry would Kodiak record?",
+            "What if $400,000 were the best estimate?",
+            "Is the missing disclosure a misstatement too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording a token amount can look careful. Kodiak can say that it \"has provided for the matter,\" and a hurried reader sees a liability and moves on, though the fine will be at least four times what was set aside.\n\nIncome is overstated by $150,000 before tax, and a lender may judge that a debt covenant has been met when it has not. The missing words matter as much as the missing dollars. Without the note, nobody outside learns that another $500,000 could be lost, and a buyer might price the company as if the whole affair would cost $50,000.",
+          "followups": [
+            "What opinion follows if the misstatement is material?",
+            "How does the auditor check that the fine is probable?",
+            "When is a fine disclosed but not accrued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps": 1,
+        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-compliance-with-laws-and-regulations.reasonably-possible-fine",
+      "hash": "30c812a3dfde",
+      "answers": [
+        {
+          "id": "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think about how you would describe a possible bill to someone lending you money. If it is almost sure to come and you know roughly how much, you count it as money you owe. If it might come, or you cannot put a number on it, you do not subtract it, but you do mention it. If it is a wild long shot, you say nothing.\n\nThe accounting follows the same three levels. How likely it is comes first, and whether you can put a number on it second. Only when both answers are strong enough does the amount go into the books.",
+          "followups": [
+            "What amount is accrued when there is a range?",
+            "What must the disclosure say?",
+            "Who judges how likely the loss is?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. faces three matters at year-end, and its lawyers comment on each.\n\n- A tax penalty of about $80,000, probable: Bear **accrues** $80,000.\n- A safety case that is reasonably possible, with a loss between $100,000 and $300,000: Bear records nothing and **discloses** the case and the range.\n- A lawsuit over the color of its logo, with a remote chance of loss: **neither**.\n\nSuppose the first penalty were probable but the agency had given no hint of the amount. Bear would then disclose it, saying that no estimate can be made, and accrue once it can estimate a figure.",
+          "followups": [
+            "What if the safety case became probable next year?",
+            "How does the auditor confirm the lawyers' views?",
+            "What if Bear left out the safety disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management has a reason to move each matter down one step. Calling a probable fine \"reasonably possible\" keeps $80,000 off the income statement. Calling a possible one \"remote\" keeps it out of the notes altogether.\n\nThat is why the auditor checks the label as well as the amount, by reading the regulator's letters and hearing from the company's lawyers. If the label is wrong, a lender who asks \"is there anything I should know?\" gets silence. An omitted note is a misstatement just as an omitted accrual is, and a material one that management will not fix leads to a modified opinion.",
+          "followups": [
+            "Which opinion fits an omitted material disclosure?",
+            "What does probable mean under U.S. GAAP?",
+            "How is the accrual chosen within a range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.reasonably-possible-fine.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1603 @@
+{
+  "chapter": "reg-c-corporation",
+  "cards": [
+    {
+      "question": "reg-c-corporation.form-1120-due-date",
+      "hash": "b64d4ae73501",
+      "answers": [
+        {
+          "id": "reg-c-corporation.form-1120-due-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A C corporation gets three and a half months after its year ends to work out its tax and file. For a year that ends on December 31, that is April 15, the same day as individuals.\n\nPartnerships and S corporations file a month earlier because their owners are waiting for K-1s. A C corporation pays its own tax, and nobody needs its numbers to finish another return, so it gets the extra month.\n\nCount months from the end of *its* year. A corporation with a different year end has a different due date.",
+          "followups": [
+            "What does a C corporation pay during the year?",
+            "When are Form 1120-S and Form 1065 due?",
+            "What else is due on the 15th day of the 4th month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.form-1120-due-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Three C corporations, three year ends:\n\n| Corporation | Year ends | Form 1120 due |\n|---|---|---|\n| Bear Co. | December 31 | April 15 |\n| Polar Inc. | January 31 | May 15 |\n| Kodiak Co. | September 30 | January 15 |\n\nKodiak's date is counted the same way as the others: October, November, December, January is the 4th month.\n\nFor comparison, a calendar-year S corporation must file by March 15, a month before Bear.",
+          "followups": [
+            "What if Polar were an S corporation?",
+            "When are Kodiak's estimated payments due?",
+            "When could Kodiak's accrued charitable gift be paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.form-1120-due-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client that mixes up the S and C corporation dates can go wrong both ways. File a C corporation's return in March and the only cost is hurry. File an S corporation's return in April and it is a month late, with a penalty for each shareholder.\n\nThis date also closes other doors. A charitable gift that the board approved in December can still count for last year if it is paid by then. And the tax itself is due, so a corporation that gets more time to *file* but does not pay by the 15th day of the 4th month owes interest.",
+          "followups": [
+            "How does the accrued charitable gift rule work?",
+            "What is the deadline for accrued bonuses?",
+            "How much tax must be paid before year end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.form-1120-due-date.card-plain": 1,
+        "reg-c-corporation.form-1120-due-date.card-example": 1,
+        "reg-c-corporation.form-1120-due-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.cash-method-c-corporation",
+      "hash": "558873ab6959",
+      "answers": [
+        {
+          "id": "reg-c-corporation.cash-method-c-corporation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The cash method is simple: count money when it comes in and when it goes out. The accrual method is more work, but it is harder to steer. The law lets smaller corporations use the simple one and makes larger ones use the other.\n\nSize is measured by sales, not profit, and by a three-year average, so one unusually good year does not force a change at once. The limit is set in the tens of millions and rises with inflation, so most small corporations fall under it.",
+          "followups": [
+            "What is the threshold for 2026?",
+            "Which three years go into the average?",
+            "What else does the gross receipts test decide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.cash-method-c-corporation.card-example.v1",
+          "preset": "card-example",
+          "text": "The threshold for 2026 is $32 million. Two C corporations look back at 2023, 2024, and 2025:\n\n- **Panda Industries:** $28 million, $30 million, and $35 million. The average is $31 million, so Panda **may use the cash method** for 2026, though its latest year was over the line.\n- **Grizzly Inc.:** $30 million, $33 million, and $36 million. The average is $33 million, so Grizzly **must use the accrual method**.\n\nPanda is also exempt from the business interest limit for 2026, and Grizzly is not.",
+          "followups": [
+            "What if Panda has another $35 million year in 2026?",
+            "What changes when a corporation moves to accrual?",
+            "Does profit play any part in this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.cash-method-c-corporation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On the cash method, a corporation does not pay tax on a bill until the customer pays it. For a growing company with $2,000,000 of unpaid invoices, that can keep $420,000 of tax from coming due before the money arrives.\n\nA corporation that grows past the limit and does not notice files on a method it is no longer allowed to use. When the IRS finds it, the uncollected income can come in at once. It may also have deducted interest above the limit, since the same test switches on both rules.",
+          "followups": [
+            "How does the accrual method treat bad debts?",
+            "What is the business interest limit?",
+            "Does the threshold change each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.cash-method-c-corporation.card-plain": 1,
+        "reg-c-corporation.cash-method-c-corporation.card-example": 1,
+        "reg-c-corporation.cash-method-c-corporation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.lifo-conformity",
+      "hash": "cec74218738d",
+      "answers": [
+        {
+          "id": "reg-c-corporation.lifo-conformity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When prices rise, LIFO puts the newest, most expensive goods into cost of goods sold. Profit looks smaller, and so does the tax bill.\n\nA company would love to show that small profit to the IRS and a bigger one to its shareholders. The conformity rule says to pick one. If LIFO is good enough for the tax return, it has to be good enough for the financial statements too. The tax saving comes with a price: lower reported earnings for everyone to see.",
+          "followups": [
+            "Does the rule work the other way around?",
+            "Which other inventory methods are allowed for tax?",
+            "Must a corporation use the accrual method too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.lifo-conformity.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells fuel, and prices rose all year. Its cost of goods sold would be $500,000 under LIFO and $440,000 under FIFO.\n\nOn LIFO, Bear's taxable income is $60,000 lower, which saves 21% × $60,000 = **$12,600** of tax this year. To get it, Bear must also report LIFO income to its shareholders, so its income before tax is $60,000 lower there too.\n\nIf Bear wants its income statement to show FIFO, it has to use a method other than LIFO on its return and give up the $12,600.",
+          "followups": [
+            "Would this create a book-tax difference?",
+            "What if prices had been falling?",
+            "What if Bear used average cost on its return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.lifo-conformity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Breaking the rule can cost far more than one year's saving. The IRS can take a corporation off LIFO, and the income that LIFO has been holding back over the years then becomes taxable. A company with $1,000,000 of such deferred income would owe $210,000.\n\nIt often happens by accident: a new finance team or a lender asks for FIFO statements, and nobody mentions the tax return. Managers face a real choice here, too. Those whose pay depends on reported earnings may prefer FIFO, though LIFO would leave more cash in the company.",
+          "followups": [
+            "Why would a company choose LIFO at all?",
+            "Can a corporation use specific identification instead?",
+            "Does the rule apply to FIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.lifo-conformity.card-plain": 1,
+        "reg-c-corporation.lifo-conformity.card-example": 1,
+        "reg-c-corporation.lifo-conformity.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.covered-employee-pay",
+      "hash": "7e81219aa58f",
+      "answers": [
+        {
+          "id": "reg-c-corporation.covered-employee-pay.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress did not want to stop public companies from paying their top people huge sums. It only decided that other taxpayers should not help. So the company may pay the CFO whatever it likes, but only the first $1,000,000 a year lowers its tax.\n\nThe limit follows the person, not just the job. Once someone has been one of these top people, they stay on the list, even after they step down or retire. That blocks a company from escaping the limit by delaying the pay until the executive leaves.",
+          "followups": [
+            "Does the limit apply to a private corporation?",
+            "Which officers does the limit cover?",
+            "Who gets added for years beginning after 2026?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.covered-employee-pay.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is publicly held. For 2026 it pays its CEO $2,500,000, its CFO $900,000, and a sales manager $1,200,000. The sales manager is not an officer and has never been a covered employee.\n\n| Employee | Paid | Deductible |\n|---|---:|---:|\n| CEO | $2,500,000 | $1,000,000 |\n| CFO | $900,000 | $900,000 |\n| Sales manager | $1,200,000 | $1,200,000 |\n\nPolar loses **$1,500,000** of deductions, all of it on the CEO. The sales manager's pay is over $1,000,000 too, but the limit covers only certain people.",
+          "followups": [
+            "What could change for the sales manager in 2027?",
+            "What if the CFO becomes a consultant next year?",
+            "Is the lost deduction a permanent difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.covered-employee-pay.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $700,000 above the limit costs the corporation $147,000 more tax at 21%, on top of the pay. The CFO is taxed on the full $1,700,000 all the same, so shareholders bear the cost. A board that budgets the pay as fully deductible understates what the package will take out of earnings.\n\nBecause nobody ever leaves the list, companies need a permanent record of everyone who has been on it in any year after 2016. Severance paid to a CEO who left years ago is the kind of item that gets deducted in full by mistake.",
+          "followups": [
+            "How does this show up on Schedule M-1?",
+            "Does pay from a subsidiary count?",
+            "How is this different from unreasonable compensation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.covered-employee-pay.card-plain": 1,
+        "reg-c-corporation.covered-employee-pay.card-example": 1,
+        "reg-c-corporation.covered-employee-pay.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.accrued-bonus-deadline",
+      "hash": "f7d2df5a7855",
+      "answers": [
+        {
+          "id": "reg-c-corporation.accrued-bonus-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation on the accrual method deducts costs when it owes them, not when it pays. A year-end bonus is owed on December 31, so the deduction could go in this year even though the check goes out later.\n\nThe law allows that only if \"later\" is soon. Up to two and a half months is a normal delay for working out the numbers. Past that, the bonus starts to look like deferred pay, and the company has to wait and deduct it in the year it is paid.",
+          "followups": [
+            "What if the employee is also a shareholder?",
+            "When does the employee report the bonus?",
+            "Does a cash-method corporation get this treatment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.accrued-bonus-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., an accrual-method, calendar-year corporation, accrues $80,000 of bonuses for its managers on December 31, Year 1. None of them owns stock.\n\n- **Paid March 10, Year 2:** deductible in **Year 1**.\n- **Paid April 5, Year 2:** deductible in **Year 2**.\n\nAt 21%, the later date moves $16,800 of tax savings back by a year. The managers report the bonus as income in Year 2 either way.",
+          "followups": [
+            "What book-tax difference does the April payment create?",
+            "What if half were paid in March and half in April?",
+            "What if Grizzly's year ended on June 30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.accrued-bonus-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A payroll run that slips by three weeks can cost a year. On $500,000 of bonuses, missing March 15 moves $105,000 of tax savings to the next year. The corporation then has to pay that amount now, possibly with an underpayment penalty if its estimates assumed the deduction.\n\nThe return is usually prepared after the deadline has passed, so the preparer should ask for the payment date and not just the accrual. A bonus on the books with no proof of payment by March 15 is a deduction that may not survive an examination.",
+          "followups": [
+            "Why does a majority shareholder get no grace period?",
+            "What does Schedule M-1 show for a late bonus?",
+            "Which accrued items have a longer deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.accrued-bonus-deadline.card-plain": 1,
+        "reg-c-corporation.accrued-bonus-deadline.card-example": 1,
+        "reg-c-corporation.accrued-bonus-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.majority-owner-accrual",
+      "hash": "53e9d06dd415",
+      "answers": [
+        {
+          "id": "reg-c-corporation.majority-owner-accrual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine the same person on both sides of a promise. The owner controls the company, so the owner decides when the bonus is paid. The company could deduct it in December while the owner, on the cash method, waited until next year to report it. One pocket saves tax now and the other pays later.\n\nThe law makes the two sides move together. When the person paid has more than half of the stock, the company gets its deduction only when that person has the income. Paying quickly in January or February does not help.",
+          "followups": [
+            "What if the shareholder owned exactly 50%?",
+            "What if the shareholder used the accrual method?",
+            "Does this rule cover interest and rent owed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.majority-owner-accrual.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is an accrual-method, calendar-year C corporation. On December 31, Year 1, it accrues a $40,000 bonus to each of two cash-method shareholders, who are not related to each other, and pays both on February 10, Year 2.\n\n- **Kai owns 75%.** Kai is a related person, so Cub deducts the $40,000 in **Year 2**, when Kai reports it.\n- **Dana owns 25%.** Dana is not a related person, and the payment came within 2½ months, so Cub deducts the $40,000 in **Year 1**.",
+          "followups": [
+            "What if Cub had paid Kai on December 31?",
+            "What if Kai used the accrual method?",
+            "What does Schedule M-1 show for Kai's bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.majority-owner-accrual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owner-run corporations often set the owner's bonus at year end, once the profit is known, to bring taxable income down. If the check is not written by December 31, the plan fails. On a $200,000 bonus to a 60% owner, the corporation pays $42,000 more tax for the year than it expected.\n\nThe mistake is natural, because the other employees' bonuses, accrued the same day and paid the same week, are deductible. A preparer who applies the March 15 rule to everyone gives the client a refund it has to send back, with interest.",
+          "followups": [
+            "How can the corporation deduct the bonus this year?",
+            "What is the rule for a 40% shareholder?",
+            "What if the salary is also unreasonably high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.majority-owner-accrual.card-plain": 1,
+        "reg-c-corporation.majority-owner-accrual.card-example": 1,
+        "reg-c-corporation.majority-owner-accrual.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.unreasonable-compensation",
+      "hash": "1491fe3be4e9",
+      "answers": [
+        {
+          "id": "reg-c-corporation.unreasonable-compensation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A C corporation can deduct a salary but not a dividend. An owner who also works there controls what each check is called, and \"salary\" saves the corporation tax.\n\nSo the law looks past the name. Pay for work is what someone would pay an outsider to do the same job. Anything above that is the owner taking profit, which is a dividend, however the payroll records describe it.\n\nAn S corporation pulls the other way. Its profit avoids payroll tax, so its owners are tempted to call too *little* of it salary.",
+          "followups": [
+            "Is an S corporation's owner treated the same way?",
+            "How is the excess taxed to the shareholder?",
+            "What happens if the corporation has no earnings and profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.unreasonable-compensation.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam owns all of Koala Co., a profitable C corporation, and works there as its president. Koala pays Sam $600,000. Similar companies pay their presidents about $350,000.\n\nIf the IRS finds that $350,000 is reasonable, the other **$250,000 is a dividend**. Koala loses that deduction and owes 21% × $250,000 = $52,500 more tax. Sam still has income, but $250,000 of it is dividend income instead of wages.\n\nHad Koala paid the same $600,000 to a president who owned no stock, there would be far less reason to doubt it.",
+          "followups": [
+            "Is the $250,000 always a dividend to Sam?",
+            "What evidence would support a higher salary?",
+            "What if Koala were an S corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.unreasonable-compensation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cost falls on the corporation, and it is a full second layer of tax. On $250,000 recast as a dividend, the corporation owes $52,500, with interest from the year the salary was paid.\n\nA company that pays no dividends while its owner's salary rises and falls with profit is the classic target, because the pay follows ownership rather than work. Notes made at the time help: what the job involves, what comparable jobs pay, and why a big year deserved a bonus. Written after the IRS asks, they are far less convincing.",
+          "followups": [
+            "Why are dividends not deductible?",
+            "Can a corporation avoid this by accruing the bonus?",
+            "What limit applies to public company executives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.unreasonable-compensation.card-plain": 1,
+        "reg-c-corporation.unreasonable-compensation.card-example": 1,
+        "reg-c-corporation.unreasonable-compensation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.worthless-stock",
+      "hash": "0be341e92d61",
+      "answers": [
+        {
+          "id": "reg-c-corporation.worthless-stock.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A 5% stake is an investment, a bet on someone else's company. When it goes to zero, the loss is like any other loss on stock: capital, and useful only against capital gains.\n\nA subsidiary the corporation owns completely, one that made or sold things, is really a part of its own business. If the parent had run it as a department, its losses would have been ordinary. So the law gives the same result when the subsidiary's stock becomes worthless.\n\nThe two tests check exactly that: enough ownership, and a real operating business.",
+          "followups": [
+            "Why is the loss dated the last day of the year?",
+            "What counts as passive income for the 90% test?",
+            "What if the parent owns 80% rather than 100%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.worthless-stock.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, two of Panda Industries' stock holdings become worthless:\n\n- **8% of Kodiak Co.,** basis $60,000. This is a **capital loss** as of December 31. Panda has $10,000 of capital gains, so it uses $10,000 now, and $50,000 carries back 3 years and then forward 5.\n- **100% of Cub Stores Inc.,** a retailer whose receipts all came from sales, basis $300,000. This is an **ordinary loss**, deducted in full, and saves up to 21% × $300,000 = $63,000.\n\nIf Cub had only collected rents and dividends, its stock would have been a capital loss too.",
+          "followups": [
+            "What if Panda owned 70% of Cub?",
+            "What about money Panda had lent to Kodiak?",
+            "What if Panda sold the Kodiak stock for $1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.worthless-stock.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without capital gains, a corporation's capital loss can expire unused, while an ordinary loss cuts tax right away. On a failed subsidiary with a $1,000,000 basis, the difference is up to $210,000. A preparer who reports all worthless stock as capital, out of habit, gives that away.\n\nGoing the other way, calling a small stake ordinary, is a deduction the IRS will reverse. The year matters as well. The loss belongs to the year in which the stock became *wholly* worthless, so claiming it a year late can mean having to go back and amend.",
+          "followups": [
+            "What happens if the stock is only partly worthless?",
+            "How long can the capital loss be carried?",
+            "How is a worthless receivable treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.worthless-stock.card-plain": 1,
+        "reg-c-corporation.worthless-stock.card-example": 1,
+        "reg-c-corporation.worthless-stock.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.business-interest-limit",
+      "hash": "bcf883ae6537",
+      "answers": [
+        {
+          "id": "reg-c-corporation.business-interest-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company can pay as much interest as its lenders ask for, but it can deduct only an amount in proportion to its earnings: roughly 30 cents for each dollar of income before interest and depreciation. That discourages companies from borrowing heavily just to wipe out taxable income.\n\nHere earnings support $300,000. The company paid $400,000, so $100,000 has to wait. It does not expire. In a year with higher earnings or lower interest, the leftover can be deducted.",
+          "followups": [
+            "How is adjusted taxable income figured?",
+            "Which corporations are exempt?",
+            "What does business interest income add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.business-interest-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest income.** None, so it adds $0 to the limit.\n2. **30% of adjusted taxable income.** 30% × $1,000,000 = $300,000.\n3. **Limit.** $0 + $300,000 = $300,000.\n4. **Deduction.** The lesser of the $400,000 paid or the $300,000 limit: **$300,000**.\n5. **Carryforward.** $400,000 - $300,000 = **$100,000**, with no expiration.\n\nThe slip is to take 30% of the interest, 30% × $400,000 = $120,000. The 30% applies to earnings, and it sets a ceiling for the interest. Also check first whether the corporation is small enough under the gross receipts test to be exempt, in which case all $400,000 is deductible.",
+          "followups": [
+            "What if it had also earned $50,000 of interest?",
+            "What if next year's limit is $450,000?",
+            "Is the $100,000 a temporary difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.business-interest-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company paid $400,000 in cash but is taxed as if it had paid $300,000. The extra $100,000 of taxable income costs $21,000 this year. A company that borrowed to the edge of what it could afford may not have $21,000 to spare, and its lender should have counted that.\n\nIt bites hardest in a bad year. When earnings drop, the limit drops with them, while the interest bill does not. So the tax deduction shrinks when the company is weakest. Losing track of the carryforward makes it worse, because the deduction is there to be used once earnings recover.",
+          "followups": [
+            "Why is depreciation added back to earnings?",
+            "Does the limit change with equipment purchases?",
+            "What does Schedule M-1 show for the disallowed interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.business-interest-limit.card-plain": 1,
+        "reg-c-corporation.business-interest-limit.card-steps": 1,
+        "reg-c-corporation.business-interest-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.adjusted-taxable-income",
+      "hash": "20d7b97dfd7d",
+      "answers": [
+        {
+          "id": "reg-c-corporation.adjusted-taxable-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The interest limit is based on how much a company earns before it pays its lenders. The question is what \"earns\" should mean for a company that owns a lot of equipment.\n\nDepreciation lowers income on paper, but no cash leaves this year. The law now ignores it here, so a manufacturer with big write-offs is not treated as if it earned less. Adding the $300,000 back gives $1,000,000, much closer to the cash the business makes to pay its interest.",
+          "followups": [
+            "What was the rule before 2025?",
+            "Is an NOL carryforward added back as well?",
+            "How much interest could this company deduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.adjusted-taxable-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with income before business interest and NOLs:** $700,000. Interest and NOL deductions are already out, as the definition requires.\n2. **Undo the depreciation.** It was subtracted to get to $700,000, so add it back: $700,000 + $300,000 = **$1,000,000**.\n3. **Use it.** The interest limit is 30% × $1,000,000 = $300,000, plus any business interest income.\n\nThe slip is to stop at $700,000. The limit would then be 30% × $700,000 = $210,000, which is $90,000 too low. Another slip is to subtract the $300,000 a second time. Read whether the income given is before or after depreciation.",
+          "followups": [
+            "What if the $700,000 were before depreciation?",
+            "What if there were also $50,000 of amortization?",
+            "What happens to interest above the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.adjusted-taxable-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For this company, adding back depreciation is worth $90,000 of deductible interest, or $18,900 of tax. It matters most to businesses that buy expensive equipment with borrowed money: manufacturers, truckers, airlines.\n\nWith 100% bonus depreciation, the effect is even larger. A company that writes off $5,000,000 of machinery in one year may show almost no taxable income. If the write-off counted, its interest limit would fall to nearly nothing in the very year it took on the debt. Anyone still working from the 2022 to 2024 rule would disallow interest that is now deductible.",
+          "followups": [
+            "What items are left out of adjusted taxable income?",
+            "Which small businesses can ignore this?",
+            "Does EBITDA mean the same thing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.adjusted-taxable-income.card-plain": 1,
+        "reg-c-corporation.adjusted-taxable-income.card-steps": 1,
+        "reg-c-corporation.adjusted-taxable-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.charitable-floor-and-cap",
+      "hash": "3c318e7e38b7",
+      "answers": [
+        {
+          "id": "reg-c-corporation.charitable-floor-and-cap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a window. Gifts below the bottom edge, 1% of income, do not count. Gifts above the top edge, 10%, do not count this year either. Only what shows through the window is deducted.\n\nFor this corporation the window runs from $5,000 to $50,000. It gave $30,000, which reaches partway up. The part above the bottom edge is $25,000.\n\nThe $5,000 below the edge is gone. It could be saved for later only if the gifts had gone over the top, and these did not come close.",
+          "followups": [
+            "What if the corporation had given $60,000?",
+            "What income is the 1% and 10% based on?",
+            "What if the corporation's income were only $200,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-floor-and-cap.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Floor.** 1% × $500,000 = $5,000.\n2. **Cap.** 10% × $500,000 = $50,000.\n3. **Compare the gift.** $30,000 is above the floor and below the cap, so the deduction is $30,000 - $5,000 = **$25,000**.\n4. **Carryforward.** Nothing is over the cap. The $5,000 under the floor carries forward only from a year in which the cap was exceeded, so it is lost: **$0**.\n\nThe slip is to use the rule from before 2026 and deduct all $30,000 because it is under 10%. The other is to carry the $5,000 forward out of habit.",
+          "followups": [
+            "What if the gift had been $4,000?",
+            "What kind of book-tax difference is the $5,000?",
+            "What if there were also an NOL carryforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-floor-and-cap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gift that was once fully deductible now is not. This corporation loses $5,000 of deductions, or $1,050 of tax, on the same $30,000 it may have given every year. A corporation that gives less than 1% of its income gets nothing at all for it.\n\nCharities feel it too, since some companies will combine two or three years of gifts into one to get past the floor once instead of every year. A preparer who misses the change files a deduction that is too large, and one who carries forward the lost amount repeats the error next year.",
+          "followups": [
+            "What happens to gifts above the 10% cap?",
+            "How long do carried-forward gifts last?",
+            "When can an accrued gift count for this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.charitable-floor-and-cap.card-plain": 1,
+        "reg-c-corporation.charitable-floor-and-cap.card-steps": 1,
+        "reg-c-corporation.charitable-floor-and-cap.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.charitable-modified-taxable-income",
+      "hash": "b3335b3a2d6d",
+      "answers": [
+        {
+          "id": "reg-c-corporation.charitable-modified-taxable-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The limits are a percentage of income, so the law has to say *which* income. It wants a figure that shows what the corporation could give, before a few items that would distort it.\n\nThe gift itself has to stay out, or you would need the answer to find the answer. The dividends-received deduction stays out because it is a tax break, not a drop in what was earned. Carrybacks stay out because they come from a *later* year and would reopen a limit already settled.\n\nLosses carried *forward* are already known, so they do count and make the limit smaller.",
+          "followups": [
+            "Why does a carryforward count but not a carryback?",
+            "Is a capital loss carryforward subtracted too?",
+            "How do the 1% and 10% use this figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-modified-taxable-income.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2026, Bear Co. has $600,000 of income before gifts and special deductions, including $100,000 of dividends that carry a $50,000 dividends-received deduction. It also has a $100,000 NOL carryforward from an earlier year.\n\n- Leave out the DRD: no change.\n- Subtract the NOL carryforward: $600,000 - $100,000 = **$500,000**.\n\nThe floor is $5,000 and the cap is $50,000. If Bear gives $40,000, it deducts $35,000.\n\nHad Bear used $600,000, the floor would be $6,000 and the cap $60,000, so both limits would be wrong.",
+          "followups": [
+            "What if the $100,000 were an NOL carryback?",
+            "What is Bear's taxable income after everything?",
+            "What if Bear had given $70,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-modified-taxable-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a corporation giving near the cap, each $100,000 of error in the base moves the deduction by up to $9,000. Forget to subtract a $1,000,000 NOL carryforward and the charitable deduction could be $90,000 too high, or $18,900 of tax that comes back with interest.\n\nSubtracting the dividends-received deduction does the reverse: the cap looks smaller than it is, and the corporation gives up deductions it was entitled to this year. Because the figure appears nowhere on the income statement, each corporation has to build it, and the preparer who grabs the nearest \"taxable income\" line usually has the wrong one.",
+          "followups": [
+            "In what order are the special deductions taken?",
+            "Does this base change the floor as well?",
+            "What is the most a corporation can deduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.charitable-modified-taxable-income.card-plain": 1,
+        "reg-c-corporation.charitable-modified-taxable-income.card-example": 1,
+        "reg-c-corporation.charitable-modified-taxable-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.charitable-over-cap",
+      "hash": "b91083136177",
+      "answers": [
+        {
+          "id": "reg-c-corporation.charitable-over-cap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This corporation gave past the top of the range. Think of its $60,000 in three layers.\n\nThe bottom $5,000 is under the floor. The middle $45,000 is deductible now. The top $10,000 is above the 10% cap.\n\nThe top layer always waits for a later year. The bottom layer would normally be lost, but the law makes an exception for a corporation that gave more than its cap: the bottom layer may wait too. So nothing is wasted, at least not yet. All $15,000 has five years to be used.",
+          "followups": [
+            "What if the corporation had given $100,000?",
+            "What if the gift had been exactly $50,000?",
+            "What happens if five years pass?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-over-cap.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Floor and cap.** 1% × $500,000 = $5,000, and 10% × $500,000 = $50,000.\n2. **Deduction.** The gift is above the cap, so take the whole range: $50,000 - $5,000 = **$45,000**.\n3. **Over the cap.** $60,000 - $50,000 = $10,000 carries forward.\n4. **Under the floor.** Because the cap was exceeded this year, the $5,000 carries forward as well.\n5. **Total carryforward.** $10,000 + $5,000 = **$15,000**, for 5 years.\n\nCheck: $45,000 + $15,000 = $60,000. The usual slip is to deduct $50,000, the full 10%. With the floor, the most a corporation can deduct is 9%.",
+          "followups": [
+            "What if the corporation had given only $45,000?",
+            "Is the carryforward a temporary difference?",
+            "Can the excess be carried back instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-over-cap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A generous year now has a hidden benefit. By going over the cap, the corporation saves its $5,000 floor amount, worth $1,050 at 21%, which a smaller gift would have lost for good.\n\nThat benefit exists only if someone writes it down. The carryforward is $15,000, not the $10,000 that older habits would suggest, and it dies after five years. On this return the difference is small. For a corporation with $50,000,000 of income, the floor alone is $500,000, and forgetting to carry it forward throws away $105,000 of tax savings.",
+          "followups": [
+            "What is the most this corporation could deduct this year?",
+            "When is the floor amount lost for good?",
+            "How does the carryforward affect deferred taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.charitable-over-cap.card-plain": 1,
+        "reg-c-corporation.charitable-over-cap.card-steps": 1,
+        "reg-c-corporation.charitable-over-cap.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.charitable-accrual-timing",
+      "hash": "fc08829b8ca8",
+      "answers": [
+        {
+          "id": "reg-c-corporation.charitable-accrual-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally a gift counts in the year the money is given. Corporations on the accrual method get some grace. If the board promises the gift before year end, the corporation can count it for that year and send the check later, as long as it arrives by the date the return is due.\n\nIt makes practical sense: a board often waits to see the year's profit before deciding how much to give. The bonus rule looks similar but is stricter, so keep the two apart: March 15 for bonuses, April 15 for gifts.",
+          "followups": [
+            "Can a cash-method corporation do this?",
+            "What if the board approves the gift in January?",
+            "Do the floor and cap still apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-accrual-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 10, Year 1, the board of Polar Inc., an accrual-method, calendar-year C corporation, authorizes a $25,000 gift to a hospital.\n\n- **Paid April 10, Year 2:** Polar may count it as a **Year 1** contribution.\n- **Paid April 20, Year 2:** it is a **Year 2** contribution.\n\nIf the board had first voted on January 8, Year 2, the gift would belong to Year 2 whenever it was paid. Both parts are needed: a vote by year end and payment by the 15th day of the 4th month.",
+          "followups": [
+            "How would the 1% floor affect the $25,000?",
+            "What if Polar used the cash method?",
+            "What if Polar's year ends September 30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.charitable-accrual-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The timing decides which year's limits the gift falls under. Suppose Year 1 was a good year and Year 2 is a loss. A $25,000 gift counted in Year 1 can save tax there. Pushed into Year 2, it is not deductible that year at all, because 10% of a negative income is nothing, and it has to wait for a better year.\n\nSo a check that goes out a week late, or a vote that was never written in the minutes, can delay or lose the saving. The preparer needs both dates before claiming it.",
+          "followups": [
+            "What happens to gifts made in a loss year?",
+            "What is the deadline for accrued bonuses?",
+            "Which corporate taxes are due on the same date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.charitable-accrual-timing.card-plain": 1,
+        "reg-c-corporation.charitable-accrual-timing.card-example": 1,
+        "reg-c-corporation.charitable-accrual-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.property-contribution-amount",
+      "hash": "b077c487d451",
+      "answers": [
+        {
+          "id": "reg-c-corporation.property-contribution-amount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law asks what would have happened if the corporation had sold the property instead of giving it away.\n\nSelling inventory brings ordinary income. The corporation never reported that profit, so it may not deduct it either: the gift counts at cost.\n\nSelling stock held for years brings a long-term gain, and there the law is generous. The gift counts at full value, and the gain is never taxed.\n\nThe painting is a caution. If the charity will only sell it, the law treats the gift like cash raised, and allows just the basis.",
+          "followups": [
+            "What about stock held for six months?",
+            "What enhanced rule applies to inventory for the needy?",
+            "Do the 1% floor and 10% cap still apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.property-contribution-amount.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gives three things to public charities. Each has a basis of $9,000 and a fair market value of $15,000.\n\n| Gift | Counts at |\n|---|---:|\n| Tents from its inventory, to a museum's fundraising auction | $9,000 |\n| Stock held 2 years | $15,000 |\n| A painting held 3 years, to a hospital that will sell it | $9,000 |\n\nIf the painting had gone to an art museum that hangs it, the use would be related, and it would count at $15,000. These amounts, $33,000 in all, then face the floor and the cap.",
+          "followups": [
+            "What if the tents went to a homeless shelter?",
+            "What if the stock's value were below its basis?",
+            "Would Grizzly recognize gain on any of these gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.property-contribution-amount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What a corporation gives changes the cost of giving. With $15,000 of stock and a $9,000 basis, giving the shares can bring a $15,000 deduction and no tax on the $6,000 gain. Selling them first and giving the cash means paying $1,260 of tax on the gain.\n\nThe common error runs the other way: a retailer deducts donated inventory at its price tag. On goods marked $100,000 that cost $60,000, that is $40,000 too much, or $8,400 of tax. If the goods qualify for the enhanced rule, the charity's written statement has to be in the file.",
+          "followups": [
+            "How is the enhanced inventory amount computed?",
+            "What makes a charity's use \"unrelated\"?",
+            "What if the donated goods are worth less than cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.property-contribution-amount.card-plain": 1,
+        "reg-c-corporation.property-contribution-amount.card-example": 1,
+        "reg-c-corporation.property-contribution-amount.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.corporate-capital-loss",
+      "hash": "8f1646385fb2",
+      "answers": [
+        {
+          "id": "reg-c-corporation.corporate-capital-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An individual who loses money on stocks can take at least a small bite, $3,000, out of other income. A corporation gets no bite at all. Its investment losses can be used only against investment gains.\n\nIn exchange, a corporation may look backward. It takes the loss to the gains it was taxed on in the last three years, oldest first, and gets some of that tax back. Whatever is left goes forward for five years. If no gains turn up by then, the loss is gone.",
+          "followups": [
+            "Can the corporation skip the carryback?",
+            "Why is a carried loss always short-term?",
+            "How does this differ from an individual's carryover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-capital-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a $30,000 net capital loss in Year 5. Its net capital gains in the three years before were $8,000 in Year 2, none in Year 3, and $12,000 in Year 4.\n\n- Year 2 first: uses $8,000.\n- Year 3: nothing to use.\n- Year 4: uses $12,000.\n\nKodiak claims a refund of 21% × $20,000 = **$4,200**. The remaining **$10,000** goes forward to Years 6 through 10. In Year 5 itself, none of the loss reduces Kodiak's operating income.",
+          "followups": [
+            "What if Year 1 had a large gain?",
+            "What if Kodiak has no gains by Year 10?",
+            "Could Kodiak keep the whole loss for Year 6?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-capital-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The refund is real cash, but only if someone looks at the old returns. A corporation that simply carries a loss forward may miss money it could have had now. And because the carryback is mandatory, the gains in those years are treated as having used up the loss whether or not anyone filed for the refund.\n\nThe five-year limit is the other danger. A $100,000 loss that expires unused is $21,000 of tax savings lost. A corporation that owns stock with a gain can plan a sale before the deadline, if someone is keeping track of it.",
+          "followups": [
+            "How long does an operating loss last by comparison?",
+            "Is a net capital loss a temporary book-tax difference?",
+            "Which losses on stock are ordinary instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.corporate-capital-loss.card-plain": 1,
+        "reg-c-corporation.corporate-capital-loss.card-example": 1,
+        "reg-c-corporation.corporate-capital-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.corporate-capital-loss-computation",
+      "hash": "2ec006c91722",
+      "answers": [
+        {
+          "id": "reg-c-corporation.corporate-capital-loss-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture two separate drawers. One holds the results of running the business, $200,000. The other holds investment gains and losses.\n\nIn the investment drawer, $25,000 of losses meets $10,000 of gains. The gains are wiped out, so none of them is taxed. The $15,000 of loss left over has to stay in that drawer. It cannot reach across and lower the business income.\n\nSo taxable income is just the $200,000, and the $15,000 goes looking for gains in other years.",
+          "followups": [
+            "What if the gains had been $40,000?",
+            "Where does the $15,000 go first?",
+            "What would an individual do with the $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-capital-loss-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net the capital items.** $10,000 - $25,000 = -$15,000, a net capital loss.\n2. **Limit it.** A corporation deducts capital losses only up to capital gains, so $10,000 of the loss is used and $15,000 is not.\n3. **Taxable income.** $200,000 + $10,000 - $10,000 = **$200,000**.\n4. **Carryover.** The $15,000 goes back 3 years and then forward 5, as a short-term capital loss.\n\nTwo slips are common. One is to subtract the full net loss and get $185,000. The other is to borrow the individual rule and deduct $3,000, for $197,000. Neither is allowed for a corporation.",
+          "followups": [
+            "What is the tax on $200,000?",
+            "What does Schedule M-1 show for this loss?",
+            "What if the corporation had an operating loss too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-capital-loss-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deducting the extra $15,000 would cut this year's tax by $3,150 that the corporation owes. It is an easy error to make and an easy one to catch, because the books subtract the whole loss and the return has to put $15,000 back.\n\nThe figure is also worth something later. If the corporation had a $15,000 capital gain two years ago, the carryback brings $3,150 back as a refund. So a preparer who gets taxable income right but forgets to record the carryover has only done half the job.",
+          "followups": [
+            "Which of the three earlier years comes first?",
+            "What if there are no earlier gains?",
+            "Does the character of the loss change when carried?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.corporate-capital-loss-computation.card-plain": 1,
+        "reg-c-corporation.corporate-capital-loss-computation.card-steps": 1,
+        "reg-c-corporation.corporate-capital-loss-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.drd-percentages",
+      "hash": "5ed7747d9692",
+      "answers": [
+        {
+          "id": "reg-c-corporation.drd-percentages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When one corporation pays a dividend to another, that profit has already been taxed once. If the receiving corporation paid full tax, and then its own shareholders paid tax too, the same dollar would be taxed three times.\n\nThe deduction softens the middle layer. The more of the paying company you own, the more it looks like part of your own business, so the more you may deduct. At 80% or more, the two are treated almost as one, and moving money between them is not taxed at all.",
+          "followups": [
+            "Do individuals get this deduction?",
+            "What limits the 50% and 65% deductions?",
+            "Which dividends do not qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-percentages.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a C corporation, receives a $10,000 dividend from each of three domestic corporations. Bear has plenty of other income.\n\n| Bear owns | DRD | Taxed |\n|---:|---:|---:|\n| 5% | $5,000 | $5,000 |\n| 30% | $6,500 | $3,500 |\n| 85% (affiliated group) | $10,000 | $0 |\n\nOf $30,000 received, $21,500 is deducted and $8,500 is taxed. At 21%, Bear pays $1,785 on the three dividends together, compared with $6,300 without the deduction.",
+          "followups": [
+            "What if Bear owned exactly 20%?",
+            "What if one of the payers were a REIT?",
+            "Does this deduction appear on Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-percentages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ownership of 19% and ownership of 20% are nearly the same investment, but not for tax. On $100,000 of dividends, the deduction goes from $50,000 to $65,000, and the tax falls by $3,150 every year. A corporation holding just under a line has a reason to buy a little more.\n\nThe percentages also change with events nobody connects to taxes. If the paying company issues new shares and the holder's stake drops from 21% to 18%, last year's 65% is wrong this year. A preparer who copies it overstates the deduction.",
+          "followups": [
+            "How long must the stock be held?",
+            "Why does the deduction rise with ownership?",
+            "When does the taxable income limit matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.drd-percentages.card-plain": 1,
+        "reg-c-corporation.drd-percentages.card-example": 1,
+        "reg-c-corporation.drd-percentages.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.drd-taxable-income-limit",
+      "hash": "eebf6266deed",
+      "answers": [
+        {
+          "id": "reg-c-corporation.drd-taxable-income-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This corporation received $100,000 of dividends but ended up with only $90,000 of taxable income, so its other activities lost $10,000. The law asks whether the deduction should be figured on the dividends or on what is left of the income.\n\nAs a rule, it takes the smaller. So the 65% applies to $90,000. There is one escape: if the full deduction would push the corporation into a loss, it may take all of it. Here $65,000 is less than $90,000, so there would still be income, and the escape is closed.",
+          "followups": [
+            "At what income would the full DRD be allowed?",
+            "Why does the loss exception exist?",
+            "Which items are left out of this taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-taxable-income-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Full DRD.** At 40% ownership the rate is 65%: 65% × $100,000 = $65,000.\n2. **Test for a loss.** $90,000 - $65,000 = $25,000, still positive, so the exception does not apply.\n3. **Taxable income limit.** 65% × $90,000 = $58,500.\n4. **Take the lesser.** $58,500 is below $65,000, so the DRD is **$58,500**.\n5. **Taxable income.** $90,000 - $58,500 = $31,500.\n\nThe slip is to stop at step 1. Whenever taxable income is *less than the dividends*, the limit is in play, so compare those two first. Another slip is to compare the DRD with the $90,000 itself rather than with 65% of it.",
+          "followups": [
+            "What if taxable income were $60,000?",
+            "What if the corporation owned 85% of the payer?",
+            "Is the disallowed $6,500 carried forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-taxable-income-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Missing the limit here overstates the deduction by $6,500 and understates tax by $1,365. The strange part is what lies just below. If taxable income were $64,000 instead of $90,000, the full $65,000 would be allowed, because it would create a small loss.\n\nSo a corporation near that line can owe less by earning a little less, or by having one more deduction. On larger dividends the jump can be worth thousands of dollars. Whoever prepares the return has to run the test again after every late adjustment, because a small change can switch the rule on or off.",
+          "followups": [
+            "How does the charitable deduction affect this limit?",
+            "Does an NOL carryforward change the limit?",
+            "What happens when the DRD creates a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.drd-taxable-income-limit.card-plain": 1,
+        "reg-c-corporation.drd-taxable-income-limit.card-steps": 1,
+        "reg-c-corporation.drd-taxable-income-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.drd-nol-exception",
+      "hash": "23cad57235d9",
+      "answers": [
+        {
+          "id": "reg-c-corporation.drd-nol-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The full deduction is $130,000, and the corporation has only $120,000 of income to use it against. You might expect the law to stop at a percentage of the $120,000. Instead it says that when the full deduction tips the corporation into a loss, it may take all of it.\n\nThe corporation then has a $10,000 loss to carry forward. The reason is that its other operations lost money, $80,000 in fact, and the law does not use the limit to make a company with real losses pay tax on its dividends.",
+          "followups": [
+            "How is the $10,000 loss used later?",
+            "What if taxable income were $140,000?",
+            "Does this exception help a corporation with no other losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-nol-exception.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Full DRD.** At 30% ownership the rate is 65%: 65% × $200,000 = $130,000.\n2. **Test for a loss.** $120,000 - $130,000 = -$10,000. The full DRD creates a net operating loss.\n3. **Apply the exception.** The taxable income limit drops away, so the DRD is the full **$130,000**.\n4. **Result.** Taxable income is zero this year, and there is a $10,000 NOL to carry forward.\n\nThe slip is to apply the limit by reflex: 65% × $120,000 = $78,000. That would leave $42,000 of taxable income and $8,820 of tax the corporation does not owe. Always do step 2 before step 3.",
+          "followups": [
+            "What if income before the DRD were exactly $130,000?",
+            "How does the 80% limit apply to the $10,000 later?",
+            "What if there had been a charitable gift too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-nol-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Applying the limit by mistake costs this corporation $8,820 now and a $10,000 loss it could have used later. The IRS has no reason to tell it so. The company losing money on its operations, and least able to spare the cash, is the one that overpays.\n\nSmall changes matter near the line. With $129,000 of income, the full $130,000 is allowed. With $131,000, the limit applies and the deduction falls to $85,150, so $2,000 more of income raises taxable income from zero to $45,850. Even a small late adjustment calls for running the test again.",
+          "followups": [
+            "Why does the law have such a sharp cutoff?",
+            "Does the DRD count in full when computing an NOL?",
+            "Can the resulting loss be carried back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.drd-nol-exception.card-plain": 1,
+        "reg-c-corporation.drd-nol-exception.card-steps": 1,
+        "reg-c-corporation.drd-nol-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.drd-nonqualifying-dividends",
+      "hash": "0b15a0448e31",
+      "answers": [
+        {
+          "id": "reg-c-corporation.drd-nonqualifying-dividends.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The deduction exists because the paying corporation already paid tax on the profit it is handing out. If the payer paid no tax on it, there is no double tax to relieve, so there is no deduction.\n\nA manufacturer paid tax first, so its dividend qualifies. A REIT avoids corporate tax by paying its income out. A bond fund passes along interest, which was never a corporate dividend at all. A stock fund is in between: it passes along other companies' dividends, so the part that came from taxed corporations keeps its standing.",
+          "followups": [
+            "How do I find a fund's qualifying share?",
+            "Do dividends from foreign corporations qualify?",
+            "What about a tax-exempt cooperative's dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-nonqualifying-dividends.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a C corporation, receives three payments this year:\n\n- $20,000 from a REIT\n- $10,000 from a mutual fund, which reports that 60% of it qualifies\n- $30,000 from a domestic manufacturer, in which Panda has owned 2% for years\n\nQualifying dividends are 60% × $10,000 = $6,000, plus $30,000, or $36,000. With less than 20% ownership, the DRD is 50% × $36,000 = **$18,000**.\n\nTaking 50% of all $60,000 would give $30,000, which is $12,000 too much.",
+          "followups": [
+            "What if the fund held only bonds?",
+            "What if Panda bought the manufacturer's stock last month?",
+            "Does the REIT dividend get any tax break?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-nonqualifying-dividends.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On a brokerage statement, all of these are simply called \"dividends.\" A corporation that parks spare cash in a bond fund and deducts half of what it earns is claiming a break on plain interest. With $200,000 of such income, the error is $100,000 of deductions and $21,000 of tax.\n\nIt also changes which investment is better. A 5% manufacturer's dividend is taxed at 10.5% for a corporation with a small stake, half of the usual 21%. A 5% REIT dividend is taxed at the full rate. A treasurer comparing the two before tax may choose the wrong one.",
+          "followups": [
+            "How does a REIT avoid corporate tax?",
+            "What ownership gives a larger deduction?",
+            "What other test must the stock pass?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.drd-nonqualifying-dividends.card-plain": 1,
+        "reg-c-corporation.drd-nonqualifying-dividends.card-example": 1,
+        "reg-c-corporation.drd-nonqualifying-dividends.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.drd-holding-period",
+      "hash": "2eaee7244096",
+      "answers": [
+        {
+          "id": "reg-c-corporation.drd-holding-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A stock's price usually drops by about the amount of the dividend once the dividend is no longer attached. So a corporation could buy just before, collect a dividend that is half deductible, and sell just after at a loss. It would have lost nothing in real money and gained a tax deduction.\n\nThe holding period stops the trick. To get the deduction, the corporation has to own the stock long enough to take a real risk that the price will move: more than 45 days around the dividend date.",
+          "followups": [
+            "What happens if the test is failed by one day?",
+            "Is the period longer for preferred stock?",
+            "Can the days after the dividend count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-holding-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. buys Kodiak common stock for $50,000 ten days before the ex-dividend date, receives a $2,000 dividend, and sells the stock for $48,000 after holding it for 30 days.\n\nThirty days is not more than 45, so there is **no DRD**. The whole $2,000 is taxed. The $2,000 loss on the sale is a capital loss, usable only against capital gains.\n\nIf Cub had held the stock for 60 days, starting from the same purchase date, the dividend would qualify, and the DRD would be 50% × $2,000 = **$1,000**.",
+          "followups": [
+            "What if Cub held it for exactly 45 days?",
+            "What if Cub had bought the stock years ago?",
+            "How would a 181-day test work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.drd-holding-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A treasury department that trades in and out of stocks can lose the deduction without noticing. On $300,000 of dividends from small stakes, failing the test turns a $150,000 deduction into zero, which costs $31,500 of tax.\n\nThe dividend looks the same on the statement either way, so the preparer has to ask for purchase and sale dates. The rule also matters when selling: letting go of a position a week too early can cost the whole deduction. If the business reason to sell is not urgent, the calendar is worth checking.",
+          "followups": [
+            "Which other dividends fail to qualify?",
+            "How is the DRD computed once the test is met?",
+            "What happens to the capital loss on the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.drd-holding-period.card-plain": 1,
+        "reg-c-corporation.drd-holding-period.card-example": 1,
+        "reg-c-corporation.drd-holding-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.corporate-casualty-loss",
+      "hash": "456858fc153f",
+      "answers": [
+        {
+          "id": "reg-c-corporation.corporate-casualty-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What did the corporation lose for tax purposes? Not the machine's market price. It lost the part of the cost it had not yet deducted, which is its basis, $30,000. The insurance company covered $12,000, so the corporation is out $18,000.\n\nIf the machine had only been damaged, the drop in its value would show how bad the damage was, and the law would use that when it is smaller. When the machine is gone altogether, there is nothing left to measure, so the whole basis counts.",
+          "followups": [
+            "What if the insurance paid more than the basis?",
+            "How would a partly damaged machine be measured?",
+            "Does the $100 floor apply to a corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-casualty-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the starting point.** The machine is completely destroyed business property, so start with adjusted basis: $30,000. The $20,000 market value is not used.\n2. **Subtract the insurance.** $30,000 - $12,000 = **$18,000**, an ordinary loss.\n3. **Stop there.** The $100 floor and the 10%-of-AGI limit are for individuals' personal losses.\n\nThe slip is to use the lower figure, market value, and get $20,000 - $12,000 = $8,000. That rule is for *damaged* property. Had the machine been damaged and its value dropped from $20,000 to $5,000, the start would be the lesser of $15,000 or $30,000.",
+          "followups": [
+            "What would the loss be in the damaged case?",
+            "What if the machine were fully depreciated?",
+            "Is the loss capital or ordinary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-casualty-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using market value here would cost the corporation $10,000 of deductions, or $2,100 of tax, in a year when it also has to buy a new machine. Old equipment is often worth less than its remaining basis, so this error is common.\n\nIt can also go the other way. A machine that was fully written off with bonus depreciation has a basis of zero. If it burns, there is no loss to deduct, and the insurance check is a *gain*. Owners who expect a deduction for something they already deducted are surprised, unless they buy a replacement and postpone the gain.",
+          "followups": [
+            "How does buying a replacement defer the gain?",
+            "Do theft losses follow the same rules?",
+            "Where do the books and the return differ here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.corporate-casualty-loss.card-plain": 1,
+        "reg-c-corporation.corporate-casualty-loss.card-steps": 1,
+        "reg-c-corporation.corporate-casualty-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.nol-after-2017",
+      "hash": "58f97e2ace9f",
+      "answers": [
+        {
+          "id": "reg-c-corporation.nol-after-2017.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business that loses money one year and makes money the next has not really earned what the second year shows. The NOL rules let it bring the old loss forward to even things out.\n\nFor newer losses, the law made a trade. They never expire, so there is no rush. But each year they can cover only 80% of income, so at least a fifth of a good year is taxed. And they no longer go back, so a company cannot turn this year's loss into a quick refund of last year's tax.",
+          "followups": [
+            "How are older and newer losses used together?",
+            "Which taxable income is the 80% based on?",
+            "Is an NOL different from a capital loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.nol-after-2017.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a $100,000 NOL in Year 1, after 2017.\n\n| Year | Income before NOL | 80% limit | NOL used | Taxable income | NOL left |\n|---|---:|---:|---:|---:|---:|\n| 2 | $90,000 | $72,000 | $72,000 | $18,000 | $28,000 |\n| 3 | $50,000 | $40,000 | $28,000 | $22,000 | $0 |\n\nIn Year 2, Grizzly pays tax on $18,000 even though its loss was larger than its income. In Year 3, the limit no longer binds, because only $28,000 is left to use.",
+          "followups": [
+            "What if Year 2 had been another loss?",
+            "What if the NOL were from before 2018?",
+            "How much tax does Grizzly pay over the two years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.nol-after-2017.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a company loses $1,000,000 in its first year and earns $1,000,000 in its second. Over the two years it made nothing, but it owes 21% × $200,000 = $42,000 in the second. Founders who expect \"no tax until we have earned back our losses\" have often not set that money aside.\n\nThe lack of a carryback hurts in a downturn. A company that was profitable for years and then has a terrible one cannot get back tax it already paid. The loss helps only if the company survives to earn again.",
+          "followups": [
+            "Is the 80% taken before or after gifts?",
+            "What are the rules for a pre-2018 loss?",
+            "Does the NOL affect the charitable limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.nol-after-2017.card-plain": 1,
+        "reg-c-corporation.nol-after-2017.card-example": 1,
+        "reg-c-corporation.nol-after-2017.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.nol-carryforward-computation",
+      "hash": "0e3bed5b1ad2",
+      "answers": [
+        {
+          "id": "reg-c-corporation.nol-carryforward-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The corporation has more than enough old losses to wipe out this year's income, $400,000 against $300,000. But the law lets losses cover only four fifths of a good year. So a fifth of the $300,000, or $60,000, is taxed no matter how large the losses are.\n\nThe unused part is not wasted. The corporation used $240,000 of its $400,000, and the remaining $160,000 waits, with no expiration, for the next profitable year.",
+          "followups": [
+            "What if the carryforward were only $200,000?",
+            "What if the loss came from before 2018?",
+            "What happens if next year is a loss too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.nol-carryforward-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the limit.** 80% × $300,000 = $240,000.\n2. **Take the lesser** of the limit or the carryforward: $240,000 is less than $400,000, so the deduction is $240,000.\n3. **Taxable income.** $300,000 - $240,000 = **$60,000**. The tax is 21% × $60,000 = $12,600.\n4. **NOL left.** $400,000 - $240,000 = **$160,000**.\n\nTwo slips are common. Deducting $300,000 leaves taxable income of zero, the rule for losses before 2018. Taking 80% of the *loss*, 80% × $400,000 = $320,000, applies the limit to the wrong number. The 80% is always of income.",
+          "followups": [
+            "What if income next year is $150,000?",
+            "What if there were also a $50,000 loss from 2016?",
+            "Is the NOL deducted before or after the DRD?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.nol-carryforward-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A corporation in this position owes $12,600, and it is due during the year through estimated payments, not next spring. An owner who thinks a $400,000 loss carryforward means no tax will miss those payments and owe a penalty on top.\n\nThe $160,000 is worth $33,600 of future tax at 21%, so it belongs in the company's records and on its balance sheet as a deferred tax asset. A buyer of the business will ask about it. If the return shows $100,000 left because someone deducted the full $300,000, the figure is wrong for every later year.",
+          "followups": [
+            "How is this shown as a book-tax difference?",
+            "Does the carryforward ever expire?",
+            "Does the NOL reduce the charitable limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.nol-carryforward-computation.card-plain": 1,
+        "reg-c-corporation.nol-carryforward-computation.card-steps": 1,
+        "reg-c-corporation.nol-carryforward-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.nol-items-left-out",
+      "hash": "7dc71444b482",
+      "answers": [
+        {
+          "id": "reg-c-corporation.nol-items-left-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An operating loss should show how much the *business* lost. Here that is $40,000: costs of $540,000 against income of $500,000.\n\nThe other two items do not belong in that number. The loss on investments has its own path to other years, and it can meet only investment gains. The gift is limited to a share of income, and with no income the share is nothing.\n\nNeither is thrown away. Each one waits under its own rule, on its own calendar. They just may not join the operating loss and use its more generous terms.",
+          "followups": [
+            "How long does each item carry over?",
+            "Would a dividends-received deduction increase the NOL?",
+            "What if the gift had been made in a profitable year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.nol-items-left-out.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Operating result.** $500,000 - $540,000 = **-$40,000**.\n2. **Net capital loss.** Capital losses offset only capital gains, so none of the $20,000 goes in. It carries back 3 years, then forward 5.\n3. **Charitable gift.** The cap is 10% of taxable income before the gift. That income is negative, so the cap is $0, and the $5,000 carries forward 5 years.\n4. **NOL.** **$40,000**, carried forward indefinitely.\n\nThe slip is to add everything: $40,000 + $20,000 + $5,000 = $65,000. That overstates the NOL by $25,000 and would turn a capital loss with a deadline into an ordinary one without any.",
+          "followups": [
+            "What if there had also been $30,000 of capital gains?",
+            "How much of the NOL can be used next year?",
+            "What does Schedule M-1 show for these items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.nol-items-left-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An overstated NOL does its damage later. If $65,000 is carried forward instead of $40,000, a future return deducts $25,000 too much and underpays by $5,250. By then the loss year may be far in the past, and nobody remembers how the figure was built.\n\nIt also hides two separate assets. The $20,000 capital loss might bring a refund right away if there were capital gains in the last three years, and the gift expires after five years. Folded into the NOL, neither deadline is watched, and both can pass.",
+          "followups": [
+            "How does the capital loss carryback work?",
+            "Can a gift ever create an NOL?",
+            "When does the unused gift expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.nol-items-left-out.card-plain": 1,
+        "reg-c-corporation.nol-items-left-out.card-steps": 1,
+        "reg-c-corporation.nol-items-left-out.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.deduction-order",
+      "hash": "161515e0b1dd",
+      "answers": [
+        {
+          "id": "reg-c-corporation.deduction-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These three deductions each have a limit based on income, and each one changes the income the next is measured on. Without a fixed order, the same facts could give several answers.\n\nSo the law sets a line. Gifts go first, the dividends-received deduction second, and old losses last. Each takes its turn, and the next looks at what is left.\n\nThere is one wrinkle. Before the gifts are tested, you look ahead and take out an NOL carried forward. It is *deducted* last, but it already shrinks the measure used for the gifts.",
+          "followups": [
+            "Does an NOL carryback shrink the measure too?",
+            "Why is the DRD tested after the gifts?",
+            "What does the NOL's 80% limit look at?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.deduction-order.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2026, Kodiak Co. has $300,000 of income before these deductions. It includes $40,000 of dividends from a 10%-owned corporation. Kodiak gives $10,000 cash and has a $50,000 post-2017 NOL carryforward.\n\n1. **Gifts.** The base is $300,000 - $50,000 = $250,000, so the floor is $2,500 and the cap is $25,000. Deduct $7,500, leaving $292,500.\n2. **DRD.** 50% × $40,000 = $20,000, well under 50% × $292,500. That leaves $272,500.\n3. **NOL.** The limit is 80% × $272,500 = $218,000, so all $50,000 is allowed.\n\nTaxable income is **$222,500**.",
+          "followups": [
+            "What if the NOL were $400,000?",
+            "What if Kodiak had given $30,000?",
+            "Which of these would appear on Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.deduction-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Out of order, the amounts come out wrong even when every rule is known. Test the gifts on income that ignores a $300,000 NOL carryforward, and up to $27,000 too much is deducted, or $5,670 of tax. Test the DRD before the gifts, and its limit is figured on income that is too high.\n\nA corporation with all three items is usually a company in transition: past losses, investments in others, and enough success to give again. Its return is where an old template fails, so the preparer should rebuild the steps rather than copy last year's.",
+          "followups": [
+            "When does the DRD's limit not apply?",
+            "How are NOLs from before 2018 fitted in?",
+            "What if the NOL limit and the gift limit both bind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.deduction-order.card-plain": 1,
+        "reg-c-corporation.deduction-order.card-example": 1,
+        "reg-c-corporation.deduction-order.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.taxable-income-computation",
+      "hash": "4f81aef38284",
+      "answers": [
+        {
+          "id": "reg-c-corporation.taxable-income-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The corporation has $400,000 before two tax breaks, one for giving and one for dividends from another company. Take them in order.\n\nIt gave $50,000, but only gifts between 1% and 10% of income count this year, which comes to $36,000. Then it deducts half of the $100,000 dividend, because the company that paid it was already taxed on that profit.\n\nWhat is left is $314,000. The $14,000 of gifts that did not count is not lost. Because the corporation gave more than its cap, all of it can be used in the next five years.",
+          "followups": [
+            "Why is only half the dividend deducted?",
+            "What makes up the $14,000 carryforward?",
+            "What is the tax on $314,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.taxable-income-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Floor and cap,** measured on $400,000: 1% is $4,000 and 10% is $40,000.\n2. **Charitable deduction.** The $50,000 gift is above the cap, so deduct $40,000 - $4,000 = $36,000.\n3. **Income after gifts.** $400,000 - $36,000 = $364,000.\n4. **DRD.** At 15% ownership, 50% × $100,000 = $50,000. The limit is 50% × $364,000 = $182,000, so the full $50,000 stands.\n5. **Taxable income.** $364,000 - $50,000 = **$314,000**.\n\nThe common slip is to take the DRD first and measure gifts on $350,000. That gives a deduction of $35,000 - $3,500 = $31,500, which is $4,500 too low. Another is to add the $100,000 to the $400,000, which already includes it.",
+          "followups": [
+            "What if there were a $60,000 NOL carryforward?",
+            "What if the gift had been $30,000?",
+            "What does the corporation carry forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.taxable-income-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two breaks save this corporation 21% × $86,000 = $18,060 of tax. Each ordering or limit error moves that number, usually without looking odd, because every version of the answer is a believable figure in the low $300,000s.\n\nThe carryforward is the part that gets lost. The $14,000 is worth $2,940 over the next five years, and it includes the $4,000 below the floor, which many worksheets would drop. If the preparer records only the $10,000 above the cap, the client gives up $840, and no notice will ever point it out.",
+          "followups": [
+            "How does next year's return use the carryforward?",
+            "When would the DRD limit reduce the deduction?",
+            "Which of these items are permanent differences?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.taxable-income-computation.card-plain": 1,
+        "reg-c-corporation.taxable-income-computation.card-steps": 1,
+        "reg-c-corporation.taxable-income-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.corporate-tax-rate",
+      "hash": "189a1a203f50",
+      "answers": [
+        {
+          "id": "reg-c-corporation.corporate-tax-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An individual's tax climbs through brackets, and long-term gains get lower rates. A corporation has none of that. Every dollar of taxable income is taxed at 21%, the first and the last, whether it came from selling bread or selling land.\n\nSo for a corporation, calling something a capital gain does not lower the tax. It still matters for one reason: capital *losses* can be used only against capital gains. A corporation with unused capital losses is glad to have a gain, because the gain finally gives them something to offset.",
+          "followups": [
+            "Do shareholders pay tax on top of the 21%?",
+            "Why sort gains and losses if the rate is the same?",
+            "Is there any minimum tax for corporations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-tax-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. earns $100,000 from operations and sells land held for five years at a $50,000 gain.\n\nTax: 21% × $150,000 = **$31,500**. The land gain alone bears 21% × $50,000 = $10,500.\n\nAn individual who sold the same land at a 15% long-term rate would pay $7,500 on it.\n\nIf Polar had a $50,000 capital loss carried from last year, the gain would absorb it, and the tax would be only 21% × $100,000 = $21,000.",
+          "followups": [
+            "What if Polar pays the after-tax gain as a dividend?",
+            "What if the gain were on inventory?",
+            "How long can the capital loss be carried?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-tax-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Holding property that will rise in value inside a C corporation is costly. A $1,000,000 gain is taxed at $210,000 in the corporation, and when the other $790,000 is paid out as a dividend, the owners are taxed again. Had they owned the property themselves, there would have been one tax, at long-term rates.\n\nOn the other side, 21% is well below the top individual rates, so a business that keeps its profits to grow can build faster inside a corporation. The flat rate rewards reinvesting and punishes paying out.",
+          "followups": [
+            "When does a C corporation make sense?",
+            "What stops a corporation from keeping profits forever?",
+            "Which credits reduce the 21% tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.corporate-tax-rate.card-plain": 1,
+        "reg-c-corporation.corporate-tax-rate.card-example": 1,
+        "reg-c-corporation.corporate-tax-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.general-business-credit-limit",
+      "hash": "abce0bbae888",
+      "answers": [
+        {
+          "id": "reg-c-corporation.general-business-credit-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Credits for research, hiring, and child care are generous, because each dollar of credit takes a full dollar off the tax. The law wants to encourage those things without letting a profitable corporation pay nothing.\n\nSo it protects a slice. The first $25,000 of tax can be wiped out entirely. Above that, a quarter of the tax must be paid no matter how many credits there are. Here $100,000 of the tax is above the line, a quarter is $25,000, and credits can cover the other $100,000.",
+          "followups": [
+            "Which credits are part of this group?",
+            "What happens to credits over the limit?",
+            "What if the tax were only $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.general-business-credit-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax above $25,000.** $125,000 - $25,000 = $100,000.\n2. **The protected quarter.** 25% × $100,000 = $25,000 cannot be offset.\n3. **Limit.** $125,000 - $25,000 = **$100,000** of credit.\n4. **Tax still due** if the credits reach the limit: $125,000 - $100,000 = $25,000.\n\nThe two $25,000 figures are a coincidence of these numbers. The first is fixed by the law, and the second is the 25% result.\n\nThe usual slip is to take 25% of the whole tax: 25% × $125,000 = $31,250, for a limit of $93,750. The first $25,000 has to come off before the percentage applies.",
+          "followups": [
+            "What if the tax were $225,000?",
+            "What if the corporation had $130,000 of credits?",
+            "How does the tentative minimum tax come in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.general-business-credit-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A corporation with $130,000 of research and hiring credits may expect to owe nothing on a $125,000 tax bill. It owes $25,000, and if its estimated payments assumed zero, there is a penalty too.\n\nThe $30,000 it could not use is not lost. It goes back one year, where it may bring a refund, and then forward twenty. A preparer who drops it, or who forgets to look at last year, costs the client real money: a credit is worth its full face value, unlike a deduction, which is worth 21 cents on the dollar.",
+          "followups": [
+            "How does the one-year carryback work?",
+            "How is the research credit computed?",
+            "Does the foreign tax credit have its own limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.general-business-credit-limit.card-plain": 1,
+        "reg-c-corporation.general-business-credit-limit.card-steps": 1,
+        "reg-c-corporation.general-business-credit-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.alternative-simplified-credit",
+      "hash": "9fd23f728bfe",
+      "answers": [
+        {
+          "id": "reg-c-corporation.alternative-simplified-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government wants companies to do *more* research, not to be paid for what they would have done anyway. So the credit goes only to spending above a baseline, and the baseline is half of what the company usually spends.\n\nThis company's usual level is $200,000 a year, so the baseline is $100,000. It spent $300,000, which is $200,000 above it, and gets back 14 cents for each of those dollars.\n\nA company with no research history has no usual level, so it gets a smaller rate, 6%, on everything it spends.",
+          "followups": [
+            "What counts as a qualified research expense?",
+            "What is the regular research credit?",
+            "Is this credit subject to an annual limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.alternative-simplified-credit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Average of the prior three years.** ($150,000 + $200,000 + $250,000) ÷ 3 = $200,000.\n2. **Base.** 50% × $200,000 = $100,000.\n3. **Excess.** $300,000 - $100,000 = $200,000.\n4. **Credit.** 14% × $200,000 = **$28,000**.\n\nThe usual slip is to skip step 2 and compare with the full average: 14% × ($300,000 - $200,000) = $14,000, only half of the credit. Another is to include this year in the average. Only the *three preceding* years count.",
+          "followups": [
+            "What if one of the three years had been $0?",
+            "What if next year's spending falls to $100,000?",
+            "How much of the $28,000 can be used this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.alternative-simplified-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A credit of $28,000 lowers tax by $28,000. It would take $133,333 of extra deductions to save as much at 21%. For a small company that writes software or improves its products, that can pay for part of an engineer.\n\nMany never claim it, because they think of research as something done in a laboratory. The qualifying costs are mainly wages, and the simplified method needs only four years of records. The cost of poor records falls on the company: if it cannot show the hours and pay behind the $300,000, the credit can be denied and the tax charged with interest.",
+          "followups": [
+            "Can research expenses also be deducted?",
+            "Do payments to contractors count?",
+            "What happens to a credit that goes unused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.alternative-simplified-credit.card-plain": 1,
+        "reg-c-corporation.alternative-simplified-credit.card-steps": 1,
+        "reg-c-corporation.alternative-simplified-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.foreign-tax-credit-limit",
+      "hash": "a982b34fb16c",
+      "answers": [
+        {
+          "id": "reg-c-corporation.foreign-tax-credit-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The United States taxes this corporation on income it earned abroad, and the other country taxed it too. The credit prevents double tax by saying, \"Whatever you paid them on that income, we will take off your bill here.\"\n\nBut only up to what the U.S. would have charged. The foreign income is a fifth of the total, so a fifth of the U.S. tax, $42,000, belongs to it. The other country charged $50,000. The extra $8,000 comes from its higher rate, and the U.S. will not refund another country's tax out of its own share.",
+          "followups": [
+            "What if the foreign tax had been only $30,000?",
+            "Could the corporation deduct the foreign tax instead?",
+            "Why are there separate limits by income type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.foreign-tax-credit-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Foreign share of income.** $200,000 ÷ $1,000,000 = 20%.\n2. **Limit.** 20% × $210,000 = $42,000.\n3. **Credit.** The lesser of the $50,000 paid or the $42,000 limit: **$42,000**.\n4. **Excess.** $50,000 - $42,000 = **$8,000**, carried back 1 year and then forward 10.\n5. **U.S. tax due.** $210,000 - $42,000 = $168,000, which is 21% of the $800,000 earned at home.\n\nThe slip is to credit all $50,000. A quick check: at a flat 21%, the limit is 21% × $200,000 = $42,000, so any foreign tax above 21% of the foreign income will not be used this year.",
+          "followups": [
+            "What if the foreign income were $400,000?",
+            "How could the $8,000 be used next year?",
+            "What if part of the income were passive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.foreign-tax-credit-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The corporation pays $50,000 abroad and saves $42,000 here, so expanding into a country with a 25% rate costs $8,000 more than earning the same profit at home. That belongs in the decision before the office opens.\n\nThe excess expires, and it helps only in a year when the foreign rate is below 21% or the mix of income changes. If the same country keeps taxing at 25%, new excess piles up every year and the old amounts run out. Crediting the full $50,000 by mistake underpays U.S. tax by $8,000, plus interest.",
+          "followups": [
+            "When is deducting the foreign tax better?",
+            "How does this credit differ from the general business credit?",
+            "How long can the excess credit be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.foreign-tax-credit-limit.card-plain": 1,
+        "reg-c-corporation.foreign-tax-credit-limit.card-steps": 1,
+        "reg-c-corporation.foreign-tax-credit-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.estimated-tax-installments",
+      "hash": "d82f71d31bde",
+      "answers": [
+        {
+          "id": "reg-c-corporation.estimated-tax-installments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees pay tax out of every paycheck. A corporation has no one withholding for it, so the law asks it to pay as it earns, in four parts during the year. Only a corporation that will owe less than $500 can wait.\n\nThe last payment comes in the 12th month, before the year is even over. Individuals get until January for theirs. So a corporation has to estimate its full-year profit while December's sales are still coming in, and settle any difference when it files.",
+          "followups": [
+            "How much must each installment be?",
+            "Can last year's tax be used as a guide?",
+            "What special rule applies to large corporations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.estimated-tax-installments.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. expects to owe $80,000 for the year and pays based on the current year's tax. Each installment is 25% × $80,000 = **$20,000**.\n\n| Tax year | Due dates |\n|---|---|\n| Ends December 31 | April 15, June 15, September 15, December 15 |\n| Ends June 30 | October 15, December 15, March 15, June 15 |\n\nBoth rows follow the same rule, the 4th, 6th, 9th, and 12th months of the *corporation's* year. For a year that starts July 1, the 4th month is October.",
+          "followups": [
+            "What if last year's tax was only $40,000?",
+            "What if Koala earned $2,000,000 last year?",
+            "What if Koala's profit jumps in the fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.estimated-tax-installments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss an installment and the corporation pays a penalty that works like interest, even if it pays every dollar by April. It can hit a corporation that had no idea it was due, such as one in its first profitable year.\n\nTiming cash is the harder part. A toy maker that earns most of its profit in December has to send its last payment on December 15, before customers have paid. Treating the corporation like its owner, and waiting until January 15, makes the fourth payment a month late.",
+          "followups": [
+            "How does a corporation avoid the penalty?",
+            "Does an NOL carryforward lower the installments?",
+            "When is the final balance due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.estimated-tax-installments.card-plain": 1,
+        "reg-c-corporation.estimated-tax-installments.card-example": 1,
+        "reg-c-corporation.estimated-tax-installments.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-c-corporation.corporate-distribution-tiers",
+      "hash": "110ead9cd1aa",
+      "answers": [
+        {
+          "id": "reg-c-corporation.corporate-distribution-tiers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a corporation hands money to a shareholder, the law asks where it came from.\n\nFirst it is treated as profit, for as long as the corporation has profit it has not paid out. That part is a **dividend**. When the profit runs out, the shareholder must be getting back what they paid for the stock, which is not income. When that runs out too, the shareholder has received more than they ever put in, and the rest is a **gain**, as if they had sold some stock.\n\nThe order is fixed. A shareholder cannot ask to have their own investment back first.",
+          "followups": [
+            "What are earnings and profits?",
+            "How is each tier taxed to an individual?",
+            "What if the corporation distributes property instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-distribution-tiers.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a C corporation, has $60,000 of earnings and profits. It distributes $100,000 of cash to Mira, its only shareholder, whose stock basis is $25,000.\n\n1. **Dividend:** $60,000, all of the earnings and profits\n2. **Return of capital:** $25,000, tax free, and Mira's basis falls to $0\n3. **Capital gain:** $100,000 - $60,000 - $25,000 = **$15,000**\n\nMira reports $75,000 of income out of $100,000 received. Kodiak deducts nothing, and it already paid 21% on the profits behind the dividend.",
+          "followups": [
+            "What if Kodiak distributes another $10,000 next year?",
+            "What if Mira's basis were $80,000?",
+            "What if there were two equal shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-c-corporation.corporate-distribution-tiers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same $100,000 check can be fully taxed, partly taxed, or tax free, and the check itself does not say which. A shareholder who reports it all as a dividend may pay tax on their own money coming back. One who calls it a \"return of my investment\" leaves out a dividend, and the IRS gets a copy of the corporation's Form 1099-DIV.\n\nThe corporation has to do its part by tracking earnings and profits, which is not the same as retained earnings on the books. If it has not kept the figure up, it must be rebuilt over the company's whole life.",
+          "followups": [
+            "Can the corporation deduct any of the three tiers?",
+            "What happens to stock basis after a return of capital?",
+            "Why are a C corporation's profits taxed twice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-c-corporation.corporate-distribution-tiers.card-plain": 1,
+        "reg-c-corporation.corporate-distribution-tiers.card-example": 1,
+        "reg-c-corporation.corporate-distribution-tiers.card-matters": 1
+      }
+    }
+  ]
+}

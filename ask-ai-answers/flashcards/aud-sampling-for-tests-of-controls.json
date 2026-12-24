@@ -1,0 +1,804 @@
+{
+  "chapter": "aud-sampling-for-tests-of-controls",
+  "cards": [
+    {
+      "question": "aud-sampling-for-tests-of-controls.approval-missing-amount-right",
+      "hash": "77770915e465",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.approval-missing-amount-right.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A lifeguard who naps through a shift in which nobody drowns still failed to do the job. The good outcome was luck.\n\nA control works the same way. The rule says that a manager must approve each invoice, and on this one nobody did. The amount happens to be right, but the control had nothing to do with that. The auditor is testing whether the control was performed, so the answer is a plain no. How much money was at stake, or whether any was lost, belongs to a different test.",
+          "followups": [
+            "What if the approval came after the payment?",
+            "Does a deviation always mean a misstatement is likely?",
+            "How is a wrong amount with a proper approval treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.approval-missing-amount-right.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. requires a supervisor's initials on every credit memo. The auditor tests 40 of them.\n\n- Credit memo 118 for $90 has no initials. The amount agrees exactly with the returned goods.\n- Credit memo 206 for $14,000 has initials. The amount is overstated by $1,000.\n\nIn this test, number 118 is a **deviation** and number 206 is not, since the control was performed. The deviation rate is 1 ÷ 40 = 2.5%.\n\nThe auditor does not ignore the $1,000. It is a misstatement, evaluated in the test of details, and it raises a question about how carefully the supervisor reviews what gets initialed.",
+          "followups": [
+            "Can the same sample be used for both tests?",
+            "Is a careless review itself a deviation?",
+            "How does the auditor define a deviation in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.approval-missing-amount-right.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Excusing a missing approval because \"the amount was fine\" hides how often the control is skipped. If 8 of 100 invoices went through unapproved and all happened to be correct, an auditor who counts zero failures will rely on a gate that stands open for one invoice in twelve.\n\nThe next invoice through it may be fake. By then, the auditor has cut back the tests that would have found it, and the company's money is gone while the file says that the control works. Counting every miss, harmless or not, is what makes the rate mean something.",
+          "followups": [
+            "How does the deviation rate affect control risk?",
+            "Do larger invoices deserve more weight in this test?",
+            "What if management says the approval was given orally?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.approval-missing-amount-right.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.approval-missing-amount-right.card-example": 1,
+        "aud-sampling-for-tests-of-controls.approval-missing-amount-right.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.controls-not-sampled",
+      "hash": "8014ad35885b",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.controls-not-sampled.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sampling makes sense when a control might work today and fail tomorrow, and when it leaves a mark that you can check later. Some controls lack one or the other.\n\nA computer rule does the same thing every time, like a vending machine that will not give a drink without payment. Try it once or twice, make sure nobody can tamper with the machine, and you know how it behaves.\n\nOther controls leave nothing behind. Nobody signs a paper to show that two different people handle cash and record it. There is no document to pull, so the auditor watches and asks.",
+          "followups": [
+            "What are IT general controls?",
+            "Why isn't inquiry alone enough?",
+            "Which kinds of controls are sampled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.controls-not-sampled.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor looks at two controls over sales.\n\n**The system blocks any order above the customer's credit limit.** The auditor enters a test order $1 over a limit and sees it rejected, then one under the limit and sees it accepted. The auditor also tests who can change the program and the limits. With those controls effective, the two test orders cover a year of 30,000 real ones.\n\n**The warehouse clerk has no access to billing.** No document shows this. The auditor watches the clerk work on two unannounced visits, asks several employees who does what, and compares the answers.",
+          "followups": [
+            "What if the IT general controls were weak?",
+            "Could a system report show the clerk's access rights?",
+            "How often should the auditor observe the clerk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.controls-not-sampled.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pulling 60 invoices to test a computer rule wastes a day and proves little more than one invoice would. The real danger lies elsewhere: if a programmer can switch the credit check off for a week, 60 invoices from the other weeks will look perfect. An auditor who samples and skips the IT controls misses the way in.\n\nFor an undocumented control, the mistake is to test a stand-in. A signature on a policy does not show that duties are separated in practice. Lenders to a company where one person quietly does both jobs are exposed to theft that no paper sample would hint at.",
+          "followups": [
+            "Can an automated control fail partway through the year?",
+            "What evidence does observation leave in the audit file?",
+            "Why does segregation of duties matter so much?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.controls-not-sampled.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.controls-not-sampled.card-example": 1,
+        "aud-sampling-for-tests-of-controls.controls-not-sampled.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.population-covers-the-period",
+      "hash": "672348f63b0a",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.population-covers-the-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restaurant inspected from January to September has a good record for those nine months. Nobody can say what the kitchen looked like at Christmas.\n\nThe auditor wants to lean on the control for the whole year but has looked at only part of it. Items from October through December never had a chance of being picked, so the sample cannot speak for them. The gap has to be closed on purpose: test some later items, or find other evidence about those months. A larger sample from the first nine months would not help at all.",
+          "followups": [
+            "What other procedures could cover the last three months?",
+            "Why test before year-end in the first place?",
+            "What if the control changed in November?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.population-covers-the-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor tests 60 purchase orders from January through September in the fall, and all are approved. The auditor wants to rely on the approval control for payables at December 31.\n\nIn October, the purchasing manager left and a temporary employee took over. When the auditor returns in January and selects purchase orders from October through December, several lack approval.\n\nThe first nine months still support reliance for that period. The last three do not, and those are the months that produced nearly everything in year-end payables. The auditor expands the substantive work on fourth-quarter purchases.",
+          "followups": [
+            "How many later items should the auditor test?",
+            "Could the auditor rely on the control for nine months only?",
+            "What should the auditor tell management about October?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.population-covers-the-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The untested months are often the ones that count. Year-end balances come mostly from late transactions, holidays leave approvals to whoever is around, and pressure to meet targets peaks in December. A manager who knows that the auditors finish their control tests in September knows when nobody is watching.\n\nIf the auditor stretches the result over the whole year, the file claims evidence that does not exist, other testing of the riskiest months is reduced, and a lender relies on fourth-quarter numbers that rested on a control nobody checked.",
+          "followups": [
+            "What is interim testing?",
+            "Does a longer remaining period need more evidence?",
+            "How does the auditor check that the population is complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.population-covers-the-period.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.population-covers-the-period.card-example": 1,
+        "aud-sampling-for-tests-of-controls.population-covers-the-period.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.control-changes-midyear",
+      "hash": "1159eaa8cb37",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.control-changes-midyear.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A store replaces its human cashier with a self-checkout machine in the middle of the year. Checking the cashier's work tells you nothing about the machine, and the machine's perfect record says nothing about the cashier. They do the same job in entirely different ways.\n\nSo the year is split in two. People make mistakes here and there, which calls for a sample of what they did. A machine repeats itself, so a try or two is enough, provided that nobody could have changed its settings since.",
+          "followups": [
+            "What if only the manager changed, not the control?",
+            "What are IT general controls over the new system?",
+            "Could the auditor rely on just one of the two periods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.control-changes-midyear.card-example.v1",
+          "preset": "card-example",
+          "text": "Until September 30, a manager at Panda Industries matched each supplier invoice to a receiving report by hand. On October 1, the system took over and now blocks any invoice that has no match.\n\nThe auditor draws 60 invoices from January through September and finds four with no sign of a match, too many to rely on. For October through December, the auditor enters a test invoice without a receiving report, sees it blocked, and confirms that program changes are well controlled.\n\nThe conclusion differs by period: no reliance for the first nine months, with more testing of those purchases, and reliance for the last three.",
+          "followups": [
+            "What if all 60 came from October onward?",
+            "How much extra testing do the first nine months need?",
+            "Should the auditor test invoices during the switchover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.control-changes-midyear.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single sample across the whole year blends a weak control with a strong one and describes neither. Suppose people missed 8% of matches early on and the system misses none. The mixed rate could come in under the limit, and the auditor would rely on a control that was failing for half the year.\n\nUnmatched invoices from those months may include bills for goods that never arrived, already paid with the owners' money. New systems also tend to be sold as the fix, so management's enthusiasm about the last six months can draw attention away from the first six.",
+          "followups": [
+            "How does the auditor learn that a control changed?",
+            "When is a change too small to split the population?",
+            "Is the switch itself a risk to test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.control-changes-midyear.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.control-changes-midyear.card-example": 1,
+        "aud-sampling-for-tests-of-controls.control-changes-midyear.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.tolerable-deviation-rate",
+      "hash": "509d3ec9bd7a",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "No control run by people works every single time. The auditor has to decide beforehand how often it may fail and still be worth leaning on. That limit is the tolerable deviation rate.\n\nIt depends on how much weight the control has to carry. You might accept a friend who is late one time in ten for a movie. You would not accept that from the person driving you to the airport. In the same way, a control that will replace a lot of other testing has to meet a strict limit, and showing that it does takes a larger sample.",
+          "followups": [
+            "When does the auditor set this rate?",
+            "How is it different from the expected deviation rate?",
+            "What result is compared with it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor weighs two plans for the shipping approval control, using 95% confidence and expecting no deviations.\n\n- **Heavy reliance:** cut most of the detailed sales testing. The auditor sets the tolerable rate at 5%, which takes a sample of 59.\n- **Light reliance:** trim the sales testing only a little. The auditor sets the tolerable rate at 10%, which takes a sample of 29.\n\nThe control is the same in both plans. What differs is how much depends on it. Testing 30 more shipments might be well worth it if that saves examining hundreds of invoices.",
+          "followups": [
+            "What if one deviation turns up in the 29?",
+            "Who decides how much reliance is planned?",
+            "How would a 1% expected rate change these sizes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Set the limit after seeing the results, and it will always seem to be just above whatever was found. Choosing it first keeps the auditor honest, because the control passes or fails against a line drawn before anyone had a stake in the answer.\n\nThe level matters too. With a generous 10% limit, a control that fails on nearly one sale in ten can still pass. If the auditor then drops most other sales testing, unapproved or invented shipments may reach the income statement with little standing in the way, and investors pay for revenue that was not there.",
+          "followups": [
+            "Can the auditor change the rate during the test?",
+            "Is there an equivalent limit in tests of details?",
+            "What if no reliance on the control is planned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-example": 1,
+        "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.sample-size-factors",
+      "hash": "7aed544baa26",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.sample-size-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine trying to show that a basketball player rarely misses free throws. You need more shots if you want to be surer of your claim (confidence). You need more shots if the player does miss now and then, because each miss clouds the picture (expected rate). You need fewer shots if your claim is modest, such as \"misses less than half the time\", instead of \"misses less than 5%\" (tolerable rate).\n\nA bigger allowance is an easier claim to support. That is why the tolerable rate alone pulls the sample size down when it goes up.",
+          "followups": [
+            "What about the size of the population?",
+            "Why does expecting some deviations need a larger sample?",
+            "How does the auditor estimate the expected rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.sample-size-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s auditor starts from 95% confidence, a 5% tolerable rate, and no expected deviations. The published table gives 59 items. Now change one thing at a time:\n\n| Change | Sample size |\n|---|---:|\n| Starting point | 59 |\n| Confidence down to 90% | 45 |\n| Tolerable rate up to 10% | 29 |\n| Expected rate up to 1% | 93 |\n\nLess confidence and a looser limit both shrink the sample. Expecting even a few failures makes it jump, because the auditor needs room to find one or two and still finish under the 5% limit.",
+          "followups": [
+            "What size would a 2% expected rate require?",
+            "Must auditors memorize these table sizes?",
+            "What if the expected rate is set too low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.sample-size-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix up one direction and the sample comes out wrong in a costly way. An auditor who remembers last year's 2% failure rate but plans for zero may test 59 items and find one deviation. The control then fails the test, when a properly sized sample of 181 could have absorbed a few misses and supported it.\n\nThe opposite slip is worse. Shrinking the sample while planning heavier reliance leaves the auditor leaning on a control backed by almost no evidence, and the errors it lets through end up in numbers that a bank is counting on.",
+          "followups": [
+            "Which factor has the largest effect?",
+            "What if the needed sample is too expensive?",
+            "Do the same factors apply to tests of details?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.sample-size-factors.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.sample-size-factors.card-example": 1,
+        "aud-sampling-for-tests-of-controls.sample-size-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.population-size-effect",
+      "hash": "4a13390fe718",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.population-size-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To judge a pot of soup, you need one good spoonful, and it makes no difference whether the pot holds one gallon or ten. What matters is that it was stirred and that the spoonful is large enough to taste.\n\nPollsters use the same idea when they survey a thousand or so people to speak for a whole country. The accuracy of a sample comes from how many items you look at, not from what fraction of the total they are. Only when the pot is tiny, barely more than a few spoonfuls, does its size start to count.",
+          "followups": [
+            "Why are very small populations different?",
+            "Does population size affect tests of details?",
+            "Is a 10% sample a sensible rule of thumb?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.population-size-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. processed 5,000 purchase orders last year. The auditor used 95% confidence, a 5% tolerable rate, and no expected deviations, and tested 59.\n\nThis year Koala doubled in size and processed 10,000. With the same three settings, the sample is still 59. It has fallen from about 1.2% of the orders to about 0.6%, and the evidence is just as strong.\n\nCompare a control that runs once a month. Its population is 12, so a sample of 59 is impossible. There the auditor tests a few of the 12 months, and population size really does set the scale.",
+          "followups": [
+            "What if Koala's growth made its controls weaker?",
+            "What would make the sample grow this year?",
+            "How would the auditor choose the months to test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.population-size-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Test 5% of everything\" sounds fair and works badly. On 100,000 invoices, it means examining 5,000, which wastes weeks of the client's money. On 200 invoices, it means 10, which is far too few to show that a control works.\n\nThe second case does the harm. A small company's auditor looks at 10 items, sees no failures, and relies on a control that could be failing often, while the owner believes that it has been properly tested. Sizing the sample by confidence and rates gives a small client and a large one the same quality of evidence.",
+          "followups": [
+            "How high could the true rate be after 10 clean items?",
+            "Which factors should drive the sample size?",
+            "Does a larger company need more testing for other reasons?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.population-size-effect.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.population-size-effect.card-example": 1,
+        "aud-sampling-for-tests-of-controls.population-size-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.expected-above-tolerable",
+      "hash": "b77fbe04317f",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.expected-above-tolerable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a job requires typing 60 words a minute, and you already know that the applicant types about 40. Giving the typing test would only use up everyone's afternoon.\n\nThe auditor is in the same spot. If the control will probably fail more often than the auditor can accept, testing it can hardly end in reliance. So the auditor skips the test, assumes that the control offers no protection (control risk at the maximum), and spends the time checking the balances directly instead.",
+          "followups": [
+            "How does the auditor know what rate to expect?",
+            "What does maximum control risk mean for other testing?",
+            "Should the weak control still be reported to anyone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.expected-above-tolerable.card-example.v1",
+          "preset": "card-example",
+          "text": "Last year, 9 of 100 time cards at Bear Co. lacked a supervisor's approval. A walkthrough in June shows that nothing has changed, so the auditor expects about 9% again. To rely on the control, the auditor could tolerate no more than 6%.\n\nThere is no point in testing. The auditor assesses control risk at the maximum for the payroll assertions that approval supports, and plans more detailed payroll work: agreeing hours to production records and recalculating pay.\n\nHad Bear put a new approval system in place in January, the auditor might expect 1% this year. Then the test would be worth doing.",
+          "followups": [
+            "Is Bear's weak approval a control deficiency?",
+            "What if the auditor could tolerate 10%?",
+            "Can the auditor rely on a different payroll control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.expected-above-tolerable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Testing a control that is known to be weak costs the client money and invites a bad outcome. By chance, a sample may look better than the truth, and once there is a passing result in the file, it is hard not to use it. The auditor would then cut payroll testing on the strength of a control that everyone knew was broken, and pay for hours nobody worked could go straight into the statements.\n\nDeciding not to test is a decision, though, not a shortcut. The time saved has to go into direct work on the account.",
+          "followups": [
+            "Which assertions would need more substantive work?",
+            "Does this rule apply in an integrated audit?",
+            "What if expected and tolerable rates are equal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.expected-above-tolerable.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.expected-above-tolerable.card-example": 1,
+        "aud-sampling-for-tests-of-controls.expected-above-tolerable.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.upper-deviation-rate",
+      "hash": "6e913dda7419",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sample gives a best guess, and a best guess can be too low. The upper deviation rate is the cautious version: \"We saw failures 2% of the time, but we looked at only some of the items, so the real rate might be as high as 6%.\"\n\nThe extra piece is a cushion for the chance that the sample was a lucky one. The auditor then asks whether the control would be good enough even in that bad case. If yes, the auditor leans on it. If the bad case is over the limit, the auditor does not, even though the best guess looks fine.",
+          "followups": [
+            "Where does the allowance for sampling risk come from?",
+            "What makes the cushion smaller?",
+            "Is there a similar upper limit for dollar misstatements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor tests 125 shipping orders for a signature and finds 2 without one. The sample rate is 2 ÷ 125 = 1.6%.\n\nAt 95% confidence, the table gives an upper deviation rate of 5.0%. The allowance for sampling risk is 5.0% - 1.6% = 3.4 percentage points.\n\nWhat happens next depends on the limit the auditor set beforehand:\n\n- **Tolerable rate of 6%:** 5.0% is below it, so the auditor relies on the control as planned.\n- **Tolerable rate of 4%:** 5.0% is above it, so the auditor does not, although 1.6% looks comfortable.",
+          "followups": [
+            "What would a third missing signature do?",
+            "Would a larger sample lower the 5.0%?",
+            "What if the upper rate exactly equals the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Quoting only what the sample showed hides how much the auditor does not know. Two failures in 125 and two in 25 both mean \"two failures\", but after the second, the true rate could be above 20%. Without the upper rate, both could be waved through.\n\nThe true rate is above the best guess about as often as it is below. When it is above, the control is worse than believed, the backup testing has been cut, and errors reach the statements. Using the cautious figure puts a price on ignorance and makes the auditor either test enough or stop relying.",
+          "followups": [
+            "How does confidence level change the upper rate?",
+            "What does the auditor do if it exceeds the limit?",
+            "Can a nonstatistical sample have an upper deviation rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-example": 1,
+        "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.allowance-computation",
+      "hash": "ce93ae86a8c6",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor looked at 150 items, and 3 had failed. That is what was seen: 2%. The table then says that the real rate, across all the items nobody looked at, could be as high as 5.1%.\n\nThe distance between the two is the benefit of the doubt that the sample has not earned. You could read it as \"2% that we saw, plus 3.1 points for what we may have missed.\" Look at more items, and that second part shrinks, because there is less left to wonder about.",
+          "followups": [
+            "What would the allowance be with a larger sample?",
+            "Why percentage points instead of percent?",
+            "Would a tolerable rate of 5% be met here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the sample showed.** Divide deviations by items tested: 3 ÷ 150 = **2%**.\n2. **Take the upper deviation rate as given.** The 5.1% comes from a table or software. It is not something you compute from the 3 and the 150 by hand.\n3. **Subtract to get the allowance.** The upper rate is the sample rate plus the allowance, so the allowance is 5.1% - 2% = **3.1 percentage points**.\n4. **Check it.** 2% + 3.1% = 5.1%.\n\nThe usual slip comes one step later: comparing the 2%, or the 3.1 points, with the tolerable rate. Only the **5.1%** is compared. With a tolerable rate of 6%, the auditor relies on the control. With 5%, the auditor does not.",
+          "followups": [
+            "What changes if four deviations are found?",
+            "How does the confidence level affect the 5.1%?",
+            "What if the sample had no deviations at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Splitting the upper rate into two parts shows where the trouble is, and so what could fix it. If most of the 5.1% were the sample rate, the control itself would be failing often, and more testing would only confirm it. Here the larger part, 3.1 points, comes from having looked at only 150 items.\n\nA client may hear \"your control might fail 5% of the time\" and protest that only 2% did. The auditor can answer that both are right: 2% is what was seen, and the rest is uncertainty. Leaving it out would let a lucky sample pass for proof.",
+          "followups": [
+            "When is testing more items worth it?",
+            "Can the allowance ever be zero?",
+            "What is the same idea called in tests of details?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.allowance-computation.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.allowance-computation.card-steps": 1,
+        "aud-sampling-for-tests-of-controls.allowance-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.zero-deviations",
+      "hash": "2807166c36a1",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.zero-deviations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You flip through 60 pages of a long book and find no typos. You would not swear that the whole book has none. You would say that typos are probably rare.\n\nA clean sample supports the same kind of statement. The auditor's best guess is zero, but thousands of items were never opened, and a few of them could easily be bad. So there is a ceiling above zero, set by how many items were checked. Check more pages without finding a typo, and the ceiling comes down. It reaches zero only when you have read the whole book.",
+          "followups": [
+            "How low does the ceiling go with a larger sample?",
+            "Is a clean sample always enough to rely on a control?",
+            "Does confidence level change the ceiling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.zero-deviations.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor tests refund approvals in two stores, using 95% confidence and a tolerable rate of 5%.\n\n- **Store A:** 25 refunds, no deviations. The upper deviation rate is still about 11%, because 25 clean items leave a lot of room for doubt. The auditor cannot rely on the control.\n- **Store B:** 59 refunds, no deviations. The upper deviation rate is about 5%, so the auditor can rely on it as planned.\n\nBoth samples were spotless, with a rate of 0%. The difference lies entirely in the allowance for sampling risk, which is large for a small sample.",
+          "followups": [
+            "Could the auditor add more items at Store A?",
+            "What if one refund at Store B had failed?",
+            "What tolerable rate would Store A's sample support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.zero-deviations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A spotless result is the most tempting one to overstate. A client will say, \"You found nothing, so the control is perfect,\" and a busy auditor may agree after looking at 15 items. In truth, a control that fails one time in ten would give a clean sample of 15 about a fifth of the time.\n\nRelying on it anyway means dropping other tests with almost nothing behind the decision. Whatever slips past the control goes into the statements, and the lender never learns how thin the evidence was. The amount above zero is a reminder of how much was not looked at.",
+          "followups": [
+            "How is the upper rate found for a clean sample?",
+            "Why do planned samples often assume zero deviations?",
+            "What does discovery sampling conclude from a clean sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.zero-deviations.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.zero-deviations.card-example": 1,
+        "aud-sampling-for-tests-of-controls.zero-deviations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.reliance-decision",
+      "hash": "012e463ac4ef",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.reliance-decision.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The sample says 3%, and the limit is 7%. It looks like an easy pass. But 100 items out of thousands is a glimpse, and the glimpse might be flattering. Allowing for that, the true failure rate could be as high as 7.6%, and that is past the limit.\n\nIt is like judging whether a truck fits under a 12-foot bridge when your measurement of the truck could be off by a foot. If it measures 11 and a half, you do not drive on. The auditor needs the cautious number to fit, not just the likely one.",
+          "followups": [
+            "How far over the limit does the rate have to be?",
+            "What does the auditor do now?",
+            "Would 90% confidence change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.reliance-decision.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor tests two controls with 100 items each, at 95% confidence.\n\n- **Vendor approval:** 2 deviations, an upper deviation rate of 6.2%, and a tolerable rate of 7%. Since 6.2% is below 7%, the auditor relies on it.\n- **Bank reconciliation review:** 1 deviation, an upper deviation rate of 4.7%, and a tolerable rate of 4%, because the auditor hoped to drop a lot of cash testing. Since 4.7% is above 4%, the auditor does not rely on it as planned.\n\nThe control with fewer failures is the one that fails the test. What counts is the upper rate against the limit set for that control.",
+          "followups": [
+            "Could the auditor rely on the second control less heavily?",
+            "Why was the second limit set lower?",
+            "What would a larger sample have shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.reliance-decision.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two numbers on either side of the limit lead to opposite audits. An auditor who stops at 3% relies on the control and trims the testing of the related accounts. One who reads 7.6% keeps that testing in place.\n\nIf the control really does fail more than 7% of the time, only the second auditor is likely to find what got through. The first has signed off on a guess, and a lender or a buyer of the business discovers the gap later. The difference between them is one line of a table that takes seconds to look up.",
+          "followups": [
+            "What is the allowance for sampling risk here?",
+            "Which sampling risk does the first auditor run into?",
+            "Can the auditor just raise the tolerable rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.reliance-decision.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.reliance-decision.card-example": 1,
+        "aud-sampling-for-tests-of-controls.reliance-decision.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.nature-of-deviations",
+      "hash": "12af6badc932",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.nature-of-deviations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two students each miss two days of school. One had the flu. The other missed the two days when tests were given. The attendance rates match, and only one of them needs a conversation.\n\nA deviation rate says how often. It cannot say why. The auditor looks at each failure and asks who was involved, when it happened, and whether someone meant it. A tired clerk who forgot a signature is a routine matter. A manager who told the clerk to skip it is a warning about everything that manager touches, even if it happened once.",
+          "followups": [
+            "How does the auditor find out why it happened?",
+            "What does management override look like?",
+            "What if all deviations came from one month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.nature-of-deviations.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s auditor tests 150 vendor payments for approval and finds 2 failures. The upper deviation rate is 4.1%, below the 6% tolerable rate, so the numbers say to rely on the control.\n\nThen the auditor reads the two items. Both were payments of just under $10,000 to the same consulting firm, and on both the chief financial officer had written \"pay today, approval to follow\". No approval followed, and nobody can describe the consulting work.\n\nThe auditor does not rely on the numbers. The auditor pulls every payment to that firm, looks into who owns it, raises the fraud risk assessment, and brings the matter to the audit committee.",
+          "followups": [
+            "Why might the payments be just under $10,000?",
+            "Does this change how other accounts are tested?",
+            "Would the auditor confront the chief financial officer first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.nature-of-deviations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fraud is rare in number, and so it hides well inside an acceptable rate. One forged approval in 150 barely moves the percentage, yet it may be the visible end of a scheme that has cost the company hundreds of thousands of dollars.\n\nAn auditor who files the result as \"within limits\" had the evidence in hand and let it go. That is difficult to explain to owners who later learn how long it went on. Even innocent clusters are useful: if every failure falls in the two weeks when a supervisor was away, the problem lies in the backup plan, and the auditor knows which weeks to test further.",
+          "followups": [
+            "Must every deviation be investigated?",
+            "Who has to be told about suspected fraud?",
+            "Can the auditor treat a deviation as an isolated event?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.nature-of-deviations.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.nature-of-deviations.card-example": 1,
+        "aud-sampling-for-tests-of-controls.nature-of-deviations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.nonstatistical-decision",
+      "hash": "3b57eeb69b93",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Without a table to supply the cautious number, the auditor needs another yardstick, and a good one is the plan itself. The sample of 50 was chosen on the belief that failures run at about 2%. It was big enough to leave a safe margin under 8% if that belief held.\n\nInstead, failures came in at 4%, twice what was expected. The control is worse than the plan assumed, so the safety margin can no longer be trusted. The 4% looks fine next to 8%, but nobody knows how much of the gap is just luck.",
+          "followups": [
+            "What if the sample rate had been exactly 2%?",
+            "Why not compute an upper deviation rate anyway?",
+            "What could the auditor do next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compute the sample rate.** 2 ÷ 50 = **4%**.\n2. **Compare it with the tolerable rate.** 4% is below 8%. That is necessary, but it settles nothing, because the true rate could be higher than the sample shows and a nonstatistical sample has no computed allowance for that.\n3. **Compare it with the expected rate.** Planning assumed 2%, which on 50 items is 2% × 50 = 1 deviation. The auditor found 2, so 4% exceeds 2%.\n4. **Conclude.** The risk that the true rate is above 8% is unacceptably high, so the auditor generally does **not rely on the control as planned**.\n\nThe slip is to stop at step 2. In a nonstatistical sample, the **expected** rate is the yardstick.",
+          "followups": [
+            "What would a single deviation have meant here?",
+            "What are the auditor's options after this result?",
+            "How would a statistical sample handle the same numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Judgment is easiest to bend when the result is close. With no computed limit, an auditor under time pressure can look at 4% against 8%, say \"half the limit, plenty of room\", and move on. Run the same numbers through a table, though, and the true rate could be about 12% at 95% confidence.\n\nRelying on that control would cut testing where failures may be running well over what the auditor agreed to accept. Using the expected rate as the test gives judgment something firm to push against, and it protects the client's lenders from an optimistic reading that nobody wrote down.",
+          "followups": [
+            "Where does the expected rate come from?",
+            "Could the auditor raise the expected rate afterward?",
+            "What should be documented about this decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps": 1,
+        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.control-fails-response",
+      "hash": "a25784793b0b",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.control-fails-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor had planned to lean on a railing and found it loose. Four things follow. Admit that the drop is more dangerous than you thought (control risk goes up). Watch your own footing more carefully (test the balances more). Look for another railing (a different control over the same risk). And tell the owner that this one needs fixing (a control deficiency).\n\nThe audit is not ruined. It just has to get its assurance somewhere else, and the company needs to know what was found.",
+          "followups": [
+            "What counts as a control that covers the same risk?",
+            "When must a deficiency be communicated in writing?",
+            "Does the failed test affect the audit opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.control-fails-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. requires a manager to approve customer credit. The upper deviation rate comes out at 9%, and the tolerable rate is 5%. The auditor:\n\n- raises **control risk** for the valuation of receivables\n- **expands substantive work**, examining more cash received after year-end and reviewing more overdue accounts for the allowance\n- learns that the controller reviews all balances over 60 days past due each month, a **different control** over the same risk, and decides to test it\n- evaluates the missing approvals as a **deficiency** and considers how serious it is, since uncreditworthy customers could owe large amounts\n\nIf the monthly review proves effective, part of the planned reliance may be restored.",
+          "followups": [
+            "What if the monthly review fails too?",
+            "How does the auditor judge a deficiency's severity?",
+            "Must the auditor retest the approval control next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.control-fails-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A failed control test that changes nothing is the worst outcome of all. If the auditor writes \"exceeds tolerable rate\" in the file and carries on with the reduced testing, the evidence of a problem sits right beside an opinion that ignores it. When bad receivables surface, that page is the first one read.\n\nManagement loses as well if nobody tells it. Customers with no ability to pay keep getting credit, month after month, and the owners fund it. The follow-through turns one bad test into two benefits: a sounder opinion and a control that gets repaired.",
+          "followups": [
+            "What is the difference between a deficiency and a material weakness?",
+            "How do substantive procedures replace lost reliance?",
+            "Can the auditor simply test more items instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.control-fails-response.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.control-fails-response.card-example": 1,
+        "aud-sampling-for-tests-of-controls.control-fails-response.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.testing-more-items",
+      "hash": "3d4b025b5169",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.testing-more-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You flip a coin five times and get four tails. If you flip five more and report only those, you have not learned about the coin. You have only thrown away the part you did not like.\n\nThe first items are evidence, just as much as the later ones. Testing more is allowed, and the picture may honestly improve, but it has to be the whole picture: all the items tested and all the failures found. Nor may the auditor keep going until a good moment comes along and stop there. With enough tries, luck will always provide one.",
+          "followups": [
+            "When is it worthwhile to extend a sample?",
+            "What should the auditor do instead of extending?",
+            "Should the number of extra items be set in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.testing-more-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor sets a tolerable rate of 5% at 95% confidence and tests 60 invoices. Two lack approval, and the upper deviation rate is about 10%. The control fails.\n\nThe auditor decides to test 90 more and finds one further deviation. Looking at the 90 alone would give 1 ÷ 90, or about 1.1%. That is not the result. The combined sample is 60 + 90 = 150 items with 2 + 1 = 3 deviations, a rate of 3 ÷ 150 = 2%, and the upper deviation rate is 5.1%.\n\nSince 5.1% is still above 5%, the auditor does not rely on the control as planned.",
+          "followups": [
+            "What if the extra 90 had been clean?",
+            "Was testing 90 more items worth the cost?",
+            "What does the auditor do after this second failure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.testing-more-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Dropping a bad first sample is the audit version of retaking a photo until everyone smiles. The picture is real and says nothing about how the family gets along.\n\nWhen it happens, the file shows a clean test of 90 items and no trace of the 60 that failed. The auditor cuts other work, and the reviewer has no reason to object. If unapproved invoices then turn out to be padded or fake, the company has lost money, and the firm has a worse problem than an error in judgment, because results were left out. Combining everything keeps the evidence and the auditor honest.",
+          "followups": [
+            "What belongs in the documentation of an extended sample?",
+            "Does the same rule apply to tests of details?",
+            "Can deviations ever be excluded from the count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.testing-more-items.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.testing-more-items.card-example": 1,
+        "aud-sampling-for-tests-of-controls.testing-more-items.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.discovery-sampling",
+      "hash": "e08f1bbbd192",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.discovery-sampling.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An ordinary control test asks, \"How often does this go wrong?\" and can live with a few failures. Some things should never go wrong at all. Nobody says, \"Our bank vault was left open only 2% of nights.\"\n\nFor those, the auditor asks a different question: \"If this is happening, even rarely, am I nearly sure to catch one?\" The sample is made large enough that at least one case should show up. If none does, the auditor can say that the problem is rarer than the chosen rate. If one does, counting stops and the investigation begins.",
+          "followups": [
+            "What is the critical rate?",
+            "How large is a discovery sample?",
+            "Does a clean result prove that nothing happened?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.discovery-sampling.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs 8,000 payroll deposits a year. After a tip about a fake employee, the auditor wants to be 95% sure of catching at least one bad deposit if 2% or more are bad. The table gives a sample of 149.\n\n**No bad deposits found:** the auditor concludes, at 95% confidence, that the rate is below 2%. That is not zero. As many as 150 or so of the 8,000 could still be bad, so the auditor may choose a lower critical rate and a larger sample.\n\n**One found:** a deposit went to someone with no personnel file. The auditor stops sampling and traces every payment to that bank account.",
+          "followups": [
+            "What sample size would a 3% critical rate need?",
+            "Why stop sampling after one is found?",
+            "Could data analytics check all 8,000 deposits instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.discovery-sampling.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One unauthorized wire can empty an account. Tested in the usual way, that wire would be 1 failure in 150, a rate well under most limits, and the control would pass. The method that suits routine approvals would file away the one item that mattered.\n\nDiscovery sampling is built so that a single find changes everything. The company gets a chance to stop the losses while there is still money left to protect. It also keeps the auditor's claims modest: a clean result says \"rarer than 2%\", and owners who hear \"no fraud exists\" are being told more than the evidence shows.",
+          "followups": [
+            "Which other events suit discovery sampling?",
+            "How does the critical rate differ from the tolerable rate?",
+            "What happens to the audit after one is found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.discovery-sampling.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.discovery-sampling.card-example": 1,
+        "aud-sampling-for-tests-of-controls.discovery-sampling.card-matters": 1
+      }
+    }
+  ]
+}

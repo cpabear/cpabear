@@ -1,0 +1,1133 @@
+{
+  "chapter": "aud-quality-management",
+  "cards": [
+    {
+      "question": "aud-quality-management.system-objective",
+      "hash": "066819e85298",
+      "answers": [
+        {
+          "id": "aud-quality-management.system-objective.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A good restaurant does not rely on one gifted cook. It has recipes, training, a clean kitchen, and someone tasting before the plate leaves, so that dinner is good on an ordinary Tuesday.\n\nA CPA firm needs the same for its work. The system exists so that the firm can be quite sure of two things: its people follow the rules when they work, and the reports with its name on them are the right ones to give. \"Reasonable\" admits that a bad plate may still get out now and then. It should be rare, and not caused by the way the kitchen is run.",
+          "followups": [
+            "What are the parts of the system?",
+            "Which firms need such a system?",
+            "Who judges whether the system works?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.system-objective.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Bear Co., a private company. The staff do the inventory work by the book, but the final report leaves out a paragraph that the situation called for.\n\nThe first half of the objective was met on the inventory work: people followed the standards. The second was not, because the report issued was not appropriate.\n\nOne slip does not show that the system failed, since it promises reasonable assurance and not perfection. But the firm asks why no one noticed. If nobody is assigned to check reports before release, the same thing will happen to other clients, and that is a problem with the system.",
+          "followups": [
+            "How would the firm look for the cause?",
+            "Would an engagement quality review have caught this?",
+            "What does the firm do about a deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.system-objective.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a system, quality depends on which partner a client happens to get. One tests carefully, another signs whatever the staff hand over, and an investor reading the two reports sees the same letterhead and cannot tell them apart.\n\nThe objective makes the firm answer for all of its work and not just for its best people. When one office of a firm approves false revenue, clients of the other offices suffer too, because lenders start to doubt every opinion the firm has given. A system that would have found the weak office early protects them all.",
+          "followups": [
+            "What is a quality risk?",
+            "Does the system guarantee that audits are free of error?",
+            "Which AICPA standard sets this objective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.system-objective.card-plain": 1,
+        "aud-quality-management.system-objective.card-example": 1,
+        "aud-quality-management.system-objective.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.eight-components",
+      "hash": "385e1daa1409",
+      "answers": [
+        {
+          "id": "aud-quality-management.eight-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a loop with six rooms inside it.\n\nThe loop is the two processes. The firm first asks, \"What could go wrong here?\" and later asks, \"Did our answers work?\" Then it starts again. The rooms are where the work happens: how the leaders behave, whether people are honest and independent, which clients the firm takes, how jobs are done and checked, whether there are enough people and tools, and whether news reaches those who need it.\n\nThe loop runs through every room. A firm that asks the two questions about staffing but never about its leaders has left a door shut.",
+          "followups": [
+            "What belongs under resources?",
+            "How does the PCAOB's list compare?",
+            "Which component covers consultation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.eight-components.card-example.v1",
+          "preset": "card-example",
+          "text": "A small CPA firm reviews its year and sorts what it finds:\n\n- It accepted a client in an industry it knew nothing about: **acceptance and continuance**.\n- Two staff did not know that a new independence rule applied to them, because the notice was never sent: **information and communication**.\n- The tax season left only one senior for three audits: **resources**.\n- Nobody had looked at completed files since Year 1: **monitoring and remediation**.\n\nThe last is a process, and it explains why the other three lasted so long. No one was checking, so no one knew.",
+          "followups": [
+            "Which component would a partner's bad attitude fall under?",
+            "What should the firm do about these findings?",
+            "Where would supervision of junior staff belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.eight-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit failures seldom have a single cause. A firm may have fine training and still fail because its leaders reward partners for keeping clients happy, so staff learn not to raise problems. A list that covered only technical skills would miss that completely.\n\nEight components force a firm to look at the parts it would rather skip. Investors do not care which part broke. If a team was too small, or an independence form was never read, the result is the same: an opinion that they should not have relied on, and money invested because of it.",
+          "followups": [
+            "Which two components are processes?",
+            "Does a small firm need all eight components?",
+            "What does governance and leadership involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.eight-components.card-plain": 1,
+        "aud-quality-management.eight-components.card-example": 1,
+        "aud-quality-management.eight-components.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.quality-risk-assessment",
+      "hash": "c16dc2d5c2f0",
+      "answers": [
+        {
+          "id": "aud-quality-management.quality-risk-assessment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What do we want? What could stop us? What will we do about it? Those are the three steps, in that order.\n\nA family that wants to arrive on time asks what might make them late. Traffic is likely, so they leave early. A meteor is not, so they ignore it. The firm does the same. It worries about things that could reasonably happen and would hurt quality, and it leaves out the far-fetched and the trivial. The answers differ from firm to firm, which is the idea: each one builds the system that its own dangers call for.",
+          "followups": [
+            "How is this different from the older standards?",
+            "Are any responses required of every firm?",
+            "What does \"reasonable possibility\" rule out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.quality-risk-assessment.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm wins its first three hospital audits.\n\n1. **Quality objective:** teams have the knowledge their engagements require.\n2. **Quality risk:** nobody on staff has audited a hospital, so a team could misjudge what insurers will pay on patients' bills. That is quite likely, and it would harm the audits.\n3. **Response:** hire a manager with hospital experience, require training, and have teams consult an outside expert on insurer payments in the first year.\n\nIf the firm had started at step 3 with \"everyone takes 40 hours of training\", it might have bought courses on banking and still not known how hospitals are paid.",
+          "followups": [
+            "How will the firm know whether the response worked?",
+            "What if the firm audited only small shops?",
+            "Could one risk affect more than one objective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.quality-risk-assessment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fixed checklist treats every firm alike. A two-person office that compiles statements for local shops would fill in forms about bank audits. A large firm auditing banks could tick every box and still have no one who understands loan losses.\n\nThe second case is the one that hurts people. Depositors and investors rely on an audit whose real danger was never named, because no form asked. Starting with the firm's own risks puts money and attention where a bad audit is most likely to happen, and it keeps small firms from paying for protection they do not need.",
+          "followups": [
+            "How often is the system evaluated?",
+            "What are specified responses?",
+            "Who carries out the firm's risk assessment process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.quality-risk-assessment.card-plain": 1,
+        "aud-quality-management.quality-risk-assessment.card-example": 1,
+        "aud-quality-management.quality-risk-assessment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.specified-responses",
+      "hash": "8d0fe4c30d06",
+      "answers": [
+        {
+          "id": "aud-quality-management.specified-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most of a firm's quality policies are its own choice, shaped by its own risks. A few are not up for discussion.\n\nIt is like house insurance. You decide how much cover you want for jewelry, but the bank that holds the mortgage insists on fire cover, whether or not you think a fire is likely. Every firm must have a way to decide which jobs need a second partner's review, to have its people confirm that they are independent, and to handle complaints. \"We looked, and we don't think that's a risk here\" is not an acceptable answer to these.",
+          "followups": [
+            "When does a firm need an engagement quality review?",
+            "Can a firm add responses of its own?",
+            "Which standard sets the specified responses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.specified-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "A three-person firm performs only reviews and compilations. In its risk assessment it writes: \"We all know each other's finances. Independence is a low risk, so we will not ask for confirmations.\"\n\nThat is not allowed. Independence confirmations are a specified response, so the firm needs a policy for obtaining them however low it rates the risk.\n\nIt has more freedom elsewhere. It may decide that it does not need software for analyzing millions of transactions, because no client is that large. That response depends on risk, and the firm's answer is reasonable.",
+          "followups": [
+            "Does this firm need a complaints policy as well?",
+            "Would compilations require independence?",
+            "What would a larger firm's system look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.specified-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm judging its own risks has a blind spot: itself. The firm most likely to say \"independence is no problem here\" is the one that has never checked. If a manager owns shares in a client and nobody asks, the audit is worthless, and the client's lender has relied on it.\n\nThe same goes for complaints. A junior who reports that a partner told her to delete a workpaper needs somewhere to take it. In a firm with no policy, she tells no one or resigns, and the partner does it again. Making these few policies compulsory covers the risks that firms are worst at seeing in themselves.",
+          "followups": [
+            "How does a firm assess its other risks?",
+            "What are allegations in this setting?",
+            "Which component covers independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.specified-responses.card-plain": 1,
+        "aud-quality-management.specified-responses.card-example": 1,
+        "aud-quality-management.specified-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.ultimate-responsibility",
+      "hash": "0f339e722980",
+      "answers": [
+        {
+          "id": "aud-quality-management.ultimate-responsibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Somebody has to own it. If quality is everyone's job in general, it is nobody's job in particular, so the standards point at the person who runs the firm.\n\nThat person can hand out the daily work: one partner runs the system, another looks after independence, a third checks finished files. What cannot be handed out is the final accountability. At least once a year, the head of the firm has to say, on the firm's behalf, whether the whole thing is working. \"My quality partner handles that\" is not an answer.",
+          "followups": [
+            "What conclusions can the annual evaluation reach?",
+            "Who handles independence day to day?",
+            "Is the engagement partner responsible for the system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.ultimate-responsibility.card-example.v1",
+          "preset": "card-example",
+          "text": "At Honeycomb & Hollow LLP, Dana is the managing partner. Luis has operational responsibility for the quality system, Priya for independence, and Sam for monitoring and remediation.\n\nSam's team finds that four audit files lacked a required review. Luis fixes the scheduling problem behind it. In November the firm needs its annual evaluation. Luis offers to sign it, since he knows the system best.\n\nIt has to be Dana. She may rely on what Luis, Priya, and Sam tell her, but she makes the evaluation on behalf of the firm, and she is accountable if it is wrong.",
+          "followups": [
+            "What might Dana conclude about the four files?",
+            "Could Dana do the evaluation every two years?",
+            "What does operational responsibility mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.ultimate-responsibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The managing partner controls what a quality partner cannot: pay, promotion, hiring, and which clients the firm keeps. If the person at the top does not answer for quality, those decisions get made for revenue alone. The quality partner writes memos asking for two more seniors, the answer is no, and tired teams miss a $3 million error.\n\nPutting one name on the yearly conclusion changes that. A leader who must state that the system works has a personal reason to pay for the seniors. The investors who rely on the firm's reports get the benefit without ever knowing the name.",
+          "followups": [
+            "How does leadership affect the firm's culture?",
+            "What if the system does not provide reasonable assurance?",
+            "Does the PCAOB require a yearly evaluation too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.ultimate-responsibility.card-plain": 1,
+        "aud-quality-management.ultimate-responsibility.card-example": 1,
+        "aud-quality-management.ultimate-responsibility.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.which-audits-need-eqr",
+      "hash": "ec177d47b506",
+      "answers": [
+        {
+          "id": "aud-quality-management.which-audits-need-eqr.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An engagement quality review is a fresh pair of expert eyes on the hard calls before the report goes out. Should every audit have one?\n\nFor public companies, yes. So many people rely on them that the PCAOB leaves no choice, however simple the company. For private companies it would often be more than the job needs, so the firm decides, unless a law or regulation has already decided for it. The firm sets rules in advance for which jobs are risky enough, and then it has to follow them.",
+          "followups": [
+            "What usually triggers a review of a private company audit?",
+            "Who may perform the review?",
+            "What does the reviewer look at?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.which-audits-need-eqr.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm has three audits this spring:\n\n- **Polar Inc.**, public, with a simple business and no unusual events. Review required, because it is an issuer.\n- **Cub Co.**, a private bakery with steady profits and one small loan. No law or regulation asks for a review, and nothing in the firm's policy is triggered. None needed.\n- **Koala Co.**, private, running out of cash and trying to raise $8 million from new investors. The firm's policy lists serious doubt about a company's survival as a trigger. Review required.\n\nPolar is the dullest of the three and still needs the review. Koala needs one because of what is happening to it.",
+          "followups": [
+            "Do Polar's quarterly reviews need one too?",
+            "Could the firm choose to review Cub Co. anyway?",
+            "When must Koala's review be finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.which-audits-need-eqr.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A team that has worked on a client for months can talk itself into almost anything. An outsider who asks, \"Why do you believe that these customers will pay?\" may stop a bad opinion with one question. Leave the review out where it is needed, and a company close to failure can raise $8 million on statements that nobody outside the team had challenged.\n\nRequiring it everywhere would have its own cost. A small bakery would pay for a second partner's time to confirm what was plain already, and the firm would have fewer reviewer hours left for the audit that is really in danger.",
+          "followups": [
+            "Which standards cover engagement quality reviews?",
+            "Is an engagement quality review a second audit?",
+            "What if the firm's policy is not followed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.which-audits-need-eqr.card-plain": 1,
+        "aud-quality-management.which-audits-need-eqr.card-example": 1,
+        "aud-quality-management.which-audits-need-eqr.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.reviewer-eligibility",
+      "hash": "f32cf0bd46b4",
+      "answers": [
+        {
+          "id": "aud-quality-management.reviewer-eligibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would not ask a student to grade their own exam, or ask someone who has never studied the subject. And a grader with ten minutes, or one who is afraid of the student, will not do much good either.\n\nThe reviewer therefore has to come from outside the team, know enough to challenge it, have the hours to read properly, and carry enough weight that the team must listen. The reviewer must also be free of ties to the client. One missing quality is enough to spoil the rest: a brilliant reviewer with no time is no reviewer at all.",
+          "followups": [
+            "Can the reviewer come from outside the firm?",
+            "Can a former engagement partner serve?",
+            "What does authority mean in this role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.reviewer-eligibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP needs a quality reviewer for the audit of Kodiak Co., a private insurer. Four people are suggested:\n\n- Ana, the manager on the Kodiak audit: on the team, so no.\n- Ben, a partner who has audited only restaurants: lacks the competence for an insurer.\n- Cleo, an insurance partner who owns part of Kodiak: not independent.\n- Dev, an insurance partner in another office with two free weeks and no tie to Kodiak: **eligible**.\n\nIf Dev reported to Kodiak's engagement partner for his pay and promotion, the firm would have to ask whether he really had the authority to say no.",
+          "followups": [
+            "What if Dev had led the Kodiak audit last year?",
+            "Could Ben serve with an expert's help?",
+            "Must a reviewer be a partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.reviewer-eligibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The review is often the last chance to stop a wrong opinion. A reviewer who lacks one of these qualities gives a comforting signature and nothing more. If a friendly junior partner \"reviews\" a senior colleague's bank client in an hour, an understated loan loss of $5 million goes straight through.\n\nThe false comfort may be worse than having no review. The engagement partner relaxes, thinking someone else has checked. The firm records a review as done. Depositors and lenders carry the loss that a qualified person with enough time would probably have questioned.",
+          "followups": [
+            "What does the reviewer actually examine?",
+            "What happens if the reviewer disagrees with the team?",
+            "Why must the reviewer be off the team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.reviewer-eligibility.card-plain": 1,
+        "aud-quality-management.reviewer-eligibility.card-example": 1,
+        "aud-quality-management.reviewer-eligibility.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.former-partner-as-reviewer",
+      "hash": "87a5bf043de7",
+      "answers": [
+        {
+          "id": "aud-quality-management.former-partner-as-reviewer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partner who led an audit made its big decisions. Ask that same person to review next year's audit, and they are looking at their own thinking, carried forward. Few people are quick to say, \"I got that wrong.\"\n\nBoth sets of rules see the danger and treat it differently. The PCAOB sets a fixed wait of two years. The AICPA's standard names no number and tells the firm to deal with the threat itself. The firm might choose its own waiting period, longer when last year's judgments are still in use, shorter when little of the partner's work remains.",
+          "followups": [
+            "How do I count the two years?",
+            "What makes a suitable period longer or shorter?",
+            "What is a threat to objectivity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.former-partner-as-reviewer.card-example.v1",
+          "preset": "card-example",
+          "text": "Marta led two audits for Year 4 and then stepped down from both: Polar Inc., a public company, and Bear Co., a private one. The firm wants her as quality reviewer for Year 5.\n\n**Polar:** not allowed. She led one of the two audits just before Year 5, and the PCAOB's rule has no room for judgment.\n\n**Bear:** it depends on the firm's policies. Bear's largest estimate, a $2 million cleanup liability, is one that Marta settled herself in Year 4 and it has hardly changed. A sensible policy would keep her away for a while, though no fixed number of years applies.",
+          "followups": [
+            "When could Marta first review Polar's audit?",
+            "Could the firm adopt two years for all clients?",
+            "What if Marta had been only a manager?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.former-partner-as-reviewer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a partner accepted in Year 4 that a failing division was worth $10 million. As reviewer in Year 5, the same person is asked whether $10 million still makes sense. Saying no means admitting that last year's opinion may have been wrong, with all that follows. The easy answer is yes, and investors go on paying for a division worth half as much.\n\nThe fixed rule keeps public company investors from having to trust the partner's candor. The flexible one lets a small firm with few partners find a workable answer, provided that it faces the problem and does not wave it away.",
+          "followups": [
+            "What qualities must every reviewer have?",
+            "Which standard sets the AICPA's rule?",
+            "Does the reviewer on an issuer audit also rotate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.former-partner-as-reviewer.card-plain": 1,
+        "aud-quality-management.former-partner-as-reviewer.card-example": 1,
+        "aud-quality-management.former-partner-as-reviewer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.cooling-off-computation",
+      "hash": "9eea31fe4806",
+      "answers": [
+        {
+          "id": "aud-quality-management.cooling-off-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Stand in the year you want to review and look over your shoulder at the two audits just before it. If you led either one, you must wait longer.\n\nA partner who led the Year 5 audit has to let that year slide out of view. From Year 6 it is one audit back. From Year 7 it is two back, still in sight. From Year 8, the two audits behind are Years 6 and 7, and somebody else led both. The wait is two full audits led by others, so the first year of service is the third after the last one led.",
+          "followups": [
+            "Does the AICPA use the same count?",
+            "What if the partner led only one audit?",
+            "Does time as a staff member count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.cooling-off-computation.card-example.v1",
+          "preset": "card-example",
+          "text": "Tomas is engagement partner for Grizzly Inc., a public company, for Years 1 and 2. A colleague leads the audits from Year 3 on.\n\n- Year 3: the two audits before are Years 1 and 2. He led both. **No.**\n- Year 4: Years 2 and 3. He led Year 2. **No.**\n- Year 5: Years 3 and 4. He led neither. **Yes.**\n\nIf the colleague falls ill and Tomas leads the Year 4 audit after all, the count starts again. Years 5 and 6 are out, and Year 7 is the first year he could serve as quality reviewer.",
+          "followups": [
+            "What if Grizzly were a private company?",
+            "What else must Tomas satisfy in Year 5?",
+            "Why look at audits led and not calendar time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.cooling-off-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The easy mistake is to count \"two years after Year 5\" and arrive at Year 7. A firm that does so puts someone in the reviewer's chair who led the audit two years earlier. The PCAOB's rule is then broken, and the audit was released on an approval that did not count.\n\nThe company pays for that along with the firm. Its investors were told that an independent second look had taken place. If the reviewer was checking estimates of their own from Year 5, it had not, and any problem in those estimates may still be there.",
+          "followups": [
+            "What threat does the waiting period address?",
+            "What does a private company's auditor do instead?",
+            "What must the reviewer give before the report is used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.cooling-off-computation.card-plain": 1,
+        "aud-quality-management.cooling-off-computation.card-example": 1,
+        "aud-quality-management.cooling-off-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.what-reviewer-does",
+      "hash": "2f430706260d",
+      "answers": [
+        {
+          "id": "aud-quality-management.what-reviewer-does.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An editor does not rewrite the reporter's story or phone every source again. The editor asks, \"How do you know this? Did you speak to the other side? Is the headline fair?\"\n\nThe quality reviewer works that way. They look at the hard decisions, talk them over with the team, read the papers behind them, and check that the statements and the report fit what was found. Routine work stays with the team. If the reviewer started counting inventory, there would be no one left to stand back and ask whether counting was the right thing to do.",
+          "followups": [
+            "Which workpapers does the reviewer select?",
+            "Does the reviewer look at independence?",
+            "Who has overall responsibility for the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.what-reviewer-does.card-example.v1",
+          "preset": "card-example",
+          "text": "The team auditing Panda Industries concludes that a $7 million plant is not impaired. The quality reviewer:\n\n- asks the partner why the sales forecast grows 8% a year when the industry grows 2%\n- reads the impairment memo and the specialist's report\n- checks that the team consulted the firm's experts, as its policy requires\n- reads the statements, the impairment note, and the draft report\n\nShe does not build her own forecast or visit the plant. If the 8% has no good support, she says so, and the team does the extra work.",
+          "followups": [
+            "What if the team cannot support the 8%?",
+            "Would she also review the petty cash work?",
+            "When must she finish?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.what-reviewer-does.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If reviewers were expected to repeat the audit, the review would cost nearly as much as the audit itself, and firms would avoid it whenever they could. If they only skimmed the report, they would miss what sinks companies: a hopeful forecast, a lease left off the books, a loan called collectible.\n\nConcentrating on the big judgments puts scarce expert time there. One conversation about an 8% growth rate can keep investors from relying on a plant worth $3 million less than stated. An hour spent adding up invoices again would not.",
+          "followups": [
+            "What counts as a significant judgment?",
+            "Can the reviewer change the team's conclusion?",
+            "How is this different from the partner's own review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.what-reviewer-does.card-plain": 1,
+        "aud-quality-management.what-reviewer-does.card-example": 1,
+        "aud-quality-management.what-reviewer-does.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.review-timing",
+      "hash": "813bf56a4d01",
+      "answers": [
+        {
+          "id": "aud-quality-management.review-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A second opinion is useful before the operation, not after. So the report stays in the drawer until the reviewer is done.\n\nThe two sets of rules say nearly the same thing in different words. For a private company, the engagement partner waits to be told that the review is complete, then releases the report. For a public company, the reviewer actively approves: \"I agree that this may be issued.\" Until that approval comes, the client may not use the report, however loudly the deadline is ticking.",
+          "followups": [
+            "What if the reviewer never agrees?",
+            "What does the reviewer need to finish first?",
+            "When can the report be dated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.review-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a public company, must file on March 1. The team finishes on February 26. On February 27 the quality reviewer asks for more support for a $4 million tax estimate.\n\nPolar's CFO wants to file now and add the support later. The firm refuses: without the reviewer's concurring approval, Polar may not use the report. The team gets the evidence on February 28, the reviewer approves that night, and Polar files on time.\n\nIf Polar were private and the firm's policies called for a review, the report would wait in the same way until the partner was told that the review was complete.",
+          "followups": [
+            "What if the evidence had arrived on March 3?",
+            "Who has the authority to release the report?",
+            "Does a private company always need this review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.review-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Waiting is the reviewer's only real power. If the report could go out first, every deadline would win, and a concern raised on Monday would meet the answer, \"It was filed on Friday.\" The company would then have to tell its investors that the audited numbers were wrong, after they had traded on them.\n\nHolding the report turns the reviewer's question into something the team has to answer. A day's delay costs the client some discomfort. A $4 million error in filed statements can cost it a restatement, and the shareholders far more than that.",
+          "followups": [
+            "What is a significant engagement deficiency?",
+            "What happens when a concern cannot be resolved?",
+            "What is concurring approval?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.review-timing.card-plain": 1,
+        "aud-quality-management.review-timing.card-example": 1,
+        "aud-quality-management.review-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.reviewer-unresolved-concerns",
+      "hash": "61ba68998b31",
+      "answers": [
+        {
+          "id": "aud-quality-management.reviewer-unresolved-concerns.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The reviewer first tells the engagement partner. If the answer does not satisfy, there are two tempting shortcuts, and both are wrong. One is to say, \"Fine, I'll do the work myself.\" The other is to sign and write \"I disagree\" in the margin.\n\nThe first turns the reviewer into a member of the team, so nobody is reviewing anymore. The second lets a doubtful report go out with the doubt hidden in a file. What the reviewer does is stop the line. They tell the people the firm has named for this that the review cannot be finished, and the report waits.",
+          "followups": [
+            "Who are the individuals the firm's policies name?",
+            "How are differences of opinion resolved?",
+            "What happens in an issuer audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.reviewer-unresolved-concerns.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is private. Its auditor's team accepts that a $900,000 receivable from a closed factory will be paid in full. The quality reviewer asks for evidence. The partner answers, \"The CEO is confident.\"\n\nThe reviewer is not satisfied. He does not phone the factory himself, and he does not sign. He tells the firm's head of quality, the person its policy names, that the review cannot be completed.\n\nShe brings in a second expert. The team gets the factory's bankruptcy filing, and Koala writes the receivable down. The reviewer is now satisfied and completes the review, and the report can be released.",
+          "followups": [
+            "What if the partner still disagreed?",
+            "Could the partner release the report anyway?",
+            "Would this delay the date on the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.reviewer-unresolved-concerns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pressure at the end of an audit is intense, and the engagement partner is often senior to the reviewer. If the only choices were to give in or to fight alone, most reviewers would give in. A lender would then receive a clean opinion on a $900,000 receivable that an expert inside the firm did not believe in.\n\nThe rule gives the reviewer somewhere to go. Once named people know that the review is stuck, the decision no longer depends on who argues longest. And because the report cannot leave, the partner has every reason to settle the question on its merits.",
+          "followups": [
+            "Can the reviewer stay objective after helping the team?",
+            "When may the engagement partner date the report?",
+            "What is the reviewer's relationship to the team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.reviewer-unresolved-concerns.card-plain": 1,
+        "aud-quality-management.reviewer-unresolved-concerns.card-example": 1,
+        "aud-quality-management.reviewer-unresolved-concerns.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.engagement-partner-areas",
+      "hash": "9a4b7f9ff57f",
+      "answers": [
+        {
+          "id": "aud-quality-management.engagement-partner-areas.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The engagement partner is like the captain of a flight. Others load the bags and check the engines, but the captain answers for the flight.\n\nThe six areas follow the trip. Set the tone for the crew. Make sure that everyone is fit to fly, which here means independent and ethical. Confirm that this flight should have been accepted. Check for enough crew, time, and working instruments. Direct the work and get help with hard decisions. And read the safety notices: if the firm has found a problem on other jobs, ask whether it affects this one.",
+          "followups": [
+            "Can the partner delegate any of these tasks?",
+            "What does the partner determine before dating the report?",
+            "Which standard sets out these responsibilities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.engagement-partner-areas.card-example.v1",
+          "preset": "card-example",
+          "text": "Rita is engagement partner for Kodiak Co., a private company. In one month she:\n\n- tells the team that raising a problem matters more than the budget (leadership)\n- replaces a staff member whose sister is Kodiak's controller (ethical requirements)\n- moves a specialist onto the lease work when two juniors struggle (resources)\n- reviews the revenue memo and sends a hard question to the firm's experts (performance)\n- reads that the firm's inspections found weak inventory testing elsewhere, and checks Kodiak's inventory work for the same gap (monitoring and remediation)\n\nShe had confirmed in the autumn that the firm followed its policies in accepting Kodiak.",
+          "followups": [
+            "What if Rita learned bad news about Kodiak's CEO?",
+            "Who reviews Rita's own judgments?",
+            "How involved does Rita have to be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.engagement-partner-areas.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On a large audit it is easy for each person to assume that someone else has the problem in hand. The junior thinks the senior has seen the odd invoice. The manager thinks the firm's compliance office has checked independence. When nobody owns the whole, a gap between two people becomes a gap in the audit.\n\nNaming one person closes it. If a team was too small, or a partner signed after a single afternoon with the file, there is no doubt about who should have acted. Investors who lost money can ask that person what they did, and most partners behave accordingly.",
+          "followups": [
+            "What is the quality reviewer responsible for, by comparison?",
+            "Who is on the engagement team?",
+            "How do the firm's systems support the partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.engagement-partner-areas.card-plain": 1,
+        "aud-quality-management.engagement-partner-areas.card-example": 1,
+        "aud-quality-management.engagement-partner-areas.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.significant-engagement-deficiency",
+      "hash": "905a1ec06655",
+      "answers": [
+        {
+          "id": "aud-quality-management.significant-engagement-deficiency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are the four problems that must stop a public company's audit report from going out. The quality reviewer cannot approve while aware of any of them.\n\nRead them as four questions. Did the team do enough work? Did it reach the right answer? Does the report say the right thing? And was the firm free to do the job at all? The last stands apart: careful work, a sound answer, and a perfect report still count for nothing if the firm has a stake in the client.",
+          "followups": [
+            "What approval does the reviewer have to give?",
+            "Is this the same as a significant control deficiency?",
+            "What if the problem is fixed before issuance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.significant-engagement-deficiency.card-example.v1",
+          "preset": "card-example",
+          "text": "Four public company audits reach the quality reviewer.\n\n- **Grizzly Inc.:** no one confirmed or otherwise tested $30 million of receivables. Not enough evidence.\n- **Polar Inc.:** the team tested its revenue well but decided that a clear $6 million error did not matter. Wrong conclusion.\n- **Panda Industries:** the evidence points to a serious doubt about survival, and the draft report does not mention it. Wrong report.\n- **Koala Co.:** a partner in the firm has lent Koala money. Not independent.\n\nThe reviewer withholds approval on all four. The first three can be repaired with more work. The last probably cannot.",
+          "followups": [
+            "What if the reviewer missed one of these?",
+            "Does a similar rule apply to private companies?",
+            "Could a lack of documentation count as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.significant-engagement-deficiency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reviewer who could approve \"with reservations\" would be asked to do so every March. The list takes that choice away. If $30 million of receivables was never tested, the answer is no, whatever the filing deadline and however valuable the client.\n\nShareholders cannot see inside the audit. They see a signature and assume that it means the work was done, by a firm with no interest in the outcome. Each item on the list is a way in which that assumption would be false. Stopping the report is the last protection they have before they act on it.",
+          "followups": [
+            "When must the reviewer's approval come?",
+            "Who can serve as the reviewer?",
+            "Which PCAOB standard uses this term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.significant-engagement-deficiency.card-plain": 1,
+        "aud-quality-management.significant-engagement-deficiency.card-example": 1,
+        "aud-quality-management.significant-engagement-deficiency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.engagement-partner-stand-back",
+      "hash": "1f3c50070f47",
+      "answers": [
+        {
+          "id": "aud-quality-management.engagement-partner-stand-back.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before signing, the partner looks in the mirror and asks, \"Was I involved enough to put my name on this?\"\n\nIt is a question about the partner, not the team. The staff may have done excellent work, but if the partner met them once and read a summary, the honest answer is no. The quality reviewer cannot fill that gap, because the reviewer's job is to challenge the big judgments and not to run the audit. If the answer is no, the partner gets more involved before the report is dated.",
+          "followups": [
+            "What are the engagement partner's six areas?",
+            "How much involvement is enough?",
+            "Does the firm share this responsibility?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.engagement-partner-stand-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Two partners are about to date reports on private companies.\n\nOmar led the audit of Cub Co. He joined the planning meeting, reviewed the risk assessment, decided the approach to a disputed $250,000 liability, and read the key workpapers as they were finished. He can say that his involvement was sufficient.\n\nNell took over the audit of Bear Co. in the final week, when the first partner left. She has read a two-page summary. The quality reviewer is satisfied, but that does not help her. She has to work through the significant judgments herself before she can date the report.",
+          "followups": [
+            "What should Nell look at first?",
+            "Could the report be dated while she catches up?",
+            "What if a difference of opinion is still open?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.engagement-partner-stand-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner's signature is what the client pays for and what lenders trust. If it can be given after an hour's reading, the audit is really the work of whoever was cheapest that month, and the hard question about a $250,000 liability was decided by someone in their second year.\n\nAsking the partner to settle this *before* the report is dated catches the problem while it can still be fixed. After that date, an uninvolved partner is one more fact in a lawsuit. Before it, they are someone who needs three more days with the file.",
+          "followups": [
+            "Which standard requires this step for nonissuers?",
+            "What does the quality reviewer do instead?",
+            "When is the audit report dated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.engagement-partner-stand-back.card-plain": 1,
+        "aud-quality-management.engagement-partner-stand-back.card-example": 1,
+        "aud-quality-management.engagement-partner-stand-back.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.engagement-team-definition",
+      "hash": "da49f208f6f9",
+      "answers": [
+        {
+          "id": "aud-quality-management.engagement-team-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The test is mostly about what a person does and not where they sit. If you carry out audit procedures on this job, you are on the team, whether you work down the hall, in another office, or at another firm abroad that audits a subsidiary.\n\nThere are two exceptions. An outside expert hired for one question, such as an appraiser, is not on the team. Nor are the client's own internal auditors when they lend a hand, because they work for the client. Being on the team matters because its members fall under the partner's direction and review.",
+          "followups": [
+            "What is a component auditor?",
+            "Does a specialist employed by the firm count?",
+            "Which standards changed this definition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.engagement-team-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Grizzly Inc., a private group. Working on it are:\n\n- eight staff in the main office: **team**\n- two staff in the Denver office who count inventory there: **team**\n- a firm in Toronto that audits Grizzly's Canadian subsidiary for the group audit, as a component auditor: **team**\n- an independent geologist who estimates ore in a mine: **not team**, an external specialist\n- a Grizzly internal auditor who helps test payroll under Honeycomb's supervision: **not team**, direct assistance\n\nThe engagement partner directs, supervises, and reviews the first three groups. The other two are used under different rules.",
+          "followups": [
+            "What if the geologist worked for Honeycomb?",
+            "Can the quality reviewer be on the team?",
+            "How does the partner supervise the Toronto firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.engagement-team-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A group's biggest problems often sit far from the head office. If the auditors of a foreign subsidiary are seen as \"those people over there\", nobody checks whether they are independent, and nobody reviews how they tested $40 million of sales. The group opinion then rests partly on work that the signing partner never looked at.\n\nCounting them as team members makes the partner responsible for directing and reviewing them. For the group's shareholders, a weak audit in one country is as costly as a weak audit at home, and this definition is how the partner comes to own both.",
+          "followups": [
+            "Which people are left out of the team, and why?",
+            "What are the engagement partner's responsibilities for the team?",
+            "Does the definition cover staff at other offices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.engagement-team-definition.card-plain": 1,
+        "aud-quality-management.engagement-team-definition.card-example": 1,
+        "aud-quality-management.engagement-team-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.information-after-acceptance",
+      "hash": "516b6a6e1595",
+      "answers": [
+        {
+          "id": "aud-quality-management.information-after-acceptance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You agree to share an apartment with someone, move in, and then learn that they were evicted twice for not paying rent. You would have said no if you had known. What now?\n\nFor an audit, the answer starts with telling the firm. The partner on the job is the first to hear the news, but the firm made the decision to accept the client, so the firm has to reconsider it. The partner should not sit on the news until the audit is over, and should not quit or carry on alone. Leaving is one possible result, not the automatic one.",
+          "followups": [
+            "What does the firm do after it is told?",
+            "Can a firm be required to continue an audit?",
+            "Who must be told if the firm withdraws?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.information-after-acceptance.card-example.v1",
+          "preset": "card-example",
+          "text": "Two months into the audit of Panda Industries, a private company, a staff member finds a court record. Panda's owner was barred last year from running another business because of false loan applications. Panda had answered \"none\" when the firm asked about legal trouble.\n\nThe engagement partner tells the firm's acceptance committee the same day. It consults a lawyer, checks whether any law obliges the firm to stay, and asks Panda's board for its account.\n\nThe firm decides to withdraw. It tells Panda's management and board both the decision and the reason. If the partner had simply resigned by email, none of those steps would have been taken.",
+          "followups": [
+            "What if the firm had decided to continue?",
+            "Must the withdrawal be reported to a regulator?",
+            "What would a new auditor learn from this firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.information-after-acceptance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The partner is the person with the most to lose by speaking up: the fee, the relationship, and months of work. Left to decide alone, a partner may reason that the audit is nearly done and that the owner's past is not their concern. The firm's name then goes on statements prepared by someone who lies on loan applications, and a bank lends on them.\n\n\"Promptly\" matters because each week spent makes it harder to leave. A firm that hears in January can still act. A firm that hears the day before release is choosing between a bad client and a broken promise.",
+          "followups": [
+            "What information might have blocked acceptance?",
+            "Which quality component covers this decision?",
+            "Does the team have to stop work meanwhile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.information-after-acceptance.card-plain": 1,
+        "aud-quality-management.information-after-acceptance.card-example": 1,
+        "aud-quality-management.information-after-acceptance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.consultation-follow-through",
+      "hash": "8c64738cd594",
+      "answers": [
+        {
+          "id": "aud-quality-management.consultation-follow-through.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Asking an expert does no good if you misheard the answer or never acted on it.\n\nSo the partner checks two things. Do we and the expert agree on what was asked and what was answered? It is easy to leave out an awkward fact or to hear only the half we liked. Then, did we do what was agreed? If the answer was \"test ten more contracts\", someone must have tested ten more contracts. A consultation that ends with a phone call and a good feeling is not finished.",
+          "followups": [
+            "When does a team have to consult?",
+            "Can the team consult someone outside the firm?",
+            "What if the team disagrees with the expert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.consultation-follow-through.card-example.v1",
+          "preset": "card-example",
+          "text": "The team auditing Bear Co., a private company, asks the firm's lease expert whether a $1.8 million warehouse agreement contains a lease. After a call, the senior writes, \"Expert says no lease.\"\n\nThe partner sends the note to the expert, who replies, \"I said no lease *if* the supplier can swap the space at will. Can it?\" The contract does not allow swapping. The agreed conclusion is that there is a lease.\n\nThat settles the first point. For the second, the partner confirms that the team proposed the adjustment and that Bear recorded the lease. Without the first check, the audit would have relied on advice that the expert never gave.",
+          "followups": [
+            "How should the consultation be documented?",
+            "What matters usually call for consultation?",
+            "What if Bear had refused to record the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.consultation-follow-through.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A half-finished consultation is dangerous because it looks like care. The file says \"consulted the national office\", the partner feels covered, and the reviewer sees a box ticked. Nobody notices that the expert was never told about the side letter, or that the advice was to reverse $2 million of revenue and no one did it.\n\nInvestors then rely on an answer that the firm's own expert would have rejected. And the firm cannot claim ignorance: its file shows that it asked the right person and did not listen.",
+          "followups": [
+            "Who is responsible for making consultation happen?",
+            "Does a consultation move responsibility to the expert?",
+            "How does the quality reviewer look at consultations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.consultation-follow-through.card-plain": 1,
+        "aud-quality-management.consultation-follow-through.card-example": 1,
+        "aud-quality-management.consultation-follow-through.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.differences-of-opinion",
+      "hash": "f5529f2f32af",
+      "answers": [
+        {
+          "id": "aud-quality-management.differences-of-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If people on the audit still disagree about something that matters, the audit is not finished. Dating the report says, \"We have what we need for our opinion.\" That is not true while the team is arguing about whether the revenue is real.\n\nIt makes no difference who is arguing: two team members, the team and an expert, or the team and the quality reviewer. The partner may not settle it by rank or by running out of time. The firm has a set way to resolve such things, and it has to be used first. Then the outcome is written down and acted on.",
+          "followups": [
+            "What if the partner dislikes the resolution?",
+            "Does the loser of the argument have to agree?",
+            "Which policies govern this process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.differences-of-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "On March 8, the audit of Kodiak Co., a private company, is complete except for one point. The manager believes that a $600,000 sale belongs in Year 2. The engagement partner believes that it belongs in Year 1. Kodiak expects the report on March 10.\n\nThe partner may not say, \"I'm the partner, so it's Year 1,\" and date the report. The firm's policy sends the question to its technical partner, who reads the contract and concludes on March 12 that it is a Year 2 sale.\n\nKodiak corrects its statements, the file records the conclusion and the reasons, and the report can then be dated.",
+          "followups": [
+            "What if the technical partner had agreed with Year 1?",
+            "Could the partner have released the report undated?",
+            "What if Kodiak refused the correction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.differences-of-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person who disagrees is often the one who has read the contract most recently, and often the more junior. If a deadline could overrule them, a $600,000 sale would land in the wrong year, and a lender would see a profit that belonged to the next one.\n\nThe rule makes silence impossible as well as unfair. A partner who dates the report over an open objection leaves a file showing that someone inside the firm said, \"This is wrong,\" two days before the opinion went out. No jury needs help understanding that.",
+          "followups": [
+            "What does the engagement partner have to document?",
+            "Can the partner withdraw from the engagement?",
+            "Is a dispute with the quality reviewer handled the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.differences-of-opinion.card-plain": 1,
+        "aud-quality-management.differences-of-opinion.card-example": 1,
+        "aud-quality-management.differences-of-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.qc-1000-vs-sqms-1",
+      "hash": "a23f8aba9331",
+      "answers": [
+        {
+          "id": "aud-quality-management.qc-1000-vs-sqms-1.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two rule makers looked at the same problem and drew nearly the same plan. The AICPA's version covers work under its own standards, and the PCAOB's covers audits of public companies. Both say: find your firm's risks, respond to them, check yourself every year.\n\nThe big difference is who hears the result. Under the AICPA's standard the firm reaches its yearly conclusion and passes it to those who need it. Under the PCAOB's, it files the result with the regulator. But a firm that is only signed up with the PCAOB, with no such work, does not have to file.",
+          "followups": [
+            "What are the eight components?",
+            "When does QC 1000 take effect?",
+            "Does a firm with both kinds of work need two systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.qc-1000-vs-sqms-1.card-example.v1",
+          "preset": "card-example",
+          "text": "Three firms ask what applies to them.\n\n- **Firm A** audits only private companies and is not registered with the PCAOB. SQMS No. 1 applies. It evaluates its system each year and files nothing with the PCAOB.\n- **Firm B** audits 12 public companies and 200 private ones. Both standards apply, and it reports its yearly evaluation on Form QC.\n- **Firm C** registered with the PCAOB three years ago, hoping to win a public client, and never has. It performs only private company audits. SQMS No. 1 applies, and registration alone does not make it file Form QC.",
+          "followups": [
+            "What if Firm C wins a public client?",
+            "What if a firm plays a substantial role in another's audit?",
+            "What did QC 1000 replace?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.qc-1000-vs-sqms-1.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm's private admission that its system is weak helps only if the firm acts on it. One that audits large public companies might be tempted to note the problem and move on, with millions of investors none the wiser. Reporting to the PCAOB puts the weakness in front of someone who can follow up.\n\nThe common design saves waste. A firm doing both kinds of work can build one system and not two that conflict. And leaving out firms with no such work spares a small office from filing reports about public company audits it has never done.",
+          "followups": [
+            "What are the three possible conclusions of the evaluation?",
+            "How often does the PCAOB inspect firms?",
+            "Who evaluates the system under SQMS No. 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.qc-1000-vs-sqms-1.card-plain": 1,
+        "aud-quality-management.qc-1000-vs-sqms-1.card-example": 1,
+        "aud-quality-management.qc-1000-vs-sqms-1.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.remediation-steps",
+      "hash": "8e933e1e3bcd",
+      "answers": [
+        {
+          "id": "aud-quality-management.remediation-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the firm finds a mistake in a file, fixing that one file is the easy part. The better question is why it happened.\n\nA leak on the ceiling shows the way. Is it a real leak or a spilled glass? How bad is it, and how many rooms? Where is the water coming from? Then mend the pipe, not the paint, and look again after the next rain.\n\nFirms like to skip the third step and the last check. They hold a training session, declare the matter closed, and never learn that the staff knew the rule all along and had no time to follow it.",
+          "followups": [
+            "What makes a finding a deficiency?",
+            "What does pervasive mean here?",
+            "Where do findings come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.remediation-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm inspects 20 completed audits and finds that 5 have no evidence that anyone reviewed the inventory work.\n\n1. **Deficiency?** Yes. Five out of 20 is a pattern, not one bad day.\n2. **How severe and widespread?** Inventory was large at all five clients, and all five came from one office.\n3. **Why?** Managers there had twice as many jobs as managers elsewhere.\n4. **Fix and check:** the firm hires two managers and limits the number of jobs each may carry. A year later it inspects that office again, and every file shows a review.\n\nA memo reminding everyone to review inventory work would have changed nothing.",
+          "followups": [
+            "What about the five audits already completed?",
+            "How would this affect the annual evaluation?",
+            "What if only 1 file in 20 had the gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.remediation-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating the symptom lets the mistake come back under another client's name. A firm that scolds one team for a missing review and moves on will find the same gap next year, perhaps in the audit of a company that is hiding $4 million of worthless stock.\n\nThe people hurt by the second failure have the better complaint. The firm knew. Its own inspection had shown the weakness, and it wrote a memo when it should have hired a manager. The last step, checking whether the fix worked, is what turns \"we addressed it\" from a hope into a fact.",
+          "followups": [
+            "Which component of the system covers these steps?",
+            "What outside sources feed this process?",
+            "Who has operational responsibility for remediation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.remediation-steps.card-plain": 1,
+        "aud-quality-management.remediation-steps.card-example": 1,
+        "aud-quality-management.remediation-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.peer-review-types",
+      "hash": "e22965f5a206",
+      "answers": [
+        {
+          "id": "aud-quality-management.peer-review-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "CPA firms check each other. How deep the check goes depends on how much the public leans on the firm's work.\n\nA firm that performs audits or examinations gives its highest level of comfort to outsiders, so the reviewers look at the whole machine: how the firm trains people, accepts clients, and supervises work. A firm that goes no higher than reviews and compilations gets a lighter check. The reviewers pick some finished jobs and see whether those were done properly. One examines the kitchen, and the other tastes a few dishes.",
+          "followups": [
+            "What if a firm performs just one audit?",
+            "Does peer review replace a PCAOB inspection?",
+            "Who has to undergo peer review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.peer-review-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Three firms are due for peer review.\n\n- Firm A performs 40 compilations and 10 reviews a year: **engagement review**.\n- Firm B performs 60 tax returns, 15 compilations, and 1 audit of a small charity: **system review**. The single audit decides it.\n- Firm C performs reviews and agreed-upon procedures: **engagement review**. Agreed-upon procedures are attestation work, but they are not an examination.\n\nIf Firm A accepts an examination of a client's controls next year, it moves to a system review, although 50 of its 51 engagements are the same as before.",
+          "followups": [
+            "What does a system review look at?",
+            "Do tax returns affect the type of review?",
+            "What happens if the peer review finds problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.peer-review-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that marks its own homework will miss its own habits. If everyone in the office has always skipped a step, no one there will notice. An outsider will, before a bank has relied on ten years of audits with the same hole in them.\n\nMatching the check to the service keeps it fair. Looking only at a few files would not show that an audit firm accepts any client who can pay. And putting a sole practitioner who compiles statements for local shops through a study of the whole firm would raise costs for those shops and protect almost nobody.",
+          "followups": [
+            "How does peer review feed the firm's own monitoring?",
+            "What level of assurance does an examination give?",
+            "Who inspects firms that audit public companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.peer-review-types.card-plain": 1,
+        "aud-quality-management.peer-review-types.card-example": 1,
+        "aud-quality-management.peer-review-types.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.pcaob-inspection-frequency",
+      "hash": "7faadb9f974e",
+      "answers": [
+        {
+          "id": "aud-quality-management.pcaob-inspection-frequency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Busy kitchens get inspected more often than quiet ones, because more people eat there. The PCAOB applies the same thinking to firms that audit public companies.\n\nThe line is 100 public company audit clients. A firm above it is inspected every year. A firm at or below it is inspected at least once in every three. \"More than 100\" is meant exactly: a firm with 100 falls in the second group. And three years is the longest gap allowed, so the PCAOB can come sooner.",
+          "followups": [
+            "Do private company audits count toward the 100?",
+            "What do inspectors look at?",
+            "How does peer review fit with these inspections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.pcaob-inspection-frequency.card-example.v1",
+          "preset": "card-example",
+          "text": "Three firms, by number of public company audits:\n\n- Firm A audits 340: inspected **every year**.\n- Firm B audits 100: inspected **at least every three years**, because 100 is not more than 100.\n- Firm C audits 6 public companies and 500 private ones: **at least every three years**. The private clients do not count toward the line, though the firm's work for them is subject to peer review.\n\nIf Firm B adds one more public client and stays above 100, it moves to the yearly schedule.",
+          "followups": [
+            "Does Firm C need a system under QC 1000?",
+            "What would peer review of Firm C look like?",
+            "What if a firm audits no public companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.pcaob-inspection-frequency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A handful of firms audit most of the money in the stock market. If one of them develops a bad habit, such as trusting management's revenue figures too easily, it spreads across hundreds of companies at once. Finding that out after three years would be too late for the investors who bought in the meantime.\n\nSmall firms still get a visit, because a weak audit of a small public company can wipe out the people who invested in it. But inspecting each of them every year would cost a great deal, and the inspectors would have less time for the firms where one habit does the most damage.",
+          "followups": [
+            "What does a firm do with inspection findings?",
+            "What is the annual evaluation of a firm's system?",
+            "Which firms face both peer review and inspection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.pcaob-inspection-frequency.card-plain": 1,
+        "aud-quality-management.pcaob-inspection-frequency.card-example": 1,
+        "aud-quality-management.pcaob-inspection-frequency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-quality-management.annual-evaluation-choices",
+      "hash": "c47a4096f0aa",
+      "answers": [
+        {
+          "id": "aud-quality-management.annual-evaluation-choices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once a year the firm gives its own system a grade, and only three are available: it works; it works except in one contained area; it does not work.\n\nIf you know the audit opinions, you know these. The two questions are the same as well. How bad is the problem, and how far does it reach? A bad problem kept to one corner leads to the middle answer. A bad problem running through the firm leads to the last. The middle one is not a way to soften bad news: it is for problems that are severe *and* contained.",
+          "followups": [
+            "Who makes this evaluation?",
+            "What makes a deficiency pervasive?",
+            "What must follow the second or third conclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.annual-evaluation-choices.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm with 12 offices completes its yearly evaluation.\n\n**Case 1:** minor gaps in training records, all corrected. The system provides reasonable assurance.\n\n**Case 2:** one small office let staff audit clients they were not independent of. That is severe but limited to one office, and not yet fixed. The system provides reasonable assurance, except for matters related to that deficiency.\n\n**Case 3:** independence was never tracked at any of the 12 offices. Severe and pervasive. The system does not provide reasonable assurance.\n\nIf the office in Case 2 had been put right, and its effects corrected, before the evaluation date, the first conclusion could still be available.",
+          "followups": [
+            "What must the firm do after Case 3?",
+            "Who has to be told of the conclusion?",
+            "As of what date is the system evaluated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-quality-management.annual-evaluation-choices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that could only say \"good\" or \"bad\" would nearly always say \"good\", and the office that ignored its independence rules would never be mentioned. The middle conclusion gives the managing partner an honest way to name a serious problem without condemning everyone.\n\nNaming it has consequences. The firm must act promptly and tell the teams whose work is affected. A partner who planned to rely on that office for a client's inventory count now knows not to. If the grade had been inflated, the partner would have relied on it, and so would the client's lender.",
+          "followups": [
+            "How do these compare with audit opinions?",
+            "What if a severe deficiency has been fixed in time?",
+            "How often must the evaluation take place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-quality-management.annual-evaluation-choices.card-plain": 1,
+        "aud-quality-management.annual-evaluation-choices.card-example": 1,
+        "aud-quality-management.annual-evaluation-choices.card-matters": 1
+      }
+    }
+  ]
+}

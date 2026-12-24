@@ -69,12 +69,12 @@ Keeping capital gains in corpus, on the other hand, does not make a trust comple
 title: Trust and estate exemptions
 section: simple-and-complex-trusts
 
-Income tax exemption: simple trust, complex trust, estate
+Income tax exemption: two amounts for trusts, one for estates
 
 ???
 
-- Simple trust: **\$300**
-- Complex trust: **\$100**
+- Trust that must distribute all income currently: **\$300**, even if a corpus distribution or a charitable gift makes it complex that year
+- Any other trust: **\$100**
 - Estate: **\$600**
 
 These amounts are fixed in the Code and are not indexed for inflation.
@@ -320,7 +320,7 @@ The \$20,000 is below DNI of \$50,000. The trust pays tax on the interest it kep
 title: Distribution of property in kind
 section: distributions-of-property-in-kind
 
-Trust with ample DNI distributes stock (basis \$10,000, FMV \$18,000) in place of cash.
+Trustee with ample DNI chooses to distribute stock (basis \$10,000, FMV \$18,000).
 
 With vs. without the election to recognize gain?
 

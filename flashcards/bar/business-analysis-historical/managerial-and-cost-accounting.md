@@ -168,15 +168,15 @@ Regression uses **every observation**. High-low uses only two data points, so on
 title: High-low with average costs
 section: high-low-with-per-unit-data
 
-Average cost: \$30 a unit at 1,000 units, \$20 at 2,000 units.
+Average cost: \$30 a unit at 1,000 units, \$18 at 2,500 units.
 
 High-low variable cost per unit and total fixed cost?
 
 ???
 
-**\$10 a unit and \$20,000.** Convert averages to totals first: \$30,000 and \$40,000. Then \$10,000 ÷ 1,000 units = \$10, and \$30,000 - (\$10 × 1,000) = \$20,000.
+**\$10 a unit and \$20,000.** Convert averages to totals first: \$30,000 and \$45,000. Then \$15,000 ÷ 1,500 units = \$10, and \$30,000 - (\$10 × 1,000) = \$20,000.
 
-The difference between two averages is not the variable rate.
+The difference between the two averages, \$12, is not the variable rate.
 
 ## contribution-margin-ratio
 title: Contribution margin ratio

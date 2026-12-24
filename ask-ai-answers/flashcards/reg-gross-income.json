@@ -1,0 +1,1650 @@
+{
+  "chapter": "reg-gross-income",
+  "cards": [
+    {
+      "question": "reg-gross-income.filing-requirement-self-employed",
+      "hash": "8d838253a8cc",
+      "answers": [
+        {
+          "id": "reg-gross-income.filing-requirement-self-employed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A return does two jobs. It figures income tax, and for people who work for themselves, it also figures the Social Security and Medicare tax that an employer would otherwise take out of a paycheck.\n\nSomeone with a small income may owe nothing on the first job. The second has no such starting point. Once a side business clears $400 for the year, its owner owes self-employment tax on it, and the return is how they pay. So $700 from a side business is enough by itself, however little else they earned.",
+          "followups": [
+            "What if the side business earned only $300?",
+            "How does filing separately change the threshold?",
+            "Should I file even if I am not required to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.filing-requirement-self-employed.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai is single and has two sources of income: $5,000 of wages from a summer job, and $900 of net earnings from a lawn-mowing business. Suppose the standard deduction is $16,000.\n\nKai's gross income is far below $16,000, so the general rule would not require a return. But $900 of net self-employment earnings is above $400, so Kai **must file** and pay self-employment tax on it.\n\nIf the mowing had brought in only $300, Kai would not have to file. Kai might still want to, since a return is the only way to get back any income tax withheld from the wages.",
+          "followups": [
+            "What if Kai were someone's dependent?",
+            "Does income tax apply to the $900 too?",
+            "Is the $400 test based on gross or net earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.filing-requirement-self-employed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On $700 of earnings, the self-employment tax is only about $100, so it is tempting to skip the return. That can prove costly. When no return is filed, the time limit for the IRS to assess the tax never starts to run, so the year stays open, with penalties and interest growing on it.\n\nThe worker loses something as well. Self-employment earnings count toward future Social Security benefits only if they are reported. People with online shops or weekend jobs are often told they \"didn't make enough to file,\" and it is the wrong test that tells them so.",
+          "followups": [
+            "What is the general filing threshold?",
+            "When must a married person file with almost no income?",
+            "Can a refundable credit make filing worthwhile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.filing-requirement-self-employed.card-plain": 1,
+        "reg-gross-income.filing-requirement-self-employed.card-example": 1,
+        "reg-gross-income.filing-requirement-self-employed.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.pay-in-property",
+      "hash": "4b9d19705447",
+      "answers": [
+        {
+          "id": "reg-gross-income.pay-in-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Getting stock as a bonus is the same as getting a $4,000 check and using it to buy the stock. The $4,000 is pay, taxed like the rest of your salary, in the year you receive it.\n\nFrom then on, you are simply an investor who put $4,000 into some shares. When you sell for $5,500, only the $1,500 of growth is new. The first $4,000 has been taxed already, so it comes back to you free.",
+          "followups": [
+            "What if the stock fell to $3,000 before the sale?",
+            "Is a bonus in cryptocurrency treated the same way?",
+            "Is the $1,500 long-term or short-term gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.pay-in-property.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the pay.** The bonus is worth $4,000 on the day the employee receives it, so **$4,000** is compensation that year, taxed at ordinary rates.\n2. **Set the basis.** It equals the amount already taxed: $4,000.\n3. **Measure the gain on the sale:** $5,500 - $4,000 = **$1,500**.\n4. **Find its character.** The stock was held for a year and a half, more than one year, so the gain is long-term.\n\nThe usual slip is to use a basis of zero, because the employee paid no cash for the shares. The gain would then be $5,500, and the $4,000 would be taxed twice.",
+          "followups": [
+            "What if the employee sold the stock right away?",
+            "What if the employee paid $1,000 for the shares?",
+            "How would a $3,200 sale price be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.pay-in-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The employee owes tax on $4,000 in the year of the bonus, even without selling a share. In a 22% bracket that is $880 of income tax, on pay that came as stock and not as cash.\n\nThe bigger risk comes at the sale. The sale records may not show the $4,000 already taxed, and an employee who fills in zero for cost pays tax on $5,500 and not $1,500. Comparing the sale with the Form W-2 from the year of the bonus prevents it. Splitting the total correctly also keeps the $1,500 at the lower long-term rates.",
+          "followups": [
+            "How is property valued when it is received as pay?",
+            "Do payroll taxes apply to pay in property?",
+            "What if the property was a gift from a friend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.pay-in-property.card-plain": 1,
+        "reg-gross-income.pay-in-property.card-steps": 1,
+        "reg-gross-income.pay-in-property.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.fringe-benefits-sorted",
+      "hash": "f71e739a14eb",
+      "answers": [
+        {
+          "id": "reg-gross-income.fringe-benefits-sorted.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Anything your employer gives you for working there is pay, even if it never passes through your bank account. That is the starting point. Then Congress made a list of perks it chose not to tax.\n\nHealth insurance is on the list. So is help with a transit pass, up to a monthly amount. Golf club dues never were. Moving costs used to be, but Congress took them off for almost everyone. So the question is never \"does this feel like pay?\" It is \"is there a rule that lets it out?\"",
+          "followups": [
+            "Which other fringe benefits are excluded?",
+            "What is the monthly limit for transit and parking?",
+            "Who can still exclude a moving reimbursement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.fringe-benefits-sorted.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. gives Dana four things in 2026 on top of salary:\n\n- Health insurance: excluded in full.\n- Parking at $250 a month: under the $340 monthly limit for 2026, so excluded.\n- $240 for commuting by bicycle: taxable, since that exclusion has ended.\n- $600 for a membership at a gym across town: taxable, since no exclusion covers it.\n\nDana's wages go up by $240 + $600 = **$840**. Two of the perks help with getting to work, and only one is tax-free. The rules follow the statute's list, not the purpose of the benefit.",
+          "followups": [
+            "What if the parking had cost $400 a month?",
+            "What if Bear reimbursed Dana's moving costs?",
+            "Are taxable benefits subject to Social Security tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.fringe-benefits-sorted.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who takes a job across the country may be told that the company will \"cover the move.\" If it pays $9,000, that is $9,000 of extra wages. In a 22% bracket, it costs $1,980 of income tax, plus payroll taxes, on money that went straight to the movers. Knowing this beforehand lets the employee ask for more to cover the tax.\n\nThe employer has something at stake, too. It must include taxable benefits in wages and withhold on them. Leave out the club dues, and it can owe the payroll tax it failed to collect.",
+          "followups": [
+            "How are employee discounts taxed?",
+            "What is a de minimis fringe benefit?",
+            "Is dependent care help from an employer excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.fringe-benefits-sorted.card-plain": 1,
+        "reg-gross-income.fringe-benefits-sorted.card-example": 1,
+        "reg-gross-income.fringe-benefits-sorted.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.educational-assistance",
+      "hash": "37b22b234849",
+      "answers": [
+        {
+          "id": "reg-gross-income.educational-assistance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An employer can help pay for a worker's education, and the first $5,250 each year is tax-free. It does not have to be for classes now. Help with loans from years ago counts as well.\n\nThere is one allowance, though, not two. Tuition and loan payments draw on the same $5,250, so an employee who gets both adds them up. Past that point, the help is treated like any other pay: it goes on the Form W-2, and tax comes out of it.",
+          "followups": [
+            "Does the allowance reset every year?",
+            "When does the limit begin to rise with inflation?",
+            "Is this the same as a scholarship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.educational-assistance.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2026, Polar Inc. pays $4,000 toward Alex's evening classes and $2,500 toward Alex's old student loan, under its educational assistance plan.\n\nTogether that is $4,000 + $2,500 = $6,500. The first $5,250 is excluded, so $6,500 - $5,250 = **$1,250** is added to Alex's wages.\n\nEach payment is below $5,250 by itself, so someone looking at them one at a time would report nothing. The limit applies to the total. If Polar had made the $2,500 loan payment the following January, both years would be under the limit, and none of it would be taxed.",
+          "followups": [
+            "What if Polar paid only the tuition?",
+            "Do payroll taxes apply to the $1,250?",
+            "What if Polar had also paid for Alex's parking?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.educational-assistance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The exclusion is worth real money to someone paying off loans. In a 22% bracket, $5,250 of tax-free help saves $1,155 of income tax compared with the same amount as a raise, and payroll taxes besides.\n\nThe trouble starts with a large single payment. An employer that pays $10,000 toward a loan in one year adds $4,750 to the employee's wages, and the employee may find out only when a paycheck shrinks. An employer that forgets to report the excess has understated wages, and both sides have a correction to make.",
+          "followups": [
+            "What other benefits have yearly limits?",
+            "How does the excess show up on Form W-2?",
+            "Was the student loan part made permanent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.educational-assistance.card-plain": 1,
+        "reg-gross-income.educational-assistance.card-example": 1,
+        "reg-gross-income.educational-assistance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.group-term-life-inclusion",
+      "hash": "0f5150a5f5ea",
+      "answers": [
+        {
+          "id": "reg-gross-income.group-term-life-inclusion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your employer can buy you $50,000 of life insurance through its group plan, and you owe nothing on it. More coverage than that is a taxable perk, so the extra $80,000 has to be given a price.\n\nRather than ask what the employer really paid, which would differ from company to company, the IRS publishes a price list by age. You look up your rate, apply it to the extra coverage for each month, and that is your extra pay. Here it comes to $8 a month, or $96 for the year. The tax on it is a small part of that.",
+          "followups": [
+            "Which age sets the rate in the table?",
+            "What if the coverage lasted only six months?",
+            "Is insurance on my spouse's life treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.group-term-life-inclusion.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the coverage above the tax-free amount:** $130,000 - $50,000 = $80,000.\n2. **Turn it into units of $1,000,** because the rate is stated that way: $80,000 ÷ $1,000 = 80.\n3. **Find the monthly cost:** 80 × $0.10 = $8.\n4. **Multiply by the months covered:** $8 × 12 = **$96**.\n5. **Subtract anything the employee paid with after-tax dollars.** Nothing here, so $96 stands.\n\nThe usual slip is to price all $130,000, which gives $156. Another is to add the employer's actual premium to wages. The table applies whether the employer got a bargain or overpaid.",
+          "followups": [
+            "What if the employee had paid $40 toward it?",
+            "How does the amount appear on Form W-2?",
+            "What if coverage were exactly $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.group-term-life-inclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The amount is small, but it explains a puzzle many employees bring to a preparer: \"Why are my W-2 wages higher than my salary?\" The $96 is in there, though no one was ever paid $96. An employee who \"corrects\" it by reporting only their salary has understated income, and the IRS will match the return to the Form W-2.\n\nTable rates rise with age, so an older worker with several times their salary in coverage can see hundreds of dollars added. Social Security and Medicare taxes apply to it as well.",
+          "followups": [
+            "Why is the employer's actual premium ignored?",
+            "Are the proceeds taxable when the employee dies?",
+            "Which other fringe benefits show up in wages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.group-term-life-inclusion.card-plain": 1,
+        "reg-gross-income.group-term-life-inclusion.card-steps": 1,
+        "reg-gross-income.group-term-life-inclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.employee-discount-limit",
+      "hash": "2e140f0b0ad1",
+      "answers": [
+        {
+          "id": "reg-gross-income.employee-discount-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A store can let its workers buy at the price it paid for the goods, and nobody owes tax. That is a discount that costs the store only its profit. Go lower than that, and the store is giving away some of its own money, which is really pay.\n\nWith a 40% gross profit percentage, a $500 item cost the store $300. This employee paid $200, which is $100 below cost. That $100 is the part that counts as wages.",
+          "followups": [
+            "How does the limit differ for services?",
+            "What if the employee works in a different line of business?",
+            "Do discounts on stock or real estate qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.employee-discount-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the discount the employee received:** $500 - $200 = $300.\n2. **Find the most that can be excluded.** Apply the gross profit percentage to the *customer* price: 40% × $500 = $200.\n3. **Tax the excess:** $300 - $200 = **$100** of wages.\n4. **Check it against cost.** The item cost the store $500 - $200 = $300, and the employee paid $200, so they bought it $100 below cost.\n\nThe usual slip is to apply the 40% to the $200 the employee paid, which gives an $80 limit and $220 of wages. Another is to use the 20% limit, which is for services.",
+          "followups": [
+            "What if the employee had paid $320?",
+            "What would be taxable on a $500 service for $200?",
+            "Who works out the gross profit percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.employee-discount-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stores like to offer generous staff discounts, and a \"60% off for employees\" sale sounds like pure kindness. For a store with a 40% gross profit percentage, 20 cents of every retail dollar is taxable wages. The employer has to track it, report it, and withhold tax on it. If it does not, it may owe the payroll taxes itself.\n\nThe employee is affected too. Someone who buys goods priced at $5,000 in a year on those terms has $1,000 added to their wages. Setting the discount at 40% would have cost them more at the register and nothing in tax.",
+          "followups": [
+            "What is a no-additional-cost service?",
+            "Are discounts for an employee's family excluded?",
+            "Do employee discounts have a yearly dollar limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.employee-discount-limit.card-plain": 1,
+        "reg-gross-income.employee-discount-limit.card-steps": 1,
+        "reg-gross-income.employee-discount-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.no-additional-cost-service",
+      "hash": "464f77f83c5a",
+      "answers": [
+        {
+          "id": "reg-gross-income.no-additional-cost-service.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A plane is about to leave with an empty seat. Letting an off-duty flight attendant sit in it costs the airline almost nothing, and by takeoff nobody else was going to buy it. The tax law sees little point in calling that pay, so it lets it go, however expensive the ticket would have been.\n\nTwo things keep it honest. It has to be something the company really sells to the public, in the part of the business where the employee works. And giving it away must not cost the company anything that matters.",
+          "followups": [
+            "How is this different from an employee discount?",
+            "Does it cover goods as well as services?",
+            "What does the same line of business mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.no-additional-cost-service.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs a hotel. Ben, who works at the front desk, stays there for free on a quiet Tuesday, in a room that sells for $180 and would have been empty. Kodiak gives up nothing, so the full **$180 is excluded**.\n\nNow suppose the hotel is full, and Kodiak turns away a paying guest so that Ben can have the room. Kodiak has given up $180 of revenue. That is a substantial cost, so the exclusion does not apply.\n\nIt is the same room and the same employee. What changed is whether anyone else wanted it.",
+          "followups": [
+            "What if Ben worked for Kodiak's separate furniture business?",
+            "Could the discount rule cover part of the second stay?",
+            "Is there a limit on the number of free nights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.no-additional-cost-service.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the exclusion, every free standby flight would add its ticket price to an airline worker's wages. Ten trips at $400 each would mean $4,000 more income and, at 22%, $880 of tax on seats the airline could not sell.\n\nThe limits matter to employers with several businesses. A company that owns both an airline and a chain of stores cannot treat free flights for its store clerks as tax-free, since they work in another line of business. If it does, it has underreported their wages, and it has payroll taxes to make up for each trip.",
+          "followups": [
+            "What makes a cost substantial?",
+            "What other fringe benefits have no dollar limit?",
+            "How much of a discount on services is excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.no-additional-cost-service.card-plain": 1,
+        "reg-gross-income.no-additional-cost-service.card-example": 1,
+        "reg-gross-income.no-additional-cost-service.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.municipal-vs-treasury-interest",
+      "hash": "4e0f08a912c4",
+      "answers": [
+        {
+          "id": "reg-gross-income.municipal-vs-treasury-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The federal government and the states mostly stay out of each other's way. When a city borrows money, the federal government does not tax the interest, which helps the city borrow at a lower rate. When the U.S. Treasury borrows, the states may not tax that interest.\n\nBut each government is free to tax its own. So the federal return leaves out interest on the city's bond and includes interest on the Treasury's. For Treasury bonds, the break shows up only on the state return.",
+          "followups": [
+            "What is a private activity bond?",
+            "Is interest on a savings bond taxed like Treasury interest?",
+            "Is a gain on selling a municipal bond taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.municipal-vs-treasury-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira owns two bonds, each with a $20,000 face value. One, issued by a city, pays 4%, or $800 a year. The other is a Treasury bond that pays 5%, or $1,000.\n\n- **Federal return:** Mira includes the Treasury bond's **$1,000** and excludes the city's $800.\n- **State return:** the $1,000 of Treasury interest is exempt. How the city's $800 is taxed depends on that state's own law.\n\nMira also has corporate bond interest of $500. It gets no break in either place, so it is taxable on both returns if the state has an income tax.",
+          "followups": [
+            "Must tax-exempt interest be shown on the return?",
+            "How would these bonds affect Social Security benefits?",
+            "Which bond leaves Mira with more after tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.municipal-vs-treasury-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The exclusion changes which bond pays more. A Treasury bond at 5% leaves someone in the 24% bracket with 3.8% after federal tax, so a city bond at 4% is better. For someone at 12%, the Treasury bond leaves 4.4% and wins. Comparing the printed rates alone leads one of them to the wrong bond.\n\nOn the return, reporting city bond interest as taxable gives money away. And \"tax-exempt\" does not mean the interest has no effect: it can make Social Security benefits taxable, and interest on some private activity bonds counts for the AMT.",
+          "followups": [
+            "What is provisional income?",
+            "How is corporate bond interest taxed?",
+            "How is interest split when a bond is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.municipal-vs-treasury-interest.card-plain": 1,
+        "reg-gross-income.municipal-vs-treasury-interest.card-example": 1,
+        "reg-gross-income.municipal-vs-treasury-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.bond-between-interest-dates",
+      "hash": "b90992f95f1d",
+      "answers": [
+        {
+          "id": "reg-gross-income.bond-between-interest-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When Juniper bought the bond, three months of interest had already built up for the seller. The next check would come to Juniper, though, so Juniper paid the seller their $1,000 up front.\n\nWhen the checks arrived, the first $1,000 simply paid Juniper back. Nobody earns income by being repaid. Only the other $3,000, for the nine months Juniper really owned the bond, is Juniper's interest. The $1,000 was never part of the price of the bond itself, so basis stays at $50,000.",
+          "followups": [
+            "How does Juniper show this on Schedule B?",
+            "What does the seller report on the sale?",
+            "What if the bond had been bought at a discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.bond-between-interest-dates.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the accrued interest.** A year's interest is 8% × $50,000 = $4,000. January through March is three months: $4,000 × 3/12 = $1,000, which Juniper paid the seller.\n2. **Take what was collected during the year:** $4,000.\n3. **Subtract the accrued interest paid:** $4,000 - $1,000 = **$3,000** of interest income.\n4. **Set the basis:** the price of the bond alone, **$50,000**.\n\nThe usual slip is to report all $4,000, because that is the figure on Form 1099-INT, and put the $1,000 into basis for a total of $51,000. Between them, the seller's $1,000 and Juniper's $3,000 make up the year's $4,000.",
+          "followups": [
+            "What if Juniper had bought the bond on July 1?",
+            "What if only one interest payment came by year-end?",
+            "What is Juniper's gain on a $50,600 sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.bond-between-interest-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The form Juniper gets from the payer shows $4,000, with no hint that a quarter of it was the seller's. Copy it onto the return without the adjustment, and Juniper pays tax on $1,000 of their own money. At 24%, that is $240.\n\nAdding the $1,000 to basis does not make up for it. It would come back only when the bond is sold or matures, perhaps many years later, and as a capital loss, not as a reduction of interest. The seller has a mistake to avoid too: treating the $1,000 as part of the sale price turns ordinary interest into gain.",
+          "followups": [
+            "Is accrued interest on municipal bonds treated this way?",
+            "Why does the payer report the full $4,000?",
+            "Does the seller owe tax without getting a form?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.bond-between-interest-dates.card-plain": 1,
+        "reg-gross-income.bond-between-interest-dates.card-steps": 1,
+        "reg-gross-income.bond-between-interest-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.qualified-dividend-holding-period",
+      "hash": "80baa3588250",
+      "answers": [
+        {
+          "id": "reg-gross-income.qualified-dividend-holding-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The low rate on dividends is meant for people who really own a stock, not for someone who drops in for a day to collect a check. So the law asks how long you held the shares around the time of the dividend.\n\nIt looks at a window of about four months, centered on the date that decides who gets paid. You need to have owned the stock for more than 60 days of it. Those days can fall before the dividend, after it, or both. If you fall short, you still get the dividend, but it is taxed like wages.",
+          "followups": [
+            "What is the ex-dividend date?",
+            "Which foreign corporations qualify?",
+            "How are dividends that do not qualify taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.qualified-dividend-holding-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam buys Panda Industries stock 10 days before its ex-dividend date and collects a $1,000 dividend.\n\n- **Sam sells 30 days after buying.** That is far short of 60 days, so the dividend is not qualified. In a 32% bracket, the tax is $320.\n- **Sam keeps the stock for a year.** Sam then owns it for the last 70 or so days of the 121-day window, which is more than 60. The dividend is qualified, and at a 15% rate, the tax is $150.\n\nPanda is a U.S. corporation in both cases and pays the same dividend. Sam's own holding period makes the $170 difference.",
+          "followups": [
+            "What if Sam held the shares for exactly 60 days?",
+            "Does the one-year holding period for gains matter here?",
+            "What if Sam had owned the stock for years already?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.qualified-dividend-holding-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A stock's price tends to drop by about the dividend when it is paid. Without a holding period, someone could buy just before, collect the dividend at a low rate, sell right after at a loss, and come out ahead on tax alone. The rule closes that off.\n\nOrdinary investors can trip on it without trying. The Form 1099-DIV they receive may show a dividend as qualified even if they sold too soon, so frequent traders need to check their own dates. Reporting $10,000 of short-held dividends at 15% rather than 32% understates tax by $1,700.",
+          "followups": [
+            "What rates apply to qualified dividends?",
+            "Are credit union dividends ever qualified?",
+            "Do dividends add to provisional income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.qualified-dividend-holding-period.card-plain": 1,
+        "reg-gross-income.qualified-dividend-holding-period.card-example": 1,
+        "reg-gross-income.qualified-dividend-holding-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.credit-union-dividends",
+      "hash": "ad9d3c931f7b",
+      "answers": [
+        {
+          "id": "reg-gross-income.credit-union-dividends.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A credit union belongs to its members, so it calls the money it pays them \"dividends.\" But look at what is going on. You deposited savings, and it pays you a percentage for the use of them. At a bank, that is called interest.\n\nThe tax law goes by what a payment is, not what it is named. No corporation is sharing its profits with a stockholder here, so the lower rate for dividends does not apply. It is interest, taxed like interest from any bank.",
+          "followups": [
+            "Which other institutions pay dividends that are really interest?",
+            "What makes a dividend qualified?",
+            "Which tax form reports this income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.credit-union-dividends.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben receives two payments this year, each labeled \"dividends\":\n\n- **$300 from a credit union share account.** This is interest, taxed at ordinary rates. In Ben's 24% bracket, the tax is $72.\n- **$300 from Grizzly Inc. stock,** owned for two years. This is a qualified dividend, taxed at 15%, or $45.\n\nIf Ben reported the full $600 as qualified dividends, the tax would be $27 too low. The credit union payment goes with the bank interest on Ben's return, wherever the statement happens to put the word.",
+          "followups": [
+            "How would $300 of Treasury interest compare?",
+            "What if Ben had owned Grizzly stock for 20 days?",
+            "Does holding the account longer change anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.credit-union-dividends.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word on the statement invites the wrong rate. A retiree with a large savings account at a credit union might receive $5,000 of \"dividends\" and treat them as qualified. At 15% rather than 24%, the tax comes out $450 too low, and since the credit union reports the amount to the IRS as interest, the mismatch is easy to find.\n\nIt affects choices as well. Someone moving savings from stocks to a credit union account because both \"pay dividends\" should compare what is left after tax, and the account's payments are taxed at the higher rates.",
+          "followups": [
+            "Is interest on Treasury bonds taxed the same way?",
+            "What rates apply to ordinary dividends?",
+            "Why do qualified dividends get a lower rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.credit-union-dividends.card-plain": 1,
+        "reg-gross-income.credit-union-dividends.card-example": 1,
+        "reg-gross-income.credit-union-dividends.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.advance-rent-and-deposits",
+      "hash": "345599cdc946",
+      "answers": [
+        {
+          "id": "reg-gross-income.advance-rent-and-deposits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask of each payment: can the landlord keep it? December's rent is theirs. The last month's rent is theirs as well, even though that month is far away, because nobody expects to give it back. So both are income now.\n\nThe deposit is different. The landlord is holding it for the tenant and has to return it if all goes well. Money you must give back is not income. If the tenant wrecks the kitchen and the landlord keeps some of it, that part becomes the landlord's, and it is income then.",
+          "followups": [
+            "What if the deposit is applied to the last month's rent?",
+            "What if the tenant pays the landlord's tax bill?",
+            "Can expenses be deducted against advance rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.advance-rent-and-deposits.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **December's rent:** $2,000, income for the current month.\n2. **Rent for the last month of the lease:** $2,000. It was received in Year 1, so it is Year 1 income, though the month it covers is still to come.\n3. **Refundable deposit:** $0. The landlord owes it back.\n4. **Total:** $2,000 + $2,000 = **$4,000**.\n\nThe usual slip is to let the word \"accrual\" push the last month's rent into a later year, which gives $2,000. Advance rent does not follow the accounting method. The other slip is to count all $6,000 received.",
+          "followups": [
+            "What is reported when the last month arrives?",
+            "What if the landlord later keeps $500 for damage?",
+            "How would a cash-method landlord report this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.advance-rent-and-deposits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord who signs ten leases in December and collects a last month's rent of $2,000 on each has $20,000 of income this year, with none of the costs of those future months to set against it. One who defers it, as the books might, has understated income and will owe tax and interest.\n\nCounting deposits is the reverse mistake: it pays tax on money that belongs to the tenants. The lease has to be read, because the label is not enough. A \"deposit\" that will serve as the final month's rent is really advance rent, taxed when it is received.",
+          "followups": [
+            "Is a net rental loss deductible?",
+            "What other payments count as rent?",
+            "What if the tenant breaks the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.advance-rent-and-deposits.card-plain": 1,
+        "reg-gross-income.advance-rent-and-deposits.card-steps": 1,
+        "reg-gross-income.advance-rent-and-deposits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.qualified-roth-distribution",
+      "hash": "9ea4077b2ad2",
+      "answers": [
+        {
+          "id": "reg-gross-income.qualified-roth-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With a Roth account, you pay tax on the money before it goes in, and in return the growth can come out tax-free. The law wants the account to be used for retirement, so it sets two tests, and you need both.\n\nFirst, patience: at least five years must have passed since the account was opened. Second, a good reason to be taking money now: you have reached 59½, you are disabled, you have died and it is going to your heirs, or it is a Roth IRA and you are buying a first home, for up to $10,000.",
+          "followups": [
+            "What happens to earnings if I fail one test?",
+            "Does the home purchase reason work for a Roth 401(k)?",
+            "Are my own contributions ever taxed coming out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.qualified-roth-distribution.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, who is 62, opened a first Roth IRA three years ago and put in $24,000. It has grown to $30,000, and Ava withdraws all of it.\n\n- **Age test:** 62 is past 59½. Met.\n- **Five-year test:** only three years. Not met.\n\nSo the withdrawal is not qualified. The $24,000 is Ava's own taxed money and comes back free, but the **$6,000 of earnings is ordinary income**. There is no 10% additional tax, since Ava is over 59½.\n\nTwo years later, the same withdrawal would be entirely tax-free. Being old enough does not replace the five years.",
+          "followups": [
+            "What if Ava had taken out only $20,000?",
+            "What if Ava were 50 and buying a first home?",
+            "What if the account had been open ten years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.qualified-roth-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Over a career, most of a Roth account is growth. If $200,000 of a balance is earnings, taking it out in a qualified way saves $44,000 at a 22% rate compared with getting one test wrong.\n\nThe five-year test is the one that hurts older savers. Someone who opens a first Roth at 60 may assume that age settles everything, withdraw at 63, and find the earnings taxed. The account form will not warn them, since the tax depends on facts the preparer has to ask about: when the first contribution was made, and why the money came out.",
+          "followups": [
+            "How are traditional IRA withdrawals taxed?",
+            "Does the 10% additional tax apply to Roth earnings?",
+            "Do Roth withdrawals affect Social Security taxation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.qualified-roth-distribution.card-plain": 1,
+        "reg-gross-income.qualified-roth-distribution.card-example": 1,
+        "reg-gross-income.qualified-roth-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.provisional-income",
+      "hash": "ff4fb6034541",
+      "answers": [
+        {
+          "id": "reg-gross-income.provisional-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Social Security is not taxed for people who live on it and little else. To find out who has more, the law adds up a special total used only for this purpose: your other income, your tax-exempt interest, and half of your benefits.\n\nThe total is only a measuring stick. Nothing in it is taxed because it is in there. The tax-exempt interest stays exempt. But if the total is high enough, part of your *benefits* becomes taxable. That is how interest nobody taxes can still raise your bill.",
+          "followups": [
+            "How high can the total go before benefits are taxed?",
+            "Why is only half of the benefits counted?",
+            "Do Roth withdrawals count in the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.provisional-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, who is single, has $18,000 of pension income, $6,000 of tax-exempt interest, and $16,000 of Social Security benefits.\n\nProvisional income: $18,000 + $6,000 + $8,000 = **$32,000**.\n\nThat is $7,000 above the $25,000 base amount for a single filer, so 50% × $7,000 = $3,500 of the benefits is taxable. Leave out the tax-exempt interest, and the total would be $26,000, with only 50% × $1,000 = $500 taxable. The city bonds are still tax-free, but they made $3,000 more of Jordan's benefits taxable.",
+          "followups": [
+            "What if Jordan's pension were $30,000?",
+            "What if Jordan filed jointly with a spouse?",
+            "How does an IRA withdrawal change this total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.provisional-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retirees often move savings into municipal bonds to have income that is free of tax. For someone near the base amounts, it is not entirely free: each extra dollar of that interest can make 50 or even 85 cents of benefits taxable. A seller of the bonds may not mention it.\n\nPreparers miss it for the opposite reason. The interest does not add to taxable income, so it is easy to leave out of the worksheet. The return then shows too little in taxable benefits, and the client gets a bill for tax they never knew they owed.",
+          "followups": [
+            "What are the base amounts for joint filers?",
+            "Can more than 85% of benefits be taxed?",
+            "Is municipal bond interest reported on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.provisional-income.card-plain": 1,
+        "reg-gross-income.provisional-income.card-example": 1,
+        "reg-gross-income.provisional-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.social-security-base-amounts",
+      "hash": "b671b60450dc",
+      "answers": [
+        {
+          "id": "reg-gross-income.social-security-base-amounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture three zones. In the first, your income is modest and none of your Social Security is taxed. In the second, some of it is, up to half. In the third, more of it is, up to 85%. At least 15% is always tax-free.\n\nThese percentages say how much of your *benefits* goes on the return as income. They are not tax rates. Someone in the top zone does not lose 85% of their check. They add up to 85% of it to their income, then pay their usual rate on that, whether 12%, 22%, or something else.",
+          "followups": [
+            "What counts toward provisional income?",
+            "Are these dollar amounts adjusted for inflation?",
+            "What happens to married people who live apart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.social-security-base-amounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai and Mira are married and live together. They have $20,000 of Social Security benefits, $10,000 each, and $40,000 of provisional income, $20,000 each.\n\n- **Filing jointly:** $40,000 is in the middle zone. The taxable part is the lesser of 50% × $20,000 = $10,000 or 50% × ($40,000 - $32,000) = $4,000. So **$4,000** is taxable.\n- **Filing separately:** each has a base amount of zero, so each is at the top at once. The taxable part is 85% × $20,000 = **$17,000** between them.\n\nThe same couple with the same income has $13,000 more taxed because of the filing status.",
+          "followups": [
+            "Why is the base amount zero for separate filers?",
+            "What if they had lived apart all year?",
+            "What if their provisional income were $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.social-security-base-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The dollar lines are set by statute and do not rise with prices, though pensions and benefits do. A retiree who was below $25,000 a few years ago can drift over it without being any better off, and then part of their benefits is taxed for the first time.\n\nTwo decisions turn on the lines. Taking a large amount from a traditional IRA in one year can carry a person from the first zone to the third. And a couple that files separately to keep their finances apart gives up the base amounts altogether, often without knowing that this was the price.",
+          "followups": [
+            "How is the taxable amount computed above the second line?",
+            "Does the senior deduction change these ranges?",
+            "Which income does not count in provisional income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.social-security-base-amounts.card-plain": 1,
+        "reg-gross-income.social-security-base-amounts.card-example": 1,
+        "reg-gross-income.social-security-base-amounts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.taxable-social-security",
+      "hash": "c22c357adc18",
+      "answers": [
+        {
+          "id": "reg-gross-income.taxable-social-security.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This retiree is only a little over the line. Their measuring-stick total is $29,000, and tax on benefits starts at $25,000, so they are $4,000 over. The law phases the tax in gently: for each dollar over the line, 50 cents of benefits becomes taxable.\n\nHalf of $4,000 is $2,000. Half of the benefits, $6,000, is the most that could be taxed in this range, and they are not near it. So $2,000 goes on the return, and the other $10,000 of benefits is free of tax.",
+          "followups": [
+            "When does the 85% figure come in?",
+            "What would the answer be without the tax-exempt interest?",
+            "How much tax does the $2,000 lead to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.taxable-social-security.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find provisional income.** Add the pension, the tax-exempt interest, and half of the benefits: $20,000 + $3,000 + (50% × $12,000) = $29,000.\n2. **Place it.** It is above $25,000 and below $34,000, so the 50% range applies.\n3. **Find half of the benefits:** 50% × $12,000 = $6,000.\n4. **Find half of the excess over the first base amount:** 50% × ($29,000 - $25,000) = $2,000.\n5. **Take the smaller:** **$2,000**.\n\nThe usual slip is to stop at step 3 and tax $6,000, reading \"up to 50%\" as \"50%.\" Leaving out the tax-exempt interest is the other: it gives $26,000 in step 1 and only $500 of taxable benefits.",
+          "followups": [
+            "What if the pension were $40,000?",
+            "What if the taxpayer filed a joint return?",
+            "What if provisional income were exactly $25,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.taxable-social-security.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each extra dollar of income does double duty in this range. If this retiree takes $1,000 more from a traditional IRA, the withdrawal is taxed and so is another $500 of benefits. For someone in the 10% bracket, that is $150 of tax on a $1,000 withdrawal, as if the rate were 15%.\n\nPeople who plan withdrawals by looking at their bracket alone miss this and end up short in April. Getting the computation wrong the other way, by taxing half of the benefits automatically, would report $6,000 here, three times the right amount, and could cost someone on a fixed income money they need.",
+          "followups": [
+            "Would a Roth withdrawal have the same effect?",
+            "What is the most that can ever be taxable?",
+            "Which worksheet does this follow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.taxable-social-security.card-plain": 1,
+        "reg-gross-income.taxable-social-security.card-steps": 1,
+        "reg-gross-income.taxable-social-security.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.annuity-exclusion-ratio",
+      "hash": "1ced3563f6a0",
+      "answers": [
+        {
+          "id": "reg-gross-income.annuity-exclusion-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer handed over $60,000 of savings that had already been taxed. The payments now give that money back, along with some earnings. The question is which part of each check is which.\n\nThe insurer expects to pay about $120,000 over 20 years. Half of that is the buyer's own $60,000 coming home, so half of every check is tax-free and half is income. If the buyer lives past the 20 years, they will have all their money back, and from then on each check is pure earnings.",
+          "followups": [
+            "What if the annuitant dies before 20 years?",
+            "Does the ratio change from year to year?",
+            "Are pension payments split the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.annuity-exclusion-ratio.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find a year's payments:** $500 × 12 = $6,000.\n2. **Find the expected return** over the annuitant's life expectancy: $6,000 × 20 = $120,000.\n3. **Find the exclusion ratio:** $60,000 ÷ $120,000 = 50%.\n4. **Find the tax-free part of the year:** 50% × $6,000 = $3,000.\n5. **Tax the rest:** $6,000 - $3,000 = **$3,000**.\n\nThe usual slip is to treat the first $60,000 received as all return of capital, which would leave ten years of payments untaxed. The ratio spreads the investment evenly instead. A good check: $3,000 a year for 20 years recovers exactly $60,000.",
+          "followups": [
+            "What is taxable in year 21?",
+            "What if payments began on July 1?",
+            "What if life expectancy were 25 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.annuity-exclusion-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A retiree who does not know the rule may report the whole $6,000 and pay tax on $3,000 of their own savings every year. At 22%, that is $660 a year, or $13,200 over 20 years.\n\nThe later change is easy to miss as well. In year 21 the taxable part doubles to $6,000, with no change in the check. An annuitant who goes on excluding half after recovering the full $60,000 understates income every year they live beyond it. Somebody has to keep a running total of what has been recovered, starting with the first payment.",
+          "followups": [
+            "What does a family deduct if the annuitant dies early?",
+            "What is the simplified method?",
+            "Who supplies the life expectancy figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.annuity-exclusion-ratio.card-plain": 1,
+        "reg-gross-income.annuity-exclusion-ratio.card-steps": 1,
+        "reg-gross-income.annuity-exclusion-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.early-distribution-both-plans",
+      "hash": "69df77b69baf",
+      "answers": [
+        {
+          "id": "reg-gross-income.early-distribution-both-plans.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Retirement accounts get tax breaks so that people will leave the money alone until they are older. Taking it out before 59½ usually costs an extra 10%, on top of the regular tax. It is a fee for breaking the deal.\n\nSome reasons are not really breaking the deal. The owner has died or become disabled, or is drawing the money slowly over their lifetime as retirement income, or is facing heavy medical bills. In those cases, the fee is waived, whichever kind of account it is. The regular income tax is not.",
+          "followups": [
+            "Which exceptions work only for IRAs?",
+            "Does the 10% tax apply to Roth withdrawals?",
+            "Can I undo a withdrawal within 60 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.early-distribution-both-plans.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, age 45, takes $9,000 from a 401(k) to pay $9,000 of medical bills that insurance did not cover. Riley's AGI, counting the withdrawal, is $60,000.\n\n- **Income tax:** the full $9,000 is ordinary income.\n- **Medical exception:** it covers only bills above 7.5% of AGI: 7.5% × $60,000 = $4,500, so $9,000 - $4,500 = $4,500 escapes the extra tax.\n- **10% additional tax:** on the other $4,500, or **$450**.\n\nAn IRA would give the same result, since this exception covers both. Riley's withdrawal is all medical, yet only half of it is protected.",
+          "followups": [
+            "What if Riley were 60?",
+            "What if Riley became disabled before the withdrawal?",
+            "What are substantially equal periodic payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.early-distribution-both-plans.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People tap retirement money early when life goes wrong, and that is when an avoidable 10% hurts most. A person who is disabled and withdraws $40,000 may see the extra tax computed automatically and pay $4,000 they do not owe, because nobody claimed the exception on the return.\n\nThe opposite belief costs money too. A plan may *allow* a hardship withdrawal, for a leaking roof, say, and the worker takes that to mean there is no penalty. Permission from the plan is not an exception in the tax law, so the 10% still applies unless one of the listed reasons fits.",
+          "followups": [
+            "Which part of a distribution does the 10% apply to?",
+            "Is there an exception for leaving a job at 55?",
+            "Does the exception also remove the income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.early-distribution-both-plans.card-plain": 1,
+        "reg-gross-income.early-distribution-both-plans.card-example": 1,
+        "reg-gross-income.early-distribution-both-plans.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.early-distribution-exceptions",
+      "hash": "f53e39153a02",
+      "answers": [
+        {
+          "id": "reg-gross-income.early-distribution-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "IRAs and workplace plans have different pasts, and Congress added exceptions to each one separately. The result makes more sense if you look at who uses the account.\n\nAn IRA is yours alone, so its exceptions follow personal needs: college, a first home, health insurance when you are out of work. A workplace plan is tied to your job, so its exceptions follow the job: leaving it at 55 or later, or a divorce court ordering the plan to pay your former spouse. The same need can cost 10% from one account and nothing extra from the other.",
+          "followups": [
+            "Which exceptions work for both kinds of account?",
+            "What if I roll a 401(k) into an IRA first?",
+            "Is the withdrawal still subject to income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.early-distribution-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan leaves Polar Inc. at age 56 and needs $20,000 to live on.\n\n- **Taken straight from Polar's 401(k):** Morgan left the job after turning 55, so the exception applies and there is no additional tax.\n- **Rolled into an IRA first, then withdrawn at 56:** the money is now in an IRA, where that exception does not exist. The additional tax is 10% × $20,000 = **$2,000**.\n\nBoth routes bring $20,000 of ordinary income. The rollover itself is tax-free, which is why it seems harmless. But it moved the money to an account with a different list.",
+          "followups": [
+            "What if Morgan had left Polar at 53?",
+            "What if Morgan used the IRA money for tuition?",
+            "At what age do both accounts escape the 10%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.early-distribution-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice of account can cost 10% of the money for no benefit at all. A buyer who takes $10,000 from a 401(k) for a first home pays $1,000 extra, where a traditional IRA would have cost nothing beyond the income tax. A parent who pays tuition from a 401(k) makes the same mistake.\n\nDivorce is another. A former spouse who takes the money directly from the plan under the court's order avoids the 10%. If they roll it into their own IRA and withdraw it later, they lose that protection. Nearly all of these errors happen before the preparer hears about them.",
+          "followups": [
+            "What counts as qualified higher education expenses?",
+            "Is the $10,000 home limit yearly or lifetime?",
+            "What is a qualified domestic relations order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.early-distribution-exceptions.card-plain": 1,
+        "reg-gross-income.early-distribution-exceptions.card-example": 1,
+        "reg-gross-income.early-distribution-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.other-income-sorted",
+      "hash": "db142cdfa815",
+      "answers": [
+        {
+          "id": "reg-gross-income.other-income-sorted.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax law's starting point is blunt: if you are better off, it is income. It does not matter that you were lucky or that you were out of work. A prize, a jackpot, and an unemployment check all leave you with more than you had, and no rule lets them out.\n\nAn inheritance also leaves you better off, but there a rule does step in. Congress decided that property passed on by gift or at death should not be income to the person who receives it. What the property earns afterward is a different matter: that belongs to you, and it is taxed.",
+          "followups": [
+            "How are gambling losses treated?",
+            "What basis does inherited property take?",
+            "Are any prizes excluded from income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.other-income-sorted.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex has an eventful year:\n\n- $6,000 of unemployment compensation: **taxable**\n- A car won in a raffle, worth $25,000: **taxable** at its fair market value\n- $40,000 of savings inherited from an aunt: **excluded**\n- $1,200 of interest that the inherited savings earned after Alex received them: **taxable**\n\nGross income: $6,000 + $25,000 + $1,200 = **$32,200**. The largest item is the one that is left out, and the smallest, which came from it, is included. The car counts even though Alex received no cash.",
+          "followups": [
+            "What if Alex had inherited an IRA instead of savings?",
+            "What is Alex's basis in the car?",
+            "What if Alex had gambling losses too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.other-income-sorted.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Several of these arrive with no tax taken out, or no cash at all. The winner of a $25,000 car owes $5,500 at a 22% rate and may have to sell the car to pay it. Someone living on unemployment often spends every check and finds in April that it was all taxable.\n\nGamblers are hit hardest. A person who wins $10,000 and loses $10,000 in the same year has $10,000 of gross income. The losses help only those who itemize, and from 2026 only 90% of them count. Breaking even at the table is not breaking even on the return.",
+          "followups": [
+            "Is alimony included in gross income?",
+            "Are life insurance proceeds treated like an inheritance?",
+            "How are lawsuit damages taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.other-income-sorted.card-plain": 1,
+        "reg-gross-income.other-income-sorted.card-example": 1,
+        "reg-gross-income.other-income-sorted.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.taxable-damages",
+      "hash": "bacddf7fb493",
+      "answers": [
+        {
+          "id": "reg-gross-income.taxable-damages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each amount is meant to replace. The $200,000 makes up for a broken body. It does not enrich anyone, so it is left alone.\n\nThe $40,000 replaces wages. Wages would have been taxed, so the replacement is taxed too. The $90,000 replaces nothing. A court adds punitive damages to punish the wrongdoer, so to the person who gets them they are a windfall, and windfalls are income. It makes no difference that the case was about an injury.",
+          "followups": [
+            "When are damages for emotional distress excluded?",
+            "Are damages for lost profits taxable?",
+            "What if the case settles without a trial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.taxable-damages.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort each amount by what it pays for.**\n   - Broken back: compensation for a physical injury, so $200,000 is excluded.\n   - Punitive damages: always taxable, $90,000.\n   - Back pay: replaces wages, taxable, $40,000.\n2. **Add the taxable amounts:** $90,000 + $40,000 = **$130,000**.\n\nThe usual slip is to exclude the punitive damages because the lawsuit was about a physical injury, which gives $40,000. The exclusion covers only amounts that *compensate* for the injury. Another slip is to tax the whole $330,000, forgetting that the $200,000 has an exclusion of its own.",
+          "followups": [
+            "What if $30,000 were for distress caused by the injury?",
+            "What if the back pay were called compensation for injury?",
+            "How would medical costs in the award be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.taxable-damages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who wins $330,000 may think all of it is theirs. In a 24% bracket, the tax on $130,000 is about $31,200, and usually nothing has been set aside for it. If the money has gone to a house or to medical bills, the tax becomes a second crisis.\n\nThe sorting depends on the settlement papers. If an agreement pays one lump sum and does not say what it is for, the injured person may have trouble proving how much was for the injury. Asking the lawyer to spell out the amounts, truthfully, before signing protects the exclusion they are entitled to.",
+          "followups": [
+            "Why are punitive damages always taxed?",
+            "Is back pay taxed like regular wages?",
+            "What does compensatory mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.taxable-damages.card-plain": 1,
+        "reg-gross-income.taxable-damages.card-steps": 1,
+        "reg-gross-income.taxable-damages.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.canceled-debt-exclusions",
+      "hash": "c15f4b2984d0",
+      "answers": [
+        {
+          "id": "reg-gross-income.canceled-debt-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you borrow money, it is not income, because you have to pay it back. If the lender later says \"never mind,\" you keep money you no longer owe, and you are richer by that much. So canceled debt is normally income.\n\nThe exceptions are mostly for people in real trouble: someone in bankruptcy, someone who owes more than they own, a failing farm, a student borrower who dies or is disabled. Taxing them on the relief would push them back under. Outside those cases, the tax applies, however hard the times that led to it.",
+          "followups": [
+            "What does insolvent mean?",
+            "What does the taxpayer give up for the exclusion?",
+            "Is canceled mortgage debt on a home still excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.canceled-debt-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam owes $9,000 on a credit card, and the bank agrees to accept $4,000 and cancel the rest. The canceled amount is $9,000 - $4,000 = $5,000. What Sam reports depends on Sam's situation:\n\n- **Sam is solvent,** with more assets than debts: **$5,000** is income.\n- **Sam was insolvent by $3,000** just before the deal: $3,000 is excluded, and $2,000 is income.\n- **The debt is discharged in Sam's Title 11 bankruptcy:** nothing is income.\n\nA credit card is not on the list of special debts, so only Sam's own finances can help.",
+          "followups": [
+            "What if Sam had been insolvent by $8,000?",
+            "What if the debt had been a disabled borrower's student loan?",
+            "What if it had been qualified farm debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.canceled-debt-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who has just settled their debts often gets a tax form for the canceled amount and is stunned to owe more. A solvent borrower who saved $5,000 on a card owes $600 on it at a 12% rate, and should plan for that when agreeing to the settlement.\n\nThe other error is paying when no tax is due. Someone who went through bankruptcy, or was deeply insolvent, may report the full amount because the form says so. The form does not know about their finances. The exclusion has to be claimed on the return, or the relief they were given is partly taken back.",
+          "followups": [
+            "How is insolvency measured?",
+            "Which tax attributes are reduced?",
+            "Which student loan discharges are still excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.canceled-debt-exclusions.card-plain": 1,
+        "reg-gross-income.canceled-debt-exclusions.card-example": 1,
+        "reg-gross-income.canceled-debt-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.canceled-debt-insolvency",
+      "hash": "d80570a090e8",
+      "answers": [
+        {
+          "id": "reg-gross-income.canceled-debt-insolvency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before the lender stepped in, this person was $30,000 underwater: they owed $330,000 and owned $300,000. The first $30,000 of forgiveness only brought them up to zero. They were not better off in any way they could use, so it is not taxed.\n\nThe next $20,000 lifted them above water. Now they truly have something, $20,000 more than they owe, and that part is income. The law follows the point at which debt relief turns into wealth.",
+          "followups": [
+            "What if the debt had been canceled in bankruptcy?",
+            "What if insolvency had been $60,000?",
+            "When are assets and liabilities measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.canceled-debt-insolvency.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure insolvency just before the cancellation:** $330,000 - $300,000 = $30,000.\n2. **Exclude canceled debt up to that amount.** The smaller of $50,000 and $30,000 is $30,000.\n3. **Include the rest:** $50,000 - $30,000 = **$20,000**.\n4. **Check it.** Afterward, liabilities are $330,000 - $50,000 = $280,000 against $300,000 of assets. The taxpayer is now solvent by $20,000, which matches the income.\n\nThe usual slip is to exclude all $50,000 because the taxpayer was insolvent. Insolvency is not a pass for the whole amount, as bankruptcy is. Here it covers only the first $30,000.",
+          "followups": [
+            "What if assets had been $260,000?",
+            "What if the taxpayer had been solvent by $10,000?",
+            "What happens to basis after the exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.canceled-debt-insolvency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How the debt is settled changes the bill. A deal outside bankruptcy leaves $20,000 of income here, or $4,400 at a 22% rate, due from someone who was underwater a short time ago. The same discharge in a Title 11 bankruptcy would leave none. That is worth knowing before signing a settlement.\n\nThe exclusion also has to be proved, with a list of what the taxpayer owned and owed right before the cancellation. One who throws away the statements may lose it. And it is partly a delay: the excluded $30,000 generally reduces things like loss carryovers and basis, which would have saved tax later.",
+          "followups": [
+            "Which other canceled debts can be excluded?",
+            "What are tax attributes?",
+            "Does canceled home mortgage debt have its own rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.canceled-debt-insolvency.card-plain": 1,
+        "reg-gross-income.canceled-debt-insolvency.card-steps": 1,
+        "reg-gross-income.canceled-debt-insolvency.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.digital-assets-received",
+      "hash": "b4cb5f8f40dd",
+      "answers": [
+        {
+          "id": "reg-gross-income.digital-assets-received.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tokens are just another way of being paid. The tax result depends on *why* you received them, exactly as it would with dollars. An employee's tokens are wages. A freelancer's are business income. Rewards for staking are more like earnings on something you own.\n\nIn each case, you look up what the tokens were worth when they became yours and report that many dollars. The same number then serves as your cost, so when you sell, only the change in value since that day is left to tax.",
+          "followups": [
+            "What if the tokens lose value after I receive them?",
+            "Are tokens bought with dollars income?",
+            "When does a taxpayer gain control of staking rewards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.digital-assets-received.card-example.v1",
+          "preset": "card-example",
+          "text": "In the same month, Bear Co. pays two people in tokens worth $2,000 each.\n\n- **Kai is an employee.** The $2,000 is wages on Kai's Form W-2, with payroll taxes like any paycheck.\n- **Mira is an independent contractor** who designed a logo. The $2,000 goes on Schedule C, less Mira's business expenses, and is subject to self-employment tax.\n\nMira then stakes the tokens and earns new ones worth $50 on the day Mira can use them. That **$50 is other ordinary income**. Kai and Mira each have a $2,000 basis in the tokens they were paid, and Mira has a $50 basis in the reward.",
+          "followups": [
+            "What if Kai sells the tokens for $2,600?",
+            "What if Mira swaps the tokens for another coin?",
+            "How are mining rewards and airdrops taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.digital-assets-received.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The forms that brokers send cover sales, not income. Tokens received as pay for freelance work or as staking rewards do not appear on Form 1099-DA, so a taxpayer who reports only what is on that form leaves them out. A preparer has to ask.\n\nThe category matters as much as the amount. A contractor who reports $10,000 of token payments as investment income skips the self-employment tax, which funds their own Social Security. And a taxpayer who never records the value on the day of receipt will have no basis to show when the tokens are sold, and may be taxed on the same income twice.",
+          "followups": [
+            "What does the digital asset question on Form 1040 ask?",
+            "Which events after receipt are taxable?",
+            "Is moving tokens between my own wallets taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.digital-assets-received.card-plain": 1,
+        "reg-gross-income.digital-assets-received.card-example": 1,
+        "reg-gross-income.digital-assets-received.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.life-insurance-at-death",
+      "hash": "bb8a6a534ed2",
+      "answers": [
+        {
+          "id": "reg-gross-income.life-insurance-at-death.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Life insurance is there to look after the people someone leaves behind. The law does not take a share of it. A family that receives $50,000 or $5,000,000 because a parent died owes no income tax on it.\n\nSomeone who *buys* a policy from the insured person is doing something else. They are making an investment, hoping to collect more than they paid. When the insured dies, they get their own money back tax-free, and the profit is income, as it would be with other investments.",
+          "followups": [
+            "What if the benefit is paid over several years?",
+            "Is interest earned on the proceeds taxable?",
+            "What counts as the buyer's cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.life-insurance-at-death.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan owns a $100,000 life insurance policy on Morgan's own life.\n\n- **Morgan keeps it and names a child as beneficiary.** At Morgan's death, the child receives $100,000 and excludes **all of it**.\n- **Morgan sells it to an unrelated investment company for $30,000.** The company pays another $10,000 of premiums over the years. At Morgan's death it receives $100,000, and it includes $100,000 - $30,000 - $10,000 = **$60,000**.\n\nThe insurer pays the same amount for the same reason in both cases. Only the way the owner came to hold the policy is different.",
+          "followups": [
+            "What if the company's premiums had been $20,000?",
+            "What if the company had paid $60,000 for it?",
+            "What if the child takes ten yearly payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.life-insurance-at-death.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A grieving family may set aside a third of the proceeds for taxes, or put the whole benefit on a return, because it is the largest sum they have ever received. Reporting a $250,000 benefit as income could cost them tens of thousands of dollars they do not owe.\n\nThe exception protects against the opposite use. Without it, investors could buy up policies on strangers and collect the profit tax-free. A corporate buyer with $60,000 of profit owes $12,600 at a 21% rate, so anyone who took over a policy for payment has to keep records of the price and each premium.",
+          "followups": [
+            "Are gifts and inheritances excluded in the same way?",
+            "How is group-term life coverage taxed while I work?",
+            "Who counts as a buyer for value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.life-insurance-at-death.card-plain": 1,
+        "reg-gross-income.life-insurance-at-death.card-example": 1,
+        "reg-gross-income.life-insurance-at-death.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.life-insurance-installments",
+      "hash": "787ae59a231a",
+      "answers": [
+        {
+          "id": "reg-gross-income.life-insurance-installments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The benefit itself, $100,000, is tax-free whether it comes at once or over ten years. But the insurer is paying $12,000 a year for ten years, which is $120,000. Where does the extra $20,000 come from? It is interest, for letting the insurer hold the money.\n\nInterest is taxed, even when it is attached to a life insurance benefit. So each check has two parts: $10,000 of the benefit, which is free, and $2,000 of interest, which is not.",
+          "followups": [
+            "What if the family takes the money at once?",
+            "Does the interest part change from year to year?",
+            "What rate applies to the interest part?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.life-insurance-installments.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the amount payable at death.** This is what the exclusion protects: $100,000.\n2. **Spread it evenly over the payments:** $100,000 ÷ 10 = $10,000 excluded from each.\n3. **Tax the rest of each payment:** $12,000 - $10,000 = **$2,000** of interest.\n4. **Check the total.** Over ten years, $12,000 × 10 = $120,000 is received, of which $20,000 is taxable, and 10 × $2,000 = $20,000.\n\nThe usual slip is to exclude every payment in full because life insurance is tax-free. Another is to exclude payments until $100,000 has come in, and tax only what follows. The exclusion is spread evenly from the first check to the last.",
+          "followups": [
+            "What if there were 20 installments of $7,000?",
+            "What is the total interest over the ten years?",
+            "How does this compare with an annuity's exclusion ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.life-insurance-installments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A surviving spouse who was told that life insurance is tax-free will likely report nothing. Each year, $2,000 of interest is then missing from the return, or $440 of tax at 22%, and it keeps adding up for ten years before anyone notices.\n\nIt also bears on the choice between a lump sum and installments. The installments pay $20,000 more in total, but that $20,000 is taxed, so the fair comparison is with what the family could earn, after tax, by taking $100,000 now and investing it themselves.",
+          "followups": [
+            "What if each installment were $11,000?",
+            "Are life insurance proceeds ever fully taxable?",
+            "What if someone had bought the policy for value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.life-insurance-installments.card-plain": 1,
+        "reg-gross-income.life-insurance-installments.card-steps": 1,
+        "reg-gross-income.life-insurance-installments.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.taxable-scholarship",
+      "hash": "0dae75081848",
+      "answers": [
+        {
+          "id": "reg-gross-income.taxable-scholarship.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law wants to help people pay for *learning*. Tuition, required books, and lab supplies are the cost of learning, so a scholarship that covers them is tax-free.\n\nEveryone has to eat and sleep somewhere, student or not. Money for a dorm room and meals covers living costs, so it is treated like income that anyone else would use for rent and groceries. The same check from the same university can be part tax-free and part taxable, depending on what it pays for.",
+          "followups": [
+            "What if the scholarship requires teaching?",
+            "What if the student is not seeking a degree?",
+            "Are books that are not required excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.taxable-scholarship.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, who is working toward a degree, receives $15,000 from the university:\n\n- $12,000 for tuition: excluded\n- $500 for lab equipment that the course requires: excluded\n- $2,500 for working as a teaching assistant: **taxable**\n\nJordan's gross income from this is **$2,500**. The teaching money is pay for services, so it is taxed even if Jordan spends every dollar of it on tuition. With room and board, the use of the money makes it taxable. With teaching, it is the reason it was paid.",
+          "followups": [
+            "What if Jordan had free housing as well?",
+            "Is the teaching pay reported as wages?",
+            "What if Jordan got a loan instead of a scholarship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.taxable-scholarship.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No tax is withheld from the room and board part, and the university may not point it out. A student with $7,000 of taxable scholarship and a part-time job can cross the filing threshold without knowing it, and owe tax in April with nothing saved for it.\n\nTreating the whole $30,000 as taxable would be far worse for the student: $23,000 of it is money they never have to report. Going through the award letter and the term bill together, line by line, gives the right split. A full-ride scholarship nearly always has a taxable part.",
+          "followups": [
+            "How does employer tuition help differ from a scholarship?",
+            "How are 529 plan distributions taxed?",
+            "When does a dependent student have to file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.taxable-scholarship.card-plain": 1,
+        "reg-gross-income.taxable-scholarship.card-example": 1,
+        "reg-gross-income.taxable-scholarship.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.employer-gift-cards",
+      "hash": "9b157db332a3",
+      "answers": [
+        {
+          "id": "reg-gross-income.employer-gift-cards.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some perks are too small to bother with. Nobody is going to work out what a turkey was worth to each employee, so the law lets it go.\n\nA gift card is different, because its value is printed on it. It is as easy to count as a $25 bill, and it spends almost like one. So the \"too small to track\" reason does not apply, and it is wages. Calling either one a gift does not help: between an employer and an employee, the law assumes that everything is for the job.",
+          "followups": [
+            "What other items are de minimis fringes?",
+            "Is a gift from a coworker taxable?",
+            "Is a small cash bonus ever excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.employer-gift-cards.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. likes to mark birthdays. Each employee gets a $30 bouquet of flowers and a $30 coffee shop gift card.\n\n- **Flowers:** property of small value for a special occasion, a de minimis fringe. **Excluded.**\n- **Gift card:** a cash equivalent. **$30 of wages.**\n\nAt year-end, Cub's owner hands a trusted employee an envelope with $500 and a note that says \"a gift from me, not from the company.\" The employee still has $500 of wages, since it comes from the employer because of the job. The note changes nothing.",
+          "followups": [
+            "Does payroll tax apply to the $30?",
+            "What about occasional theater tickets?",
+            "What if the $500 were given in company stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.employer-gift-cards.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The amounts look too small to matter, and that is how they get missed. An employer that hands a $25 card to each of 200 employees has paid $5,000 of wages. If it leaves them out of payroll, it has understated every Form W-2 and owes its own 7.65% share of Social Security and Medicare taxes, $382.50, plus what it should have withheld.\n\nFor the employees, the cost is a few dollars each. The irony is that a ham of the same value would have cost no one anything. An employer that wants its thank-you to arrive whole can choose property over a card.",
+          "followups": [
+            "Which employee awards can be excluded?",
+            "Does calling a payment a gift change anything?",
+            "Is free coffee in the break room taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.employer-gift-cards.card-plain": 1,
+        "reg-gross-income.employer-gift-cards.card-example": 1,
+        "reg-gross-income.employer-gift-cards.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.employee-achievement-award",
+      "hash": "7f5a5828263f",
+      "answers": [
+        {
+          "id": "reg-gross-income.employee-achievement-award.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This rule covers the gold watch. A worker reaches a milestone or keeps a clean safety record, there is a small ceremony, and the company hands over something to keep. The law treats that as an honor and not as pay, as long as it stays modest.\n\nEvery condition is there to keep it from becoming hidden salary. It must be a thing, not money or a trip. It must be for one of two reasons, not for hitting a sales target. And it must be given in a way that shows it means something.",
+          "followups": [
+            "What happens to the value above the limit?",
+            "How many years of service are needed?",
+            "Who cannot receive a safety award tax-free?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.employee-achievement-award.card-example.v1",
+          "preset": "card-example",
+          "text": "At its yearly dinner, Panda Industries, which has no qualified plan, makes two awards:\n\n- **Sam gets a clock that cost $500 and is worth $500, for 10 years of service.** The reason and the form both qualify. The limit is $400, so Sam excludes $400 and includes **$100**.\n- **Ava, a machine operator, gets a $300 gift card for a year without an accident.** The reason qualifies, but the form does not. All **$300** is taxable, though it is under $400.\n\nIf Panda had given Ava a $300 set of tools instead, Ava would owe nothing.",
+          "followups": [
+            "What if Panda had a written qualified plan?",
+            "What if Sam had been there only four years?",
+            "What if the clock had been for top sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.employee-achievement-award.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can spend the same $400 on a loyal worker with quite different results. A $400 watch reaches the worker whole. A $400 bonus loses about $119 to a 22% income tax and 7.65% of payroll tax, and the employer pays payroll tax of its own on it.\n\nThe mistakes tend to come from generosity. A company sends its 20-year veterans on a trip and leaves the cost off their Forms W-2, thinking that a service award is tax-free. Trips never qualify, so the full cost is wages, and the honored employees may be asked for tax later.",
+          "followups": [
+            "How often can a length-of-service award be excluded?",
+            "Is a holiday ham an achievement award?",
+            "What makes a presentation meaningful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.employee-achievement-award.card-plain": 1,
+        "reg-gross-income.employee-achievement-award.card-example": 1,
+        "reg-gross-income.employee-achievement-award.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.constructive-receipt",
+      "hash": "812097498217",
+      "answers": [
+        {
+          "id": "reg-gross-income.constructive-receipt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Income counts when it is yours for the taking, not when you get around to taking it. The check was ready on December 29. Nothing stood between the employee and the money but a walk down the hall, so for tax it was received that day.\n\nIf people could choose their tax year by leaving checks in a drawer, everyone would. The rule has a fair limit, though: if the money really was not available yet, because the company would not release it until January, it is January's income, even if everyone knew it was coming.",
+          "followups": [
+            "What if the check comes too late to deposit?",
+            "What if the employer says to come back in January?",
+            "What counts as a substantial restriction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.constructive-receipt.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley is a freelance consultant who uses the cash method. Two client checks arrive around New Year's:\n\n- **$3,000, delivered on December 31, Year 1, after the banks have closed.** Riley deposits it on January 2. It is **Year 1** income, because Riley received the check in Year 1.\n- **$4,000, mailed by another client on December 30 and delivered on January 3.** Riley had no way to collect it any sooner. It is **Year 2** income.\n\nWhat decides it is when Riley could get the money. The date of the deposit does not matter, and neither does the date written on the check.",
+          "followups": [
+            "What if Riley had asked the client to wait?",
+            "What if the first client had paid in tokens?",
+            "When is bank interest credited to an account taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.constructive-receipt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Year-end is when people try to move income, often because they expect a lower rate next year. An employee who leaves a $10,000 bonus check at the office until January and leaves it off the Year 1 return has understated income. In a 24% bracket, that is $2,400 of tax, plus interest, and the Form W-2 for Year 1 will show the bonus.\n\nThe rule protects people as well. A worker whose bonus was approved in December but could not be paid until February does not have to find tax money for cash they have never seen.",
+          "followups": [
+            "How does an employer decide which year's W-2 to use?",
+            "What if the employee was away when it was ready?",
+            "How does this rule apply in the year of death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.constructive-receipt.card-plain": 1,
+        "reg-gross-income.constructive-receipt.card-example": 1,
+        "reg-gross-income.constructive-receipt.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.assignment-of-income",
+      "hash": "de819e053de5",
+      "answers": [
+        {
+          "id": "reg-gross-income.assignment-of-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The consultant did the work, so the $10,000 is the consultant's income. Sending it to the son is something the consultant chose to *do* with the money. It is as if the client paid the consultant, who then gave the son $10,000.\n\nThe Supreme Court once compared it to a tree and its fruit: the fruit is taxed to the tree it grew on. You can hand the fruit to anyone you like, but you cannot pretend that it grew on their tree. The son, for his part, has received a gift, which is not income to him.",
+          "followups": [
+            "What if the son had done part of the work?",
+            "What if I give away stock that pays dividends?",
+            "Does self-employment tax also stay with the consultant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.assignment-of-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana owns Polar Inc. stock that pays a $2,000 dividend each year, and wants an adult child to have the money.\n\n- **Dana keeps the stock and tells Polar to send the dividends to the child.** Dana still owns the tree, so Dana is taxed on the **$2,000**.\n- **Dana gives the child the stock itself,** well before the next dividend is declared. The child now owns the tree and is taxed on later dividends.\n\nWith pay for work, the second route does not exist. Dana can give away stock, but nobody can give away having done the job.",
+          "followups": [
+            "What if Dana gives the stock after the dividend is declared?",
+            "What basis does the child take in the stock?",
+            "How does this rule work in community property states?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.assignment-of-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax rates climb with income, so families would gain a lot by spreading it around on paper. On $10,000, a consultant in the 35% bracket owes $3,500, while a son in the 10% bracket would owe $1,000. If a simple instruction to the client could shift it, the tax on high earners would be whatever they chose.\n\nA consultant who tries it ends up in a bad spot. They owe the $3,500 without having the $10,000, and they may owe self-employment tax and penalties for leaving the fee off the return. The son, who has only received a gift, may even have paid tax that was never due.",
+          "followups": [
+            "Can a parent hire a child and shift income that way?",
+            "What did the court decide in Lucas v. Earl?",
+            "Does donating my speaking fee to charity avoid the income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.assignment-of-income.card-plain": 1,
+        "reg-gross-income.assignment-of-income.card-example": 1,
+        "reg-gross-income.assignment-of-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.community-income",
+      "hash": "4ea413d0238c",
+      "answers": [
+        {
+          "id": "reg-gross-income.community-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a community property state, a marriage is treated as a partnership. Whatever either spouse earns while married belongs to both, half and half, from the moment it is earned. It does not matter whose name is on the paycheck.\n\nFederal tax law respects that. If half of the wages belongs to each spouse, then each has earned half for tax purposes. On a joint return nobody notices, because it all goes in one place. When the spouses file separately, the split shows.",
+          "followups": [
+            "Which states are community property states?",
+            "How does this fit with the assignment of income rule?",
+            "Does it matter which spouse earned more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.community-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex and Sam are married, live in Texas all year, and file separate returns. Alex earns $90,000 in wages and Sam earns $30,000.\n\nTogether they have $120,000 of community income, so each reports half: **$60,000**. Alex's return shows less than Alex's Form W-2, and Sam's shows more.\n\nIf they lived in a state without community property, Alex would report $90,000 and Sam $30,000. The jobs and the pay would be the same. State law decides who owns the wages, and federal tax follows.",
+          "followups": [
+            "What if they filed a joint return instead?",
+            "What if they lived in California?",
+            "What if each had earned $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.community-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Couples who are splitting up often file separately, and each naturally copies their own Form W-2. In a community property state, that makes both returns wrong. If one earned $90,000 and the other $30,000, the lower earner owes tax on $60,000, much of it money they may never have seen, and could first learn of it from the IRS.\n\nIt also takes away one reason people have for filing separately. The higher earner cannot keep a large salary off the other's return, and the lower earner cannot stay in a low bracket just by filing alone.",
+          "followups": [
+            "How little income requires a separate filer to file?",
+            "Does community property change a joint return?",
+            "How does community property affect basis at death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.community-income.card-plain": 1,
+        "reg-gross-income.community-income.card-example": 1,
+        "reg-gross-income.community-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.state-refund-tax-benefit",
+      "hash": "b5ddd3d328e4",
+      "answers": [
+        {
+          "id": "reg-gross-income.state-refund-tax-benefit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tax refund is your own money coming back, so normally it is not income. The catch is that you may have deducted that money last year. If the deduction saved you tax and then the state returned the money, you got a tax break for a cost you did not really have.\n\nSo the law takes back only what helped you. Itemizing put this taxpayer $700 ahead of the standard deduction. The rest of the $1,200 made no difference to last year's tax, so getting it back is not income.",
+          "followups": [
+            "What if last year's state tax was above the SALT cap?",
+            "What if I took the standard deduction?",
+            "Does this rule cover other refunds and recoveries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.state-refund-tax-benefit.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the standard deduction last year was $16,000. Mira itemized $19,000, including $5,000 of state income tax that was not limited by the SALT cap. This year, the state refunds $1,000.\n\nItemizing gave Mira $19,000 - $16,000 = $3,000 more than the standard deduction. The refund is smaller than that, so the whole **$1,000** is taxable. Without the $1,000 of extra state tax, Mira would still have itemized, and would have deducted $1,000 less.\n\nHad Mira's itemized deductions been $16,400, only $400 of the refund would be taxable.",
+          "followups": [
+            "What if Mira had itemized exactly $16,000?",
+            "What if the refund were $4,000?",
+            "In which year is the refund reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.state-refund-tax-benefit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "States send a form for refunds, and many people copy the amount onto their federal return without a second thought. Someone who took the standard deduction last year owes nothing on it. Reporting a $1,200 refund anyway costs them $264 at a 22% rate, on money that was already theirs.\n\nThe full computation needs last year's return, which a new preparer may not have. Without it, they cannot know whether the client itemized, by how much, or whether the SALT cap applied, and the safe-looking choice of taxing the whole refund is often the wrong one.",
+          "followups": [
+            "How does the SALT cap reduce the taxable part?",
+            "What is the largest amount that can be taxable?",
+            "Is a federal tax refund ever income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.state-refund-tax-benefit.card-plain": 1,
+        "reg-gross-income.state-refund-tax-benefit.card-example": 1,
+        "reg-gross-income.state-refund-tax-benefit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.final-form-1040",
+      "hash": "73a622058532",
+      "answers": [
+        {
+          "id": "reg-gross-income.final-form-1040.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A person's last tax year starts on January 1, as always, and ends on the day they die. Somebody else, usually the spouse or the executor, files that return for them. For someone on the cash method, it covers the money that reached them, or was theirs to take, by that day.\n\nA surviving spouse gets a kindness: they can still file as a married couple for that year. The return then holds two different spans of time, the part-year of the one who died and the whole year of the one who lived.",
+          "followups": [
+            "What happens to pay that arrives after the death?",
+            "What if the survivor remarries before year-end?",
+            "Which filing status applies in later years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.final-form-1040.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan, a cash-method taxpayer, dies on April 20, having received $25,000 of wages and $300 of interest since January 1. Morgan's spouse, Alex, earns $70,000 over the full year and does not remarry.\n\nOn a **joint return** for the year, they report $25,000 + $300 + $70,000 = **$95,300**. Alex's pay from after April 20 is included, because Alex's year did not end.\n\nIn May, Morgan's employer sends a last $2,000 paycheck to the estate. It is not on the joint return, because Morgan had not received it by April 20. The estate reports it.",
+          "followups": [
+            "What if Alex had remarried in November?",
+            "What if the $2,000 had been ready on April 18?",
+            "What if Morgan had been single?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.final-form-1040.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A family in mourning may not realize that a return is due at all. If the person who died had tax withheld from wages through April, there may be a refund waiting that nobody claims. If tax is owed, it comes out of what they left.\n\nWhether to file jointly is worth real money to the survivor. The joint standard deduction and wider brackets apply for the whole year of the death, even one early in January. A survivor who assumes they are single from that day on, and files that way, may pay thousands more than they had to.",
+          "followups": [
+            "What if the person died on January 3?",
+            "What is income in respect of a decedent?",
+            "What basis do heirs take in the decedent's property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.final-form-1040.card-plain": 1,
+        "reg-gross-income.final-form-1040.card-example": 1,
+        "reg-gross-income.final-form-1040.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gross-income.income-in-respect-of-decedent",
+      "hash": "320fadf178c8",
+      "answers": [
+        {
+          "id": "reg-gross-income.income-in-respect-of-decedent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The employee earned the $3,000 but never got to hold it. A cash-method return counts only money that arrived, and by August 10 it had not. So it cannot go on the final return.\n\nIt does not escape tax, though. It is still pay for work, and it would have been taxed if the employee had lived two more weeks. So the tax follows the money: whoever receives the check reports it, as the wages it always was. Here that is the estate.",
+          "followups": [
+            "What if the check went straight to the spouse?",
+            "Would a house get a step-up in basis?",
+            "Which other items are income of this kind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.income-in-respect-of-decedent.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, a cash-method taxpayer, dies on October 5. Three items need a home:\n\n- **$200 of bank interest credited on September 30.** Sam could have withdrawn it, so it goes on **Sam's final return**.\n- **A $4,000 commission** earned in September and paid to the estate in November. It is IRD, and **the estate** reports it as ordinary income.\n- **A $50,000 traditional IRA,** all pre-tax money, left to Sam's child, Ava. It is IRD too, and **Ava** reports it as ordinary income as it is withdrawn.\n\nStock that Sam owned is a different matter. It is not IRD, so it gets a new basis at its value on October 5.",
+          "followups": [
+            "What if Sam had used the accrual method?",
+            "What if the commission had been available on October 1?",
+            "Does the 10% additional tax apply to Ava?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-gross-income.income-in-respect-of-decedent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This income falls between two returns, so it is easily lost. The preparer of the final Form 1040 rightly leaves the $3,000 out, and if nobody tells whoever handles the estate, it is never reported anywhere. The estate then hears about it later, with interest.\n\nHeirs tend to be surprised by it, since they have heard that inheritances are tax-free. That is true of the house and the savings account, but not of a last paycheck or a traditional IRA. An heir who spends all of a $50,000 IRA may owe $11,000 at a 22% rate, with nothing left to pay it.",
+          "followups": [
+            "Why is there no step-up in basis for this income?",
+            "How does constructive receipt decide which return is used?",
+            "What does the final Form 1040 cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-gross-income.income-in-respect-of-decedent.card-plain": 1,
+        "reg-gross-income.income-in-respect-of-decedent.card-example": 1,
+        "reg-gross-income.income-in-respect-of-decedent.card-matters": 1
+      }
+    }
+  ]
+}

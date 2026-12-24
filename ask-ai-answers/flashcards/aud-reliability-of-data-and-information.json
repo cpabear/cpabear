@@ -1,0 +1,710 @@
+{
+  "chapter": "aud-reliability-of-data-and-information",
+  "cards": [
+    {
+      "question": "aud-reliability-of-data-and-information.four-attributes",
+      "hash": "f92c94cb2e25",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.four-attributes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone hands you a box of old family photos and says, \"This is your grandparents' whole life.\" You might ask four things. Are any missing? Are the dates on the back right? Are they really your grandparents? And who chose which photos went into the box?\n\nThose are the four questions for data. The first three are about the data itself: all there, correct, and genuine. The fourth is about the person who gave it to you. Everything in the box can be real and correct, and still tell a flattering story, because someone quietly left out the rest.",
+          "followups": [
+            "Which attribute is hardest to test?",
+            "Do external sources need all four checks?",
+            "How do completeness and management bias overlap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.four-attributes.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment gives the auditor a file of customer refunds for the year. The auditor finds:\n\n- The dates start on January 28. Nearly four weeks are missing: **completeness**.\n- One refund of $1,200 was entered as $12,000: **accuracy**.\n- Two refunds have support that was created last week, on a form the company did not use until this month: **authenticity**.\n- A note says that refunds \"under review by legal\" were taken out before sending: **management bias**, because someone who wanted refunds to look low chose what the auditor sees.\n\nOne file, four different problems, and each needs a different test to find.",
+          "followups": [
+            "Which test finds the missing weeks?",
+            "Should the auditor accept a corrected file?",
+            "Does the late paperwork suggest fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.four-attributes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors who ask only \"Does it add up?\" test one attribute and assume the rest. A file can agree to the ledger to the penny and still be padded with invented customers, or be missing the disputed ones because management dropped them from both places.\n\nIf receivables that customers refuse to pay were filtered out \"to keep it simple\", the allowance is too small, profit is too high, and the bank relying on those receivables learns of it when the borrower defaults. Going through all four puts the uncomfortable question, who chose this and why, in front of the auditor every time.",
+          "followups": [
+            "What procedure tests each attribute?",
+            "How does incentive affect the bias question?",
+            "What if one attribute cannot be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.four-attributes.card-plain": 1,
+        "aud-reliability-of-data-and-information.four-attributes.card-example": 1,
+        "aud-reliability-of-data-and-information.four-attributes.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.internal-vs-external-data",
+      "hash": "cf00aca906a1",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.internal-vs-external-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Who would you check more carefully: a student who grades their own test, or a teacher from another school who grades it? The student may be perfectly honest, but holds both the pen and the reason to use it.\n\nThe client's system belongs to the client. Its people enter the data, can change it, and gain from how it looks. A credit agency does not care whether Bear Co. has a good year. So the auditor starts out trusting the agency's figures more and does more work on the client's own report. External data still gets a look: some sources are careless, and some are paid for by the client.",
+          "followups": [
+            "What if the client passes along the external data?",
+            "Do strong controls close the gap?",
+            "Which external sources deserve more doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.internal-vs-external-data.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor uses two pieces of data on slow-moving inventory.\n\nThe **ERP report** of units by last sale date comes from Grizzly. The auditor agrees its $7 million total to the ledger, traces 30 items to their last sales invoices, and tests who can change the item dates.\n\nThe **industry price index** comes from a trade publisher that Grizzly has no ties to. The auditor downloads it itself and considers whether the publisher is recognized and how the index is put together. That takes an hour, not two days.\n\nIf Grizzly had emailed the index as a spreadsheet, the auditor would also check it against the publisher's own copy.",
+          "followups": [
+            "Why does the auditor download the index itself?",
+            "What do controls over item dates prevent?",
+            "How would weak access controls change the work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.internal-vs-external-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The effort has to go where the data could have been shaped. If the auditor spends its hours checking a credit agency's report and accepts the client's aging as printed, an accounts clerk who changed due dates to hide old invoices is never caught. The allowance is too low, and lenders see healthier customers than there are.\n\nThe other mistake is to trust anything from outside without thought. A market study that the client paid for looks external, but its author may have been told which answer was wanted.",
+          "followups": [
+            "How does the auditor judge an external source?",
+            "What changed in the PCAOB's rules on external information?",
+            "Which IT general controls matter most here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.internal-vs-external-data.card-plain": 1,
+        "aud-reliability-of-data-and-information.internal-vs-external-data.card-example": 1,
+        "aud-reliability-of-data-and-information.internal-vs-external-data.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.external-source-factors",
+      "hash": "0aaa6cb99761",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.external-source-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you believe an online review, you wonder a few things. Was the reviewer paid by the restaurant? Do they know anything about food? Do other people go by their reviews? And are they reporting what they ate, or guessing what the place is probably like?\n\nThe auditor asks the same of an outside source. The last question is the one most often skipped. \"The stock closed at $40\" is something that happened. \"This bond is worth $97\" may be a computer's best estimate, made from other bonds and somebody's assumptions. Both come from a pricing service, and they deserve different amounts of trust.",
+          "followups": [
+            "How does the auditor check a modeled price?",
+            "Does paying for data make it unreliable?",
+            "What sources count as authoritative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.external-source-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. holds two investments, and a respected pricing service values both.\n\n- **Shares in a large listed company, $2 million.** The price is the exchange's closing price on December 31. It is an observed fact, and the auditor can look it up elsewhere in a minute.\n- **A town's bond that has not traded in eight months, $1.5 million.** The price comes from the service's model.\n\nThe service is independent, competent, and widely used in both cases. Only the fourth factor differs. For the bond, the auditor learns what method and inputs the service used and gets a price from a second source to compare.",
+          "followups": [
+            "What if the two bond prices differ by 6%?",
+            "Is a second pricing service always needed?",
+            "Who chose the assumptions in the model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.external-source-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It came from outside\" can end the questions too early. A company that wants a small inventory reserve can hire a consultant, review the draft, and hand the auditor a demand forecast with an impressive logo on it. On paper that is external evidence. In substance it is management's opinion with a cover page.\n\nAn auditor who accepts it lets old stock stay at full cost. Investors then see assets that will not sell, supported by a report that the company bought. The first factor, independence from the entity, is there to catch exactly this.",
+          "followups": [
+            "How would the auditor learn who paid for a report?",
+            "Can a commissioned report ever be used?",
+            "What makes government statistics more reliable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.external-source-factors.card-plain": 1,
+        "aud-reliability-of-data-and-information.external-source-factors.card-example": 1,
+        "aud-reliability-of-data-and-information.external-source-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.agreeing-to-source-documents",
+      "hash": "c9429c9da891",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.agreeing-to-source-documents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You have a list, and for each line you go and find the paper behind it. Two things can come out. The paper may say something else than the line does, so the line is wrong. Or there may be no paper, or a suspicious one, so the line may be made up.\n\nWhat cannot come out is a paper with no line. You never went looking for those, because you only looked where the list sent you. To learn whether something was left off, you need a different start: the shipping log, the bank statement, or the count of records in the system.",
+          "followups": [
+            "What test would find the missing items?",
+            "Which items should the auditor select?",
+            "Is this the same as vouching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.agreeing-to-source-documents.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. extracts 4,200 purchases for the year. The auditor picks 40 from different months and sizes, plus the 5 largest, and pulls the supplier invoices.\n\nOne line says $8,900 where the invoice says $9,800: digits swapped, a failure of **accuracy**. Another, $26,000 of \"design services\", has an invoice with no tax number, no phone number, and a supplier nobody at Koala can describe. That raises doubt about its **authenticity**.\n\nThe other 43 agree. The auditor still cannot say that all purchases are in the file. For that it compares the file's total and count with the ledger and the purchasing system.",
+          "followups": [
+            "What should the auditor do about the $26,000 item?",
+            "Does one swapped amount mean more testing?",
+            "Why include large items and different periods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.agreeing-to-source-documents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean result here is easily read as \"the data is good\". If the extract silently skipped one of the company's three locations, every invoice the auditor pulled would still match, since it came from the other two. The analysis that follows, however clever, describes two thirds of the business.\n\nCosts or sales at the missing location then go untested, and an owner or lender relies on totals that no one compared with the whole. Knowing what the test does not show is what sends the auditor on to the next one.",
+          "followups": [
+            "Which procedures test an extract's completeness?",
+            "Can an extract be complete but not authentic?",
+            "What counts as an original source document?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.agreeing-to-source-documents.card-plain": 1,
+        "aud-reliability-of-data-and-information.agreeing-to-source-documents.card-example": 1,
+        "aud-reliability-of-data-and-information.agreeing-to-source-documents.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.validating-query-criteria",
+      "hash": "d7f985b3fa71",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask a librarian for \"all the books on bears\" and you get what the search was set to find. If the search covered only the children's section, you get a neat stack that looks complete and is not. Nothing in the stack tells you so.\n\nA query is that search. So before studying the results, the auditor looks at the question that was asked. What did it say? Did it start and stop at the right dates? If I run it myself, do I get the same thing? And what would it have skipped? The last question matters most, because skipped items leave no trace in the results.",
+          "followups": [
+            "Which step finds a missing ledger?",
+            "Does the auditor need to read SQL?",
+            "What are boundary conditions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs a query for all sales returns in Year 2. The auditor checks it.\n\n1. **Logic:** it selects document type \"RET\".\n2. **Boundaries:** the dates run from January 1 to December 30. The last day is missing.\n3. **Reperformance:** the auditor runs it itself, with the date fixed, and gets 41 more returns.\n4. **Exclusions:** Panda has a second type, \"RTX\", for returns by export customers. The query never asked for it. That adds 65 more.\n\nThe first file had 900 returns and looked tidy. The corrected one has 900 + 41 + 65 = 1,006, and many of the added ones cluster at year-end.",
+          "followups": [
+            "How would the auditor discover the \"RTX\" type?",
+            "What do year-end returns suggest about revenue?",
+            "Would a control total have caught this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who wants to hide an entry does not need to delete it. It is enough to hand over a query that does not reach it. An auditor who tests journal entries from a query of the operating ledger alone will never see the closing entries kept in another one, and those are the entries most open to management override.\n\nEvery test done on the extract may be careful, and the conclusion still covers the wrong population. Five minutes with the filter settings protects days of work, and the investors who rely on it.",
+          "followups": [
+            "What if management will not share the query?",
+            "Should the auditor run queries itself?",
+            "How is a filter related to management bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.validating-query-criteria.card-plain": 1,
+        "aud-reliability-of-data-and-information.validating-query-criteria.card-example": 1,
+        "aud-reliability-of-data-and-information.validating-query-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.filtered-disbursements",
+      "hash": "d33f73098b7a",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.filtered-disbursements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The file holds only checks that the bank has already paid. Think about what a company pays that is not on that list: checks mailed last week and not yet cashed, wire transfers, card payments, automatic withdrawals. All of that money left, or is on its way out, and none of it is in the file.\n\nWhat is in the file may be exactly right. The fault is in what it leaves out, and that is what completeness means. Testing it harder will not help. The question put to the system was too narrow, so it has to be asked again.",
+          "followups": [
+            "How does the auditor spot the filter?",
+            "Which payments are riskiest to leave out?",
+            "What would a control total show here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.filtered-disbursements.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s auditor wants to look for duplicate payments and asks for all disbursements for Year 2. The file has 5,100 cleared checks totaling $9 million. Cash payments in the ledger come to $14 million.\n\nThe auditor opens the query and sees the filter: status \"cleared\", type \"check\". Left out are $4.7 million of wires and $300,000 of checks still outstanding at year-end.\n\nCub removes both filters and reruns it, and the new file totals $9 million + $4.7 million + $0.3 million = $14 million. Only now does the auditor start the duplicate test, and the first match it finds is a wire.",
+          "followups": [
+            "Why would wires carry more fraud risk?",
+            "Does the new total settle completeness?",
+            "What if the query was filtered on purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.filtered-disbursements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Money that leaves by wire leaves fast and is hard to get back, which makes it attractive to a thief. An auditor who tests only cleared checks and reports \"no duplicates, no unusual payees\" has looked away from the riskiest payments without knowing it.\n\nOutstanding checks matter in another way. Checks written and recorded in December but held in a drawer until January make payables look smaller than they are, and they would never appear in a file of cleared items. The owners believe that all payments were reviewed when a good part never was.",
+          "followups": [
+            "How do held checks distort the balance sheet?",
+            "What criteria should the corrected query use?",
+            "Which attribute would altered payees affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.filtered-disbursements.card-plain": 1,
+        "aud-reliability-of-data-and-information.filtered-disbursements.card-example": 1,
+        "aud-reliability-of-data-and-information.filtered-disbursements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.control-totals",
+      "hash": "219ede77122e",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.control-totals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You move house with 60 boxes. When the truck arrives you count the boxes and get 60. That tells you that nothing fell off and no stranger's box got on. It does not tell you whether the plates inside are broken.\n\nCopying data out of a system is the same kind of move. The auditor counts the records and adds up the dollars at both ends. If both agree, the copy came across whole. Whether each record is right, or was right before the move, is a different question that needs a look inside the boxes.",
+          "followups": [
+            "Why check both totals and not just one?",
+            "What if the difference is tiny?",
+            "What does a hash total add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.control-totals.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor pulls Bear Co.'s sales invoices for Year 2.\n\n| | Extract | Bear's records |\n|---|---|---|\n| Dollar total | $31,640,000 | $31,640,000 |\n| Record count | 12,406 | 12,407 |\n\nThe dollars agree and the count does not. One record is missing, and with the dollars equal, it is probably for $0. It turns out to be a replacement shipment billed at no charge, and the export skipped lines with a zero amount.\n\nThat matters here. The auditor was planning to look for shipments sent without a charge, and the export had dropped exactly that kind. It has the file run again.",
+          "followups": [
+            "Could a missing and a doubled record offset each other?",
+            "What would a dollar difference alone suggest?",
+            "Where does the source system's count come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.control-totals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Exports fail without saying so. A file stops at row 65,000, a location's data does not load, a filter from last year is still on. The analysis runs anyway and produces confident charts.\n\nIf nobody compares totals, the auditor may conclude that there were no duplicate payments when a fifth of the payments were never in the file. The client's money goes on leaking, and the owners were told that all of it was tested. The comparison takes minutes. Finding out in March, after the work is finished, means doing it all again.",
+          "followups": [
+            "What if the general ledger itself is wrong?",
+            "When should this comparison be done?",
+            "Which completeness tests go further than totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.control-totals.card-plain": 1,
+        "aud-reliability-of-data-and-information.control-totals.card-example": 1,
+        "aud-reliability-of-data-and-information.control-totals.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.hash-total",
+      "hash": "93f773d632c1",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.hash-total.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Adding up vendor numbers sounds silly. Vendor 4417 plus vendor 5203 is not the amount of anything. But the sum works like a seal on an envelope. Compute it before the file travels and again after. If the two sums differ, something inside changed on the way.\n\nIt covers a spot that the ordinary checks miss. Switch a $5,000 payment from one vendor to another and there are still as many payments, for as many dollars. Only the vendor number is different, so only a sum of vendor numbers notices.",
+          "followups": [
+            "What should the auditor do when hash totals differ?",
+            "Which fields are good for a hash total?",
+            "Can a hash total miss a change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.hash-total.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s payables system shows three payments, and so does the auditor's extract:\n\n| Payment | System vendor | Extract vendor | Amount |\n|---|---|---|---|\n| 1 | 2041 | 2041 | $10,000 |\n| 2 | 3310 | 3870 | $25,000 |\n| 3 | 1125 | 1125 | $15,000 |\n\nBoth have three records and a total of $50,000. But the vendor numbers add up to 2041 + 3310 + 1125 = 6476 in the system and 2041 + 3870 + 1125 = 7036 in the extract. The hash totals differ by 560, so the auditor compares the records and finds payment 2.",
+          "followups": [
+            "Which vendor number should the auditor believe?",
+            "Could an honest error explain the change?",
+            "How would this work with 6,000 payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.hash-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who diverts a payment wants everything else to look normal. The amount stays, the count stays, and a file with one vendor number altered passes the usual two checks. The auditor then tests whether vendors are approved, using a file in which the odd one has been replaced by a good one.\n\nThe stolen money shows up as a normal cost, and the real supplier is still waiting to be paid. A sum that means nothing in itself takes seconds to compute and tells the auditor that the file is not the one the system holds.",
+          "followups": [
+            "How do companies use hash totals in batch controls?",
+            "Does a matching hash total mean the data is right?",
+            "Who might be able to change an extract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.hash-total.card-plain": 1,
+        "aud-reliability-of-data-and-information.hash-total.card-example": 1,
+        "aud-reliability-of-data-and-information.hash-total.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.completeness-tests",
+      "hash": "1a6366f8e5ae",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.completeness-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine checking that a diary is whole. You look at the first and last dates: does it cover the full year? You look at the page numbers: does it jump from 41 to 45? Then you hold it against something else, such as a calendar on the wall: was there an event that the diary never mentions?\n\nEach check catches a different kind of loss: an end cut off, a page torn out, a thing never written down. The last is the most powerful, because it does not depend on the diary at all.",
+          "followups": [
+            "Which test finds sales never invoiced?",
+            "What does a duplicate number suggest?",
+            "Why aren't record counts enough on their own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.completeness-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. gives the auditor its shipping records for Year 2.\n\n- **Dates:** the first record is January 2 and the last is December 19. The warehouse was open until December 31. Twelve days are missing.\n- **Sequence:** the documents run from 7001 to 9480, but 8200 through 8206 are absent. Seven shipments need an explanation.\n- **Cross-reference:** the freight company's bills show a delivery on August 14 that has no Kodiak document at all.\n\nThe first two problems were visible inside Kodiak's own file. The third could be found only by bringing in someone else's.",
+          "followups": [
+            "How could seven missing documents be innocent?",
+            "What might the unrecorded August delivery mean?",
+            "What other independent sources could be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.completeness-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missing record does not announce itself. Totals may still agree if the ledger was built from the same incomplete file, or if one error hides another. So a store owner who pockets cash by voiding invoices, or a company that keeps December's returns out of the data, gets past an auditor who checks only the totals.\n\nWhat slips through is usually income or debts that nobody recorded, and that hurts whoever relies on the balance: a tax agency, a partner sharing profits, a lender. A jump in the numbers is often the only sign.",
+          "followups": [
+            "What if documents are not prenumbered?",
+            "How should the auditor follow up a gap?",
+            "Which assertion do these tests support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.completeness-tests.card-plain": 1,
+        "aud-reliability-of-data-and-information.completeness-tests.card-example": 1,
+        "aud-reliability-of-data-and-information.completeness-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.sequence-gap-count",
+      "hash": "1ec5ba7aa183",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.sequence-gap-count.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Prenumbered invoices are like numbered tickets at a coat check. Each number was printed once, so each has to be somewhere: used, spoiled, or lost. If the range has room for 350 and you hold 346, then 4 are unaccounted for.\n\nThe count has one catch. When you subtract the first number from the last, you get the distance between them, not how many there are. Tickets 1 through 3 are three tickets, though 3 - 1 is only 2. You have to add one so that the first ticket is counted too.",
+          "followups": [
+            "How does the auditor find which four are missing?",
+            "What if some numbers appear twice?",
+            "Who should explain a voided invoice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.sequence-gap-count.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count how many invoices the range should hold.** Both end numbers were issued, so subtract and add 1: 3350 - 3001 + 1 = 350.\n2. **Compare with what the extract holds.** 350 - 346 = 4, so **4 invoices are missing**.\n\nThe usual slip is to leave out the + 1. That gives 349 expected and 3 missing, and the auditor would stop looking one invoice too soon.\n\nThe arithmetic also assumes that the 346 records are all different numbers. If one invoice appears twice, only 345 numbers are present and 5 are missing. So the auditor looks for duplicates along with the gaps.",
+          "followups": [
+            "What are the three likely causes of a gap?",
+            "What evidence supports a voided invoice?",
+            "How would I count two separate ranges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.sequence-gap-count.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Four invoices sound trivial. Each is a sale that may have happened, with goods gone and perhaps cash collected, and no entry in the books. A clerk who skims cash removes the invoice as well, and the skipped number is the trace left behind.\n\nAn auditor who miscounts, or shrugs at the gap, signs statements in which sales are too low and lets the theft go on another year at the owner's expense. The answer may be harmless, such as four voided forms in a folder. But only someone who counted knows to ask for the folder.",
+          "followups": [
+            "Does a gap always affect completeness of sales?",
+            "What if the extraction itself dropped the invoices?",
+            "How does the auditor test that voids are real?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.sequence-gap-count.card-plain": 1,
+        "aud-reliability-of-data-and-information.sequence-gap-count.card-steps": 1,
+        "aud-reliability-of-data-and-information.sequence-gap-count.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.spreadsheet-errors",
+      "hash": "bfe6746b9763",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.spreadsheet-errors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A spreadsheet will show a wrong number as neatly as a right one. The four errors are four ways that a cell stops telling the truth.\n\nSomeone types a number where a formula used to be, and it never changes again. Someone adds rows at the bottom and the sum does not reach them. Someone uses last year's file and forgets to change the interest rate. Someone moves another file, and this one keeps showing the old figure.\n\nNone of them causes an error message. In an accounting system, few people can change the calculation. In a spreadsheet, anyone who opens it can.",
+          "followups": [
+            "How does the auditor detect a hard-coded value?",
+            "What controls can a company put over spreadsheets?",
+            "Which of these errors is easiest to miss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.spreadsheet-errors.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. calculates its warranty accrual in a spreadsheet: sales by product times an expected claim rate.\n\nThe auditor clicks through the cells.\n\n- The total adds rows 5 to 24, but a new product was added in row 25, with $30,000 of expected claims: a **formula error**.\n- The claim rate for snowplows is 3%, the rate from two years ago. This year's study says 5%, on sales of $1,000,000: a **stale input**.\n\nThe accrual is short by $30,000 + (2% × $1,000,000) = $30,000 + $20,000 = **$50,000**. On screen, everything looked finished.",
+          "followups": [
+            "What entry would correct the accrual?",
+            "How would the auditor find the current claim rate?",
+            "Would agreeing the total to the ledger help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.spreadsheet-errors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Estimates often live in spreadsheets: credit losses, warranties, bonuses, leases. These are the numbers with the most judgment in them, and they are kept in the tool with the fewest controls. A sum that stops one row short can leave out a whole customer or a whole building, and the entry goes straight into the ledger.\n\nNobody need have meant any harm. But expenses come out too low, bonuses may be paid on the extra profit, and next year's file starts from this year's mistake. The error is copied along with the format.",
+          "followups": [
+            "Why do system modules have fewer such errors?",
+            "When would a hard-coded value be deliberate?",
+            "Should the auditor rebuild the spreadsheet itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.spreadsheet-errors.card-plain": 1,
+        "aud-reliability-of-data-and-information.spreadsheet-errors.card-example": 1,
+        "aud-reliability-of-data-and-information.spreadsheet-errors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger",
+      "hash": "ab10741f525b",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You ask a friend what time it is, and he says three. Then you ask how he knows, and he says, \"I just told you it was three.\" He agrees with himself. That is not a second opinion.\n\nThe same thing happens when the accountant takes a figure from the spreadsheet and enters it in the ledger. Of course the two match: one was copied from the other. If the spreadsheet was wrong, now both are. To learn anything, the auditor has to go behind the spreadsheet, to the contracts, rates, and formulas that produced the figure.",
+          "followups": [
+            "When does agreeing to the ledger mean something?",
+            "What does recomputing the result involve?",
+            "Who should review the client's spreadsheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s vacation accrual is $265,000 in the ledger and $265,000 in the spreadsheet that HR prepared. A perfect match.\n\nThe auditor adds up the individual employees and gets $295,000. The total cell holds a typed number: someone had entered $265,000 in November and never put the formula back, and three people were added since.\n\nThe payroll accountant had made the ledger entry from that cell. So the match showed only that the accountant copies carefully. The accrual is understated by $295,000 - $265,000 = **$30,000**.",
+          "followups": [
+            "Why might someone type over a formula?",
+            "What inputs would the auditor agree to sources?",
+            "How could Koala have caught this itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Agrees to general ledger\" is one of the most common notes in an audit file, and here it carries almost no information. An auditor who counts it as evidence has tested a number against its own copy, and the estimate behind it, perhaps a loss allowance of several million dollars, goes unexamined.\n\nThe comparison is still worth making for a different reason: it shows that you are testing the schedule that supports the books. It just cannot tell you that the schedule is right. Mixing up the two leaves investors with a figure that nobody checked.",
+          "followups": [
+            "What spreadsheet errors should the auditor look for?",
+            "Does the size of the estimate change the testing?",
+            "How do change controls over the file help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-plain": 1,
+        "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-example": 1,
+        "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.deficient-itgcs",
+      "hash": "1fce9f5ec424",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.deficient-itgcs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the locks on a filing room do not work, you cannot assume that the files inside are as they were left. You still have choices. You can go through the files one by one. You can get copies from someone who kept their own. Or you can stop leaning on those files and find out what you need some other way.\n\nWeak controls over a system leave the auditor in that spot. The data is not necessarily wrong. But the usual reason for trusting it, that only the right people could change it and that programs were tested, is gone.",
+          "followups": [
+            "Which control areas count as IT general controls?",
+            "Does a deficiency mean the data is wrong?",
+            "How does the auditor choose among the three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.deficient-itgcs.card-example.v1",
+          "preset": "card-example",
+          "text": "At Honey Entertainment, two programmers can change ticket prices in the live system with no approval and no log. The auditor had planned a month-by-month analysis of ticket revenue using the system's data.\n\n- **Test the data more:** agree 150 sales, rather than 30, to the scanned tickets and posted prices.\n- **Another source:** get monthly settlements directly from the card processor.\n- **Rely less on it:** drop the analysis and confirm amounts with the ten venues that sold the tickets.\n\nIt picks the second and some of the first, because the processor's figures are independent and cover 95% of sales.",
+          "followups": [
+            "Should the auditor report the deficiency to governance?",
+            "What about the 5% paid in cash?",
+            "What would effective change management look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.deficient-itgcs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One loose control over a system touches every report that comes out of it. If anyone can edit posted invoices, then the aging, the sales by month, and the customer list all carry the doubt at once. An auditor who finds the weakness, writes it up, and then uses the reports as planned has seen the open door and looked no further.\n\nAn altered record could then support a clean opinion on inflated revenue. There is a practical side too: choosing the option early keeps the client from paying for tests on data that will have to be set aside.",
+          "followups": [
+            "Can other controls make up for the deficiency?",
+            "How do IT controls affect tests of automated controls?",
+            "When would the auditor need an IT specialist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.deficient-itgcs.card-plain": 1,
+        "aud-reliability-of-data-and-information.deficient-itgcs.card-example": 1,
+        "aud-reliability-of-data-and-information.deficient-itgcs.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.ai-schedule-failures",
+      "hash": "978e3d6f12d5",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.ai-schedule-failures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give a very fast assistant 240 contracts to summarize. Four things can go wrong, and two of them are not the assistant's fault.\n\nIt may pass over the ones it cannot read, so some are **missing**. It may fill in a term that sounds right and is not there, so some are **wrong**. After it is done, someone may change its list, so the list is **no longer its work**. And the boss may keep \"correcting\" it in the same direction, so the list **leans** toward what the boss wanted.\n\nThe first two are failures of the tool. The last two are done by people, and new software does nothing to prevent them.",
+          "followups": [
+            "How does the auditor find skipped contracts?",
+            "What do overrides in both directions suggest?",
+            "Do these attributes apply to the auditor's own AI tools?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.ai-schedule-failures.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has an AI tool read 90 loan agreements and list the interest rate and maturity of each. The auditor finds:\n\n- The list has 86 loans. Four agreements were bad scans: **completeness**.\n- One loan shows a \"2% prepayment fee\" that appears nowhere in the contract: **accuracy**.\n- The tool's own log shows a maturity of Year 3 for one loan, but the list says Year 8: someone edited it afterward, so **authenticity**.\n- Management overrode nine classifications, all from current to noncurrent: **management bias**.\n\nThe last two point the same way. Panda has a loan covenant on its current ratio.",
+          "followups": [
+            "Why would Panda want fewer current liabilities?",
+            "What does the auditor do about the 86 good ones?",
+            "How does the run log help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.ai-schedule-failures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The output is fluent and formatted, and that makes people check it less than they would a new hire's draft. If four leases are skipped, liabilities are understated by four leases. If renewal options are always overridden to \"not reasonably certain\", the understatement grows, and nobody at the company feels responsible because \"the system did it\".\n\nNaming the failure tells the auditor where to look. Missing items call for a count against the contract files, invented terms for reading contracts, edits for the tool's log, and one-way overrides for a talk about motive. One general check would miss most of them.",
+          "followups": [
+            "What if the tool's logic cannot be explained?",
+            "Who should review the output at the client?",
+            "Is AI output internal or external evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.ai-schedule-failures.card-plain": 1,
+        "aud-reliability-of-data-and-information.ai-schedule-failures.card-example": 1,
+        "aud-reliability-of-data-and-information.ai-schedule-failures.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-reliability-of-data-and-information.automated-matching-tolerance",
+      "hash": "461664b977b8",
+      "answers": [
+        {
+          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cashier who is told, \"Do not bother me about anything under $25,\" will never bother you. That is fine if the drawer is $3 over one day and $4 short the next, since those wash out. It is not fine if the drawer is $20 short every single time.\n\nThe tool has been told the same thing. It drops each small difference and reports that everything matched. Two thousand small shortages in a month become a large one, and the report shows none of it. That they all fall on the same side is the clue that something is causing them.",
+          "followups": [
+            "What could cause differences in one direction?",
+            "Who should be able to change the tolerance?",
+            "Does a tolerance of zero solve the problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Multiply how many differences the tool passed over by their average size: 2,000 × $20 = **$40,000** for the month.\n\nThe direction decides how to read that figure. If the differences ran both ways, about half up and half down, they would largely cancel: (1,000 × $20) - (1,000 × $20) = $0 net. Here they all run the same way, so nothing cancels and the full $40,000 is a possible misstatement. If every month looked like this one, a year would come to 12 × $40,000 = $480,000.\n\nThe slip is to compare one $20 difference with materiality. The total is what counts.",
+          "followups": [
+            "How does the auditor get the total cleared?",
+            "Should this be treated as a likely misstatement?",
+            "Would the reconciliation report show any of this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean automated reconciliation stops people from asking. Suppose that a card processor keeps an extra $20 on certain sales, or an employee skims just under the limit. Either can run for years, because the tool was set to call it a match. The company pays, and its books show more cash or revenue than it received.\n\nThe person who sets the tolerance also decides what everyone else gets to see. That is why the auditor asks who can change it, and adds up what was cleared rather than reading only what was left over.",
+          "followups": [
+            "What else should the auditor check in the reconciliation?",
+            "How large a tolerance is reasonable?",
+            "Could someone raise the tolerance to hide an error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-plain": 1,
+        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-steps": 1,
+        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-matters": 1
+      }
+    }
+  ]
+}

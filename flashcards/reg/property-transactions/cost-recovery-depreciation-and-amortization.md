@@ -322,7 +322,7 @@ Section 197 intangibles: period, and what is left out
 
 **15 years**, straight-line, from the month of acquisition. Includes goodwill, customer lists, trademarks, franchises, and covenants not to compete, however short their own term.
 
-**Left out:** self-created intangibles and off-the-shelf software.
+**Left out:** most self-created intangibles, such as a patent the taxpayer develops, and off-the-shelf software.
 
 ## section-197-amortization
 title: First-year amortization of goodwill

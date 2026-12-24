@@ -1,0 +1,1274 @@
+{
+  "chapter": "bar-consolidated-financial-statements",
+  "cards": [
+    {
+      "question": "bar-consolidated-financial-statements.controlling-financial-interest",
+      "hash": "0dc8caaa4703",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.controlling-financial-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One company adds another's accounts to its own when it is in charge of it. The question is how you can tell who is in charge.\n\nUsually you count votes. Whoever holds more than half picks the board, and the board runs the company. But some entities are set up so that the votes decide little, and a contract hands the real decisions to someone else. For those, you ask who calls the shots and who stands to win or lose. The two routes look different, but they end in the same place: the one in charge consolidates.",
+          "followups": [
+            "Which of the two routes do I check first?",
+            "Can two companies both control the same entity?",
+            "What does consolidating actually involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.controlling-financial-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is involved with two entities.\n\n- **Cub Co.**, an ordinary manufacturer. Bear Co. owns 65% of the voting shares, so it controls Cub through **votes** and consolidates it.\n- **Den Leasing LLC**, set up with very little equity. Bear Co. owns only 10% of it, but it chooses which assets Den buys and leases, and it guarantees most of Den's debt. It has the **power and the exposure**, so it consolidates Den as well.\n\nJudged by shares alone, Den would look like a small investment. Judged by who runs it and who pays if it fails, it belongs in Bear Co.'s statements.",
+          "followups": [
+            "What makes Den a variable interest entity?",
+            "Who are the noncontrolling owners in each case?",
+            "What if Bear Co. guaranteed the debt but decided nothing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.controlling-financial-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting votes alone leaves a way out. A company can create an entity, hand 90% of the shares to a friendly investor, and still run it and guarantee its loans. The debt stays off the company's balance sheet although it will have to pay if things go wrong.\n\nLenders and shareholders have been badly hurt that way: they believed that a company owed far less than it did. The second route closes the gap by following power and risk, so debt that a company will really have to answer for shows up in its own statements.",
+          "followups": [
+            "What counts as a variable interest?",
+            "What must a company disclose if it does not consolidate?",
+            "Why do nonsubstantive votes make an entity a VIE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.controlling-financial-interest.card-plain": 1,
+        "bar-consolidated-financial-statements.controlling-financial-interest.card-example": 1,
+        "bar-consolidated-financial-statements.controlling-financial-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.consolidation-model-order",
+      "hash": "c400652ed8be",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.consolidation-model-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you count votes, make sure that the votes mean something. That is all the first step does.\n\nIn a variable interest entity, the owners have put in too little money, or lack real power, or do not bear the results. Counting their votes would tell you who owns the paper, not who is in charge. So you ask about that first. If the entity turns out to be ordinary, votes are a good guide after all, and you go on to the majority test.",
+          "followups": [
+            "What are the signs of a VIE?",
+            "What if the entity is a VIE but I lack power?",
+            "Are any organizations exempt from the VIE model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.consolidation-model-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owns 70% of the voting shares of a company that buys and collects receivables. Its equity is only 3% of its assets. Polar Inc. guarantees its debt, decides which receivables it buys, and runs the collections.\n\n**VIE model first:** the equity is too thin to carry the business without Polar's guarantee, so the entity is a VIE. Polar has both the power and the exposure, so **Polar consolidates**.\n\nHad you started with the votes, you would have stopped at Grizzly's 70% and put the entity in the wrong company's statements.",
+          "followups": [
+            "What does Grizzly report instead?",
+            "Would 15% equity have changed the answer?",
+            "How does Polar present Grizzly's 70%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.consolidation-model-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Start with the vote and a majority owner consolidates an entity it does not run, while the company that does run it, and has guaranteed its debts, reports nothing. Two sets of statements are wrong at once. One company looks too large and too indebted, and the other hides the debt it may have to pay.\n\nA bank lending to the second company would be the one to suffer. It would set its terms on a balance sheet that leaves out the borrower's biggest risk. Testing for a VIE first makes sure the votes are worth counting before anyone relies on them.",
+          "followups": [
+            "When is a VIE's status looked at again?",
+            "What if no one is the primary beneficiary?",
+            "Does the VIE model apply to not-for-profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.consolidation-model-order.card-plain": 1,
+        "bar-consolidated-financial-statements.consolidation-model-order.card-example": 1,
+        "bar-consolidated-financial-statements.consolidation-model-order.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.voting-interest-threshold",
+      "hash": "8ae4aa9846d4",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.voting-interest-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With exactly half the votes, you can stop anything but force nothing. If your partner disagrees, neither of you wins. That is influence, and plenty of it, but it is not control, and consolidation is only for control.\n\nSo the line falls just past the middle: more than 50%. In an even split, each partner usually keeps the venture on one line, as an investment, and picks up its share of the profit.",
+          "followups": [
+            "What does the equity method record each year?",
+            "What if one partner had a tie-breaking vote?",
+            "What if the joint venture were a VIE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.voting-interest-threshold.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries and Koala Co. each own 50% of a bottling venture, which is not a VIE. This year it has sales of $900,000 and net income of $200,000.\n\nNeither partner consolidates. Under the equity method, each reports 50% × $200,000 = **$100,000** as its share of the venture's income, and none of the $900,000 of sales.\n\nIf Panda bought enough shares to hold 51%, and Koala kept no special rights over ordinary decisions, Panda would bring in all $900,000 of sales and every asset and debt, with Koala's 49% shown as a noncontrolling interest.",
+          "followups": [
+            "What rights could stop Panda from consolidating at 51%?",
+            "How would Koala account for its 49%?",
+            "What if Panda's 50% became 49%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.voting-interest-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner that consolidated at 50% would report sales, assets, and debts that it cannot direct on its own. Revenue would jump, and an investor might credit the company with a size it does not have.\n\nThe rule can also be used the other way, so readers should know it. Companies sometimes choose an even split on purpose, because the venture's debt then stays off both partners' balance sheets. A lender who sees a 50% investment should ask how much the venture owes and whether the partner has guaranteed any of it.",
+          "followups": [
+            "Would guaranteeing the venture's debt change the analysis?",
+            "Can shared control mean that nobody consolidates?",
+            "When does a majority owner not consolidate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.voting-interest-threshold.card-plain": 1,
+        "bar-consolidated-financial-statements.voting-interest-threshold.card-example": 1,
+        "bar-consolidated-financial-statements.voting-interest-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.ownership-thresholds",
+      "hash": "7f6a2fd4cb86",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.ownership-thresholds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The more of a company you own, the more say you have in it, and the accounting follows the say.\n\nA small stake is just an investment you could sell, so you show what it is worth. A middling stake lets you sway decisions, so you record your share of what the company earns. Past half, you run it, so you add its accounts to yours. The percentages are a starting guess about how much say you have. Facts can prove the guess wrong.",
+          "followups": [
+            "What facts can rebut the 20% presumption?",
+            "What happens when a stake passes 50%?",
+            "Do these levels apply to a VIE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.ownership-thresholds.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. holds four stakes, none of them in a VIE:\n\n| Company | Votes | Accounting |\n| --- | ---: | --- |\n| Cub Co. | 10% | Fair value |\n| Polar Inc. | 30% | Equity method |\n| Koala Co. | 80% | Consolidate |\n| Grizzly Inc. | 15% | Equity method |\n\nGrizzly is the odd one. At 15%, the usual answer is fair value. But Bear Co. fills two of Grizzly's five board seats and supplies most of its materials, so it does have significant influence. The facts overcome the presumption.",
+          "followups": [
+            "What could make the 30% stake fair value instead?",
+            "What could stop Bear Co. from consolidating Koala?",
+            "What changes if Bear Co. sells half of Koala?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.ownership-thresholds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The method decides what reaches income. Suppose a company you own 25% of earns $400,000 and its share price falls. Under the equity method, you report $100,000 of income. Under fair value, you report a loss. Same investment, opposite signs.\n\nTreating the percentages as fixed limits invites games, such as buying 19.9% to stay clear of a troubled company's losses while still steering it. An investor who sees a stake sitting just under a line should ask how much influence the holder really has.",
+          "followups": [
+            "How does losing control change the accounting?",
+            "Why is 50% exactly not enough to consolidate?",
+            "Which model comes before these percentages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.ownership-thresholds.card-plain": 1,
+        "bar-consolidated-financial-statements.ownership-thresholds.card-example": 1,
+        "bar-consolidated-financial-statements.ownership-thresholds.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary",
+      "hash": "3d4f2c23b717",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning 75% gives you control of all of the company, not three quarters of it. You decide what happens to every truck and every loan, so every truck and every loan goes in.\n\nThe same thinking applies to dealings between the two companies. Seen from outside, they are one business, and a business cannot owe itself money or sell to itself, so all of that comes out. The outsiders' quarter is then shown as their claim on the result: a line in equity and a share of the profit.",
+          "followups": [
+            "Where does the noncontrolling interest appear?",
+            "How is the outsiders' share of a loss handled?",
+            "When would a 75% owner not consolidate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns 60% of Cub Co. Leaving out its investment in Cub, Polar has assets of $1,000,000, including $50,000 that Cub owes it. Cub has assets of $400,000 and earns $80,000 this year.\n\n- **Assets:** $1,000,000 + $400,000 - $50,000 = **$1,350,000**. All of Cub's assets are in, and all of the $50,000 is out, not 60% of either.\n- **Income:** all $80,000 goes into consolidated net income, of which 40% × $80,000 = **$32,000** is attributed to the noncontrolling interest.",
+          "followups": [
+            "What happens to the $50,000 that Cub owes?",
+            "How much of the $80,000 belongs to Polar?",
+            "What if Polar had sold goods to Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bringing in only 75% would hide a quarter of the subsidiary's debts, although the parent controls the company that owes them. Its creditors, and the bank that lends to the group, would see a lighter load than the real one.\n\nEliminating only 75% of sales between the two would be worse. The group could raise its revenue simply by passing goods back and forth, and the leftover 25% would look like sales to customers. Taking out everything leaves only what outsiders paid, which is the figure investors care about.",
+          "followups": [
+            "What are elimination entries?",
+            "Does the noncontrolling interest share in comprehensive income?",
+            "How are foreign subsidiaries brought in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-plain": 1,
+        "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-example": 1,
+        "bar-consolidated-financial-statements.consolidating-a-partly-owned-subsidiary.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.protective-vs-participating",
+      "hash": "e47e490afbab",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.protective-vs-participating.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture two housemates, one of whom owns most of the house. A right to stop the big owner from selling it or tearing down a wall is self-defense: it protects your stake, and the big owner still runs the place day to day. That is a protective right.\n\nA right to approve the grocery budget and choose the cleaner is different. Now nothing ordinary happens without you, so you are running the place together. That is a participating right, and the majority owner is no longer in sole control.",
+          "followups": [
+            "What makes a participating right substantive?",
+            "What accounting does the majority owner use instead?",
+            "Is the pricing of deals with the owner protective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.protective-vs-participating.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owns 70% of Panda Industries, which is not a VIE. A private investor owns the other 30%.\n\n- **First version:** the investor must approve any sale of Panda's headquarters and any new class of shares. Those are rare, fundamental steps, so the rights are **protective**. Grizzly consolidates Panda.\n- **Second version:** the investor must also approve the yearly capital budget and the chief executive's pay. Those come up in the ordinary course of business, so the rights are **participating**. Grizzly does not consolidate, and it usually applies the equity method.\n\nIts 70% is the same in both.",
+          "followups": [
+            "What if the investor would never realistically use the right?",
+            "Which statements change if Grizzly stops consolidating?",
+            "Would approving a merger change the first version?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.protective-vs-participating.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take a 70% owner whose partner can veto the budget. If it consolidates, investors see all of the venture's revenue, assets, and debts in its statements, and assume it can direct them. When the partner blocks an expansion, or a dividend that lenders were counting on, they learn otherwise.\n\nThe opposite mistake hides things. A company that treats a harmless veto over mergers as shared control keeps a subsidiary's debt off its balance sheet when it runs the business alone. Reading the shareholder agreement, not only the percentages, is what keeps both errors out.",
+          "followups": [
+            "What are other examples of protective rights?",
+            "When else does a majority owner lack control?",
+            "Does the VIE model consider these rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.protective-vs-participating.card-plain": 1,
+        "bar-consolidated-financial-statements.protective-vs-participating.card-example": 1,
+        "bar-consolidated-financial-statements.protective-vs-participating.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.rights-classification",
+      "hash": "5ccc31c0e3c4",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.rights-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort the rights by how often they come up. A budget is approved every year, and managers are hired, paid, and replaced as a matter of course. If the other owners must agree to those, they are helping to run the company.\n\nA merger or a new issue of shares happens rarely, and it can change what an owner has. Needing the others' approval there is only a safeguard, like a lock on the front door. It keeps something bad from happening, but it does not decide anything about daily business.",
+          "followups": [
+            "What if they could veto only the operating budget?",
+            "Is approving a charter amendment protective?",
+            "What does the majority owner do in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.rights-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. owns 55% of Koala Co., which is not a VIE. The other owner's approval is needed to:\n\n- change Koala's articles of incorporation: **protective**, a fundamental change\n- hire or dismiss the chief executive: **participating**, since choosing management is part of running the business\n- set the prices Kodiak charges Koala for supplies: **protective**, a guard against the majority owner helping itself\n\nOne substantive participating right is enough. Because of the second, Kodiak does not control Koala alone. It usually applies the equity method instead of consolidating.",
+          "followups": [
+            "What if the hiring right cost too much to use?",
+            "What if the second right were removed next year?",
+            "Why is related pricing a protective matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.rights-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label on one clause can move an entire company on or off a balance sheet. Misread a budget veto as routine protection, and the 55% owner reports all of a company it cannot run alone: its sales, its assets, and its loans.\n\nThat misleads lenders in particular. They may count on the subsidiary's cash to repay the parent's debt, when the other owner could refuse the budget that would release it. A CPA who reads each right and asks \"is this an ordinary decision?\" finds the problem before the statements go out.",
+          "followups": [
+            "Which rights over asset sales are protective?",
+            "How do these rights differ from shared power?",
+            "What happens if control is lost partway through?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.rights-classification.card-plain": 1,
+        "bar-consolidated-financial-statements.rights-classification.card-example": 1,
+        "bar-consolidated-financial-statements.rights-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.majority-owner-does-not-consolidate",
+      "hash": "28a852ddf73f",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.majority-owner-does-not-consolidate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning most of the shares normally puts you in charge, but it is being in charge that counts, and the two can come apart.\n\nIn one case, the smaller owners have a real say in ordinary decisions, so you cannot act without them. In the other, the company is in bankruptcy, and a court now stands over it. You still own the shares, but you cannot tell the company what to do. Either way, you have an investment and not a company that you run.",
+          "followups": [
+            "What accounting replaces consolidation here?",
+            "Do protective rights have the same effect?",
+            "Can the majority owner consolidate again later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.majority-owner-does-not-consolidate.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns 80% of Cub Co. and has always consolidated it. Cub runs out of cash and files for bankruptcy. From then on, large decisions, such as which debts to pay or which plants to sell, need the court's approval.\n\nBear Co. still holds 80% of the votes, but control no longer rests with it. It **deconsolidates** Cub: Cub's assets, debts, and noncontrolling interest leave the consolidated balance sheet, and a gain or loss goes to net income. Bear Co. keeps an investment, measured at first at its fair value.",
+          "followups": [
+            "How is the gain or loss worked out?",
+            "What if Cub leaves bankruptcy with Bear Co. in charge?",
+            "Are Cub's debts now Bear Co.'s problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.majority-owner-does-not-consolidate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A parent that kept consolidating a bankrupt subsidiary would report cash and buildings that it cannot reach, since a court is holding them for the subsidiary's own creditors. The parent's lenders might count on assets that will never come their way.\n\nJoint control by agreement misleads in a quieter way. The statements would suggest that the 60% owner can use the venture's cash whenever it likes. In fact a partner has to agree to the budget first. In both cases, the reader needs to see one investment line instead of a set of assets the owner does not command.",
+          "followups": [
+            "What makes the other owners' rights substantive?",
+            "Does a loss of control always go through net income?",
+            "How is a retained investment measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.majority-owner-does-not-consolidate.card-plain": 1,
+        "bar-consolidated-financial-statements.majority-owner-does-not-consolidate.card-example": 1,
+        "bar-consolidated-financial-statements.majority-owner-does-not-consolidate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.variable-interest-definition",
+      "hash": "928b6069fdae",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.variable-interest-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who feels it when the entity does well or badly. An owner does: the stake is worth more or less. So does someone who lent it money that would be repaid last, and someone who promised to cover its debts. They all share the entity's ups and downs, so each has a variable interest.\n\nA supplier paid the going price on delivery does not. Its money is the same whether the entity has a good year or a terrible one.",
+          "followups": [
+            "Does having a variable interest mean I consolidate?",
+            "When is a fee arrangement a variable interest?",
+            "Is a guarantee one even if never used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.variable-interest-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Leasing LLC borrows money, buys trucks, and leases them out. Four companies deal with it:\n\n- **Panda Industries** owns some of the equity. It gains or loses with Cub: a variable interest.\n- **Bear Co.** guarantees Cub's bank loan. If the trucks lose value and Cub cannot pay, Bear Co. pays: a variable interest.\n- **Polar Inc.** guarantees that the trucks will be worth at least $200,000 when the leases end. It covers any shortfall: a variable interest.\n- **Koala Co.** washes the trucks for a fixed price at market rates. Cub's fortunes hardly touch it: not one.",
+          "followups": [
+            "Which of the four might have to consolidate Cub?",
+            "What must Bear Co. disclose about its guarantee?",
+            "Would a loan from Koala change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.variable-interest-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is the doorway to the whole VIE analysis. A company that does not see that its guarantee is a variable interest never asks whether the entity is a VIE, or whether it should be consolidating it.\n\nThe cost turns up later. Say a company guarantees $5,000,000 of another entity's debt and mentions it nowhere. If the entity fails, shareholders discover the exposure on the day the bill arrives. Holders that do not consolidate a VIE still have to disclose their maximum exposure to loss, but only if somebody noticed the interest in the first place.",
+          "followups": [
+            "What are the conditions that make an entity a VIE?",
+            "Who ends up consolidating a VIE?",
+            "How is maximum exposure to loss described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.variable-interest-definition.card-plain": 1,
+        "bar-consolidated-financial-statements.variable-interest-definition.card-example": 1,
+        "bar-consolidated-financial-statements.variable-interest-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.vie-conditions",
+      "hash": "9296bde8a1e8",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.vie-conditions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a normal company, the owners put up enough money, make the big decisions, and take the profits and losses. Their votes tell you who is in charge.\n\nEach condition describes a way for that to break down. The owners put in too little to stand on. Or someone else makes the decisions. Or someone else takes the losses and the gains. Or the votes are handed out in a way that hides the party the entity really works for. If any one of these is true, votes are no longer a reliable guide.",
+          "followups": [
+            "How much equity at risk is enough?",
+            "What makes voting rights nonsubstantive?",
+            "If it is a VIE, who consolidates it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Properties LLC owns one apartment building. Its investors put in equity equal to 25% of its assets, which is ample for a building like this, and they take all of the profits and losses.\n\nThe operating agreement, however, gives every decision about leasing, financing, and selling the building to a manager, Grizzly Inc., which owns no equity. The investors can neither overrule Grizzly nor replace it.\n\nThe money is sufficient, and so is the investors' share of the results. But the owners lack **power** over the activities that matter most, and that condition alone makes Koala Properties a **VIE**.",
+          "followups": [
+            "Would Grizzly be the primary beneficiary?",
+            "What if the investors could dismiss Grizzly at will?",
+            "Would 25% of assets always be enough equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss the condition and you fall back on votes, in an entity built so that votes mislead. The company that runs it and backs its debt then reports nothing, and its balance sheet shows neither the borrowed money nor the assets bought with it.\n\nInvestors in the company with the guarantee are the ones exposed, since they would learn of the debt only when the entity could not pay it. Checking all four conditions matters because a deal can look sound on one, such as plenty of equity, and fail on another.",
+          "followups": [
+            "When is an entity's VIE status reconsidered?",
+            "What does an interest holder disclose?",
+            "Do private companies have an exception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.vie-conditions.card-plain": 1,
+        "bar-consolidated-financial-statements.vie-conditions.card-example": 1,
+        "bar-consolidated-financial-statements.vie-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.equity-at-risk-exclusions",
+      "hash": "5385d36194e0",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.equity-at-risk-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Equity is meant to be the owners' own money, first in line to be lost. So look at where the money came from.\n\nIf the entity lent the investor the cash, or handed it back as a fee, the investor has nothing at stake. It is like a store that lends a shopper $20 and then counts the $20 as a sale. The balance sheet shows equity, but nobody outside the entity would absorb a loss. Votes are beside the point here. What counts is whether the owner really gains and loses.",
+          "followups": [
+            "What if an unrelated bank lent the investor the money?",
+            "How much equity at risk is presumed too little?",
+            "Do nonvoting shares count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.equity-at-risk-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Ventures LLC reports equity of $500,000 from two investors.\n\n- **Panda Industries** put in $300,000 of its own cash for units that carry no votes but share fully in profits and losses. All **$300,000** counts.\n- **Cub Co.** put in $200,000, and Den paid it a $120,000 fee when it invested. Only $200,000 - $120,000 = **$80,000** counts.\n\nEquity at risk is $300,000 + $80,000 = **$380,000**, not $500,000. If Den's total assets are $4,000,000, that is 9.5%, below the 10% line, although the reported 12.5% looked safe.",
+          "followups": [
+            "What does falling below 10% mean for Den?",
+            "Can Den still show that $380,000 is enough?",
+            "What if Den had lent Cub the money instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.equity-at-risk-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the exclusion, anyone could make a thin entity look well funded. It lends its investors the purchase price, reports \"equity\" of 15%, and passes the test, though no one has risked a dollar. The sponsor that really carries the risk then keeps the entity's debt off its own balance sheet.\n\nWhen the losses come, they go through that equity at once, because the only asset behind it is a loan to the owners themselves. Lenders who relied on the 15% find that there was no cushion, and the sponsor's shareholders find a debt they had never heard of.",
+          "followups": [
+            "How does a guarantee show that equity is too thin?",
+            "Is 10% of assets always enough?",
+            "When would the equity at risk be measured again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.equity-at-risk-exclusions.card-plain": 1,
+        "bar-consolidated-financial-statements.equity-at-risk-exclusions.card-example": 1,
+        "bar-consolidated-financial-statements.equity-at-risk-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.equity-at-risk-computation",
+      "hash": "180ce6b24818",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The entity says it has $600,000 of owners' money. But it lent $150,000 of that to an investor, so that part is only the entity's own money going around in a circle. The owners really stand to lose $450,000.\n\nAgainst $5,000,000 of assets, that is a thin cushion: a drop of 9% in what the assets are worth would use it up. The rule presumes that anything under 10% is too thin to stand alone, so someone else must be bearing the risk, and the entity is treated as a VIE unless it can show otherwise.",
+          "followups": [
+            "How could the entity show that 9% is enough?",
+            "Who would have to consolidate it?",
+            "Why isn't 10% a safe harbor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out equity that is not at risk.** The entity financed $150,000 of it, so $600,000 - $150,000 = $450,000.\n2. **Compare it with total assets.** $450,000 ÷ $5,000,000 = 9%.\n3. **Apply the presumption.** 9% is less than 10%, so the equity is **presumed insufficient**, and the entity is a VIE unless it can show otherwise.\n\nThe slip is to use the reported equity: $600,000 ÷ $5,000,000 = 12%, which looks fine. A second slip is to stop thinking at 10%. An entity with risky assets may need far more than that.",
+          "followups": [
+            "What if the $150,000 loan came from a bank?",
+            "What evidence can overcome the presumption?",
+            "What are the other conditions for a VIE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two percentages lead to two different balance sheets. At 12%, everyone counts votes, and a company that guarantees the entity's debt may report nothing. At 9%, the entity is presumed to be a VIE, and that company may have to bring in all $5,000,000 of assets and the debt that goes with them.\n\nSo a $150,000 loan, buried in the entity's records, can decide whether millions in borrowing reach the public. An accountant who takes the equity figure from the balance sheet, without asking how investors paid for it, would miss it, and lenders would pay for the mistake.",
+          "followups": [
+            "What else is excluded besides loans to investors?",
+            "Who is the primary beneficiary of a VIE?",
+            "Do later losses change the entity's VIE status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.equity-at-risk-computation.card-plain": 1,
+        "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps": 1,
+        "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.primary-beneficiary-tests",
+      "hash": "2588f35b2fb4",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.primary-beneficiary-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are looking for the party that acts like an owner, and an owner does two things: makes the decisions that count, and lives with the results.\n\nA hired manager on a flat fee decides but does not suffer. A lender who guarantees the debt may suffer but does not decide. Neither is acting as an owner. Only someone who does both treats the entity's business as its own, so only that party puts it in its statements.",
+          "followups": [
+            "Can there be more than one primary beneficiary?",
+            "What if nobody has both characteristics?",
+            "Which activities count as most significant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.primary-beneficiary-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Leasing LLC is a VIE that owns delivery trucks.\n\n- **Koala Co.** picks the trucks and the customers for a flat market fee. It has **power** but no significant share of losses or benefits.\n- **Polar Inc.** guarantees most of Cub's debt but has no say in how it is run. It has **economics** but no power.\n\nNeither has both, so neither is the primary beneficiary, and neither consolidates Cub.\n\nNow let Koala also hold a large loan to Cub that would be repaid last. It could absorb significant losses as well, so **Koala** becomes the primary beneficiary and consolidates all of Cub.",
+          "followups": [
+            "What would Polar still have to disclose?",
+            "What if Koala and Polar had to agree on everything?",
+            "Does it matter who owns Cub's equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.primary-beneficiary-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use only one test and the entity lands in the wrong place. With power alone, every hired manager would report its clients' assets as its own. With risk alone, a passive guarantor would consolidate a business it cannot steer.\n\nAsking for both puts the assets and debts with the party that can do something about them and will pay if it does badly. For that company's shareholders, this is the information they need: what management is in charge of, and what it could cost them. How many shares the company holds tells them much less.",
+          "followups": [
+            "How often is the primary beneficiary reassessed?",
+            "What does the primary beneficiary show separately?",
+            "How does shared power affect this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.primary-beneficiary-tests.card-plain": 1,
+        "bar-consolidated-financial-statements.primary-beneficiary-tests.card-example": 1,
+        "bar-consolidated-financial-statements.primary-beneficiary-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.who-consolidates-the-vie",
+      "hash": "5ff8bc8e8d2a",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.who-consolidates-the-vie.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Polar owns most of the shares, yet it has no say in how the business runs. Its 80% entitles it to a share of the results, but not to run the operation.\n\nPanda owns next to nothing on paper. But Panda makes the decisions that drive the results, and if the business cannot pay its debts, Panda pays most of them. In a VIE, that is what being in charge looks like. So Panda adds all of the entity's assets and debts to its own, and Polar's 80% shows up there as the outsiders' share.",
+          "followups": [
+            "What does Polar record for its 80%?",
+            "What if Panda gave no guarantee?",
+            "How much of the VIE's assets does Panda include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.who-consolidates-the-vie.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Finance LLC, a VIE, buys car loans. Grizzly Inc. put in 98% of its small amount of equity and makes no decisions. Bear Co. owns the other 2%, chooses which loans Den buys, runs the collections, and holds notes that absorb losses as soon as the equity is gone.\n\n**Bear Co. consolidates Den.** It directs the activities that matter most, and its notes could cost it a significant amount. It brings in 100% of Den's loans and debt, not 2%, and shows Grizzly's equity as a noncontrolling interest.",
+          "followups": [
+            "What would Grizzly disclose?",
+            "What if Grizzly could veto every loan purchase?",
+            "How are Den's nonrecourse debts presented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.who-consolidates-the-vie.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If ownership decided, Polar would report a business that it does not run, and Panda would report nothing. Panda's lenders could then approve a loan without knowing that Panda stands behind most of the VIE's debt as well.\n\nThis is the case the model was written for. Keeping a tiny stake used to be an easy way to run an operation, back its borrowing, and leave both out of sight. Looking at power and guarantees puts the debt in front of the people who would lose if it went bad: Panda's own investors and creditors.",
+          "followups": [
+            "How does a VIE differ from a voting interest entity?",
+            "Could Panda stop being the primary beneficiary later?",
+            "Is the VIE recorded at fair value at first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.who-consolidates-the-vie.card-plain": 1,
+        "bar-consolidated-financial-statements.who-consolidates-the-vie.card-example": 1,
+        "bar-consolidated-financial-statements.who-consolidates-the-vie.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.variable-interest-not-primary",
+      "hash": "036413b09492",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.variable-interest-not-primary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are tied to an entity's fortunes, but you do not run it, so you do not add it to your books. You do owe your readers a warning.\n\nTwo things go in the notes. First, how you are involved: a loan, a guarantee, a small ownership stake. Second, the most you could lose if everything went wrong. That worst case may be larger than anything on your balance sheet, because a guarantee can cost you money that you have not paid out yet.",
+          "followups": [
+            "How does the primary beneficiary's reporting differ?",
+            "What do I still record for my own interest?",
+            "Must I keep checking whether I am the primary beneficiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.variable-interest-not-primary.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. lent $500,000 to Cub Leasing, a VIE, and guaranteed another $200,000 of its bank debt. Polar Inc. makes Cub's key decisions, holds most of the risk, and consolidates it.\n\nKodiak keeps its $500,000 loan receivable on its books and does not bring in Cub's trucks or debts. In the notes, it describes the loan and the guarantee and gives its **maximum exposure to loss**: $500,000 + $200,000 = **$700,000**.\n\nA reader of the balance sheet alone would have thought that Kodiak had $500,000 at stake.",
+          "followups": [
+            "What if Kodiak took over Cub's decisions?",
+            "Does Polar report Kodiak's loan as a liability?",
+            "Would shared power lead to the same disclosures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.variable-interest-not-primary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A guarantee can leave no trace on the balance sheet until it is too late. Without the disclosure, a company could stand behind $700,000 of another entity's debt, and its own bank would learn of it only when the entity defaulted.\n\nThe maximum figure is useful because it does not depend on management's optimism. It says what could be lost, not what is likely to be. An analyst can set it beside the company's equity and see at once whether one failed entity would be a nuisance or a disaster.",
+          "followups": [
+            "What kinds of interests require these disclosures?",
+            "What if there is no primary beneficiary at all?",
+            "Do these holders also use the equity method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.variable-interest-not-primary.card-plain": 1,
+        "bar-consolidated-financial-statements.variable-interest-not-primary.card-example": 1,
+        "bar-consolidated-financial-statements.variable-interest-not-primary.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.vie-not-a-business",
+      "hash": "0148f863ee91",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.vie-not-a-business.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is the extra value of a going business: its people, its customers, the way it all works together. An entity that only holds a building, or a pool of loans, has none of that.\n\nSo when you first consolidate such an entity, you still list what it has and owes at today's values, and the outsiders' share as well. But if the numbers do not match what you gave, there is no operating business to explain the gap. It goes straight to income, as a gain or a loss.",
+          "followups": [
+            "How do I tell whether the VIE is a business?",
+            "What if the VIE is a business instead?",
+            "Is the noncontrolling interest also at fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-not-a-business.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pays $140,000 for an interest in a VIE that holds one rental building and nothing else, and becomes its primary beneficiary. The building is worth $1,000,000, the mortgage $700,000, and the other owners' interest $180,000.\n\nWhat was given, plus the outsiders' share: $140,000 + $180,000 = $320,000.\nNet assets: $1,000,000 - $700,000 = $300,000.\n\nThe extra $20,000 is a **loss** in this year's income. If the VIE had been a business, the same $20,000 would have been goodwill.",
+          "followups": [
+            "What if Polar had paid only $100,000?",
+            "Why isn't the $20,000 added to the building?",
+            "What happens to the building in later years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-not-a-business.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goodwill stands for future benefits, and most companies never amortize it. Recording it for an entity that only holds a building would create an asset with nothing behind it, and it would keep a loss out of income.\n\nInvestors comparing two property companies would be misled. One that overpaid would look no worse than one that paid a fair price. Taking the difference to income at once shows who struck a good deal and who did not. The rule also stops a company from creating goodwill just by setting up an entity and moving an asset into it.",
+          "followups": [
+            "When does the acquisition method apply to a VIE?",
+            "What makes a set of assets a business?",
+            "Who is the acquirer when a VIE is a business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.vie-not-a-business.card-plain": 1,
+        "bar-consolidated-financial-statements.vie-not-a-business.card-example": 1,
+        "bar-consolidated-financial-statements.vie-not-a-business.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.shared-power",
+      "hash": "b72b17bc8328",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.shared-power.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a decision needs two signatures, neither person has the power to make it. Each can only say no.\n\nThe rule for a VIE works the same way. When every key decision needs the consent of two unrelated companies, neither has power on its own, so neither consolidates, even if both stand to lose a great deal. It changes if they divide the work. Then each does decide something, and you ask whose part does most to make the VIE succeed or fail.",
+          "followups": [
+            "What do the two parties report instead?",
+            "What if the two parties were related?",
+            "How do I pick the most significant activity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.shared-power.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries and Koala Co., which are unrelated, each fund half of Cub Labs, a VIE that develops a new medicine.\n\n- **Joint decisions:** every choice about research, testing, and sales needs both companies' consent. Power is shared, so **neither consolidates** Cub Labs.\n- **Divided work:** Panda directs the research and testing, which decide whether the medicine ever reaches the market. Koala handles payroll and the office. Panda directs the most significant activities and has half of the losses at stake, so **Panda** is the primary beneficiary.",
+          "followups": [
+            "What would Koala disclose in the second case?",
+            "What if Koala directed sales instead of payroll?",
+            "What if Panda had no exposure to losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.shared-power.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wording of one agreement can take a whole entity off everyone's balance sheet. If two partners write \"both must consent\" but one of them in fact decides, the debt disappears from the statements where it belongs.\n\nSo lenders and auditors look past the clause to how decisions are really made. When power truly is shared, readers have to rely on each partner's notes, which describe its involvement and its maximum exposure to loss. Otherwise nobody would report that the entity exists, and each partner's investors would underestimate the risk.",
+          "followups": [
+            "How does shared power compare with a 50-50 joint venture?",
+            "Is the shared-power conclusion ever revisited?",
+            "What are participating rights in a voting entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.shared-power.card-plain": 1,
+        "bar-consolidated-financial-statements.shared-power.card-example": 1,
+        "bar-consolidated-financial-statements.shared-power.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.vie-reassessment-timing",
+      "hash": "5af50d3c99d5",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.vie-reassessment-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two questions here, and they age differently.\n\n\"What kind of entity is this?\" depends on how it was set up, so you settle it at the start and reopen it only when something about the setup changes. A bad year does not count, because losses were always possible. \"Who is in charge of it?\" depends on contracts, guarantees, and who is making decisions, and those can move at any time. So you never stop asking that one.",
+          "followups": [
+            "Which events reopen the question of VIE status?",
+            "Why don't ordinary losses change the status?",
+            "What happens when a new party becomes the primary beneficiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-reassessment-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. invests in Den Holdings in Year 1 and concludes that Den is not a VIE.\n\n- **Year 2:** Den has unexpectedly heavy losses, and its equity falls from $900,000 to $300,000. Losses alone do not reopen the question.\n- **Year 3:** Den takes on a new and much riskier line of business, which raises its expected losses. That is a specified event. Bear Co. looks again and finds that Den is now a VIE, run by another company.\n- **Year 4:** the contract to direct Den's operations passes to Bear Co., which also guarantees its debt. Bear Co. has to notice this whenever it happens, and it consolidates Den from then on.",
+          "followups": [
+            "What if Den had raised new equity in Year 3?",
+            "Who consolidated Den in Year 3?",
+            "Could Den stop being a VIE later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-reassessment-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reopening the first question after every loss would make entities flip in and out of the VIE model with the economy, and statements from one year to the next would be hard to compare.\n\nLetting the second question go stale is the more dangerous error. A guarantee signed in March, or a manager replaced in August, can make a company responsible for an entity overnight. If nobody checks until the next audit, months of quarterly reports leave out debt that lenders and shareholders should have seen.",
+          "followups": [
+            "What first decides whether an entity is a VIE?",
+            "What are the two tests for the primary beneficiary?",
+            "Does returning equity to investors trigger a new look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.vie-reassessment-timing.card-plain": 1,
+        "bar-consolidated-financial-statements.vie-reassessment-timing.card-example": 1,
+        "bar-consolidated-financial-statements.vie-reassessment-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.vie-balance-sheet-presentation",
+      "hash": "1a15a5e823ea",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.vie-balance-sheet-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Consolidation pours everything into one pot, but some of what goes in is fenced off. The VIE's assets may be promised to the VIE's own lenders, so the parent cannot spend them. And the VIE's lenders may have agreed that if it fails, they cannot come after the parent.\n\nSo the balance sheet shows both groups separately. The reader can then tell which assets are really available to the parent's creditors, and which debts the parent would never have to pay.",
+          "followups": [
+            "What does \"no recourse\" mean?",
+            "What if the parent guaranteed part of the debt?",
+            "Is this shown on the face or in the notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-balance-sheet-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is the primary beneficiary of Cub Leasing, a VIE with $4,000,000 of aircraft and $3,500,000 of debt. By contract, the aircraft can be used only to repay Cub's lenders.\n\nPolar consolidates all of it, but its balance sheet shows separately:\n\n- the **$4,000,000** of aircraft that can be used only to settle Cub's own obligations\n- the debt whose lenders cannot turn to Polar\n\nSuppose Polar guaranteed $500,000 of the debt. Those lenders can come to Polar for that part, so only $3,500,000 - $500,000 = **$3,000,000** is shown as having no recourse.",
+          "followups": [
+            "Why does Polar consolidate debt it does not owe?",
+            "Where do the other owners of Cub appear?",
+            "What if Cub had cash that Polar could take?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.vie-balance-sheet-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a group reports $10,000,000 of assets, of which $4,000,000 is locked inside a VIE. A supplier deciding whether to give the parent credit really has $6,000,000 behind the promise, not $10,000,000. Without the separate line, the supplier would extend too much.\n\nThe debt side helps the parent. If $3,000,000 of the group's borrowing can never be collected from it, the parent is safer than its total liabilities suggest, and a lender who can see that may offer better terms.",
+          "followups": [
+            "Do ordinary subsidiaries get the same presentation?",
+            "Who are the VIE's creditors?",
+            "Why isn't the VIE simply left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.vie-balance-sheet-presentation.card-plain": 1,
+        "bar-consolidated-financial-statements.vie-balance-sheet-presentation.card-example": 1,
+        "bar-consolidated-financial-statements.vie-balance-sheet-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.noncontrolling-interest-definition",
+      "hash": "e47b962ba5a4",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.noncontrolling-interest-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A parent can control a company without owning all of it. The people who hold the rest are still owners, just not the ones in charge.\n\nSince the consolidated statements include all of the subsidiary, they also have to say how much of it belongs to those others. That amount is the noncontrolling interest. The same split is made for profit: the group reports what the whole business earned, then says how much of it is the outsiders' and how much is the parent's.",
+          "followups": [
+            "Where on the balance sheet does it go?",
+            "How is it measured at the acquisition date?",
+            "Can the balance become negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.noncontrolling-interest-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. owns 90% of Grizzly Inc., so outsiders own 10%. At the start of the year, the noncontrolling interest is carried at $52,000. Grizzly earns $80,000 and pays no dividends.\n\nThe outsiders' share of the profit is 10% × $80,000 = $8,000. The noncontrolling interest rises to $52,000 + $8,000 = **$60,000** in the equity section.\n\nOn the income statement, all $80,000 is in consolidated net income, with $8,000 attributed to the noncontrolling interest and the other $72,000 to Kodiak.",
+          "followups": [
+            "What if Grizzly had paid a $20,000 dividend?",
+            "What if Grizzly had lost $80,000?",
+            "What happens if Kodiak buys the last 10%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.noncontrolling-interest-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who buys a share of the parent gets a claim on the parent's part of the group and nothing more. If the outsiders' stake were not shown separately, someone else's equity would look like the parent's, and book value per share would be too high.\n\nIt would distort profit too. A parent that owns 51% of a very profitable company would seem to have earned all of its income, when nearly half belongs to other people. Showing the split on the face of the statements stops shareholders from paying for earnings that are not theirs.",
+          "followups": [
+            "How is comprehensive income divided?",
+            "Does a VIE have a noncontrolling interest too?",
+            "Why is it equity rather than debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.noncontrolling-interest-definition.card-plain": 1,
+        "bar-consolidated-financial-statements.noncontrolling-interest-definition.card-example": 1,
+        "bar-consolidated-financial-statements.noncontrolling-interest-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.nci-presentation",
+      "hash": "6a64d5602a5e",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.nci-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Outside shareholders of a subsidiary are owners. Nobody has promised to pay them back on a set date, so their stake is not a debt. It goes in equity, on its own line, so that it is not mistaken for the parent's.\n\nOwners share in losses as well as profits. If the subsidiary keeps losing money, the outsiders' share of the loss keeps being charged to them, even after their balance has reached zero. The line can turn negative, although nobody will send them a bill.",
+          "followups": [
+            "Why keep charging losses below zero?",
+            "How is it shown on the income statement?",
+            "What is mezzanine presentation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.nci-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns 80% of Cub Co. The noncontrolling interest stands at $15,000 when Cub has a terrible year and loses $125,000.\n\nThe outsiders' share is 20% × $125,000 = $25,000, which takes their balance to $15,000 - $25,000 = **negative $10,000**.\n\nIf the parent's own equity is $600,000 after its share of the loss, the consolidated balance sheet shows:\n\n- Bear Co. shareholders' equity: $600,000\n- Noncontrolling interest: ($10,000)\n- Total equity: $590,000\n\nThe mistake would be to stop at zero and charge the extra $10,000 to Bear Co.",
+          "followups": [
+            "What if Cub earns a profit next year?",
+            "How much of the loss was attributed to Bear Co.?",
+            "Would this change if Cub were a VIE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.nci-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders often set limits on debt compared with equity. Put the outsiders' stake among the liabilities and the group seems more indebted than it is, perhaps enough to break a covenant that it is really meeting. Blend it into the parent's equity and the parent's shareholders seem to own more than they do.\n\nStopping the outsiders' losses at zero would load the rest onto the parent's shareholders. Their reported income would be too low in the bad years, and too high later, when the subsidiary recovers and the losses are won back.",
+          "followups": [
+            "Are intercompany balances with the subsidiary eliminated in full?",
+            "How does selling subsidiary shares change this line?",
+            "What happens to it when control is lost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.nci-presentation.card-plain": 1,
+        "bar-consolidated-financial-statements.nci-presentation.card-example": 1,
+        "bar-consolidated-financial-statements.nci-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.attributing-net-income",
+      "hash": "d76315805a30",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.attributing-net-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The group is reported as one business, so its income is everything both companies earned: $550,000. Then comes the question of whose income it is.\n\nThe parent's own $400,000 belongs entirely to its shareholders. The subsidiary's $150,000 is shared, with 30% going to the outside owners. Only that $45,000 comes off, which leaves $505,000 for the parent. Nothing the parent earns by itself is ever shared with the subsidiary's outside owners.",
+          "followups": [
+            "Which figure appears first on the income statement?",
+            "What if the subsidiary had a loss?",
+            "How do intercompany sales affect this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.attributing-net-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add all of both companies' income.** $400,000 + $150,000 = **$550,000** of consolidated net income. Ownership does not matter yet.\n2. **Find the outsiders' share.** They own 30% of the subsidiary, and only of the subsidiary: 30% × $150,000 = $45,000.\n3. **Subtract it.** $550,000 - $45,000 = **$505,000** attributable to the parent.\n4. **Check from the other side.** 70% × $150,000 = $105,000, and $400,000 + $105,000 = $505,000.\n\nA common slip is to take 30% of the whole $550,000, which is $165,000. The outsiders have no claim on what the parent earned.",
+          "followups": [
+            "What if the parent's $400,000 included subsidiary dividends?",
+            "How is comprehensive income split?",
+            "What if the parent owned 100%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.attributing-net-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both numbers are right, and they answer different questions. An analyst judging how well the group's assets are used wants $550,000, because the balance sheet holds all of those assets. A shareholder of the parent wants $505,000, since the other $45,000 will never be theirs.\n\nPrice the parent's shares on the larger figure and the buyer pays for income that belongs to someone else. Combine only 70% of the subsidiary's income instead, and the group's profit no longer matches the assets and sales reported beside it.",
+          "followups": [
+            "Where do these two amounts appear?",
+            "Does the noncontrolling interest balance grow by $45,000?",
+            "Are outsiders charged for losses in the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.attributing-net-income.card-plain": 1,
+        "bar-consolidated-financial-statements.attributing-net-income.card-steps": 1,
+        "bar-consolidated-financial-statements.attributing-net-income.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.selling-shares-keeping-control",
+      "hash": "9f06a3928dca",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.selling-shares-keeping-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before the sale, the parent owned 90% of the subsidiary. Afterward it owns 75% and still runs it. From the group's point of view, no business was sold. The same assets are under the same management. Some new owners have simply come in.\n\nA company does not make a profit when owners buy into it. So the new owners' stake goes up by its share of the net assets, $300,000, and the extra $50,000 they paid is treated as money put in by owners.",
+          "followups": [
+            "What if the shares sold for less than $300,000?",
+            "What if the sale left the parent with 45%?",
+            "Does goodwill change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.selling-shares-keeping-control.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check control.** 90% - 15% = 75%. The parent still controls the subsidiary, so this is a deal between owners.\n2. **Find the stake that changed hands.** 15% × $2,000,000 = $300,000. The noncontrolling interest rises by that amount.\n3. **Compare it with the price.** $350,000 - $300,000 = **$50,000**, credited to additional paid-in capital.\n4. **Check the entry.** $300,000 + $50,000 = $350,000, the cash received.\n\nThe slip is to call the $50,000 a gain because the parent sold something for more than its carrying amount. That would be right only if control had been lost.",
+          "followups": [
+            "What is the noncontrolling interest's balance afterward?",
+            "What entry records a price of only $280,000?",
+            "How would losing control change the calculation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.selling-shares-keeping-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If this counted as a gain, a parent could produce profit whenever it needed some. It could sell 5% of a good subsidiary each quarter, keep running it, and report the difference as income, though nothing about the business had changed.\n\nSending the $50,000 to paid-in capital takes away that lever. Investors looking at net income then see what the group earned from customers. They should also notice the other effect: from now on, 25% of the subsidiary's profit belongs to outsiders, so the parent's own share of income will be lower.",
+          "followups": [
+            "How is buying shares back from outsiders treated?",
+            "What if the subsidiary itself had issued the shares?",
+            "Where does the noncontrolling interest appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.selling-shares-keeping-control.card-plain": 1,
+        "bar-consolidated-financial-statements.selling-shares-keeping-control.card-steps": 1,
+        "bar-consolidated-financial-statements.selling-shares-keeping-control.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.buying-shares-from-nci",
+      "hash": "e3769c3d0252",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.buying-shares-from-nci.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent already ran this company. Buying another 10% changes who shares in the results, not who is in charge or what the group owns. It is one group of owners buying out part of another.\n\nThe outsiders' stake shrinks by its book amount, $80,000. The parent paid $95,000 for it, and that extra $15,000 has to go somewhere. It cannot be a loss, since a company has no gains or losses on dealings with its own owners, and no new business was bought, so it is not goodwill either. It comes out of paid-in capital.",
+          "followups": [
+            "What if the parent had paid less than $80,000?",
+            "Why doesn't the higher price create goodwill?",
+            "What percentage does the parent own now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.buying-shares-from-nci.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check control.** The parent goes from 75% to 85%. It had control before and still has it, so this is an equity transaction.\n2. **Find the stake bought.** 10% × $800,000 = $80,000. Debit the noncontrolling interest for its carrying amount.\n3. **Compare it with the price.** $95,000 - $80,000 = **$15,000**. Debit additional paid-in capital.\n4. **Check the entry.** $80,000 + $15,000 = $95,000, the cash paid.\n\nThe slip is to debit goodwill for the $15,000, as though the parent were making another acquisition. Goodwill was measured once, when control was gained.",
+          "followups": [
+            "What is left in the noncontrolling interest?",
+            "What entry would a price of $70,000 give?",
+            "How does this compare with a step acquisition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.buying-shares-from-nci.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose each extra purchase could add goodwill. A parent that had overpaid outsiders would carry the overpayment as an asset, and its shareholders would never see it. Charging equity shows the cost plainly: the parent's paid-in capital falls by $15,000.\n\nAnalysts need to spot this too. Buying out minority owners uses cash and lowers equity, so a group can look more indebted right after a purchase that brought in no new business. In return, a larger part of the subsidiary's profit now belongs to the parent, 85% instead of 75%.",
+          "followups": [
+            "What happens when the parent sells shares instead?",
+            "Do the subsidiary's net assets get new values?",
+            "Is there ever a gain without losing control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.buying-shares-from-nci.card-plain": 1,
+        "bar-consolidated-financial-statements.buying-shares-from-nci.card-steps": 1,
+        "bar-consolidated-financial-statements.buying-shares-from-nci.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.subsidiary-issues-shares",
+      "hash": "47735f8dfaf3",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.subsidiary-issues-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent did not buy or sell anything. The subsidiary sold new shares to outsiders, so the pie got bigger and the parent's slice became a smaller part of it, 60% instead of 75%.\n\nDid the parent come out ahead? Its slice was worth 75% of $800,000, or $600,000. Now it is 60% of $1,100,000, or $660,000. The newcomers paid more per share than the old book amount, and $60,000 of that landed on the parent's side. It still runs the company, so this is an increase in equity and not a profit.",
+          "followups": [
+            "What if the new shares had sold cheaply?",
+            "What if the parent dropped below 50%?",
+            "What is the consolidated journal entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.subsidiary-issues-shares.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **New ownership.** Shares outstanding: 80,000 + 20,000 = 100,000. The parent holds 60,000 ÷ 100,000 = 60%, so outsiders hold 40%.\n2. **New net assets.** The cash goes into the subsidiary: $800,000 + $300,000 = $1,100,000.\n3. **New noncontrolling interest.** 40% × $1,100,000 = **$440,000**.\n4. **Its increase.** $440,000 - $200,000 = $240,000.\n5. **The rest of the cash.** $300,000 - $240,000 = **$60,000**, added to the parent's additional paid-in capital.\n\nThe usual slip is to credit all $300,000 to the noncontrolling interest because outsiders paid it. Part of what they paid raised the value of the parent's own shares.",
+          "followups": [
+            "How can I check the $60,000 another way?",
+            "What if the new shares brought in only $200,000?",
+            "Why isn't there a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.subsidiary-issues-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a young subsidiary sells shares to the public at a high price, its parent's stake can jump in value on paper. Booking that jump as income would let the parent report a large profit for something its subsidiary did, with no cash reaching the parent at all.\n\nRecording it in equity keeps net income clean. The parent's shareholders should still look at what they gave up. They now have 60% of future profits rather than 75%, so the deal pays off for them only if the $300,000 is put to good use.",
+          "followups": [
+            "How does this differ from the parent selling shares?",
+            "When would the parent's paid-in capital go down?",
+            "What happens if new shares end the parent's control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.subsidiary-issues-shares.card-plain": 1,
+        "bar-consolidated-financial-statements.subsidiary-issues-shares.card-steps": 1,
+        "bar-consolidated-financial-statements.subsidiary-issues-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.deconsolidation-gain-formula",
+      "hash": "d83714287d5c",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When control ends, the subsidiary's net assets leave the group's books. To see whether the parent came out ahead, compare them with everything that takes their place.\n\nThe parent has the cash it was paid. It has whatever shares it kept, at today's value, as if it had sold everything and bought that part back. And it no longer has to show the outsiders' stake, so that claim goes away with the assets. If the three together are more than what left, there is a gain.",
+          "followups": [
+            "What do I subtract from the three amounts?",
+            "Why is the retained stake moved to fair value?",
+            "What if control is kept after the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns 80% of a foreign subsidiary, Koala Co., with net assets carried at $600,000 and a noncontrolling interest of $120,000. It sells its whole 80% for $540,000. Polar's AOCI holds a $10,000 accumulated translation **loss** on Koala.\n\n- Received: $540,000\n- Retained investment: $0\n- Noncontrolling interest: $120,000\n\n$540,000 + $0 + $120,000 - $600,000 = $60,000\n\nThe translation loss leaves AOCI and joins the calculation, so the gain in net income is $60,000 - $10,000 = **$50,000**.",
+          "followups": [
+            "What if Polar had kept a 20% stake?",
+            "What if the translation amount were a gain?",
+            "Is Koala's goodwill part of the $600,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out a term and the answer can turn upside down. Take a parent that sells its 80% for $540,000 when the subsidiary's net assets are $600,000. That looks like a $60,000 loss. But $120,000 of those net assets belonged to outsiders, so it is really a $60,000 gain. Managers could be blamed for a bad sale that was a good one.\n\nReaders should also ask what the gain is made of. The part that comes from revaluing a stake the parent still holds brought in no cash, and none of it will come again next year.",
+          "followups": [
+            "Which accounting applies to the stake kept?",
+            "Where on the statements does the gain appear?",
+            "Does bankruptcy of a subsidiary lead to this too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-plain": 1,
+        "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-example": 1,
+        "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-consolidated-financial-statements.deconsolidation-gain-computation",
+      "hash": "16926d8a735d",
+      "answers": [
+        {
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling 45% leaves the parent with 30%. It no longer runs the company, so the accounting treats it as leaving altogether and coming back as an ordinary investor.\n\nWhat does it have now? $450,000 in cash and a 30% stake worth $290,000. The outsiders' $200,000 claim is off its books too. That comes to $940,000, in place of net assets carried at $800,000, so it is $140,000 better off. Part of that gain is on shares it never sold, because the stake it kept is brought up to today's value.",
+          "followups": [
+            "How will the 30% be accounted for from now on?",
+            "What if the parent had sold only 20%?",
+            "What if the 30% were worth less than its book share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check control.** 75% - 45% = 30%, so control is lost, and the subsidiary comes off the books.\n2. **Add what takes its place.** Cash, the retained stake at fair value, and the noncontrolling interest: $450,000 + $290,000 + $200,000 = $940,000.\n3. **Subtract the net assets that leave.** $940,000 - $800,000 = **$140,000** gain, in net income.\n4. **See where it comes from.** Shares sold: $450,000 - 45% × $800,000 = $90,000. Shares kept: $290,000 - 30% × $800,000 = $50,000. Together, $140,000.\n\nThe slip is to stop at the $90,000 on the shares sold and carry the other 30% at its old $240,000.",
+          "followups": [
+            "What is the parent's starting balance for the 30%?",
+            "What if there were a translation adjustment in AOCI?",
+            "Why is the noncontrolling interest debited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Of the $140,000, $50,000 comes from putting a new value on shares the parent still holds. No one paid for them. An investor who compares the gain with the $450,000 received should know that, or they will overrate the sale.\n\nThe fair value step has a lasting effect as well. The 30% starts at $290,000 instead of its share of book value, 30% × $800,000 = $240,000. If the company's value slips later, the parent has $50,000 more to lose on its books. Because the retained stake is often hard to price, a parent eager for a gain has a reason to value it high, and auditors look closely.",
+          "followups": [
+            "Why does keeping control produce no gain?",
+            "What happens to the subsidiary's goodwill?",
+            "Would losing control through bankruptcy work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-plain": 1,
+        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps": 1,
+        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters": 1
+      }
+    }
+  ]
+}

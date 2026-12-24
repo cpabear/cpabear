@@ -1,0 +1,1180 @@
+{
+  "chapter": "aud-limitations-of-controls-and-management-override",
+  "cards": [
+    {
+      "question": "aud-limitations-of-controls-and-management-override.inherent-limitations",
+      "hash": "e858a8b6cfd9",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Any rule that people carry out can fail the way people fail. They misjudge. They get tired and misread. Two of them can agree to cheat. The boss can say, \"Just this once.\" And nobody will pay a guard $40,000 a year to protect a box of pens.\n\n\"Inherent\" means built in. Buying better software or writing a longer manual does not make these go away, because each comes from people or from the plain fact that money is limited. The best a company can do is to make failures rare and catch them early, and that is why controls give reasonable assurance and no more.",
+          "followups": [
+            "Which limitation does segregation of duties not solve?",
+            "How do small companies cope with these limits?",
+            "Are inherent limitations the same as deficiencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. requires a supervisor to approve every customer refund. In one year, the control fails five times, each for a different reason.\n\n- A supervisor approves a $900 refund on a hunch that turns out wrong: **judgment**.\n- Another reads $75 as $750: **error**.\n- A clerk and a supervisor split refunds to a friend: **collusion**.\n- The sales director orders a refund for a relative without any approval: **override**.\n- Bear lets refunds under $20 go through unchecked, since checking costs more: **cost versus benefit**.\n\nThe rule was sound, and it was in force all year. It still could not stop any of these.",
+          "followups": [
+            "Which of these five would worry the auditor most?",
+            "Would an automated approval have helped?",
+            "How is override different from a deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who thinks good controls cannot fail will stop checking. That is a mistake a board can make, and an auditor can make it too.\n\nAn auditor who finds strong controls over sales is entitled to do less direct testing, but never to do none for the accounts that matter, because a pair of employees working together could have beaten those controls all year. If the auditor forgets that, invented sales can pass through a well-designed system and into a clean report. Shareholders carry the loss. Knowing the limits also keeps managers from promising a board that \"it can't happen here.\"",
+          "followups": [
+            "Why is assurance only reasonable?",
+            "How do changing conditions weaken controls?",
+            "Which limitation must every audit address?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.naming-the-limitation",
+      "hash": "7d749eb8ee4b",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To name the limitation, ask how many people were involved and whether they meant it.\n\nOne person made an honest slip: human error. Two or more people meant it and worked together: collusion. One person with power meant it and went around the rule: override. So the buyer and the receiving clerk are collusion, because each was supposed to be a check on the other. The misread report hurt no one on purpose. And the vice president did not need a partner, since rank was enough.",
+          "followups": [
+            "How is faulty judgment different from human error?",
+            "Why does collusion beat segregation of duties?",
+            "Is every skipped approval management override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-example.v1",
+          "preset": "card-example",
+          "text": "Try four events at Panda Industries.\n\n- The credit manager, short of time, approves a $60,000 customer after a quick look at old figures: **faulty judgment**.\n- A warehouse guard and a driver move 40 tires a week out of the gate: **collusion**.\n- A clerk posts a March bill to May: **human error**.\n- The CEO tells payroll to pay a friend who does not work there: **management override**.\n\nThe first and third look alike, since neither was meant to do harm. In the first, someone weighed the facts and decided badly. In the third, nobody decided anything, and a finger hit the wrong key.",
+          "followups": [
+            "Which type is hardest for an auditor to detect?",
+            "What if the guard acted alone?",
+            "What control could catch the driver's scheme?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each limitation leaves a different gap, so naming the wrong one leads to the wrong repair. After a theft by two employees, adding a third signature may help, while retraining the staff will not. After a misread report, training or a clearer screen helps, while an investigation only frightens people.\n\nFor an auditor, the label changes how far the doubt spreads. A misread report is one mistake. A vice president who skips approvals has shown what they are willing to do, and every estimate and entry that person touched needs a second look. Treating that as \"an error\" would leave the bank relying on the rest of their work.",
+          "followups": [
+            "What does override say about management's integrity?",
+            "How can rotation of duties help with collusion?",
+            "What is cost versus benefit as a limitation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.naming-the-limitation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.owner-manager-review",
+      "hash": "1e6ad1a02937",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.owner-manager-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A small restaurant owner reads every bill and signs every check. The cook cannot pad an order, because the owner would see it. That is a real protection when there are too few people to split the work.\n\nBut who watches the owner? With a hand in everything, the owner could run a holiday through the books or shift a bad month's costs, and nobody is in a position to say no. The same involvement that keeps employees honest gives one person the run of the place. Both effects are true at once, so an auditor has to weigh both.",
+          "followups": [
+            "Is the owner's review a compensating control?",
+            "What could reduce the added risk of override?",
+            "Why can't small companies separate duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.owner-manager-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has one bookkeeper and an owner who opens the bank statements and approves every payment above $300.\n\nIn June, the owner spots a $1,200 payment to an unknown vendor and stops a theft. Point one: the review works.\n\nIn December, Cub is about to apply for a loan. The owner tells the bookkeeper to leave $45,000 of supplier bills in a drawer until January. The bookkeeper does so. Point two: nobody at Cub can refuse the owner.\n\nThe auditor gives some credit to the first point when looking at employee theft, and tests bills paid in January because of the second.",
+          "followups": [
+            "What happens to income when the bills are held?",
+            "Could the bookkeeper have reported this to anyone?",
+            "Does the size of a company change the override risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.owner-manager-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"The owner checks everything\" is the sentence auditors of small businesses hear most, and it is easy to write it down as a strength and move on.\n\nThe person most likely to be misled by a small company's statements is its banker, and the person with the most to gain from misleading the banker is the owner. An auditor who counts only the good side may skip the very work that would find held invoices or personal expenses charged to the business. The report then backs up the owner's version of events, and the loan is priced on profits that were moved from one year to the next.",
+          "followups": [
+            "Which procedures address the owner's ability to override?",
+            "What evidence comes from outside a small company?",
+            "How would the auditor document this risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.owner-manager-review.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.owner-manager-review.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.owner-manager-review.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.level-of-risk",
+      "hash": "6968139c17be",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bad water at the treatment plant reaches every house in town. A leaking pipe in one kitchen wets one floor.\n\nLeaders who do not care about honest numbers are the bad water. Their attitude can touch inventory, estimates, revenue, and the notes, so the risk belongs to the statements as a whole. One person who both records sales and approves credits is the leaking pipe. You can say exactly what might be wrong: sales that did not happen. If you can name the account and the kind of error, you are at the assertion level. If your answer is \"almost anything,\" you are not.",
+          "followups": [
+            "What are assertions?",
+            "How do the responses differ at each level?",
+            "At which level does management override sit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor notes two weaknesses.\n\nFirst, the CEO laughs off the audit committee's questions and pressed a controller to resign for objecting to an entry. That is a **financial statement level** risk. The auditor puts more experienced people on the whole job and trusts management's explanations less everywhere.\n\nSecond, nobody at one warehouse checks counts against the records. That is an **assertion level** risk, for the existence of inventory. The auditor counts that warehouse at year-end.\n\nCounting the warehouse would do nothing about the CEO, and a senior team would not by itself reveal that pallets were missing.",
+          "followups": [
+            "Could one weakness raise risk at both levels?",
+            "What are examples of overall responses?",
+            "How do compensating controls affect the assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The level decides the size of the response. Treat a corrupt tone at the top as a problem with one account, and the auditor adds 20 invoices to the revenue sample while the same executives shave the bad debt estimate and leave a lawsuit out of the notes.\n\nThe opposite mistake wastes money. If a weak split of duties in one sales office leads the auditor to test everything more heavily, the client pays for weeks of extra work and the sales office still gets no special attention. People who rely on the statements are protected when broad risks get broad answers and narrow ones get aimed answers.",
+          "followups": [
+            "What makes a weakness pervasive?",
+            "How does the auditor judge how significant a weakness is?",
+            "What happens if the control environment itself is weak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.level-of-risk.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.level-of-risk.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.management-override-definition",
+      "hash": "a96d34dbd03a",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.management-override-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rules of a board game work well until the person who owns the game says, \"We're not playing it that way tonight.\"\n\nManagement owns the game. It chooses the controls, decides who runs them, and can tell those people to look away. So a company can have approvals, passwords, and reviews that work perfectly for thousands of transactions, and one entry can still go around all of them because the boss asked for it. Adding another control does not solve this, since management would be above that one as well. Someone outside its reach has to look.",
+          "followups": [
+            "What are the common methods of override?",
+            "Can a strong audit committee reduce this risk?",
+            "What does the auditor do about it on every audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.management-override-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. requires a contract and a shipping record before any sale is recorded. The auditor tests 60 sales, and all 60 have both.\n\nOn December 31, the CFO sends the controller a message: \"Book $1,100,000 to the Hartwell account. Paperwork to follow.\" The controller has a mortgage and a manager with a temper, and books it. There is no contract and no shipment.\n\nThe control did not break down, since it still caught everyone else. It was bypassed once, by someone it had no power over. Only a look at year-end journal entries, or a letter to Hartwell, would bring the entry to light.",
+          "followups": [
+            "Why did testing 60 sales not find this?",
+            "What features of this entry look suspicious?",
+            "What could the controller have done?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.management-override-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The largest reporting frauds have nearly always had this at their center. The companies had controls, and the people at the top told someone to step around them.\n\nAn auditor who tests controls, finds them working, and relaxes has checked the honesty of the staff and learned nothing about the executives. Investors lose the most in exactly that situation, because the amounts are chosen to change their minds: enough to meet the forecast or keep the loan. That is why the standards require work aimed at management itself, however good the controls look and however pleasant the CFO may be.",
+          "followups": [
+            "Which three procedures are required?",
+            "How is override different from intervention?",
+            "What makes override risk higher than usual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.management-override-definition.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.management-override-definition.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.management-override-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.override-always-present",
+      "hash": "23c55f22d19d",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-always-present.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some houses have no swimming pool, so nobody needs to worry about a child falling into it. Every house has a front door.\n\nRevenue is the pool. A company whose only income is one fixed rent may leave no sensible way to cheat on revenue, and the auditor can say so, with reasons. The people in charge are the front door. As long as someone runs the company, that person could step around the controls. The danger may be small at one company and large at another, but it is never zero, so it always gets the treatment of a significant risk.",
+          "followups": [
+            "What must be documented when revenue risk is set aside?",
+            "What makes override risk higher at some companies?",
+            "What does significant risk mean for the auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-always-present.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Trust owns a parking garage and rents all of it to the city for $50,000 a month. The auditor concludes that the presumed fraud risk in revenue does not apply and writes down why.\n\nA new team member asks, \"Then can we drop the override work too? The manager has been there 30 years without a problem.\"\n\nThe answer is no. The manager could still charge personal repairs to the trust or set aside too little for a bill it knows is coming. So the team tests year-end entries, compares last year's estimates with what happened, and asks about any odd transaction. With a low level of risk the work may be brief, but it is done.",
+          "followups": [
+            "How does low risk affect the extent of the work?",
+            "What entries would the auditor pick at Koala?",
+            "Why does good character not remove the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-always-present.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If override could be set aside, it would be set aside for the clients everyone likes. Those are the same clients where nobody would notice a problem, since trust is what made people stop looking.\n\nMaking it automatic takes the awkwardness out as well. The auditor does not have to tell a long-time client, \"We suspect you.\" The entries are tested because every client's are. When auditors have talked themselves out of this work, the result has been an opinion that vouches for a chief executive no one had checked, and shareholders who found out from the news.",
+          "followups": [
+            "Which three procedures follow from this risk?",
+            "When can the revenue presumption be set aside?",
+            "Does this rule apply to private companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.override-always-present.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.override-always-present.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.override-always-present.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.override-vs-deficiency",
+      "hash": "9eb170949841",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fence with a hole in it is a deficiency. Anyone can walk through. A sound fence whose owner opens the gate at midnight is override.\n\nTo tell them apart, ask how the control does on everybody else. If it lets ordinary mistakes through, or nobody performs it, the control itself is the problem and can be repaired. If it stops everybody but one powerful person who chose to go around it, there is nothing to repair in the control. The problem is that person, and a better fence will not help.",
+          "followups": [
+            "Can override reveal a deficiency somewhere else?",
+            "How would the auditor respond to each?",
+            "Does a deficiency have to involve bad intent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-example.v1",
+          "preset": "card-example",
+          "text": "At Grizzly Inc., two managers must approve any new vendor.\n\nIn one office, the second manager left in March and was never replaced. Since then, 35 vendors have been added with one approval. That is a **deficiency**: the control is not operating, for anyone.\n\nIn the main office, every vendor has two approvals, except one. The CEO called the vendor desk and said, \"Add this today, don't ask.\" The vendor belongs to the CEO's neighbor. That is **override**.\n\nThe first needs a new manager. The second needs a conversation with the audit committee, and a close look at what else the CEO has asked people not to question.",
+          "followups": [
+            "What would the auditor test in each office?",
+            "Is the neighbor's company a related party?",
+            "Could the 35 vendors include fictitious ones?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling an override a deficiency lets the wrong person off. The report says \"strengthen the vendor process,\" the staff get training, and the CEO signs off on the training plan.\n\nSeeing it for what it is changes how much of the audit can be trusted. The auditor stops leaning on anything that depends on that executive's word and looks for evidence from outside. Mistaking it the other way has a cost too: treating a vacant position as a sign of fraud sets off suspicion and expense when all that was needed was a job posting. A lender would want to know which of the two it is dealing with.",
+          "followups": [
+            "What is management intervention?",
+            "When does a deficiency become a material weakness?",
+            "Who should be told about an override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.override-vs-deficiency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.override-vs-intervention",
+      "hash": "b17e4cc21a18",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-intervention.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An ambulance and a drunk driver can both run a red light. We judge them by why they did it.\n\nRules are written for ordinary days. When something odd turns up, such as a court order due tomorrow, following the normal steps might do harm, and a manager who departs from them openly is doing the job. That is intervention. If the reason is to enrich someone, or to make a bad year look good, the same departure is override. The action alone does not tell you. Ask what it was for, and whether the person was willing to write that down and tell others.",
+          "followups": [
+            "What signs show the purpose of a departure?",
+            "Is documentation alone enough to prove good faith?",
+            "Can intervention turn into override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-intervention.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. requires three bids for any purchase over $10,000.\n\nIn August, a storm tears the roof off a store. The operations director hires a roofer that afternoon for $26,000 without bids, writes a memo with photos, and tells the CFO and the board. This is **intervention**: waiting for bids would have ruined the stock.\n\nIn November, the same director gives a $30,000 painting job to a cousin without bids and codes it as \"emergency repairs.\" This is **override**. The purpose is personal, and the label is there to hide it.\n\nThe same rule was skipped by the same person, and the two cases need different reactions.",
+          "followups": [
+            "How might the auditor discover the painting job?",
+            "Should the August case change the auditor's plan?",
+            "Who had the authority to approve the roofer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-vs-intervention.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every exception counted as override, managers would follow the routine even when it was plainly wrong, and a company could miss a court deadline because the payment run is on Fridays. If every exception were excused as \"business needs,\" the phrase would cover anything.\n\nFor an auditor, the question decides where doubt belongs. Accepting \"it was urgent\" for a year-end entry that lifted profit by $500,000 may leave a false number in front of investors. Raising an alarm over a well-explained emergency payment wastes goodwill that will be needed later. The purpose, and the trail left behind, settle which it is.",
+          "followups": [
+            "What makes a transaction nonrecurring or nonstandard?",
+            "Which framework draws this distinction?",
+            "What does the auditor do after identifying override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.override-vs-intervention.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.override-vs-intervention.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.override-vs-intervention.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.intervention-scenario",
+      "hash": "ed33ddf99e0c",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.intervention-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone climbing through a window at noon, calling to the neighbors, \"I'm locked out, my key's inside,\" is probably the owner. Someone doing it at 3 a.m. with a flashlight is probably not.\n\nThe CFO's wire looks like the first. Yes, the normal process was skipped. But there is a real reason, a person with authority said yes, it was written down, and others were told. Nobody trying to cheat does all that. When a departure from the rules comes with silence, or with \"don't worry about it\" in the last week of the year, it looks like the second.",
+          "followups": [
+            "Who should be told about an emergency payment?",
+            "Would the auditor still test this wire?",
+            "What if the reason was real but not documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.intervention-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s normal payment run takes five days. On a Tuesday, a supplier's computers are hacked, and it warns that unless Kodiak prepays $75,000 by Wednesday, it cannot ship parts for Kodiak's largest order.\n\nThe CFO approves a manual wire, attaches the supplier's letter, calls the supplier on a known number to check it, and tells the CEO and the audit committee chair the same day. This is **intervention**.\n\nChange three things: no letter, the wire goes to a new account, and the note in the ledger says only \"per CFO.\" The amount is the same, and the auditor would now have reason to suspect **override**.",
+          "followups": [
+            "Which evidence would the auditor ask for first?",
+            "Why call the supplier on a known number?",
+            "Does the timing in the year matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.intervention-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who scans the year's payments will find exceptions at every company. Some are the sign of a manager who handled a crisis well, and one may be theft. Openness is the quickest way to sort them.\n\nGet it wrong in the trusting direction, and $75,000 sent to an executive's own account is filed as \"urgent.\" Get it wrong in the suspicious direction, and an honest CFO learns that doing things properly brings an accusation, and next time will tell fewer people. That is the opposite of what the owners need, since open reporting is how anyone outside the finance office finds out.",
+          "followups": [
+            "What makes year-end exceptions more suspicious?",
+            "How does COSO define override?",
+            "Can an approved payment still be override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.intervention-scenario.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.intervention-scenario.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.intervention-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.override-methods",
+      "hash": "713edbca2025",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A manager who wants better numbers has three tools. Make something up in the books, such as a sale with nothing behind it. Lean on the guesses, by choosing the kindest figure every time an estimate is needed. Or arrange a real deal whose only point is how it looks in the accounts.\n\nSo look at what was bent. If it was the entry itself, it is a journal entry method. If it was a judgment, it is a biased estimate. If papers were signed and property changed hands, but the deal makes no business sense, it is an unusual transaction.",
+          "followups": [
+            "Which audit procedure matches each method?",
+            "Can one scheme use two methods?",
+            "What other override techniques are there?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is $900,000 short of its profit goal, and three things happen in December.\n\n- The CFO cuts expected product returns from 5% to 3% with no new data, adding $300,000: a **biased estimate**.\n- An accountant is told to move $250,000 of advertising into equipment, with no support: an **inappropriate journal entry**.\n- Grizzly sells an idle lot to a company owned by the president's daughter for $350,000 more than it is worth: a **significant unusual transaction**.\n\nTogether they add $900,000. A team that tested only journal entries would have found $250,000 and thought that it had found the problem.",
+          "followups": [
+            "How would the auditor test the returns estimate?",
+            "What does moving advertising to equipment do to income?",
+            "Why is the lot sale a related party matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.override-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The three hide in different places. A false entry has no support, so asking for documents exposes it. A biased estimate comes with a neat calculation, so documents will not expose it, and comparing past guesses with results may. A strange deal has a signed contract, and only the question \"why would anyone do this?\" gets anywhere.\n\nAn auditor who knows one tool gives management the other two for free. Investors then see a company that met its target by exactly the right amount. The pattern also helps: a goal that is hit through several small, unrelated moves deserves more suspicion than any one of them.",
+          "followups": [
+            "What is a retrospective review?",
+            "What are warning signs of unusual transactions?",
+            "Which method is usually hardest to challenge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.override-methods.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.override-methods.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.override-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.unusual-transaction-signs",
+      "hash": "eef1f466cc0b",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a friend offers to sell you a car through three companies, asks you not to mention it to your spouse, talks only about how it will look on your tax return, and it turns out that the seller is his cousin. You would keep your wallet closed.\n\nEach sign here is the same. A real deal is usually as simple as it can be, gets discussed, is about the thing being bought, and has a real party on the other side. When it is tangled, quiet, all about the accounting, and done with a relative or an empty shell, the reason for it is probably one that nobody wants to state.",
+          "followups": [
+            "What makes a counterparty lack substance?",
+            "Can an unusual transaction be legitimate?",
+            "What does the auditor do after seeing these signs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 28, Panda Industries sells old machinery for $1,600,000 to a company formed the month before.\n\nThe auditor notices that the sale passes through two other new companies for no clear reason (**complexity**). The board minutes never mention it (**little discussion**). The CFO's memo has four pages on how to record the $1,100,000 gain and nothing on why Panda no longer needs the machines (**accounting over economics**). The buyer's address is the CFO's brother's house (**related party**).\n\nAll four signs show up in one deal. The auditor does not yet know that it is a sham, but this gain will not be accepted on an explanation alone.",
+          "followups": [
+            "Which documents would the auditor read next?",
+            "Can the buyer pay for the machinery?",
+            "What if only one of the signs were present?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deals like this are built to survive a quick check. The contract exists, the signatures are real, and the entry follows the rules for a sale. Someone who asks only \"is it recorded properly?\" will say yes.\n\nThe signs prompt a different question, whether anything really happened. If the buyer cannot pay, or will sell the goods back in January, the profit was invented. A lender may renew a loan on the strength of a $1,100,000 gain that never brought in a dollar. Boards are hurt as well: directors who were never told are still the ones shareholders will ask.",
+          "followups": [
+            "What is economic substance?",
+            "What are the procedures for unusual transactions?",
+            "How do related parties raise the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-signs.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.held-invoices",
+      "hash": "acf1d3cf6c65",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.held-invoices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Hiding a December credit card bill in a drawer does not make it go away. December looks thriftier than it was, and January looks more expensive.\n\nPolar did this with $60,000 of repairs. The work was done in Year 1, so the cost belongs there. Leaving it out makes Year 1's profit $60,000 too high. When it is recorded in Year 2, that year carries a cost that was never its own, and its profit is $60,000 too low. Add the two years together and the total is right, but nobody reads two years added together. They read one year at a time.",
+          "followups": [
+            "What liability is missing at the end of Year 1?",
+            "How are retained earnings affected at each year-end?",
+            "Which cutoff test would find this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.held-invoices.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. closes its books on December 31, Year 1. Its owner tells the clerk to leave a $15,000 legal bill for November in the drawer. Cub reports pretax income of $140,000 for Year 1 and $125,000 for Year 2, when the bill is paid and expensed.\n\nPut the bill where it belongs:\n\n- Year 1: $140,000 - $15,000 = **$125,000**\n- Year 2: $125,000 + $15,000 = **$140,000**\n\nCub's statements showed profit slipping from Year 1 to Year 2, when it was really growing. The total, $265,000, never changed, yet the trend was backward. The auditor finds the bill by reading payments made in January and asking what period each was for.",
+          "followups": [
+            "What correcting entry would Year 1 need?",
+            "What if the bill had been estimated and accrued?",
+            "Is this an override or a simple cutoff error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.held-invoices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It all comes out in the wash\" is the usual defense, and it is true over two years. But a bonus is paid on Year 1's profit, a loan is tested at Year 1's year-end, and shares are bought on the day the Year 1 report comes out. By the time the error reverses, those decisions have been made.\n\nIt is also a habit that grows. Year 2 now starts $60,000 behind, so there is a reason to hold back even more invoices next December. An auditor who looks at bills paid after year-end can stop it in its first year, when it is small.",
+          "followups": [
+            "How long after year-end should payments be examined?",
+            "What other techniques shift income between years?",
+            "Why are understated liabilities hard to find?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.held-invoices.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.held-invoices.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.held-invoices.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.three-required-procedures",
+      "hash": "9ce02262d4b4",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.three-required-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everyone goes through the airport scanner, pilots included. The point is that nobody has to decide who looks trustworthy.\n\nThese three checks are the auditor's scanner for management. One looks at what was typed into the books, since false numbers usually enter there. One looks at guesses, since a slanted guess is easy to defend. One looks at odd deals, since a deal can be arranged for its effect. Together they cover the three common ways a manager could get around the controls. They are done every year, at every client, before anyone asks whether this client seems to need them.",
+          "followups": [
+            "What does testing journal entries involve?",
+            "How does the auditor look for bias in estimates?",
+            "Can the auditor do more than these three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.three-required-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is a family bakery supplier with $6,000,000 of sales. Its auditor has known the family for 11 years and sees no special fraud risk.\n\nThe team still does all three. It picks 15 **journal entries** from the last week of the year and finds support for each. It compares last year's $30,000 bad debt **estimate** with the $29,000 that proved uncollectible. It asks about one **unusual transaction**, a delivery van sold to an employee for $12,000, and checks the price against a published guide.\n\nEverything is fine. The file shows three short pieces of work and their results, and not a sentence saying that the owners are honest people.",
+          "followups": [
+            "How many journal entries should be tested?",
+            "What if the van had been sold for $1,000?",
+            "What must be documented about this work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.three-required-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Trust builds up slowly in an audit, and it is the thing a dishonest manager uses. If these checks could be waived for a good reason, \"we've worked with them for years\" would always be available as one.\n\nWhen they are skipped, the opinion says more than the auditor knows. A $700,000 entry on December 30 may be sitting in the ledger for anyone who looked. After the company fails, one of the first things a regulator or a plaintiff's lawyer asks for is the journal entry testing. An empty folder there costs the firm dearly, and the investors have already lost their money.",
+          "followups": [
+            "Why are other fraud risks irrelevant to this requirement?",
+            "What do these procedures miss?",
+            "When should the auditor go beyond the minimum?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.three-required-procedures.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.three-required-procedures.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.three-required-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.journal-entry-timing",
+      "hash": "74263e6cd589",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "By the last days of the year, managers know how far they are from the target. That is when a false entry is most useful, so the auditor always picks entries from that time.\n\nBut someone careful might spread small false entries over twelve months to avoid notice. So the auditor also has to stop and think about whether the rest of the year needs testing, looking at things like quarterly bonuses or odd movements in an account. The answer can be yes or no. It is a real decision, with a reason behind it, and not a step to skip.",
+          "followups": [
+            "What would lead the auditor to test the whole year?",
+            "Do entries after closing count as end of period?",
+            "How does the auditor choose among year-end entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a December 31 year-end. Its auditor selects 25 entries made between December 20 and the closing of the books on January 18, including three posted directly to the draft statements.\n\nThen comes the second question. Polar reports quarterly results to its bank, and its CFO is paid a bonus each quarter. That means there were four moments of temptation, not one. The auditor decides to pick entries from the end of March, June, and September as well.\n\nIn June, one entry moves $80,000 of repairs into equipment. A year-end-only test would have passed it by.",
+          "followups": [
+            "What if nothing suggested a need to test other periods?",
+            "Why include entries made in January?",
+            "How would the auditor follow up the June entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Testing only December teaches a manager to cheat in October. Testing the whole year evenly has the opposite weakness: the few entries that swing the result are lost among 40,000 routine ones.\n\nRequiring the year-end and leaving the rest to judgment puts the effort where the pressure is, without announcing that everything else is safe. If the auditor never considers the earlier months, income can be nudged up by $50,000 every month, and a buyer pays a price based on $600,000 of profit that does not exist. Nothing in the December file would hint at it.",
+          "followups": [
+            "What features mark a suspicious entry?",
+            "How does the auditor know the listing is complete?",
+            "Which people should the auditor ask about entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.suspicious-entries",
+      "hash": "e6afb2716734",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.suspicious-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A forged note often gives itself away by small things: odd paper, the wrong ink, a signature too careful to be real. False entries have habits too.\n\nThey go into accounts nobody watches. They come from someone who has no business making entries, such as the CFO. They appear late, with a description like \"adjust.\" Their amounts are too neat, since invented numbers tend to be round and real ones rarely are. And they sometimes lack an account number, because the person did not know where to put them. Most entries with one of these signs are innocent. An entry with four of them deserves a conversation.",
+          "followups": [
+            "How do auditors search for these signs?",
+            "What does the auditor do with a flagged entry?",
+            "Why are round numbers suspicious?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.suspicious-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Grizzly Inc. finds two entries.\n\nThe first is dated December 31, for $18,442.17, made by the payroll accountant, to accrue wages for the last three days of the year. It is late, but everything else about it is normal, and the time sheets support it.\n\nThe second is dated January 9 but recorded in December. The controller's boss made it, for exactly $500,000, to \"Other revenue - misc.,\" an account last used two years ago. The description says \"true-up.\"\n\nThe auditor counts four signs in the second one and asks for the support. A spreadsheet with one number on it is not support.",
+          "followups": [
+            "What would count as good support for the entry?",
+            "Who should the auditor talk to about it?",
+            "Could data analytics find entries like this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.suspicious-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A mid-sized company may post 100,000 entries in a year, and nobody can read them all. Picking 30 at random would almost certainly bring up rent and payroll.\n\nThe signs turn a hopeless search into a short list. Leave them out, and the $500,000 that turned a loss into a profit stays in the pile, unread, while the file says that entries were tested. Lenders renew, bonuses are paid, and the entry is found the following year by someone wondering why \"Other revenue\" has a balance. By then, the auditor has to explain how it was missed.",
+          "followups": [
+            "Do entries without these signs ever need testing?",
+            "What if management knows which signs the auditor uses?",
+            "Which period's entries must be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.suspicious-entries.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.suspicious-entries.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.suspicious-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability",
+      "hash": "4be72c0850a0",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Drivers slow down where they know the speed camera is. Move the camera now and then, and they slow down everywhere.\n\nThe people who might post a false entry are often the same people who gather documents for the auditor. After a few years, they know what gets picked: everything above $100,000, everything in the last week. So an entry for $96,000 on December 12 is safe. Changing the filter each year, or adding one that nobody would guess, takes that knowledge away. The auditor does not have to announce the change either.",
+          "followups": [
+            "What other parts of an audit can be unpredictable?",
+            "Can the auditor use random selection?",
+            "Should the reasons for the criteria be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example.v1",
+          "preset": "card-example",
+          "text": "For three years, Panda Industries' auditor has tested entries above $50,000 and those posted on weekends.\n\nThis year, the team adds two new filters. One pulls every entry whose amount falls just under $50,000. The other pulls entries made by people who posted fewer than five all year.\n\nThe first turns up six entries between $48,500 and $49,900, all crediting revenue and all in the last month. They total $296,000. The person who made them had supplied the auditor's listing in each of the past three years and knew exactly where the line was.",
+          "followups": [
+            "What would the auditor do about the six entries?",
+            "Should the $50,000 filter still be used?",
+            "Could the six entries have an innocent explanation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Predictable testing can be worse than it looks, because it gives a dishonest manager confidence. Knowing the filter, they can split one false entry into six and be sure that none will be read.\n\nThe auditor then reports, in good faith, that entries were tested and no problems were found. The board relaxes, and the bank reads income that is $296,000 too high. Changing the criteria costs an hour of thought. It also has an effect on people who never get caught, since some will decide against it once they cannot tell what will be looked at.",
+          "followups": [
+            "Which characteristics make good selection criteria?",
+            "How does timing add to unpredictability?",
+            "What role does data analytics play?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward",
+      "hash": "dfb52cbd95ab",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your bank account had $500 on Monday. The list of deposits and withdrawals you were given adds up to $2,300 more. Yet the balance on Friday is $2,950, not $2,800. Something happened that is not on the list.\n\nThat is the auditor's situation, in thousands. Before choosing entries to test, the auditor checks that the list explains the whole movement in the account. Here it does not. The missing $150,000 may be a harmless export problem, or it may be the one entry somebody hoped would not be seen. No amount of careful testing will find it if it was never on the list.",
+          "followups": [
+            "What could cause the difference innocently?",
+            "What does an entry that never posted mean?",
+            "Who prepares the listing the auditor receives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the opening balance:** $500,000, which the auditor agrees to last year's closing figure.\n2. **Add the listed activity** to see what balance the listing supports: $500,000 + $2,300,000 = $2,800,000.\n3. **Compare with the trial balance:** $2,950,000 - $2,800,000 = **$150,000** that the listing does not explain.\n4. **Read the direction.** The trial balance is higher, so the listing may be missing entries that net to a $150,000 increase, or it may include decreases that never posted.\n\nThe auditor resolves this before selecting anything. The slip to avoid is going ahead with the listing and treating the $150,000 as something to look at later, since the missing entries could be the ones that matter most.",
+          "followups": [
+            "What if the trial balance had been lower?",
+            "How would the auditor track down the missing entries?",
+            "Does a zero difference prove the listing is complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who wants to hide an entry would rather leave it off the list than argue about it. If the auditor accepts the list as given, the testing can be flawless and find nothing, because the problem was taken out before it began.\n\nThis check takes minutes and is hard to talk around. Without it, $150,000 of invented revenue could sit in the statements while the file shows 60 entries tested and all supported. The bank relies on the opinion, the auditor relied on the file, and the file relied on a list prepared by the very people it was meant to check.",
+          "followups": [
+            "What does completeness of a population mean?",
+            "Which other adjustments sit outside the ledger?",
+            "Why is the listing called information produced by the entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps": 1,
+        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.other-adjustments",
+      "hash": "2790c2083e7d",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.other-adjustments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Between the ledger and the printed statements there is a last stretch, usually a spreadsheet, where numbers get combined, moved, and trimmed. Changes made there never appear in the ledger.\n\nSuppose you checked every ingredient that went into a soup and never noticed the cook adding salt at the table. That last stretch is where a senior person, late at night, can add $1,000,000 to revenue by typing in one cell. Most of these adjustments are honest and needed, such as removing sales between two companies in the same group. The auditor tests them because so few people see them.",
+          "followups": [
+            "What is a top-side adjustment?",
+            "Why are eliminations needed in consolidation?",
+            "How does the auditor get a full list of these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.other-adjustments.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns four stores, each with its own ledger. The auditor tests the entries in all four ledgers and finds them in order.\n\nThe totals from the ledgers show revenue of $22,400,000. The statements show $23,000,000. The difference is a line in the CFO's consolidation spreadsheet: \"Mgmt. adj., $600,000.\"\n\nNo store recorded it, so no store's manager could have questioned it. The auditor asks for support and gets an explanation about \"expected volume.\" That is not a sale. Had the team stopped at the ledgers, it would have tested hundreds of honest entries and signed off on the only dishonest one.",
+          "followups": [
+            "What should Bear do with the $600,000?",
+            "Which controls could cover the spreadsheet?",
+            "What does this suggest about the CFO's other numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.other-adjustments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Controls thin out as the numbers move upward. A $300 purchase needs an approval, while an adjustment to the group's revenue may need only the CFO's password. Time is short, everyone wants to finish, and the person making the change is the one who would normally review it.\n\nAuditors who equate \"journal entries\" with \"the ledger\" leave the easiest place to falsify results unchecked. A company can keep perfect books in every subsidiary and publish a profit that none of them earned. The investors read only the final page, which is the one the auditor did not trace back.",
+          "followups": [
+            "Must these adjustments be tested on every audit?",
+            "How do reclassifications mislead readers?",
+            "Who should review top-side adjustments at the company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.other-adjustments.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.other-adjustments.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.other-adjustments.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.retrospective-review",
+      "hash": "3e7ebcdc76f8",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.retrospective-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You have a friend who always says, \"I'm five minutes away.\" To judge this evening's promise, you think back over how the earlier ones turned out.\n\nAn auditor does the same with management's guesses. Last year, it guessed what warranties and bad debts would cost. Now the real figures are in. If the guesses were too low sometimes and too high at other times, that is ordinary uncertainty. If they were always too low, and too low happens to raise profit, then this year's guesses from the same people need to be taken with some salt. The look back is really about today's numbers.",
+          "followups": [
+            "Which estimates should be reviewed this way?",
+            "Does a wrong guess mean last year was misstated?",
+            "What if management's method has changed since?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.retrospective-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. estimated returns at the end of each of the last three years.\n\n| Year | Estimated | Actual |\n|---|---:|---:|\n| Year 1 | $100,000 | $118,000 |\n| Year 2 | $110,000 | $131,000 |\n| Year 3 | $120,000 | $140,000 |\n\nActual returns beat the estimate every time, by $18,000, $21,000, and $20,000. Each miss could be bad luck. Three in the same direction, each leaving the liability too low, look like a habit.\n\nKodiak now estimates $125,000 for Year 4. The auditor asks what has changed since last year, builds a separate estimate, and suspects that something nearer $145,000 will be needed.",
+          "followups": [
+            "What if the misses had gone in both directions?",
+            "How does an auditor build an independent estimate?",
+            "Does this mean management committed fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.retrospective-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single estimate is almost impossible to call wrong. Management says 2%, the auditor thinks 3%, and both can point to reasons. History is the best tiebreaker, and it costs little, since the actual results are already in the books.\n\nWhen the review is skipped, a gentle tilt can go on for years. Each December the liability is a little too low, and each year the auditor accepts it afresh. Someone who buys the company inherits, say, $140,000 of returns with only $120,000 set aside, and pays the difference. The comparison would have shown the lean after two or three years, before anyone paid for it.",
+          "followups": [
+            "What does the auditor do after finding a pattern of bias?",
+            "Is this review required on every audit?",
+            "Could bias run toward lower income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.retrospective-review.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.retrospective-review.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.retrospective-review.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.single-estimate-difference",
+      "hash": "0dcd0e207956",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A weather forecaster says there is a 20% chance of rain, and it rains. The forecast was not a lie, or even a mistake. It was a fair reading of what could be known that morning.\n\nThe same goes for $200,000. If that was a sensible figure on the information available when the statements were issued, then last year's statements were right, and the extra $30,000 is simply what happened later. It belongs to this year. The question would be different if the facts pointing to $230,000 had been on the desk last year and somebody ignored them.",
+          "followups": [
+            "Where is the extra $30,000 recorded?",
+            "When would the difference be an error?",
+            "How many misses make a pattern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. set aside $90,000 for bad debts last year and lost $125,000. The main reason was a customer whose plant burned down in August, long after the statements were issued. No one could have known. Last year's statements were **not misstated**, and the extra $35,000 is a cost of this year.\n\nBear Co. also set aside $90,000 and lost $125,000. But a letter in its files shows that the customer had filed for bankruptcy before the statements were issued, and the credit manager had told the CFO.\n\nThe numbers are the same. Bear's estimate ignored known facts, so last year's statements may well have been wrong, and the auditor has a bigger question about the CFO.",
+          "followups": [
+            "What would Bear have to do about last year's statements?",
+            "What if the CFO had never seen the letter?",
+            "Would the auditor treat Polar's estimate as biased?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every miss were an error, companies would restate last year's statements all the time, and readers could never settle on a number. Managers would also pad their guesses to be safe, which misleads in the other direction.\n\nThere is a risk on the other side: \"it's only an estimate\" can excuse anything. A $30,000 shortfall once is noise. A shortfall every year for four years means that the balance sheet has shown too small a liability each time, and that each new year has been paying the old year's bills. The rule lets the single miss go and keeps the auditor counting.",
+          "followups": [
+            "What does a retrospective review look for?",
+            "How does bias show up across several estimates?",
+            "Which estimates are easiest to shade?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.single-estimate-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.business-rationale",
+      "hash": "f461058b9781",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.business-rationale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a deal puzzles you, ask, \"Why would a sensible business do this?\" Selling a spare truck has an easy answer. Selling your only truck to a friend and renting it back at twice the price does not.\n\nIf the only answers are \"to make the year look better\" or \"to cover up something that is missing,\" those are the two bad reasons the auditor is looking for. The first deceives readers. The second hides a theft. Sometimes the best clue is silence, when nobody can say what the deal was for. Price helps as well: would two strangers have agreed on these terms?",
+          "followups": [
+            "What does arm's length mean?",
+            "What if management offers a plausible reason?",
+            "Do related parties always make a deal improper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.business-rationale.card-example.v1",
+          "preset": "card-example",
+          "text": "Two odd transactions at Koala Co.\n\nIn December, Koala records $180,000 of \"market research\" from a new firm, paid for with goods from its warehouse. No report exists. The auditor learns that those goods had been stolen months before, and that the deal gave the empty shelves an explanation. The purpose was to **conceal misappropriation**.\n\nAlso in December, Koala sells unused land to a customer for $400,000, about double its value, and agrees by letter to buy it back in February at the same price. The purpose was a gain for the year: **fraudulent financial reporting**.\n\nNeither had a business reason that anyone at Koala could give.",
+          "followups": [
+            "What evidence shows the land deal lacks substance?",
+            "Who should hear about these findings?",
+            "How would the auditor check the land's value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.business-rationale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor can check a contract, a signature, and a bank transfer, find them all genuine, and still be looking at a sham. Paper proves that something was signed. It does not show why.\n\nIf no one asks why, the $400,000 land sale becomes profit, an investor pays for the growth, and the buyback in February quietly undoes it. The cover-up version costs the owners twice, once for the stolen goods and again for the scheme to hide them. Asking for the reason is cheap, and an honest manager can answer it in a sentence. The trouble people have in answering is often the finding.",
+          "followups": [
+            "What warning signs mark unusual transactions?",
+            "What procedures go beyond asking management?",
+            "Is this step required when fraud risk is low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.business-rationale.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.business-rationale.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.business-rationale.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures",
+      "hash": "9bdc08b8123c",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Management will have a story about why Bear sold the plant. The story is where the auditor starts, but it comes from the people who would benefit from the gain, so it needs checking three ways.\n\nDoes the contract say the same thing as the story? Did the people whose approval was required really give it? And can the buyer pay? The last question matters because Bear got a promise, not cash. If the buyer has nothing except the plant it just bought, the \"sale\" is little more than handing over the keys and hoping. In that case, there may be no real sale and no real gain.",
+          "followups": [
+            "What makes a buyer unable to pay?",
+            "What if the board approved the sale afterward?",
+            "What does economic substance mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells a ski lodge on December 20 for a $3,000,000 note and records a $900,000 gain. The CFO says that the buyer is \"a serious investor.\"\n\n**Documents:** the contract lets the buyer return the lodge within a year for any reason, which the CFO had not mentioned. **Approval:** Cub's policy sends sales above $1,000,000 to the board, and the minutes show no vote. **Ability to pay:** the buyer's bank statement shows $11,000.\n\nAny one of these would raise questions. Together they suggest that nothing has really been sold, so the auditor challenges the gain and takes the matter to those charged with governance.",
+          "followups": [
+            "How does the return right affect the sale?",
+            "What opinion might follow if Cub keeps the gain?",
+            "Is the missing vote a control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Asking management about an unusual deal produces an answer that management prepared in advance. If that is the whole of the work, the file records the cover story in the auditor's own handwriting.\n\nThe check on the buyer is the one people forget. A note receivable looks like an asset, and $3,000,000 of it can make a weak balance sheet look sound. If the buyer cannot pay, the company has given up a property and holds a piece of paper. A lender who took comfort from that note finds out when the first payment is missed, by which time the bonuses for the \"gain\" have been spent.",
+          "followups": [
+            "When does the counterparty's finances matter to the auditor?",
+            "What other parts of a contract deserve attention?",
+            "Which standards spell out these procedures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk",
+      "hash": "67e53cf8d7e9",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The risk is there at every company. What changes is how likely someone is to act on it, and three things push it up.\n\nNew managers have no track record, so nobody yet knows how they behave when the numbers disappoint. Heavy pressure to hit a target gives them a reason to step around the rules. And a board that seldom meets, or never asks a hard question, means that no one is likely to stop them. One of these alone is worth noting. When all three come together, the auditor should not run the audit the way it was run last year.",
+          "followups": [
+            "What counts as weak oversight by a board?",
+            "How does the auditor learn about pressure on management?",
+            "What changes in the audit when risk is higher?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Compare two clients.\n\nBear Co. has had the same CFO for nine years, modest targets, and an audit committee that meets monthly and asks awkward questions. The risk of override is there, as always, but nothing raises it.\n\nGrizzly Inc. hired its CEO in April. The bank will call its loan if profit falls below $2,000,000, and in November, profit was heading for $1,900,000. The board has met once since the spring, by phone.\n\nGrizzly has a new boss, a $100,000 gap, and no one watching. The auditor plans far more journal entry work there, moves receivables testing to year-end, and writes to more customers.",
+          "followups": [
+            "Which condition of the fraud triangle does each show?",
+            "Would Bear's audit skip any override procedures?",
+            "What if Grizzly ends the year at $2,010,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit plans are often last year's plan with the dates changed. That works while the company stays the same. A new chief executive with a bonus riding on this quarter is a different company, whatever the name on the door.\n\nIf the plan does not react, the auditor tests 25 entries because it was 25 last year, and tests receivables in October because October is quiet. A false $2,000,000 sale on December 29 falls outside all of it. The shareholders who welcomed the new CEO are the ones who pay, and the warning signs were on the first page of the auditor's own notes.",
+          "followups": [
+            "How does the auditor adjust nature, timing, and extent?",
+            "Can override risk be low?",
+            "Do these causes affect other fraud risks too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.signs-of-higher-override-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.heightened-override-response",
+      "hash": "097a90950816",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The worry is about the person at the top, so evidence that passes through that person's hands is worth less. Three things about the work change.\n\nWhat kind: the auditor gets answers straight from customers and banks, who do not work for the CEO. When: more of the work moves close to year-end, when a manager would act, and some of it comes without warning. How much: more items are picked, from more places. Doing only the last would be the easy way out, since a bigger pile of the company's own documents is still the company's own documents.",
+          "followups": [
+            "What are examples of independent outside evidence?",
+            "Why is less reliance placed on controls?",
+            "Are the three required procedures still enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s founder has pushed out two controllers in a year and promised investors 15% growth. The auditor raises the override risk and changes the plan.\n\n| | Last year | This year |\n|---|---|---|\n| **Nature** | Invoices from Polar's files | Letters straight to customers, asking about terms |\n| **Timing** | Receivables tested in October | Tested at December 31, plus one unannounced visit |\n| **Extent** | 20 journal entries | 70, from all five offices |\n\nOne customer writes back that its $240,000 order was \"on approval, no commitment to buy.\" That sentence was never going to turn up in Polar's own files.",
+          "followups": [
+            "What does the reply mean for the $240,000 sale?",
+            "Why does interim testing help less here?",
+            "Would the audit fee change with this plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Doing more of the same is the usual mistake. If the founder can direct what goes into the files, then 70 invoices from the files say no more than 20 did. The kind of evidence has to change, not just the amount.\n\nTiming matters for a plain reason. A receivable confirmed in October tells nobody about a sale invented in December. An auditor who raises the risk on paper and keeps the old procedures has written down a warning and ignored it. When the growth turns out to be false, investors will ask why someone who knew there was a danger looked in the same place as before.",
+          "followups": [
+            "What makes procedures unpredictable?",
+            "How does higher risk affect the review of estimates?",
+            "What raises override risk in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-limitations-of-controls-and-management-override.fraud-documentation",
+      "hash": "7469a63d820e",
+      "answers": [
+        {
+          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The file has to let someone who was not there follow the story: what the team worried about, what it did about each worry, what it found, and whom it told.\n\nIt begins with what was decided when the team talked fraud through. Then come the risks, the response to each, the results, and who heard about them. The links between them matter most. If a risk has no response beside it, or a test has no risk behind it, a reader will see the gap. \"We considered fraud and found none\" would not let anyone follow anything.",
+          "followups": [
+            "Why must management override always be listed?",
+            "What should the file say about journal entry selection?",
+            "Who might read this documentation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' audit file on fraud has five short parts.\n\n- The team met on October 3 and **decided** that year-end sales to dealers were the main worry.\n- **Risks:** dealer sales recorded early, and management override.\n- **Responses:** for the first, read shipping papers for 40 late December sales; for the second, test entries and review estimates and unusual deals.\n- **Results:** entries were chosen by three filters, listed in the file. Thirty-one were tested, and one, for $22,000, lacked support and was reversed.\n- **Communications:** the $22,000 was discussed with the controller on February 2 and the audit committee on February 11.\n\nSomeone who never met the team could repeat the work.",
+          "followups": [
+            "What if no fraud risks beyond override were identified?",
+            "Should the file explain why the entry lacked support?",
+            "How are responses linked to risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-limitations-of-controls-and-management-override.fraud-documentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Years may pass before anyone asks. By then, the senior who picked the entries has left, and the partner remembers only that \"we looked at that.\" If the file does not say which entries were chosen and why, a reviewer, a regulator, or a court will tend to conclude that the work was not done.\n\nWriting it down improves the audit while it is happening, too. A manager who has to write the response next to each risk notices when one is blank. That blank is where a misstatement would have passed through to investors, and it can still be filled in February. After the report is out, it cannot.",
+          "followups": [
+            "What does linking responses to risks mean in practice?",
+            "Which communications about fraud are documented?",
+            "What belongs in the results section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-plain": 1,
+        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-example": 1,
+        "aud-limitations-of-controls-and-management-override.fraud-documentation.card-matters": 1
+      }
+    }
+  ]
+}

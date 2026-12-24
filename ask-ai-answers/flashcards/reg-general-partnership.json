@@ -1,0 +1,1274 @@
+{
+  "chapter": "reg-general-partnership",
+  "cards": [
+    {
+      "question": "reg-general-partnership.contribution-of-appreciated-property",
+      "hash": "287b4dc7daa8",
+      "answers": [
+        {
+          "id": "reg-general-partnership.contribution-of-appreciated-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Putting your land into a partnership is not really cashing out. You owned the land before, and now you own a piece of a business that owns the land. You have no money in hand to pay tax with, so the law waits.\n\nBut it does not forget. The $30,000 the land has gained is still untaxed. The way the law remembers is by keeping your old cost: your interest starts at $40,000, not $70,000. When you sell the interest later, the lower starting point brings that $30,000 back into your income.",
+          "followups": [
+            "What basis does the partnership take in the land?",
+            "What if the land had a mortgage on it?",
+            "What if a partner contributes services instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.contribution-of-appreciated-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Dana form Kodiak Partners as equal partners, with no debt. Dana puts in $60,000 of cash. Ben puts in trucks worth $60,000 with an adjusted basis of $25,000.\n\n- **Gain:** none for Ben, Dana, or Kodiak.\n- **Outside basis:** Dana's is $60,000 and Ben's is **$25,000**, though their interests are worth the same.\n- **Kodiak's basis in the trucks:** $25,000, carried over from Ben.\n\nIf Ben sold the interest for $60,000 the next day, Ben would have a $35,000 gain. That is the increase in value that went untaxed at formation.",
+          "followups": [
+            "Does Ben's holding period carry over too?",
+            "How would a loan on the trucks change Ben's basis?",
+            "How do inside and outside basis compare here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.contribution-of-appreciated-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If forming a partnership triggered tax, a farmer with land bought decades ago might owe thousands just for going into business with a neighbor, with no cash from the deal to pay it. Deferral lets property move to where it will be used.\n\nThe price is a low basis, and partners forget it. Someone who assumes a $70,000 basis will deduct losses the law does not allow, treat a large distribution as tax free, or report $30,000 too little gain on a sale. Each error costs tax and interest years later, when the original records are hard to find.",
+          "followups": [
+            "How does outside basis limit losses?",
+            "When is a cash distribution taxed?",
+            "What records should a partner keep at formation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.contribution-of-appreciated-property.card-plain": 1,
+        "reg-general-partnership.contribution-of-appreciated-property.card-example": 1,
+        "reg-general-partnership.contribution-of-appreciated-property.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.interest-for-services",
+      "hash": "27e6c851580d",
+      "answers": [
+        {
+          "id": "reg-general-partnership.interest-for-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the partnership paid you $30,000 in cash for your work, and you used the cash to buy into the partnership. The $30,000 would clearly be pay, taxed like any pay. Getting the interest directly skips the cash but ends in the same place, so the tax is the same.\n\nThe no-tax rule for joining a partnership is for people who move property they already own into it. Work is not property. You were paid for it, and the pay happens to be a share of what the business already owns.",
+          "followups": [
+            "What if the interest is not vested yet?",
+            "Why is a profits interest treated differently?",
+            "What is the partner's outside basis afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.interest-for-services.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira designs a store for Polar Partners. As payment, Mira receives a fully vested 10% capital interest. Polar's net assets are worth $200,000, so the interest is worth 10% × $200,000 = $20,000.\n\nMira reports **$20,000 of ordinary income** this year. Because it has been taxed, that amount becomes Mira's starting basis in the interest.\n\nHad Polar instead given Mira 10% of *future* profits only, Mira would own no part of the $200,000. That profits interest is generally not taxed when received. Mira pays tax as Polar earns income.",
+          "followups": [
+            "What if Mira also contributed $5,000 of cash?",
+            "How is a capital interest different from a profits interest?",
+            "What if Mira's interest vests over three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.interest-for-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who takes a stake instead of a fee can face a tax bill with no cash to pay it. On a $30,000 interest in a 24% bracket, that is $7,200 of income tax, due even though the partner cannot sell the interest easily.\n\nPartners who learn this afterward sometimes have to borrow, or ask the partnership for a distribution. Knowing it beforehand opens other choices, such as part of the fee in cash or a profits interest. Leaving the $30,000 off the return is worse: the partnership has reason to report the payment, so the IRS can see the mismatch.",
+          "followups": [
+            "When is a profits interest taxed?",
+            "Does the partnership treat it as if it paid cash?",
+            "What if the partner contributed property and services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.interest-for-services.card-plain": 1,
+        "reg-general-partnership.interest-for-services.card-example": 1,
+        "reg-general-partnership.interest-for-services.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.initial-outside-basis",
+      "hash": "068fa1441833",
+      "answers": [
+        {
+          "id": "reg-general-partnership.initial-outside-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis is Jordan's tax investment in the partnership. It starts with what the land cost, $50,000.\n\nThen look at the mortgage. Jordan alone used to owe $20,000, and now the partnership owes it. Being freed of a debt is as good as being handed cash, and cash coming back lowers an investment. But Jordan owns 25% of the partnership, so Jordan is still responsible for a quarter of that debt, $5,000.\n\nOn balance, the other partners took $15,000 off Jordan's shoulders. The investment left is $50,000 less $15,000.",
+          "followups": [
+            "What happens to the other partners' basis?",
+            "When would Jordan recognize gain here?",
+            "What if the partnership had other debt too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.initial-outside-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the land's adjusted basis:** $50,000. Its market value plays no part.\n2. **Take off the debt Jordan is relieved of:** $50,000 - $20,000 = $30,000.\n3. **Add Jordan's share of the partnership's new debt:** 25% × $20,000 = $5,000, so $30,000 + $5,000 = **$35,000**.\n4. **Test for gain.** The net relief is $20,000 - $5,000 = $15,000. It is treated as cash paid to Jordan, and it is less than the $50,000 basis, so there is no gain.\n\nThe usual slip is to stop at step 2 and answer $30,000. Jordan has not escaped the whole mortgage, only the part the other partners now carry.",
+          "followups": [
+            "What if the mortgage were $80,000?",
+            "What if Jordan had received a 50% interest?",
+            "What is the partnership's basis in the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.initial-outside-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This first number is the base for every later one. If Jordan's records say $50,000, the law's idea of the investment is overstated by $15,000 from day one. Jordan could then deduct $15,000 of losses too many, or take $15,000 of cash and call it tax free when it is taxable.\n\nThe debt can also cause tax on the spot. A partner who contributes property with a mortgage much larger than its basis may be relieved of more than the basis covers. The excess is gain, on a day when no cash changed hands, and people rarely expect it.",
+          "followups": [
+            "How does a later repayment of the loan affect Jordan?",
+            "Does partnership debt help an S corporation shareholder?",
+            "How does outside basis limit a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.initial-outside-basis.card-plain": 1,
+        "reg-general-partnership.initial-outside-basis.card-steps": 1,
+        "reg-general-partnership.initial-outside-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.inside-basis",
+      "hash": "3c2a55148764",
+      "answers": [
+        {
+          "id": "reg-general-partnership.inside-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partnership has two sets of tax cost, like a house shared by roommates: what the house cost, and what each roommate has put in.\n\n**Inside basis** is the first kind. It belongs to the partnership and is attached to its things: the truck, the land, the cash. It decides depreciation and the gain when the partnership sells something.\n\n**Outside basis** is the second kind. It belongs to one partner and measures that partner's investment. It decides how much loss the partner may use, and whether money taken out is taxed.",
+          "followups": [
+            "Do the two totals usually match?",
+            "How does partnership debt affect outside basis?",
+            "Which one is used when a partner sells the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.inside-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Ben form Cub Partners as equal partners. Dana contributes a building lot worth $80,000 with a basis of $30,000. Ben contributes $80,000 of cash.\n\n- **Inside basis:** lot $30,000, cash $80,000, total $110,000.\n- **Outside basis:** Dana $30,000, Ben $80,000, total $110,000.\n\nCub then borrows $40,000. Its cash rises by $40,000, so inside basis is $150,000. Each partner's share of the debt is $20,000, so Dana's outside basis becomes $50,000 and Ben's $100,000, also $150,000.",
+          "followups": [
+            "What is Cub's gain if it sells the lot for $80,000?",
+            "How would a distribution change both kinds of basis?",
+            "Does Dana's holding period carry over to Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.inside-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the wrong one gives the wrong tax. If the partnership depreciates a contributed truck from its $60,000 value instead of its $25,000 carryover basis, every partner's K-1 shows deductions that do not exist, and all of them have to amend.\n\nIf a partner reads a share of the partnership's assets as their own basis, the error is personal: losses taken too early, or a taxable distribution treated as tax free. The partnership keeps track of inside basis, but outside basis is each partner's own job, and a partner who never tracked it may have to rebuild years of K-1s.",
+          "followups": [
+            "What does a partner need to compute outside basis?",
+            "Why does contributed property keep the partner's basis?",
+            "What happens to losses above outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.inside-basis.card-plain": 1,
+        "reg-general-partnership.inside-basis.card-example": 1,
+        "reg-general-partnership.inside-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.form-1065-due-date",
+      "hash": "84a03c92d638",
+      "answers": [
+        {
+          "id": "reg-general-partnership.form-1065-due-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Partners cannot finish their own returns until the partnership tells them their share. So the law makes the partnership go first. Its return is due two and a half months after its year ends, and a calendar-year partner's own return is due a month after that.\n\nS corporations pass their income to owners the same way, so they get the same date. A regular corporation pays its own tax and nobody is waiting for its numbers, so it files a month later.\n\nSix more months are available, but only if the partnership asks before the deadline.",
+          "followups": [
+            "What if March 15 falls on a weekend?",
+            "What does the partnership send each partner?",
+            "What can a partner do if the K-1 is late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.form-1065-due-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Three businesses, three year ends:\n\n- **Kodiak Partners**, a calendar-year partnership, files Form 1065 by March 15. An extension moves that to September 15.\n- **Koala Co.**, a calendar-year S corporation, files Form 1120-S by March 15 as well.\n- **Bear Partners** has a tax year that ends June 30. The 15th day of the 3rd month after that is **September 15**, and an extension runs to March 15.\n\nThe slip to avoid is thinking that March 15 is the rule. It is only what the rule gives when the year ends in December.",
+          "followups": [
+            "When is a calendar-year C corporation's return due?",
+            "Does an extension give partners more time too?",
+            "Does a partnership pay tax with its return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.form-1065-due-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A late partnership return hurts people who did nothing wrong. Without a K-1, a partner has to guess or get an extension, and still has to pay the tax by April on income not yet known.\n\nThe partnership pays as well. The penalty for filing late is charged for each partner for each month, so a partnership with ten partners that is three months late is charged thirty times the monthly amount, even though it owes no income tax. \"There is no tax due\" is why owners think the date does not matter, and why the bill surprises them.",
+          "followups": [
+            "What does Schedule K-1 show?",
+            "Why does a partnership file if it pays no tax?",
+            "How does the partnership get its six-month extension?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.form-1065-due-date.card-plain": 1,
+        "reg-general-partnership.form-1065-due-date.card-example": 1,
+        "reg-general-partnership.form-1065-due-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.separately-stated-test",
+      "hash": "c29a33ba0b99",
+      "answers": [
+        {
+          "id": "reg-general-partnership.separately-stated-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partnership adds up its results once, but each partner has a different tax life. Some numbers are the same for everybody: a dollar of sales is a dollar of income to any partner. Those can be mixed into one total.\n\nOther numbers mean different things to different people. A capital loss helps a partner who has gains and does little for one who has none. A donation depends on the donor's own income. If the partnership mixed those into the total, partners could not apply their own rules. So it hands them over one by one, with labels.",
+          "followups": [
+            "Where on Form 1065 do these items appear?",
+            "Why is §179 expense on this list?",
+            "Is a guaranteed payment separately stated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.separately-stated-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Partners has two equal partners, Ava and Ben. Besides its business income, it has a $20,000 long-term capital gain, so each K-1 shows $10,000.\n\nAva has a $10,000 capital loss from another investment. It wipes out Ava's share of the gain, so no tax is due on it. Ben has no losses and pays tax at the long-term rate, 15% × $10,000 = $1,500.\n\nHad Grizzly buried the gain in ordinary business income, Ava could not have used the loss against it, and Ben would have paid at a higher ordinary rate.",
+          "followups": [
+            "Would a §1231 gain be reported the same way?",
+            "What if the gain had come from selling inventory?",
+            "How would a charitable gift reach Ava and Ben?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.separately-stated-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One item in the wrong place changes every partner's tax. If a partnership deducts a $50,000 donation on page 1, each partner writes it off in full, with no income limit and even without itemizing, and self-employment tax drops as well. All of that is wrong, on every partner's return.\n\nThe harm can go the other way. A long-term gain netted into business income loses its lower rate and picks up self-employment tax. Fixing it means a corrected partnership return, new K-1s, and amended returns for each partner, which costs more than sorting the items properly.",
+          "followups": [
+            "Which items are most often netted by mistake?",
+            "How do I review a draft Form 1065 for this?",
+            "Do S corporations use the same test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.separately-stated-test.card-plain": 1,
+        "reg-general-partnership.separately-stated-test.card-example": 1,
+        "reg-general-partnership.separately-stated-test.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.separately-stated-examples",
+      "hash": "6c94e1d882b8",
+      "answers": [
+        {
+          "id": "reg-general-partnership.separately-stated-examples.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Go down the list and ask whether a partner's own tax return has a special rule for the item.\n\nWages, cost of goods sold, and regular depreciation: no. They are plain business costs, so they go into the common pot. A donation: yes, limited by the partner's income. Rental income: yes, the passive activity rules. Section 179 expense: yes, a dollar limit that each partner has to share among all their businesses.\n\nThat is why §179 and regular depreciation part ways, though both are about equipment. One has a limit at the partner's level, and the other does not.",
+          "followups": [
+            "Is bonus depreciation separately stated?",
+            "Where does §1245 recapture go?",
+            "Why are foreign taxes on the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.separately-stated-examples.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has these items this year:\n\n- Sales $300,000, cost of goods sold $120,000, and office rent *paid* $40,000\n- Dividends received, $6,000\n- Long-term capital loss, $8,000\n- Donation to a food bank, $5,000\n\nOrdinary business income is $300,000 - $120,000 - $40,000 = **$140,000**. The dividends, the capital loss, and the donation go on separate lines of each K-1.\n\nWatch the word *rent*. Rent the business pays for its office is an ordinary cost. Rent it *earns* from real estate is separately stated.",
+          "followups": [
+            "What would a partner with a 25% share report?",
+            "Would interest earned on a bank account be separate?",
+            "How does each item affect outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.separately-stated-examples.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Section 179 shows the danger well. Suppose a partner owns shares in three partnerships, and each one deducts its §179 expense on page 1. No one sees the total, and the partner may go over the yearly limit without knowing it. Listing the amount on each K-1 lets the partner add them up and apply the limit once.\n\nRental losses are another case. A partner whose K-1 nets a $30,000 rental loss into business income deducts it at once, though the passive loss rules might not allow any of it this year. The IRS would undo it and charge interest.",
+          "followups": [
+            "What limits §179 at the partner level?",
+            "How do rents affect self-employment income?",
+            "What happens to a partner's charitable share over the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.separately-stated-examples.card-plain": 1,
+        "reg-general-partnership.separately-stated-examples.card-example": 1,
+        "reg-general-partnership.separately-stated-examples.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.ordinary-business-income",
+      "hash": "857ffecadc9a",
+      "answers": [
+        {
+          "id": "reg-general-partnership.ordinary-business-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The goal is a single number for the everyday running of the business, one every partner can treat alike. Sales go in, and the costs of making those sales come out: goods, employees, and the fixed amount paid to a partner for working.\n\nThe §179 write-off is a real tax deduction too, but it stays out of this number because each partner has to test it against personal limits. It is not lost. It travels next to the $180,000 on each K-1, and the partners deduct it on their own returns if they can.",
+          "followups": [
+            "Where on the K-1 does the §179 expense go?",
+            "Would regular depreciation have been deducted here?",
+            "Who reports the $40,000 as income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.ordinary-business-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Gross profit.** $500,000 - $200,000 = $300,000.\n2. **Employee wages.** An ordinary cost: $300,000 - $80,000 = $220,000.\n3. **Guaranteed payment.** Deductible like pay to an outsider: $220,000 - $40,000 = **$180,000**.\n4. **Section 179.** Leave the $30,000 out of the computation and report it separately to the partners.\n\nTwo slips give wrong totals. Deducting the §179 expense as well gives $150,000. Treating the guaranteed payment as a distribution and leaving it in gives $220,000.",
+          "followups": [
+            "What is each equal partner's share?",
+            "What if there were also a $10,000 capital gain?",
+            "Which part of this is self-employment income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.ordinary-business-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This figure drives more than income tax. For a general partner, a share of it bears self-employment tax, and for every partner it is usually the starting point for the QBI deduction.\n\nIf the $30,000 of §179 expense is wrongly deducted here, two equal general partners each show $15,000 too little business income. Each also deducts the amount without testing it against their own limit. Leaving in the guaranteed payment does the opposite: the partners are taxed on $40,000 the business already paid out, and the working partner is taxed on it again.",
+          "followups": [
+            "Are guaranteed payments QBI to the partner?",
+            "How does ordinary income affect outside basis?",
+            "What does a draft return's review look for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.ordinary-business-income.card-plain": 1,
+        "reg-general-partnership.ordinary-business-income.card-steps": 1,
+        "reg-general-partnership.ordinary-business-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.form-1065-page-1",
+      "hash": "56ff20d58244",
+      "answers": [
+        {
+          "id": "reg-general-partnership.form-1065-page-1.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Page 1 of the partnership's return is for the costs of doing business. Ask of each item whether it is one.\n\nA guaranteed payment is: the partnership paid someone for work, and the someone happens to be a partner. A draw is not. A partner taking money out is just moving their own share of the profit from the business to their pocket. A capital loss is a real loss, but each partner can use it only against their own gains, so it goes to them separately instead of shrinking business income.",
+          "followups": [
+            "How can I tell a draw from a guaranteed payment?",
+            "What does a draw do to outside basis?",
+            "Where does the capital loss go instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.form-1065-page-1.card-example.v1",
+          "preset": "card-example",
+          "text": "A draft Form 1065 for Panda Partners deducts these on page 1: $90,000 of employee wages, a $25,000 guaranteed payment to Riley, $30,000 that Sam withdrew during the year, and a $4,000 loss on stock.\n\nThe wages and the guaranteed payment stay. Two items come off:\n\n- **Sam's $30,000** is a distribution. It is reported on Sam's K-1 as one and lowers Sam's basis.\n- **The $4,000 loss** moves to a separate line, and each partner takes a share.\n\nOrdinary business income goes **up by $34,000**.",
+          "followups": [
+            "How does the correction change each partner's tax?",
+            "Does Riley's K-1 show the $25,000 too?",
+            "What other errors turn up in a draft Form 1065?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.form-1065-page-1.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In many small partnerships every check to a partner is coded the same way, so draws and guaranteed payments end up in one account. Deduct a $30,000 draw and the partnership's income is $30,000 too low, and all the partners underpay income tax and self-employment tax.\n\nTreat a true guaranteed payment as a draw and the other partners suffer. They are taxed on income that went to someone else as pay. That kind of error starts arguments between partners as well as notices from the IRS, so the agreement should say which payments are which.",
+          "followups": [
+            "What makes a payment \"guaranteed\"?",
+            "Are guaranteed payments subject to self-employment tax?",
+            "What else is never deducted by a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.form-1065-page-1.card-plain": 1,
+        "reg-general-partnership.form-1065-page-1.card-example": 1,
+        "reg-general-partnership.form-1065-page-1.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.nondeductible-expenses",
+      "hash": "e4f37e1ec37b",
+      "answers": [
+        {
+          "id": "reg-general-partnership.nondeductible-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The money for the fine is gone, and nobody gets a tax break for it. So why tell the partners at all?\n\nBecause basis measures what each partner still has invested in the business. The partnership is $5,000 poorer, so together the partners have $5,000 less in it, whether or not the tax law likes how the money was spent. If basis did not go down, a partner could later take out that same amount, or deduct it as a loss, and get by the back door the benefit the law refused.",
+          "followups": [
+            "What does tax-exempt income do to basis?",
+            "Is a nondeductible expense separately stated?",
+            "What other costs belong in this group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.nondeductible-expenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley and Sam are equal partners in Bear Partners. This year it has $100,000 of ordinary business income and spends $6,000 on concert tickets for clients, which is entertainment.\n\n- The $6,000 is **not** deducted. Ordinary business income stays at $100,000.\n- Riley's K-1 shows $50,000 of income and $3,000 of nondeductible expenses.\n- If Riley started the year with a $40,000 outside basis, it ends at $40,000 + $50,000 - $3,000 = **$87,000**.\n\nRiley pays tax on $50,000, though the business has only $94,000 left from the year for the two partners to share.",
+          "followups": [
+            "What if the $6,000 had been client meals?",
+            "What if Riley's basis were only $1,000?",
+            "How would a distribution change Riley's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.nondeductible-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "There are two ways to get this wrong, and they show up at different times. Deducting the fine on page 1 lowers every partner's tax this year, and the partners, not the partnership, get the bills when it is corrected.\n\nLeaving it off the K-1s is quieter. Each partner's basis stays too high, and the error surfaces when a partner sells and reports too small a gain. Ten years of missed meals and entertainment, at $4,000 a year for one partner, would overstate basis by $40,000 and hide that much gain.",
+          "followups": [
+            "How do I find these costs in a draft return?",
+            "Does this expense reduce self-employment income?",
+            "What happens when basis reaches zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.nondeductible-expenses.card-plain": 1,
+        "reg-general-partnership.nondeductible-expenses.card-example": 1,
+        "reg-general-partnership.nondeductible-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.equipment-sale-split",
+      "hash": "6675e673440b",
+      "answers": [
+        {
+          "id": "reg-general-partnership.equipment-sale-split.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partnership wrote off $25,000 of the equipment's cost, and those write-offs reduced ordinary income. Then it sold the equipment for more than it had paid. So the write-offs turned out not to be real losses in value.\n\nThe law takes them back first: the first $25,000 of gain is ordinary income, undoing the deductions. The last $5,000 is different, because the equipment truly went up in value past its cost. That part may get capital gain rates, depending on each partner's other gains and losses, so it goes to the partners on its own line.",
+          "followups": [
+            "What if it had sold for $30,000?",
+            "Is the recapture subject to self-employment tax?",
+            "Why does each partner net §1231 gains separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.equipment-sale-split.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Adjusted basis.** $40,000 - $25,000 = $15,000.\n2. **Total gain.** $45,000 - $15,000 = $30,000.\n3. **Recapture.** The lesser of the gain or the depreciation taken: $25,000 of §1245 ordinary income, included in **ordinary business income**.\n4. **What is left.** $30,000 - $25,000 = **$5,000** of §1231 gain, **separately stated**.\n\nCheck the last figure another way: the price above original cost is $45,000 - $40,000 = $5,000.\n\nThe usual slip is to call the whole $30,000 §1231 gain. Equipment rarely sells for more than it cost, so in practice most gains on it are all recapture.",
+          "followups": [
+            "What if the price had been $12,000?",
+            "What if the equipment were held under a year?",
+            "How does the gain change a partner's outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.equipment-sale-split.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides the tax rate. For a partner in a 35% bracket, $25,000 of recapture reported as long-term gain at 15% saves $5,000 that is actually owed, and the IRS will want it back with interest.\n\nIt also affects two other numbers. The recapture sits in ordinary business income, yet it does not count as self-employment income, so a general partner who uses the K-1's ordinary income without adjusting it pays that tax on a gain it was never meant to reach. On $25,000, that can be about $3,500 too much.",
+          "followups": [
+            "Which other gains are outside self-employment income?",
+            "What form does the partnership use for the sale?",
+            "Would a building sale be split the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.equipment-sale-split.card-plain": 1,
+        "reg-general-partnership.equipment-sale-split.card-steps": 1,
+        "reg-general-partnership.equipment-sale-split.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.guaranteed-payment-definition",
+      "hash": "17acf4ed83a8",
+      "answers": [
+        {
+          "id": "reg-general-partnership.guaranteed-payment-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most of what a partner earns depends on how the business does. A guaranteed payment does not. The partner is promised a set amount, for running the business or for leaving money in it, and gets it in good years and bad.\n\nThat makes it look like a salary, or like interest on a loan, and the tax law treats it much the same way: a cost to the partnership and ordinary income to the partner. It is not called wages, because a partner is an owner, not an employee. So nothing is withheld, and the partner pays self-employment tax on it.",
+          "followups": [
+            "Is a fixed share of profits a guaranteed payment?",
+            "What if the payment is for the use of capital?",
+            "In which tax year does the partner report it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.guaranteed-payment-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, a 50% partner in Koala Partners, is paid $40,000 a year to manage it, whatever the results. This year Koala loses $10,000 *before* that payment.\n\nAfter deducting it, the ordinary loss is $50,000. Sam reports:\n\n- **$40,000** of ordinary income, the guaranteed payment\n- Half of the loss, **$25,000**, deductible if Sam has enough basis and clears the other loss limits\n\nIf the agreement had instead paid Sam \"40% of profits,\" there would be no guaranteed payment. With no profit, Sam would get nothing.",
+          "followups": [
+            "What is Sam's self-employment income?",
+            "What happens to the other partner's share?",
+            "Does the payment reduce Sam's outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.guaranteed-payment-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner can owe tax in a year when the business lost money, and that surprises people. Someone who receives $60,000 for managing a failing partnership has $60,000 of ordinary income, and nothing is withheld from it. Without estimated payments during the year, the partner faces income tax, self-employment tax, and an underpayment penalty together.\n\nThe label matters to the other partners too. Because the payment is deducted first, they are not taxed on that money. If the agreement does not say whether a payment is guaranteed, the partners can end up disagreeing over whose income it was.",
+          "followups": [
+            "Can the partner claim the QBI deduction on it?",
+            "How does it differ from a distribution?",
+            "Are health premiums guaranteed payments too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.guaranteed-payment-definition.card-plain": 1,
+        "reg-general-partnership.guaranteed-payment-definition.card-example": 1,
+        "reg-general-partnership.guaranteed-payment-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.guaranteed-payment-vs-distribution",
+      "hash": "4e91287d1106",
+      "answers": [
+        {
+          "id": "reg-general-partnership.guaranteed-payment-vs-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are checks from the partnership to a partner, but they answer different questions.\n\nA guaranteed payment says, \"You worked, or lent us your capital, so here is your pay.\" Pay is a cost to the business and income to the one who gets it.\n\nA distribution says, \"Here is some of what you already own.\" The partner was taxed on that profit when the partnership earned it, paid out or not. Taxing it again would be double tax, so it just lowers the partner's investment. Only when a partner takes out more cash than the investment is there something to tax.",
+          "followups": [
+            "What happens when a distribution exceeds basis?",
+            "Who gets the benefit of the partnership's deduction?",
+            "Which of the two is self-employment income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.guaranteed-payment-vs-distribution.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben are equal partners. Their partnership earns $100,000 before any payment to them, and Ava takes $20,000.\n\n| | Guaranteed payment | Distribution |\n|---|---:|---:|\n| Ordinary business income | $80,000 | $100,000 |\n| Ava's income | $40,000 + $20,000 = $60,000 | $50,000 |\n| Ben's income | $40,000 | $50,000 |\n| Change in Ava's basis | +$40,000 | +$50,000 - $20,000 = +$30,000 |\n\nThe total taxed is $100,000 either way. The label moves $10,000 of it from Ben to Ava.",
+          "followups": [
+            "Whose self-employment income is higher in each case?",
+            "What if the partnership had a loss instead?",
+            "Does Ben's basis change differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.guaranteed-payment-vs-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice moves tax between partners. If a $60,000 payment to a managing partner is really pay but is recorded as a distribution, two equal partners each report $30,000 of income that should have been the manager's alone. The silent partner pays tax on someone else's salary.\n\nThe other way around, a distribution deducted as pay makes the partnership's income too low and taxes the partner on money that was already taxed. Both are easy to prevent with a clear partnership agreement, and tedious to fix once K-1s have gone out.",
+          "followups": [
+            "What should a partnership agreement say about payments?",
+            "Where does each one appear on the K-1?",
+            "Can a distribution of property be taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.guaranteed-payment-vs-distribution.card-plain": 1,
+        "reg-general-partnership.guaranteed-payment-vs-distribution.card-example": 1,
+        "reg-general-partnership.guaranteed-payment-vs-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.partner-health-premiums",
+      "hash": "c7bd2558844a",
+      "answers": [
+        {
+          "id": "reg-general-partnership.partner-health-premiums.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company pays an employee's health insurance, the employee owes no tax on it. A partner does not get that break, because a partner is an owner, not an employee.\n\nSo the law treats the premiums as if the partnership had handed the partner $9,000 for their work and the partner had bought the insurance. The $9,000 is income to the partner, and it counts for self-employment tax. Then a separate deduction usually removes it from income for *income tax* only. The end result is that the partner pays self-employment tax on the premiums, but usually no income tax.",
+          "followups": [
+            "When is the partner denied that deduction?",
+            "How are employees' premiums treated by contrast?",
+            "Does this change the partner's outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.partner-health-premiums.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Partners has two equal partners, Ava and Kai. It pays $6,000 of health premiums for Ava, who works in the business and has no access to any other subsidized plan.\n\n- **Cub** deducts $6,000, so each partner's share of ordinary income falls by $3,000.\n- **Ava** reports a $6,000 guaranteed payment and then deducts $6,000 in computing AGI. For income tax, the two cancel.\n- **Self-employment tax** still applies: $6,000 × 92.35% × 15.3% is about $848 (below the Social Security wage base).",
+          "followups": [
+            "What if Ava's spouse had an employer plan available?",
+            "What if Cub had paid for both partners?",
+            "Where does the $6,000 show on Ava's K-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.partner-health-premiums.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partnership that puts partners on the staff health plan tends to deduct every premium in one account. The partners' part never reaches their K-1s, so they leave out income and underpay self-employment tax, about $1,272 a year on $9,000. After several years that adds up for each partner.\n\nA partner who reports the $9,000 but misses the health insurance deduction loses in the other direction: at a 22% rate, $1,980 of income tax that was not owed. The two entries go together, and a preparer has to look for both.",
+          "followups": [
+            "What limits the self-employed health insurance deduction?",
+            "Is an S corporation owner's insurance treated differently?",
+            "Can a partner itemize the premiums instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.partner-health-premiums.card-plain": 1,
+        "reg-general-partnership.partner-health-premiums.card-example": 1,
+        "reg-general-partnership.partner-health-premiums.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.syndication-costs",
+      "hash": "ddc0b56e89f0",
+      "answers": [
+        {
+          "id": "reg-general-partnership.syndication-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are costs of getting a partnership off the ground, but they pay for different things.\n\nLawyers who write the partnership agreement help *create the business*. The law lets that cost be deducted, a little at once and the rest over 15 years.\n\nBrokers who find investors help *raise money*. That is a cost of selling pieces of the partnership, and it reduces what was raised rather than producing income over time. So it sits on the partnership's books as a cost that is never written off for tax.",
+          "followups": [
+            "How are start-up costs different from organizational costs?",
+            "What happens when organizational costs pass $50,000?",
+            "When does the 180 months begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.syndication-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners opens for business on July 1. Before that it paid $14,000 to a lawyer to draft its agreement and $60,000 to brokers who sold its interests.\n\n- **Legal fees:** $5,000 is deducted now. The other $9,000 is spread over 180 months, $50 a month, or $300 for July through December. First-year deduction: **$5,300**.\n- **Commissions:** **$0**, this year and every year.\n\nThe commissions also stay out of the $50,000 test. Kodiak has only $14,000 of organizational costs, so its $5,000 is not reduced.",
+          "followups": [
+            "What if the legal fees had been $53,000?",
+            "Would market research count toward the $14,000?",
+            "What if Kodiak had opened in December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.syndication-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors in a syndicated partnership often see the commissions as a cost they will eventually deduct. They will not. On $1,000,000 raised with 7% commissions, $70,000 leaves the business without a deduction for anyone, and a promoter's projected return that assumes one is too rosy.\n\nFor the preparer, the danger is one legal bill that covers both jobs: drafting the agreement and preparing the offering to investors. Deducting all of it overstates deductions on every investor's K-1. The bill has to be split according to the work done.",
+          "followups": [
+            "Are filing fees organizational costs?",
+            "When does amortization of the legal fees start?",
+            "How are the deductions passed to the partners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.syndication-costs.card-plain": 1,
+        "reg-general-partnership.syndication-costs.card-example": 1,
+        "reg-general-partnership.syndication-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.partner-qbi",
+      "hash": "47e289a05e2b",
+      "answers": [
+        {
+          "id": "reg-general-partnership.partner-qbi.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The QBI deduction rewards owners for the *profit* of a business, not for pay. An employee's wages do not qualify. A guaranteed payment is a partner's version of a wage, set in advance and not tied to profit, so it does not qualify either.\n\nThat leaves the $80,000 share of profit. Below the income threshold, the extra tests about wages paid and type of business do not apply, so the deduction is simply 20% of it. The partnership is not taxed, so it cannot take the deduction. Each partner takes it.",
+          "followups": [
+            "What changes above the income threshold?",
+            "What else can limit the 20%?",
+            "Does the deduction reduce self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.partner-qbi.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the QBI.** The K-1 gives $80,000. The $50,000 guaranteed payment is not qualified business income, so leave it out.\n2. **Take 20%.** 20% × $80,000 = **$16,000**.\n3. **Check the overall cap.** The deduction cannot exceed 20% of taxable income (less net capital gain), so the partner needs at least $80,000 of that. $16,000 ÷ 20% = $80,000.\n\nThe slip is to add the two amounts: 20% × $130,000 = $26,000, which is $10,000 too much. The partnership already deducted the $50,000 as a cost, so the $80,000 is what is left after it. Do not subtract it again.",
+          "followups": [
+            "What if taxable income were only $60,000?",
+            "What if the business were a specified service trade?",
+            "Is the $50,000 subject to self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.partner-qbi.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How a partner is paid changes the deduction. With $130,000 all as a share of profit, 20% would be $26,000. With $50,000 of it as a guaranteed payment, it is $16,000. In a 24% bracket, that $10,000 is worth $2,400 a year to the working partner.\n\nPartners who write a guaranteed payment into the agreement for the comfort of steady pay often do not know that it has this price. On the return, the danger is a preparer who takes 20% of everything on the K-1, which gives the client a refund that has to be paid back.",
+          "followups": [
+            "How do S corporation wages affect QBI?",
+            "What information does the K-1 give for this?",
+            "Does the guaranteed payment lower other partners' QBI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.partner-qbi.card-plain": 1,
+        "reg-general-partnership.partner-qbi.card-steps": 1,
+        "reg-general-partnership.partner-qbi.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.base-mnemonic",
+      "hash": "7b5a0f13cce8",
+      "answers": [
+        {
+          "id": "reg-general-partnership.base-mnemonic.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Outside basis works much like the balance in a bank account. You begin with what was there, add what comes in, subtract what goes out, and see what is left.\n\nWhat comes in is anything that makes your stake larger: money you put in, profit you were taxed on, and even tax-free income. What goes out is money you take and losses you share. Debt is the odd one. Your share of what the partnership owes counts as if you had put that money in yourself, because you may have to pay it. And, as with an account with no overdraft, the balance stops at zero.",
+          "followups": [
+            "Why is tax-exempt income added?",
+            "What happens when a subtraction would go below zero?",
+            "In what order are the subtractions taken?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.base-mnemonic.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira's outside basis in Grizzly Partners is $20,000 on January 1. During the year Mira's shares are:\n\n- **Add:** $12,000 of ordinary income and a $3,000 increase in liabilities\n- **Subtract:** a $9,000 cash distribution, a $1,000 charitable contribution, and $500 of nondeductible meals\n\n$20,000 + $12,000 + $3,000 - $9,000 - $1,000 - $500 = **$24,500**\n\nA guaranteed payment, if Mira had received one, would appear nowhere in this list.",
+          "followups": [
+            "Why does the charitable contribution reduce basis?",
+            "What if the partnership had lost $40,000 instead?",
+            "Why is a guaranteed payment left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.base-mnemonic.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody sends a partner a finished figure for outside basis. The partner has to roll it forward each year, and three decisions rest on it: how much loss can be deducted, whether a distribution is taxed, and the gain when the interest is sold.\n\nThe items people forget all push the answer in one direction or the other. Leave out tax-exempt income and basis is too low, so the partner pays extra tax on a sale. Leave out a drop in the debt share and basis is too high, so a taxable distribution goes unreported and comes back with interest.",
+          "followups": [
+            "Which of these items appear on the K-1?",
+            "How does an S corporation shareholder's basis differ?",
+            "How do guaranteed payments fit into BASE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.base-mnemonic.card-plain": 1,
+        "reg-general-partnership.base-mnemonic.card-example": 1,
+        "reg-general-partnership.base-mnemonic.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.outside-basis-computation",
+      "hash": "17dcb70de4a8",
+      "answers": [
+        {
+          "id": "reg-general-partnership.outside-basis-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner's stake grew in three ways this year. The business earned $25,000 for the partner. It earned another $2,000 that nobody taxes. And the partner is now responsible for $8,000 more of its debt, which counts like money put in. Then the partner took $10,000 out.\n\nThe $2,000 looks strange at first. If it is not taxed, why does it count? Because if it did not, the partner would be taxed on it later, as extra gain when selling the interest, and \"tax-exempt\" would turn out to mean \"taxed later.\"",
+          "followups": [
+            "What if the debt share had fallen by $8,000?",
+            "Would a guaranteed payment change this answer?",
+            "How much more cash could come out tax free?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.outside-basis-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Beginning basis:** $30,000.\n2. **Add the income, taxable and exempt:** $30,000 + $25,000 + $2,000 = $57,000.\n3. **Add the increase in the debt share,** treated as a cash contribution: $57,000 + $8,000 = $65,000.\n4. **Subtract the distribution:** $65,000 - $10,000 = **$55,000**.\n\nThe distribution is far below the $65,000 available, so none of it is taxed.\n\nThe usual slips are to leave out the exempt interest, which gives $53,000, or the debt, which gives $47,000. Neither one shows up as taxable income, which is why they are easy to pass over.",
+          "followups": [
+            "What if the partner had taken out $70,000?",
+            "What if the year had been a $25,000 loss?",
+            "How would nondeductible expenses fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.outside-basis-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose this partner sells the interest the next day. With $55,000 of basis, the gain is measured from $55,000. If the partner forgot the exempt interest and the debt, the records would show $45,000 and the partner would pay tax on $10,000 of gain that does not exist.\n\nThe debt also matters in bad years. That $8,000 of extra basis could let the partner deduct $8,000 more of a loss. But it is borrowed room: when the partnership pays the loan down, the share falls, and basis falls with it.",
+          "followups": [
+            "What would a guaranteed payment do to this figure?",
+            "Does an S corporation's debt give basis like this?",
+            "What if a loan repayment exceeds my basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.outside-basis-computation.card-plain": 1,
+        "reg-general-partnership.outside-basis-computation.card-steps": 1,
+        "reg-general-partnership.outside-basis-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.guaranteed-payment-and-basis",
+      "hash": "4c1cd60ace68",
+      "answers": [
+        {
+          "id": "reg-general-partnership.guaranteed-payment-and-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis keeps track of money a partner has *in* the partnership. The $30,000 went from the partnership to the partner as pay and was taxed on the way. It never stayed in the business, so it never became part of the partner's investment, and there is nothing to add or take away.\n\nThe $50,000 share of profit did become part of the investment. It was earned inside the partnership and belongs to the partner. The $20,000 distribution was the partner taking some of that investment out. Those are the only two changes.",
+          "followups": [
+            "What if the guaranteed payment were not yet paid?",
+            "How does the payment affect the other partners' basis?",
+            "Which of these amounts is self-employment income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.guaranteed-payment-and-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Beginning basis:** $40,000.\n2. **Add the share of income,** which is already figured *after* the guaranteed payment: $40,000 + $50,000 = $90,000.\n3. **Guaranteed payment:** no entry.\n4. **Subtract the distribution:** $90,000 - $20,000 = **$70,000**.\n5. **Income to report,** a separate question: $50,000 + $30,000 = $80,000.\n\nTwo slips are common. Adding the payment because it is income gives $100,000. Subtracting it because cash went out gives $40,000. Income and cash cancel each other here, which is why neither is right.",
+          "followups": [
+            "What if the $50,000 were before the guaranteed payment?",
+            "What if the partnership had a loss instead?",
+            "How does this partner's basis limit next year's loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.guaranteed-payment-and-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The reported income is $80,000, so it feels natural to raise basis by $80,000. A partner who does that every year for ten years overstates basis by $300,000. The mistake stays invisible until a big loss, a refinancing, or a sale, and then the tax comes all at once, with interest for the years that were wrong.\n\nThe opposite habit, subtracting the payment as if it were a draw, leaves basis too low. The partner may then suspend losses they were entitled to use, or pay tax on a distribution that was tax free.",
+          "followups": [
+            "Which K-1 items should change basis?",
+            "Why does the partnership's deduction matter to basis?",
+            "Is a guaranteed payment in property different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.guaranteed-payment-and-basis.card-plain": 1,
+        "reg-general-partnership.guaranteed-payment-and-basis.card-steps": 1,
+        "reg-general-partnership.guaranteed-payment-and-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.liability-decrease",
+      "hash": "07c1b36949bb",
+      "answers": [
+        {
+          "id": "reg-general-partnership.liability-decrease.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While the partnership owed money, the partner was on the hook for part of it, and that promise counted as an investment. When the debt goes away, so does the promise. Being let off a $15,000 obligation is as good as receiving $15,000.\n\nThe partner had $12,000 invested. Getting $15,000 back means taking out everything and $3,000 more. The $12,000 is a return of the partner's own investment, so it is not taxed. The $3,000 is a gain, even though the partner may not have seen a cent.",
+          "followups": [
+            "What events make a debt share fall?",
+            "What kind of gain is the $3,000?",
+            "What if the partner also received cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.liability-decrease.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the debt change into cash.** A $15,000 drop in the share of liabilities is a deemed cash distribution of $15,000.\n2. **Compare it with basis.** The first $12,000 is a tax-free return of basis: $12,000 - $12,000 = $0.\n3. **Tax the excess.** $15,000 - $12,000 = **$3,000** of gain.\n4. **Ending basis:** **$0**. Basis never goes negative.\n\nThe slip is to subtract and stop at \"-$3,000,\" or to say that basis is zero and forget the gain. When basis would go below zero because of cash, real or deemed, the shortfall is taxed. When a *loss* would take it below zero, the shortfall is suspended instead.",
+          "followups": [
+            "What if the partner contributed $5,000 first?",
+            "What if there were also $10,000 of income?",
+            "Would the same drop matter to an S corporation shareholder?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.liability-decrease.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is taxable income with no cash behind it, often called phantom income. It tends to strike at a bad time: a new partner joins and takes on part of the debt, or the partnership pays off a loan, and the existing partners' shares fall.\n\nA partner who used debt basis to deduct losses in earlier years is the most exposed, because basis is already low. If nobody computes the change in the K-1's liability figures, the gain goes unreported, and the partner hears about it from the IRS. Knowing ahead of time, the partner could contribute cash before the debt falls.",
+          "followups": [
+            "Where does the K-1 show the debt share?",
+            "How does admitting a new partner shift debt shares?",
+            "How does debt basis allow bigger losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.liability-decrease.card-plain": 1,
+        "reg-general-partnership.liability-decrease.card-steps": 1,
+        "reg-general-partnership.liability-decrease.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.loss-with-debt-in-basis",
+      "hash": "659c2c2d3106",
+      "answers": [
+        {
+          "id": "reg-general-partnership.loss-with-debt-in-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If this business fails, the bank can come after the partner. So the partner has more at stake than the $10,000 paid in: there is also $25,000 of the loan the partner stands behind. The tax law counts both, and a partner with $35,000 at stake can use a $30,000 loss.\n\nA corporation stands between its owners and its lenders. An S corporation shareholder with the same $10,000 invested does not owe the bank anything, so the loan adds nothing, and most of the loss would have to wait.",
+          "followups": [
+            "What if the shareholder lent the money directly?",
+            "What other limits must the loss clear?",
+            "What happens to basis when the loan is repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.loss-with-debt-in-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash contributed:** $10,000.\n2. **Share of the bank loan,** treated as if the partner had contributed it: $25,000.\n3. **Outside basis:** $10,000 + $25,000 = $35,000.\n4. **Compare with the loss.** $30,000 is less than $35,000, so **all $30,000** is within basis, and $35,000 - $30,000 = $5,000 of basis is left.\n\nAn S corporation shareholder would stop at step 1: $10,000 deductible and $20,000 suspended.\n\nThe slip is to use the shareholder's rule for a partner. Another is to think that passing this test is enough. The loss still has to clear the at-risk, passive activity, and excess business loss limits.",
+          "followups": [
+            "What if the loss were $40,000?",
+            "What if the partnership repays the loan next year?",
+            "How would a cash distribution change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.loss-with-debt-in-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New businesses often borrow and lose money at the start, and this rule decides when the owners feel the tax benefit. In a 24% bracket, deducting $30,000 now saves $7,200. An S corporation shareholder with the same facts saves $2,400 now and waits for the rest. An owner who chose the entity without thinking about early losses can regret it.\n\nThere is a catch for the partner, though. The deduction was supported by debt. When the loan is paid down, the drop in the partner's share is a deemed distribution, and with only $5,000 of basis left, part of it could be taxed.",
+          "followups": [
+            "How would a shareholder get debt basis?",
+            "In what order do the loss limits apply?",
+            "Does a limited partner get basis from this loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.loss-with-debt-in-basis.card-plain": 1,
+        "reg-general-partnership.loss-with-debt-in-basis.card-steps": 1,
+        "reg-general-partnership.loss-with-debt-in-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.distribution-before-loss",
+      "hash": "fa16a2470756",
+      "answers": [
+        {
+          "id": "reg-general-partnership.distribution-before-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things want to use the same $20,000 of basis this year: the cash the partner took and the loss the partner wants to deduct. The law says the cash goes first.\n\nThat is the kinder order. If the loss went first, it would use up $18,000, and the $8,000 of cash would run past the remaining $2,000 and be taxed. By letting the cash go first, the law keeps it tax free, and the loss takes what is left. The $6,000 that does not fit is not gone. It waits for a year with more basis.",
+          "followups": [
+            "What could free up the $6,000 next year?",
+            "What if the partnership also had some income?",
+            "What if the partner sells the interest first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.distribution-before-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Beginning basis:** $20,000. There are no income items or increases in liabilities to add.\n2. **Distribution first:** $20,000 - $8,000 = $12,000. The cash is within basis, so it is not taxed.\n3. **Then the loss.** Only as much as the remaining basis: **$12,000** of the $18,000 is allowed, and basis falls to $0.\n4. **The rest is suspended:** $18,000 - $12,000 = $6,000.\n\nThe slip is to test the loss against the opening $20,000 and allow all $18,000. That uses $8,000 of basis twice, once for the cash and once for the loss.",
+          "followups": [
+            "What if the distribution had been $25,000?",
+            "What if the debt share had also risen by $6,000?",
+            "What other limits apply to the $12,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.distribution-before-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cash withdrawal in December can cost a partner a deduction. By taking $8,000 out, this partner pushed $6,000 of loss into the future, worth $1,440 this year in a 24% bracket. Waiting until January to take the cash would have allowed the full $18,000 this year.\n\nA partner who never hears about the order finds out from the preparer in spring, when it is too late to change. And a preparer who applies the loss first makes a worse mistake: the client reports taxable gain on a distribution that should have been free.",
+          "followups": [
+            "How long can the suspended loss carry forward?",
+            "Does contributing cash in December help?",
+            "Do deemed distributions follow the same order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.distribution-before-loss.card-plain": 1,
+        "reg-general-partnership.distribution-before-loss.card-steps": 1,
+        "reg-general-partnership.distribution-before-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.suspended-loss-on-sale",
+      "hash": "2d994429f899",
+      "answers": [
+        {
+          "id": "reg-general-partnership.suspended-loss-on-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A suspended loss is a deduction waiting for investment to back it up. While the partner stays in, more investment may arrive: new contributions, future profit, or more shared debt.\n\nSelling the interest ends the wait. The partner will never again have basis in that partnership, so there is nothing for the loss to be deducted against. The law does not pay it out at the end as a consolation. In a sense that is fair, since the loss was more than the partner ever had invested.",
+          "followups": [
+            "Can the buyer use the suspended loss?",
+            "How can a partner restore basis before selling?",
+            "Do suspended passive losses follow the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.suspended-loss-on-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's outside basis in Panda Partners is $10,000, and Kai's share of the Year 1 loss is $16,000. Kai deducts $10,000, basis falls to zero, and **$6,000 is suspended**. Panda has no debt.\n\nIn Year 2, with nothing else changed, Kai sells the interest for $9,000. The gain is $9,000 - $0 = $9,000, and the $6,000 cannot offset it. It is **gone**.\n\nIf Kai's share of Panda's income in Year 2 had been $6,000 before the sale, basis would have risen by $6,000 and the old loss could have been deducted.",
+          "followups": [
+            "What if Kai had contributed cash before selling?",
+            "What if Kai gave the interest away?",
+            "Would a share of Panda's debt have helped Kai?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.suspended-loss-on-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On $50,000 of suspended losses in a 24% bracket, selling at the wrong moment throws away $12,000 of tax savings, and no one sends a warning. The loss often sits in an old worksheet that the seller never sees.\n\nBefore a sale, someone should ask whether basis can be restored, for example by a contribution or by the partner's share of the year's income. Partners sometimes assume that these losses work like suspended *passive* losses, which generally are freed when the whole interest is sold. The two look alike on paper, and only one survives a sale.",
+          "followups": [
+            "How do I know which limit suspended my loss?",
+            "How long do these losses last if I keep the interest?",
+            "Does more partnership debt restore basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.suspended-loss-on-sale.card-plain": 1,
+        "reg-general-partnership.suspended-loss-on-sale.card-example": 1,
+        "reg-general-partnership.suspended-loss-on-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.general-partner-se-income",
+      "hash": "586dae55770a",
+      "answers": [
+        {
+          "id": "reg-general-partnership.general-partner-se-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A general partner is in the business the way a sole proprietor is. So the law treats the partner's share of the everyday profit as earnings from work, and the pay for services as well, and both go toward Social Security and Medicare.\n\nRent is different. It comes from owning a building, not from working, and it would not bear this tax if the partner owned the building alone. Having a partnership in the middle does not change what kind of income it is. The rent is still taxed as income. It is only the self-employment tax that it escapes.",
+          "followups": [
+            "What if this were a limited partner?",
+            "What kind of rent would count?",
+            "Does half of the tax come off income here too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.general-partner-se-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Share of ordinary business income:** $60,000. It counts for a general partner, whether or not any cash was distributed.\n2. **Guaranteed payment for services:** $30,000. It counts for any partner.\n3. **Rent from real estate:** $4,000, left out.\n4. **Total.** $60,000 + $30,000 = **$90,000**.\n\nTo get the tax base, multiply by 92.35%: $90,000 × 92.35% = $83,115.\n\nThe slip is to take the whole K-1, $94,000. The other is to count only the $30,000, on the theory that it is the only pay. For a general partner, the profit share is earned income too.",
+          "followups": [
+            "What would a limited partner's figure be?",
+            "What if the partnership had a loss instead?",
+            "How much is the self-employment tax itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.general-partner-se-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Self-employment tax takes about 14% of these amounts, on top of income tax, and nothing is withheld from a partner. On $90,000 it is about $12,700. A new partner who came from a salaried job, and is used to the employer paying half, may set aside too little.\n\nReporting the rent as self-employment income costs extra for nothing, about $565 on $4,000. Leaving out the profit share because \"it was never paid to me\" understates the tax by thousands. The partner is taxed on the share, not on the check.",
+          "followups": [
+            "How does an S corporation owner's tax compare?",
+            "Is interest the partnership earns left out as well?",
+            "Which K-1 lines feed this computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.general-partner-se-income.card-plain": 1,
+        "reg-general-partnership.general-partner-se-income.card-steps": 1,
+        "reg-general-partnership.general-partner-se-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.k-1-items-outside-se-income",
+      "hash": "11a54ca559ad",
+      "answers": [
+        {
+          "id": "reg-general-partnership.k-1-items-outside-se-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Self-employment tax is meant for income from *working* in a business. These three kinds of income come from *owning* things: a building that earns rent, a bond or stock that pays, or property that is sold for more than its basis.\n\nA general partner may work sixty hours a week in the business, but that does not turn the partnership's bond interest into pay. Inventory is the exception among sales, because selling it *is* the business. The surprising one is depreciation recapture: it is ordinary income and sits inside business income, but it is still a gain on property, so it is taken out.",
+          "followups": [
+            "Why are gains on inventory included?",
+            "Do real estate dealers get this exclusion for rents?",
+            "Is a guaranteed payment ever left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.k-1-items-outside-se-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is a general partner in Kodiak Partners. Morgan's K-1 shows:\n\n- Ordinary business income, $70,000, which includes a $10,000 share of §1245 recapture on a machine\n- Interest on Kodiak's bonds, $2,000\n- Net rental real estate income, $8,000\n- Long-term capital gain, $5,000\n\nSelf-employment income is $70,000 - $10,000 = **$60,000**. The interest, rent, and capital gain never go in, and the recapture has to be taken out.\n\nAll $85,000 is still subject to income tax.",
+          "followups": [
+            "What if Morgan also had a guaranteed payment?",
+            "What if Kodiak were a real estate dealer?",
+            "Why is recapture in business income at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.k-1-items-outside-se-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Software and hurried preparers tend to pick up everything on a general partner's K-1. Adding $20,000 of rent and interest to self-employment income costs the partner about $2,800 that is not owed, and the IRS has no reason to point it out.\n\nRecapture is the one people miss, since it is mixed into ordinary business income. In a year when a partnership sells a lot of equipment, a partner's share could be $100,000 of recapture, and paying self-employment tax on it is an expensive mistake. The fix is to look behind the K-1 total and ask what is in it.",
+          "followups": [
+            "How do I find recapture inside business income?",
+            "Do these exclusions apply to sole proprietors?",
+            "Does this income count toward outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.k-1-items-outside-se-income.card-plain": 1,
+        "reg-general-partnership.k-1-items-outside-se-income.card-example": 1,
+        "reg-general-partnership.k-1-items-outside-se-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.se-income-in-loss-year",
+      "hash": "b7bbb41ebc3d",
+      "answers": [
+        {
+          "id": "reg-general-partnership.se-income-in-loss-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Self-employment tax looks at the partner's *net* result from working in business, not just the good parts. The partner was paid $50,000, but the business that paid it lost money, and $12,000 of that loss is the partner's own.\n\nSo, all told, the partner earned $38,000 from the business. The loss is a result of the same trade the partner works in, so it counts against the pay, as a sole proprietor's costs count against their sales. A share of profit would have added to the total, and a share of loss takes away from it.",
+          "followups": [
+            "What if the loss share were larger than the payment?",
+            "Would a limited partner's loss count too?",
+            "Does this loss also reduce income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.se-income-in-loss-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Guaranteed payment for services:** $50,000 of self-employment income.\n2. **Share of the ordinary business loss:** -$12,000. The partnership computed it after deducting the guaranteed payment, so nothing more has to be adjusted.\n3. **Net:** $50,000 - $12,000 = **$38,000**.\n\nThe next step would be 92.35% × $38,000 = $35,093, and the tax at 15.3% is about $5,369.\n\nThe usual slip is to stop at $50,000, because the guaranteed payment is income \"even in a loss year.\" That is true of the payment by itself. The share of the loss is a second item, and it offsets.",
+          "followups": [
+            "What if the partner also had a Schedule C profit?",
+            "What if part of the loss were rental?",
+            "What if it had been a $12,000 share of profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.se-income-in-loss-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ignoring the loss here would cost the partner about $1,696 of self-employment tax on $12,000 that was never earned, in a year when the business is already struggling.\n\nIt matters even more for someone with a second business. A general partner with a $12,000 loss from the partnership and a $40,000 profit from a sole proprietorship pays self-employment tax on $28,000, not $40,000. A preparer who treats each activity by itself misses that. The partner should check, since the IRS will accept the larger payment without a word.",
+          "followups": [
+            "How is the 92.35% step applied after netting?",
+            "Which partnership losses do not count?",
+            "How is half of the tax deducted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.se-income-in-loss-year.card-plain": 1,
+        "reg-general-partnership.se-income-in-loss-year.card-steps": 1,
+        "reg-general-partnership.se-income-in-loss-year.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-general-partnership.current-distribution-gain",
+      "hash": "4f38e3b8808f",
+      "answers": [
+        {
+          "id": "reg-general-partnership.current-distribution-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partner taking money out is mostly taking back their own: money they put in, or profit they have already paid tax on. So it is tax free until it runs out. Cash beyond that point is something new, and it is taxed.\n\nProperty is handled more gently. The partner has not received cash to pay tax with, and the property can still be taxed later. So the partner just takes it with whatever basis is left. If that basis is low, the gain will be larger when the partner sells the property.",
+          "followups": [
+            "What basis does the partner take in the property?",
+            "Can a current distribution cause a loss?",
+            "How does a liquidating distribution differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.current-distribution-gain.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex has a $20,000 outside basis in Polar Partners. Compare three current distributions:\n\n- **$26,000 of cash.** $20,000 is tax free and $26,000 - $20,000 = **$6,000 is gain**. Basis falls to zero.\n- **Land with a $26,000 basis to Polar, worth $40,000.** **No gain.** Alex takes the land with a basis of $20,000, all that is left.\n- **$12,000 of cash, while Alex's share of debt falls by $11,000.** Total cash is $23,000, so **$3,000 is gain**, though only $12,000 was in hand.",
+          "followups": [
+            "What is Alex's gain when the land is sold?",
+            "What if Alex received cash and land together?",
+            "What if basis were $30,000 instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-general-partnership.current-distribution-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner who does not know their basis cannot know whether a check is taxable. Someone with a $15,000 basis who takes $40,000 for a down payment has a $25,000 gain, and at a 15% rate owes $3,750 they did not plan for.\n\nThe debt part catches the most people, because no money moves. And with property, the mistake is to think it was free. The partner who takes land with a $20,000 basis and sells it for $40,000 pays tax on $20,000 then. The tax was put off, not forgiven, and the record of that lower basis has to be kept.",
+          "followups": [
+            "When in the year is basis measured for this?",
+            "Does a guaranteed payment count as a distribution?",
+            "What if losses and distributions come in one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-general-partnership.current-distribution-gain.card-plain": 1,
+        "reg-general-partnership.current-distribution-gain.card-example": 1,
+        "reg-general-partnership.current-distribution-gain.card-matters": 1
+      }
+    }
+  ]
+}

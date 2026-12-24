@@ -474,7 +474,7 @@ Passive activity sold to a related party: suspended losses
 
 ???
 
-Not on the sale. They **stay suspended until the related buyer disposes of the interest to an unrelated party**.
+The sale does not release them. They **stay suspended until the related buyer disposes of the interest to an unrelated party**.
 
 ## suspended-losses-at-death
 title: Suspended passive losses at death

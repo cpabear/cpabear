@@ -106,7 +106,7 @@ Divorce settlement transfers: when not a gift
 
 ???
 
-When they divorce within the **3-year period that begins 1 year before** the agreement. The transfer is then treated as made for full value.
+When the spouses divorce within the **3-year period that begins 1 year before** the agreement. The transfer is then treated as made for full value.
 
 This matters most after the divorce, when the marital deduction is no longer available.
 

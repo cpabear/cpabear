@@ -296,9 +296,9 @@ SQL injection vs. XSS
 
 ???
 
-**SQL injection:** in the application's **database query**, where it can read, change, or delete data or bypass a login.
+**SQL injection:** runs in the application's **database query**, where it can read, change, or delete data or bypass a login.
 
-**XSS:** in **other users' browsers**, where it can steal sessions or credentials.
+**XSS:** runs in **other users' browsers**, where it can steal sessions or credentials.
 
 **Input validation** and secure coding prevent both, because both exploit software that trusts its input.
 

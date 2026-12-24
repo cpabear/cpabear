@@ -239,7 +239,7 @@ AU-C 210 requires the engagement letter to include the objective and scope of th
 
 ## Recurring Engagements {/* #recurring-engagements */}
 
-For a continuing client, the auditor does not have to issue a new engagement letter every year. Each year, however, the auditor must assess whether circumstances require revising the terms and whether the entity needs to be reminded of the existing terms. A new or revised letter is usually appropriate when there is:
+For a continuing client, the auditor does not have to issue a new engagement letter every year. Each year, however, the auditor must assess whether circumstances require revising the terms. If they do not, the auditor reminds management of the existing terms, in writing or orally, and documents the reminder. A new or revised letter is usually appropriate when there is:
 
 - a change in senior management or in those charged with governance;
 - a significant change in ownership, or in the nature or size of the business;
@@ -255,15 +255,15 @@ Issuer audits work differently. Under AS 1301, the auditor establishes the terms
 Honeycomb & Hollow LLP has audited Bear Co., an issuer, and Grizzly Industries, a nonissuer, for several years. During the current year, neither company changed its management, those charged with governance, ownership, business, or financial reporting framework, and both understand the terms of their audits. Must the firm provide an engagement letter for the current-year audit of Bear and of Grizzly, respectively?
 
 - Yes; yes
-  > This applies the issuer rule to Grizzly. For a nonissuer, AU-C 210 does not require a new letter each year when nothing calls for revising or restating the terms.
+  > This applies the issuer rule to Grizzly. For a nonissuer, AU-C 210 does not require a new letter each year when nothing calls for revising the terms.
 - [o] Yes; no
-  > AS 1301 requires the auditor to provide the engagement letter to Bear's audit committee annually. For Grizzly, the auditor assesses each year whether the terms need revising or the client needs a reminder, and nothing here calls for a new letter.
+  > AS 1301 requires the auditor to provide the engagement letter to Bear's audit committee annually. For Grizzly, the auditor assesses each year whether the terms need revising. Nothing here calls for that, so a documented reminder of the terms is enough.
 - No; yes
   > This reverses the rules. The annual letter is the PCAOB requirement for issuers, while a nonissuer's recurring audit may continue under the existing terms.
 - No; no
   > This applies the nonissuer rule to Bear. Under AS 1301, an issuer's auditor provides the engagement letter to the audit committee every year, even when nothing has changed.
 
-For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year. The auditor assesses whether circumstances, such as a change in management, ownership, the business, or the reporting framework, or signs that management misunderstands the audit, require revising the terms or reminding the entity of them. For an issuer, AS 1301 requires the auditor to establish the terms with the audit committee, record them in an engagement letter, and provide that letter to the audit committee annually.
+For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year. The auditor assesses whether circumstances, such as a change in management, ownership, the business, or the reporting framework, or signs that management misunderstands the audit, require revising the terms. If not, it reminds management of the terms and documents the reminder. For an issuer, AS 1301 requires the auditor to establish the terms with the audit committee, record them in an engagement letter, and provide that letter to the audit committee annually.
 
 </MultipleChoice>
 
@@ -280,7 +280,7 @@ Honeycomb & Hollow LLP has audited Kodiak Partners, a nonissuer, for six years u
 - Kodiak renews its bank loan on the same terms
   > A renewal on the same terms changes neither the business nor the users' needs, so it gives no reason to revise the terms of the audit.
 
-For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year, but the auditor assesses each year whether the terms need revising or the entity needs a reminder. A new or revised letter is usually appropriate after a change in senior management or those charged with governance, a significant change in ownership or in the nature or size of the business, a change in legal or regulatory requirements or in the financial reporting framework, or a sign that management misunderstands the audit. Replacing the CEO and CFO is a change in senior management.
+For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year, but the auditor assesses each year whether the terms need revising, and reminds management of them when they do not. A new or revised letter is usually appropriate after a change in senior management or those charged with governance, a significant change in ownership or in the nature or size of the business, a change in legal or regulatory requirements or in the financial reporting framework, or a sign that management misunderstands the audit. Replacing the CEO and CFO is a change in senior management.
 
 </MultipleChoice>
 

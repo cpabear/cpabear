@@ -1,0 +1,569 @@
+{
+  "chapter": "isc-soc-2-control-cases",
+  "cards": [
+    {
+      "question": "isc-soc-2-control-cases.file-that-never-arrives",
+      "hash": "b0d7c7fb2747",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.file-that-never-arrives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A mail clerk who opens every envelope and checks its contents is doing a good job. That clerk will still never tell you about the letter that was lost on the way, because there is no envelope to open.\n\nThe company's checks are like that clerk. They look closely at what came in and have nothing to say about what did not. You could run them perfectly every night for a year, and a file that never showed up would pass without a word. Something else is needed: a list of what should arrive, and someone or something to notice when it has not.",
+          "followups": [
+            "What control would catch a file that never arrives?",
+            "Does a sequence check solve this problem?",
+            "Which opinions does this finding modify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.file-that-never-arrives.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. receives nightly files of hours worked from 30 clients. Its system compares each file's total hours with the total stated at the bottom of the file and rejects any mismatch. In June, one client's file was never sent because of a problem on the client's side. The system ran without an error, and the client's staff were paid late.\n\nThe check worked: every file it received was compared correctly. But it could never have caught this, so the finding is a **design deficiency**.\n\nIf the file had arrived with a wrong total and the system had accepted it, the check itself would have failed, and that would be a deviation.",
+          "followups": [
+            "How would the auditor learn about the June file?",
+            "Must Bear Co. disclose this as an incident?",
+            "What if clients are expected to confirm receipt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.file-that-never-arrives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The customer who is hurt gets no warning. No error appears, the nightly job reports success, and a day of transactions is simply absent. Customers discover it days later, after paying bills or reporting cash from incomplete books.\n\nLabel it a deviation, and management will look for whoever slipped up that night. Nobody did. The missing alert stays missing, and next month another file fails to arrive just as quietly. Calling it a design gap points straight at the cure and tells readers that the risk was open the whole time, not only on the nights when it happened to bite.",
+          "followups": [
+            "What does criterion PI1.2 cover?",
+            "Would testing more received files have revealed the gap?",
+            "Can a customer's own reconciliation close the gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.file-that-never-arrives.card-plain": 1,
+        "isc-soc-2-control-cases.file-that-never-arrives.card-example": 1,
+        "isc-soc-2-control-cases.file-that-never-arrives.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.clean-test-unmet-criterion",
+      "hash": "b1709bd8c73f",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.clean-test-unmet-criterion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Testing the smoke alarms on the first floor tells you that they work. It does not tell you that the second floor has none.\n\nA test looks at a control that exists. If it did its job every time, the result is honestly \"no exceptions.\" But a criterion can need two or three different protections, and if one was never built, there is nothing to test and so nothing to fail. The auditor finds that kind of hole by starting from the risk (\"what could go wrong here?\") and looking for a control to match it, not by starting from the list of controls.",
+          "followups": [
+            "How does the auditor find a missing control?",
+            "Why is the operating effectiveness opinion modified too?",
+            "What does the results entry say in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.clean-test-unmet-criterion.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. commits to protecting customer data from outsiders. Its description lists one control for remote access: employees must use a password and a code from their phone. The service auditor tests it, and it works. \"No exceptions noted.\"\n\nThen the auditor asks who else connects from outside. Two software vendors do, through a separate connection with a shared password, and no control addresses it.\n\nThe employee control is fine, and its clean result stands. The criterion on access is still **not met**, because a needed control is missing. The opinions on design and on operating effectiveness are both modified, even though the results column shows nothing wrong.",
+          "followups": [
+            "Where in the report would readers learn of the gap?",
+            "Would adding a vendor control now change the opinion?",
+            "Is the shared password an operating deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.clean-test-unmet-criterion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many readers go straight to the results column and count the exceptions. A page full of \"no exceptions noted\" looks like a perfect score, and a customer may never turn back to the opinion that says \"except for.\"\n\nThe auditor can fall into the same trap. If the work consists of testing what is on the list, a company with a short list of easy controls earns a better report than one that listed a hard control and stumbled on it once. Asking what the criterion needs, before testing what the company has, is what keeps the short list from winning.",
+          "followups": [
+            "How do criteria link to risks and controls?",
+            "Would the opinion be qualified or adverse?",
+            "Can the incident log reveal a missing control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.clean-test-unmet-criterion.card-plain": 1,
+        "isc-soc-2-control-cases.clean-test-unmet-criterion.card-example": 1,
+        "isc-soc-2-control-cases.clean-test-unmet-criterion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.cuec-too-late",
+      "hash": "362ad8107c40",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.cuec-too-late.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you promise to deliver breakfast at seven, it does not help that the customer will notice at the end of the month that some breakfasts never came.\n\nCustomers do reconcile their books to the bank every month, and they would find the missing transactions eventually. But the promise was that they would be there tomorrow morning. A check that runs weeks later finds the broken promise; it does not keep it. It also hands the company's job to the customer, who is paying not to have to do it.",
+          "followups": [
+            "What would a control that works in time look like?",
+            "When can a CUEC properly support a criterion?",
+            "Is the monthly reconciliation still useful to customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.cuec-too-late.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. promises online shops that an order received by midnight ships the next day. Sometimes orders fail to reach the warehouse system, and no control notices. Cub Co.'s manager says, \"Shops are told to compare their orders with our shipping list every week. That covers it.\"\n\nIt does not. An order lost on Monday is spotted, at best, the following Monday, and the parcel should have left on Tuesday. The design still lacks a control that works within the promise.\n\nAn hourly comparison by Cub Co. itself of orders received with orders in the warehouse system would be in time.",
+          "followups": [
+            "Would a daily check by shops be enough?",
+            "Is this a design deficiency or a deviation?",
+            "What if shops failed to do the weekly comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.cuec-too-late.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"The customer would have caught it\" is an easy way to explain away a hole. If the auditor accepts it, the opinion says that the provider's design is suitable, and customers go on believing that their ledgers are complete every morning.\n\nThey act on those ledgers: they approve payments, chase customers who have already paid, and judge whether they can meet payroll. By the time the month-end reconciliation reveals the missing day, those decisions have been made. The cost lands on the customer, who was promised that this would not happen and ends up doing the provider's checking a month late.",
+          "followups": [
+            "What are the conditions for relying on another control?",
+            "How do CUECs normally fit into suitable design?",
+            "What did the provider need to add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.cuec-too-late.card-plain": 1,
+        "isc-soc-2-control-cases.cuec-too-late.card-example": 1,
+        "isc-soc-2-control-cases.cuec-too-late.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.control-added-late",
+      "hash": "0845f7501936",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.control-added-late.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Type 2 report answers for the whole period, and for ten of these twelve months a file could go missing without anyone being alerted. Two good months at the end cannot outvote them. The new alert may be excellent, but it did nothing for the customers whose files were lost in the spring.\n\nIt does get mentioned, though in another place. Readers are told that the system changed on November 1, what it did before, and what it does now. That way, next year's reader knows that the gap is closed, and this year's knows how long it was open.",
+          "followups": [
+            "How would a Type 1 as of December 31 differ?",
+            "Where does the change appear in the description?",
+            "Which opinions does the ten-month gap modify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.control-added-late.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s Type 2 period is the calendar year. Until April 1, new employees could be given administrator rights with nobody's approval. From April 1, the system refuses the request until a director approves it.\n\nKoala's managers argue that nine good months should be enough. But for three months a needed control was missing, and an administrator added in February was never approved by anyone. The design was not suitable **throughout** the period, so the criterion is not met.\n\nThe description must also give the April 1 change, with how access was granted before and after. The new control is tested from April on.",
+          "followups": [
+            "Is the missing approval a design deficiency?",
+            "Would the new control be sampled or tested once?",
+            "How should next year's report look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.control-added-late.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that discovers a hole in October has every reason to fix it fast, and it should. If the fix also wiped the slate clean, though, customers would read that missing files were detected all year. Those whose files went missing in February and July would be told, in effect, that it had not happened.\n\nThe honest version is still useful to everyone. Customers see how long the gap lasted and that it is closed, and the company has something to show for its work: the change in this year's description, and an opinion next year that covers twelve protected months.",
+          "followups": [
+            "May management describe the fix in its own words?",
+            "Must incidents from the open months be disclosed?",
+            "Does the same logic apply to operating deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.control-added-late.card-plain": 1,
+        "isc-soc-2-control-cases.control-added-late.card-example": 1,
+        "isc-soc-2-control-cases.control-added-late.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.sequence-check-results",
+      "hash": "b7e22957423d",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.sequence-check-results.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pages in a letter are numbered for a reason. If page 31 follows page 29, you know that a page is lost, and you wait for it before reading on. If page 29 turns up twice, you have a copy, and you put it aside.\n\nFiles between two companies are numbered in the same way. A jump means that something has not arrived, so the later file waits, since processing out of order could leave a hole. A repeat means that the same work has been sent again, and processing it would do everything twice.",
+          "followups": [
+            "Why hold file 31 instead of processing it?",
+            "What does a sequence check fail to notice?",
+            "How does an auditor test a sequence check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.sequence-check-results.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. receives a numbered sales file from each of a retailer's stores every night. The last one from the Elm Street store was file 112.\n\nOn Tuesday, file 114 comes in. Polar's system holds it and alerts an analyst, who finds that the store's connection dropped on Monday, and gets file 113. Both are then loaded, in order.\n\nOn Thursday, the store resends file 114 by mistake. The system sees a number it already has and **rejects** it, so $8,000 of Tuesday's sales is not counted a second time. File 112 from the Oak Street store is accepted, because each store has its own numbering.",
+          "followups": [
+            "Why load file 113 before file 114?",
+            "How are held files followed up?",
+            "Would control totals have caught either problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.sequence-check-results.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both problems are invisible if you look at the files one at a time. File 31 is complete and correct, and so is the second copy of file 29. Only the numbers give them away.\n\nWhat follows depends on the business. A missing payroll file means that a shift of workers goes unpaid. A duplicate means that they are paid twice, and getting money back from employees is slow and unpleasant. A missing bank file leaves customers deciding what to spend from incomplete books. One comparison with the last number received prevents all three.",
+          "followups": [
+            "Does the control total check also stop duplicates?",
+            "Which criterion does this control support?",
+            "Who should be alerted when a file is held?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.sequence-check-results.card-plain": 1,
+        "isc-soc-2-control-cases.sequence-check-results.card-example": 1,
+        "isc-soc-2-control-cases.sequence-check-results.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.sequence-check-blind-spot",
+      "hash": "6fe127050682",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.sequence-check-blind-spot.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You notice that a weekly magazine skipped an issue when the next one arrives. If the publisher closes down, no next issue ever comes, and you may take a while to realize that anything is wrong.\n\nA numbering check has the same weakness. It is alerted by the file *after* the gap. When the sender goes silent, there is no such file, so the check sits there with nothing to complain about. What helps is an expectation: Bank A's file is due by 2 a.m. every day. When 2 a.m. passes without it, silence itself sets off the alarm.",
+          "followups": [
+            "Do we still need a sequence check with a schedule?",
+            "What might make a sender go silent?",
+            "Is relying on numbering alone a design deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.sequence-check-blind-spot.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gets a numbered inventory file from each of 12 suppliers every night. Its only check is on the numbers. On May 3, one supplier changes its software, and its files start going to an old address.\n\nGrizzly's check last saw file 208 from that supplier. No file 210 arrives to show that 209 is missing, so for nine days there is no alert. Buyers order stock that is already on its way.\n\nGrizzly adds a timetable: every supplier's file is due by 3 a.m., with an alert at 3:05 for any that has not come. Now the first missing night would be noticed the same morning.",
+          "followups": [
+            "What if a supplier has no file to send?",
+            "How would an auditor test the new alert?",
+            "Would a duplicate file still be caught?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.sequence-check-blind-spot.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Total silence is the worst failure, and it is the one this check cannot see. One lost file is noticed the next night. A sender that has stopped altogether can go unnoticed until a customer calls, by which time a week of transactions may be missing.\n\nManagement may also take false comfort: \"We check the sequence of every file\" sounds complete. An auditor who accepts it will miss a hole in the design, and customers will be told that their data comes in complete, although nothing would raise an alarm if it stopped coming.",
+          "followups": [
+            "What question reveals this blind spot in a design?",
+            "How soon should the missing-file alert go off?",
+            "Which control handles a file that arrives twice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.sequence-check-blind-spot.card-plain": 1,
+        "isc-soc-2-control-cases.sequence-check-blind-spot.card-example": 1,
+        "isc-soc-2-control-cases.sequence-check-blind-spot.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.skipped-restore-test",
+      "hash": "039ae7022b26",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.skipped-restore-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question behind the criterion is, \"Did you prove, regularly, that you can get the data back?\" In the quarter when the small test was skipped, a much bigger one was run, and it worked. So yes, it was proved in that quarter too.\n\nThat settles the opinion. It does not make the skipped test disappear. The company said that it would do the test every quarter, and once it did not, so readers are told. The auditor also resists adding \"but it was made up for,\" because the results column is for facts. The conclusion is shown by the opinion.",
+          "followups": [
+            "What if the annual exercise had been in another quarter?",
+            "Where may management explain the skipped test?",
+            "Did the quarterly control operate effectively?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.skipped-restore-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has two controls for checking who can enter its server room: a badge review every quarter, and a full access audit each August. Both are in its description. The review for July to September was not done.\n\nThe August audit, which the service auditor tested, covered every badge and removed two that were out of date. It fell in the same quarter and addressed the same risk, so the criterion can still be **met**, and the opinion is unmodified.\n\nThe report says: \"Exception noted. For 1 of the 4 quarters tested, no badge review was performed.\" Had the audit been in January, nothing would have covered that summer, and the answer could change.",
+          "followups": [
+            "Why were all four quarters tested, not two?",
+            "Must the August audit be tested separately?",
+            "What if the audit were not in the description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.skipped-restore-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two readers need two different things from this. One wants to know whether the data could be recovered, and the unmodified opinion says yes. The other wants to know whether the company does what it says, and the exception says not always. Drop the exception, and the second reader is misled. Modify the opinion, and the first one is.\n\nThe tempting shortcut is to write, \"The annual exercise compensated for this.\" It sounds helpful, but it puts the auditor's conclusion into the evidence. A customer with stricter needs, such as a hospital, may see it differently, and it should be free to.",
+          "followups": [
+            "What makes another control count as covering the risk?",
+            "What should the results entry include?",
+            "Would two skipped quarters change the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.skipped-restore-test.card-plain": 1,
+        "isc-soc-2-control-cases.skipped-restore-test.card-example": 1,
+        "isc-soc-2-control-cases.skipped-restore-test.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.capacity-warning-period",
+      "hash": "0afd60987f3e",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.capacity-warning-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A low-fuel light is helpful only if it comes on early enough to reach a gas station. If the light gives you 50 miles and the next station is 60 miles away, you will run dry even if you turn off the highway the moment it glows.\n\nHere the alert gives five days, and the team needs six. Nobody has to be slow or careless for this to fail. The storage fills up while the new storage is still on its way. The warning was set too late for the time the job takes, and that is a mistake in the plan, not in the work.",
+          "followups": [
+            "What threshold would give enough warning?",
+            "Does faster growth make the problem worse?",
+            "What would be an operating deviation here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.capacity-warning-period.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the room left when the alert sounds.** 100 - 85 = 15 points.\n2. **Turn it into days.** Usage grows 3 points a day: 15 ÷ 3 = **5 days** of warning.\n3. **Add up the time the team needs.** 2 days to respond + 4 days to add storage = **6 days**.\n4. **Compare.** 5 is less than 6, so storage fills 1 day before the new capacity is ready. The design is **not suitable**.\n\nThe usual slip is to compare the 5 days with the 4 days of installation and call it safe. The 2 days that the control allows for responding count too.\n\nTo fix it, the alert must sound earlier. Six days of growth is 6 × 3 = 18 points, and 100 - 18 = 82, so the threshold has to be below 82%.",
+          "followups": [
+            "What if the team always responds the same day?",
+            "Why use the growth rate at peak?",
+            "How would operation of this control be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.capacity-warning-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On paper, this control looks responsible: an alert, a response time, a plan. The flaw appears only when someone divides. Without that, the auditor samples the alerts, finds each answered within two days, and reports no exceptions.\n\nThen a busy season comes. Storage fills on day five, the system stops accepting new records, and customers cannot post invoices or run payroll until the capacity arrives on day six. The team did everything right and will be blamed anyway. Finding it at the design stage costs one changed setting.",
+          "followups": [
+            "What does criterion A1.1 ask for?",
+            "Would the outage have to be disclosed as an incident?",
+            "Which opinions would this deficiency modify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.capacity-warning-period.card-plain": 1,
+        "isc-soc-2-control-cases.capacity-warning-period.card-steps": 1,
+        "isc-soc-2-control-cases.capacity-warning-period.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.failed-access-removal-opinion",
+      "hash": "bc7079fd3e27",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.failed-access-removal-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tool was a good idea: someone leaves, and the system shuts the account. When it runs, the goal is met. For three weeks it did not run.\n\nSo the plan gets a pass and the performance does not. \"Qualified for CC6.2\" means \"everything is fine except this,\" because the trouble sits in one place. If the failure ran through many criteria, no such fence could be drawn, and the opinion would have to be adverse. The opinion on design is about what the control could do, and nothing in those three weeks changed that.",
+          "followups": [
+            "What would make the design opinion modified too?",
+            "How does the auditor find every affected user?",
+            "Would the breakdown be disclosed under DC4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.failed-access-removal-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' system encrypts every backup automatically. A software update in June switched the encryption off, and nobody noticed for five weeks. No other control protected the backups.\n\nEncrypting every backup would meet the criterion if it always happened, so the **design** opinion stays unmodified. For five weeks it did not happen, and those backups held customers' records in readable form, so the criterion is not met and the **operating effectiveness** opinion is qualified for it.\n\nSuppose instead that Panda had never encrypted the backups of its archive system. Then the control would have left out part of what it had to cover, and both opinions would be modified.",
+          "followups": [
+            "Which backups should the auditor list?",
+            "What if another control had protected the backups?",
+            "What does the paragraph before the opinion explain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.failed-access-removal-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Modifying both opinions would tell customers that automatic removal could never have worked, and management might replace a sound tool. Modifying neither would tell them that departed staff lost access on time all year, when for three weeks they did not.\n\nThe precise answer lets a customer ask the precise question: \"Did anyone connected with our account leave in those three weeks, and what could they reach?\" It also points management at the real lesson, which is less about the tool than about why three weeks passed before anybody noticed that it had stopped.",
+          "followups": [
+            "Does it matter that no one used the old accounts?",
+            "Which other criteria might the breakdown raise?",
+            "Could a quarterly access review have saved CC6.2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.failed-access-removal-opinion.card-plain": 1,
+        "isc-soc-2-control-cases.failed-access-removal-opinion.card-example": 1,
+        "isc-soc-2-control-cases.failed-access-removal-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.access-review-follow-through",
+      "hash": "3399f8a2bd47",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.access-review-follow-through.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The review found ten accounts that should not exist. That was the easy half. Three of them still work, so three people can still get in, exactly as if nobody had looked.\n\nThe control promised both halves: find the accounts, and have them removed within five days. The second half failed three times, so there are three failures to report, even though the review itself was done. If the company's control had only ever said \"find them,\" then nobody failed to follow it. The control itself would be unfinished, and that is a problem of design.",
+          "followups": [
+            "How does the auditor check that accounts are really gone?",
+            "How would the results describe the three accounts?",
+            "What does the first half of the test cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.access-review-follow-through.card-example.v1",
+          "preset": "card-example",
+          "text": "Every quarter, Koala Co.'s managers review who can change customers' prices, and anyone marked must lose the right within 10 days. In the spring review, 8 people are marked. The ticket for each says \"done.\"\n\nThe service auditor does not stop at the tickets. It looks in the pricing system and finds that 7 were removed within the 10 days. The eighth still has the right in July, because the ticket was closed without the change being made.\n\nThe review was on time and complete, and it still has **1 operating deviation** out of 8 marked accounts. The ticket alone would have hidden it.",
+          "followups": [
+            "What if the eighth was removed on day 12?",
+            "Why check the list the managers reviewed?",
+            "Is one deviation in eight acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.access-review-follow-through.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A signed review looks like finished work. It goes in the file, the manager's initials are on it, and everybody relaxes. Meanwhile the person who changed departments last year can still approve payments or read customer files, and the company now has a document proving that it knew.\n\nAn auditor who tests only the signature reports a control that works. Customers believe that unneeded access is cleaned up every quarter, when it is merely noted. Following each marked account into the system itself is the only way to tell the two apart.",
+          "followups": [
+            "Can a review like this replace prompt access removal?",
+            "What could cause marked accounts to stay active?",
+            "Is an access review preventive or detective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.access-review-follow-through.card-plain": 1,
+        "isc-soc-2-control-cases.access-review-follow-through.card-example": 1,
+        "isc-soc-2-control-cases.access-review-follow-through.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.legal-hold-evidence",
+      "hash": "751ff83e7435",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.legal-hold-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"We kept it because the lawyers told us to\" is a fine reason, if it is true. It is also the first thing someone might say after forgetting to delete the data.\n\nThe paper tells the two apart. A hold notice signed by the company's top lawyer, dated before the data was due to be deleted, and written in the register shows that keeping the data was a decision. A notice dated after the deadline suggests that somebody went looking for an excuse. With the right paper, nothing went wrong: the procedure says to keep data on hold, and that is what happened.",
+          "followups": [
+            "What if the hold notice is dated after the deadline?",
+            "Why is the general counsel's approval needed?",
+            "What happens to the data once a hold ends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.legal-hold-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. deletes former customers' files after 60 days unless they are on legal hold. The service auditor finds files for two customers still there on day 200. The records manager says that both are on hold.\n\nFor **Customer A**, there is a notice approved by the general counsel, dated day 41, and an entry in the register for the same day. The control worked as designed, and there is no exception.\n\nFor **Customer B**, the notice is dated day 130, after the auditor asked for the list of late deletions. On day 60, nothing permitted Cub Co. to keep those files. That is an operating deviation, and it is reported.",
+          "followups": [
+            "How would Customer B appear in the results?",
+            "Should the auditor extend the sample after Customer B?",
+            "Which criteria does deletion of customer data serve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.legal-hold-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accept the explanation without the notice, and \"legal hold\" becomes the answer to every late deletion. Customers who were promised that their files would be gone in 90 days are told that the promise was kept, while the files sit there, ready to be stolen in the next breach.\n\nThe mistake the other way also does harm. If the auditor reported every hold as an exception, companies would look careless for obeying the law, and some might be tempted to delete data that a court has ordered them to keep. Looking at the notice, its approval, and its date gets both cases right.",
+          "followups": [
+            "What other explanations need the same corroboration?",
+            "Why does keeping held data not count as a deviation?",
+            "Is a hold mentioned anywhere in the test description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.legal-hold-evidence.card-plain": 1,
+        "isc-soc-2-control-cases.legal-hold-evidence.card-example": 1,
+        "isc-soc-2-control-cases.legal-hold-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-soc-2-control-cases.backup-deletion-deadline",
+      "hash": "ed9880e74b9c",
+      "answers": [
+        {
+          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tearing up a letter does not destroy it if a photocopy is in the filing cabinet. Backups are the photocopies. Deleting the live data today leaves it in last night's backup, and that copy goes away only when it is old enough to be thrown out, 14 days later.\n\nSo the clock has to be counted backward. If everything must be gone by day 60, the original has to go two weeks before that, on day 46, to give the last copy time to expire. Starting on day 60 is starting two weeks too late.",
+          "followups": [
+            "Why not simply delete the customer from each backup?",
+            "What are other ways to meet a deletion promise?",
+            "Would a longer backup retention still work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what disappears last.** After the production data is deleted, the newest backup still holds a copy, and it is kept for 14 days. That copy is the one to plan around.\n2. **Count back from the deadline.** 60 - 14 = 46, so production data must be deleted by **day 46**.\n3. **Check it forward.** Deleted on day 46, the last copy expires on day 46 + 14 = 60, just in time.\n4. **Test the script as scheduled.** Deleted on day 60, the last copy expires on day 60 + 14 = 74, which is 14 days late.\n\nThe slip is to stop at production: \"The script runs by day 60, so the promise is kept.\" It promised *all* data, and backups are data.",
+          "followups": [
+            "What if backups were kept for 70 days?",
+            "Is a script that skips one customer different?",
+            "How could the commitment be reworded to fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A former customer who asked for its data to be deleted believes, on day 61, that nothing is left. It may have told its own clients so. If a backup is stolen on day 70, records that were supposed to be gone are out in the world, and the promise turns out to have been false for every customer who ever left.\n\nNobody will notice from the logs, because the script succeeded each time. The company finds out in the worst way, or the auditor finds out by asking about the copies and adding two numbers.",
+          "followups": [
+            "Which criteria does this design deficiency affect?",
+            "What is crypto-shredding?",
+            "What other copies besides backups need covering?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-soc-2-control-cases.backup-deletion-deadline.card-plain": 1,
+        "isc-soc-2-control-cases.backup-deletion-deadline.card-steps": 1,
+        "isc-soc-2-control-cases.backup-deletion-deadline.card-matters": 1
+      }
+    }
+  ]
+}

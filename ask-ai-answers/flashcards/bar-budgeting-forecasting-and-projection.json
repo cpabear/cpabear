@@ -1,0 +1,1556 @@
+{
+  "chapter": "bar-budgeting-forecasting-and-projection",
+  "cards": [
+    {
+      "question": "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data",
+      "hash": "689016c4d92f",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The difference is whether a computer already knows what each piece of information is. In a sales table, one column holds the date, another the customer, another the amount, so a spreadsheet can total them at once.\n\nAn email saying \"we'll probably need about twice as many crates this spring\" may be just as useful for a budget, but nothing marks it as a customer, a quantity, or a month. Somebody, or some software, has to read it and pull those facts out before they can go into a model. The information is there. It just has no slots yet.",
+          "followups": [
+            "How does unstructured data get turned into a table?",
+            "What does structuring data mean in the budget process?",
+            "Which kind should a sales forecast start from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is budgeting next year's sales. It exports 36 months of invoices from its ERP system: date, customer, units, and price, each in its own column. That is structured, and Polar can chart it the same afternoon.\n\nIt also has 400 customer service emails and 12 signed supply contracts. One contract commits a customer to buy 5,000 units in March. That figure belongs in the sales budget, but it sits in the middle of a paragraph. An analyst reads the contracts and enters customer, month, and units in a table. Now the data can join the rest of the model.",
+          "followups": [
+            "What would Polar check before trusting the invoice export?",
+            "How could Polar add outside data such as CPI?",
+            "Is a scanned contract structured or unstructured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Planners tend to use what is easy to load, and that is the structured data, which mostly describes the past. The warning that next year will differ often sits in the free-form material: a contract that expires in June, or a run of complaints about a product.\n\nA company that budgets from the ledger alone can plan production for a customer who has already said they are leaving, and end up with stock it cannot sell. The opposite mistake costs time and money too: assuming emails and contracts can be dropped into a model without the work of extracting and checking the facts first.",
+          "followups": [
+            "What are the five steps of data transformation?",
+            "Can a contract support a budget assumption?",
+            "What does \"garbage in, garbage out\" mean for budgets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.structured-vs-unstructured-data.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing",
+      "hash": "21b2116117ae",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cleaning is tidying up: the same invoice entered twice, a customer spelled three ways, dates in two formats. Mostly you can see what is wrong and fix it without knowing much about the business.\n\nScrubbing asks whether a tidy record makes sense. A sale of -40 units is neatly typed and appears only once, so cleaning leaves it alone. But a business rule says that quantities sold are positive. Someone has to find out whether it is a return, a typing error, or something else, and then deal with it. Cleaning fixes the form of the data, and scrubbing tests its meaning.",
+          "followups": [
+            "What comes after scrubbing in the transformation steps?",
+            "What other business rules could scrubbing apply?",
+            "Is converting dates to one format cleaning or structuring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. pulls 10,000 sales records to build its budget.\n\n**Cleaning:** 150 invoices were loaded twice, so the copies are deleted. \"Koala West\" and \"KOALA-WEST\" become one region name.\n\n**Scrubbing:** Koala's rule is that no unit sells for less than $5 or more than $80. Six records show a price of $0. Nothing is misspelled or duplicated, yet they break the rule. On review, four were free samples, which Koala takes out of the average price, and two were missing prices, which it corrects from the invoices.\n\nWithout the second step, those six records would have pulled down the budgeted selling price.",
+          "followups": [
+            "What would enriching this data involve?",
+            "Should flagged records be deleted automatically?",
+            "How do duplicate invoices distort a sales budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A team that stops after cleaning has data that looks finished, and that is the danger. Duplicates tend to overstate sales, so the budget calls for too much production and too much hiring. Anomalies that nobody reviews can push the figures either way: unexplained negative quantities may hide a returns problem that will come back next year.\n\nThe damage shows up again at the end of the period. Actual results are compared with a budget built on bad records, and managers have to explain variances that were never real. Tracing a wrong budget back to six odd records is far harder than questioning them at the start.",
+          "followups": [
+            "How does bad data affect variance analysis later?",
+            "Who should decide what a flagged record means?",
+            "What is the difference between structuring and enriching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.cleaning-vs-scrubbing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets",
+      "hash": "f3f9bc5b43d2",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each answers a different question about the same plan.\n\nThe operating budget asks what the business will do this period: how much it will sell, make, and spend to run. The financial budget asks what that activity does to the company's money: whether there is cash to pay the bills, and what the balance sheet will look like at the end. The capital budget asks what to buy that will last for years, such as a plant or a fleet of trucks.\n\nA household does the same. There is the monthly spending plan, the check on whether the bank account can cover it, and the separate decision to replace the roof.",
+          "followups": [
+            "Which of the three does the sales budget belong to?",
+            "How does a capital purchase reach the cash budget?",
+            "Where does the master budget fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. plans for next year:\n\n- It expects to sell 50,000 units at $20 and pay $180,000 in selling and administrative costs. Both go in the **operating** budget.\n- It decides to buy a $600,000 packaging machine that will last 10 years. That goes in the **capital** budget.\n- It works out that paying for the machine in March would leave cash $90,000 short. That finding comes from the cash budget, part of the **financial** budget.\n\nThe machine shows how the three connect. It is chosen in the capital budget, its payment lands in the cash budget, and its depreciation becomes part of budgeted overhead.",
+          "followups": [
+            "Would the machine's depreciation appear in the cash budget?",
+            "What could Kodiak do about the $90,000 shortfall?",
+            "Which budget must Kodiak prepare first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can have a healthy operating budget and still run out of money. Profit is planned in one place, cash in another, and long-lived spending in a third, so a manager who looks at only one sees part of the picture.\n\nThe common failure is approving equipment because it promises good returns, without carrying the payment into the cash budget. The company then borrows in a hurry on poor terms, or misses payroll while reporting a profit. The three budgets are also judged on different time scales: a year's supplies are used up within the year, but a badly chosen plant is a mistake the owners live with for decades.",
+          "followups": [
+            "What are the four jobs a budget does?",
+            "How is the cash budget used day to day?",
+            "What is a flexible budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.master-budget-sequence",
+      "hash": "3ac56bb124c8",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot decide how much to make until you know how much you expect to sell. You cannot decide how much material to buy or how many people to schedule until you know how much you will make. And you cannot tell whether there will be enough cash until you know all of those costs.\n\nSo the budget is built like a row of dominoes, with sales first. A caterer works the same way: the guest count comes first, then the menu quantities, then the shopping list and staff, then the bill. Change the guest count and every later number changes too.",
+          "followups": [
+            "Which budgets come straight from the production budget?",
+            "Why are the pro forma statements last?",
+            "Where do selling and administrative costs enter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. budgets sales of 6,000 units at $30, or $180,000. It wants inventory to end 500 units higher than it began, so production is 6,500 units.\n\nEach unit takes 2 pounds of material and 1 hour of labor, so production calls for 13,000 pounds and 6,500 hours. Those costs, along with overhead and selling expenses, go to the cash budget, and the pro forma statements finish the plan.\n\nNow suppose sales are cut to 5,000 units. Production drops to 5,500, material to 11,000 pounds, and labor to 5,500 hours. **One change at the top moved every number below it.** A change lower down, such as a new wage rate, would leave the sales forecast where it was.",
+          "followups": [
+            "How is required production computed from sales?",
+            "What if materials inventory also has to grow?",
+            "Does the selling expense budget depend on production?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An error in the sales forecast does not stay in the sales budget. If it is 20% too high, the company makes too many units, buys too much material, schedules too many hours, and arranges cash for all of it. The stock then sits in a warehouse and may have to be marked down.\n\nThat is why managers spend more effort testing the sales figure than any other. The order also keeps departments working together: purchasing buys for the units production will make, and production makes the units sales expects to sell. When each department budgets alone, the plans do not fit, and the company finds out only when a line stops for lack of parts.",
+          "followups": [
+            "How can a company test its sales forecast?",
+            "What does the coordination role of a budget mean?",
+            "Is the sales budget in units or dollars?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.required-production",
+      "hash": "81c63dae7ac2",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.required-production.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things need units this period: the customers who will buy, and the shelf that has to be stocked for next period. Together they need 8,000 + 1,200 units.\n\nSome of those already exist. The 900 units on hand at the start can be used, so the factory need not make them. What it makes is the total need less what it already has.\n\nThere is a quick check: the company wants the shelf to grow, from 900 to 1,200, so it must make more than it sells, by exactly the 300-unit increase.",
+          "followups": [
+            "What if desired ending inventory were lower than beginning?",
+            "Who decides the desired ending inventory?",
+            "How does this feed the materials budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.required-production.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with what customers will take:** 8,000 units.\n2. **Add the units wanted on hand at the end:** 8,000 + 1,200 = 9,200 units. This is everything the company needs to have available during the period.\n3. **Subtract the units already there:** 9,200 - 900 = **8,300 units** to produce.\n\nCheck it with the inventory: 900 + 8,300 - 8,000 = 1,200, the target.\n\nThe usual slip is to swap the two inventories: 8,000 + 900 - 1,200 = 7,700. A sense check catches it. Inventory is meant to rise by 300 units, so production has to be 300 **above** sales, never below.",
+          "followups": [
+            "How many units if ending inventory should be zero?",
+            "Would the answer change if sales were in dollars?",
+            "How is direct labor budgeted from this figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.required-production.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one number sets the size of nearly every manufacturing cost in the plan. Swap the inventories and the company budgets 7,700 units instead of 8,300. Purchasing then buys too little material, the plant schedules too few hours, and the period ends with 600 fewer units than planned: only 600 on the shelf rather than 1,200.\n\nIf next period starts with a rush, those are orders the company cannot fill, and some customers will go elsewhere. An error the other way has its own cost, since cash gets tied up in goods nobody has ordered. Neither mistake shows up in the sales budget, which was right all along.",
+          "followups": [
+            "How does a production error affect the cash budget?",
+            "Why hold ending inventory at all?",
+            "Which budgets use the production figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.required-production.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.required-production.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.required-production.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.materials-to-purchase",
+      "hash": "cbad7d4105be",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before shopping for the week, you work out what the recipes need, add what you want left in the pantry on Sunday, and subtract what is already there. A factory buys materials the same way.\n\nHere the 5,000 units need 15,000 pounds. The company starts with 4,000 pounds and is content to end with 2,500, so it is letting its stock run down by 1,500. Those 1,500 pounds go into production and do not have to be bought. That is why purchases come out **below** what production uses.",
+          "followups": [
+            "When would purchases exceed what production needs?",
+            "Where do the 5,000 units come from?",
+            "How do purchases in pounds become dollars?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what production will use.** Each unit takes 3 pounds: 5,000 × 3 = 15,000 pounds.\n2. **Add the pounds wanted at the end:** 15,000 + 2,500 = 17,500 pounds needed in total.\n3. **Subtract the pounds on hand at the start:** 17,500 - 4,000 = **13,500 pounds** to buy.\n\nCheck it: 4,000 + 13,500 - 15,000 = 2,500, the target.\n\nTwo slips are common. One is to begin with units sold rather than units produced. The other is to add 2,500 to the 5,000 units before multiplying by 3, which mixes finished units with pounds. Convert to pounds first, then adjust for inventory.",
+          "followups": [
+            "What if some material is lost in production?",
+            "How is the cost of these purchases budgeted?",
+            "When does paying for materials hit the cash budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shortage of one material can stop a whole production line, and a surplus ties up cash and may spoil. The purchasing department needs a number it can order against, and this is it.\n\nSomeone who starts from units sold rather than units produced orders for the wrong quantity whenever finished goods inventory is changing. If the company is building up stock, the order comes up short, and buyers end up paying rush prices partway through the month. Someone who ignores the 4,000 pounds on hand orders too much, and the cash budget then shows a payment, and perhaps a loan, that was never needed.",
+          "followups": [
+            "How do purchases differ from cost of materials used?",
+            "How would a just-in-time company set ending materials?",
+            "What drives accounts payable in a projection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.direct-labor-budget",
+      "hash": "b723d0fa628c",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Workers are paid for what they build, whether or not it sells this month. The company plans to build 5,000 units and sell 4,800, so 200 units go on the shelf. Somebody still has to be paid to make those 200.\n\nSo the labor budget asks three questions in order: how many units will we make, how long does each take, and what does an hour cost? The sales figure has already done its job, which was to help set the production number. Using it again here would leave out the wages for the extra units.",
+          "followups": [
+            "How were the 5,000 units worked out?",
+            "What if production were lower than sales?",
+            "Why is there no inventory adjustment for labor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the right volume.** Labor is spent on units made, so use 5,000, not the 4,800 to be sold.\n2. **Convert units to hours:** 5,000 × 0.5 = 2,500 hours.\n3. **Price the hours:** 2,500 × $24 = **$60,000**.\n\nStart from units sold instead and you get 4,800 × 0.5 × $24 = $57,600, which leaves out the $2,400 of labor in the 200 units added to inventory.\n\nLabor needs no beginning or ending inventory step of its own, as materials do, because hours cannot be stored for later.",
+          "followups": [
+            "What would $57,600 leave out of the plan?",
+            "How does a wage increase change this budget?",
+            "How do learning curves change hours per unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers use this budget to decide how many people to hire and how many shifts to run. Base it on units sold and the plan is 100 hours short, so the plant either misses its production target or pays overtime nobody budgeted.\n\nThe mistake then spreads. The cash budget understates payroll, which cannot be put off the way a supplier's bill sometimes can. And at the end of the month the plant supervisor is blamed for a labor overrun that was really a planning error. In a month when inventory is falling, the error reverses: the company budgets for more labor than it will use.",
+          "followups": [
+            "Which other budgets depend on production volume?",
+            "How is actual labor compared with this budget?",
+            "What happens to overhead applied on labor hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.budgeted-collections",
+      "hash": "edcb11c749f9",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.budgeted-collections.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sale on credit is a promise, and the money arrives on the customer's schedule. In February, two groups of customers are paying: most of February's buyers, who pay at once, and the slower ones from January.\n\nSo the cash that comes in during any month is a blend of this month's sales and last month's. That is why it does not equal February's sales of $200,000, or even 95% of it. Another 25% of February's sales has not been paid yet and belongs to March's cash. The 5% that never pays belongs to no month at all.",
+          "followups": [
+            "What will February's sales bring in during March?",
+            "How does the 5% show up in the income statement?",
+            "What if customers took two months to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.budgeted-collections.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash from this month's sales.** 70% of February's sales are paid in February: 70% × $200,000 = $140,000.\n2. **Cash from last month's sales.** 25% of January's sales are paid in February: 25% × $100,000 = $25,000.\n3. **Add them:** $140,000 + $25,000 = **$165,000**.\n\nThe usual slip is to put both percentages on February's sales: 95% × $200,000 = $190,000. Each percentage has to go with the month whose sales it describes. The 5% needs no line of its own, because money that never arrives is not a receipt.",
+          "followups": [
+            "What are March collections if March sales are $300,000?",
+            "What receivables remain at the end of February?",
+            "Would a cash sale be treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.budgeted-collections.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Growing companies are the ones that get hurt here. Sales double from January to February, and so do the costs of making and shipping the goods, but only $165,000 of cash arrives. A manager who budgets $200,000 of receipts is planning to spend $35,000 that will not be there.\n\nThe bill for that comes at payroll or when a supplier is due, and a company that asks its bank for money that same week has little bargaining power. A collections schedule shows the gap a month or two ahead, when the company can still arrange a loan, press slow customers, or delay a purchase.",
+          "followups": [
+            "How does the cash budget show a need to borrow?",
+            "What happens to cash if collections slow down?",
+            "Why is profit different from cash collected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.budgeted-collections.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.budgeted-collections.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.budgeted-collections.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget",
+      "hash": "4b740347221e",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Depreciation spreads the cost of something bought earlier over the years it is used. The check for the machine was written when it was bought. Recording $8,000 of depreciation this month moves no money at all.\n\nA cash budget asks only one thing: what will leave the bank account? Rent, salaries, and insurance will, and they come to $52,000. The $8,000 is a real cost of doing business and belongs in the income statement, but nobody is going to be paid it.",
+          "followups": [
+            "When does the machine's cost reach the cash budget?",
+            "What other expenses are noncash?",
+            "Is bad debt expense a cash disbursement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the budgeted expense:** $60,000 for the month.\n2. **Take out what is not paid in cash.** Depreciation is included in that figure: $60,000 - $8,000 = **$52,000**.\n\nThe first slip is to leave the $60,000 as it is, which overstates payments by $8,000 every month, or $96,000 over a year. The second is to add the depreciation, giving $68,000. Adding it back is what you do when you start from net income and work toward cash. Here you start from an expense and want the payment, so it comes off.",
+          "followups": [
+            "What if the $60,000 excluded depreciation?",
+            "Would loan principal payments be included?",
+            "Why does the cash flow statement add depreciation back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the depreciation in and the budget shows $8,000 less cash each month than the company will have. Over a year that is $96,000 of shortfall that does not exist. A company might borrow to cover it and pay interest for nothing, or turn down an order it could have afforded.\n\nThe mirror-image mistake is worse: remembering to drop depreciation but forgetting the purchase itself. When the company buys its next machine, the whole price leaves the bank in one month, and a cash budget built from expenses alone never sees it coming.",
+          "followups": [
+            "Which capital spending goes in the cash budget?",
+            "How does cash budgeting help short-term investing?",
+            "Does depreciation affect taxes paid in cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.depreciation-in-cash-budget.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.cash-budget-borrowing",
+      "hash": "748b17b91d18",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cub is about to spend more than it has. If it did nothing, the account would be overdrawn by $7,000. It also refuses to let cash fall under $10,000, so the loan has two jobs: fill the $7,000 hole and then build the $10,000 cushion on top.\n\nThat is $17,000, but the bank lends only in blocks of $5,000. Three blocks, $15,000, would leave the cushion short, so Cub takes four. The extra $3,000 simply stays in the account.",
+          "followups": [
+            "When would Cub repay the loan?",
+            "How is interest on this loan budgeted?",
+            "Why keep a minimum cash balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash before financing.** Beginning cash plus receipts less payments: $15,000 + $90,000 - $112,000 = -$7,000.\n2. **Gap to the minimum.** From -$7,000 up to $10,000: $10,000 + $7,000 = $17,000.\n3. **Round up to the bank's increment.** $17,000 is not a multiple of $5,000, so Cub borrows **$20,000**.\n4. **Check the ending balance:** -$7,000 + $20,000 = $13,000, which is above $10,000.\n\nTwo slips to avoid: borrowing only enough to reach zero, which ignores the minimum, and rounding to the nearest increment. Rounding $17,000 to $15,000 would leave Cub with $8,000, below its floor.",
+          "followups": [
+            "What if cash before financing were $12,000?",
+            "What if the bank lent in multiples of $10,000?",
+            "Where does the $13,000 appear next month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shortfall seen a month ahead is a routine request to the bank. The same shortfall discovered on payday is an emergency. Suppliers go unpaid, checks bounce, and the lender sets the price.\n\nThe minimum balance matters just as much, because the budget is only an estimate. If Cub planned to end at exactly zero, one customer paying a week late would push it into overdraft. Borrowing too much has a cost as well, since the company pays interest on cash that sits idle. This small calculation is how a treasurer keeps between the two.",
+          "followups": [
+            "What should a company do with excess cash?",
+            "How often should the cash budget be updated?",
+            "Could Cub avoid borrowing by collecting faster?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest",
+      "hash": "3c8c4f4cd8f0",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cash budget follows money, not obligations. In October and November the loan is running up interest, but nobody writes a check. In December the company repays the loan and the interest in one payment, so that is when the cash goes out and when the budget shows it.\n\nThe income statement tells the story differently. It counts each month's share of the interest as that month's expense. Both are right. One says what the borrowing cost, and the other says when the bank account felt it.",
+          "followups": [
+            "What if interest were paid every month instead?",
+            "Where does the principal repayment appear?",
+            "How is the interest amount computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries borrows $50,000 on April 1 at 12% a year and repays it, with interest, on June 30.\n\nInterest for the three months is $50,000 × 12% × 3/12 = $1,500.\n\n- **Cash budget:** nothing for interest in April or May. June shows a $50,000 repayment and $1,500 of interest.\n- **Budgeted income statement:** $500 of interest expense in each of April, May, and June.\n\nIf the bank instead collected interest at each month-end, the cash budget would show $500 a month. The loan agreement decides the timing, not the accrual.",
+          "followups": [
+            "What if Panda repaid half the loan in May?",
+            "Does the repayment count as an expense?",
+            "How does the loan show in April's cash budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Spread the interest over the months it accrues and two things go wrong. The early months look tighter than they are, and the repayment month looks easier. December already has to find the whole principal, so it is the month with the least room for a surprise.\n\nA company that forgets this may promise the bank a repayment it can only just make, then dip below its minimum cash and have to borrow again to pay the interest. The amounts are often small next to the loan, but they arrive on the worst possible day.",
+          "followups": [
+            "How does a company know it can repay in December?",
+            "What happens if December cash falls short?",
+            "Which other costs are paid later than they accrue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.cash-budget-loan-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.rolling-budget",
+      "hash": "4cf14ce0a93c",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.rolling-budget.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An ordinary annual budget is like a road map that ends in December. In January you can see twelve months ahead, but by October you can see only three, just when you need to think about next spring.\n\nA rolling budget keeps moving the edge of the map. Each time a month or quarter ends, it drops off the back and a new one is added at the front, so managers always look the same distance ahead. The price is that budgeting never finishes. It becomes a regular job rather than a once-a-year event.",
+          "followups": [
+            "How is a rolling budget different from a flexible one?",
+            "How often is a new period added?",
+            "Which companies benefit most from rolling budgets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.rolling-budget.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. keeps a rolling four-quarter budget. In January, it covers the first through fourth quarters of Year 1.\n\nWhen the first quarter ends, Grizzly adds the first quarter of Year 2. The budget now runs from the second quarter of Year 1 through the first quarter of Year 2, still four quarters. While adding it, managers also update what they have learned: a resin price that rose 6% goes into the coming quarters.\n\nUnder an ordinary annual budget, Grizzly would have only three quarters left at that point and would not plan Year 2 until late in the fall.",
+          "followups": [
+            "Would Grizzly change quarters already in the budget?",
+            "How much extra work does this create?",
+            "Can a rolling budget also be zero-based?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.rolling-budget.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Decisions do not stop at year-end. A plant manager deciding in November whether to sign a six-month supply contract needs figures that reach into next spring, and a budget that ends in December cannot help.\n\nA fixed annual budget also goes stale. If prices or demand shift in March, managers may spend nine months being measured against a plan everyone knows is wrong. The rolling version keeps the target current, but it takes staff time every period. Where conditions hardly change, that effort buys little. Where they change quickly, going without it means steering by last year's view.",
+          "followups": [
+            "When is an annual budget good enough?",
+            "Does a rolling budget remove budgetary slack?",
+            "What forecasting methods suit frequent updates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.rolling-budget.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.rolling-budget.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.rolling-budget.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental",
+      "hash": "31afeba692c5",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you spent $300 a month on subscriptions last year. The incremental way is to say, \"Prices are up a little, so call it $310.\" The zero-based way is to cancel everything on paper and ask of each one, \"Would I sign up for this today?\"\n\nThe first takes a minute but never asks whether you still use the gym membership. The second finds the waste, but going through every item takes an evening. Companies face the same trade. Building on last year is fast, and it keeps whatever padding and bad habits last year contained.",
+          "followups": [
+            "What is budgetary slack?",
+            "Could a company mix the two approaches?",
+            "How does activity-based budgeting differ from both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s travel budget was $80,000 last year.\n\n**Incremental:** costs are expected to rise 5%, so the new budget is $80,000 × 1.05 = $84,000. It takes five minutes.\n\n**Zero-based:** the manager must list and defend each trip. Site visits need $45,000 and one trade show $12,000. A second conference, $20,000, was for a product Koala no longer sells, and the rest was never explained. The approved budget is $57,000.\n\nThe incremental method would have carried the old conference forward and even added 5% to it. The zero-based review found it, but it took the manager two days, and every other department has to do the same.",
+          "followups": [
+            "What if Koala reviewed only a few departments each year?",
+            "Why might managers resist zero-based budgeting?",
+            "Which approach suits a company with stable costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Under incremental budgeting, a department that spends its full allowance gets more next year, and one that saves gets less. Managers learn to spend whatever is left in December and to ask for a cushion. The waste becomes part of the base and grows a few percent every year, and the owners pay for it.\n\nZero-based budgeting breaks that habit, but it is not free. If every manager spends weeks defending costs nobody doubts, such as rent under a signed lease, that time comes out of running the business. Choosing badly means paying either for hidden waste or for paperwork.",
+          "followups": [
+            "How often should a zero-based review be done?",
+            "How does slack affect performance evaluation?",
+            "What is the advantage of a flexible budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.zero-based-vs-incremental.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.moving-average-forecast",
+      "hash": "34e456249541",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Any single month can be odd: a big order, a holiday, a storm. Averaging the last few months lets the odd ones cancel out and leaves a steadier picture. \"Moving\" means that each new month pushes the oldest one out, so Month 1's $60,000 no longer counts.\n\nThe weakness is easy to see here. Sales have climbed every month and just reached $110,000, yet the forecast for Month 5 is $90,000. The average gives the older, smaller months the same say as the newest, so it trails behind when sales are clearly going somewhere.",
+          "followups": [
+            "What would the forecast for Month 6 use?",
+            "Which method reacts faster to recent sales?",
+            "Would a two-period average give a better forecast here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the months.** Three periods means the three most recent: Months 2, 3, and 4. Month 1's $60,000 drops out.\n2. **Add them:** $70,000 + $90,000 + $110,000 = $270,000.\n3. **Divide by three:** $270,000 ÷ 3 = **$90,000**.\n\nWatch which months go in. All four give $330,000 ÷ 4 = $82,500, and the first three give $220,000 ÷ 3 = about $73,333. Both are wrong here.\n\nLook at the result against the data, too. Sales have grown by $10,000 to $20,000 a month, so $90,000 for Month 5, below Month 4's $110,000, is likely too low.",
+          "followups": [
+            "What is Month 6's forecast if Month 5 is $120,000?",
+            "How could I check this method's accuracy?",
+            "Would trend analysis suit these sales better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The method is at its best when sales wobble around a steady level. It keeps a manager from doubling an order because of one lucky month.\n\nUsed on sales that are climbing, as here, it forecasts too low every time. The company makes too few units, runs out of stock, and loses sales it could have had. When sales are falling, the same lag makes the forecast too high, and unsold goods pile up. Because the errors all lean one way, waiting longer does not fix it. The answer is to change methods, and a planner has to know the weakness to see that.",
+          "followups": [
+            "How would bias reveal this problem?",
+            "Does exponential smoothing also lag behind a trend?",
+            "How do seasonal sales affect a moving average?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast",
+      "hash": "aa63b4e1aec2",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Last month you guessed $50,000 and the answer was $60,000. How much should you change your mind? If the extra $10,000 was a fluke, not much. If it is the start of something, a lot.\n\nThe smoothing constant settles it in advance. At 0.4, you move 40% of the way from your old guess toward what really happened: 40% of the $10,000 miss is $4,000, so the new forecast is $54,000. A constant near 1 would nearly copy the latest result. One near 0 would hardly move.",
+          "followups": [
+            "How is the smoothing constant chosen?",
+            "What forecast would a constant of 0.9 give?",
+            "Do older results still affect the forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Weight the actual result by the constant:** 0.4 × $60,000 = $24,000.\n2. **Weight the old forecast by the rest.** 1 - 0.4 = 0.6, and 0.6 × $50,000 = $30,000.\n3. **Add them:** $24,000 + $30,000 = **$54,000**.\n\nA shortcut checks it: the old forecast plus the constant times the miss, $50,000 + 0.4 × $10,000 = $54,000.\n\nSwapping the weights is the common mistake: (0.6 × $60,000) + (0.4 × $50,000) = $56,000. The new forecast should sit closer to the old forecast whenever the constant is below 0.5, and $54,000 does.",
+          "followups": [
+            "What is the forecast after actual sales of $64,000?",
+            "What happens if the constant is 1?",
+            "How does this compare with a moving average?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the constant is choosing which mistake to risk. Set it high and the forecast chases every blip. One unusual order leads to a larger production run, then a cut, then another increase, and suppliers and workers bear the swings. Set it low and the forecast ignores a real change in demand for months, so shelves go empty or stock goes unsold.\n\nSwapping the two weights does the same damage without anyone choosing it: the planner thinks the forecast is cautious when it is really jumpy. Comparing past forecasts with actual results shows which setting has worked for a given product.",
+          "followups": [
+            "How do I compare two constants using MAD?",
+            "When does a constant close to 1 make sense?",
+            "Does this method handle seasonal sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.regression-cost-equation",
+      "hash": "308f6f26d024",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Plot each month as a dot, with machine hours across the bottom and cost up the side, and draw the line that fits the dots best. Regression finds that line.\n\nWhere the line starts, at zero hours, is $15,000: an estimate of the cost that is there no matter how much the machines run. How steeply it climbs is $6: each extra hour adds about that much. It works like a phone plan with a flat monthly fee plus a charge for each gigabyte. To estimate a month, add the fee to the usage charge.",
+          "followups": [
+            "How is regression different from the high-low method?",
+            "Is the intercept reliable if hours were never near zero?",
+            "How do I know the line fits well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Read the output as a formula.** The intercept is the fixed part and the slope the rate per hour: cost = $15,000 + $6 × machine hours.\n2. **Find the variable cost:** $6 × 4,000 = $24,000.\n3. **Add the fixed cost:** $15,000 + $24,000 = **$39,000**.\n\nThe usual slips are to leave out the intercept, which gives $24,000, or to multiply both numbers by the hours. Only the slope is per hour. The $15,000 is for the whole month, because the data are monthly.",
+          "followups": [
+            "What is the expected cost at 5,000 hours?",
+            "What is the average cost per hour at 4,000 hours?",
+            "What if 4,000 hours is outside the data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who divides total cost by hours gets $39,000 ÷ 4,000 = $9.75 an hour, and may then budget a 5,000-hour month at $48,750. The formula says $15,000 + $6 × 5,000 = $45,000. The difference is fixed cost being counted again for hours that do not add any.\n\nThe same confusion leads to bad decisions about extra work. An order needing 500 more hours raises this cost by about $3,000, not $4,875. A company that quotes the higher figure may lose a job that would have paid its way.",
+          "followups": [
+            "How does this formula feed a flexible budget?",
+            "What does the t-statistic for the slope show?",
+            "What does a low R-squared say about this estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.r-vs-r-squared",
+      "hash": "2e7b9eda009c",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both describe how closely two things move together, but they answer different questions.\n\nThe correlation coefficient, r, says which way and how tightly. Near +1, one rises as the other rises. Near -1, one falls as the other rises. Near 0, there is no straight-line pattern.\n\nR-squared drops the direction and asks how much of the movement is accounted for. If ice cream sales jump around from day to day and temperature explains 64% of that movement, the other 36% comes from things like weekends, prices, and rain. In a regression with one variable, it is simply r multiplied by itself, which is why the sign disappears.",
+          "followups": [
+            "How do I find r from R-squared?",
+            "Can R-squared be high and the forecast still wrong?",
+            "What counts as a strong correlation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. regresses monthly heating cost on the average outdoor temperature and gets **r = -0.90**.\n\nThe minus sign says that cost falls as temperature rises, which makes sense for heating. The size, close to 1, says that the relationship is strong.\n\nSquaring it gives **R-squared = 0.81**. Temperature explains 81% of the variation in heating cost, and 19% comes from other things, such as fuel prices.\n\nSomeone given only the 0.81 could not tell whether warm weather raises or lowers the cost. They would need r, or the sign of the slope.",
+          "followups": [
+            "What would r = -0.30 say about this relationship?",
+            "Does r = -0.90 fit worse than r = +0.80?",
+            "How do I tell the sign from a regression output?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager choosing what to base overhead or a sales forecast on often compares several candidates. Reading r as a percentage explained makes a weak one look good: an r of 0.70 sounds like 70%, but squared it is 0.49, so more than half of the variation comes from somewhere else. A budget built on it will miss often and by a lot.\n\nReading the sign as strength is the other trap. A candidate with r of -0.85 predicts better than one with +0.60, and throwing it out because it is negative discards the best tool available.",
+          "followups": [
+            "What should I do if R-squared is low?",
+            "Does a high R-squared prove cause and effect?",
+            "What does a p-value add to R-squared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.regression-cautions",
+      "hash": "5f5300598330",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.regression-cautions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A good fit tells you what has gone together in the past, within the range you observed. It does not tell you why, and it does not tell you about places you have never been.\n\nTake the first point. Ice cream sales and sunburns rise together, but banning ice cream would not prevent a single burn, since sunshine drives both. Now the second. A child who grows two inches a year from age 5 to 10 will not be eleven feet tall at 50. The line was right for the years it was fitted to, and wrong to stretch past them.",
+          "followups": [
+            "What is the relevant range?",
+            "How can I check whether the data follow a line?",
+            "What evidence would support a causal link?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.regression-cautions.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. finds a strong fit between delivery cost and the number of orders, using months with 1,000 to 3,000 orders: cost = $20,000 + $4 per order.\n\n**Range:** Polar plans a month of 9,000 orders. The formula gives $20,000 + $4 × 9,000 = $56,000, but at that volume Polar would need a second warehouse and more trucks. The data say nothing about that.\n\n**Cause:** Polar also sees that its sales rise whenever its social media followers do. Paying for followers may do nothing, because both could be rising with new store openings.",
+          "followups": [
+            "How could Polar estimate cost at 9,000 orders?",
+            "What if 3,200 orders were expected instead?",
+            "Would a higher R-squared remove these cautions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.regression-cautions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both mistakes lead a company to spend money on the strength of a good-looking statistic. Treat a correlation as a cause and it pays to move something that has no effect: a bigger advertising budget, say, when sales and advertising were both simply following the holidays.\n\nGo outside the range and the budget breaks when the stakes are highest, because the months far from past experience are the expansions and the downturns. Fixed costs jump, discounts change, and the formula goes on giving a precise answer that is wrong. The lender or owner who approved the plan learns that after the money is spent.",
+          "followups": [
+            "What does a t-statistic above 2 suggest?",
+            "Can regression use more than one variable?",
+            "Why look at a scatter plot first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.regression-cautions.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.regression-cautions.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.regression-cautions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.seasonalize-forecast",
+      "hash": "67dc527d3fa7",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If every quarter were alike, a $12,000,000 year would bring in $3,000,000 each quarter. But this business is always slow in the spring. The index of 0.80 says how slow: the second quarter usually reaches only 80% of an average quarter.\n\nSo take the average quarter and scale it down. The year's total does not change. The $600,000 that the second quarter falls short is made up in the busier quarters, whose indexes are above 1.00. Seasonal indexes only spread the year out. They do not make it bigger or smaller.",
+          "followups": [
+            "What should the four quarterly indexes add up to?",
+            "How would this work with monthly indexes?",
+            "Where do the indexes come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find an average quarter:** $12,000,000 ÷ 4 = $3,000,000.\n2. **Apply the season.** The second quarter runs at 80% of average: $3,000,000 × 0.80 = **$2,400,000**.\n\nOne slip is to divide by the index, $3,000,000 ÷ 0.80 = $3,750,000, which would make a slow quarter look busy. Another is to apply the index to the whole year, $12,000,000 × 0.80 = $9,600,000.\n\nThe sense check is quick: an index below 1.00 means a below-average quarter, so the answer has to be under $3,000,000.",
+          "followups": [
+            "What if the fourth-quarter index is 1.30?",
+            "When do I divide by the index instead?",
+            "How do the other three quarters share the rest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that budgets $3,000,000 for a quarter that always brings in $2,400,000 plans to spend $600,000 it will not have. It hires too many people and orders too much stock in the slow season, then runs short of both when the busy one arrives.\n\nIt also misjudges its managers. The spring team looks as if it failed when it hit a normal spring, and the winter team looks brilliant for the same reason. A lender watching a quarterly target could even see a missed goal in a year that is right on plan.",
+          "followups": [
+            "How does seasonality affect the cash budget?",
+            "Why doesn't a moving average capture seasons?",
+            "Can seasonal patterns change over time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.deseasonalize-results",
+      "hash": "c8f5a66f4ce0",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sales of $3,900,000 look terrific, but this business always sells well in the fourth quarter. The question is whether it did better than usual **for a fourth quarter**.\n\nThe index says that a normal fourth quarter runs 30% above an average one. Dividing by 1.30 takes that seasonal boost away and leaves $3,000,000, which can be compared fairly with any other quarter treated the same way. It is like judging a runner's time after allowing for the wind. Four quarters at this underlying pace would make a $12,000,000 year.",
+          "followups": [
+            "What if the prior quarter deseasonalized to $3,200,000?",
+            "Why divide here but multiply for a forecast?",
+            "What does an index below 1.00 do to sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the season.** Divide actual sales by the index: $3,900,000 ÷ 1.30 = **$3,000,000**.\n2. **Turn it into a yearly pace:** $3,000,000 × 4 = **$12,000,000**.\n\nOne slip is to multiply: $3,900,000 × 1.30 = $5,070,000, which adds the seasonal boost a second time. Another is to annualize the raw figure, $3,900,000 × 4 = $15,600,000, as if every quarter were a holiday quarter.\n\nA check: the fourth quarter is a strong one, so the deseasonalized figure must come out **below** actual sales.",
+          "followups": [
+            "How does this compare with a $13,000,000 annual forecast?",
+            "What would a first quarter of $2,100,000 at 0.70 show?",
+            "Can I compare raw sales with last year's fourth quarter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A strong season can hide a shrinking business. Suppose the third quarter deseasonalized to $3,200,000. The fourth quarter's $3,000,000 is a drop of about 6%, even though raw sales were the highest of the year. A manager who sees only the raw number may add staff and inventory just before a weak spring.\n\nThe reverse is just as costly. A slow quarter with a good deseasonalized figure is a business that is growing, and cutting advertising or laying people off in response would damage it. Investors and lenders who read quarterly results face the same trap.",
+          "followups": [
+            "How far behind forecast can a strong quarter be?",
+            "What if the seasonal pattern itself is changing?",
+            "Which other techniques reveal a trend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.learning-curve-added-batches",
+      "hash": "34424bd7516a",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first time you assemble a bookcase, it takes all afternoon. By the fourth, you hardly need the instructions. Workers on a new product speed up the same way.\n\nThe 80% describes the average over everything made so far: every time the total number of batches doubles, that average drops to 80% of what it was. The catch is the word average. The 128 hours after four batches includes the slow first one, at 200. To find what batches 3 and 4 took by themselves, compare total hours before and after them, and the later batches turn out quicker than the average.",
+          "followups": [
+            "What would the average be after eight batches?",
+            "Would a 90% curve mean faster or slower learning?",
+            "Why does the improvement come with each doubling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Average after 2 batches.** Output doubled once: 200 × 80% = 160 hours a batch.\n2. **Total for 2 batches:** 160 × 2 = 320 hours.\n3. **Average after 4 batches.** Output doubled again: 160 × 80% = 128 hours a batch.\n4. **Total for 4 batches:** 128 × 4 = 512 hours.\n5. **Added hours for batches 3 and 4:** 512 - 320 = **192 hours**.\n\nThe tempting shortcut is 2 × 128 = 256. That treats 128 as the time for the newest batches, but it is the average of all four. The later two average only 192 ÷ 2 = 96 hours each.",
+          "followups": [
+            "How many hours would batches 5 to 8 take?",
+            "What did the second batch alone take?",
+            "How do I turn these hours into a labor budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Consider a company bidding on a follow-up order for batches 3 and 4. At $40 an hour, 192 hours cost $7,680. A bidder who used the first batch's pace would price in 400 hours, or $16,000, and lose the job to someone who understood the curve. One who used the 256-hour shortcut would still be $2,560 too high.\n\nStaffing follows the same number. A plant scheduled at the early pace has people standing idle by the fourth batch. The opposite mistake, assuming a steep curve that the workers never achieve, leaves the company losing money on a price it has already signed.",
+          "followups": [
+            "Does the curve lower material cost too?",
+            "What if experienced workers leave partway through?",
+            "How could a company estimate its learning rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.learning-curve-scope",
+      "hash": "1d1c70744f73",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Practice makes people faster. It does not make the product smaller. A baker's hundredth cake takes half the time of the first, but it still needs the same flour and eggs.\n\nSo ask of each cost: does it fall when the work takes less time? Wages do, because fewer hours are paid for each unit. Overhead charged at so much per labor hour does too, because there are fewer hours to charge it on. The steel in each unit does not care how skilled the welder has become.",
+          "followups": [
+            "What about overhead applied on machine hours?",
+            "Could less waste lower material cost over time?",
+            "How is the learning rate applied to labor hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s first batch of a new product costs $10,000 of materials, $20,000 of direct labor, and $8,000 of overhead applied on labor hours. It expects an 80% cumulative average-time curve and doubles output to two batches.\n\nAverage cost per batch for the two:\n\n- Materials: still $10,000\n- Labor: $20,000 × 80% = $16,000\n- Overhead: $8,000 × 80% = $6,400\n\nThat is **$32,400** a batch, against $38,000 for the first. Applying 80% to everything would give $30,400, which is $2,000 too low, all of it from materials that did not get any cheaper.",
+          "followups": [
+            "What is the total cost of the two batches?",
+            "What would the average cost be after four batches?",
+            "Would a bulk discount on materials be a learning effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The error usually turns up in a quote. Someone takes the first batch's full cost, applies the learning rate to all of it, and offers a price based on materials the company will never get at that cost. The more the product depends on materials, the bigger the loss on every unit, and the longer the contract, the longer it goes on.\n\nPurchasing suffers as well. If the plan says each unit will need less material as workers improve, too little is ordered and production stops. Keeping the curve to labor-driven costs protects both the price and the supply.",
+          "followups": [
+            "How do I price an order using a learning curve?",
+            "Does the learning effect ever stop?",
+            "Which budgets change when hours per unit fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.learning-curve-scope.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.learning-curve-scope.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.learning-curve-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.forecast-vs-projection",
+      "hash": "5e1f0c005fa4",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.forecast-vs-projection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A forecast says, \"Here is what we expect to happen.\" A projection says, \"Here is what would happen **if**.\"\n\nSomeone planning their finances might forecast next year's pay from the last few years' raises. They might also work out a projection: what would the budget look like if I went back to school? They are not claiming they will. They want to see the result of that one assumption.\n\nSo a projection is not a wrong forecast when the \"if\" never happens. It was never a claim about the future, only about what follows from the assumption.",
+          "followups": [
+            "What are pro forma financial statements?",
+            "Which one is a budget based on?",
+            "Can a projection use more than one assumption?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.forecast-vs-projection.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has grown about 5% a year for five years, and sales are now $10,000,000.\n\n**Forecast:** using that history, next year's sales are estimated at $10,000,000 × 1.05 = $10,500,000. It is what Grizzly expects.\n\n**Projection:** a banker asks, \"What if you opened a plant in Denver and it added $3,000,000 of sales?\" Grizzly prepares pro forma statements with sales of $13,500,000, new debt, and more depreciation. It has not decided to build, and nobody expects those sales unless it does.\n\nThe second set of figures is useful for the decision, but it would mislead anyone who took it for Grizzly's expected results.",
+          "followups": [
+            "How would Grizzly build those pro forma statements?",
+            "Should the banker rely on the forecast or projection?",
+            "What support does the $3,000,000 need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.forecast-vs-projection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Trouble starts when the \"if\" gets lost. An owner hands a lender statements showing profit doubling and forgets to say that they assume a contract not yet won. The lender reads them as expected results, lends against them, and finds the borrower cannot pay when the contract goes elsewhere.\n\nManagers can fool themselves the same way, hiring for a scenario that was only being explored. Labeling each set of numbers, and writing the assumption beside a projection, lets readers judge how likely the \"if\" is before they act on it.",
+          "followups": [
+            "How do I test a projection for reasonableness?",
+            "What makes an assumption supportable?",
+            "How does sensitivity analysis use projections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.forecast-vs-projection.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.forecast-vs-projection.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.forecast-vs-projection.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.supportable-assumptions",
+      "hash": "ce3c30afb463",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.supportable-assumptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For every number in a budget, someone should be able to ask \"says who?\" and get a real answer. Three answers are good ones: this is what has happened in the past, a signed agreement says so, or management has decided to do it and written it down.\n\n\"We feel good about next year\" is a hope. It may turn out right, but nobody can check it, argue with it, or update it when things change. A supported assumption can still be wrong. The difference is that you can see what it rested on and find out why.",
+          "followups": [
+            "Can outside data such as CPI support an assumption?",
+            "What if history points to a different number?",
+            "How detailed should the documentation be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.supportable-assumptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. budgets three figures:\n\n- **Rent of $240,000.** Its lease sets rent at $20,000 a month. Supported by a contract.\n- **Bad debts of 2% of credit sales.** They ran between 1.8% and 2.1% over the last four years. Supported by history.\n- **Sales up 30%.** The sales manager says a new product \"will be huge\". So far, nothing backs that.\n\nKodiak can fix the third. If the board has approved a launch in April with 40 new stores already signed, the minutes and the contracts support part of the growth. Whatever they do not explain should come out of the budget.",
+          "followups": [
+            "How much sales growth could Kodiak justify?",
+            "What if last year's bad debts jumped to 6%?",
+            "Who should challenge an unsupported assumption?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.supportable-assumptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Budgets get spent. Once \"revenue will double\" is in the plan, production, hiring, and borrowing are all built on it, and by the time sales fail to double, the wages and the loan are already committed.\n\nIt also hurts the people who relied on the numbers. A bank that lent against the plan will ask where the growth rate came from, and \"management was confident\" is a weak answer in that meeting. When assumptions are traced to evidence, a miss can be explained and corrected. When they are not, the next budget has no better footing than the last one.",
+          "followups": [
+            "Which assumption affects a budget most?",
+            "How do industry growth rates test a sales assumption?",
+            "What happens when an assumption changes midyear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.supportable-assumptions.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.supportable-assumptions.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.supportable-assumptions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.external-financing-needed",
+      "hash": "7fb6a5d07ee6",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-needed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Growing costs money before it makes money. To sell more, the company needs more receivables, inventory, and equipment. Somebody has to pay for them.\n\nTwo sources come on their own. Suppliers and employees are owed more as activity rises, which is a kind of free credit, and the profit that is not paid out as dividends stays in the business. Here the new assets cost $400,000, and those two sources cover $100,000 each. The remaining $200,000 has to come from outside: a bank, bondholders, or new shareholders.",
+          "followups": [
+            "What are spontaneous liabilities?",
+            "What changes if the company has spare capacity?",
+            "Do notes payable grow with sales too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-needed.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the sales increase:** $2,500,000 - $2,000,000 = $500,000.\n2. **New assets needed.** At full capacity, all assets grow with sales: 80% × $500,000 = $400,000.\n3. **Credit from payables and accruals:** 20% × $500,000 = $100,000.\n4. **Profit kept.** Net income is 10% × $2,500,000 = $250,000. With 60% paid out, 40% stays: $250,000 × 40% = $100,000.\n5. **What is left to raise:** $400,000 - $100,000 - $100,000 = **$200,000**.\n\nTwo slips are common in step 4: using the $500,000 increase rather than total sales, since profit is earned on every sale, and multiplying by the 60% payout instead of the 40% kept.",
+          "followups": [
+            "What if the company paid no dividends?",
+            "What if the net margin fell to 6%?",
+            "How much would be needed with no sales growth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-needed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies fail while their sales are booming, and this is often how. The owner sees 25% growth and a 10% margin, assumes the profits will pay for everything, and finds out midyear that inventory and equipment have swallowed the cash and $200,000 is missing.\n\nWorked out in advance, it is a loan request supported by a plan. Found out late, it means emergency borrowing at a high rate, selling shares cheaply, or turning customers away. The figure also gives owners a real choice before they commit: raise the money, cut the dividend, or grow more slowly.",
+          "followups": [
+            "How can a company lower its financing need?",
+            "Should the gap be filled with debt or stock?",
+            "Where does the new financing appear in the pro formas?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.external-financing-needed.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.external-financing-needed.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.external-financing-needed.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.external-financing-drivers",
+      "hash": "0b7e5fc917f8",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The need for outside money is a gap between what growth costs and what the business can pay for itself. You can shrink a gap from either side.\n\nSlower growth and spare capacity cut the cost: fewer new assets to buy, because fewer are needed or because the building is already half empty. A better profit margin and a smaller dividend raise what the business supplies: it earns more on each sale and keeps more of what it earns.\n\nIt is like moving to a bigger house. You can pick a cheaper one, or save more before you go. Either way, you borrow less.",
+          "followups": [
+            "How does supplier credit affect the gap?",
+            "Can external financing needed be negative?",
+            "Which of the four can managers change fastest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. projects sales rising from $3,000,000 to $4,000,000. Assets run at 50% of sales and payables at 10%, its net margin is 5%, and it pays out half its income.\n\nExternal financing needed: $500,000 - $100,000 - $100,000 = $300,000.\n\nNow change one thing at a time:\n\n- **No dividend:** retained earnings add $200,000, so the need falls to $200,000.\n- **Margin of 8%:** income is $320,000 and $160,000 is kept, so the need is $240,000.\n- **Spare capacity:** if only receivables and inventory, 30% of sales, must grow, assets rise by $300,000 and the need is $100,000.",
+          "followups": [
+            "What if Polar grew by only $500,000?",
+            "What if Polar combined the first two changes?",
+            "Why does spare capacity help so much here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a bank says no, or its price is too high, managers need to know what else they can do, and these four are the levers. Each has a cost to someone. Cutting the dividend upsets shareholders who count on it. Slowing growth may hand customers to a competitor. Raising the margin usually means higher prices or tighter spending.\n\nMissing one is expensive. A company that never asks whether its plant has spare capacity may borrow for equipment it does not need and pay interest on it for years. Knowing which lever does the most also tells the owners what to argue about.",
+          "followups": [
+            "How does higher growth raise the financing need?",
+            "How would new debt affect loan covenants?",
+            "What does full capacity mean in this method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.projected-inventory-driver",
+      "hash": "76c550cd1b15",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Inventory sits on the books at what it cost, not at what it will sell for. So the flow that empties and refills the warehouse has to be measured at cost too.\n\nA gross margin of 30% means that 70 cents of every sales dollar is the cost of the goods, so $7,000,000 of goods, at cost, will leave the warehouse this year. If the stock turns over 7 times, the company sells through a full warehouse seven times, and each of those loads is worth $1,000,000. That is how much it typically has on hand.",
+          "followups": [
+            "What drives the projected receivables balance?",
+            "What does a higher turnover do to inventory?",
+            "How many days of inventory is 7 turns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the margin into a cost percentage:** 100% - 30% = 70%.\n2. **Find cost of goods sold:** $10,000,000 × 70% = $7,000,000.\n3. **Divide by the turnover:** $7,000,000 ÷ 7 = **$1,000,000**.\n\nThe usual slip is to divide sales by the turnover: $10,000,000 ÷ 7 = about $1,428,571, which values the stock at selling prices. Another is to use the 30% itself, taking gross profit for cost: $3,000,000 ÷ 7 = about $428,571. Sales drive receivables, and cost of goods sold drives inventory.",
+          "followups": [
+            "What if turnover slowed to 5 times?",
+            "How would I project accounts payable?",
+            "What if I were given days in inventory instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use sales instead of cost and the projection shows about $430,000 of inventory that will never exist. That inflates current assets and the financing the company seems to need, so it may borrow, or issue stock, to pay for goods it is not going to hold.\n\nIt also flatters the ratios. A lender looking at the projected statements sees a better current ratio than the company will really have, and may agree to terms that the actual numbers then breach. The larger the gross margin, the larger the error, so companies with high markups are the ones this hurts most.",
+          "followups": [
+            "How does inventory affect external financing needed?",
+            "Why not just use a percentage of sales?",
+            "What happens to cash if turnover improves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.projected-receivables",
+      "hash": "8226cf8d9aee",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every day the company sells $10,000 on credit, and each day's sales stay unpaid until the customer settles. If customers take 40 days, there are always about 40 days of sales waiting to be paid. If they take 50, there are 50.\n\nThose extra 10 days are $10,000 each that has already gone out as goods but has not come back as cash. The company did not sell more or earn more. It simply lent its customers another $100,000, and it has to find that money somewhere, once, to cover the longer wait.",
+          "followups": [
+            "How does a turnover ratio relate to collection days?",
+            "What would speeding up to 30 days release?",
+            "What could make customers pay more slowly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Credit sales per day:** $3,650,000 ÷ 365 = $10,000.\n2. **Extra days of waiting:** 50 - 40 = 10 days.\n3. **Added receivables:** 10 × $10,000 = **$100,000**.\n\nThe long way agrees: 50 × $10,000 = $500,000, less 40 × $10,000 = $400,000, is $100,000.\n\nThe slip here is to answer $500,000, the whole new balance. The question asks for the **added** amount, because the first $400,000 was already being financed.",
+          "followups": [
+            "What if sales also grew by 10%?",
+            "What is receivables turnover at 50 days?",
+            "Where does the $100,000 go in the projection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A slower collection period costs money without showing on the income statement. Sales and profit look the same, but $100,000 of cash is gone, tied up in unpaid invoices. If the company borrows it at 8%, that is $8,000 of interest a year for the favor.\n\nThe danger grows with the business, because each extra day is worth a full day's sales. A sales team that wins orders by offering easy terms can put a company into a cash crisis while the revenue chart points up. Projecting the balance from days shows the price of that offer before anyone makes it.",
+          "followups": [
+            "How does this change external financing needed?",
+            "How could a company shorten its collection period?",
+            "Do longer collections mean more bad debts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.projected-receivables.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.projected-receivables.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.projected-receivables.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.judging-projected-ratios",
+      "hash": "9ab47e476ffc",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A projection can be added up perfectly and still be unbelievable. Turning it into ratios lets you hold it against things you know.\n\nCompare it with the company's own past: if gross margin has been 30% for years, why does the plan show 42%? Compare it with similar companies: does anyone in this industry earn that? And compare it with the promises made to lenders, since a plan that breaks a loan agreement cannot simply be carried out as written.\n\nA mismatch does not prove the plan wrong. It tells you which question to ask.",
+          "followups": [
+            "Which ratios are most useful on projected statements?",
+            "What outside indices can also test a projection?",
+            "What if the industry average is a poor match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. projects a gross margin of 38%, up from 31%, 32%, and 32% in the last three years. The industry averages 33%. Its projected debt-to-equity is 1.9, and its loan agreement caps it at 2.0.\n\n- **History:** a six-point jump breaks a steady pattern.\n- **Industry:** 38% would put Bear well ahead of its peers.\n- **Covenant:** it complies, but only just.\n\nThe three together tell a story. If the margin comes in at 32% after all, income and equity will be lower, and the ratio could pass 2.0. The analyst should ask what supports the 38% before anyone relies on the plan.",
+          "followups": [
+            "What could justify the higher margin?",
+            "How would lower equity push up debt-to-equity?",
+            "What happens if the covenant is broken?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each comparison catches a different kind of bad plan. History catches wishful thinking about the company itself. Industry figures catch a plan that would be unusual for anyone. Covenant limits catch one that looks fine to the owners but would let the bank demand its money back.\n\nThe third is the easiest to forget and the most urgent. A company that plans a large purchase and finds out in December that it broke a debt ratio is negotiating with a lender who holds the cards. Had it checked the projected balance sheet in January, it could have asked for a waiver, raised equity, or put the purchase off.",
+          "followups": [
+            "What is a debt covenant?",
+            "How do I build the projected balance sheet?",
+            "What if only one of the three looks wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.index-for-each-assumption",
+      "hash": "e2a00c1418d2",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.index-for-each-assumption.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each assumption is a claim about something in the outside world, so check it against a measure of that same thing.\n\nSales growth depends on how the economy and the industry are doing, so look at GDP and industry growth. Rising costs are mostly rising prices, so look at a measure of prices, the CPI. Interest cost depends on what banks charge, so look at the rates that loans are priced from, such as the prime rate or SOFR.\n\nYou would not check tomorrow's temperature against a train schedule. A mismatched index can agree or disagree with your number and tell you nothing.",
+          "followups": [
+            "What if my costs rise faster than CPI?",
+            "How does industry growth reveal market share changes?",
+            "Can an index be used to build the forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.index-for-each-assumption.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' projection assumes that sales grow 9%, operating costs rise 1%, and its floating-rate loan costs 5%.\n\nThe analyst collects outside figures: industry revenue growth of 4%, expected CPI of 3%, and a prime rate of 7%.\n\n- **Sales:** 9% against 4% needs an explanation, such as a new product.\n- **Costs:** 1% is below general inflation, so the plan probably understates them.\n- **Interest:** 5% on a loan priced at prime plus 1% cannot be right. It should be about 8%.\n\nAll three gaps push projected profit up, a warning that the plan leans to the hopeful side.",
+          "followups": [
+            "How might Panda support its 1% cost increase?",
+            "What if the loan had a fixed rate?",
+            "How would correcting these change projected profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.index-for-each-assumption.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company's own managers supply most of the numbers in its plan, and they want it approved. An outside index has no stake in the result, which makes it the cheapest check a lender, a board, or an analyst has.\n\nIt works only when it matches the assumption. Test wage and material increases against GDP growth and a plan with costs that are far too low can pass, and the shortfall appears later as an unexplained loss of margin. Forget to look at borrowing rates and a company with a floating-rate loan can budget last year's interest while its lender charges several points more.",
+          "followups": [
+            "What should I do when a projection departs sharply?",
+            "What is SOFR used for?",
+            "Which company-specific index could help a building supplier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.index-for-each-assumption.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.index-for-each-assumption.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.index-for-each-assumption.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.growth-vs-industry",
+      "hash": "36372aac6485",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the industry as a pie that gets 4% bigger this year. A company that also grows 4% keeps the same slice. One that plans to grow 15% is planning on a bigger slice, and in a slow-growing market most of that has to come off somebody else's plate.\n\nIt can happen. Companies launch better products or buy a competitor. But the competitors will fight back, so the plan needs to say **how** it will take their customers. Without an answer, the sensible thing is to bring the growth rate down toward the industry's.",
+          "followups": [
+            "What if growth were far below the industry's?",
+            "Is growth by acquisition the same as winning customers?",
+            "Where can industry growth rates be found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells $20,000,000 in a $200,000,000 market, a 10% share. The industry is expected to grow 5%, to $210,000,000. Koala projects 25% growth, to $25,000,000.\n\nThat is $25,000,000 ÷ $210,000,000 = 11.9% of the market, nearly two more points of share in one year.\n\nIf Koala has signed an agreement to buy a rival with $3,500,000 of sales, the plan holds together: its own sales growing 5% gives $21,000,000, and the rival brings it to $24,500,000, close to the projection. If its only support is \"a stronger sales effort\", the analyst should cut the rate to something nearer 5%.",
+          "followups": [
+            "How would the acquisition change the balance sheet?",
+            "What else could support faster growth?",
+            "How do competitors usually respond?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The hidden assumption is the expensive one. \"Sales grow 15%\" sounds like a modest goal until someone says it aloud as \"we will take customers away from everyone else, this year\". Boards approve the first and would question the second.\n\nIf the share gain never comes, the company has already hired, stocked, and borrowed for it. Its lender sees missed targets, and an investor who paid a price based on 15% growth owns a 4% company. Asking the market share question before approving the plan costs one comparison. Asking it afterward costs jobs and write-downs.",
+          "followups": [
+            "Which other indices test a growth assumption?",
+            "How does growth affect external financing needed?",
+            "What counts as a supportable reason?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.growth-vs-industry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.mad-vs-bias",
+      "hash": "511b4fee4512",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.mad-vs-bias.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a dart player. MAD asks how far the darts usually land from the center. Bias asks whether they keep landing on the same side.\n\nA player whose darts scatter evenly all around has no bias, however far out they fall. Another may put every dart just an inch to the left: close, but always left, which points to something in the aim that can be fixed.\n\nSigns make the difference. Ignore them and you get the size of the misses. Keep them and the lefts and rights cancel, so whatever remains is the lean.",
+          "followups": [
+            "Can the average error be larger than MAD?",
+            "How is MAPE different from MAD?",
+            "What usually causes a biased forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.mad-vs-bias.card-example.v1",
+          "preset": "card-example",
+          "text": "Two planners at Kodiak Co. each forecast sales for four months. The errors, actual minus forecast:\n\n| | Errors | MAD | Bias |\n|---|---|---:|---:|\n| Planner A | +$9,000, -$9,000, +$7,000, -$7,000 | $8,000 | $0 |\n| Planner B | -$3,000, -$2,000, -$4,000, -$3,000 | $3,000 | -$3,000 |\n\nPlanner B is far more accurate, with a typical miss of $3,000 against $8,000. But B's forecasts were too high every single month. Kodiak should keep B's method and correct the lean, perhaps by asking why it runs high. Planner A has no lean to correct, just large misses in both directions.",
+          "followups": [
+            "What would B's MAD be after correcting the lean?",
+            "How could Kodiak improve Planner A's method?",
+            "Why is a negative error a forecast too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.mad-vs-bias.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that looks only at the average error can be badly fooled. Misses of +$50,000 and -$50,000 average to zero, so a useless forecast looks perfect, and the warehouse swings between empty and overflowing.\n\nOne that looks only at MAD misses the lean. If sales managers pad every forecast by a little, each miss is small, but the company overproduces every month, and the surplus stock builds up all year. The cures differ too: a large MAD calls for a better method or better data, while bias calls for a talk with whoever is tilting the numbers.",
+          "followups": [
+            "Why might salespeople forecast too high?",
+            "How many periods are needed to judge bias?",
+            "How do I choose between two forecasting methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.mad-vs-bias.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.mad-vs-bias.card-example": 1,
+        "bar-budgeting-forecasting-and-projection.mad-vs-bias.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgeting-forecasting-and-projection.forecast-error-computation",
+      "hash": "dc762471f2f9",
+      "answers": [
+        {
+          "id": "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three months, three misses, and two questions about them.\n\nHow big is a typical miss? Forget the direction and average the sizes: $6,000, $3,000, and $9,000 average $6,000. That is the MAD.\n\nDo the misses lean one way? Now keep the direction. One month came in $6,000 better than planned, and the other two came in $12,000 worse between them, so the three together are $6,000 short, or $2,000 a month. The forecasts have been a bit too hopeful on average, though with only three months it is an early sign rather than proof.",
+          "followups": [
+            "Why are the errors actual minus forecast?",
+            "What would an average error of zero mean?",
+            "How would I compute MAPE for these months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find each error, actual minus forecast.** $106,000 - $100,000 = +$6,000. $97,000 - $100,000 = -$3,000. $91,000 - $100,000 = -$9,000.\n2. **MAD: drop the signs and average.** $6,000 + $3,000 + $9,000 = $18,000, and $18,000 ÷ 3 = **$6,000**.\n3. **Average error: keep the signs.** $6,000 - $3,000 - $9,000 = -$6,000, and -$6,000 ÷ 3 = **-$2,000**.\n\nThe sign is easy to misread. The error is actual minus forecast, so a negative average means actual sales fell short, and the forecasts were too **high**.",
+          "followups": [
+            "What if the third month had been $109,000?",
+            "Which figure compares two forecasting methods?",
+            "How would this affect next month's forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two answers lead to different actions. A MAD of $6,000 tells the company how much cushion to carry: with misses that size, a budget that leaves only $1,000 of spare cash is likely to fail.\n\nThe -$2,000 says that the plan has been spending money that did not arrive, $6,000 of it over the quarter. If that continues, the company should lower its forecast. Report only the average and the misses look a third of their real size, so managers plan with too thin a margin and are surprised by an ordinary bad month.",
+          "followups": [
+            "How large a MAD is acceptable?",
+            "Is three months enough to call a forecast biased?",
+            "What should be fixed first, MAD or bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-steps": 1,
+        "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-matters": 1
+      }
+    }
+  ]
+}

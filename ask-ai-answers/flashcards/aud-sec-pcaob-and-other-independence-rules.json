@@ -1,0 +1,1885 @@
+{
+  "chapter": "aud-sec-pcaob-and-other-independence-rules",
+  "cards": [
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.rules-by-client",
+      "hash": "0b0cb5238561",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rules-by-client.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The AICPA Code is the set of house rules that every CPA follows. Some clients then bring rules of their own, because someone in particular needs protecting.\n\nA public company has investors, so the SEC and PCAOB step in. A city or charity spending federal money answers to taxpayers, so the GAO's standards apply. A retirement plan holds workers' savings, which the Department of Labor watches over. None of these replaces the Code. They pile on top of it, so if one says \"maybe\" and another says \"no,\" the answer is no.",
+          "followups": [
+            "Do state boards add rules too?",
+            "What if a public company also sponsors a retirement plan?",
+            "Where are the SEC's independence rules written?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rules-by-client.card-example.v1",
+          "preset": "card-example",
+          "text": "One firm audits four clients, and each asks it to help keep the books.\n\n- **Cub Co.**, private: allowed under the AICPA Code, if Cub's management stays in charge.\n- **Polar Inc.**, a public company: barred by the Sarbanes-Oxley Act.\n- **Bear City**, audited under the Yellow Book: help is possible, but preparing its full statements from the trial balance is a significant threat that calls for safeguards.\n- **Grizzly Inc.'s 401(k) plan**, covered by ERISA: barred by the Department of Labor.\n\nThe request is the same each time. The client decides the answer, so ask what kind of client it is first.",
+          "followups": [
+            "Why does the Department of Labor ban bookkeeping?",
+            "What must management do for Cub's bookkeeping to be allowed?",
+            "What safeguards might work for Bear City?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rules-by-client.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that knows only the AICPA Code will make sincere mistakes. It keeps the books for a public client with careful oversight, just as it does for its private clients, and finds out that the SEC allows no such thing.\n\nThe price is steep. A public company needs statements audited by an independent firm to file its annual report, so it may have to pay for a second audit while its investors wait. Asking \"who regulates this client?\" before accepting the work costs one phone call.",
+          "followups": [
+            "What are the biggest differences between the AICPA and SEC?",
+            "Which services does the SEC ban outright?",
+            "Which periods do the DOL rules cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.rules-by-client.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.rules-by-client.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.rules-by-client.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach",
+      "hash": "b6cf2f828b43",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The AICPA asks, \"How serious is this, and can you fix it?\" The SEC, for the serious cases, asks only, \"Is it on the list?\"\n\nThe difference follows the audience. A private company's lender can phone and ask how the auditor handled a conflict. Millions of shareholders cannot, and would have to take the safeguards on faith. So the SEC draws bright lines anyone can check. For smaller private clients, which often need their CPA's help with other work, the AICPA leaves room to manage a threat instead of banning it.",
+          "followups": [
+            "Does the SEC have any general standard?",
+            "What principles are behind the SEC's list?",
+            "Does the AICPA Code prohibit anything outright?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private. Its audit firm helps with some internal audit testing, while Panda's own internal audit director picks the tests and judges the results. Under the AICPA Code, that can work: management keeps responsibility, and the threat is held to an acceptable level.\n\nThen Panda becomes a public company and asks for the same help from the same people. The answer is now **no**. Internal audit outsourcing is on the SEC's list, and the firm cannot offer a second reviewer or a separate team in exchange.\n\nNothing about the work changed. The question being asked did.",
+          "followups": [
+            "What other services would Panda have to stop?",
+            "Who must approve the services that remain allowed?",
+            "Would partner rotation begin to apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Carry the AICPA habit into a public company audit and you will argue your way into trouble. The firm sees a self-review threat, adds a reviewer, writes a good memo, and provides a valuation that no memo can make legal. The company's investors end up holding a report from a firm that was not independent.\n\nCarry the SEC habit the other way and a small private business loses out. Its CPA refuses help with bookkeeping that the Code would have allowed, and the owner pays a second firm for it.",
+          "followups": [
+            "Why can no safeguard cure a prohibited service?",
+            "Which approach do Government Auditing Standards use?",
+            "Which rule governs when both apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.sec-general-standard",
+      "hash": "3de7778fa70e",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-general-standard.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first test looks inside the auditor: could this person really judge the client fairly on everything that comes up? The second looks from the outside: would a sensible investor, told the whole story, believe it?\n\nFail either one and you are out. The second is the harder test for most auditors to accept, because they may be quite sure of their own fairness. But the investor cannot see that. All they have are the facts, and if the facts would make a fair-minded person doubt you, your private certainty is worth nothing to them.",
+          "followups": [
+            "What are the four principles behind this standard?",
+            "Is this the same as independence in appearance?",
+            "When does the general standard matter if rules exist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-general-standard.card-example.v1",
+          "preset": "card-example",
+          "text": "The engagement partner on the audit of Grizzly Inc., a public company, starts dating Grizzly's chief accounting officer. They are not married or living together, so neither is the other's spouse or spousal equivalent, and the family rules do not name them.\n\nThe partner honestly believes the audit is unaffected. Perhaps it is. But an investor who learned that the auditor and the person who prepares the numbers were a couple would doubt that every hard question got asked. Under the second test, the auditor is **not independent**, although no specific prohibition was broken.",
+          "followups": [
+            "How would the AICPA Code treat this relationship?",
+            "What if they were married?",
+            "Could the firm fix this by replacing the partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-general-standard.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lists have gaps, and people look for them. If the specific bans were all there was, a firm could enter any arrangement the drafters had not imagined and say it had broken no rule.\n\nThe general standard closes that door. It also protects the reason audits exist: investors price a company's shares partly on trust in its numbers. When it comes out that an auditor had a hidden tie to the client, that trust goes, the share price can drop, and shareholders lose money even if each number later turns out to be right.",
+          "followups": [
+            "Who counts as a reasonable investor?",
+            "What specific prohibitions does the SEC add?",
+            "Must relationships like this be told to the audit committee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.sec-general-standard.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-general-standard.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-general-standard.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.sec-four-principles",
+      "hash": "4a3078c629b9",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-four-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Do not share the client's fortunes or fight over them. Do not grade your own homework. Do not run the client's business. Do not speak for the client.\n\nAn auditor is supposed to stand apart and report what is there, and each of these is a way of stepping across the line and joining in. They are worth knowing because they explain the SEC's detailed rules. Faced with a service you have not seen before, ask whether it would make the auditor a partner, an author, a boss, or a spokesperson. If it would, expect the answer to be no.",
+          "followups": [
+            "Which banned services break the self-audit principle?",
+            "How do these compare with the AICPA's seven threats?",
+            "Is tax preparation consistent with these principles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-four-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a public company, asks its auditor for two things.\n\nFirst, it wants the firm to help sell a new issue of Kodiak shares in return for a fee on what is sold. That would make the firm Kodiak's **advocate** before investors, and give it a **shared interest** in the sale going well. Two of the four are broken at once, and investment banking is on the banned list.\n\nSecond, it wants its corporate tax return prepared. The firm would not be running Kodiak, selling it, or writing its books. That service is permitted once the audit committee preapproves it.",
+          "followups": [
+            "Which principle would an interim CFO role break?",
+            "Which principle does designing an accounting system break?",
+            "What must the firm tell the committee about tax work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-four-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New services appear faster than rules. A firm that only checks its plan against a list may launch something that puts it in management's chair under a fashionable name, and learn from the regulator that the name did not matter.\n\nEach principle also marks a way investors have been hurt. An auditor who shares in a client's profit, built its system, made its decisions, or promoted its shares has a reason to look away from an overstatement. Shareholders pay for that when the truth comes out and the shares fall.",
+          "followups": [
+            "How do the four principles relate to the general standard?",
+            "Which nine services does the law ban?",
+            "Do these principles apply to private company audits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.sec-four-principles.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-four-principles.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-four-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons",
+      "hash": "ba78575a30c8",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A big firm has thousands of people, and most of them could own a client's shares without affecting anything. The SEC picks out those who could.\n\nSome are obvious: the team doing the audit. Others are easy to forget. The expert who answers one technical question counts as part of the team. So does everyone above the audit partner who could reward or pressure that partner, right up to the firm's chief executive. The last two groups are people who know the client through other work and partners who share an office with the one in charge.",
+          "followups": [
+            "Do the rules reach covered persons' families?",
+            "Is a staff accountant in the lead office covered?",
+            "How does the DOL define a member of the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons.card-example.v1",
+          "preset": "card-example",
+          "text": "A Boston partner leads the audit of Polar Inc., a public company. Who else at the firm is covered?\n\n- A specialist in New York who spent an hour advising the team on a revenue question: **yes**, as part of the team.\n- The firm's chief executive: **yes**, at the top of the chain of command.\n- A tax manager in Dallas who did 14 hours of tax work for Polar: **yes**, with ten or more hours of nonaudit services.\n- An audit manager in Boston who has never worked on Polar: **no**. The office group takes in partners, principals, and shareholders only.",
+          "followups": [
+            "What if the Dallas manager had done only 6 hours?",
+            "What if the Boston manager became a partner?",
+            "What are covered persons forbidden to own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The specialist who took one phone call does not think of herself as an auditor of that company. If she owns its shares, though, the firm is not independent, and a public company's annual audit is in doubt over an hour's advice.\n\nThat is why firms check a person's investments before letting them consult on an engagement. Knowing the edges helps ordinary staff as well: an audit senior with no connection to a client is free to invest, and does not have to sell a holding because of a rumor that \"nobody here can own it.\"",
+          "followups": [
+            "What counts as consulting with the team?",
+            "Who belongs to the chain of command?",
+            "What jobs can a covered person's relatives not hold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-covered-persons.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban",
+      "hash": "5448891b0f48",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What belongs to your spouse benefits you too, so the SEC looks at the household, not only the person with the badge.\n\nWhy not allow two shares? Nobody thinks two shares would buy an auditor's opinion. But as soon as some amount is allowed, there has to be an argument about how much, and investors would have to trust the person with the shares to judge it. Zero needs no argument. It is also easy to obey, since two shares can be sold in a minute before the engagement begins.",
+          "followups": [
+            "What if the covered person's sister owns the shares?",
+            "Who counts as a dependent?",
+            "Does the AICPA Code have the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-example.v1",
+          "preset": "card-example",
+          "text": "A manager works on the audit of Bear Co., a public company. Her husband's brokerage account holds one Bear share, worth $60, which he bought before they met.\n\nThe firm is **not independent**. The husband is immediate family, the share is a direct investment, and neither the amount nor the age of the purchase matters.\n\nIf her self-supporting sister owned that share instead, this ban would not reach it. A sister is a close family member, a group the SEC uses mainly to judge jobs at the client. The ban on any direct investment covers the immediate family.",
+          "followups": [
+            "What if the husband worked at Bear Co.?",
+            "What if the manager left the Bear engagement?",
+            "Does the ban reach uninvolved staff in other offices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This rule is broken by forgetfulness, not greed. An old account, a child's gift share, a spouse who never mentioned an investment: any of them can end the firm's independence on an audit with thousands of hours in it.\n\nThe consequences reach far past the couple. The company's audit committee must be told, its annual report is in question, and shareholders learn that a member of the audit team's household had money in the company. That is why public company audit firms ask for complete lists of family holdings, however nosy it feels.",
+          "followups": [
+            "Which people in a firm are covered persons?",
+            "May the audit firm itself invest in the client?",
+            "Which jobs at the client are off limits to family?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders",
+      "hash": "c41a54de0127",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Partners own the firm. A partner down the hall from the lead partner shares in the office's profits, sits in the same meetings, and has the standing to say, \"Do you really want to press them on that?\" So the SEC treats the partner as close to the audit even without a minute of work on it.\n\nA manager is an employee. If she has nothing to do with the client, she has no share of the fee and little sway over the lead partner. She stays outside the circle until something brings her in, such as joining the team.",
+          "followups": [
+            "What would bring the manager into the circle?",
+            "Is a partner in a different office covered?",
+            "Would a principal be treated like a partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a public company, is audited from a firm's Denver office. A Denver manager owns 50 Grizzly shares and has never worked on Grizzly. In January, that is **fine**.\n\nTwo things could change it:\n\n- In June, she is asked to spend 12 hours on a Grizzly tax project. That is ten hours or more of nonaudit services, so she would be covered. She has to sell before taking the work.\n- In October, she is offered a partnership. As a Denver partner, she is covered whatever she works on, so the shares must go before the promotion takes effect.",
+          "followups": [
+            "What if the tax project took 8 hours?",
+            "What if she transferred to Seattle as a partner?",
+            "Could her husband keep the shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Promotions are celebrated, and nobody checks a brokerage statement at a party. A manager who was free to own a client's shares on Friday is a covered person on Monday, and a company with public shareholders may lose its auditor's independence because of it.\n\nReading the rule too widely causes a smaller harm. A firm that forbids every employee in the office from owning a large local company's shares restricts people for no benefit to investors. Watching the change of role, rather than the address, is what keeps both the auditor and the client safe.",
+          "followups": [
+            "Which other groups are covered persons?",
+            "How does the DOL treat partners in other offices?",
+            "What does \"expects to provide\" nonaudit services mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment",
+      "hash": "4d07b66ee1dc",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning shares is about money, so the ban on client shares stops at the household. Jobs are about influence over the numbers, and you would hate to expose your own brother's mistake whether or not you share a bank account. So here the family circle is wider and takes in parents, siblings, and grown children.\n\nWhat the brother does there matters. It counts if he can affect the bookkeeping by more than a little, or if he helps shape the financial statements. If he runs the company's delivery routes, there is nothing of his for the auditor to judge.",
+          "followups": [
+            "Does an accounts payable clerk have an accounting role?",
+            "Who is in the immediate family?",
+            "What if the brother is a board member?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment.card-example.v1",
+          "preset": "card-example",
+          "text": "A senior on the team auditing Kodiak Co., a public company, has a brother who works there.\n\n- If he supervises **accounts payable** and decides how invoices are recorded, he has more than minimal influence over the accounting records. That is an **accounting role**, and the firm is **not independent**, even though he never sees the financial statements.\n- If he **designs Kodiak's stores**, he has no hand in the records or the statements. No problem.\n\nSuppose he moves from store design to accounts payable in March. The firm should take his sister off the audit before he starts.",
+          "followups": [
+            "What if he became Kodiak's CFO?",
+            "What if the sister worked in an uninvolved office?",
+            "How does the AICPA define a key position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors usually think of a relative who is the CFO and overlook the one in the accounting department. Yet a sister who decides how invoices are recorded can create the very error the audit is looking for, and the auditor who finds it must choose between a sibling and the shareholders.\n\nThe company feels the consequences first. If the tie comes to light after the annual report is filed, its audit was not done by an independent firm, and it has to explain that to investors who never heard of either of them. One reassignment would have prevented it.",
+          "followups": [
+            "What makes someone a covered person?",
+            "What does \"more than minimal influence\" cover?",
+            "Do in-laws count as close family members?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.sec-close-family-employment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services",
+      "hash": "e80eb89784c7",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Do not learn this as nine unrelated items. They fall into three groups with one reason each.\n\nThe first five would have the auditor **checking its own work**: the books, the system, the values, the estimates, the internal audit. The sixth would make the auditor **part of management**. The next two would make it a **promoter or advocate** for the client. The ninth leaves room for the PCAOB to add more.\n\nWhat they have in common is that no precaution helps. For a public company, these are banned, however careful everyone is.",
+          "followups": [
+            "Is tax work banned for public companies?",
+            "Can the audit committee approve a prohibited service?",
+            "What do private companies' auditors have to follow instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a public company, wants two things from its audit firm: a new financial reporting system, for $800,000, and its annual corporate tax return, for $60,000.\n\nThe system is **barred**. Later the firm would have to judge whether the numbers coming out of it can be relied on, and it would be judging its own design. A separate team, strict oversight, and an enthusiastic audit committee make no difference.\n\nThe tax return is **allowed**, because it is not on the list, but the audit committee must preapprove it first. Polar hires another company to build the system.",
+          "followups": [
+            "What must happen before the tax return is preapproved?",
+            "Could the firm audit a system built by someone else?",
+            "Would the answer change if Polar were private?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Before this law, some firms earned more from advising a public company than from auditing it. An audit partner who failed to go along with management risked losing the larger contract, and shareholders had little idea how much was at stake.\n\nThe list took those contracts off the table. When a firm slips and provides one anyway, the company cannot rely on the audit in its annual report. Its shareholders pay for a new audit, and they are left wondering what the first auditor overlooked while it was selling something else.",
+          "followups": [
+            "How are partners kept from selling other services?",
+            "Which nonaudit services are still permitted?",
+            "Who decides whether a service is on the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.prohibited-nonaudit-services.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting",
+      "hash": "700671677345",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For each service, ask whether the auditor would end up judging its own work or doing the company's job.\n\nBookkeeping, actuarial figures, and an opinion that a price is fair all produce something the auditor would later have to examine. Internal audit is part of how the company controls itself. A tax return is different. It takes books the company has already finished and applies the tax law to them, and it goes to the IRS, which can check it on its own. So Congress left it off the list, subject to the audit committee's approval.",
+          "followups": [
+            "What limits does the PCAOB place on tax work?",
+            "What is a fairness opinion?",
+            "Could a private company's auditor do all five?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a public company, sends its auditor another list:\n\n- File its **state income tax returns**. Allowed, once the audit committee preapproves it.\n- Put a value on a **building** for the balance sheet. Barred, as a valuation.\n- Recruit its next **controller**. Barred, as a human resources service.\n\nThe CFO offers to have the audit committee approve all three. That works for the first only. The committee can choose among services the law permits, but it has no power to waive the ban on the others.",
+          "followups": [
+            "What if Kodiak were a private company?",
+            "Does the auditor need approval for the audit itself?",
+            "Could the firm do the CFO's personal tax return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The costly mistake is believing that approval equals permission. A firm gets a unanimous vote from the audit committee, prepares a fairness opinion for a merger, and has broken the law with everyone's blessing. Shareholders who voted on that merger relied on an opinion from a firm that had good reason to keep its client happy.\n\nThe reverse error costs money. A company that thinks its auditor may do nothing but audit pays a second firm to learn its business just to file a tax return its auditor was allowed to prepare.",
+          "followups": [
+            "Which services must the audit committee preapprove?",
+            "Why are the banned services beyond any safeguard?",
+            "What does the AICPA Code require instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.prohibited-services-sorting.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing",
+      "hash": "593c170286fe",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Internal auditors work for the company. They are one of the ways it checks on itself. If the outside auditor ran that department, it would be part of the company's own defenses, and later it would be asked how good those defenses are.\n\nFor a public company, that is enough to rule it out. For a private one, the Code allows some help, because a small business may not have the people. The condition is that management stays the boss: it decides what gets tested, reads the results, and acts on them.",
+          "followups": [
+            "What does keeping responsibility involve?",
+            "Which SEC principle does outsourcing break?",
+            "Can an auditor rely on a client's internal auditors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private. Its internal audit director plans to test 30 expense reports and asks the audit firm for a staff member to help. The director chose the reports, reviews the results, and decides what to fix. **Allowed.**\n\nA year later, the director leaves. Panda tells the firm, \"Decide what needs auditing, and let the board know what you find.\" Nobody at Panda is in charge of the function anymore, so the firm has taken on a **management responsibility**, and independence is impaired.\n\nIf Panda were a public company, even the first arrangement would be out.",
+          "followups": [
+            "Whom could Panda appoint to replace the director?",
+            "Which other services change when a company goes public?",
+            "Would a safeguard rescue the second arrangement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What internal audit finds can shape how the outside auditor plans its own work. If the same firm does both, it is deciding how much to trust itself, and it will probably be generous. A weakness that it failed to notice as internal auditor goes unnoticed again as external auditor.\n\nShareholders of a public company believe they have two lines of defense. They would have one with two names. A private company's owner is closer to the business and can supervise the help directly, which is why the rules bend there and only there.",
+          "followups": [
+            "What are the other services barred for public companies?",
+            "Who should run internal audit at a public company?",
+            "What general requirements apply to nonattest services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services",
+      "hash": "b490e707a310",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pay people for selling and they become salespeople. A salesperson does not start an argument with the customer.\n\nThe rule is about the audit partner's paycheck. The tax work itself may be perfectly legal and approved. But if the partner gets a bonus because the client bought it, the partner now needs the client in a buying mood at the same moment the audit may call for bad news. The SEC did not want to measure how much each bonus sways each partner, so none is allowed.",
+          "followups": [
+            "What may an audit partner be rewarded for?",
+            "Does this apply to partners who do tax work only?",
+            "Can the audit partner introduce tax colleagues to the client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services.card-example.v1",
+          "preset": "card-example",
+          "text": "The lead partner on the audit of Polar Inc., a public company, introduces the firm's tax group to Polar's CFO. Polar buys $500,000 of tax planning. The service is permitted, and the audit committee preapproved it.\n\nIn December, the firm gives the audit partner $20,000 for \"bringing in the tax work.\" The firm is now **not independent** of Polar. The tax planning was fine, and so was the introduction. The payment was not.\n\nIf the partner's bonus had been based on the quality of the year's audits, there would be no problem.",
+          "followups": [
+            "What if the partner had declined the $20,000?",
+            "Would extra audit fees raise the same issue?",
+            "How does the audit committee preapprove tax planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine an audit partner who is halfway to a sales target in November when the team finds inventory overstated. Pressing the CFO on it may cost the partner a personal bonus. Shareholders have no idea that such a target exists.\n\nA firm can break this rule without selling a single forbidden service, just through its pay plan, and it may do so for every public client at once. That makes the mistake unusually expensive: one badly written bonus policy, and several companies find out that their auditor was not independent.",
+          "followups": [
+            "How should firms reward audit quality?",
+            "What does the SEC say about contingent fees?",
+            "Which nonaudit services are permitted at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.selling-nonaudit-services.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval",
+      "hash": "d9aaca59044b",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor is there to check on management, so management should not be the one choosing what the auditor is paid to do. That job goes to the audit committee, which is made up of independent directors and speaks for the shareholders.\n\n\"Pre\" is the important part. Once the work is done and billed, saying no is awkward. Because a full committee may meet only a few times a year, one or two of its members can say yes between meetings and report back. The CFO cannot, however small the job.",
+          "followups": [
+            "What if a service was missed by mistake?",
+            "Can the committee approve anything it wants?",
+            "How detailed must a preapproval policy be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval.card-example.v1",
+          "preset": "card-example",
+          "text": "At the start of the year, the audit committee of Grizzly Inc., a public company, approves the audit and $150,000 of tax compliance work.\n\nIn May, the CFO wants the firm to do a $40,000 study of customs duties. It is a permitted service, but nothing in the policy covers it. The CFO signs the engagement letter anyway. That is **not a valid approval**, and work should not start.\n\nThe committee had given its chair authority to approve services between meetings. The chair reads the proposal, approves it, and reports it to the full committee in June. Now the firm may begin.",
+          "followups": [
+            "What if the firm had already finished the study?",
+            "What extra steps would a tax study require?",
+            "Who else could the committee delegate to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the CFO could hand out side jobs, a friendly auditor could be rewarded and a tough one starved, and nobody on the board would notice. Preapproval puts every payment to the auditor in front of people whose duty is to the shareholders.\n\nFirms tend to slip on small things: a quick project, a trusted CFO's signature, a promise to \"get it to the committee later.\" The service may be harmless, yet the missing approval alone can cost the firm its independence and leave the company with a problem in its annual report.",
+          "followups": [
+            "What is the de minimis exception?",
+            "What else is the audit committee responsible for?",
+            "Do private companies need this approval?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception",
+      "hash": "d68ed29ed325",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes everyone honestly thinks a piece of work is part of the audit, and later it turns out to be a separate service that needed approval first. The rules leave a small door open for that mistake.\n\nIt is small on purpose. The services have to be a minor part of what the client pays the auditor, nobody can have known at the start that they were nonaudit services, and the audit committee must hear about them quickly and agree before the audit is finished. It forgives an oversight. It does not let anyone skip the committee on purpose.",
+          "followups": [
+            "What if the service itself is prohibited?",
+            "Who can give the late approval?",
+            "What does \"promptly\" bringing it to the committee mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that the exception can apply at all.** The service must be one the auditor is allowed to provide, and nobody recognized it as a nonaudit service when the engagement began. The facts say that is so.\n2. **Find the ceiling.** It is 5% of the fees the client paid the auditor for the year: $2,000,000 × 5% = $100,000.\n3. **Compare.** The service cost $90,000, and $90,000 is less than $100,000, so it fits, with $10,000 to spare.\n4. **Check the timing.** The committee must be told promptly and approve it before the audit is completed.\n\nThe limit covers **all such services together**. If a second one for $15,000 turned up, the total would be $90,000 + $15,000 = $105,000, and the exception would be lost.",
+          "followups": [
+            "What if the CFO approved the service?",
+            "Do tax fees count in the $2,000,000?",
+            "What if the committee approves after the audit ends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single misfiled invoice should not wipe out a year's audit. Without this relief, a firm that mislabeled a modest project would not be independent, and shareholders would pay for the whole audit again over an honest slip.\n\nThe danger lies in treating it as a budget. A CFO who tells the auditor, \"It is under 5%, so skip the committee,\" has turned a safety net into a side door, and knowing at the outset that the work is a nonaudit service already rules the exception out. The company then has an unapproved service and an auditor whose independence is in question.",
+          "followups": [
+            "Why must the audit committee approve services in advance?",
+            "What happens if the services add up to 6%?",
+            "Which services can never be approved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps": 1,
+        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval",
+      "hash": "eed43543c38a",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A committee can only judge what it has been shown. \"Tax services, $120,000\" on a list tells it nothing about what the auditor will do or why that might be a problem.\n\nSo the PCAOB makes the firm lay it out. Put in writing what the work is and how you will be paid. Then have a real conversation about how the work could affect your independence, before the vote. Then keep a record, so that a year later nobody has to guess what the committee was told.",
+          "followups": [
+            "Which PCAOB rule covers this?",
+            "Do these steps apply to private companies?",
+            "What other limits apply to tax services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Kodiak Co., a public company, wants to prepare Kodiak's foreign tax returns.\n\nIt sends the audit committee a letter describing the 14 returns and a fixed fee of $120,000. At the next meeting, a director asks whether the people preparing the returns will also audit the tax expense. The partner explains that they will not, and notes the discussion in the firm's files. The committee then votes to approve the work.\n\nHad the partner simply added the fee to a yearly summary and collected signatures, all three steps would have been skipped, even though the committee \"approved\" it.",
+          "followups": [
+            "What if the fee depended on the tax saved?",
+            "Who can approve this between meetings?",
+            "Would help with internal control need the same steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax work is where an auditor's interests can drift toward the client's without anyone noticing. A fee tied to savings or a plan that stretches the law looks routine until somebody asks about it, and directors cannot ask about what they were not told.\n\nIf the steps are skipped, the committee has approved something it did not understand, and shareholders lose the one check that stood between the auditor and an awkward arrangement. For the firm, the missing memo is a rule violation in its own right, even when the tax work was sound.",
+          "followups": [
+            "What makes a tax transaction too aggressive for an auditor?",
+            "What does the firm report to the committee every year?",
+            "Can management waive this discussion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.independence-communication",
+      "hash": "35b0c685e1cc",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.independence-communication.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you hire someone to judge you fairly, you would want to know about anything that might tilt them. The audit committee cannot see inside the audit firm, so the firm has to tell it.\n\nIt tells everything that could reasonably raise an eyebrow, not only what the firm thinks is a problem, because that judgment is partly the committee's. Writing it down makes people think before they say, \"nothing to report.\" And relationships change, with new hires and new projects, so the letter comes back every year.",
+          "followups": [
+            "Which people at the company do the relationships include?",
+            "What does the firm affirm each year?",
+            "Do private company auditors send this letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.independence-communication.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm is about to accept the audit of Polar Inc., a public company, for the first time. Before saying yes, it writes to the audit committee about two things: it ran a training course for Polar two years ago, and one of its former partners is Polar's treasurer.\n\nThey discuss both. The former partner has no money left in the firm and no say in it, and the committee is comfortable. The firm keeps notes of the discussion.\n\nA year later, it writes again, adds a new relationship, and affirms that it is independent. A cheerful phone call saying \"nothing has changed\" would not do.",
+          "followups": [
+            "What if the firm had left out the treasurer?",
+            "What must be true of a former partner's ties?",
+            "Does the firm need to document the discussion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.independence-communication.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A committee that learns about a relationship from a newspaper has already lost control of the situation. It must explain to shareholders why it hired an auditor with a tie it never knew about, and the firm must explain why it kept quiet.\n\nTelling the committee early changes what is possible. It can ask for a different partner, turn the firm down, or decide that the tie is harmless, all before anyone has relied on a report. The duty to put it in writing also stops a firm from quietly deciding for itself that something was too minor to mention.",
+          "followups": [
+            "What kinds of relationships should be disclosed?",
+            "How does the committee oversee the auditor otherwise?",
+            "What does the SEC's reasonable investor test ask?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.independence-communication.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.independence-communication.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.independence-communication.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.partner-rotation",
+      "hash": "1efc23b5babb",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.partner-rotation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Work with the same people for long enough and you stop noticing things. You also start to like them. Rotation brings in someone who will ask, \"Why do you do it that way?\"\n\nThe two partners with the most say over the opinion, the one who leads and the one who reviews, leave sooner and stay away longer. Others get seven years and a short break, because it takes time to learn a complicated company and somebody has to remember how it works. If every partner left at once, the audit would lose more than it gained.",
+          "followups": [
+            "Which other partners count as audit partners?",
+            "Can a lead partner switch to the review role?",
+            "Do managers and staff have to rotate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.partner-rotation.card-example.v1",
+          "preset": "card-example",
+          "text": "A partner has led the audit of Kodiak Co., a public company, for Years 1 to 5. Kodiak's audit committee likes her and asks for one more year. **She cannot stay.** Someone else must lead in Year 6, and moving her to the quality review role would not help, since her time off means time away from the engagement.\n\nThe same firm audits Cub Co., which is private. Its partner may lead a sixth year, or a tenth. No rule sets a limit there. The firm still has to deal with the closeness that builds up, for example by assigning a new reviewer.",
+          "followups": [
+            "When could she lead the Kodiak audit again?",
+            "What if Cub Co. became a public company?",
+            "Which threat does a long relationship create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.partner-rotation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner in a twelfth year with a client may accept an odd accrual because \"they always do that.\" A new partner has no such memory, and has to be convinced. For shareholders, that fresh question is often the first real test an old habit has had.\n\nIt also has to be planned for. A firm with only one partner who knows the client's industry will find itself in Year 5 with nobody to take over. If the partner stays on anyway, the firm is not independent, and a public company's audit fails over a calendar date everyone could see coming.",
+          "followups": [
+            "Why do lead partners get a longer time-out?",
+            "How do firms handle familiarity on private audits?",
+            "What other familiarity rules apply to public companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.partner-rotation.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.partner-rotation.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.partner-rotation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.rotation-return-year",
+      "hash": "1632b9f2b15b",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Count the empty chairs. The time off has to be made up of whole years in which the partner does nothing on that audit, and the partner may come back in the year after the last of them.\n\nThe lead partner's last year is Year 5. Years 6, 7, 8, 9, and 10 are the five empty chairs, so the return is in Year 11. The other partner stays longer and rests for less time: Years 8 and 9 are empty, and Year 10 is open. Oddly enough, the partner who served longer comes back first.",
+          "followups": [
+            "Why is the lead partner's time-out longer?",
+            "What if the lead partner had served only three years?",
+            "Which schedule does the quality review partner follow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is a public company. Its engagement quality review partner served in Years 3 to 7, which is five years. Another audit partner, who handles a large division, served in Years 2 to 8, which is seven.\n\n- **Quality review partner:** off for five years, Years 8 to 12, and back in **Year 13**.\n- **Division partner:** off for two years, Years 9 and 10, and back in **Year 11**.\n\nA quick way to go wrong is to add 7 + 5 = 12 and call Year 12 the return. Year 12 is the last year *off*. The first year back is one later.",
+          "followups": [
+            "What if the division partner had been the lead partner?",
+            "What if Grizzly were a private company?",
+            "Do the years of service have to be consecutive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Being off by one year here costs as much as ignoring the rule. If the lead partner comes back in Year 10, one year early, the firm is not independent for that audit, and the public company has filed statements that need to be audited again.\n\nThese dates are set years ahead, often by someone scheduling staff who assumes that \"five years off\" means a return five years after the last one. Writing down the empty years, one by one, takes a moment. Finding the error after the report is signed can cost shareholders the price of a full audit.",
+          "followups": [
+            "How can a firm plan for rotation?",
+            "What threat does the time-out reduce?",
+            "Does rotation apply to the audit firm itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off",
+      "hash": "b6dcec2ca16d",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone who audited the company last month knows exactly where the auditors look and where they do not. The people still on the team are old friends, inclined to believe what they are told. Put that person in charge of the numbers and the audit loses much of its bite.\n\nA year's gap lets the knowledge go stale and the friendships cool. It covers only jobs with a hand on the financial statements. If the auditor leaves to run the client's marketing department, there is nothing for the old team to go easy on.",
+          "followups": [
+            "How is the one-year period measured?",
+            "Are people with only a few audit hours covered?",
+            "Does this rule apply to private companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is a public company. Work on its Year 4 audit begins on March 1, Year 4, and in May it hires a former senior manager of its audit firm as controller.\n\nThe year to look at runs from March 1, Year 3, to March 1, Year 4.\n\n- If she last worked on Grizzly's audit in **January, Year 3**, she was off it for the whole period, and this rule is met.\n- If she last worked on it in **November, Year 3**, the firm is **not independent**.\n\nIf Grizzly had hired her to manage its stores instead, the cooling-off rule would not apply at all.",
+          "followups": [
+            "What could Grizzly do in the November case?",
+            "What about money the firm still owes her?",
+            "What if she had worked only 6 hours that year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A controller who helped plan the audit could place a misstatement in the one account the team never tests, and answer questions so smoothly that nobody asks a second one. That is a poor position for shareholders, even when the person is honest, because nobody can tell from outside.\n\nThe rule punishes the timing, not the person. A company that falls in love with its audit manager and hires her in a hurry loses its auditor in the middle of the year. It then has to find another firm, usually at a higher cost, or withdraw an offer she has already accepted.",
+          "followups": [
+            "Which roles have oversight of financial reporting?",
+            "How does the AICPA handle the same move?",
+            "What must an auditor do when offered a client's job?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation",
+      "hash": "a66bf3549da1",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is natural to start from the day of the new job and count back a year. The rule starts from a different day: when the auditors began work on this year's audit.\n\nThe reason is what the rule is guarding against. It wants a full year between the person's last work on the audit and the start of the audit of the statements they will now help produce. The August hire date does one thing only. It tells you which year's audit to look at. After that, forget August, find the day the work began, and go back one year.",
+          "followups": [
+            "What if the hire date were in the following year?",
+            "Does it matter who started the audit procedures?",
+            "Which jobs trigger this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a public company, hires a former audit manager as controller on October 1, Year 6. Its auditor began work on the Year 6 audit on March 15, Year 6. The manager last worked on Koala's audit on June 30, Year 5.\n\nCounting back from the hire date gives October 1, Year 5. June 30 is earlier, so she appears to be in the clear.\n\nThat is the wrong count. From March 15, Year 6, one year back is **March 15, Year 5**, and June 30, Year 5, falls inside the period. The firm is **not independent**.",
+          "followups": [
+            "When would she have had to stop working on Koala?",
+            "What if she had joined as head of marketing?",
+            "Would the AICPA Code reach the same result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the wrong starting date gives a comforting answer. The company thinks a year has passed, makes the hire, and announces it. Months later, somebody lays the dates side by side and finds that the new CFO worked on the audit inside the period that counts.\n\nThere is no quick repair at that point. The auditor is not independent for that year, so the public company needs a new firm for an audit that may be half done, and shareholders wait for an annual report that should have been routine. Asking the audit firm for its start date before making the offer avoids all of it.",
+          "followups": [
+            "Who should check these dates before a hire?",
+            "What else must a former audit employee give up?",
+            "Are staff with 10 or fewer hours exempt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa",
+      "hash": "c2c16e26c42b",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The SEC looks at the calendar. The AICPA Code looks at the ties.\n\nA private company in a small town may have few accountants to choose from, and its auditor's staff are natural hires. Making everyone wait a year would hurt the business and protect few outsiders. So the Code asks whether the person has really left. Does the firm still owe them a meaningful sum? Do they still turn up at the firm? Will their old teammates be able to doubt them? Settle those, and the person can start next week.",
+          "followups": [
+            "What must be true of the amounts the firm owes?",
+            "How can the firm deal with the familiarity threat?",
+            "When does the one-year rule apply instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a private company, hires its auditor's senior manager as controller. She starts two weeks after the audit report is issued.\n\nNo waiting period applies. The firm checks that the small sum it owes her is fixed, and that she takes no further part in its business. Because she knows its approach well, it also changes some tests and puts a new senior, who never worked for her, on next year's team. Independence can be **preserved**.\n\nIf Cub were a public company, the same two-week gap would end the firm's independence, whatever it did about the money or the team.",
+          "followups": [
+            "What if her payments depended on the firm's profits?",
+            "What if she kept an office at the firm?",
+            "How long would she wait under SEC rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes come from mixing up the rulebooks. A private company told to wait a year goes without a controller for no reason, and its books suffer meanwhile. Or an auditor hears \"no waiting period\" and takes it to mean \"no conditions.\"\n\nThe second does more harm. A new controller whose retirement money rises with the audit firm's profits still shares its fortunes, and old teammates who trust her will not press her on a doubtful reserve. The owner's bank then relies on a review of her numbers by people who were never likely to question them.",
+          "followups": [
+            "What are the SEC's conditions on a former partner's money?",
+            "Does the AICPA rule cover board members too?",
+            "Which threat remains after money ties are cut?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-aicpa.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties",
+      "hash": "06754da37e1f",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Leaving has to mean leaving. The former partner can have no voice in the firm, no ownership in it, and no money that depends on how it does.\n\nThe last point explains the odd detail about a funded plan. If her pension comes out of the firm's future earnings, she needs the firm to prosper, and one way to help is to keep it as her new employer's auditor. If the money has already been set aside somewhere the firm's fortunes cannot touch, she can fire the firm tomorrow and still be paid. That is the kind of separation the SEC wants.",
+          "followups": [
+            "Does this apply if she never worked on the audit?",
+            "What is a rabbi trust?",
+            "How does this fit with the one-year cooling-off rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties.card-example.v1",
+          "preset": "card-example",
+          "text": "A retired partner becomes controller of Polar Inc., a public company that his old firm audits. The firm pays him $5,000 a month for life, and he left $50,000 of capital in the firm \"for old times' sake.\"\n\nThe payments are fixed, which is good, but they come out of the firm's yearly income, not a fully funded plan. And he still has a capital balance. The second and third conditions both **fail**, so the firm is not independent.\n\nTo fix it before he starts, the firm pays out his $50,000 and puts enough money into a rabbi trust to cover his pension in full.",
+          "followups": [
+            "What if he also voted on the firm's budget?",
+            "What if his pension rose with the firm's revenue?",
+            "Would the AICPA Code be more lenient here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A controller whose retirement check depends on the audit firm wants that firm to do well. He may argue for higher audit fees, or against changing auditors when shareholders would benefit from a change. The firm, in turn, controls his income, and could find him strangely agreeable, or find itself reluctant to upset him.\n\nThis catches firms that think only of the cooling-off year. A partner may have retired ten years ago and never touched the client's audit, and an unfunded pension still ends the firm's independence. The company, not the retiree, then has to find a new auditor.",
+          "followups": [
+            "Which jobs at the client trigger these conditions?",
+            "Is there relief for employees who left long ago?",
+            "What does \"no influence\" over the firm mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.former-partner-financial-ties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits",
+      "hash": "72066660cfca",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An auditor may do a public company's taxes. It may not sell the company a tax gamble, may not do the personal taxes of the people who prepare the numbers, and may not start before the audit committee understands the job.\n\nEach limit guards a different weak spot. A firm that invented a risky tax plan would have to judge whether the plan works. A firm that handles the CFO's own return is the CFO's helper, when it should be the CFO's examiner. And directors who were never told about a service cannot object to it.",
+          "followups": [
+            "What counts as an aggressive tax transaction?",
+            "Are directors' personal returns off limits too?",
+            "What must the firm put in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Three tax requests arrive from Kodiak Co., a public company, at its audit firm:\n\n- Prepare the company's **state income tax returns**. Fine, once the firm has described the work and its fee in writing, discussed the effect on independence, and been approved.\n- Advise on a plan whose promoter requires everyone to **keep it secret**. Not allowed: it is a confidential transaction.\n- Prepare the tax return of the **controller's husband**. Not allowed: he is the immediate family of someone in a financial reporting oversight role.\n\nOnly the first is ordinary tax work for the company itself, and even that has steps to go through.",
+          "followups": [
+            "What if the controller's husband had been a client for years?",
+            "Could the firm prepare a plant manager's return?",
+            "Does committee approval cure a confidential transaction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company reports its tax expense in the statements the auditor signs. If the auditor sold the company the plan that lowered that expense, it has every reason to call the plan sound. When the IRS disagrees, shareholders pay the tax, the interest, and the penalties, and discover that nobody independent had looked.\n\nThe personal side is quieter. A CFO whose own complicated return is handled cheaply by the audit firm owes it a favor, and the firm knows the CFO's private finances. Neither side is then well placed for an argument about the company's revenue.",
+          "followups": [
+            "What happens when a tax client is promoted to CFO?",
+            "Is ordinary tax planning still allowed?",
+            "Which other services are banned completely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.pcaob-tax-service-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions",
+      "hash": "bec4f6ab4fdf",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to end up in this category. One is the government's list: the IRS has named certain schemes as tax avoidance, and if a deal is on it, the discussion is over.\n\nThe other is the firm's own idea. If the firm came up with the plan, and a big reason for it was to avoid tax, then the plan had better have a good chance of holding up. \"More likely than not\" means better than even odds. Below that, the auditor has sold its client a long shot, and will later be asked whether the bet should count in the statements.",
+          "followups": [
+            "What may the firm do for a listed transaction?",
+            "What is a confidential transaction?",
+            "Does the rule apply if the client had the idea?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions.card-example.v1",
+          "preset": "card-example",
+          "text": "The audit firm of Panda Industries, a public company, suggests a series of loans among Panda's subsidiaries. The main purpose is to save $4,000,000 of tax.\n\nThe firm's own tax experts put the chance that the treatment is allowed at about 40%. That is below even, so this is an **aggressive tax position transaction**, and the firm is not independent if it goes ahead.\n\nIf their careful analysis put it at 70%, the second kind would not apply, though the audit committee would still have to preapprove the work. If the IRS had already listed the scheme, the percentage would not matter at all.",
+          "followups": [
+            "What steps come before committee preapproval?",
+            "What if another adviser had suggested the loans?",
+            "Why does tax avoidance need to be a significant purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Picture the audit after such a plan is in place. The company's profit is $4,000,000 higher because of a tax saving that will probably be refused, and the person deciding whether to allow it in the statements works for the firm that recommended it. Admitting doubt means admitting bad advice.\n\nIf the plan fails, shareholders lose the saving and pay penalties on top, after having valued the company as though the money were real. The rule leaves companies free to take their tax risks with some other adviser, so that their auditor can look at the result with nothing to defend.",
+          "followups": [
+            "What other tax services may an auditor not provide?",
+            "Can the audit committee approve this kind of plan?",
+            "Is a tax return for the company still allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.aggressive-tax-transactions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.personal-tax-services",
+      "hash": "430b53b77b7e",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.personal-tax-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Preparing someone's tax return makes you their helper. You learn what they earn and what worries them, and you work to get them a good result.\n\nThe CFO is the person whose figures the auditor is supposed to challenge, so the two roles pull in opposite directions. An outside director is further away. Although a board oversees the financial statements, a director who does nothing else for the company does not prepare them, and is not the one the auditor questions every day. So the PCAOB lets the firm keep directors as tax clients.",
+          "followups": [
+            "What if the director is also the CEO?",
+            "Which other roles count as oversight roles?",
+            "What if a tax client is promoted to CFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.personal-tax-services.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people at Grizzly Inc., a public company, would like its audit firm to prepare their own returns:\n\n- The **controller**: no. She has a financial reporting oversight role.\n- The **controller's husband**: no. The ban covers her immediate family.\n- The **vice president of store design**: yes. His job gives him no influence over the financial statements.\n\nIn March, the vice president is promoted to CFO. The firm had signed the engagement and started his return in February, so it may finish that one if it does so within 180 days of the promotion. It may not take on next year's.",
+          "followups": [
+            "What if work had not begun before the promotion?",
+            "What if the controller paid full price?",
+            "Could the firm still do Grizzly's corporate return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.personal-tax-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Doing executives' taxes used to look like good client service, and it still feels like a small courtesy. But an auditor who saved the CFO $15,000 in April is a friend of the CFO's in November, when somebody has to insist that revenue was recorded too early. Shareholders get a softer audit and never learn why.\n\nPromotions are where firms stumble. A plant manager who has been a personal tax client for years becomes CFO, and nobody in the tax department is told. The return gets done as usual, and the firm's independence is lost over a few hundred dollars of fees.",
+          "followups": [
+            "How long can the firm take to finish work under way?",
+            "Which PCAOB rule sets this limit?",
+            "What tax work for the company itself is allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.personal-tax-services.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.personal-tax-services.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.personal-tax-services.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.ei-1000",
+      "hash": "298a32527e81",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Be honest, avoid conflicts, and do your own thinking. That is the message, addressed to the people at firms doing audits under the PCAOB's standards.\n\nIt fits beside the independence rules without repeating them. Those ask about your ties to the client: shares, jobs, services. This asks how you behave when nobody is looking at your ties. A person with no connection to the client at all can still sign off on work that was not done, or give way to a boss who wants a problem dropped. Such a person is independent, and still breaks this standard.",
+          "followups": [
+            "How does this compare with the AICPA's rule?",
+            "What did this standard replace?",
+            "What does subordinating judgment mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm has just reported on Polar Inc., a public company. A staff member notices that one planned test of receivables was never done. Her manager tells her to perform it now and date the work before the report, \"so the file is clean.\"\n\nShe owns no Polar shares and has no relatives there, so independence is not the issue. But putting a false date on the work would **knowingly misrepresent a fact**, and doing it because the manager said so would **subordinate her judgment**. EI 1000 forbids both. The manager who asked for it has broken the standard as well.",
+          "followups": [
+            "What should she do instead?",
+            "Would the AICPA Code say the same?",
+            "Does the standard apply to people outside the audit team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inspectors and investors depend on the audit file being true. If a missing test can be written in afterward, nobody can tell a sound audit from a staged one, and shareholders are trusting work that never happened.\n\nPressure of this sort usually lands on junior people, late at night, from someone who controls their next review. A standard that binds each person at the firm gives the staff member something firm to stand on, and it means that \"my manager told me to\" protects neither of them when the regulator reads the file.",
+          "followups": [
+            "What conflicts of interest does it cover?",
+            "How does the firm's quality control relate to this?",
+            "Are independence and integrity the same thing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles",
+      "hash": "0abb283359cb",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most of these would suit any CPA: serve the public, be honest, be fair, act professionally. The fourth is the one that belongs to government work.\n\nAuditors of public programs get to see things ordinary people do not, handle property that taxpayers paid for, and hold a position that makes others cooperate. None of that is theirs. Using it for themselves, or for a relative or friend, betrays the public even if every number in the audit report is right. It is a little like a mail carrier reading the postcards.",
+          "followups": [
+            "How do these differ from the AICPA's six principles?",
+            "Who has to follow Government Auditing Standards?",
+            "What independence rules go with these principles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "An auditor examining Bear City's building department reads a confidential plan: the city will buy land for a new station on Elm Street. That weekend, she tells her brother to buy two lots there.\n\nThe audit itself may be flawless. She has still misused **government information**, and failed the public interest along with it, because the city's taxpayers will now pay her brother a higher price.\n\nHer colleague does nothing so dramatic. He mentions his audit role to get his own building permit approved faster. That is a misuse of his **position**, and falls under the same principle.",
+          "followups": [
+            "What would misuse of government resources look like?",
+            "Does this threaten her independence as well?",
+            "Which body issues these standards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Citizens cannot take their taxes to a competitor. They depend on auditors to tell them whether public money is being spent as promised, and they have to be able to believe that the auditors are not helping themselves.\n\nWhen one does, more than a rule is broken. Officials stop sharing sensitive plans, so the next audit sees less. Residents pay more for land, contracts, or services because someone used inside knowledge. And the audit office's future findings, however accurate, are met with, \"Why should we believe you?\"",
+          "followups": [
+            "What does acting in the public interest mean here?",
+            "How does GAGAS handle auditors with strong political views?",
+            "Do private firms follow these principles on government audits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-ethical-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods",
+      "hash": "e08625c02826",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two stretches of time to keep clear: the year you are looking at, and the months you spend looking at it.\n\nThe second is easy to understand, since nobody wants an auditor on the city's payroll while the audit is going on. The first matters because of what auditors would find. If you were making decisions for the city last fall, then examining last fall means examining your own decisions. Having left before the audit started does not change what you did in the period being audited.",
+          "followups": [
+            "Does independence in appearance count too?",
+            "How does this compare with the AICPA's period?",
+            "What if the service ended before both periods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's fiscal year runs from July 1, Year 1, to June 30, Year 2. A CPA firm does the audit under GAGAS from August to November, Year 2.\n\nFrom September to December, Year 1, the firm had supplied one of its managers as the city's acting finance director. That ended seven months before the audit work began, but it falls **inside the fiscal year under audit**, and he was carrying out management's responsibilities. The firm is not independent.\n\nIf he had served from March to May, Year 1, the work would have ended before the audited year began, outside both periods.",
+          "followups": [
+            "Could safeguards fix the September arrangement?",
+            "What if he had only prepared depreciation schedules?",
+            "What if a city employee later joined the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that checks only its current relationships will pass itself and still get this wrong. It signs a contract with a city, forgets the help it gave the previous autumn, and ends up reporting on decisions its own person made.\n\nThe federal agency that funds the city's housing program relies on that report to know whether grant money was spent properly. If the auditor turns out not to have been independent, the agency may reject the report, and the city must pay for another audit from a budget meant for residents. Asking what the firm did for the city during the whole audited year prevents it.",
+          "followups": [
+            "Which nonaudit services does GAGAS allow?",
+            "Which other rules look back over the audited period?",
+            "What must the auditor document about earlier services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services",
+      "hash": "cc7e605598f5",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before helping, the auditor has to check two things personally: is the government's management really going to be in charge, and is there someone there who can tell whether the help is any good?\n\n\"Determine\" is a strong word. It is not enough for the city to say so on a form. The auditor has to look at the person named, talk to them, and be satisfied. If the answer to either question is no, the auditor should turn the work down, because the decisions would end up being made by the auditor. The reasoning then goes into the file.",
+          "followups": [
+            "What if nobody at the city has the skill?",
+            "What counts as a management responsibility?",
+            "Does this differ from the AICPA's requirements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services.card-example.v1",
+          "preset": "card-example",
+          "text": "A small town that receives federal money asks its auditor to calculate depreciation on its vehicles.\n\nThe mayor names the town clerk to oversee the work. The auditor sits down with her. She keeps the vehicle list, knows how long the town's trucks usually last, and says which life she wants used and why. The auditor is satisfied, writes down the reasons, and does the calculation for her to approve.\n\nIf she had said, \"I have no idea what depreciation is, just show me where to sign,\" the second determination could not be made. The auditor would have to decline, unless the town found someone who could oversee it.",
+          "followups": [
+            "Could the auditor train the clerk first?",
+            "What if the auditor prepared all the statements?",
+            "What should the documentation include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small governments are often short of trained staff, and the auditor may be the only accountant in the room. Helping feels generous. Little by little, the auditor is choosing the methods, fixing the entries, and then giving an opinion on the result.\n\nNobody in the government's own office would notice a mistake, and the agency that sent it a grant would not know that the check on its figures was being done by the person who made them. Documenting the two answers also protects the auditor, who otherwise has nothing to show when a reviewer asks how the overseer was judged able to do the job.",
+          "followups": [
+            "Which services impair independence whatever the safeguards?",
+            "What threat does this kind of help create?",
+            "Who relies on a government's audit report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-nonaudit-services.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation",
+      "hash": "e01040d3d95b",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Deciding for the government and writing things up for the government are different kinds of help.\n\nOnce an auditor makes management's decisions, there is no outsider left, and no amount of extra review brings one back. Turning a trial balance into full financial statements is closer to the line. It involves plenty of choices, and the auditor will soon be auditing the result, so GAGAS calls it a significant threat. But the city can still read the draft, question it, and make it its own, so there is something for safeguards to work with.",
+          "followups": [
+            "What safeguards could the auditor use?",
+            "What if the city cannot review the draft?",
+            "Is recording a few entries also a significant threat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City asks its Yellow Book auditor for two favors.\n\n**Pay the bills while the finance director is on leave,** choosing which vendors to pay first. The firm refuses. Those are management's decisions, and no safeguard would make it acceptable.\n\n**Prepare the complete financial statements from the city's trial balance.** The firm agrees, with precautions. Staff who are not on the audit do the drafting, the finance officer goes through the draft and approves it, and a partner with no other part in the engagement reviews it. The firm writes down the threat and each safeguard. Without that record, it would not have met the standard, even if the work was perfect.",
+          "followups": [
+            "What must the finance officer be able to do?",
+            "Which of the seven threats does the drafting create?",
+            "Would a private company's auditor face the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many small governments receive finished statements from the same people who audit them, so this is an everyday risk. An error made in drafting, such as a grant recorded in the wrong fund, will look right to the firm that put it there, and the agency that gave the grant is told the money was properly reported.\n\nAuditors tend to trip on the paperwork side. They know they may help, so they help, and forget to treat it as a significant threat in writing. A reviewer then finds a good audit with no evidence that anyone considered the firm's independence.",
+          "followups": [
+            "What are management responsibilities under GAGAS?",
+            "What must be determined before any nonaudit service?",
+            "How do these rules compare with the SEC's?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-statement-preparation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats",
+      "hash": "0c78a3d726bd",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Five are old friends from the AICPA Code. To remember the change, notice what was swapped out: the Code's two threats about being against the client or cheering for it are not on this list.\n\nIn their place are two that come up around governments. People hold strong beliefs about public programs, and beliefs can tilt a judgment: that is **bias**. And many government auditors work inside the very government they audit, so their place on the organization chart can silence them: that is **structural**. The count is still seven, but the lists do not match.",
+          "followups": [
+            "Which two AICPA threats are missing from GAGAS?",
+            "What does the auditor do after finding a threat?",
+            "How is a structural threat usually solved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example.v1",
+          "preset": "card-example",
+          "text": "A state audit office is reviewing a housing program. Three facts come up:\n\n- One auditor spent years campaigning to have the program shut down. **Bias.**\n- The head of the audit office can be dismissed by the housing secretary, who runs the program. **Structural.**\n- The senior auditor and the program's director have been close friends since college. **Familiarity.**\n\nOnly the third would also have a name under the AICPA Code. The first and third can be handled by putting other people on the audit. The second cannot, because whoever does the work still answers to the housing secretary.",
+          "followups": [
+            "What safeguards address the second fact?",
+            "Is an auditor's ordinary party membership a bias threat?",
+            "What if the office had designed the program's rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who learned the AICPA list and brings it to a government audit will be looking for the wrong things. Nobody will ask about an ideological cause, because no line in that list prompts the question, and an audit report on a disputed program may be shaped by one person's politics.\n\nThe structural threat is even easier to miss, since it does not come from any person's behavior. Taxpayers read a report that praises a department and are never told that the department's head controls the auditor's job.",
+          "followups": [
+            "How do bias and structural threats differ?",
+            "Which independence periods apply under GAGAS?",
+            "What if a threat cannot be reduced enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats",
+      "hash": "c4efd516331f",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is about what an auditor believes. The other is about whom the auditor works for.\n\nA **bias** threat travels with a person. Send that person to another assignment and it goes too. A **structural** threat is built into the building. The most fair-minded auditor in the world has a problem if the officials being audited set the audit office's budget or can fire its director. Replace every member of the staff and it is still there, because the trouble is in the organization chart and only a change in the chart will cure it.",
+          "followups": [
+            "What safeguards reduce a structural threat?",
+            "Do outside CPA firms face structural threats?",
+            "Does every political opinion create a bias threat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's audit office plans to review two departments.\n\nFor the homeless shelter program, the office finds that the assigned auditor has been speaking at rallies against it. That is a **bias threat**. The office gives the audit to someone else, and the problem is gone.\n\nFor the finance department, the trouble is different: the audit office itself reports to the finance director, who sets its budget. That is a **structural threat**. Changing auditors does nothing. The city would have to change the reporting line, for example by having the audit office answer to the city council.",
+          "followups": [
+            "What if the city's voters elected the auditor?",
+            "What if the biased auditor promised to be fair?",
+            "Can the office audit the shelter while reporting to finance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat a structural threat as a people problem and you will keep swapping staff while the pressure stays where it was. A finding that embarrasses the finance director gets softened by whoever writes it, and the council approves next year's budget without knowing.\n\nTreat a bias threat as an organization problem and a perfectly good audit office is reorganized because one member feels strongly about a program. Residents lose out either way: in the first case, waste goes unreported, and in the second, money is spent fixing something that was not broken.",
+          "followups": [
+            "How do these threats differ from the AICPA's?",
+            "Who can remove a government audit head safely?",
+            "What does GAGAS require once a threat is found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.bias-and-structural-threats.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards",
+      "hash": "73fbf92879f7",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question: can the people being audited punish the auditor? Each of these is a way of making the answer no.\n\nA federal auditor does not work for the state. An auditor under the legislature does not work for the governor's agencies. And an audit head who was elected, or who answers to the legislature, can publish an unwelcome finding and still have a job in the morning. They are alternatives, so one of them can be enough. None depends on the auditor being brave, which is the idea: the protection is in how the government is set up.",
+          "followups": [
+            "What if a governor appoints and removes the auditor?",
+            "Do these apply to internal audit departments?",
+            "What makes a threat structural and not bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-example.v1",
+          "preset": "card-example",
+          "text": "A state auditor reviews the state's transportation agency. The governor runs the agency, appoints the auditor, and can remove the auditor at will.\n\nNo safeguard is present: same level of government, same branch, and a head who answers to the person being audited. After a critical report on road contracts, the auditor could be out of work.\n\nThe state then changes its law. The legislature will appoint the auditor, receive the reports, and be the only body that can remove the auditor. The auditor's duties and staff stay the same, but the governor no longer has a way to retaliate.",
+          "followups": [
+            "What if voters elected the state auditor?",
+            "Could a federal auditor review the same agency?",
+            "What if the legislature could appoint but not remove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without such protection, bad news about a government tends to stay inside it. The auditor finds that a contractor was overpaid by $2,000,000, the official who approved it controls the auditor's job, and the finding becomes a mild suggestion on page 40. Taxpayers go on paying the contractor.\n\nAn auditor cannot repair this with careful workpapers or a second reviewer, because both work for the same boss. Looking at who can hire and fire the audit head, before relying on the office's reports, tells a legislator or a grant agency how freely that office is able to speak.",
+          "followups": [
+            "Can the auditor's own procedures cure a structural threat?",
+            "Which GAGAS threats match the AICPA Code?",
+            "How does GAGAS treat independence in appearance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.structural-threat-safeguards.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships",
+      "hash": "61357e106bd2",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A retirement plan holds other people's savings. Those people did not choose the auditor and will probably never meet one, so the Department of Labor keeps the rules blunt.\n\nDo not have money at stake in the plan or in the company behind it. Do not hold a job or a title at either. Do not keep the plan's books. The first is a question of gain, the second of loyalty, and the third of checking your own work. The company is included because an auditor who depends on the employer may hesitate to report that it is mishandling its workers' money.",
+          "followups": [
+            "Which time periods do these cover?",
+            "Is an immaterial mutual fund holding allowed?",
+            "Who at the firm must follow these rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm audits the 401(k) plan of Polar Inc. and goes through its people's connections:\n\n- A partner owns $500 of Polar stock, bought last month. That is a direct interest in the plan sponsor. **Impaired.**\n- The audit manager has a broad mutual fund that includes a trace of Polar. The interest is indirect and immaterial. **Fine.**\n- Another partner sits on Polar's board. She is a director of the sponsor. **Impaired.**\n\nThe first and third are ties to Polar, not to the plan itself. A firm that asked only, \"Does anyone here have an interest in the plan?\" would have missed both.",
+          "followups": [
+            "What if the partner sold the stock before year-end?",
+            "What if the partner worked in a distant office?",
+            "May the firm also do Polar's tax return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose an employer takes money from paychecks for the retirement plan and sends it in months late. Workers lose the earnings, and the plan's audit is one of the few places it might come to light. An auditor who owns the employer's stock, or sits on its board, has a reason to call it a clerical matter.\n\nThe employer has a stake in getting this right too. A plan's annual filing needs an audit by an independent accountant. If the auditor turns out not to qualify, the filing can be rejected, and the plan must be audited again.",
+          "followups": [
+            "Why is keeping the plan's records banned outright?",
+            "How are these rules stricter than the AICPA's?",
+            "Can a former employee of the sponsor join the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules",
+      "hash": "1aa9d449a255",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take the AICPA Code and tighten three screws.\n\n**Time:** the Code mostly cares about stock you own while you are the auditor. The DOL also cares about the year you are auditing. **People:** the plan is one thing and the employer that set it up is another, and the DOL wants you clear of both. **Bookkeeping:** the Code says \"maybe, if the client stays in charge.\" The DOL says no.\n\nWorkers have most of their retirement in these plans and no practical way to check up on them. That is why the DOL leaves less room for judgment.",
+          "followups": [
+            "What bookkeeping does the Code allow?",
+            "Is there any exception to the look-back period?",
+            "Which other services does the DOL permit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a privately held company, sponsors a 401(k) plan. A firm is hired in February, Year 4, to audit the plan for Year 3. The partner in charge had owned a few Grizzly shares and sold them in December, Year 3.\n\nUnder the **AICPA Code**, there is no problem: she sold before the engagement began.\n\nUnder the **DOL rules**, independence is **impaired**. She held a direct interest in the plan sponsor during the period the statements cover. The relief the DOL gives a new auditor does not help, because it is only for publicly traded shares, and Grizzly's are not.",
+          "followups": [
+            "What if Grizzly's shares were listed on an exchange?",
+            "What if she had sold in December, Year 2?",
+            "What if a staff accountant had owned the shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Firms that audit private companies know the AICPA Code by heart, and many take on a client's 401(k) plan as a small extra. They run their usual checks, everything passes, and one of these three differences catches them.\n\nThe workers do not hear about it until the plan's audit is rejected and has to be redone. The employer pays for it and explains itself to the government. In the meantime, a problem such as missing contributions may sit undiscovered for another year, growing at the expense of the people the plan is for.",
+          "followups": [
+            "Who is a member of the firm under these rules?",
+            "Which rule applies when the Code and DOL differ?",
+            "What roles at the sponsor are off limits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services",
+      "hash": "875157367f8e",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the auditor will be auditing. It is the plan's financial statements, and those come straight out of the plan's records. If the firm keeps the records, it is checking its own entries, and a supervisor looking on does not change that.\n\nThe other two are further away. An actuary works out what the plan owes in the future, using established methods on data about the workers. The sponsor's tax return is about the company, not the plan's books. The DOL is content to let the same firm do those.",
+          "followups": [
+            "Would the SEC allow the actuarial services?",
+            "Would the AICPA Code allow the bookkeeping?",
+            "Can the firm audit the sponsor as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is private and sponsors a pension plan, which its accounting firm audits. The same firm prepares Kodiak's corporate tax return, and an actuary on its staff calculates the plan's benefit obligation. Neither one, by itself, impairs independence.\n\nIn June, Kodiak's bookkeeper quits. The human resources director asks the firm to post the plan's contributions and benefit payments each month, and promises to review every entry. The firm must **say no**. If it does this even for the summer, it has maintained the plan's financial records during the year under audit and cannot audit the plan.",
+          "followups": [
+            "What if the firm posted Kodiak's own books instead?",
+            "Who else could keep the plan's records?",
+            "What if the plan covered a public company's workers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The trap is management oversight. Under the AICPA Code, that phrase can make bookkeeping acceptable, so firms offer it to a plan with a clear conscience. The DOL gives it no weight, and the plan is left without a valid audit.\n\nThere is a cost to being too cautious as well. An employer that thinks its plan auditor may do nothing else will hire a second firm for its taxes and a third for actuarial work, and part of that expense may come out of the business that funds the plan. Knowing which one service is banned keeps the others available.",
+          "followups": [
+            "Why does the DOL treat actuarial work differently?",
+            "What other ties to the sponsor are prohibited?",
+            "How long before the audit must bookkeeping stop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-allowed-services.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm",
+      "hash": "3ac3de75408d",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Partners own the firm, so the DOL counts every one of them, however far away. The whole firm's name goes on the report, and every owner shares in what the firm earns from it.\n\nEmployees are different. They count only if they are near the work: on the audit, or in an office that does a good part of it. A staff accountant three states away has no stake in the fee and no way to influence the result, so her investments are her own business.",
+          "followups": [
+            "Are the firm's own benefit plans included?",
+            "How is an \"office\" defined?",
+            "How does the SEC treat distant partners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm's Boston office leads the audit of the Koala Co. 401(k) plan, and its Atlanta office does a large share of the testing. Its Seattle office has no part. Who is a member of the firm?\n\n- A **Seattle partner** who has never heard of Koala: **yes**. All partners are.\n- An **Atlanta staff accountant** who works only on other clients: **yes**, because her office handles a significant portion of the audit.\n- A **Seattle staff accountant**: **no**.\n\nIf each of them owned Koala stock, the first two holdings would impair the firm's independence of the plan. The third would not.",
+          "followups": [
+            "What if the Seattle accountant joined the audit?",
+            "What if the Atlanta office stopped helping?",
+            "Would the Seattle partner be covered under SEC rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that audits public companies has a system for checking who owns client stock, built around the SEC's definition. Run a plan audit through the same system and it will not flag a tax partner on the other side of the country, because the SEC does not mind her holding.\n\nThe DOL does. The plan's audit is then invalid because of a person nobody thought to ask, and the employer has to pay for a new one while workers' statements wait. Two definitions mean two checks, and the second has to start with the full list of partners.",
+          "followups": [
+            "What is the SEC's definition of a covered person?",
+            "What interests must a member of the firm avoid?",
+            "When do shareholder employees count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-member-of-the-firm.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee",
+      "hash": "4909680beca7",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Accountants change jobs, and a controller who knows retirement plans is a good hire for an audit firm. The DOL has no objection, as long as she has truly left and does not end up checking her own work.\n\nTruly leaving means cutting every tie with the old employer and its plan. Not checking her own work means staying off the audit of any period when she was there, even a period she was present for only in part. Once the audit moves on to years after she left, she can join the team.",
+          "followups": [
+            "What does complete disassociation involve?",
+            "Can she work on the sponsor's tax return?",
+            "Does the same hold for a former officer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s payroll manager leaves on September 30, Year 2, and joins the firm that audits Polar's 401(k) plan. She moves her savings out of the plan and has no further dealings with Polar.\n\nThat takes care of the first condition. For the second, look at each audit:\n\n- **Plan year 2:** she was employed by Polar for nine months of it, so she **stays off** that audit.\n- **Plan year 3:** she was not there at all, so she **may work** on it.\n\nThe firm can go ahead with both audits. The limit is on her, and it is respected by assigning someone else to Year 2.",
+          "followups": [
+            "What if Polar still owed her a bonus?",
+            "What if she still worked part time for Polar?",
+            "What if she had been a partner before joining Polar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "As controller, she may have decided when workers' contributions were sent to the plan. If they went in late, nobody is less likely to report it than she is. Put her on that year's audit and the people whose money was delayed lose their best chance of finding out.\n\nIt is an easy mistake for a well-meaning firm. She knows the client, she can find everything, and assigning her looks efficient. That is precisely the problem: her knowledge comes from having done the work, and the plan would need a second audit once somebody noticed.",
+          "followups": [
+            "What other roles at the sponsor are prohibited?",
+            "What happens if a firm partner joins the sponsor?",
+            "Why does the DOL look at the period covered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office",
+      "hash": "d7793b71b4e0",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two regulators drew their circles around different things. The SEC asks how close you are to the audit. The DOL, for partners, asks only whether you own part of the firm.\n\nA Denver partner with no role in either audit is far from the work, so the SEC leaves her out. But she is still an owner, so the DOL counts her in, and because its rules also reach the company that sponsors the plan, her shares are a problem. A Denver staff accountant is neither close nor an owner, and falls outside both circles.",
+          "followups": [
+            "What would make her a covered person for the SEC?",
+            "What if she owned a mutual fund instead?",
+            "Is there relief for a new plan auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm's Houston office audits both the financial statements of Panda Industries, a public company, and Panda's 401(k) plan. In May, a partner in Portland, who has nothing to do with either audit, buys 100 Panda shares.\n\n- **Company audit, SEC rules:** she is not a covered person. The firm stays independent.\n- **Plan audit, DOL rules:** she is a member of the firm with a direct interest in the plan sponsor. Independence is **impaired**.\n\nOne purchase, and the firm can sign one report but not the other. Selling in June does not save this year's plan audit, because she held the shares during the period it covers.",
+          "followups": [
+            "What if a Portland manager had bought the shares?",
+            "What if she gave Panda 12 hours of tax advice?",
+            "How could the firm have prevented this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A large firm clears its partners' investments with the public company audit in mind and tells a partner in another office, correctly, that she may buy the stock. Nobody remembers that the same client's retirement plan is a second audit with a second regulator.\n\nThe plan then lacks an independent auditor for the year. The company must hire another firm quickly, and its workers' plan pays for the confusion in time and money. For any company with both kinds of audit, a partner's holding has to be cleared under the DOL's rule, because that is the stricter of the two for people in distant offices.",
+          "followups": [
+            "Which period do the DOL rules cover?",
+            "Who else counts as a member of the firm?",
+            "What is the stricter-rule principle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.partner-in-another-office.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception",
+      "hash": "ac6a7cd88627",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The DOL's look-back creates a puzzle. A firm with hundreds of partners will nearly always have had one who owned some stock in a well-known company last year. If that ruled the firm out, big employers could hardly ever change their plan's auditor.\n\nSo a newcomer gets a fresh start, provided it cleans house first. Every such holding has to be gone before the firm signs the letter or lifts a pencil, whichever comes first. A firm that already audited the plan last year gets no such pass, since it should have been clean all along.",
+          "followups": [
+            "Does the exception cover private company stock?",
+            "Whose holdings must be sold?",
+            "Does planning count as starting the work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a listed company, changes auditors for its 401(k) plan. Another firm audited Year 4, and a new firm will audit Year 5. One of the new firm's partners held Bear shares all through Year 5.\n\nThe new firm starts planning on February 3, Year 6, and signs the engagement letter on February 10. The deadline is therefore **February 3**, the earlier date.\n\n- If the partner sold on **February 1**, the past holding is forgiven.\n- If he sold on **February 6**, it is not. The letter had not been signed, but planning had begun, and independence is impaired.",
+          "followups": [
+            "What if the firm had also audited Year 4?",
+            "What if a staff member's husband owned the shares?",
+            "What if Bear Co. were privately held?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Employers sometimes need to change plan auditors, because the old one was slow, costly, or not very good. Without this exception, the workers would be stuck with whoever was already there, since few other large firms could pass the look-back test.\n\nWhat spoils it is eagerness. A firm wins the job, somebody requests last year's files and starts planning, and only then does the firm ask its partners about their holdings. The first piece of planning has closed the window, the relief is gone, and the employer has to start its search again with a filing deadline getting closer.",
+          "followups": [
+            "What counts as a publicly traded security here?",
+            "Why do the DOL rules look back at all?",
+            "Would the AICPA Code need such an exception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-plain": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters": 1
+      }
+    }
+  ]
+}

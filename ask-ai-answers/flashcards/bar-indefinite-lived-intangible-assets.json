@@ -1,0 +1,1274 @@
+{
+  "chapter": "bar-indefinite-lived-intangible-assets",
+  "cards": [
+    {
+      "question": "bar-indefinite-lived-intangible-assets.renewable-license-life",
+      "hash": "d6c367931eb2",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.renewable-license-life.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The paper says 5 years, but what counts is how long the company will actually get to use the license. If renewing it is a formality that costs next to nothing, the 5-year date is a checkpoint, not an ending. The station expects to be on the air under the same license long after that.\n\n\"Indefinite\" then means that nobody can point to a date when it stops being useful. That is weaker than \"forever\". A new law or a new technology could end it one day, and the company would change its answer then.",
+          "followups": [
+            "What if renewal were expensive?",
+            "What happens if the life later becomes limited?",
+            "Is an indefinite-lived license ever tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.renewable-license-life.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys two 10-year rights for $1,000,000 each.\n\n- **A water permit.** The state renews these routinely for a small filing fee and changes nothing in the terms. Polar plans to keep renewing it, so its life is **indefinite**, and there is no amortization.\n- **A stadium concession.** At the end of 10 years, the city puts it out to bid again, and the winner may have to pay as much as Polar did. Renewal is neither cheap nor assured, so its life is **10 years**, and amortization is $1,000,000 ÷ 10 = $100,000 a year.\n\nThe legal terms are the same length. The renewal decides the difference.",
+          "followups": [
+            "How would Polar test the water permit for impairment?",
+            "What if the city began renewing concessions automatically?",
+            "What if Polar does not plan to renew?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.renewable-license-life.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The answer decides whether a large expense shows up every year or not at all. Amortize a license that will be renewed for decades, and the company reports a cost it is not really using up, so its profits look too low to a buyer or a lender.\n\nThe opposite error is worse. Call the life indefinite when renewal is doubtful, and earnings look strong until the license is lost. The whole cost then lands in a single year, after investors have already paid for profits that ignored it.",
+          "followups": [
+            "What factors can limit a useful life?",
+            "How often is the useful life reassessed?",
+            "Which other intangibles are usually indefinite-lived?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.renewable-license-life.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.renewable-license-life.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.renewable-license-life.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.indefinite-lived-rules",
+      "hash": "e99d2d3a9bd4",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A delivery truck wears out on a rough schedule, so its cost can be spread over that schedule. A famous brand has no such schedule. With no end date, there is nothing to spread the cost over, so it stays on the books at the full amount.\n\nSomething still has to catch the day it loses value. That is the job of the yearly test, a checkup with extra visits when there are symptoms. If the test finds a loss, the lower number becomes the new starting point for good, even if the brand recovers later.",
+          "followups": [
+            "What events call for a test between annual dates?",
+            "Do private companies follow the same rules?",
+            "How is the size of the loss measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a public company, owns an indefinite-lived trademark that cost $500,000.\n\n- **Year 1:** fair value is $520,000. No entry, and no write-up.\n- **Year 2:** a rival's new brand pulls fair value down to $420,000. Bear records a loss of $500,000 - $420,000 = $80,000.\n- **Year 3:** the brand recovers, and fair value is $510,000. The trademark stays at **$420,000**.\n\nThere was no amortization in any of the three years. From Year 2 on, each test starts from $420,000, so the recovery appears nowhere in the financial statements.",
+          "followups": [
+            "When would the recovery finally show up in income?",
+            "Would Bear test goodwill the same way?",
+            "What if fair value fell again in Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With no amortization, the test is the only way the cost of a fading brand or a bad acquisition ever leaves the balance sheet. A company that skips or delays it reports assets and equity it no longer has, and lenders who rely on those figures find out all at once.\n\nThe ban on reversals closes a loophole. If losses could be undone, management could write off a large amount in a year that was already bad and feed it back into income later, making the recovery look like good performance.",
+          "followups": [
+            "Which assets fall under these three rules?",
+            "What does the optional qualitative assessment do?",
+            "How is this different from testing finite-lived assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.defensive-intangible",
+      "hash": "21f8fbf6bfef",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bear bought the name in order to lock it in a drawer. That sounds like throwing it away, but the locked drawer is worth something: no competitor can take the name out and win those customers back.\n\nOther companies would have paid $360,000 for it, so that is what goes on the books. The protection fades as shoppers forget the old name. After 4 years, hardly anyone will remember it, and keeping it away from rivals will be worth little. Bear spreads the cost over those 4 years.",
+          "followups": [
+            "Why not treat the name as abandoned right away?",
+            "Is it part of Bear's own brand?",
+            "Could a defensive asset ever be indefinite-lived?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the asset.** Use what market participants would pay for the name, not what Bear plans to do with it: $360,000.\n2. **Set the life.** It is the period over which that value fades away: 4 years.\n3. **Amortize.** $360,000 ÷ 4 = **$90,000 a year**\n\n```journal\nDr. Amortization expense[x] 90,000\nCr. Accumulated amortization[ca] 90,000\n```\n\nTwo wrong turns are common. One is to record nothing, because Bear will not use the name. The other is to leave it unamortized, as an active brand would be. Retiring the name is exactly what gives it a limited life.",
+          "followups": [
+            "What if the value faded faster than expected?",
+            "What is the carrying amount after two years?",
+            "What if a different buyer kept using the name?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If Bear recorded the name at zero, the $360,000 would not vanish. It would end up in goodwill, which a public company does not amortize. The cost of keeping a rival's brand off the market would then stay out of income, and profit would be overstated by $90,000 in each of the 4 years.\n\nAnyone judging the deal would be misled too. Shutting down the other brand was part of what Bear paid for, and recording the name separately shows investors what that cost and when it was used up.",
+          "followups": [
+            "How does an identifiable intangible affect goodwill?",
+            "How would market participants value a retired name?",
+            "Would a private company treat this differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-definition",
+      "hash": "63b7d5667153",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You buy a busy coffee shop for $300,000. The tables, the lease, and the cash in the register come to $220,000. Why pay $80,000 more? You get a trained staff on day one, regulars who walk in out of habit, and savings from running it alongside the shop you already own.\n\nNone of those can be picked up and sold separately, so they go in one line called goodwill. It is the leftover after everything you can name has been given a price. And because it comes from a price someone actually paid, it exists only when a business is bought.",
+          "followups": [
+            "Why isn't the workforce recorded as its own asset?",
+            "What if the price is less than the net assets?",
+            "Can buying a single asset create goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. pays $900,000 for a bakery whose identifiable net assets have a fair value of $700,000. It records **goodwill of $200,000** for the experienced bakers, the expected savings on flour, and customers it has yet to win.\n\nCub has also spent twenty years building a loyal staff and following of its own, which may be worth more than the bakery's. It records **nothing** for that, because no one has bought Cub.\n\nLater, Cub buys only an oven and a van from another bakery that is closing. Those are assets, not a business, so there is no goodwill there either.",
+          "followups": [
+            "What happens to the $200,000 in later years?",
+            "What if the bakery had its own trade name?",
+            "How would a noncontrolling interest change the computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two equally strong companies can look very different on paper. One built its reputation over decades and shows no goodwill. The other bought its reputation and shows millions. An investor who compares their total assets, or their return on assets, without knowing this may prefer the wrong one.\n\nThe rule also keeps wishful thinking off the balance sheet. If companies could record the goodwill they believed they had created, each would write up its own reputation, and a lender would have no way to tell a real asset from an opinion.",
+          "followups": [
+            "Why do analysts sometimes remove goodwill from assets?",
+            "Does a large goodwill balance signal overpayment?",
+            "How is goodwill tested after the purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-definition.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-definition.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-formula",
+      "hash": "7887d291124f",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start by asking what the whole company is worth, not only the part bought today. Three pieces make up the whole: the 70% just bought for $630,000, the 10% the parent already had, worth $90,000, and the 20% that still belongs to others, worth $170,000. Together, that is $890,000.\n\nThe things in the company that can be named and priced come to $700,000. The remaining $190,000 is goodwill. The old 10% counts even though no cash changed hands for it now, because the parent now controls that part too.",
+          "followups": [
+            "What happens to the gain on the old stake?",
+            "Why is the noncontrolling interest included?",
+            "What if the parent bought 100% at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-formula.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the value of the whole company.** Price paid, plus noncontrolling interest, plus the old stake, all at fair value: $630,000 + $170,000 + $90,000 = $890,000.\n2. **Subtract the identifiable net assets.** $890,000 - $700,000 = **$190,000**\n\nTwo slips are common. Leaving out the 10% already owned gives $100,000. Measuring the noncontrolling interest as 20% × $700,000 = $140,000 gives $160,000, a method that IFRS allows and U.S. GAAP does not.\n\nAny difference between the old stake's $90,000 fair value and its carrying amount goes to earnings as a gain or loss. It does not change goodwill.",
+          "followups": [
+            "What if the old stake was carried at $75,000?",
+            "Why use fair value for the old stake?",
+            "What if the total were below $700,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The consolidated balance sheet takes in all of the acquired company's assets, not 80% of them, so the goodwill has to be measured for the whole company too. Forget the old stake, and goodwill is $90,000 too low.\n\nThe error does not stay in the first year. Each later impairment test starts from the reporting unit's carrying amount, and one that is $90,000 too small can hide a real loss. The outside owners have an interest as well: their $170,000 is reported at what their shares are worth, not at a slice of the company's identifiable assets.",
+          "followups": [
+            "How does IFRS measure the noncontrolling interest?",
+            "How does goodwill get assigned to reporting units?",
+            "What is a bargain purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-formula.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-formula.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement",
+      "hash": "5bd83c6c566c",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying a trademark alone is like buying any other asset: what it cost you is the price plus what you had to pay to make it legally yours. The lawyers' $6,000 is part of getting it, just as freight is part of the cost of a machine.\n\nWhen the trademark comes inside a whole company, nobody quoted a price for it. One sum paid for everything. So each piece is recorded at what it would be worth in the market, its fair value.",
+          "followups": [
+            "Are the legal fees expensed in a business combination?",
+            "Is this trademark amortized?",
+            "What if several assets are bought together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the price.** $240,000\n2. **Add the costs needed to acquire it.** The legal fees secured the rights: $240,000 + $6,000 = **$246,000**.\n\n```journal\nDr. Trademark[a] 246,000\nCr. Cash[a] 246,000\n```\n\n3. **Change the basis if a whole business was bought.** The trademark would then go on the books at its **fair value** on the acquisition date, whatever that is, and the deal's legal fees would be expensed, not added to it.\n\nThe slip is to use one rule for both cases: expensing the $6,000 on a single purchase, or adding it to an asset that came with a business.",
+          "followups": [
+            "What would the first impairment test compare?",
+            "What if the trademark's life were 10 years?",
+            "How does fair value affect goodwill in a combination?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An indefinite-lived trademark is not amortized, so a wrong starting number does not wear away with time. It sits there year after year, until an impairment or a sale brings it out.\n\nSet the amount too high, by adding fees that should have been expensed in a business combination, and the company may later report an \"impairment\" that is only the old error coming due. Set it too low, by expensing the fees on a single purchase, and this year's income pays for a benefit that lasts as long as the brand does.",
+          "followups": [
+            "Which costs count as needed to acquire the asset?",
+            "How do companies estimate a trademark's fair value?",
+            "Can renewal costs be added later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators",
+      "hash": "1865948d4f39",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are the warning lights that say a business may no longer be worth what was paid for it. They run roughly from the outside in: the economy, the industry, the company's own costs and results, events at the company, changes in the unit itself, and what the stock market has concluded.\n\nA light coming on does not mean the engine has failed. It means someone has to look under the hood. Several lights at once, or one that stays on, make it more likely that the test will find a loss.",
+          "followups": [
+            "Do the indicators apply to private companies too?",
+            "How many indicators does it take to require a test?",
+            "What makes a share price drop \"sustained\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp., a public company, tests goodwill every October. In March, its camping unit loses its largest customer, and its head designer leaves for a competitor. By May, the unit's earnings are far below plan.\n\nThose are entity-specific events and poor financial performance, and they point the same way. If they make it more likely than not that the unit is worth less than its carrying amount, Kodiak has to test **now**, not in October.\n\nIn June, Kodiak's shares drop 8% and recover within two weeks. By itself, that is not an indicator, because the decrease was not **sustained**.",
+          "followups": [
+            "Does Kodiak still test again in October?",
+            "What would the test in May compare?",
+            "What if only the designer had left?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A public company tests goodwill on one date a year, but businesses do not wait for that date to fall apart. If a unit loses its main customer in February and nobody asks the question until October, several quarterly reports go out with goodwill that may be gone. People who buy shares on those reports pay too much, and the company may face claims from them afterward.\n\nThe people closest to the deal are also the least eager to notice. A set list of categories makes them look at the whole picture instead of the one good sign they prefer.",
+          "followups": [
+            "Who decides whether an indicator is serious?",
+            "How do these feed the qualitative assessment?",
+            "Can good news offset an indicator?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-impairment-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.asset-specific-indicators",
+      "hash": "acc6ae15bdae",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.asset-specific-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are the ways a single brand or license can lose its worth even while the company around it is doing fine. Can we still stop others from copying it? Has a competitor made it matter less? Has the world moved on? Does keeping it now cost real money? Do we even plan to keep using it?\n\nA \"bad\" answer to any of them does not prove a loss. It says that the number on the books may be out of date, and someone should compare it with what the asset is worth today.",
+          "followups": [
+            "Do general economic conditions count here too?",
+            "Which of these could also end an indefinite life?",
+            "How is the loss measured if there is one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.asset-specific-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries carries an indefinite-lived broadcast license at $600,000. Renewals have always cost about $1,000. The regulator now announces that each renewal will cost $150,000.\n\nThat is a **rise in the cost of renewal**, so Panda does not wait for its annual test. It measures the license's fair value at $520,000 and records a loss of $600,000 - $520,000 = **$80,000**.\n\nThere is a second question to answer. The license was indefinite-lived because renewals cost very little. Now that they do not, Panda also has to reassess whether its life is still indefinite or has become finite.",
+          "followups": [
+            "What if the license's life becomes finite?",
+            "What if fair value had been $640,000?",
+            "Would this affect the unit's goodwill test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.asset-specific-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company having its best year ever can still own a dying asset. Marketing decides to retire an old brand, everyone is pleased with the new one, and nobody tells accounting. The old name stays on the balance sheet at full value, though no one intends to use it again.\n\nA lender that took that trademark as collateral is relying on something that may be worth almost nothing. The broad indicators, such as earnings and share price, would never reveal it, because they look at the business as a whole. These five look at the asset itself.",
+          "followups": [
+            "How does accounting learn about such decisions?",
+            "Is a retired brand written off completely?",
+            "Why are individual intangibles tested before goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.asset-specific-indicators.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.asset-specific-indicators.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.asset-specific-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.no-indicators",
+      "hash": "2a48a5619c49",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.no-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Feeling healthy does not excuse you from your yearly checkup, though it may make the visit a short one. A public company has to test its goodwill once a year, whatever kind of year it had.\n\nWhen nothing worrying has happened, the visit can be the quick kind: management looks at the evidence, concludes that the unit is probably worth at least its carrying amount, and writes down why. No valuation is needed. What it cannot do is skip the question.",
+          "followups": [
+            "What does the qualitative assessment involve?",
+            "Can the annual test date change from year to year?",
+            "Does the same rule hold for trademarks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.no-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a public company, has a reporting unit with $2,000,000 of goodwill. Last year, the unit's fair value was 40% above its carrying amount, and this year sales, margins, and the market are all better.\n\nPolar still performs the annual test. It uses the qualitative assessment, weighs that evidence, and concludes that an impairment is not more likely than not. It keeps a record of the reasoning, and it is finished.\n\nGrizzly Inc., a private company that amortizes goodwill under the alternative, had an equally good year. It has **no annual test** at all, because nothing triggered one.",
+          "followups": [
+            "What would push Polar into the quantitative test?",
+            "What if last year's cushion had been only 2%?",
+            "What does Grizzly do when something does happen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.no-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We saw no indicators\" is a judgment made by the same managers who bought the business and would rather not admit that they overpaid. If it were enough, the test could be put off for as long as they liked.\n\nSlow declines are the other reason. A unit that loses 4% of its value each year never has a dramatic event, so no single year sets off an alarm, yet after ten years much of what was paid for is gone. A yearly test makes someone compare the two numbers, or explain in writing why there is no need to.",
+          "followups": [
+            "Who reviews management's qualitative conclusion?",
+            "Why are private companies let off the annual test?",
+            "When would a company skip the qualitative step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.no-indicators.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.no-indicators.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.no-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.qualitative-threshold",
+      "hash": "cf5a5c5b3742",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before paying an appraiser, the company may ask itself a simpler question: is there a better than even chance that this asset has lost value below its carrying amount? If not, it can stop there.\n\nIt does not have to prove that the asset is fine. A coin-flip chance of a problem, exactly 50%, still ends the testing. Only when a loss is more likely than not does the company have to measure fair value. And if it would rather go straight to the measurement, nothing stops it.",
+          "followups": [
+            "What evidence goes into this judgment?",
+            "What happens if the answer is over 50%?",
+            "Can a company use it one year and skip it the next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has two indefinite-lived trademarks, each carried at $800,000.\n\n- **Trademark A:** sales under the name are up and no rival has appeared. Koala judges an impairment to be unlikely, well under 50%, and stops. It never measures a fair value.\n- **Trademark B:** a competitor has taken a third of its sales. Koala thinks an impairment is more likely than not, so it has to measure fair value. The answer is $710,000, and Koala records a loss of $800,000 - $710,000 = $90,000.\n\nThe assessment itself never produces a loss. It only decides whether the measurement is needed.",
+          "followups": [
+            "Could Koala have skipped the assessment for B?",
+            "What if B's fair value had been $820,000?",
+            "Does Koala assess both trademarks together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Valuing a brand means hiring specialists and building forecasts, and doing that every year for an asset that is plainly healthy spends the owners' money to learn nothing. The threshold lets a company stop when the evidence is on its side.\n\nThe danger is optimism. \"Probably fine\" is easy to write, and a brand that slips a little each year can pass on words alone while its fair value drops below the number on the books. When the evidence is mixed or the cushion was thin last time, measuring fair value is the honest course, and an auditor is likely to press for it.",
+          "followups": [
+            "How do auditors challenge a qualitative conclusion?",
+            "Is the threshold the same for goodwill?",
+            "How often should a company measure fair value anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.qualitative-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.one-step-asset-test",
+      "hash": "3cf44795b802",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One question settles it: what would someone pay for this trademark today? The answer is $340,000, and the books say $400,000, so the books come down by $60,000.\n\nThe $450,000 of future cash flows is a distraction. Those dollars arrive over many years and have not been discounted. For an asset with no end date, you could keep adding years until the total passed any carrying amount, so that comparison would almost never find a loss. That is why it is kept for assets with a limited life.",
+          "followups": [
+            "What is the two-step test for finite-lived assets?",
+            "Can the loss be reversed later?",
+            "What is the trademark's new carrying amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the right test.** The trademark is indefinite-lived, so compare fair value directly with carrying amount.\n2. **Compare.** Fair value of $340,000 is below the carrying amount of $400,000, so there is a loss.\n3. **Measure it.** $400,000 - $340,000 = **$60,000**\n4. **Reset the asset.** The trademark is now carried at $340,000, and next year's test starts there.\n\nThe $450,000 is the trap. Under the test for finite-lived assets, $450,000 is more than $400,000, so the asset would pass and no loss would be recorded. Use undiscounted cash flows only when the asset is being amortized or depreciated.",
+          "followups": [
+            "What if the trademark had a 10-year life instead?",
+            "What if fair value were $420,000?",
+            "How would the loss appear in the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the wrong test here makes a $60,000 loss disappear. The company would keep reporting a trademark at $400,000 that nobody would buy for more than $340,000, and because the asset is not amortized, no yearly expense would ever correct it.\n\nInvestors would see the damage only much later, perhaps when the brand is sold for far less than its carrying amount, and by then the loss would look like a bad sale rather than years of decline. The stricter test makes up for the missing amortization.",
+          "followups": [
+            "Why do finite-lived assets get an easier test?",
+            "How do companies measure a trademark's fair value?",
+            "What can trigger this test during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.reporting-unit",
+      "hash": "ba6f5c9c7656",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.reporting-unit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot put goodwill on a shelf and ask what it would sell for. It is worth something only as part of a business that is running. So the test looks at the business it belongs to and asks whether that whole business is still worth its carrying amount.\n\nThat business is the reporting unit, usually a division, or a piece one level below a division. A trademark is different: it could be sold or licensed by itself, so it can be valued and tested by itself.",
+          "followups": [
+            "When is goodwill assigned to reporting units?",
+            "What makes something a component?",
+            "At what level do private companies test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.reporting-unit.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Industries, a public company, has two operating segments: camping and footwear. Footwear has two parts, boots and running shoes, and its managers review separate results for each. Those two components can be the reporting units.\n\nWhen Grizzly bought a boot maker, it recorded $3,000,000 of goodwill and assigned it to **boots**. Each year, Grizzly compares the fair value of the whole boots unit with its carrying amount, goodwill included. Strong sales of running shoes do not help it pass.\n\nThe boot maker's trade name, which is indefinite-lived, is tested alone against its own fair value.",
+          "followups": [
+            "Could some of the goodwill go to another unit?",
+            "Which is tested first, the trade name or the goodwill?",
+            "What if Grizzly sells part of the boots unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.reporting-unit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Test at too high a level, and a strong business hides a failing one. Say one unit is worth $5,000,000 more than its carrying amount and another is worth $2,000,000 less. Lumped together, they pass easily, and shareholders never hear that the second acquisition has gone wrong.\n\nTested unit by unit, the shortfall comes to the surface, and with it a fair question about the managers who made that purchase. That is why a company cannot draw its reporting units wherever it likes: they have to follow the way the business is actually organized and reviewed.",
+          "followups": [
+            "Can a company combine similar components?",
+            "What goes into a reporting unit's carrying amount?",
+            "Why may private companies test the whole entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.reporting-unit.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.reporting-unit.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.reporting-unit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step",
+      "hash": "3204d1e2b5f9",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is a screening question asked before the expensive work: looking at everything we know, is this business probably worth less than the amount on our books? If the honest answer is \"probably not\", the company writes down its reasons and stops.\n\nNotice what is being compared. It is the value of the whole unit against its whole carrying amount, not the goodwill alone. A \"yes\" is not a loss, either. It only means that the company now has to work out the numbers.",
+          "followups": [
+            "What evidence should the company weigh?",
+            "What does the quantitative test compare?",
+            "Can it answer differently for each unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a public company, has two reporting units with goodwill.\n\n- **Tax advisory:** earnings beat the plan, and last year's fair value was 30% above carrying amount. A shortfall is not more likely than not, so Bear stops.\n- **Training:** enrollment is falling and a larger competitor has opened nearby. Bear thinks a shortfall is more likely than not, so it runs the quantitative test. The unit's fair value is $5,100,000 against a carrying amount of $5,000,000, so there is **no impairment** after all.\n\nA \"yes\" at the first step sent Bear to measure. It did not decide the result.",
+          "followups": [
+            "What would the loss be at $4,700,000?",
+            "Could Bear skip the first step for training?",
+            "What might Bear expect for training next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing badly between the two routes costs money either way. A company that orders a full valuation of a unit with a huge cushion pays for a report that tells it nothing new. A company that relies on a written assessment for a unit that barely passed last year may spend months defending it, and still end up doing the valuation.\n\nIf the assessment is wrong and nobody notices, goodwill stays on the books after the value is gone. The write-off then arrives later and larger, and shareholders ask why last year's report said that everything was fine.",
+          "followups": [
+            "When is going straight to the quantitative test smarter?",
+            "Do private companies have this option too?",
+            "How is a reporting unit's fair value measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-qualitative-step.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment",
+      "hash": "ae3a502f9b5e",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On its books, the company says this business is worth $2,400,000: $1,900,000 of things it can name and $500,000 of goodwill. A buyer would pay only $2,250,000. The books are $150,000 too high.\n\nGoodwill takes the whole cut because it was the leftover in the first place, the part of the price that stood for hopes rather than things. Some of those hopes are still worth something, so $350,000 stays. Had fair value been above $2,400,000, there would be no loss at all.",
+          "followups": [
+            "What if the shortfall were larger than the goodwill?",
+            "Can the goodwill be written back up later?",
+            "Would the trademarks in the unit be tested first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the unit's full carrying amount.** Identifiable net assets plus goodwill: $1,900,000 + $500,000 = $2,400,000.\n2. **Compare with fair value.** $2,400,000 - $2,250,000 = $150,000 shortfall.\n3. **Check the cap.** The loss cannot be more than the unit's goodwill. $150,000 is below $500,000, so the full **$150,000** is recorded.\n4. **Update goodwill.** $500,000 - $150,000 = $350,000\n\nThe trap is to set fair value of $2,250,000 against $1,900,000 and decide that the unit passes with $350,000 to spare. Fair value covers the whole business, goodwill included, so the carrying amount has to include it too.",
+          "followups": [
+            "What if fair value were $1,800,000?",
+            "What does next year's test start from?",
+            "How is the loss presented in the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave goodwill out of the comparison and this unit appears healthy, with fair value above its net assets. The $150,000 loss goes unreported, and the balance sheet keeps claiming value that a buyer would not pay for.\n\nFor shareholders, the loss is the first official word that an acquisition is not earning what was paid for it. It uses no cash, but it tells them something about the price management agreed to. A company that misses it, or finds a way not to look, takes away their chance to question the next deal before the money is spent.",
+          "followups": [
+            "Does a goodwill impairment use any cash?",
+            "How might it affect a loan covenant?",
+            "Which valuation approaches are used for fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap",
+      "hash": "a0ae7bc30b49",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The business is worth $200,000 less than its books say, but this test is allowed to touch only one thing: goodwill. There is $150,000 of it, so $150,000 is all that can go. You cannot take more out of a jar than is in it.\n\nWhat about the other $50,000? It hints that something else, perhaps the equipment or a trade name, may be carried too high. Those assets have tests of their own, and the goodwill test does not get to guess which one is to blame.",
+          "followups": [
+            "How are the unit's other assets tested?",
+            "Can goodwill ever be negative?",
+            "What happens to this unit's goodwill test next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the full carrying amount.** $900,000 + $150,000 = $1,050,000\n2. **Find the shortfall.** $1,050,000 - $850,000 = $200,000\n3. **Apply the cap.** The unit has only $150,000 of goodwill, so the loss is **$150,000**.\n\n```journal\nDr. Goodwill impairment loss[lo] 150,000\nCr. Goodwill[a] 150,000\n```\n\nGoodwill is now zero, and the unit is carried at $900,000, still $50,000 above its fair value.\n\nRecording the full $200,000 is the usual slip. It would leave goodwill at negative $50,000, which cannot exist, or write down other assets without testing them. Always finish by comparing the shortfall with the goodwill balance.",
+          "followups": [
+            "What if fair value were $1,000,000 instead?",
+            "Could the unit's equipment be impaired too?",
+            "What if a trade name in the unit were impaired?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cap keeps two different questions apart. Goodwill's loss is about the price paid for the business. The other assets' losses are about whether that machine or this building can still earn its keep. Spreading the extra $50,000 over them would write down equipment that may be perfectly sound, and its depreciation would then be too low for years.\n\nA reader should not relax when goodwill reaches zero, though. This unit is still carried at more than it is worth, and there is no cushion left. The next bad news will hit assets that the business needs in order to operate.",
+          "followups": [
+            "When must long-lived assets be tested too?",
+            "What did the old Step 2 require?",
+            "How do analysts read goodwill written to zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.impairment-test-order",
+      "hash": "3e0736815f75",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is the leftover, so it has to be checked last, after everything around it has the right number.\n\nThe trade name can be priced on its own, and it turns out to be $60,000 too high. Fix that first. The business's books are now $60,000 lower, at $940,000. A buyer would pay $900,000, so only $40,000 is left for goodwill to explain.\n\nCheck goodwill first, and it gets blamed for the trade name's decline as well as its own.",
+          "followups": [
+            "Are long-lived assets tested before goodwill too?",
+            "What is the total loss for the year?",
+            "What if the trade name were not impaired?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test the trade name first.** $200,000 - $140,000 = $60,000 loss\n2. **Lower the unit's carrying amount.** $1,000,000 - $60,000 = $940,000\n3. **Test goodwill.** $940,000 - $900,000 = $40,000 shortfall\n4. **Check the cap.** $40,000 is below the $300,000 of goodwill, so the goodwill loss is **$40,000**.\n\nThe two losses total $60,000 + $40,000 = $100,000, exactly the gap between the unit's original carrying amount and its fair value.\n\nReverse the order, and goodwill takes a $100,000 loss before the trade name takes its $60,000. That is $160,000 in all, with the trade name's decline counted twice.",
+          "followups": [
+            "What is goodwill after the test?",
+            "What if the unit's equipment were impaired too?",
+            "What if the unit's fair value were $950,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In the wrong order, the company reports $160,000 of losses for a business that lost $100,000 of value. Earnings are understated by $60,000, and since these losses are never reversed, the mistake cannot be put right by a later recovery.\n\nA lender watching net worth might call a covenant breach that never happened. The split tells a story too. A trade name loss says that a brand is fading, while a goodwill loss says that the whole business is worth less than was paid for it. Managers need to know which problem they have.",
+          "followups": [
+            "Why is goodwill called a residual?",
+            "Does this order apply at interim tests too?",
+            "How are the two losses shown in the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.control-premium",
+      "hash": "64a27f50c81a",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.control-premium.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying one share is like buying a seat on a bus. Buying the whole company is like getting the keys: you choose the route, the driver, and what to do with the bus. People pay more for the keys than for all the seats added together.\n\nThe market price tells you what seats cost. The goodwill test asks what the whole business is worth to a buyer who gets the keys. So a market value a little under the books is a reason to look closely, not an automatic loss.",
+          "followups": [
+            "What does a buyer gain from having control?",
+            "Is a low share price an impairment indicator?",
+            "What if the company has several reporting units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.control-premium.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company with one reporting unit, carried at $40,000,000. Its 1,000,000 shares trade at $37, a market capitalization of $37,000,000.\n\nBuyers of similar companies have paid about 15% over the market price to gain control. Fair value with that premium is $37,000,000 × 1.15 = $42,550,000, which is above $40,000,000, so there is **no impairment**.\n\nIf the evidence supported a premium of only 5%, fair value would be $37,000,000 × 1.05 = $38,850,000, and Polar would record a loss of $1,150,000, assuming it has that much goodwill.",
+          "followups": [
+            "What evidence supports a 15% premium?",
+            "What if the share price keeps falling?",
+            "Could Polar use a discounted cash flow model instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.control-premium.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat the share price as the final word, and a company may write off goodwill because of a weak month in the market. That loss can never be reversed, even if the shares recover before the report is printed.\n\nThe premium can be abused in the other direction. When the market says that a company is worth less than its books, \"a buyer would pay more\" is a convenient answer, and management gets to pick the percentage. If the premium has no support in real deals, shareholders are being told that the goodwill is fine by the only people who still believe it.",
+          "followups": [
+            "How do auditors test a control premium?",
+            "How long must a price drop last to count?",
+            "What other methods can measure the unit's fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.control-premium.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.control-premium.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.control-premium.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.private-goodwill-amortization",
+      "hash": "9f3c3102c714",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Valuing a whole business every year is expensive, and a family company's readers are mostly its banker and its owners, who rarely ask about goodwill. So private companies and not-for-profits get a simpler deal: spread the goodwill evenly over 10 years and be done with it.\n\nPublic companies cannot take it. Their investors compare one public company with another, and that works only if all of them treat goodwill the same way.\n\nThe 10 years is a ceiling. A company that can show that a shorter life fits better may use it.",
+          "followups": [
+            "Does a company that elects this still test goodwill?",
+            "Can the amortization period change later?",
+            "What else can a private company elect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-amortization.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a private company, records $800,000 of goodwill in an acquisition and elects the alternative. Amortization is $800,000 ÷ 10 = $80,000 a year:\n\n```journal\nDr. Amortization expense (goodwill)[x] 80,000\nCr. Goodwill[a] 80,000\n```\n\nAfter 4 years, its goodwill is $800,000 - $320,000 = **$480,000**.\n\nBear Co., a public company, makes an identical acquisition. It records no amortization and still shows **$800,000** after 4 years, unless an impairment test has reduced it. The two deals are the same, and only the kind of company differs.",
+          "followups": [
+            "What if Cub had chosen a 5-year life?",
+            "What happens if Cub's goodwill is also impaired?",
+            "Must Cub use the alternative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies with the same business can report different profits because of this choice. The one amortizing $80,000 of goodwill a year looks less profitable than the one that does not, though both bring in the same cash. A banker who sets a loan covenant, or a buyer who compares the two, has to adjust for it.\n\nThe election also has a long tail. A private company that later goes public can no longer use the alternative and has to redo its earlier statements without it. Owners who plan to list their company should think about that before they take the simpler route.",
+          "followups": [
+            "How would a lender adjust for the amortization?",
+            "Is the election made for each acquisition?",
+            "Why was the alternative extended to not-for-profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.private-goodwill-amortization.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-amortization.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.private-goodwill-testing",
+      "hash": "9d2137e6ca56",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-testing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A public company gives its goodwill a yearly checkup. A private company that elects the alternative goes to the doctor only when something hurts: a major customer leaves, or profits collapse.\n\nIt can wait that long because the goodwill is already shrinking on a schedule. Each year of amortization leaves less that could be overstated.\n\nIt also gets two choices. It may look for trouble only at the end of each reporting period, and it may test the company as a whole rather than each unit.",
+          "followups": [
+            "What counts as a triggering event?",
+            "Does amortization come before the test?",
+            "Can the company still use a qualitative assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-testing.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is private and reports once a year. It has elected the alternative, tests at the entity level, and evaluates triggering events only at year-end.\n\nIn May, it loses a major customer. By December, a larger one has taken its place, and nothing at year-end suggests an impairment. Grizzly runs **no test**. Without the year-end election, it would have had to consider the May loss as of May.\n\nHad the customer not been replaced, Grizzly would test in December. With the company carried at $6,000,000 and worth $5,700,000, it would record a $300,000 loss, up to its goodwill balance.",
+          "followups": [
+            "What if Grizzly issued quarterly statements?",
+            "Can Grizzly switch to testing by reporting unit?",
+            "Does amortization continue after the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-testing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a small company, an annual valuation can cost more than anyone will ever learn from it. Dropping it saves money that the owners, or a charity's donors, would rather see spent on the business.\n\nThe price is less information. When the whole company is tested as one, a profitable division can cover for a failed acquisition, and no loss is ever reported. A bank lending to such a company should know which level it uses, and should ask about the acquired business directly rather than assume that a clean set of statements means the purchase worked out.",
+          "followups": [
+            "How does amortization reduce the need for testing?",
+            "Why might a company choose the reporting unit level?",
+            "Are private companies' trademarks still tested annually?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.private-goodwill-testing.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-testing.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-testing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation",
+      "hash": "e68fb1c34d72",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things reduce this goodwill, one after the other. First, time: after three years of a ten-year life, three tenths of the $500,000 is gone, which leaves $350,000. Then trouble: something went wrong, and the whole company turns out to be worth $100,000 less than its books say, so goodwill gives up that much more.\n\nWhat is left, $250,000, simply gets spread over the seven years that remain. Private companies face the same comparison as public ones. They just make it less often, on a balance that has been shrinking all along.",
+          "followups": [
+            "What is the new annual amortization?",
+            "What if the shortfall were $400,000?",
+            "Can the company shorten the remaining life too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the yearly amortization.** $500,000 ÷ 10 = $50,000\n2. **Bring goodwill up to date.** $500,000 - (3 × $50,000) = $350,000\n3. **Test for impairment.** $2,000,000 - $1,900,000 = $100,000 shortfall\n4. **Check the cap.** $100,000 is less than $350,000, so all of it is recorded.\n5. **Update goodwill.** $350,000 - $100,000 = **$250,000**\n6. **Look ahead.** $250,000 ÷ 7 is about $35,714 a year.\n\nThe slip is to forget the amortization and take the loss from the original $500,000, which gives $400,000. The entity's $2,000,000 already reflects three years of amortization, so do not subtract it again there.",
+          "followups": [
+            "What if the company tested by reporting unit?",
+            "What would a public company's goodwill be here?",
+            "Why isn't the life reset to 10 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender to a private company often watches its net worth. If the company takes the $100,000 loss but skips the amortization, it shows $400,000 of goodwill instead of $250,000, and net worth is overstated by $150,000, possibly enough to pass a covenant it should have failed.\n\nThe order also gives each number its meaning. The $150,000 of amortization is the planned cost of an old purchase. The $100,000 is news: something happened this year that made the company worth less. Mixing them hides from the owners how much of the decline was expected and how much was not.",
+          "followups": [
+            "What events usually trigger the test?",
+            "Can the $100,000 be recovered later?",
+            "How does the company estimate its fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.intangibles-election-link",
+      "hash": "3012c1a7aa1b",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.intangibles-election-link.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A private company buying a business may skip the work of valuing its customer lists and noncompetition agreements, and let them blend into goodwill. That is a shortcut, and it has a condition.\n\nThose things wear out. Customers drift away, and agreements expire. If they were hidden inside goodwill that is never amortized, their cost would never reach the income statement. So a company that takes the shortcut has to amortize its goodwill.\n\nGoing the other way raises no such problem. A company that amortizes goodwill and still lists its customer relationships separately is only giving more detail.",
+          "followups": [
+            "Which intangibles can be folded into goodwill?",
+            "Can a public company use this election?",
+            "What if a customer list could be sold separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.intangibles-election-link.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners, a private company, buys a cleaning business. The price includes $200,000 for customer relationships that cannot be sold apart from the business, $50,000 for a noncompetition agreement, and $350,000 of other goodwill.\n\nKodiak elects not to recognize the first two separately. Goodwill is $200,000 + $50,000 + $350,000 = $600,000, and Kodiak **must** amortize it: $60,000 a year over 10 years.\n\nGrizzly Inc. also amortizes goodwill, but it prefers to show customer relationships as their own asset with a 5-year life. That is allowed, because the link runs only one way.",
+          "followups": [
+            "What if Kodiak had bought a trade name too?",
+            "How does the choice change Kodiak's yearly expense?",
+            "When would Kodiak test this goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.intangibles-election-link.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking the first election without the second would let a company hide costs. Customer relationships that last five years would sit inside a goodwill balance that never shrinks, and profit would look better every year than it really was. A bank or a buyer relying on that profit would lend or pay too much.\n\nAn owner should weigh the election itself as well. It saves valuation fees now, but customer relationships that would have been written off over 5 years are now spread over as many as 10, and the statements no longer show what was paid for the customers.",
+          "followups": [
+            "How does the election change reported income?",
+            "Do lenders prefer separate intangibles?",
+            "Which intangibles still have to be listed separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.intangibles-election-link.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.intangibles-election-link.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.intangibles-election-link.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.revised-goodwill-life",
+      "hash": "ef55458598e5",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company planned to spread the cost over ten years. Four years in, it learns that the benefit will last only three more. The first four years are done, and nobody goes back to change them, since the plan was reasonable at the time.\n\nWhat remains, $360,000, now has to fit into three years instead of six. The same balance over half the time doubles the yearly expense, from $60,000 to $120,000.\n\nIt is like learning that a six-month project is due in three. You do not redo the work you have finished. You do the rest twice as fast.",
+          "followups": [
+            "Could the company lengthen the life instead?",
+            "Would this also call for an impairment test?",
+            "What is a change in estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the original yearly amount.** $600,000 ÷ 10 = $60,000\n2. **Find what is left after 4 years.** $600,000 - (4 × $60,000) = $360,000\n3. **Spread it over the new remaining life.** $360,000 ÷ 3 = **$120,000 a year**\n4. **Check the 10-year limit.** 4 years used plus 3 more is 7, so the new life is allowed.\n\nThe usual slip is to start again from the original cost: $600,000 ÷ 3 = $200,000, or $600,000 ÷ 7 = $85,714. Four years of cost are already in past income statements, so only the remaining $360,000 can be spread. There is no catch-up entry either.",
+          "followups": [
+            "What if the remaining life were raised to 8 years?",
+            "What if there were goodwill from two acquisitions?",
+            "What if an impairment were found at the same time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the old schedule alone, and the company keeps charging $60,000 a year for something that will be used up in three. At the end of that time it still shows $180,000 of goodwill for a benefit that has ended, and the leftover has to be written off all at once.\n\nRestating the first four years would be wrong too. Owners and lenders made decisions on those statements, and the estimate behind them was reasonable when it was made. Changing only the future keeps new information from looking like an old mistake.",
+          "followups": [
+            "How does an error differ from a change in estimate?",
+            "Is the change disclosed to readers?",
+            "Why is there a 10-year limit in total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.indefinite-to-finite",
+      "hash": "1c2c2bb7af30",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Until now, Kodiak saw no end to this trademark, so it carried the full $300,000 with no yearly expense. Now it can see the end, five years away.\n\nTwo things need to happen, in this order. First, make sure the number is still true: the trademark is worth $260,000, so $40,000 of value has already gone, and it is recorded as a loss today. Then spread what is really left over the five years. That way, each year bears only its own cost, and not a loss that happened before it began.",
+          "followups": [
+            "What if fair value were above the carrying amount?",
+            "Which impairment test applies from now on?",
+            "What could make a trademark's life finite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test for impairment first,** using fair value against carrying amount: $300,000 - $260,000 = $40,000.\n\n```journal\nDr. Impairment loss[lo] 40,000\nCr. Trademark[a] 40,000\n```\n\n2. **Amortize the new carrying amount** over the remaining life: $260,000 ÷ 5 = **$52,000 a year**.\n\n```journal\nDr. Amortization expense[x] 52,000\nCr. Accumulated amortization[ca] 52,000\n```\n\nSkipping the first step is the usual slip. It gives $300,000 ÷ 5 = $60,000 a year and no loss now. The other is to use undiscounted cash flows for the first test. The asset was indefinite-lived until today, so the indefinite-lived test applies.",
+          "followups": [
+            "What is the carrying amount after two years?",
+            "How would a later impairment be tested?",
+            "Are prior years restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Go straight to amortization and the $40,000 that has already been lost gets spread over the next five years, disguised as an ordinary cost. This year's income is too high by $40,000, and each of the next five is too low by $60,000 - $52,000 = $8,000.\n\nInvestors are then misled twice. They miss the bad news in the year it happened, and later they see a business that looks slightly less profitable than it is. Taking the loss first puts it in the year when Kodiak learned that the trademark was no longer what it had been.",
+          "followups": [
+            "How often must the useful life be reassessed?",
+            "What happens in the opposite case, finite to indefinite?",
+            "Is this treated as a change in estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.finite-to-indefinite",
+      "hash": "dfb05aa060c8",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.finite-to-indefinite.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company had been counting down toward the day its license would expire. Then the expiration stopped being real, perhaps because the regulator now renews such licenses as a matter of routine. With no end date, there is nothing left to count down to, so the yearly expense stops.\n\nThe years already expensed stay as they were. The license is now worth $500,000, but the company has not sold it, and accounting for these assets writes value down, never up. So it simply carries on from $350,000.",
+          "followups": [
+            "What if fair value were below $350,000?",
+            "How often is the license tested from now on?",
+            "Can the life change back later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.finite-to-indefinite.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries buys a license for $600,000 and amortizes it over its 6-year term, $100,000 a year. After 2 years, its carrying amount is $400,000. A new law then makes renewal automatic for a small fee, so its life becomes indefinite.\n\nPanda stops the amortization and tests the license at once. Its fair value turns out to be $370,000, so Panda records a loss of $400,000 - $370,000 = **$30,000**.\n\nThe license is now carried at $370,000 with no further amortization and a test at least once a year. The $200,000 already amortized stays where it is.",
+          "followups": [
+            "What if fair value had been $450,000?",
+            "Why test at the moment of the change?",
+            "What happens to the $200,000 of past amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.finite-to-indefinite.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is tempting to let good news fix the past. Writing the license up to $500,000 would add $150,000 to the company's assets and equity without a single sale, based on its own estimate. A lender would be counting value that nobody has paid for.\n\nDoing nothing is a mistake too. If the company goes on amortizing a license that will now last for as long as anyone can see, it reports an expense for something it is not using up, and its profit is too low every year. The change belongs in the current and future years only.",
+          "followups": [
+            "Why does GAAP allow write-downs but not write-ups?",
+            "What kinds of events make a life indefinite?",
+            "How does this affect future impairment losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.finite-to-indefinite.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.finite-to-indefinite.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.finite-to-indefinite.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value",
+      "hash": "1b9b123ade9d",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When this unit was bought, the company paid extra for the whole of it, and that extra is its $400,000 of goodwill. Now it sells a piece worth a quarter of the unit, so a quarter of the extra goes out the door with it.\n\nWhat the company gave up is therefore $520,000 of assets plus $100,000 of goodwill. It got $700,000 for them, so it is $80,000 ahead. The buyer takes the piece, and the seller stops claiming the goodwill that went with it.",
+          "followups": [
+            "Why use fair values rather than book values?",
+            "What if the business was never integrated?",
+            "What if only a warehouse was sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Allocate goodwill to what was sold.** $400,000 × 25% = $100,000\n2. **Find the total carrying amount sold.** $520,000 + $100,000 = $620,000\n3. **Find the gain.** $700,000 - $620,000 = **$80,000**\n\n```journal\nDr. Cash[a] 700,000\nCr. Net assets of business sold[a] 520,000\nCr. Goodwill[a] 100,000\nCr. Gain on disposal[g] 80,000\n```\n\n4. **Test what remains.** $400,000 - $100,000 = $300,000 of goodwill stays with the unit and is tested for impairment.\n\nLeaving out the goodwill is the usual slip, and it more than doubles the gain, to $180,000.",
+          "followups": [
+            "What if the price had been $600,000?",
+            "How is the 25% determined?",
+            "Why is the remaining goodwill tested right away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the goodwill and the company reports a $180,000 gain instead of $80,000. Managers paid on profit collect a bonus on $100,000 that was never earned, and shareholders believe that the sale was a triumph.\n\nThe bill arrives later. The smaller unit is still carrying the full $400,000 of goodwill, a quarter of which belonged to a business it no longer owns. It is likely to fail its next impairment test, and the write-off will look like a problem with the business that was kept, when it is really the unreported cost of the one that was sold.",
+          "followups": [
+            "Would the gain be part of discontinued operations?",
+            "How does the sale affect the unit's fair value?",
+            "How does a private company handle this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-steps": 1,
+        "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.disposal-exceptions",
+      "hash": "f71c87ef7d98",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.disposal-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is what was paid for a working business over and above its parts. So the question at a sale is always whose goodwill is leaving.\n\nA warehouse is only a part. It has no staff, customers, or reputation of its own, so no goodwill leaves with it.\n\nA business that was bought and then left alone is the opposite case. The rest of the company never shared in what made it special, so its goodwill never spread. When it is sold, everything that came with it goes with it, not a percentage.",
+          "followups": [
+            "What counts as \"never integrated\"?",
+            "What is the rule for an integrated business?",
+            "What makes a group of assets a business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.disposal-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s retail unit has $900,000 of goodwill. It makes two sales.\n\n- **Delivery trucks,** carried at $80,000, are sold for $95,000. They are not a business, so no goodwill goes with them, and the gain is $15,000.\n- **A ski shop** is sold for $1,000,000. Polar bought it a year ago with $300,000 of goodwill and always ran it on its own. Its net assets are $750,000. All $300,000 goes with it: $1,000,000 - $750,000 - $300,000 = a **$50,000 loss**.\n\nIf Polar had used the shop's 10% share of the unit's fair value, only $90,000 of goodwill would have left, and the loss would have looked like a $160,000 gain.",
+          "followups": [
+            "How much goodwill stays with the retail unit?",
+            "What if the shop's goodwill had been impaired earlier?",
+            "What if Polar had merged the shop into its stores?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.disposal-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using percentages for everything can turn a loss into a gain. A company buys a business, never makes it part of anything, and sells it for less than it paid. If only a small share of goodwill is removed, the income statement shows a profit on a deal that lost money, and shareholders have no idea.\n\nThe leftover goodwill then stays with a unit that never got any use from it, and eventually has to be written off there. The warehouse error works the other way. Attaching goodwill to a simple property sale makes a good price look like a poor one.",
+          "followups": [
+            "How do companies show that a business was integrated?",
+            "Which goodwill is tested after the sale?",
+            "Does the buyer record the same goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.disposal-exceptions.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.disposal-exceptions.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.disposal-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-indefinite-lived-intangible-assets.goodwill-presentation",
+      "hash": "d9e9caa71ba8",
+      "answers": [
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is an odd asset. You cannot sell it, borrow against it alone, or touch it, so readers want to see how much of the balance sheet it makes up. It gets a line to itself.\n\nThe loss gets its own line too, because it answers a different question from the other expenses: did we pay too much for a business? It still counts as part of regular operations, since buying and running businesses is what the company does. It moves elsewhere only when it belongs to a part of the company being disposed of as a discontinued operation.",
+          "followups": [
+            "Can goodwill be combined with other intangible assets?",
+            "What do the notes say about goodwill?",
+            "Where do other intangibles' impairment losses go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Industries starts the year with $2,000,000 of goodwill and finds that one reporting unit is impaired by $300,000.\n\n- **Balance sheet:** a line reads \"Goodwill\" at $1,700,000, separate from \"Trademarks and other intangible assets\".\n- **Income statement:** a line reads \"Goodwill impairment loss\" at $300,000. It sits above income from continuing operations and lowers it.\n\nGrizzly would be wrong to fold the $300,000 into administrative expenses, or to place it below continuing operations as an unusual event. Had the unit qualified as a discontinued operation, its loss would be reported there instead.",
+          "followups": [
+            "What would Grizzly disclose about the impairment?",
+            "What balance does next year's test start from?",
+            "What if Grizzly planned to sell the unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Hide a $300,000 write-off inside administrative expenses, and a reader thinks that the company has lost control of its overhead. An analyst projecting next year's costs would carry the amount forward, though it may never recur and used no cash this year.\n\nHiding the asset is just as unhelpful. If goodwill were buried among other intangibles, a lender could not see how much of the company's assets could never be sold to repay a loan. On its own line, it also lets shareholders follow management's record: how much was paid for acquisitions, and how much has been written off since.",
+          "followups": [
+            "Why can't goodwill be sold on its own?",
+            "Is a goodwill impairment a sign of poor management?",
+            "What changes in goodwill must the notes show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-indefinite-lived-intangible-assets.goodwill-presentation.card-plain": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-presentation.card-example": 1,
+        "bar-indefinite-lived-intangible-assets.goodwill-presentation.card-matters": 1
+      }
+    }
+  ]
+}

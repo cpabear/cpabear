@@ -1,0 +1,1603 @@
+{
+  "chapter": "bar-risk-management",
+  "cards": [
+    {
+      "question": "bar-risk-management.coso-definition-of-risk",
+      "hash": "02f8f4afa75f",
+      "answers": [
+        {
+          "id": "bar-risk-management.coso-definition-of-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In everyday speech, risk means something bad might happen. COSO's idea is wider: something might happen that changes how well you reach your goals, for better or worse.\n\nTwo parts of that carry the weight. First, it is a **possibility**. A loss that has already happened is a problem to deal with, not a risk. Second, it is tied to a **goal**. Heavy snow means nothing to a company with no plans that depend on roads, a lot to a delivery firm, and good news to a ski resort. You cannot name your risks until you know what you are trying to do.",
+          "followups": [
+            "How can a risk be positive?",
+            "What are the steps in managing risk?",
+            "How does this differ from inherent risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.coso-definition-of-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. plans to open ten ice-cream shops next summer. The weather is uncertain, and that is one risk with two sides.\n\nA cold, wet summer would leave the shops short of their sales goal. A record heat wave would do the opposite: lines out the door, and perhaps not enough stock to serve them. A manager who thinks only of the cold summer plans for smaller orders. One who uses COSO's definition also asks what Polar needs in place, such as a backup supplier, to make the most of the hot one.",
+          "followups": [
+            "How would Polar judge the likelihood of each outcome?",
+            "Which risk response fits the hot summer?",
+            "What if Polar's goal were profit rather than sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.coso-definition-of-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that hears \"risk\" as \"danger\" builds a list of things to be afraid of, hands it to a compliance team, and learns to say no. Meanwhile a competitor takes the uncertain new market and wins it. The shareholders of the cautious firm never see a loss on any report, only slower growth.\n\nTying risk to objectives also keeps the list short. Without that link, managers spend their time on hazards that could never touch the plan, while the event that would sink the main product goes unmentioned because nobody asked what the plan depends on.",
+          "followups": [
+            "Which ERM component links risk to objectives?",
+            "What does it mean to pursue a risk?",
+            "Who decides how much risk is acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.coso-definition-of-risk.card-plain": 1,
+        "bar-risk-management.coso-definition-of-risk.card-example": 1,
+        "bar-risk-management.coso-definition-of-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.inherent-vs-residual-risk",
+      "hash": "2ffbfa3e9d9b",
+      "answers": [
+        {
+          "id": "bar-risk-management.inherent-vs-residual-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a swimming pool with no fence, no cover, and no lifeguard. The danger there is the **inherent** risk. Now add all three. Some danger is still left, because a fence can be climbed and a lifeguard can look away. That is the **residual** risk.\n\nThe gap between the two is what your precautions are doing for you. A big gap means they are working hard, so you had better make sure they keep working. The residual figure is the one to hold against what you are willing to accept, because it is the risk you really live with.",
+          "followups": [
+            "Can residual risk ever be zero?",
+            "Does buying insurance change inherent risk?",
+            "What if residual risk is above the risk appetite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.inherent-vs-residual-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. lets one clerk set up suppliers and pay them. With nothing done about it, management puts the chance of a fake-supplier fraud at 10% a year, with a loss of about $300,000. That is the inherent risk.\n\nKodiak splits the two jobs between two people and has a manager review new suppliers. It now puts the chance at 1%. That is the residual risk: two employees could still work together, or the manager could sign without looking.\n\nKodiak then asks whether a 1% chance of losing $300,000 is within its appetite. If not, it needs another response, such as insurance.",
+          "followups": [
+            "What is the expected loss before and after?",
+            "Which risk response did Kodiak use?",
+            "What if the manager stopped reviewing new suppliers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.inherent-vs-residual-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A report that says \"low risk\" is dangerous if it does not say which kind. Suppose a payment system is rated low only because three controls protect it. A cost-cutting manager reads \"low\", drops two of the controls as unnecessary, and the company is exposed to the full danger that nobody had written down.\n\nThe mix-up can also waste money. A board shown inherent risk alone may pay for more protection where the existing measures already do the job. Seeing both numbers tells the board where controls are doing the most work and where it is still exposed.",
+          "followups": [
+            "Which of the two is compared with risk appetite?",
+            "How is each one measured?",
+            "Which component checks whether responses still work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.inherent-vs-residual-risk.card-plain": 1,
+        "bar-risk-management.inherent-vs-residual-risk.card-example": 1,
+        "bar-risk-management.inherent-vs-residual-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.capacity-appetite-tolerance",
+      "hash": "3a8f1b5e7f04",
+      "answers": [
+        {
+          "id": "bar-risk-management.capacity-appetite-tolerance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take someone buying a house. The bank says they could just manage a $4,000 monthly payment before going under: that is **capacity**, the outer limit. They decide that they want a comfortable life and will not go near it, so they look at modest homes: that is **appetite**, a choice about how they want to live. Then they set a rule for one bill: heating should run $150 to $200 a month. That is **tolerance**, a range they can check each month.\n\nSo capacity is what you could survive, appetite is what you choose, and tolerance is how far one result may stray before you act.",
+          "followups": [
+            "Can appetite ever be higher than capacity?",
+            "Who sets each of the three?",
+            "What happens when a tolerance is exceeded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.capacity-appetite-tolerance.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. could lose $20,000,000 in a year and still pay its debts. Its board does not want to come near that. It states that Bear \"accepts moderate risk to grow in new regions, and low risk in food safety\".\n\nFor the goal of filling orders on time, management then writes: 96% to 100% of orders shipped within two days.\n\nThe $20,000,000 is capacity, the board's statement is appetite, and the 96% to 100% range is tolerance. If on-time shipping slips to 93% one month, Bear is outside its tolerance and must act, even though it is nowhere near its capacity.",
+          "followups": [
+            "How would Bear work out its capacity?",
+            "Is \"low risk in food safety\" measurable enough?",
+            "What if the board wanted faster growth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.capacity-appetite-tolerance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies that confuse \"we could take this loss\" with \"we want this much risk\" run right up to the edge. Then two bad events arrive in the same quarter, there is no room left, and lenders and employees pay for it.\n\nLeaving out tolerance causes a different failure. A board that says \"moderate risk\" and stops there has given managers nothing to measure. Each one decides what moderate means, and a trader or a sales team can go far past what the directors had in mind while sincerely believing they were inside the line. The numbers are what turn a sentence into a limit.",
+          "followups": [
+            "How does a board write an appetite statement?",
+            "Which ERM component covers risk appetite?",
+            "How does the portfolio view relate to appetite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.capacity-appetite-tolerance.card-plain": 1,
+        "bar-risk-management.capacity-appetite-tolerance.card-example": 1,
+        "bar-risk-management.capacity-appetite-tolerance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.appetite-or-tolerance",
+      "hash": "78799551d2b8",
+      "answers": [
+        {
+          "id": "bar-risk-management.appetite-or-tolerance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Try a simple test: could you look at last month's numbers and say whether the rule was broken? With \"no more than 2% of orders may ship late\", you can. It covers one goal, on-time shipping, and has a number attached. That makes it a tolerance.\n\nAppetite sounds different. \"We accept some service problems to grow quickly\" sets a direction for the entire company, and you could not check it against a report.\n\nThe two come from different rooms. The board decides the general attitude. The managers who run shipping turn it into a limit they can watch.",
+          "followups": [
+            "How would the board's matching appetite statement read?",
+            "What should management do at 3% late?",
+            "Can a tolerance change without changing the appetite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.appetite-or-tolerance.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has two sentences in its risk policy:\n\n1. \"We take moderate financial risk to support growth, but we do not gamble with customer trust.\"\n2. \"At least 97% of customer calls will be answered within one minute.\"\n\nThe first is **appetite**, set by the board. It covers the whole company and names kinds of risk. The second is **tolerance**, set by management. It covers one objective and can be measured every day.\n\nThey are connected: the 97% is how the call center acts on \"customer trust\". If the board became stricter about service, management would raise the number.",
+          "followups": [
+            "What tolerance might follow from \"moderate financial risk\"?",
+            "Where does risk capacity fit in Panda's policy?",
+            "Who reviews whether calls meet the target?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.appetite-or-tolerance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When boards write tolerances, they end up arguing over late shipments and never settle how much risk the company should take on. When managers write the appetite, the people who earn bonuses from risk are choosing how much of it to run. Each job in the wrong hands leaves the owners unprotected.\n\nThe link between the two matters as well. A 2% late limit that nobody traces back to a board decision may be far stricter than the directors want, and cost a fortune in rush freight, or far looser, and lose customers they thought were safe.",
+          "followups": [
+            "What makes a tolerance well written?",
+            "How does the board find out about breaches?",
+            "What is the board's role under COSO ERM?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.appetite-or-tolerance.card-plain": 1,
+        "bar-risk-management.appetite-or-tolerance.card-example": 1,
+        "bar-risk-management.appetite-or-tolerance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.erm-definition",
+      "hash": "f10556f1b9b8",
+      "answers": [
+        {
+          "id": "bar-risk-management.erm-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Strip away the formal words and it says: managing risk is part of how a company runs itself, all the time, by everyone.\n\nIt has three ingredients. **Culture** is what people do when no one is checking. **Capabilities** are the skills and tools they have. **Practices** are what they really do each day. All three are built into choosing a direction and following it through.\n\nThe purpose is value: making it, keeping it, and turning it into something owners and others receive. Nothing in the definition mentions a risk department, a form, or a yearly survey, because those alone are not enough.",
+          "followups": [
+            "What is the difference between creating and realizing value?",
+            "What benefits does COSO expect from ERM?",
+            "Who in a company is responsible for ERM?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.erm-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies are thinking of moving production to a new country.\n\nAt Grizzly Inc., the executives choose the country, sign the lease, and then ask the risk manager to fill in a risk form for the file.\n\nAt Kodiak Co., the people weighing the move ask from the start what could go wrong or right in each country, compare that with what the board will accept, and pick the site partly on that basis. Afterward, they watch the same risks while they watch output and cost.\n\nBoth have a risk manager. Only Kodiak has what COSO describes, because there the risk thinking shaped the decision.",
+          "followups": [
+            "Which ERM component covers choosing between strategies?",
+            "How could Grizzly fix its process?",
+            "What does Kodiak's board need to do here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.erm-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies that failed spectacularly had a risk department, a policy, and a full register of risks. What they lacked was anyone who could stop a profitable, dangerous plan. When risk work happens after the decision, it can only describe the damage.\n\nThe definition gives directors and investors a better question to ask. \"Do you have a risk process?\" always gets a yes. \"Show me a strategy you changed because of a risk\" does not. A company with no answer is paying for paperwork while its real bets go unexamined, and its owners and employees carry the consequences.",
+          "followups": [
+            "How does ERM differ from internal control?",
+            "What part does culture play in the framework?",
+            "How does ERM reduce surprises in performance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.erm-definition.card-plain": 1,
+        "bar-risk-management.erm-definition.card-example": 1,
+        "bar-risk-management.erm-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.erm-vs-internal-control",
+      "hash": "45383ad840f7",
+      "answers": [
+        {
+          "id": "bar-risk-management.erm-vs-internal-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One framework asks, \"Are we going to the right place, given what might happen on the way?\" The other asks, \"Are the brakes working?\"\n\nEnterprise risk management takes in the choice of direction itself: which markets, which products, how much risk to accept for how much reward. Internal control comes in once goals are set. It gives people confidence that work is done properly, that reports can be relied on, and that laws are followed.\n\nYou need both. Perfect controls will carry a company smoothly toward a bad strategy, and a brilliant strategy will not survive a payroll system that anyone can cheat.",
+          "followups": [
+            "Do the two frameworks overlap?",
+            "How many components does the ERM framework have?",
+            "Did the ERM framework replace Internal Control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.erm-vs-internal-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is thinking of launching a streaming service.\n\n**Enterprise risk management** questions: Should Polar enter this business at all? Is losing money for three years within the board's appetite? Would a partnership reach the same goal with less at stake?\n\n**Internal control** questions, once it launches: Are subscription receipts recorded completely? Who can change prices in the billing system? Do we follow the privacy law on customer data?\n\nThe second list could get perfect marks while the service itself is a mistake. Only the first list would catch that.",
+          "followups": [
+            "Which component covers evaluating alternative strategies?",
+            "Could a control failure become an ERM risk?",
+            "Who asks the first set of questions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.erm-vs-internal-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Directors sometimes take a clean opinion on internal control over financial reporting as proof that risk is handled. It says the numbers can be trusted. It says nothing about whether the company is betting everything on one customer or a product that will soon be obsolete. Investors who draw the same comfort can be surprised by a collapse that was accurately reported all the way down.\n\nThe reverse confusion costs money too. If managers think the ERM framework is one more set of control checklists, they hand it to the compliance staff, and the strategy meetings where the big risks are taken go on without it.",
+          "followups": [
+            "What are the five components of COSO ERM?",
+            "What does COSO say ERM is not?",
+            "How does ERM connect to performance measures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.erm-vs-internal-control.card-plain": 1,
+        "bar-risk-management.erm-vs-internal-control.card-example": 1,
+        "bar-risk-management.erm-vs-internal-control.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.five-erm-components",
+      "hash": "65532714a92d",
+      "answers": [
+        {
+          "id": "bar-risk-management.five-erm-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The five follow the way a sensible person plans anything big, such as a long sailing trip.\n\nFirst, agree on who is captain and how the crew behaves (**Governance and Culture**). Then choose where to go and how rough a sea you will accept (**Strategy and Objective-Setting**). Work out what could go wrong or right on the way, and prepare (**Performance**). During and after the trip, ask whether the plan still makes sense (**Review and Revision**). All along, make sure news reaches the people who need it (**Information, Communication, and Reporting**).\n\nThey overlap in practice, and the last one runs through all the others.",
+          "followups": [
+            "Which component has the most principles?",
+            "Where does the heat map fit?",
+            "Which component defines risk appetite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.five-erm-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a toy maker, worries about unsafe parts from suppliers. All five components show up:\n\n1. The board takes charge of product safety and makes clear that safety comes before deadlines.\n2. Management accepts almost no safety risk when it sets its growth plan.\n3. It rates the risk of bad parts, ranks it near the top, and starts testing every batch.\n4. After a new factory opens, it checks whether the testing still catches problems.\n5. Test results go to the plant managers weekly and to the board each quarter.\n\nDrop any one and the rest weaken. Testing that nobody reports, for instance, protects no one.",
+          "followups": [
+            "Which principle does batch testing carry out?",
+            "What if Koala never reviewed its approach?",
+            "Where would a portfolio view come in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.five-erm-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most weak risk programs do one part well, usually the middle one. They list risks, color a chart, and assign owners. But if the board has set no direction, nobody knows which risks are worth taking. If nothing is reviewed, the chart still shows last year's world.\n\nHaving all five to check against lets a director or auditor find the gap quickly. When a company is hit by a risk that junior staff had known about for months, for example, identification was fine and communication failed. Buying better risk software would have fixed the wrong part, and the next loss would arrive on schedule.",
+          "followups": [
+            "What do the 20 principles add to the components?",
+            "Which component is the board most involved in?",
+            "Do small companies need all five?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.five-erm-components.card-plain": 1,
+        "bar-risk-management.five-erm-components.card-example": 1,
+        "bar-risk-management.five-erm-components.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.component-for-risk-appetite",
+      "hash": "4abba069b077",
+      "answers": [
+        {
+          "id": "bar-risk-management.component-for-risk-appetite.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The components are sorted by **what is being decided**, not by who decides it.\n\nWatching over the company's risk work is a question of who is in charge, so it belongs with governance. Deciding how much risk to take is part of planning: you cannot choose a strategy sensibly until you know how much danger you will put up with in return. So appetite sits beside strategy and goals.\n\nThe board is involved in both, which is why the two are easy to mix up. Ask whether the sentence is about running the oversight or about choosing the direction.",
+          "followups": [
+            "What are the other principles in Governance and Culture?",
+            "Who turns risk appetite into tolerances?",
+            "Where does assessing severity belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.component-for-risk-appetite.card-example.v1",
+          "preset": "card-example",
+          "text": "At one meeting, Bear Co.'s board does two things.\n\nIt forms a risk committee that will meet every quarter and question management about major risks. That is **Governance and Culture**: it settles who watches over risk and how.\n\nThen, while discussing a five-year plan, it agrees that Bear will accept high risk in new products and low risk in its debt level. That is **Strategy and Objective-Setting**: it settles how much risk the plan may carry, and it will rule some strategies out.\n\nSame people, same afternoon, two components.",
+          "followups": [
+            "Which component covers hiring a chief risk officer?",
+            "What if Bear's plan needs heavy borrowing?",
+            "Where would the committee's quarterly reports fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.component-for-risk-appetite.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Where appetite sits tells a company **when** to settle it: while strategy is still open. A board that treats it as a governance formality approves a nicely worded statement once a year, and the strategy is chosen in another meeting without a glance at it.\n\nThen the mismatch comes out the hard way. A company whose statement says \"low financial risk\" finds itself buying a rival with borrowed money, and everyone signed off because nobody put the two papers side by side. Shareholders who read that statement and believed it are the ones misled.",
+          "followups": [
+            "How does appetite help choose between strategies?",
+            "What is business context analysis?",
+            "What does board risk oversight involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.component-for-risk-appetite.card-plain": 1,
+        "bar-risk-management.component-for-risk-appetite.card-example": 1,
+        "bar-risk-management.component-for-risk-appetite.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.components-by-activity",
+      "hash": "a2fc2aa18941",
+      "answers": [
+        {
+          "id": "bar-risk-management.components-by-activity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Listen for what each phrase is about.\n\n\"Substantial change\" is about the world shifting under you: a merger, a new law, a new boss. Asking whether your approach still fits is **reviewing** it.\n\n\"Desired culture\" is about how you want people to behave, long before any particular risk comes up. That is **governance**.\n\n\"Report on risk\" is about getting news to someone who can use it. That is **communication**.\n\nIf you are stuck, ask whether the activity sets the tone, chooses the direction, deals with a particular risk, checks the approach, or passes on information. Each answer is one component.",
+          "followups": [
+            "Which component covers developing a portfolio view?",
+            "What counts as a substantial change?",
+            "Where does pursuing improvement in ERM belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.components-by-activity.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. buys a competitor twice its size. Over the next few months:\n\n- Its risk team asks whether the old way of rating risks still works for a company that now has plants in six countries. **Review and Revision.**\n- The chief executive tells the new staff that anyone may stop a production line for safety, and praises the first person who does. **Governance and Culture.**\n- A monthly page goes to the board showing the top risks and how the merger is changing them. **Information, Communication, and Reporting.**\n\nOne event, the merger, touched three components, so look at the activity and not at the event.",
+          "followups": [
+            "Where does setting new objectives after the merger fit?",
+            "Which component would rank the new risks?",
+            "What if Kodiak skipped the review step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.components-by-activity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting activities is how a company finds out what it is not doing. Suppose it maps its risk work and sees plenty of reports and nothing under review. That explains why its risk list still describes the business as it was before the big merger, and why a new exposure slipped through.\n\nCulture is the group most often left empty, because it is hard to put on a form. Firms with thorough reports have been brought down by sales teams who knew that numbers came before honesty. Customers were the first to be hurt, and the reports had shown nothing unusual.",
+          "followups": [
+            "Which component includes reporting on culture?",
+            "How often should the ERM approach be reviewed?",
+            "Which principles belong to the reporting component?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.components-by-activity.card-plain": 1,
+        "bar-risk-management.components-by-activity.card-example": 1,
+        "bar-risk-management.components-by-activity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.performance-component-principles",
+      "hash": "8e95e17affed",
+      "answers": [
+        {
+          "id": "bar-risk-management.performance-component-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the hands-on part, and it runs in the order you would follow with a leaky old house.\n\nWalk around and note every problem (**identify**). Judge how bad each one is (**assess severity**). Decide which to fix first, since you cannot do them all today (**prioritize**). Fix it, insure it, or live with it (**respond**). Then step back and look at the whole house, because five small leaks above the same room may be a bigger problem than any one of them suggests (**portfolio view**).\n\nSetting goals comes before this list, and checking whether the approach works comes after it.",
+          "followups": [
+            "What techniques help identify risks?",
+            "What criteria are used to prioritize?",
+            "Why does the portfolio view come last?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.performance-component-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs a chain of cafes.\n\n1. **Identify:** in a workshop, managers list coffee prices, a food-safety scare, and a data breach.\n2. **Assess:** the scare is unlikely but could be ruinous; coffee prices move often, with a medium effect.\n3. **Prioritize:** the scare goes first, since it would strike within hours.\n4. **Respond:** Cub adds kitchen checks and buys liability insurance.\n5. **Portfolio view:** it notices that imported coffee, imported cups, and a loan in euros all get dearer when the dollar weakens. Each looked acceptable alone; together they need attention.",
+          "followups": [
+            "Which responses did Cub choose for food safety?",
+            "How would the heat map show these three risks?",
+            "What should Cub do about the dollar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.performance-component-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Teams tend to stop after step two. They produce a tidy list with ratings and feel that risk has been managed, though not one thing in the company is different. Listing a risk protects nobody. When the loss comes, the list becomes evidence that management knew and did nothing.\n\nSkipping the prioritizing step is costly in another way. With forty risks and no order, attention goes to the ones with the loudest owners. And without the last step, each department reports that its own risks are fine, and no one is placed to see that they would all go wrong on the same day.",
+          "followups": [
+            "What are the five risk responses?",
+            "Who should own the response to a risk?",
+            "How do response costs enter the decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.performance-component-principles.card-plain": 1,
+        "bar-risk-management.performance-component-principles.card-example": 1,
+        "bar-risk-management.performance-component-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.risk-severity",
+      "hash": "6c2f52f97f79",
+      "answers": [
+        {
+          "id": "bar-risk-management.risk-severity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A mosquito bite is very likely and hardly matters. An asteroid strike would matter enormously and hardly ever happens. Neither keeps you awake, because worry takes both halves: a real chance **and** a real cost.\n\nRating a risk on only one half misleads you. So put likelihood on one side of a grid and impact on the other, and mark each risk where it lands. The marks in the \"likely and serious\" corner stand out at once. That grid is the heat map, and its colors are only a way to help a room full of people see the same thing quickly.",
+          "followups": [
+            "What if two risks land in the same cell?",
+            "How is expected loss related to severity?",
+            "Should a rare but ruinous risk be ignored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.risk-severity.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. rates three risks:\n\n| Risk | Likelihood | Impact | On the heat map |\n|---|---|---|---|\n| Freezer breakdown at a store | High | Low | Monitor |\n| Supplier raises prices | Medium | Medium | Monitor |\n| Main warehouse loses power in summer | High | High | Critical |\n\nStore freezers break every month, and people complain about them the most. But each failure costs a few hundred dollars. The warehouse holds the entire season's stock, its power has failed twice in two years, and one long outage would wipe out the summer's profit. That is where Polar spends its money first, on a generator.",
+          "followups": [
+            "How would the generator change the warehouse's rating?",
+            "Which response does buying a generator represent?",
+            "What would put a risk in the \"significant\" cells?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.risk-severity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People are poor judges of danger. They fear whatever happened last or makes the best story, and money follows the fear. Asking the two questions separately, how likely and how bad, slows that down and often moves a dull risk above a dramatic one.\n\nThe map has a trap of its own. A rare event with a huge impact sits in a pale corner marked for monitoring only, and a board that looks just at colors can forget it. If such an event would exceed what the company can absorb, its lenders and employees need it handled whatever the color says.",
+          "followups": [
+            "Which other factors help rank risks?",
+            "What does the heat map leave out?",
+            "How does impact compare with tolerance for a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.risk-severity.card-plain": 1,
+        "bar-risk-management.risk-severity.card-example": 1,
+        "bar-risk-management.risk-severity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.portfolio-view-of-risk",
+      "hash": "e0ecf830f08d",
+      "answers": [
+        {
+          "id": "bar-risk-management.portfolio-view-of-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A friend who pays a mortgage, a car loan, and a credit card each month may find every one of them manageable. Ask what happens if they lose their job, and all three become unmanageable at once. Looking at each bill alone never shows that.\n\nCompanies have the same blind spot, because each department watches its own risks. The question that matters is which of them would go wrong **together**, for the same reason. Several moderate risks with one shared cause behave like a single big one.\n\nIt can work the other way too: some risks offset each other, and then the whole is safer than its parts.",
+          "followups": [
+            "How do I find risks that move together?",
+            "Which ERM component includes the portfolio view?",
+            "Can offsetting risks be left alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.portfolio-view-of-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a $5,000,000 limit on losses from any one cause. Three managers each report a risk within bounds:\n\n- Sales: a housing slump would cut orders and cost $2,000,000.\n- Credit: builders who owe Grizzly might not pay, a loss of $1,500,000.\n- Property: the land Grizzly plans to sell could drop by $2,500,000.\n\nEach is under the limit. But all three come from the same event, a housing slump, and together they cost **$6,000,000**. Grizzly is over its limit, and no single manager could have seen it.",
+          "followups": [
+            "What could Grizzly do to get back under $5,000,000?",
+            "What if the three risks were unrelated?",
+            "Who should put the three reports together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.portfolio-view-of-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies seldom fail from one risk that everyone was watching. More often, several \"acceptable\" ones arrive on the same day: sales drop, customers stop paying, and the bank withdraws the credit line, all because of one downturn. Each department can truthfully say that it stayed within its limit, and the company is insolvent.\n\nIt also saves money. A division hedging euros it will receive, while another hedges euros it will pay, buys two contracts to cancel risks that already cancel each other. Someone who sees both sides can drop the fees.",
+          "followups": [
+            "What is a natural hedge?",
+            "How does the portfolio view relate to risk appetite?",
+            "Who is best placed to take this view?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.portfolio-view-of-risk.card-plain": 1,
+        "bar-risk-management.portfolio-view-of-risk.card-example": 1,
+        "bar-risk-management.portfolio-view-of-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.risk-prioritization-criteria",
+      "hash": "23c9843b02a8",
+      "answers": [
+        {
+          "id": "bar-risk-management.risk-prioritization-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two risks can be equally bad on paper and still not deserve equal attention. These five ask what the rating leaves out. How well can we adjust? How tangled is it? How fast will it hit? How long will it last? Can we get back to normal at all?\n\nSpeed often settles the order. A slow problem lets you change course as you go. A fast one is decided by what you did beforehand, because there is no time to do anything once it starts.\n\nThe criteria are agreed on **before** the ranking, so nobody can choose the test that favors their own project.",
+          "followups": [
+            "Which of the five are about time?",
+            "How is recovery different from persistence?",
+            "Where does prioritizing come in the Performance component?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.risk-prioritization-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. rates two risks the same: a flood at its only bakery, and a slow rise in flour prices.\n\n- **Velocity:** the flood hits in hours; prices creep up over a year.\n- **Persistence:** repairs would take months; higher prices may last for years.\n- **Adaptability:** Kodiak can change recipes and prices, but it has no second bakery.\n- **Recovery:** it can absorb dearer flour, but after months with no output, it might lose its big customers for good.\n\nKodiak ranks the flood first and signs a deal to use a neighbor's ovens in an emergency. Flour prices win on persistence alone, and there is time to deal with them.",
+          "followups": [
+            "What makes a risk complex?",
+            "What if Kodiak had two bakeries?",
+            "Which response is the deal for emergency ovens?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.risk-prioritization-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Budgets run out, so the order decides which risks get handled and which wait. Rank by severity alone and a company may spend this year on a threat that will take ten years to arrive, while a ransomware attack that could stop orders this afternoon waits for next year's money. When it comes, customers go elsewhere and staff sit idle, and by then no budget can buy back the time.\n\nAgreed criteria also protect against office politics. Without them, the order tends to reflect who argued best in the meeting.",
+          "followups": [
+            "Should velocity count more than the others?",
+            "Who sets the criteria in advance?",
+            "What comes after the ranked list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.risk-prioritization-criteria.card-plain": 1,
+        "bar-risk-management.risk-prioritization-criteria.card-example": 1,
+        "bar-risk-management.risk-prioritization-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.velocity-persistence-recovery",
+      "hash": "ba295fd50780",
+      "answers": [
+        {
+          "id": "bar-risk-management.velocity-persistence-recovery.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take a broken leg. How suddenly did it happen? In a second: that is **velocity**. How many weeks until you can walk normally? That is **persistence**. Will you be able to walk normally again at all? That is **recovery**.\n\nIn ordinary speech, \"recovery\" often means the time it takes, as in \"a six-week recovery\". COSO uses the word more narrowly, for whether you have what it takes to get back. The length of time belongs to persistence, because the risk is still affecting you until you are back.\n\nSo a question that asks \"how long\" is about persistence.",
+          "followups": [
+            "What are the other two criteria?",
+            "Can a risk have high persistence and good recovery?",
+            "Which criterion matters most for a cyberattack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.velocity-persistence-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "A fire damages Panda Industries' main tent factory. Its plan says about the risk:\n\n- Production would stop **within an hour**. Velocity is high.\n- Output would stay below its tolerance for **about seven months** while the plant is rebuilt. That is persistence.\n- Panda has insurance, a second site, and loyal customers, so it **can** return to normal. That is recovery, and here it is strong.\n\nSuppose instead that Panda had no insurance and one site. The fire would arrive just as fast, but Panda might never get back within tolerance. Recovery is what changed.",
+          "followups": [
+            "How could Panda shorten the seven months?",
+            "How does insurance affect recovery?",
+            "What does \"return to tolerance\" mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.velocity-persistence-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of the three calls for different spending. If a risk strikes fast, money belongs in prevention and backups in place beforehand. If it lingers, the need is for cash or credit to get through the slow months. If the company might never come back, it should think about avoiding the activity.\n\nBlur them and the plan covers the wrong thing. A team that says \"recovery is good, about seven months\" may convince the board that all is well, when nobody has asked how the payroll will be met for those seven months. Many firms that could have rebuilt ran out of money first.",
+          "followups": [
+            "How does a credit line help with persistence?",
+            "Which risks are slow to arrive but long-lasting?",
+            "How do these criteria feed into risk responses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.velocity-persistence-recovery.card-plain": 1,
+        "bar-risk-management.velocity-persistence-recovery.card-example": 1,
+        "bar-risk-management.velocity-persistence-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.five-risk-responses",
+      "hash": "996946cc4a00",
+      "answers": [
+        {
+          "id": "bar-risk-management.five-risk-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say the forecast gives a chance of rain on your picnic. You can go anyway and not worry (**accept**). You can cancel (**avoid**). You can bring a tent (**reduce**). You can book a venue that refunds you if it rains (**share**). Or you can see that everyone else has canceled, the park is empty, and it is a good day to sell umbrellas (**pursue**).\n\nThe last one surprises people. Risk is not only something to defend against. When the reward is good enough and the danger is within what you are willing to bear, taking more of it is a sensible choice.",
+          "followups": [
+            "How do I tell accept from pursue?",
+            "Can a company combine two responses?",
+            "What factors guide the choice of response?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.five-risk-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells bicycles and looks at five risks in turn:\n\n- Pens and paper cost a bit more some months. It does nothing: **accept**.\n- A plan to rent out electric scooters could bring lawsuits. It drops the plan: **avoid**.\n- Riders have been hurt by faulty brakes. It tests every brake: **reduce**.\n- A fire could destroy its shop. It buys insurance: **share**.\n- Cargo bikes are new and unproven but selling fast. It doubles production, knowing it may be left with stock: **pursue**.\n\nWhat Bear **does** names the response, whatever the risk is.",
+          "followups": [
+            "Why is insurance not \"reduce\"?",
+            "What if the brake tests are too expensive?",
+            "When would Bear stop pursuing cargo bikes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.five-risk-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the full list in mind, managers reach for the response they know. Controllers add controls, insurance managers buy policies, and cautious executives cancel things. A company can end up paying $50,000 a year to control a risk worth $5,000, when accepting it was the sound answer.\n\nNaming the response also forces a decision. \"We are aware of the risk\" is not on the list. If the company means to accept it, someone has to say so, and say that it is within appetite. Otherwise it has been accepted by default, by people who had no authority to accept it, and the owners find out afterward.",
+          "followups": [
+            "Who has the authority to accept a risk?",
+            "How are the costs of responses compared?",
+            "What happens after a response is chosen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.five-risk-responses.card-plain": 1,
+        "bar-risk-management.five-risk-responses.card-example": 1,
+        "bar-risk-management.five-risk-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.naming-risk-responses",
+      "hash": "b8bd9bfdf995",
+      "answers": [
+        {
+          "id": "bar-risk-management.naming-risk-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the company **does about the activity**.\n\nDoes it quit the activity? Then the risk goes away with it: **avoid**. Does it carry on but act to make trouble rarer or smaller? **Reduce**. Does it carry on and pay someone else to stand behind part of the loss? **Share**. Does it carry on and change nothing, on purpose? **Accept**.\n\nThe words \"on purpose\" matter for the last one. Doing nothing because the risk is small enough is a decision. Doing nothing because nobody noticed is not a response at all.",
+          "followups": [
+            "What would \"pursue\" look like here?",
+            "Is outsourcing a way to share or reduce?",
+            "Can one action count as two responses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.naming-risk-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. ships glass lamps, and some break on the way. Watch how four actions differ, though the risk stays the same:\n\n- It stops selling glass lamps: **avoid**.\n- It switches to thicker boxes: **reduce**, since fewer will break.\n- It pays the shipper for coverage that refunds broken lamps: **share**. Just as many break, but someone else bears the cost.\n- It looks at the $900 a year of breakage, decides that is fine, and moves on: **accept**.\n\nThe second and third are the pair people mix up. Thicker boxes change how often it happens; coverage changes who pays.",
+          "followups": [
+            "Which response is cheapest at $900 a year?",
+            "What if Koala used both boxes and coverage?",
+            "What would make \"accept\" the wrong choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.naming-risk-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The names tell a board what protection it really has. \"We have dealt with the fire risk\" could mean sprinklers or a policy. With sprinklers, a fire is less likely but would still cost the full amount. With a policy, a fire is just as likely but the money comes back, months later, and the customers may not.\n\nA board that hears only \"dealt with\" may assume both and approve a strategy that leans on protection the company does not own. The gap shows up on the worst possible day, and employees and lenders are the ones standing in it.",
+          "followups": [
+            "What residual risk is left after buying insurance?",
+            "How does a hedge fit into these categories?",
+            "How is a response's cost weighed against its benefit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.naming-risk-responses.card-plain": 1,
+        "bar-risk-management.naming-risk-responses.card-example": 1,
+        "bar-risk-management.naming-risk-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.insurance-as-a-response",
+      "hash": "ffee5fda0509",
+      "answers": [
+        {
+          "id": "bar-risk-management.insurance-as-a-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Insuring your house does not make it less likely to burn, and the house is still there to burn. What has changed is who pays. You trade a big, uncertain loss for a small, certain payment, and the insurer takes the other side.\n\nHedging and outsourcing work the same way: a bank takes the swing in the exchange rate, or a specialist runs the warehouse and answers for what goes wrong in it.\n\nThe word is \"share\" and not \"hand over\" because you always keep something: the deductible, the hassle, the reputation, and the chance that the other party does not pay.",
+          "followups": [
+            "What risk is left if the insurer fails?",
+            "Is a futures contract also sharing risk?",
+            "Why pay a premium higher than the expected loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.insurance-as-a-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. makes canned soup and hires a trucking firm to deliver it. The contract says the trucker pays for any load it damages.\n\nGrizzly has **shared** the risk of damaged loads. The fee it pays includes something for the trucker's promise.\n\nIt still has some risk left. If a truck of soup arrives late and spoiled, the trucker pays for the soup, but the supermarket blames Grizzly and may stop ordering. Had Grizzly fitted its own trucks with better cooling, that would have been **reduce**. Had it stopped delivering and sold only from its factory, that would have been **avoid**.",
+          "followups": [
+            "How could Grizzly lower the risk of losing the supermarket?",
+            "What if the trucker goes out of business?",
+            "Is outsourcing always cheaper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.insurance-as-a-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies that think a risk is \"gone\" stop watching it. Then the claim is denied because a condition in the policy was not met, or the outsourcing firm loses the customer data, and the regulator and the customers come to the company whose name was on the form. A contract can move the cost. It rarely moves the blame.\n\nSeeing that it is only shared leads to better questions beforehand: what is the deductible, what is excluded, can the other party really pay, and who tells our customers? Asked after the loss, they cost far more.",
+          "followups": [
+            "What should management keep monitoring after insuring?",
+            "How does insurance cap the largest possible loss?",
+            "Does sharing a risk change its likelihood?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.insurance-as-a-response.card-plain": 1,
+        "bar-risk-management.insurance-as-a-response.card-example": 1,
+        "bar-risk-management.insurance-as-a-response.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.expected-cost-of-a-response",
+      "hash": "ce622dd273d8",
+      "answers": [
+        {
+          "id": "bar-risk-management.expected-cost-of-a-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Over many years, a 5% yearly chance of losing $1,000,000 works out to $50,000 a year on average. That is the price of doing nothing, even though most years cost nothing at all.\n\nThe control costs $20,000 every year for certain, and it does not end the problem. A 2% chance remains, which averages $20,000 a year. So living with the control costs $40,000 a year in all.\n\nPeople like to compare the $20,000 fee with the $50,000 and stop. That forgets the part of the risk that stays after you have paid.",
+          "followups": [
+            "What if the control cost $35,000 a year?",
+            "Is expected cost the only thing to consider?",
+            "How would insurance be added to this comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.expected-cost-of-a-response.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost of accepting.** Likelihood × impact: 5% × $1,000,000 = $50,000 a year.\n2. **Loss still expected with the control.** 2% × $1,000,000 = $20,000.\n3. **Add what the control costs.** $20,000 + $20,000 = $40,000.\n4. **Compare.** $50,000 - $40,000 = $10,000 a year in favor of the **control**.\n\nThe two amounts of $20,000 are different things: one is the bill for the control, the other is the average loss it fails to prevent. The usual slip is to count only one of them, which gives $20,000 and makes the control look three times as good as it is, with a saving of $30,000.",
+          "followups": [
+            "What is the most the control could be worth?",
+            "What if it cut the chance only to 4%?",
+            "What is the largest loss left after the control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.expected-cost-of-a-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Security and safety teams have to win money from people who see only the bill. \"It costs $20,000 and might prevent something\" loses that argument every year, until the loss comes. Putting a number on doing nothing, $50,000 a year, shows that the free choice is the expensive one.\n\nThe same math stops overspending. If a consultant offers a $60,000 system that removes the risk entirely, it would cost more than the risk itself, on average. Without the figures, fear signs the contract, and money that could have gone to a worse exposure is gone.",
+          "followups": [
+            "When is a response worth more than it costs?",
+            "How reliable are the likelihood estimates?",
+            "Why would a company pick a costlier response?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.expected-cost-of-a-response.card-plain": 1,
+        "bar-risk-management.expected-cost-of-a-response.card-steps": 1,
+        "bar-risk-management.expected-cost-of-a-response.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.why-insure-at-higher-cost",
+      "hash": "1b55f5212a6d",
+      "answers": [
+        {
+          "id": "bar-risk-management.why-insure-at-higher-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On average, insurance loses you money. The insurer has staff to pay and a profit to make, so it charges more than it expects to pay out. If averages were all that mattered, nobody would buy it.\n\nBut you do not live through the average. You live through one actual year, and in that year your house either burns or it does not. If burning would ruin you, a sure, bearable cost beats a small chance of ruin.\n\nA company thinks the same way. What it buys is a ceiling on how bad things can get, and it pays a bit extra for that.",
+          "followups": [
+            "When does self-insuring make sense?",
+            "How does a deductible affect the cost and the cap?",
+            "What is the difference between tolerance and capacity here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.why-insure-at-higher-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. faces a 1% yearly chance of a $10,000,000 lawsuit. The expected loss is $100,000 a year. Insurance that covers everything above $250,000 costs $140,000.\n\nOn average, Kodiak is worse off with the policy. But the company has only $3,000,000 of cash and could not survive a $10,000,000 loss. With the policy, its worst case is $250,000, plus the premium.\n\nA larger firm with $900,000,000 of cash might skip the same policy and be right to. The risk is identical; what each one can bear is not.",
+          "followups": [
+            "What part of the loss does Kodiak still expect?",
+            "Could Kodiak reduce the chance and pay less?",
+            "What if the premium rose to $300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.why-insure-at-higher-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who chooses only the lowest expected cost will cancel the insurance, save money for ten years in a row, and look clever. In the eleventh year, one event takes the company down. The savings came from selling off the one thing that kept the lenders, employees, and owners safe from ruin.\n\nThe point cuts both ways. If a possible loss is small enough to absorb, such as a broken laptop or a dented van, there is nothing to cap, and paying an insurer's markup year after year is waste. What decides is whether the company could bear the worst case.",
+          "followups": [
+            "How do companies set a limit for a single loss?",
+            "Can a control and insurance be combined?",
+            "Why does an insurer charge less to well-protected companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.why-insure-at-higher-cost.card-plain": 1,
+        "bar-risk-management.why-insure-at-higher-cost.card-example": 1,
+        "bar-risk-management.why-insure-at-higher-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.esg-risk-categories",
+      "hash": "6ac5e45ce4f7",
+      "answers": [
+        {
+          "id": "bar-risk-management.esg-risk-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who or what is on the other side of the problem.\n\nIf it is the natural world, such as water, air, or the climate, it is **environmental**. If it is people, such as workers, customers, or neighbors, it is **social**. If it is how the company is run at the top, such as who sits on the board, how they are paid, or whether bribes are allowed, it is **governance**.\n\nData privacy is the one that surprises people. It feels like technology, but the harm falls on customers, so it is social. Executive pay involves people too, but the issue is who approves it and why, which is governance.",
+          "followups": [
+            "Where does board independence belong?",
+            "How might these risks affect the financial statements?",
+            "What did COSO publish about ESG risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.esg-risk-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. bottles spring water. Its risk list includes:\n\n- Its main spring is running low after three dry years: **environmental**.\n- A contractor at its plant has been accused of underpaying workers: **social**.\n- Four of its seven directors are relatives of the chief executive: **governance**.\n\nA single event can touch more than one group. If a manager bribed an inspector to hide a spill, the spill itself is environmental, and the bribe is a governance failure. Each is sorted by what went wrong, so Polar would list and handle them separately.",
+          "followups": [
+            "How would Polar rate the severity of the dry spring?",
+            "Which response fits the contractor problem?",
+            "Who at Polar should oversee these risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.esg-risk-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The letters send a risk to people who can deal with it: water to operations, pay practices to human resources, board makeup to the directors. Put data privacy down as \"just IT\" and nobody thinks about the customers, the lawsuits, or the lost trust until the breach is in the news.\n\nCalling them ESG can also make them sound optional, a matter of public image. They cost real money. A bottler without water has assets that are worth less, a firm with a bribery case pays fines, and investors who were told nothing about either have bought something riskier than they thought.",
+          "followups": [
+            "How are ESG risks prioritized with other risks?",
+            "What financial impacts can environmental risks have?",
+            "Is the SEC's climate disclosure rule in effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.esg-risk-categories.card-plain": 1,
+        "bar-risk-management.esg-risk-categories.card-example": 1,
+        "bar-risk-management.esg-risk-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.esg-in-erm",
+      "hash": "5c64c8774aaf",
+      "answers": [
+        {
+          "id": "bar-risk-management.esg-in-erm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A flood that closes your factory costs the same whether you call it a \"climate risk\" or a \"supply risk\". It draws on the same budget, threatens the same goals, and competes for the same managers' attention. So it belongs on the same list, rated by the same yardstick.\n\nIf it sits on a separate list, kept by a separate team, no one can say whether it matters more or less than a cyberattack or a price war.\n\nThe guidance adds help on spotting and rating these risks. It does not add a new machine to run them through.",
+          "followups": [
+            "What does each ERM component do for ESG risks?",
+            "Why can ESG risks be harder to assess?",
+            "How are ESG risks reported to stakeholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.esg-in-erm.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries grows bamboo in one valley. It used to have a sustainability team with its own report, which listed \"drought\" and rated it \"a concern\".\n\nNow the drought goes through the regular process. It is scored for likelihood and impact like everything else: high, with $4,000,000 of sales at stake. That puts it above a currency risk that had been getting all the attention. Panda leases land in a second region, sets a water target, and reports progress to the board each quarter with its other top risks.\n\nNothing about the drought changed. It was finally being compared with something.",
+          "followups": [
+            "Which response is leasing land in a second region?",
+            "Which component covers checking the water target?",
+            "How would the drought fit a portfolio view?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.esg-in-erm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A separate ESG report often ends up as a glossy page that no decision ever touches. The board reads it, approves it, and moves on to \"the real risks\". Then new rules make the coal plant unusable, or a supplier's child labor hits the news, and the write-down comes as a surprise to directors who had been told about it in the wrong document.\n\nBringing these risks into one process also keeps them honest in the other direction. A fashionable issue with little effect on the company has to earn its place by the same measures, so money is not spent for show.",
+          "followups": [
+            "What is the board's role in ESG risk?",
+            "Which ESG risks can impair assets?",
+            "Does COSO prescribe an ESG reporting standard?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.esg-in-erm.card-plain": 1,
+        "bar-risk-management.esg-in-erm.card-example": 1,
+        "bar-risk-management.esg-in-erm.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.futures-price-hedge",
+      "hash": "9242d3623cef",
+      "answers": [
+        {
+          "id": "bar-risk-management.futures-price-hedge.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Agreeing on a price ahead of time cuts both ways. If you book a hotel at $60 a night, no refunds, and the rate later drops to $52, you still pay $60. If it had jumped to $90, you would have been glad.\n\nThe company did the same with oil. It wanted to know its cost, and it got that: $60, no matter what. The $8 is not a sign that the hedge failed. It is what it turned out to cost, this time, to be free of the worry that oil might go to $90.",
+          "followups": [
+            "How could the company keep the benefit of lower prices?",
+            "What if the price had risen to $70?",
+            "Is a hedge the same as a bet on prices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.futures-price-hedge.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What it pays in the market:** $52 a barrel.\n2. **What the futures do.** The company agreed to buy at $60, and oil is worth $52, so the contracts lose $60 - $52 = $8 a barrel.\n3. **Add the two.** $52 + $8 = **$60**, the locked-in price.\n\nRun it the other way to see that it always lands there. At $70, the company pays $70, gains $10 on the futures, and is again at $60.\n\nThe usual slip is to answer $52, as if the hedge disappears when it is no longer wanted, or $44, by treating the $8 as a gain.",
+          "followups": [
+            "What would the total be for 10,000 barrels?",
+            "Who gains when the futures lose $8?",
+            "How would an option have turned out here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.futures-price-hedge.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who hedges and then watches the price fall gets blamed for \"losing $8 a barrel\". If the next manager learns from that and stops hedging, the company is left open to the price spike that would wreck its budget, and an airline or a trucking firm can go under on fuel alone.\n\nJudge the hedge by what it was for. The company could set its own prices, plan its cash, and promise its bank a result because the cost was known. Buyers of the company's stock should ask whether it hedges its needs, not whether it guessed the price right.",
+          "followups": [
+            "How much of its needs should a company hedge?",
+            "What is market risk?",
+            "How does an option differ from a futures contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.futures-price-hedge.card-plain": 1,
+        "bar-risk-management.futures-price-hedge.card-steps": 1,
+        "bar-risk-management.futures-price-hedge.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.fixed-or-variable-borrowing",
+      "hash": "88b4f4a08587",
+      "answers": [
+        {
+          "id": "bar-risk-management.fixed-or-variable-borrowing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you think rents are about to climb, you sign a long lease at today's price. A fixed-rate loan is that lease: whatever the market does, your cost stays put.\n\nWhat if you already have a loan whose rate floats? You could repay it and take a new one, but that brings fees and paperwork. A **swap** is a side deal with a bank instead. The bank sends you the floating rate, which covers your loan, and you send the bank a fixed rate. The loan stays where it is, and your cost behaves as if it were fixed.\n\nIf you expect rates to fall, you want to float.",
+          "followups": [
+            "What if my forecast about rates is wrong?",
+            "What does synthetic fixed-rate debt mean?",
+            "How do a cap and a swap compare here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.fixed-or-variable-borrowing.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has a $5,000,000 bank loan at a variable rate, now 6%. Its treasurer expects rates to rise and signs a swap: Bear pays a fixed rate and receives the variable one. If rates climb by two points, the loan costs Bear $100,000 more a year, and the swap pays it $100,000 more. The two cancel.\n\nCub Co. has the opposite problem. It owes $5,000,000 at a fixed 8% and expects rates to drop. It takes the reverse swap, receiving fixed and paying variable, so its cost will follow the market down. If rates rise instead, Cub's cost rises with them.",
+          "followups": [
+            "How is Bear's net fixed cost worked out?",
+            "What is the risk in Cub's swap?",
+            "Why not simply refinance either loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.fixed-or-variable-borrowing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On a $10,000,000 floating loan, each extra point of interest costs $100,000 a year. A company with thin profits can go from meeting its loan covenants to breaking them without losing a single customer, purely because rates moved.\n\nGetting the direction of the swap backward is the disaster to avoid. A borrower with floating debt who takes the receive-fixed swap now pays the floating rate twice, so a rise in rates hurts it double. It believes it is protected, and the lender's next letter is how it finds out.",
+          "followups": [
+            "How does a collar limit this risk?",
+            "Which measures would rising interest harm?",
+            "Should a company fix all of its debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.fixed-or-variable-borrowing.card-plain": 1,
+        "bar-risk-management.fixed-or-variable-borrowing.card-example": 1,
+        "bar-risk-management.fixed-or-variable-borrowing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.pay-fixed-swap-cost",
+      "hash": "612ebcfed017",
+      "answers": [
+        {
+          "id": "bar-risk-management.pay-fixed-swap-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow the floating rate and you will see it leave. The company owes SOFR to its lender and receives SOFR from the swap, so that part passes straight through. Whether SOFR is 1% or 10%, it goes out one door and comes in the other.\n\nWhat stays is fixed: the 1.5% the lender adds on top, and the 4% paid on the swap. Together, 5.5%.\n\n\"Synthetic\" means built from parts. The loan is still a floating-rate loan. Put it beside the swap, and the pair acts just like a fixed-rate loan at 5.5%.",
+          "followups": [
+            "Why does the 1.5% spread not cancel?",
+            "What if SOFR drops to 1%?",
+            "Why not just refinance into a fixed-rate loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.pay-fixed-swap-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Write down what it pays.** SOFR + 1.5% on the loan, and 4% on the swap.\n2. **Write down what it receives.** SOFR on the swap.\n3. **Net them.** SOFR + 1.5% + 4% - SOFR = **5.5%**. The SOFR terms cancel.\n4. **Test it with a number.** If SOFR is 3%: 4.5% + 4% - 3% = 5.5%. If SOFR is 6%: 7.5% + 4% - 6% = 5.5%.\n\nA cost that does not move is fixed, so the debt is now **synthetic fixed-rate debt**. The usual slip is to answer 4%, the swap's fixed rate, and forget the 1.5% spread, which the swap does not cover.",
+          "followups": [
+            "What would the reverse swap do to a fixed loan?",
+            "When does this swap turn out to be a bad deal?",
+            "How is the yearly settlement computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.pay-fixed-swap-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A treasurer who tells the board \"we have locked in 4%\" has understated the cost by 1.5 points, which on a $20,000,000 loan is $300,000 a year. Prices and dividends set on that figure will be wrong for as long as the loan runs.\n\nReading the swap as a separate investment causes other mistakes. When rates drop, the swap shows a loss, and someone may want to sell out of it. But the loan has become cheaper by the same amount. Dropping one half of the pair leaves the company floating again, just after it paid to get out.",
+          "followups": [
+            "How is a swap like this accounted for?",
+            "What does the company give up with the swap?",
+            "Would a cap have been a better choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.pay-fixed-swap-cost.card-plain": 1,
+        "bar-risk-management.pay-fixed-swap-cost.card-steps": 1,
+        "bar-risk-management.pay-fixed-swap-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.swap-net-settlement",
+      "hash": "495a3ef01a9a",
+      "answers": [
+        {
+          "id": "bar-risk-management.swap-net-settlement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two sides owe each other interest on the same imaginary $10,000,000. The company owes 4% of it and is owed 5% of it. Sending both amounts across would be pointless, so the side that owes more just pays the difference: one percent.\n\nThe $10,000,000 itself is only a measuring stick. Nobody lends it, and nobody pays it back, which is why it is called **notional**. It exists so that a percentage can be turned into dollars.\n\nBecause the company agreed to pay fixed, it comes out ahead whenever the floating rate is above 4%.",
+          "followups": [
+            "What happens if SOFR is 3%?",
+            "What if the swap settles every quarter?",
+            "How does this payment affect the loan's cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.swap-net-settlement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What the company owes.** 4% × $10,000,000 = $400,000.\n2. **What it is owed.** 5% × $10,000,000 = $500,000.\n3. **Net the two.** $500,000 - $400,000 = **$100,000 received**.\n\nThe quicker way is to net the rates first: (5% - 4%) × $10,000,000 = $100,000.\n\nThe direction is where people slip. The company **pays** fixed and **receives** floating, so a floating rate above the fixed one brings money in. Had SOFR been 3.5%, it would pay (4% - 3.5%) × $10,000,000 = $50,000. The $100,000 is not a windfall either, if the company has a floating loan: the loan cost it that much more this year.",
+          "followups": [
+            "At what SOFR is the settlement zero?",
+            "What would a six-month settlement be?",
+            "Which borrower would want the opposite swap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.swap-net-settlement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Headlines about \"trillions of dollars of swaps\" quote notional amounts, and they scare people for the wrong reason. What a company can lose on this contract in a year depends on the gap between two rates, not on $10,000,000. A reader who takes the notional for debt will think the company owes far more than it does.\n\nSmall gaps still add up. Get the direction wrong in a budget, and the plan expects $100,000 in when $100,000 is going out, a $200,000 hole in the cash forecast that will have to be borrowed at short notice.",
+          "followups": [
+            "What if SOFR fell below 4% next year?",
+            "What risk remains if the other party cannot pay?",
+            "How do I combine the swap with a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.swap-net-settlement.card-plain": 1,
+        "bar-risk-management.swap-net-settlement.card-steps": 1,
+        "bar-risk-management.swap-net-settlement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.interest-rate-cap-cost",
+      "hash": "40c0b3f5ceb3",
+      "answers": [
+        {
+          "id": "bar-risk-management.interest-rate-cap-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cap is insurance against high rates. You pay a premium. If the market rate goes above the limit, the seller hands you the excess, so your cost stops climbing. If it stays low, the insurance pays nothing and you simply enjoy the low rate.\n\nHere the market went to 6%, two points over the 4% limit, and the seller pays those two points. So the market part of the cost is stuck at 4%. Add the 2% that the lender charges on top and the 0.5% premium, and you get 6.5%. That is the most this loan can ever cost, however high rates go.",
+          "followups": [
+            "What is the cost if SOFR falls to 2%?",
+            "When would a swap have been cheaper?",
+            "How could the company lower the premium?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.interest-rate-cap-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest on the loan.** 6% + 2% = 8%.\n2. **What the cap pays.** SOFR less the cap rate: 6% - 4% = 2%.\n3. **The premium,** paid either way: 0.5%.\n4. **All-in cost.** 8% - 2% + 0.5% = **6.5%**.\n\nA quick check: once SOFR is above the cap, the cost is always cap rate + spread + premium, or 4% + 2% + 0.5% = 6.5%.\n\nTwo slips: leaving out the premium (6%), and comparing the cap rate with the loan's full 8% to get a 4% payment. The cap is written on SOFR alone, so the lender's 2% spread is not part of the comparison.",
+          "followups": [
+            "What if SOFR were exactly 4%?",
+            "What is the dollar payment on a $10,000,000 loan?",
+            "How would selling a floor change this cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.interest-rate-cap-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Caps suit a borrower who can live with today's rate but would be sunk by a much higher one. A builder with a floating loan can tell its bank that interest will never go above 6.5%, and price its houses on that.\n\nThe trouble comes from forgetting what the premium buys. In calm years the cap pays nothing, someone calls it a waste, and it is not renewed. Or the finance team quotes the ceiling as 4%, forgetting the spread and the premium. The budget is then 2.5 points short, and the cash to cover the gap was never set aside.",
+          "followups": [
+            "How does a cap differ from a swap?",
+            "What is a zero-cost collar?",
+            "When is paying for a cap not worth it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.interest-rate-cap-cost.card-plain": 1,
+        "bar-risk-management.interest-rate-cap-cost.card-steps": 1,
+        "bar-risk-management.interest-rate-cap-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.interest-rate-collar",
+      "hash": "780b1a9a6758",
+      "answers": [
+        {
+          "id": "bar-risk-management.interest-rate-collar.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A borrower wants a ceiling on its rate, but the ceiling costs money. So it offers something in exchange: \"If rates fall below a certain point, you keep the savings, not me.\"\n\nNow it has a ceiling above and a floor below, and its rate can move only between the two, like a head in a collar. The money it gets for giving up the savings pays for the ceiling, sometimes all of it.\n\nIt is a fair trade for someone who fears high rates more than they hope for very low ones. But free up front does not mean free: the price is paid if rates drop.",
+          "followups": [
+            "When does a collar turn out worse than a cap?",
+            "What makes a collar \"zero-cost\"?",
+            "How is a collar different from a swap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.interest-rate-collar.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a $10,000,000 loan at SOFR + 1%. It buys a 6% cap and sells a 3% floor, and the two premiums cancel.\n\n- **SOFR at 8%:** the loan costs 9%, the cap pays 2%, so Grizzly pays 7%.\n- **SOFR at 5%:** neither one pays. Grizzly pays 6%.\n- **SOFR at 1%:** the loan costs 2%, but Grizzly owes the floor's buyer 3% - 1% = 2%, so it pays 4%.\n\nIts cost can never leave the range of 4% to 7%. With SOFR at 1%, an unhedged rival pays only 2%, and Grizzly pays $200,000 a year more for having been protected.",
+          "followups": [
+            "What would a swap have cost at each rate?",
+            "What if Grizzly had bought only the cap?",
+            "How would a lower floor change the deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.interest-rate-collar.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Zero-cost\" is a tempting phrase, and it hides the risk that borrowers of this kind have been hurt by. When rates collapse, usually in a recession, sales are falling too. That is just when a company needs the relief of cheap interest, and the collar sends that relief to the bank.\n\nA treasurer who sold the floor without explaining it will have a hard meeting with the owners. The product is reasonable when the company has thought about both ends. What goes wrong is approving the ceiling and not noticing that something was sold to pay for it.",
+          "followups": [
+            "How does the floor's rate affect its premium?",
+            "Who might want to buy the floor?",
+            "What should a board ask before approving a collar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.interest-rate-collar.card-plain": 1,
+        "bar-risk-management.interest-rate-collar.card-example": 1,
+        "bar-risk-management.interest-rate-collar.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.currency-option-outcome",
+      "hash": "071e339381e8",
+      "answers": [
+        {
+          "id": "bar-risk-management.currency-option-outcome.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An option is a right you may ignore. The company bought the right to sell its euros at $1.10. When the market offered $1.20, using that right would have been silly, so it threw the option away and took the better price.\n\nIt is out the $2,000 it paid for the right, and that is all. Had the euro crashed to $0.90, the same right would have been precious.\n\nA forward contract would have cost nothing up front, but it is a promise, not a right. The company would have had to sell at the agreed rate and watch the extra dollars go to the bank.",
+          "followups": [
+            "What if the euro had fallen to $1.00?",
+            "When does the option beat a forward?",
+            "What is the least this company could receive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.currency-option-outcome.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the two rates.** The option lets it sell at $1.10; the market pays $1.20. The market is better, so the option **lapses**.\n2. **Sell in the market.** 100,000 × $1.20 = $120,000.\n3. **Work out the premium.** 100,000 × $0.02 = $2,000, already paid whether or not the option is used.\n4. **Net.** $120,000 - $2,000 = **$118,000**.\n\nThe usual slips are using the $1.10 rate out of habit, which gives $108,000 after the premium, and leaving out the premium because the option was never used. The $108,000 is still worth knowing: it is the least the company could have received.",
+          "followups": [
+            "At what euro rate is the option worth using?",
+            "What would a forward at $1.09 have given?",
+            "How would this work for a euro payable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.currency-option-outcome.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An exporter with thin margins can lose its whole profit on a sale between shipping the goods and being paid. The choice of tool decides what happens next. A forward gives certainty. An option gives a floor and leaves the upside open, for a fee.\n\nThe difference counts most when the sale itself is uncertain. If the customer cancels, an option can simply be dropped. A forward still has to be honored, and the company may have to buy €100,000 at a painful price to deliver them. Those who saved the $2,000 can end up losing far more.",
+          "followups": [
+            "What is currency risk?",
+            "Why do options cost a premium and forwards do not?",
+            "Could a natural hedge replace this option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.currency-option-outcome.card-plain": 1,
+        "bar-risk-management.currency-option-outcome.card-steps": 1,
+        "bar-risk-management.currency-option-outcome.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.natural-hedge",
+      "hash": "e449c3a57bf1",
+      "answers": [
+        {
+          "id": "bar-risk-management.natural-hedge.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you are paid in pesos and also pay your rent in pesos, a falling peso does not trouble you much. Your income shrinks in dollars, and so does your rent.\n\nA company can arrange its business the same way, by spending money in the currency it earns. What it loses on one side, it gains on the other, and only the leftover amount is exposed. No bank is involved and no premium is paid.\n\nIt is called natural because the protection comes from how the business itself is set up, not from a contract bought to cancel the risk.",
+          "followups": [
+            "What part of the exposure is left over?",
+            "How does a loan in euros create a natural hedge?",
+            "What are the drawbacks of a natural hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.natural-hedge.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a U.S. company, sells €5,000,000 of furniture a year in Germany. If the euro falls from $1.10 to $1.00, those sales bring in $500,000 less.\n\nKodiak moves its assembly work to a plant in Portugal that costs €4,000,000 a year. Now a falling euro also makes that plant $400,000 cheaper in dollars. Only the difference, €1,000,000, is still exposed, so the same drop costs Kodiak $100,000 instead of $500,000.\n\nIf it wants to cover the last €1,000,000, it can use a forward contract, at a fifth of the size it would have needed before.",
+          "followups": [
+            "What if the euro rises instead?",
+            "What new risks does the Portuguese plant bring?",
+            "What if the plant cost more than the sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.natural-hedge.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forwards and options last for months. A natural hedge lasts as long as the business is arranged that way, so it can protect against a currency that slides for years, which contracts seldom do.\n\nIt also shows where a company is already covered. A treasurer who sees only the euro sales, and not the euro costs in another division, will buy forwards for an exposure that is not there. That does not reduce risk. It creates a new one, because now a **rise** in the euro loses money, and the company has paid fees for the privilege.",
+          "followups": [
+            "How does this relate to the portfolio view of risk?",
+            "When is a forward contract better?",
+            "Does a natural hedge remove all currency risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.natural-hedge.card-plain": 1,
+        "bar-risk-management.natural-hedge.card-example": 1,
+        "bar-risk-management.natural-hedge.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.liquidity-risk-defenses",
+      "hash": "e44b2db29b1c",
+      "answers": [
+        {
+          "id": "bar-risk-management.liquidity-risk-defenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can be well off and still unable to pay this month's rent, if everything you own is tied up in a house. Companies get caught the same way: profitable, with plenty of assets, and no cash on Friday.\n\nThe four defenses answer four questions. Do we have money set aside? (a reserve) Can we borrow without having to ask in a crisis? (a credit line arranged earlier) Will we see the shortage coming? (forecasting) What could we sell this week without giving it away? (assets that sell easily)\n\nThe credit line has to come **before** the trouble. Banks lend umbrellas when it is sunny.",
+          "followups": [
+            "How much cash should a company keep?",
+            "Is a profitable company safe from liquidity risk?",
+            "Which assets sell quickly without much loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.liquidity-risk-defenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells garden furniture. Its cash forecast shows a $400,000 shortfall in February, because it builds stock all winter and is not paid until May.\n\nBecause it looked ahead in October, it has choices. It keeps $100,000 in reserve, sells $50,000 of Treasury bills, and plans to draw $250,000 on its revolving credit line, to be repaid in May.\n\nA competitor with the same business and no forecast discovers the gap in the last week of January. It has no credit line, no bank will rush, and it sells its delivery vans for half their value to make payroll.",
+          "followups": [
+            "What if Cub's credit line were canceled?",
+            "How could Cub collect from customers sooner?",
+            "What does it cost to keep an unused credit line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.liquidity-risk-defenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can lose money for years and survive, but one missed payroll or loan payment can end it in a week. Suppliers hear about it and demand cash up front, lenders call their loans, and good staff leave. The assets then go at fire-sale prices, and owners who had a sound business get almost nothing.\n\nForecasting is the cheapest of the four and the one most often skipped. The others cost something: idle cash earns little, and credit lines carry fees. Knowing how large a gap could open, and when, tells a company how much of that protection it really needs.",
+          "followups": [
+            "How does liquidity risk differ from being insolvent?",
+            "Which ratios warn of liquidity trouble?",
+            "How does working capital policy affect liquidity risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.liquidity-risk-defenses.card-plain": 1,
+        "bar-risk-management.liquidity-risk-defenses.card-example": 1,
+        "bar-risk-management.liquidity-risk-defenses.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.swot-internal-external",
+      "hash": "b320f4efdf10",
+      "answers": [
+        {
+          "id": "bar-risk-management.swot-internal-external.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions place any item. **Is it about us or about the world around us?** Then: **does it help or hurt?**\n\nA quick way to answer the first one: if the company vanished tomorrow, would this still be there? The new competitor and the new regulation would, so they are external. The old machines and the special technology would go with the company, so they are internal.\n\nPeople slip by calling a plan an opportunity. \"We could launch an app\" is something the company might do. The opportunity is the fact outside that makes it attractive, such as customers moving to their phones.",
+          "followups": [
+            "How do I turn a SWOT into a strategy?",
+            "Can one fact be both an opportunity and a threat?",
+            "Where does losing a key employee fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.swot-internal-external.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a chain of bookshops. Four facts from its planning meeting:\n\n- Customers rate its staff the best in the city: **strength**, about Koala and helpful.\n- Its website cannot take orders: **weakness**, about Koala and harmful.\n- A university is opening nearby: **opportunity**, outside Koala and helpful.\n- An online seller has started same-day delivery: **threat**, outside Koala and harmful.\n\nThe website and the online seller seem like one problem, \"we are losing online\". Splitting them shows what Koala can fix, its own site, and what it can only respond to, a rival's delivery service.",
+          "followups": [
+            "What strategy would pair the staff with the university?",
+            "What if the university buys its books online?",
+            "Which of these four can Koala change directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.swot-internal-external.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whether a factor is inside or outside decides what can be done about it. An aging machine can be replaced by a decision this week. A new competitor cannot be decided away. A team that files its own poor service under \"threats\", as if it were weather, will never fix it, and customers will keep leaving for a reason management has excused.\n\nThe reverse mistake is to list \"growing market\" as a strength. It flatters the company with credit for something every rival enjoys too, and a bank or investor who lends on that supposed strength will find that there was nothing special to protect the loan.",
+          "followups": [
+            "What makes a good SWOT conclusion?",
+            "What do I do once the four lists are written?",
+            "How does SWOT connect to the ERM framework?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.swot-internal-external.card-plain": 1,
+        "bar-risk-management.swot-internal-external.card-example": 1,
+        "bar-risk-management.swot-internal-external.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.tows-matrix",
+      "hash": "b9a098d2dcfa",
+      "answers": [
+        {
+          "id": "bar-risk-management.tows-matrix.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SWOT list only tells you what is true. This grid pushes you to say what you will do about it, by joining one fact from inside the company with one from outside.\n\nHere the inside fact is a gap: the company does not know how to work abroad. The outside fact is good news: a growing market. Teaming up with a local firm lets the company enter the market and fill the gap at the same time. A weakness and an opportunity, so W and O.\n\nThe names always work this way: find the two facts, take their first letters.",
+          "followups": [
+            "What would an SO strategy look like here?",
+            "Which of the four kinds is usually most attractive?",
+            "When does a company need a WT strategy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.tows-matrix.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. makes winter coats. It has a trusted brand but only one factory. Demand for rainwear is growing, and cheap imports are arriving. One option in each cell:\n\n- **SO:** put the trusted brand on a new line of raincoats.\n- **WO:** use the profits from growing rainwear demand to open a second factory.\n- **ST:** use the brand to sell a lifetime guarantee that importers cannot match.\n- **WT:** drop the basic coats, where one small factory cannot compete with cheap imports.\n\nTwo of the four use the brand and two deal with the factory. What each is aimed at, the new demand or the imports, gives the second letter.",
+          "followups": [
+            "Which of the four should Bear do first?",
+            "What if Bear also lost its best designer?",
+            "Why is dropping basic coats a defensive move?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.tows-matrix.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many planning sessions end with four neat lists on a wall and no change on Monday morning. Pairing the facts is the step that produces a decision, and it makes each idea answer two questions: what of ours does this use or fix, and what in the market does it respond to?\n\nAn idea that cannot answer both is usually somebody's favorite project. A company that funds it anyway may enter a market where it has no advantage and lose its investment. One that skips the weakness-and-threat corner keeps defending a position it should have left, until the losses decide for it.",
+          "followups": [
+            "How is TOWS different from SWOT?",
+            "What does an ST strategy do?",
+            "How do I check that an option fits the factors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.tows-matrix.card-plain": 1,
+        "bar-risk-management.tows-matrix.card-example": 1,
+        "bar-risk-management.tows-matrix.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.leveraged-buyback-ratios",
+      "hash": "e9e25c8efe0c",
+      "answers": [
+        {
+          "id": "bar-risk-management.leveraged-buyback-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The borrowed cash comes in and goes straight out to shareholders, so the company owns exactly what it did before. What changes is who has a claim on it: $250,000 that used to belong to owners is now owed to lenders.\n\nThat is why debt-to-equity moves so much. Both halves of the fraction shift, the top up and the bottom down, and the ratio doubles from borrowing only half as much as was owed before.\n\nThe assets earn what they always earned, but some of it now goes to interest. Less income from the same assets means a lower return on them.",
+          "followups": [
+            "What happens to return on equity?",
+            "What if the borrowed cash bought equipment instead?",
+            "How would the buyback affect EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.leveraged-buyback-ratios.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Before.** Assets are $500,000 + $1,000,000 = $1,500,000. Debt-to-equity is $500,000 ÷ $1,000,000 = 0.5.\n2. **Borrow.** Cash rises by $250,000, and liabilities become $500,000 + $250,000 = $750,000.\n3. **Buy back stock.** The $250,000 of cash goes out, and equity becomes $1,000,000 - $250,000 = $750,000.\n4. **After.** Assets are still **$1,500,000**. Debt-to-equity is $750,000 ÷ $750,000 = **1.0**.\n5. **Return on assets.** Net income falls by the after-tax interest while assets stay the same, so the ratio **falls**.\n\nThe easy mistake is to change only the debt: $750,000 ÷ $1,000,000 = 0.75. Buying back stock takes equity down as well.",
+          "followups": [
+            "How much would 6% interest lower net income?",
+            "What would happen to the current ratio?",
+            "Why does equity fall when stock is bought back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.leveraged-buyback-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A headline that says \"company returns $250,000 to shareholders\" sounds generous and free. The lenders see something else: the cushion that protects them has shrunk by a quarter while the claims on the company have grown by half.\n\nIf a loan agreement caps debt-to-equity at 0.8, this buyback breaks it on the day it closes, and the bank can demand repayment or a higher rate. Checking the ratios beforehand costs an hour. A board that looks only at the lift to the share price may spend the next year negotiating with its bank from a weak position.",
+          "followups": [
+            "What are loan covenants?",
+            "When does a buyback raise return on equity?",
+            "What steps work for any proposed transaction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.leveraged-buyback-ratios.card-plain": 1,
+        "bar-risk-management.leveraged-buyback-ratios.card-steps": 1,
+        "bar-risk-management.leveraged-buyback-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-risk-management.buyback-effect-on-eps",
+      "hash": "18320cb7ae15",
+      "answers": [
+        {
+          "id": "bar-risk-management.buyback-effect-on-eps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A buyback financed with debt swaps one cost for another. Each $50 borrowed retires a share that was claiming $4 of the profit. The loan claims $50 × 6% = $3 instead, after the tax saving on interest.\n\nHanding $3 to a lender rather than $4 to that share leaves $1 more for everyone who still holds stock, so profit per share goes up.\n\nThat is all the test does: compare the two claims as percentages, 6% for the lender and 8% for the retired share. But the lender must be paid in bad years too, and the old share did not have to be.",
+          "followups": [
+            "What if the stock price were $100?",
+            "Why is the interest rate taken after tax?",
+            "How is earnings yield related to the P/E ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.buyback-effect-on-eps.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **After-tax cost of the debt.** 8% × (100% - 25%) = 6%.\n2. **Earnings yield on the shares bought.** $4 ÷ $50 = 8%.\n3. **Compare.** 6% is below 8%, so EPS will **rise**.\n\nTry it with numbers. Say there are 100,000 shares, so net income is $400,000. Borrow $500,000 and buy 10,000 shares. Interest after tax is $500,000 × 6% = $30,000. New EPS is $370,000 ÷ 90,000 = $4.11, up from $4.00.\n\nThe usual slip is to compare the pretax 8% with the 8% yield and conclude that nothing changes. The interest is deductible, so the after-tax rate is the one to use.",
+          "followups": [
+            "At what stock price would EPS stay the same?",
+            "What if the buyback happened in mid-year?",
+            "What happens to debt-to-equity in this example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-risk-management.buyback-effect-on-eps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When managers are paid on EPS, this is a way to hit the target without selling one more product. Borrow, buy shares, and the figure goes up. Investors who see EPS climb from $4.00 to $4.11 may pay more for the stock, believing that the business improved.\n\nWhat they have really received is the same business with more debt. In a good year it flatters the result; in a bad one the interest still falls due, and the drop per share is steeper than before. Reading EPS next to debt-to-equity shows which kind of growth it was.",
+          "followups": [
+            "How can EPS rise while shareholders are worse off?",
+            "What does a high P/E ratio mean for this test?",
+            "How would the same buyback affect return on assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-risk-management.buyback-effect-on-eps.card-plain": 1,
+        "bar-risk-management.buyback-effect-on-eps.card-steps": 1,
+        "bar-risk-management.buyback-effect-on-eps.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "chapter": "aud-communication-with-management-and-governance",
+  "cards": [
+    {
+      "question": "aud-communication-with-management-and-governance.planned-scope-contents",
+      "hash": "98ef84bc149c",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.planned-scope-contents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At the start of a big renovation, a sensible contractor sits down with the owner: here is what worries me about this house, here is roughly how I will go about it, here is who is coming with me, and here is when we will be done.\n\nThe auditor has the same talk with the people who oversee the company. They hear where the danger spots are, whether the auditor plans to lean on the company's controls, how it decides what is big enough to matter, which experts will help, and when the report is due. It is an overview. The exact tests stay with the auditor.",
+          "followups": [
+            "When should this conversation take place?",
+            "Why leave out the detailed procedures?",
+            "What does an issuer's auditor add to the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.planned-scope-contents.card-example.v1",
+          "preset": "card-example",
+          "text": "In September the auditor of Panda Industries, a private company, meets with its board. She says that revenue from bundled contracts is a significant risk and that the team will test shipping controls. She explains which factors she considers in setting materiality, names an appraiser who will help with land values, and gives dates: interim work in October, year-end work in January, a report by March 10.\n\nA director asks, \"Which invoices will you test?\" She declines to say. The board has the five matters it needs, and the list of invoices would let someone prepare them in advance.",
+          "followups": [
+            "What would she ask the board in return?",
+            "What if the plan changes in December?",
+            "Who arranges the fieldwork schedule with management?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.planned-scope-contents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board that hears nothing until March cannot help in September. A director may know that the company is negotiating with a regulator, or that the auditor's plan has overlooked a new foreign branch. If nobody lays out the plan, nobody speaks up, and the branch's $2 million of sales goes untested.\n\nIt protects the board as well. Directors are supposed to watch over the financial reporting. One who can say in advance, \"You have told us that inventory is the big risk,\" is able to ask management hard questions about inventory while there is still time to fix it.",
+          "followups": [
+            "Who counts as those charged with governance?",
+            "Does the board approve the audit plan?",
+            "What materials might the auditor present?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.planned-scope-contents.card-plain": 1,
+        "aud-communication-with-management-and-governance.planned-scope-contents.card-example": 1,
+        "aud-communication-with-management-and-governance.planned-scope-contents.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.questions-for-governance",
+      "hash": "19c879605522",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.questions-for-governance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Directors see things that the auditor may never come across: a complaint sent to the board, a letter from a regulator, a bad feeling about a new executive. So the auditor does not just present the plan. It asks.\n\nThe three questions are simple. What worries you? Do you know of any fraud, or suspect it? Has a regulator been in touch about anything serious? The directors do not have to prove anything. A suspicion is enough for the auditor to look harder in the right place.",
+          "followups": [
+            "What does the auditor tell the board in return?",
+            "Would management be asked the same questions?",
+            "Who are those charged with governance in a small company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.questions-for-governance.card-example.v1",
+          "preset": "card-example",
+          "text": "While planning the audit of Grizzly Inc., the auditor asks the audit committee whether it knows of any fraud or suspicion of fraud. The chair says that an anonymous call in June claimed the Tulsa branch manager was taking kickbacks from a trucking company. The committee had found nothing and closed the matter.\n\nManagement had not mentioned the call. The auditor now treats Tulsa's freight payments, $1.4 million a year, as a fraud risk and plans extra testing there. Without the question, freight would have been a routine expense and Tulsa one branch among many.",
+          "followups": [
+            "What if the committee suspected the CEO?",
+            "Should the auditor document this conversation?",
+            "Would the auditor tell the committee what it finds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.questions-for-governance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management answers most of an auditor's questions, and management is who commits the largest frauds. The board is one of the few sources that does not depend on management's version of events.\n\nIf the auditor only talks and never asks, a director who has doubts may assume that the auditor already knows. Later both are shocked: the auditor because nobody mentioned the regulator's letter, the director because the audit \"missed\" it. Investors lose money on something that two parties each knew half of.",
+          "followups": [
+            "When does this conversation usually happen?",
+            "What does \"two-way communication\" require?",
+            "What if the board says it knows of nothing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.questions-for-governance.card-plain": 1,
+        "aud-communication-with-management-and-governance.questions-for-governance.card-example": 1,
+        "aud-communication-with-management-and-governance.questions-for-governance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.communicating-materiality",
+      "hash": "07f32050bbf3",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.communicating-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tell the board how you think about \"big enough to matter\", but not the number. A store will say that it has cameras. It will not say which aisle they miss.\n\nIf word got around that the auditor ignores anything below $50,000, someone could steal $45,000 at a time, or keep each false entry just under the line. So the auditor explains what goes into the decision, such as the company's profit, its loan agreements, and what its investors watch. That tells the board how the auditor reasons without handing anyone a target.",
+          "followups": [
+            "Why are sample sizes also kept back?",
+            "What other matters belong in the overview?",
+            "What factors go into materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.communicating-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Bear Co. sets materiality at $200,000. At the planning meeting, a director asks how it was decided.\n\nA good answer: \"Your lenders focus on pretax income, so that was our starting point. We also considered your loan covenants and the size of past errors.\" A poor answer: \"Two hundred thousand, and we test every invoice above $75,000.\"\n\nThe second would reach the accounting department by lunch. Anyone hoping to hide a payment would split it into pieces of $70,000, and the auditor's testing would step right over them.",
+          "followups": [
+            "What if the audit committee insists on the number?",
+            "Does the same caution apply at a public company?",
+            "How could the auditor make testing less predictable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.communicating-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A test works only on someone who cannot see it coming. A bookkeeper who knows the threshold can take $20,000 a month in amounts the auditor has said it will not examine, and the year ends with $240,000 gone and a clean opinion on file.\n\nSaying nothing at all would fail the board in another way. Directors who do not understand that the auditor works to a level of materiality may believe that every error was looked for. When a small one turns up, they lose faith in an audit that did what it was supposed to do.",
+          "followups": [
+            "What does the auditor say about significant risks?",
+            "Does an issuer's overview leave out details too?",
+            "Is the audit program itself shared with the board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.communicating-materiality.card-plain": 1,
+        "aud-communication-with-management-and-governance.communicating-materiality.card-example": 1,
+        "aud-communication-with-management-and-governance.communicating-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.oral-communication-documentation",
+      "hash": "035f14b284cc",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.oral-communication-documentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A private company's auditor may tell the board some things face to face. The question is whether talking is good enough for this finding. A simple point that everyone understands can be spoken. Something serious, complicated, or likely to be disputed belongs on paper, and the auditor makes that call.\n\nEither way a record remains. After a conversation, the auditor notes what was said, on what date, and to whom, so nobody has to depend on memory.",
+          "followups": [
+            "Which matters must always be in writing?",
+            "What are examples of significant findings?",
+            "What if a director was absent from the meeting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.oral-communication-documentation.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Koala Co., a private company, has two findings for the board.\n\nThe first is that Koala changed how it depreciates its vans, a reasonable change with a small effect. The auditor explains it at the March 4 meeting and notes in the file the subject, the date, and the four directors present.\n\nThe second is that management pressed hard for a $700,000 gain that the auditor thinks was recorded a year early. The amounts are large, the reasoning is complicated, and two directors are absent. The auditor judges that talk is not enough and writes to the whole board.",
+          "followups": [
+            "What if the finding were a material weakness?",
+            "Could the auditor do both, speak and write?",
+            "When should a disagreement with management be raised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.oral-communication-documentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Spoken warnings fade. A director who heard \"there may be an issue with revenue timing\" in March may honestly remember by October that everything was fine. If the company later restates its results, the board says that it was never told, and the auditor says that it was.\n\nWriting puts the size of the problem in front of every director, including the ones who missed the meeting. And where speech was enough, a dated note keeps the auditor from being blamed for a silence that never happened. The shareholders gain most, because a board that has understood the warning can act on it.",
+          "followups": [
+            "Why are control deficiencies treated more strictly?",
+            "What does the auditor's note need to include?",
+            "Does the board have to reply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.oral-communication-documentation.card-plain": 1,
+        "aud-communication-with-management-and-governance.oral-communication-documentation.card-example": 1,
+        "aud-communication-with-management-and-governance.oral-communication-documentation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.changes-in-audit-strategy",
+      "hash": "2f8376f6f7bb",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.changes-in-audit-strategy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose your surgeon tells you the plan and then, on the day, finds something that calls for a different approach. You would expect to be told what changed and why. You would not expect to vote on where to cut.\n\nThe audit committee stands in the patient's place. It was shown a plan at the start and is overseeing the audit on that basis, so a significant change has to be explained to it. But how to audit is the auditor's decision. Telling the CFO does not count as telling the committee, and moving a visit by three days is too small to mention.",
+          "followups": [
+            "What makes a change significant?",
+            "When is the latest this can be communicated?",
+            "What if the committee objects to the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.changes-in-audit-strategy.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. In June its auditor told the audit committee that it would rely on Polar's controls over inventory. In November its tests show that the counts at two warehouses were signed off without being done.\n\nThe auditor drops its reliance on those controls and plans to observe full counts at all six sites on December 31. It tells the committee about the change and the failed controls that caused it.\n\nIt does not wait for the committee's blessing. The CFO's remark, \"That makes sense to us,\" does not remove the need to tell the committee.",
+          "followups": [
+            "Would the failed controls also be reported as deficiencies?",
+            "What if only the date of one count moved?",
+            "Should the auditor share the new sample sizes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.changes-in-audit-strategy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A change in strategy is often the first sign that something inside the company is broken. If the auditor stops relying on the inventory controls and tells only the CFO, the committee goes on believing that those controls work, and nobody outside management asks why they failed.\n\nAsking permission would be harmful in a different way. A committee or CFO who could veto extra testing might do it to save $60,000 in fees, or to keep the auditor away from a sore spot. Investors need the auditor to decide on the work and the committee to know about it.",
+          "followups": [
+            "Which PCAOB standard requires this?",
+            "What did the original overview have to include?",
+            "Can details that reveal procedures be left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.changes-in-audit-strategy.card-plain": 1,
+        "aud-communication-with-management-and-governance.changes-in-audit-strategy.card-example": 1,
+        "aud-communication-with-management-and-governance.changes-in-audit-strategy.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.control-deficiency-definition",
+      "hash": "43281b423974",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.control-deficiency-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A control is a step that stops mistakes or catches them soon afterward. It is deficient when people doing their ordinary jobs, with nobody being heroic, would not stop or catch an error in time.\n\nThat can happen in two ways. The control may be badly designed, like a smoke alarm installed in the garage. Or it may be well designed and not working, like an alarm with no battery. No error has to have slipped through yet. The gap itself is the deficiency.",
+          "followups": [
+            "How severe must a deficiency be to report in writing?",
+            "What is the difference between prevent and detect?",
+            "Can one strong control make up for a weak one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.control-deficiency-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., the rule is that a manager compares each supplier invoice with the receiving report before paying.\n\n**Operation:** the manager has been too busy since April and signs the invoices unread. The design is fine, but the control is not operating.\n\n**Design:** at Cub's second shop, no one was ever told to compare invoices with receiving reports. Everyone does exactly what they are asked, and a bill for 500 boxes that never arrived would still be paid.\n\nBoth are deficiencies, even if every invoice so far has been correct.",
+          "followups": [
+            "How would the auditor judge how severe these are?",
+            "Would a monthly budget review help?",
+            "Who must be told about them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.control-deficiency-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The definition looks forward. A company that waits for a loss before admitting that a control is weak pays for the lesson. Spotting that nobody matches invoices with receipts costs an hour. Finding out that a clerk has been paying a fake supplier for two years costs a great deal more.\n\nThe distinction between design and operation decides the repair. Telling staff to \"follow the procedure\" does nothing if the procedure is the problem, and rewriting the manual does nothing if people ignore it. A board told only that \"controls are weak\" may spend its money on the wrong cure.",
+          "followups": [
+            "What are the more serious classes of deficiency?",
+            "Does a financial statement audit find every deficiency?",
+            "What does \"on a timely basis\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.control-deficiency-definition.card-plain": 1,
+        "aud-communication-with-management-and-governance.control-deficiency-definition.card-example": 1,
+        "aud-communication-with-management-and-governance.control-deficiency-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.significant-deficiency-definition",
+      "hash": "3dd0a2d87a4c",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.significant-deficiency-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the middle rung. Below it are small gaps that management can fix without bothering anyone. Above it are gaps so serious that the statements themselves could well be badly wrong.\n\nA significant deficiency is not that dangerous, but the board would be annoyed to find out later that nobody had mentioned it. That is close to the real test: does it deserve the directors' attention? The definition gives no dollar amount, because the answer calls for judgment about how likely an error is and how large it might be.",
+          "followups": [
+            "What separates it from a material weakness?",
+            "Must it be reported in writing?",
+            "Can several small gaps add up to one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.significant-deficiency-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., one employee can both add new suppliers to the system and enter their invoices. The CFO reviews every payment over $10,000 each week and compares supplier spending with the budget each month.\n\nA made-up supplier could still be paid small amounts for a while. Large sums would very likely be caught, so a material misstatement is not reasonably possible.\n\nThe auditor classes it as a significant deficiency. The statements are probably safe, yet the board would want to know that someone could pay a supplier who does not exist.",
+          "followups": [
+            "What if the CFO stopped doing the reviews?",
+            "Who receives the written communication?",
+            "Would missing petty cash receipts reach this level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.significant-deficiency-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With only two rungs, minor and disastrous, the matters in between would be pushed one way or the other. Auditors would either cry wolf over every gap or file a real problem under \"minor\" and mention it to the controller in passing. The board would hear nothing until the gap grew.\n\nSuppose a clerk has begun paying a false supplier $3,000 a month. That is far from material, but it tells the directors something about how the company is run. Told in Year 1, they can fix it for the price of a second password. Left alone, it may be a material weakness by Year 3.",
+          "followups": [
+            "What are compensating controls?",
+            "What if management accepts the risk and does nothing?",
+            "By when must the board be told?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.significant-deficiency-definition.card-plain": 1,
+        "aud-communication-with-management-and-governance.significant-deficiency-definition.card-example": 1,
+        "aud-communication-with-management-and-governance.significant-deficiency-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.material-weakness-definition",
+      "hash": "d906aaaf9239",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is a hole in the company's safety net big enough for a serious error to fall through, and the chance of it happening is more than slight.\n\nThree parts have to fit together. The error that could get through must be **material**, large enough to mislead someone. The chance must be a **reasonable possibility**, which does not mean probable, only more than remote. And the company's own people would not stop it, or find and fix it, in time. Whether an error has happened yet is a separate question.",
+          "followups": [
+            "What is a significant deficiency by comparison?",
+            "What findings point strongly to a material weakness?",
+            "What does a material weakness do to an issuer's report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has sales of $60 million, and its auditor sets materiality at $500,000. One accountant records all sales, prepares the year-end adjustments, and reconciles receivables, and nobody reviews any of it.\n\nCould $500,000 of sales be recorded in the wrong year and stay there? Easily: a single large order would do it, and no second person would notice. That is a reasonable possibility of a material misstatement, so this is a material weakness.\n\nIt would remain one even if the auditor tested every December sale and found them all correct.",
+          "followups": [
+            "What if the CFO reviewed the adjustments closely?",
+            "Can Panda still receive a clean audit opinion?",
+            "How soon must the board hear of it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audited annual statements may be right because the auditor caught the errors. Nobody audits the monthly figures a board uses to run the company or the quarterly ones a lender checks. If the net has a large hole, those numbers can be badly wrong for months.\n\nThe label is what gets it fixed. \"We found some control issues\" is easy to put off until next year. \"You have a material weakness\" tells directors that a serious error could already be in the reports they are reading, and that hiring a second accountant is cheaper than a restatement.",
+          "followups": [
+            "What does \"more than remote\" mean?",
+            "Must management be told in writing too?",
+            "How do compensating controls change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.material-weakness-definition.card-plain": 1,
+        "aud-communication-with-management-and-governance.material-weakness-definition.card-example": 1,
+        "aud-communication-with-management-and-governance.material-weakness-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.severity-without-misstatement",
+      "hash": "b712c4b32824",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.severity-without-misstatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A house with a front door that does not lock has a problem even if nobody has been robbed. You judge the lock by what it could let in, not by last year's luck.\n\nControls are judged the same way. The auditor asks how likely it is that an error could get past, and how big that error might be. If a large error could easily get through, the weakness is material, though this year's figures happen to be right. Good numbers may only mean that an honest, careful person did the work this time.",
+          "followups": [
+            "What makes a misstatement more likely?",
+            "What determines the magnitude?",
+            "Does finding no errors count for anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.severity-without-misstatement.card-example.v1",
+          "preset": "card-example",
+          "text": "At Bear Co., the treasurer can wire any amount to any account with no second approval, and the treasurer is also the one who reconciles the bank accounts. Bear moves $25 million by wire in the year. The auditor examines the wires and finds that every one was proper.\n\nIt still reports a material weakness. Cash is easy to steal, nothing would stop a false wire, and one could be for millions.\n\nThe clean results show that the treasurer behaved well this year. They say nothing about whether Bear would catch a dishonest one.",
+          "followups": [
+            "Would reconciliations by someone else change the answer?",
+            "Can the auditor still give a clean opinion on the statements?",
+            "When should the auditor tell the board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.severity-without-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Waiting for a loss gets the order backward: the purpose of reporting a weakness is to close it first. If an auditor says \"we found no errors, so the controls are fine,\" the board leaves the treasurer's access as it is, and next year's treasurer sends $4 million abroad.\n\nManagement often argues the point this way, because \"nothing went wrong\" sounds persuasive. An auditor who gives in leaves the directors, and the investors behind them, thinking that they are protected by a control when they have only been fortunate.",
+          "followups": [
+            "What are the factors that affect likelihood?",
+            "What if a compensating control exists?",
+            "Is a found misstatement ever an indicator?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.severity-without-misstatement.card-plain": 1,
+        "aud-communication-with-management-and-governance.severity-without-misstatement.card-example": 1,
+        "aud-communication-with-management-and-governance.severity-without-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.deficiencies-in-combination",
+      "hash": "5464e9c7c5b1",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-in-combination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One loose board in a fence is a nuisance. Four loose boards next to each other make a gap that a dog walks through.\n\nControls over one account back each other up. If invoices are not reviewed, the monthly reconciliation might still catch an error. If the reconciliation is late as well, a budget comparison might. When all three are weak, nothing is left behind them. So the auditor lays the gaps in the same account side by side and asks what could get past the lot, instead of excusing each because another control was supposed to cover it.",
+          "followups": [
+            "Do deficiencies in different accounts combine too?",
+            "Can combined gaps be only a significant deficiency?",
+            "How do compensating controls fit in here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-in-combination.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Grizzly Inc. finds three gaps around inventory, where materiality is $300,000 and the balance is $9 million:\n\n- count sheets are not numbered\n- price changes in the system are not reviewed\n- old stock is not checked for damage\n\nManagement calls each one minor, and each, looked at alone, might be. Together they mean that the quantity, the price, and the condition of the goods could all be wrong, and no other control looks at inventory. An error above $300,000 is reasonably possible, so the three together are a **material weakness**.",
+          "followups": [
+            "What if a supervisor recounted the stock every month?",
+            "How would the auditor describe this in the letter?",
+            "What amount measures the magnitude here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-in-combination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Judging gaps one at a time lets a broken system pass inspection. Management can win three small arguments, \"that one's minor, and so is that one\", and the directors never learn that nothing at all protects a $9 million balance.\n\nLenders lend against inventory. If the count, the price, and the condition can each be wrong by a little, the total can be wrong by a lot, and the borrower may not know it. Adding the gaps together is how the board hears \"inventory is not under control\" and not three footnotes about paperwork.",
+          "followups": [
+            "Does fixing one of the gaps solve the problem?",
+            "What factors determine how severe the combination is?",
+            "Must each small gap be reported separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.deficiencies-in-combination.card-plain": 1,
+        "aud-communication-with-management-and-governance.deficiencies-in-combination.card-example": 1,
+        "aud-communication-with-management-and-governance.deficiencies-in-combination.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.compensating-control-classification",
+      "hash": "87aef0da4853",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.compensating-control-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A lock is broken, but a guard walks past every hour. The guard does not repair the lock. They do make a big robbery unlikely.\n\nA compensating control is the guard. It is a different check, one that works, and it would catch a large error before it did much harm. That lowers the danger from \"the statements could be seriously wrong\" to \"this should be fixed\". The weak control has not gone away, and if the directors ought to know about it, the middle category is the right home: a significant deficiency.",
+          "followups": [
+            "How does the auditor know the second control works?",
+            "What if the board would not need to know?",
+            "What makes a compensating control precise enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.compensating-control-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., one clerk records customers' payments and also opens the mail that contains the checks. That is a gap: the clerk could keep a check and hide it.\n\nEach month the owner compares a list of overdue customers, prepared by someone else, with the bank deposits, and phones any customer whose balance looks odd. The auditor tests this and finds that it has been done carefully every month.\n\nA large theft would surface quickly, so a material misstatement is not reasonably possible. A small one might last a few weeks. The auditor reports a **significant deficiency**.",
+          "followups": [
+            "What if the owner skipped the comparison for months?",
+            "Would the letter mention the owner's review?",
+            "What would make this a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.compensating-control-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small companies often cannot hire a second person for every task, so a careful owner's review may be the main thing keeping the numbers honest. If the auditor ignored it, half of them would be told that they had a material weakness, and a lender might pull a loan over a risk already under control.\n\nGiving too much credit is worse. If the review is a quick glance, or never happened in the busy months, the auditor who relied on it has told the board that a dangerous gap is merely worth noting. So the second control has to be tested before it counts.",
+          "followups": [
+            "What are common compensating controls?",
+            "Does a compensating control remove the deficiency?",
+            "Who receives a report of a significant deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.compensating-control-classification.card-plain": 1,
+        "aud-communication-with-management-and-governance.compensating-control-classification.card-example": 1,
+        "aud-communication-with-management-and-governance.compensating-control-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.magnitude-exposed-amount",
+      "hash": "be4e709957a5",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Magnitude asks, \"How bad could it get?\" The answer depends on how much money passes through the broken control, not on what the auditor bumped into.\n\nThe auditor looked at a handful of expense reports and happened to find an $800 mistake. That is a fact about the handful. The weak control was supposed to guard all $3,000,000, so an error or theft anywhere in that total could have gone through. The $800 does have a use: it shows that things really are getting past, which speaks to how likely an error is.",
+          "followups": [
+            "What if the sample had found no errors?",
+            "Does exposure alone make it a material weakness?",
+            "What other factors affect magnitude?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pays $5,000,000 a year for advertising, and nobody checks whether the ads ever ran. Materiality is $250,000. The auditor tests 30 payments and finds one $600 overcharge.\n\nA manager says, \"Six hundred dollars? That's nothing.\" But the amount to weigh is the $5,000,000 that passes through with no check. An error 20 times materiality has room to hide there.\n\nThe auditor next asks how likely that is, and whether any other control, such as a budget comparison, would notice. Only then does it settle on a classification.",
+          "followups": [
+            "How would a budget comparison affect the answer?",
+            "What does the $600 tell the auditor?",
+            "What if advertising totaled only $100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the error found makes every weakness look small, because samples are small. A board told \"the control failed, and the effect was $800\" will shrug and move on. Told that $3,000,000 of spending has nobody watching it, the same board asks for a fix that week.\n\nThe difference shows up in cash. A traveler who learns that reports are never checked can pad each one, and forty travelers can do the same. By the time a loss is large enough to show in a small sample, the company has been paying for it for a long while.",
+          "followups": [
+            "How does volume of activity matter?",
+            "Which factors bear on likelihood instead?",
+            "Do future transactions count toward exposure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-plain": 1,
+        "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-example": 1,
+        "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors",
+      "hash": "c24cb1e6a4e7",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate questions sit behind every judgment about a weak control. Will something go wrong? And if it does, how bad could it be?\n\nThings that tempt people or call for guesswork make trouble more likely: cash can be stolen, and an estimate can be nudged. So does a control that keeps failing its tests. Things that decide the size are about volume: how much money and how many transactions pass through. A vending machine's coin box is easy to rob but holds little. A pension fund holds a fortune but may be well guarded. You need both answers.",
+          "followups": [
+            "What if likelihood is high but magnitude is small?",
+            "Do misstatements found in testing measure magnitude?",
+            "How do compensating controls affect likelihood?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has two weak controls.\n\n**Gift cards:** $15,000 on hand in an unlocked drawer, and two counts came up short. Theft is likely, but no more than $15,000 is exposed.\n\n**Warranty estimate:** $4 million, worked out by one engineer and reviewed by nobody. The amount rests on opinion, which raises the likelihood, and the exposure is large.\n\nWith materiality at $300,000, the gift cards cannot produce a material misstatement, however easy they are to take. The warranty estimate can. That is the weakness the auditor studies hardest.",
+          "followups": [
+            "Would the gift card problem still be communicated?",
+            "What would lower the warranty risk?",
+            "Which other factors affect likelihood?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing the two leads people to worry about the wrong things. A shortage in petty cash is vivid, so it takes up the whole meeting, while a quiet $4 million estimate that nobody reviews goes by in a sentence. The first can cost a few hundred dollars. The second can turn a reported profit into a loss after investors have acted on it.\n\nKeeping the questions apart also makes the auditor's conclusion easier to defend. \"Likely, but limited to $15,000\" is something a board can weigh. \"It seemed serious\" is not.",
+          "followups": [
+            "What is a reasonable possibility?",
+            "When is a deficiency a material weakness?",
+            "Why are related party transactions riskier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-plain": 1,
+        "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-example": 1,
+        "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.material-weakness-indicators",
+      "hash": "b20e9e17bb1d",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some findings are like smoke coming from under a door. You have not seen the fire, but you treat the room as burning until you have looked.\n\nEach of these four says that the company's defenses have already failed once or are not being watched. The bosses cheated. The old statements were badly wrong. The auditor, and not the company, found a big error. Or the board is asleep. None makes the conclusion automatic, because the auditor still weighs how severe the problem is. But talking the finding down takes a very good argument.",
+          "followups": [
+            "Why does a small fraud by the CEO count?",
+            "What does ineffective oversight look like?",
+            "Can an indicator turn out to be less severe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, the auditor finds that the CFO charged $6,000 of family travel to the company and disguised it as a trade show. Materiality is $400,000.\n\nA warehouse worker who did this would be a problem for management to handle. When the CFO does it, it is an indicator of a material weakness. The person who approves the entries, and is supposed to set the example, was willing to falsify a record and able to get it through.\n\nThe auditor now asks what else the CFO could have overridden, and tells the board directly.",
+          "followups": [
+            "What if the CFO repaid the $6,000?",
+            "How quickly must the board be told?",
+            "Would the auditor's other testing change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of these findings comes with a ready excuse: the amount was small, the old error was honest, the statements have been corrected, the board members are busy people. Without a list, an auditor under pressure might accept the excuse and call the matter closed.\n\nThe cost of doing so is concrete. A CEO who lies about $5,000 of expenses can lie about $5 million of sales by the same route, and the directors would not have been warned. By naming these findings, the standards make the auditor stop and think before letting any of them pass.",
+          "followups": [
+            "Do these indicators apply to nonissuers too?",
+            "What is a restatement?",
+            "What does the auditor do after finding an indicator?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.material-weakness-indicators.card-plain": 1,
+        "aud-communication-with-management-and-governance.material-weakness-indicators.card-example": 1,
+        "aud-communication-with-management-and-governance.material-weakness-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.corrected-material-misstatement",
+      "hash": "00e8a6bd3eb5",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.corrected-material-misstatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a lifeguard pulls you out of the water, you are safe, but you still cannot swim.\n\nThe auditor found a serious error, and the company fixed the number. The statements are fine. But the company was about to publish them wrong and did not know it. Whatever check should have caught the error is still not catching errors, and next time the auditor may not be there, or may not test that account. The correction answers \"Are the statements right?\" It does not answer \"Would the company have noticed?\"",
+          "followups": [
+            "Can the statements still get a clean opinion?",
+            "What if the company had found the error itself?",
+            "What are the other indicators of a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.corrected-material-misstatement.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s draft statements leave out a $750,000 bill for repairs done in December. Materiality is $250,000. The auditor finds the bill while searching January payments, and Kodiak records it the same day.\n\nThe corrected statements can receive a clean opinion. Kodiak's own year-end check for unrecorded bills, however, had been signed as complete and missed it. That is an indicator of a material weakness.\n\nThe auditor evaluates it and, if it is one, reports it in writing. Kodiak's controller is mistaken to say, \"But we fixed it.\"",
+          "followups": [
+            "What if the bill had been for $2,000?",
+            "What would convince the auditor that the control was repaired?",
+            "Does the correction itself need to be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.corrected-material-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies like this argument, because a corrected error seems to have cost nothing. If the auditor accepts it, the board gets clean statements and no hint that they were three days from being wrong by $750,000.\n\nThe next victim is whoever relies on numbers that no auditor checks: the bank reading a quarterly report, the directors setting a bonus from monthly profit. The auditor is also not meant to be one of the company's controls. A company that leans on the audit to catch its mistakes has no net for the other eleven months.",
+          "followups": [
+            "What does an auditor say in the written communication?",
+            "Is an indicator the same as a conclusion?",
+            "How severe must the weakness be to report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.corrected-material-misstatement.card-plain": 1,
+        "aud-communication-with-management-and-governance.corrected-material-misstatement.card-example": 1,
+        "aud-communication-with-management-and-governance.corrected-material-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.deficiencies-who-is-told",
+      "hash": "7c273fd6d25d",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-who-is-told.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bigger the hole, the higher up the news goes, and the more formal it is.\n\nSerious gaps go in writing to the directors, who oversee the company, and to management, who must do the fixing. Small ones go to management alone, and a conversation is enough, because the board does not need to hear about every loose screw.\n\nThe exception makes sense once you picture it. If the CFO is the problem, sending the letter to the CFO gives warning to the one person who should not have it. In that case the auditor goes to the board.",
+          "followups": [
+            "What if the owner is also the only manager?",
+            "When must the written communication be sent?",
+            "Are repaired deficiencies included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-who-is-told.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., a private company, the auditor has three findings.\n\n1. Nobody reviews journal entries: a **material weakness**. It goes in writing to the board and to management.\n2. Two shops file their count sheets late, which is worth fixing but not serious. The auditor mentions it to the controller over the phone and makes a note in the file.\n3. The CFO has been approving payments to a company the CFO secretly owns. This is a serious weakness, and it goes in writing to the board. The auditor does not send it to the CFO.",
+          "followups": [
+            "Would finding 2 ever go to the board?",
+            "What must the letter to the board contain?",
+            "What if the board already knew about finding 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-who-is-told.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A material weakness told only to the controller tends to stay with the controller. It may be embarrassing, or they may not have the budget to fix it, and the directors learn about it when the money is gone. Written notice to the board means that someone with authority has seen it and cannot later say otherwise.\n\nThe opposite habit does harm too. A board sent forty trivial points along with one grave one may not notice the grave one. Sorting by severity puts \"nobody reviews journal entries\" at the top of page one, where it belongs.",
+          "followups": [
+            "What defines each level of deficiency?",
+            "How do the rules differ for issuers?",
+            "Must management respond to the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.deficiencies-who-is-told.card-plain": 1,
+        "aud-communication-with-management-and-governance.deficiencies-who-is-told.card-example": 1,
+        "aud-communication-with-management-and-governance.deficiencies-who-is-told.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.remediated-deficiencies",
+      "hash": "897a6abf301f",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.remediated-deficiencies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two excuses come up often: \"We already fixed it\" and \"You told us last year.\" Neither removes it from the letter.\n\nA gap that was fixed in October was open from January until then, and the board should know that something could have gone wrong in those months. A gap that has been open for two years is worse than a new one, because people knew and left it. So the letter covers the serious gaps the auditor identified, whether closed, old, or already talked about.",
+          "followups": [
+            "Can the letter say that a gap was fixed?",
+            "What if management has chosen to accept the risk?",
+            "Do minor deficiencies need repeating as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.remediated-deficiencies.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Grizzly Inc., a private company, is drafting its Year 2 letter.\n\n- **Passwords:** former employees could still log in to the ledger until August, when IT closed their accounts. Fixed during the audit, and still included.\n- **Bank reconciliations:** reported in the Year 1 letter as not reviewed, and still not reviewed. Included again.\n- **Vendor changes:** discussed with the board at a June lunch, never in writing. Included.\n\nAll three are significant deficiencies. The controller asks for a letter that says only what is new. The auditor explains that there is no such option.",
+          "followups": [
+            "What if the passwords had been fixed in Year 1?",
+            "Can Grizzly attach its own response?",
+            "When must the Year 2 letter be sent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.remediated-deficiencies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A letter that dropped fixed items would let management clean up in December and tell the board nothing about the ten months when former employees could change the ledger. Somebody may have used that access, and only a board that knows about it will think to ask.\n\nDropping repeated items would be worse. An unreviewed bank account could stay that way for years, mentioned once and then never again. When $500,000 goes missing, the directors would honestly say that they thought it had been dealt with. The repeat tells them that it was not.",
+          "followups": [
+            "What counts as remediated?",
+            "Does an oral discussion satisfy the requirement?",
+            "Who receives the written communication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.remediated-deficiencies.card-plain": 1,
+        "aud-communication-with-management-and-governance.remediated-deficiencies.card-example": 1,
+        "aud-communication-with-management-and-governance.remediated-deficiencies.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.written-communication-elements",
+      "hash": "4b3162fcaf03",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.written-communication-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The letter has to be useful to the board without promising too much. Its four parts do that in order.\n\nFirst it explains the terms, because \"material weakness\" means nothing to most people. Then it says what is broken and what could happen as a result. Next come the limits: we looked at your controls only to plan our audit, this is not a grade on them, and there may be other problems we did not see. Last, it says who may read it, because an outsider without the background could easily take it the wrong way.",
+          "followups": [
+            "Does the letter have to suggest fixes?",
+            "Must the letter include management's response?",
+            "Can a copy be given to a lender?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.written-communication-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "A draft letter to the board of Koala Co., a private company, reads: \"We found a material weakness: no one reviews the monthly payroll. Payroll was $6 million this year, and payments to people who do not work at Koala could go unnoticed.\"\n\nThe weakness and its possible effect are there. Three things are missing: the definition of a material weakness, a statement that the auditor gives no opinion on internal control and did not set out to find every deficiency, and the restriction on who may use the letter. As drafted, a reader could think that payroll is the *only* thing wrong at Koala.",
+          "followups": [
+            "What definition should the letter give?",
+            "Could Koala's bank rely on this letter?",
+            "What if there were only a significant deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.written-communication-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take out the limits, and the letter turns into a promise. A director who reads \"we found one weakness\" may conclude that everything else was checked and is sound, and stop asking about the warehouse. When the warehouse turns out to be the real problem, the auditor is blamed for a conclusion it never reached.\n\nTake out the restriction, and the letter travels. A buyer looking at the company might use it as a report on its controls, which it is not. Take out the effects, and the board sees \"payroll not reviewed\", files it, and never pictures the $6 million behind it.",
+          "followups": [
+            "Why can't the letter state that none were found?",
+            "When is the letter due for a private company?",
+            "Which governmental authorities may receive it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.written-communication-elements.card-plain": 1,
+        "aud-communication-with-management-and-governance.written-communication-elements.card-example": 1,
+        "aud-communication-with-management-and-governance.written-communication-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.no-deficiencies-letter",
+      "hash": "8f8e1d128a97",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.no-deficiencies-letter.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"I didn't notice anything\" and \"I checked, and there's nothing\" sound alike. The client wants the second. All the auditor could honestly say is the first.\n\nThe auditor looked at the controls only as far as the audit required. Significant deficiencies may be sitting in places it had no reason to visit. Put \"none were identified\" on the firm's letterhead, and most readers will hear \"the controls are good\", an opinion the auditor did not do the work to give. So the answer is a polite no.",
+          "followups": [
+            "What engagement would give an opinion on controls?",
+            "What if significant deficiencies were found?",
+            "Does the same rule apply to issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.no-deficiencies-letter.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a private company, finishes its audit with no significant deficiencies identified. The CEO asks the auditor for a letter saying so, to show an investor who is thinking of paying $5 million for a share of the business.\n\nThe auditor declines and explains why. It never looked at Bear's payroll controls, for example, because it tested payroll another way. An investor who read the letter would assume that payroll had been covered.\n\nIf the investor wants comfort about controls, Bear can engage the auditor for an audit of internal control, which is a different and larger job.",
+          "followups": [
+            "Why did the auditor consider controls at all?",
+            "Is a nonissuer allowed an audit of internal control?",
+            "What does an integrated audit cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.no-deficiencies-letter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people most likely to be shown such a letter are the ones it would mislead: a buyer, an investor, a new lender. They would treat it as a clean bill of health and skip their own checks. If a cashier has been stealing under a control the auditor never looked at, the investor who paid $5 million learns of it afterward.\n\nThe auditor would be exposed too. It would have signed what reads like an opinion on controls with no testing behind it, which is about the hardest position to defend when someone has lost money.",
+          "followups": [
+            "What limits must a deficiency letter state?",
+            "How far does an audit look at internal control?",
+            "Who may use the auditor's written communication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.no-deficiencies-letter.card-plain": 1,
+        "aud-communication-with-management-and-governance.no-deficiencies-letter.card-example": 1,
+        "aud-communication-with-management-and-governance.no-deficiencies-letter.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.management-response",
+      "hash": "48108a45b815",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.management-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor writes, \"Here is what's wrong.\" Management writes back, \"We've fixed it.\" Bind the two together and it looks as if the auditor has read and agreed with both.\n\nIt has not. Nobody checked whether the fix happened or works. So the auditor may add a short paragraph saying, in effect, \"Management's reply is management's own. We did not audit it, and we give no opinion on it.\" The auditor does not have to include a reply at all, and \"we're working on it\" is no reason to hold the letter back.",
+          "followups": [
+            "Who might ask for the two to be combined?",
+            "Can the auditor suggest fixes in its letter?",
+            "What must the auditor's letter still contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.management-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., here a private company, gets a letter about a significant deficiency: anyone in accounting can change suppliers' bank details. Its controller drafts a reply: \"Access was limited to two people on March 1, and all changes are now reviewed weekly.\"\n\nThe board wants both in one document. The auditor agrees and adds that Polar's response was not subjected to the auditing procedures applied in the audit, and that it expresses no opinion on it.\n\nIt has not tested whether access was really limited on March 1. Without the added paragraph, a director might suppose that it had.",
+          "followups": [
+            "What if the reply contains something plainly untrue?",
+            "Would next year's audit look at the fix?",
+            "Does the reply remove the deficiency from the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.management-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A confident reply can undo a warning. If directors believe that the auditor has confirmed the fix, they stop asking about it. Suppose access was never limited: a clerk changes one supplier's bank details, $180,000 goes to a stranger, and the board says, \"But the auditors said it was fixed.\"\n\nThe disclaimer keeps the question alive and puts it to the right people. The rule against waiting matters as well. If a promise could delay the letter, management could promise for months, and the board would not know that there was anything to follow up.",
+          "followups": [
+            "Is the disclaiming paragraph required?",
+            "What is the deadline for the auditor's letter?",
+            "Who is responsible for fixing the deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.management-response.card-plain": 1,
+        "aud-communication-with-management-and-governance.management-response.card-example": 1,
+        "aud-communication-with-management-and-governance.management-response.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.deficiency-letter-deadline",
+      "hash": "ca865d1640b2",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For a private company, the auditor should try to have the letter out by the time the report is released, and has two months of grace at the outside. For a public company there is no grace: the audit committee must have the letter before the report goes to investors.\n\nBoth are the *latest* dates. If your electrician saw a bare wire in October, you would not want to read about it in the March invoice. A gap that is letting money out of the door gets a phone call now, and the letter follows.",
+          "followups": [
+            "What date do the 60 days run from?",
+            "Does an early oral warning replace the letter?",
+            "Why is the rule stricter for issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Kodiak Co., a private company, releases its report on March 20. Its letter about a significant deficiency would ideally go out that day and must go out by May 19, 60 days later.\n\nIf Kodiak were a public company, the audit committee would need the letter before the report was issued, so May would be far too late.\n\nSuppose instead that in October the auditor finds that one employee can send wires of any size alone. It tells the board that week. The problem is still described in the written letter later, even if Kodiak fixes it in November.",
+          "followups": [
+            "What else falls 60 days after release?",
+            "What if the letter goes out on May 25?",
+            "Who receives an issuer's letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Money leaves through an open gap every day that nobody closes it. An auditor who finds in October that one person controls the wires, and saves it for the May letter, has given that person seven more months. The rule sets an outer limit, but the loss does not wait for it.\n\nThe issuer deadline protects the public. An audit committee that learns of a material weakness before the report is issued can press management about the figures. Told afterward, it can only explain to shareholders why it did not know.",
+          "followups": [
+            "Which other matters are communicated as they arise?",
+            "How do the PCAOB and AICPA rules compare?",
+            "Must fixed problems still be in the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-plain": 1,
+        "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-example": 1,
+        "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.management-fraud-timing",
+      "hash": "4df172b3c944",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.management-fraud-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you suspect the bank manager of stealing, you do not report it to the bank manager, and you do not wait for the annual meeting.\n\nWhen managers may be involved, the usual route, raising the matter with management first, would warn the very people under suspicion. So the auditor goes over their heads, straight to the directors, and goes soon. The word is \"suspected\". The auditor does not need a finished case before speaking. The board needs time to protect the company while records still exist and money may still be recoverable.",
+          "followups": [
+            "What if the owner-manager is the only director?",
+            "How is fraud by a lower-level employee handled?",
+            "Is senior management fraud a sign of a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.management-fraud-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "On November 12, during interim work at Bear Co., the auditor sees that the CEO approved $320,000 of consulting fees to a firm at the CEO's home address. No contract can be found.\n\nThe auditor does not ask the CEO to clear it up over lunch, and does not save it for the March letter. The next day the engagement partner calls the chair of the audit committee and describes what was found and what is still unknown.\n\nThe committee hires a lawyer and has the CEO's email preserved. By March, much of that evidence might have been gone.",
+          "followups": [
+            "What if the fees turn out to be legitimate?",
+            "What should the auditor document about the call?",
+            "How would this affect the rest of the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.management-fraud-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Senior managers can do two things that an ordinary thief cannot: order others to help and destroy the trail. Each week of delay lets them do more of both. If the auditor raises the matter with the CFO and the CFO is involved, the invoices may be gone by Friday.\n\nThe shareholders pay for the wait. A board told in November can stop the payments, change who signs checks, and correct the figures before anyone relies on them. A board told in March, with the other year-end matters, reads about four more months of losses.",
+          "followups": [
+            "Who are those charged with governance at a public company?",
+            "What other matters are communicated as they arise?",
+            "Does the amount of the fraud matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.management-fraud-timing.card-plain": 1,
+        "aud-communication-with-management-and-governance.management-fraud-timing.card-example": 1,
+        "aud-communication-with-management-and-governance.management-fraud-timing.card-matters": 1
+      }
+    }
+  ]
+}

@@ -250,7 +250,7 @@ NCI: where on the consolidated balance sheet?
 
 ???
 
-As a **separate line in equity**, apart from the parent's equity. It is not a liability and not mezzanine.
+As a **separate line in equity**, apart from the parent's equity. It is not a liability, and not mezzanine unless an SEC registrant can be made to redeem it.
 
 Losses are still attributed to it, even if that drives its balance **below zero**.
 

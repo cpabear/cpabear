@@ -142,7 +142,9 @@ Vested options expire: what happens to recognized cost?
 
 ???
 
-It is **not reversed**. The balance in the stock option account is moved to ordinary additional paid-in capital, with no effect on income.
+It is **not reversed**. The balance in the stock option account is moved to ordinary additional paid-in capital, an entry that does not affect income.
+
+A related deferred tax asset, if any, is written off to income tax expense.
 
 ## restricted-stock-units
 title: Restricted stock unit cost

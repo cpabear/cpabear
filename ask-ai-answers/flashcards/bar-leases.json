@@ -1,0 +1,2026 @@
+{
+  "chapter": "bar-leases",
+  "cards": [
+    {
+      "question": "bar-leases.sales-type-criteria",
+      "hash": "79a9db3a3717",
+      "answers": [
+        {
+          "id": "bar-leases.sales-type-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The contract says \"lease,\" but the question is whether the owner has really sold the asset. Each letter is a sign that it has: the customer ends up owning it, will almost surely buy it, pays nearly its full value, uses up most of its life, or has something built so specially that no one else would want it.\n\nOne sign is enough. In each case, whatever comes back to the lessor at the end, if anything, is too little to say that it only lent the asset out. So the lessor accounts for the deal as a sale on credit.",
+          "followups": [
+            "Does the lessee use the same five criteria?",
+            "What if none of the five is met?",
+            "Does a third party's guarantee count in the N test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. leases out a crane worth $200,000 with a 20-year remaining life. The term is 8 years (40% of the life), and the payments have a present value of $120,000 (60% of fair value). Title stays with Kodiak, and any builder could use the crane. No criterion is met, so the lease is not sales-type.\n\nNow add one clause: the lessee may buy the crane at the end for $1,000, when it should be worth about $90,000. Nobody would pass that up, so the option is reasonably certain to be used. That single criterion makes the lease **sales-type**, even though the other four are still not met.",
+          "followups": [
+            "What would the first version of this lease be?",
+            "How would the lessee classify the second version?",
+            "What if the option price were $90,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These tests decide when an equipment maker reports its profit. If a lease is sales-type, the selling profit is booked on day one, and the machine leaves the books. If it is operating, the machine stays, and income arrives a little each year as rent.\n\nA company that wrongly calls rentals \"sales\" shows investors a surge of profit from machines it still owns and will have to lease again. One that misses a real sale does the reverse: this year's managers look as if they sold nothing, and the balance sheet lists equipment that a customer has in effect bought.",
+          "followups": [
+            "How is selling profit measured?",
+            "What appears on the balance sheet instead of the machine?",
+            "Which classification do most rentals fall into?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.sales-type-criteria.card-plain": 1,
+        "bar-leases.sales-type-criteria.card-example": 1,
+        "bar-leases.sales-type-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.lease-classification-benchmarks",
+      "hash": "365b816c7a32",
+      "answers": [
+        {
+          "id": "bar-leases.lease-classification-benchmarks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rules are written in words: does the lease cover a \"major part\" of the asset's life, and do the payments cover \"substantially all\" of its value? Those words leave room to argue. ASC 842 offers 75% and 90% as one sensible way to read them.\n\nThey are a guide, not a tripwire. A lease at 74% is not a different kind of deal from one at 75%. But a company that adopts these figures as its policy should apply them to every lease, not only to the ones where it likes the answer.",
+          "followups": [
+            "Which three criteria have no percentage?",
+            "What is counted in the 90% test?",
+            "Do the lessee and lessor use the same benchmarks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lease-classification-benchmarks.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. uses 75% and 90% as its policy.\n\n- **Lease 1:** a machine with 8 years of life left, leased for 6 years. 6 ÷ 8 = 75%, so the term is a major part of the life, and the lease is sales-type.\n- **Lease 2:** a machine with 8 years left, leased for 5 years. 5 ÷ 8 = 62.5%, and the present value of the payments is 89% of fair value. Under the policy, neither test is met.\n\nA manager may say that 89% is \"close enough.\" Another company might reasonably judge it that way, but Grizzly has chosen its lines and follows them for Lease 2 as it does for the rest.",
+          "followups": [
+            "Could Lease 2 still be a direct financing lease?",
+            "What if Lease 2 had a guaranteed residual?",
+            "Can a company set different percentages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lease-classification-benchmarks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Strict cutoffs invite people to build deals around them. If 90% were a hard line, contracts would be written to come out at 89.9%, and two leases with the same economics would be reported in opposite ways. Leaving the numbers as a reasonable approach lets an accountant or auditor question a deal that was plainly engineered.\n\nThe risk on the other side is a policy that bends. A lessor that treats 88% as \"substantially all\" when it needs profit this quarter, and not when it does not, is choosing its own earnings, and shareholders cannot tell.",
+          "followups": [
+            "What does a lessor do when no criterion is met?",
+            "How does classification change the lessor's income?",
+            "Why might lessee and lessor classify a lease differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.lease-classification-benchmarks.card-plain": 1,
+        "bar-leases.lease-classification-benchmarks.card-example": 1,
+        "bar-leases.lease-classification-benchmarks.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.classify-by-present-value",
+      "hash": "9a5b2e19b599",
+      "answers": [
+        {
+          "id": "bar-leases.classify-by-present-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Over six years, the customer pays amounts worth 92% of what the machine sells for today. That is almost the whole price, so it is really buying the machine in installments, whatever the contract is called.\n\nIt does not matter that the machine has four good years left when it comes back. From where the lessor stands today, those later years are worth little: about 8% of the machine's value. The lessor has been paid for nearly all of it, so it accounts for the lease as a sale.",
+          "followups": [
+            "What if the present value were 85%?",
+            "How does the lessor treat the remaining 8%?",
+            "What is the lessee's classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.classify-by-present-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ownership and purchase option.** Neither exists, so go on.\n2. **Lease term.** 6 ÷ 10 = 60%, below the 75% benchmark. Not met.\n3. **Present value.** The payments are worth 92% of fair value, above the 90% benchmark. **Met.**\n4. **Conclude.** Any one of the five criteria is enough, so the lease is **sales-type**. The direct financing test is never reached.\n\nThe trap is to stop at 60% and call the lease operating. The tests are alternatives, not a checklist to be passed in full: failing one says nothing about the others. Two leases with the same term can land in different categories because one customer pays more.",
+          "followups": [
+            "What entry does the lessor make at commencement?",
+            "What if an insurer's guarantee brought it to 92%?",
+            "Does doubtful collection change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.classify-by-present-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Call this one operating by mistake, and the lessor keeps depreciating a machine that its customer has almost fully paid for. Any selling profit is left out of the current year, and the balance sheet shows equipment where there should be a receivable.\n\nThat matters to whoever lends to the lessor. A bank would value a machine in a yard and a six-year stream of promised payments quite differently. The customer's side is affected too: it applies the same criteria, so it probably has a finance lease, and its own statements should show it.",
+          "followups": [
+            "How does a sales-type lease affect later income?",
+            "What is included in the net investment?",
+            "Which rate is used for the present value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.classify-by-present-value.card-plain": 1,
+        "bar-leases.classify-by-present-value.card-steps": 1,
+        "bar-leases.classify-by-present-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.direct-financing-test",
+      "hash": "0ecbb0cecfd2",
+      "answers": [
+        {
+          "id": "bar-leases.direct-financing-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the customer has not in effect bought the asset. But the lessor has still arranged to get nearly all its money back, partly from the customer and partly from someone else, such as an insurer who promises what the asset will be worth at the end. The lessor is acting like a lender.\n\nA lender needs two things: a promise big enough to cover the loan, and a borrower likely to pay. Those are the two conditions. Take either away, and the lessor is simply an owner renting out its property.",
+          "followups": [
+            "When does a lessor apply this test?",
+            "Why must the third party be unrelated to the lessor?",
+            "How is a selling profit treated here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.direct-financing-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. leases out a truck with a fair value of $100,000. None of the five sales-type criteria is met. The payments have a present value of $68,000, and an unrelated insurer guarantees a residual value with a present value of $27,000.\n\nTogether that is $68,000 + $27,000 = $95,000, or 95% of fair value, so the first condition is met. If Polar expects to be paid, the second is too, and the lease is **direct financing**.\n\nNow suppose the customer is close to insolvency and collection is not probable. The 95% has not changed, but the second condition fails, and the lease is **operating**.",
+          "followups": [
+            "What if the customer guaranteed the residual instead?",
+            "What entry does Polar make at commencement?",
+            "How much income can Polar record if it is operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.direct-financing-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Passing this test takes the asset off the lessor's books and puts a receivable there. If collection is doubtful, that swap would replace a real truck with a claim that may never be paid, and the lessor's own lenders would be relying on it.\n\nSkipping the test hurts as well. A lessor that overlooks an insurer's guarantee keeps the truck and depreciates it as if it carried the risk of falling used-truck prices, when it has paid someone else to take that risk. Its income then follows the wrong pattern for the whole lease.",
+          "followups": [
+            "Does doubtful collection matter for a sales-type lease?",
+            "What happens to the truck at the end?",
+            "How does interest income arise in this lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.direct-financing-test.card-plain": 1,
+        "bar-leases.direct-financing-test.card-example": 1,
+        "bar-leases.direct-financing-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.third-party-guarantee-classification",
+      "hash": "76d7cb590820",
+      "answers": [
+        {
+          "id": "bar-leases.third-party-guarantee-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two questions here, asked in order. First, has the customer in effect bought the asset? Only what the customer itself commits to can answer that, and it is just 70%, so no.\n\nSecond, has the lessor made sure of getting nearly all its money back from somebody? Now the insurer's promise counts, and 96% says yes. So the lessor has not sold the asset to the customer, but it has turned the asset into something like a loan. That middle ground is what direct financing is for.",
+          "followups": [
+            "What if collection were not probable?",
+            "Would the lessee classify this as a finance lease?",
+            "Is the guarantee part of the lease receivable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.third-party-guarantee-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. leases out a bus worth $200,000. The payments have a present value of $150,000, which is 75% of fair value. A residual guarantee adds a present value of $36,000, for $186,000, or 93%. No other criterion is met, and collection is probable.\n\n- If the **lessee** gives the guarantee, the sales-type test counts it. 93% passes, so the lease is **sales-type**.\n- If an **unrelated insurer** gives it, the sales-type test sees only 75% and fails. The direct financing test then counts the guarantee, and at 93% the lease is **direct financing**.\n\nThe dollars are identical. Who made the promise decides the answer.",
+          "followups": [
+            "What if no one guaranteed the residual?",
+            "When would Bear recognize a selling profit in each case?",
+            "What if both the lessee and an insurer guarantee part?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.third-party-guarantee-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the lessor is a dealer with a profit built into the price. Count the insurer's guarantee in the first test, and the whole profit is booked on day one. Done correctly, it is spread over the lease. A dealer that insures every residual could pull years of profit into this one with that single mistake.\n\nLeave the insurer out of both tests, and the lease looks operating, so the asset stays on the books and is depreciated. One contract, three possible answers: someone has to read the guarantee and see who signed it.",
+          "followups": [
+            "What does the lessor do with a selling loss?",
+            "Who pays if the asset is worth less at the end?",
+            "Does the guarantee affect the lessee's lease payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.third-party-guarantee-classification.card-plain": 1,
+        "bar-leases.third-party-guarantee-classification.card-example": 1,
+        "bar-leases.third-party-guarantee-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.variable-payments-selling-loss",
+      "hash": "e7dbec0d8d15",
+      "answers": [
+        {
+          "id": "bar-leases.variable-payments-selling-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When rent depends on how much the customer uses or sells, it is left out of the lessor's receivable, because nobody knows how much there will be. If most of the rent is like that, the receivable looks tiny.\n\nTreating such a lease as a sale would mean giving up a valuable asset for a tiny receivable, and booking a loss on a deal the lessor expects to make money on. That makes no sense, so the rule steps in: treat it as a rental, keep the asset, and record the rent as it comes in.",
+          "followups": [
+            "Does this rule apply to rent tied to inflation?",
+            "Which other leases end up as operating?",
+            "How is usage-based rent recorded by the lessor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.variable-payments-selling-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. leases solar panels with a carrying amount of $300,000 to a factory for the panels' whole remaining life. All of the rent depends on the electricity produced, and Koala expects about $450,000 over the years.\n\nThe term covers the whole life, so the lease meets a sales-type criterion. But there are no fixed payments, so the lease receivable would be zero. Koala would take the panels off its books and record a loss of about $300,000 on a profitable contract.\n\nInstead, it classifies the lease as **operating**. The panels stay on the books and are depreciated, and rent is income in the periods when the power is produced.",
+          "followups": [
+            "What if part of the rent were fixed?",
+            "What would Koala record in Year 1?",
+            "How does the factory record its payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.variable-payments-selling-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the rule, a company that leases solar panels or medical equipment by the use would report a large loss the day it signed a good contract, and then swollen income for years afterward, with no asset behind it. Investors would see the best deals as the worst ones.\n\nIt could also change how business is done. Customers often prefer to pay for what they use, since the bill shrinks when business is slow. Lessors that feared a reported loss on day one might refuse such terms or demand fixed rent, and customers would bear more risk.",
+          "followups": [
+            "What are the three lessor classifications?",
+            "Where does the asset sit in an operating lease?",
+            "What if the sales-type loss had another cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.variable-payments-selling-loss.card-plain": 1,
+        "bar-leases.variable-payments-selling-loss.card-example": 1,
+        "bar-leases.variable-payments-selling-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.sublease-classification",
+      "hash": "40f6efb26326",
+      "answers": [
+        {
+          "id": "bar-leases.sublease-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company rents a building, then rents it on to someone else. To classify that second lease, ask how much of the building the new tenant is getting, not how much of the company's own remaining lease.\n\nThe difference is large. Handing over all eight years left on your lease sounds like giving up everything you have. But if the building will stand for another forty years, the new tenant is getting only a slice of it. No one would call that a sale of the building, so it is usually an operating lease.",
+          "followups": [
+            "What happens to the head lease's liability?",
+            "When is the right-of-use asset derecognized?",
+            "What is an intermediate lessor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sublease-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. leases an office building for 12 years when the building has 50 years of life left. After 4 years, it subleases the building for the remaining 8.\n\n- Against Cub's right-of-use asset, the sublease covers 8 ÷ 8 = 100%. That is the **wrong** comparison.\n- Against the building, which has 46 years left, it covers 8 ÷ 46 = 17%.\n\nThe payments are also worth far less than the building's fair value, and no other criterion is met, so the sublease is **operating**. Cub keeps its right-of-use asset and lease liability and records the sublease rent as income on a straight-line basis.",
+          "followups": [
+            "What if the sublease rent is less than Cub pays?",
+            "What would change if it were sales-type?",
+            "Does Cub still owe its own landlord?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sublease-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Measured against the right-of-use asset, almost every sublease for the rest of the head lease would count as a sale. A retailer that closed a store and sublet the space would drop the right-of-use asset, record a receivable, and book a gain or loss at once, when all it did was find a new tenant.\n\nWhichever way it is classified, the retailer still owes its own landlord, and its lease liability stays. A creditor should know that: if the subtenant stops paying, the retailer has to pay the full rent anyway.",
+          "followups": [
+            "How is sublease income presented each year?",
+            "When would a sublease be sales-type?",
+            "What releases a company from the head lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.sublease-classification.card-plain": 1,
+        "bar-leases.sublease-classification.card-example": 1,
+        "bar-leases.sublease-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.net-investment-components",
+      "hash": "fc5f4d3a7f50",
+      "answers": [
+        {
+          "id": "bar-leases.net-investment-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessor gives up a machine and gets two things in return: money that people have promised to pay, and the machine itself, older and cheaper, when the lease ends. Its net investment is what those two are worth today.\n\nA guarantee moves value from the second pile to the first. If someone promises that the machine will be worth a certain amount at the end, that amount is money owed. Only the part that no one stands behind is treated as a leftover piece of the machine.",
+          "followups": [
+            "What is the rate implicit in the lease?",
+            "Why is the unguaranteed residual left out of revenue?",
+            "How does the residual asset grow over the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.net-investment-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. leases out equipment. The payments have a present value of $70,000. Grizzly expects the equipment to be worth $15,000 at the end, and the lessee guarantees $9,000 of that. At the implicit rate, $1 at the end of the lease is worth $0.80 today.\n\n- **Lease receivable:** $70,000 + ($9,000 × 0.80) = $70,000 + $7,200 = $77,200\n- **Unguaranteed residual asset:** $6,000 × 0.80 = $4,800\n\nThe net investment is $77,200 + $4,800 = **$82,000**. If the lessee guaranteed the full $15,000, the total would be the same, but all of it would be receivable.",
+          "followups": [
+            "What would revenue be in this lease?",
+            "What if an insurer gave the guarantee?",
+            "How is interest income computed on the $82,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.net-investment-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two parts carry different risks. The receivable depends on whether the customer pays. The unguaranteed residual depends on what used machines sell for years from now, and nobody has promised anything. A car or equipment lessor with large unguaranteed residuals is betting on the used market, and if prices fall, its shareholders take the loss.\n\nMixing the two also distorts sales. The unguaranteed part has not been sold, so putting it in the receivable raises reported revenue for something the lessor expects to get back.",
+          "followups": [
+            "Does the unguaranteed residual affect selling profit?",
+            "What happens when the asset comes back?",
+            "What does the lessee record for a guaranteed residual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.net-investment-components.card-plain": 1,
+        "bar-leases.net-investment-components.card-example": 1,
+        "bar-leases.net-investment-components.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.sales-type-revenue-and-cost",
+      "hash": "0c445d8e4f4d",
+      "answers": [
+        {
+          "id": "bar-leases.sales-type-revenue-and-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessor has sold most of the machine but not all of it. A piece, the value left when the machine comes back, still belongs to the lessor unless someone has guaranteed it.\n\nSo count only the sold part on both sides. Revenue is what the customer and any guarantors are really paying, in today's money. Cost is what the machine cost the lessor, minus the piece it is keeping. The profit comes in at once because, like any dealer selling on credit, the lessor has done its selling the day the customer takes the machine.",
+          "followups": [
+            "What if there is no unguaranteed residual?",
+            "When is the lease receivable below fair value?",
+            "What income comes after commencement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-revenue-and-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. leases out a machine that it built for $38,000. Its fair value is $50,000, the lease receivable is $46,000, and the unguaranteed residual has a present value of $4,000.\n\n- **Revenue:** the lower of $50,000 and $46,000, which is $46,000\n- **Cost of goods sold:** $38,000 - $4,000 = $34,000\n- **Selling profit:** $46,000 - $34,000 = **$12,000**\n\nCheck it another way: fair value less carrying amount is $50,000 - $38,000 = $12,000. Because the $4,000 residual is left out of both revenue and cost, it does not change the profit.",
+          "followups": [
+            "What entry records this lease?",
+            "How would a guaranteed residual change revenue?",
+            "What if the carrying amount were $55,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-revenue-and-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who leaves the residual in both lines still gets the right profit, which is why the error is easy to miss. But sales are overstated. A dealer with thousands of leases would report revenue from machines, or pieces of machines, that it is going to take back, and investors who follow sales growth would pay for growth that did not happen.\n\nTaking the residual out of only one line is worse, because then the profit is wrong as well. If cost keeps the residual and revenue does not, a good lease can look barely profitable, and a sales manager may stop offering it.",
+          "followups": [
+            "How is this presented on the income statement?",
+            "Does a direct financing lease show revenue and cost?",
+            "Where do sales commissions go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.sales-type-revenue-and-cost.card-plain": 1,
+        "bar-leases.sales-type-revenue-and-cost.card-example": 1,
+        "bar-leases.sales-type-revenue-and-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.sales-type-entry-no-residual",
+      "hash": "2493723da4fe",
+      "answers": [
+        {
+          "id": "bar-leases.sales-type-entry-no-residual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer has promised payments worth $75,000 today for a machine that cost $60,000. The lessor hands over the machine and holds the promise instead, just as it would after a sale on credit. The $15,000 difference is its profit for making and selling the machine, and that work is done.\n\nBecause the customer pays over several years, the lessor will also earn interest. That is a separate reward, for waiting, and it is recorded later as time passes. None of it is in the $15,000.",
+          "followups": [
+            "What are the total payments likely to be?",
+            "Why does the net investment equal fair value here?",
+            "What entry follows at the first payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-entry-no-residual.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net investment.** The present value of the payments is $75,000, and there is no residual to add.\n2. **Revenue.** Fair value and the receivable are both $75,000, so revenue is $75,000.\n3. **Cost of goods sold.** The carrying amount, with no unguaranteed residual to subtract, is $60,000.\n4. **Selling profit.** $75,000 - $60,000 = **$15,000**, recognized at commencement.\n\nShown gross, as a dealer would:\n\n```journal\nDr. Net Investment in Lease[a] 75,000\nDr. Cost of Goods Sold[x] 60,000\nCr. Sales Revenue[r] 75,000\nCr. Machinery Inventory[a] 60,000\n```\n\nThe slip to avoid is recording the total payments, before discounting, as the receivable. That books the interest as profit on day one.",
+          "followups": [
+            "What changes with an unguaranteed residual?",
+            "How much interest will be earned later?",
+            "What if collection were not probable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-entry-no-residual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company earns money in two ways here, by making machines and by financing customers, and the entry keeps them apart. An owner who cannot tell $15,000 of selling profit from the interest that follows does not know which business is working. A factory with poor margins can hide for years behind good interest income.\n\nTiming is at stake too. Spreading the $15,000 over the lease would make a strong sales year look weak, and later years would show profit from machines nobody sold in those years.",
+          "followups": [
+            "How does an operating lease report the same machine?",
+            "When is selling profit deferred?",
+            "What is the lessee's entry on the same day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.sales-type-entry-no-residual.card-plain": 1,
+        "bar-leases.sales-type-entry-no-residual.card-steps": 1,
+        "bar-leases.sales-type-entry-no-residual.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.lessor-payment-entry",
+      "hash": "de0e29110e10",
+      "answers": [
+        {
+          "id": "bar-leases.lessor-payment-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In effect, the customer owes the lessor $100,000 and pays 6% a year on it. A year has gone by, so $6,000 of the first payment is the charge for that year. Everything above that pays down what is owed.\n\nOnly the $6,000 is income. The other $18,000 is the lessor getting its own investment back, in the same way that a bank does not count the principal part of a mortgage payment as earnings.",
+          "followups": [
+            "Why is the interest smaller each year?",
+            "What if the payment came at the start of the year?",
+            "Where was the selling profit recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lessor-payment-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest for the year.** Use the balance at the start: $100,000 × 6% = $6,000.\n2. **Reduction of the net investment.** The rest of the payment: $24,000 - $6,000 = $18,000.\n3. **Entry.** Debit cash for the full $24,000, credit interest income for $6,000, and credit the net investment for $18,000.\n4. **New balance.** $100,000 - $18,000 = **$82,000**, the starting point for Year 2.\n\nAlways work out interest first. The split of the payment depends on it, and an error in Year 1 carries through every later year. Crediting the whole $24,000 to income is the common slip: it treats a sales-type lease like a rental.",
+          "followups": [
+            "What is the entry in Year 2?",
+            "How is the lessee's entry related to this one?",
+            "What balance should be left at the end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lessor-payment-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat the full $24,000 as income, and Year 1 profit is $18,000 too high. The net investment would also stay at $100,000 when the customer really owes $82,000. A bank that lends against the company's lease receivables would then be lending against $18,000 that has already been collected and perhaps spent.\n\nThe mistake grows quietly, since cash and bank records agree the whole time. It surfaces only at the end of the lease, when a large balance is still on the books and the customer owes nothing. The write-off lands on whoever owns the company by then.",
+          "followups": [
+            "Does the same split apply in a direct financing lease?",
+            "How is a payment recorded in an operating lease?",
+            "What does the total interest over the lease equal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.lessor-payment-entry.card-plain": 1,
+        "bar-leases.lessor-payment-entry.card-steps": 1,
+        "bar-leases.lessor-payment-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.lessor-second-year-interest",
+      "hash": "d388ecd920f7",
+      "answers": [
+        {
+          "id": "bar-leases.lessor-second-year-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest is charged on what is still owed, and after the first payment the customer owes less. It started at $100,000 and paid off $18,000 along with the year's interest, so the second year's 6% applies to $82,000.\n\nThe same thing happens with a car loan. The payment never changes, but each month a little less of it is interest and a little more pays down the balance.",
+          "followups": [
+            "How much interest is earned in Year 3?",
+            "Why does the reduction get bigger every year?",
+            "Does the lessee's interest expense follow the same pattern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lessor-second-year-interest.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1 interest.** $100,000 × 6% = $6,000.\n2. **Year 1 reduction.** $24,000 - $6,000 = $18,000.\n3. **Balance at the start of Year 2.** $100,000 - $18,000 = $82,000.\n4. **Year 2 interest.** $82,000 × 6% = **$4,920**.\n\nIf you need Year 3, keep going: the second payment reduces the balance by $24,000 - $4,920 = $19,080, to $62,920.\n\nThere are two tempting shortcuts, both wrong. One is to repeat $6,000, which ignores the first payment. The other is to subtract the whole $24,000 from $100,000 and get $76,000 × 6% = $4,560, which forgets that part of that payment was interest.",
+          "followups": [
+            "What if payments were due at the start of the year?",
+            "How does a residual value change the schedule?",
+            "What is the total interest over the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lessor-second-year-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cash from this lease is level at $24,000, but income is not: $6,000, then $4,920, then less again. A manager who budgets $6,000 every year will come up short, and nothing will have gone wrong except the forecast.\n\nFor a company that earns its living from leasing, the pattern has a harsher side. Its interest income shrinks a little every year on the leases it already has, so it must keep signing new ones just to stand still. An investor who sees steady cash receipts and assumes steady profit misses that.",
+          "followups": [
+            "How does operating lease income behave over time?",
+            "Where does the principal part of each payment go?",
+            "What rate does the lessor use each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.lessor-second-year-interest.card-plain": 1,
+        "bar-leases.lessor-second-year-interest.card-steps": 1,
+        "bar-leases.lessor-second-year-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.total-interest-income",
+      "hash": "2951bd614b31",
+      "answers": [
+        {
+          "id": "bar-leases.total-interest-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessor puts $86,000 into the lease and gets $100,000 back over five years. It gets its $86,000 back and $14,000 more. That extra can be only one thing: pay for waiting, which is interest.\n\nYou do not need the yearly schedule, or even the interest rate, to know the total. The rate decides how the $14,000 is spread, with more in the early years and less in the later ones, but it cannot change the sum.",
+          "followups": [
+            "How would a residual value change the total?",
+            "Is selling profit part of the $14,000?",
+            "Which year has the most interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.total-interest-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total cash in.** $20,000 × 5 = $100,000. There is no residual, so nothing else comes back.\n2. **Initial net investment.** $86,000, the present value of those payments.\n3. **Interest.** $100,000 - $86,000 = **$14,000**.\n\nIt makes a good check. If you build the full schedule, the five yearly interest amounts must add up to $14,000, apart from rounding, and the balance must end at zero.\n\nBe careful what you subtract. Use the net investment, not the machine's cost. Taking the cost away from $100,000 would mix the selling profit, which was earned on day one, with the interest.",
+          "followups": [
+            "What if the lessor expected a $10,000 residual?",
+            "How is Year 1's interest computed?",
+            "Does the lessee's total interest expense match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.total-interest-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It puts a price on patience. The lessor could sell the machine for about $86,000 today, or lease it and collect $14,000 more by waiting up to five years. If it could earn more than that with the $86,000 elsewhere, or if it needs the cash now, the lease is the worse choice.\n\nThe figure also catches mistakes. A schedule whose interest does not add up to $14,000 has an error in it, and finding that in Year 1 is far cheaper than discovering in Year 5 that a customer who has paid in full still shows a balance.",
+          "followups": [
+            "What rate does $14,000 of interest imply?",
+            "How is total income measured with a selling profit?",
+            "What is total income in a direct financing lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.total-interest-income.card-plain": 1,
+        "bar-leases.total-interest-income.card-steps": 1,
+        "bar-leases.total-interest-income.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.sales-type-commencement-entry",
+      "hash": "bba823bf8230",
+      "answers": [
+        {
+          "id": "bar-leases.sales-type-commencement-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessor has sold the customer most of the machine and kept a claim on the rest. The customer's part is worth $80,000. The part the lessor expects back, with no one guaranteeing it, is worth $10,000 today.\n\nThe machine is on the books at $65,000, but $10,000 of its value is coming home. So the lessor did not give up $65,000. It gave up $55,000 and received $80,000 for it, a profit of $25,000. The $10,000 stays on the balance sheet under a new name.",
+          "followups": [
+            "What happens to the $10,000 by the end?",
+            "What if the lessee guaranteed the residual?",
+            "Why is revenue $80,000 and not $90,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-commencement-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Revenue.** The lower of fair value ($90,000) and the lease receivable ($80,000), so $80,000.\n2. **Cost of goods sold.** The carrying amount less the unguaranteed residual: $65,000 - $10,000 = $55,000.\n3. **Selling profit.** $80,000 - $55,000 = **$25,000**.\n4. **Check the profit.** Fair value less carrying amount: $90,000 - $65,000 = $25,000.\n5. **Check the entry.** Debits of $80,000 + $10,000 + $55,000 = $145,000 equal credits of $80,000 + $65,000 = $145,000.\n\nThe usual slip is to charge the full $65,000 to cost of goods sold, which cuts the profit to $15,000. The machine does leave inventory at $65,000, but $10,000 of that becomes the residual asset, not a cost of the sale.",
+          "followups": [
+            "What is interest computed on in Year 1?",
+            "What does the entry look like with no residual?",
+            "How are sales commissions on this lease treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-commencement-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charge the whole $65,000 to cost, and profit on this lease is $10,000 too low. A sales manager comparing deals would think that leases with a residual earn less than they do and might push customers toward terms that are worse for the company.\n\nThe separate residual line is a warning to investors, too. Nobody has promised that $10,000. If used machines lose value faster than expected, the lessor bears the loss, so the line shows how much of its investment depends on a market it does not control.",
+          "followups": [
+            "What if the machine returns worth less than expected?",
+            "Who bears the risk of a guaranteed residual?",
+            "Where does the residual asset appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.sales-type-commencement-entry.card-plain": 1,
+        "bar-leases.sales-type-commencement-entry.card-steps": 1,
+        "bar-leases.sales-type-commencement-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.sales-type-doubtful-collection",
+      "hash": "5318fbf0ce97",
+      "answers": [
+        {
+          "id": "bar-leases.sales-type-doubtful-collection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On its terms, the lease is a sale. But a sensible seller does not celebrate a sale to someone who probably will not pay. So the lessor holds off: the machine stays on its books, and the money that trickles in is parked as a deposit, not counted as income.\n\nThe waiting ends in one of two ways. Either the customer's prospects improve and the sale is recorded then, or the deal falls apart. In that case, once the contract is over or the machine is back, the lessor can keep nonrefundable payments and call them income.",
+          "followups": [
+            "Does doubtful collection change the classification?",
+            "How is this different for an operating lease?",
+            "What is recorded when collection becomes probable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-doubtful-collection.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. leases equipment for its whole remaining life to a struggling start-up. The term makes the lease sales-type, but collection is not probable. The first payment is $12,000:\n\n```journal\nDr. Cash[a] 12,000\nCr. Deposit Liability[l] 12,000\n```\n\nThe equipment stays on Polar's books, and there is no income.\n\nA year later, the start-up fails. Polar repossesses the equipment, owes nothing more, and the payments are nonrefundable, so the deposit becomes income:\n\n```journal\nDr. Deposit Liability[l] 12,000\nCr. Lease Income[r] 12,000\n```\n\nHad the start-up landed a big contract that made collection probable, Polar would have recorded the net investment and selling profit then.",
+          "followups": [
+            "How would the $12,000 count if the sale is recorded?",
+            "What if the payments were refundable?",
+            "What if the lease had been operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.sales-type-doubtful-collection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Picture a manufacturer that cannot find enough good customers. It could \"lease\" machines to weak ones, book the full selling profit on day one, and report a record year. When the customers stopped paying, the write-offs would fall on shareholders who bought in on the strength of those sales.\n\nHolding the cash as a deposit closes that door. It has a side effect that managers should expect: money is coming in and the income statement shows nothing from it. A budget that counts those payments as revenue will be wrong.",
+          "followups": [
+            "How does a lessor judge whether collection is probable?",
+            "Where does the asset sit in the meantime?",
+            "Why does direct financing never have this problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.sales-type-doubtful-collection.card-plain": 1,
+        "bar-leases.sales-type-doubtful-collection.card-example": 1,
+        "bar-leases.sales-type-doubtful-collection.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.direct-financing-profit-or-loss",
+      "hash": "4c5bdc7daefe",
+      "answers": [
+        {
+          "id": "bar-leases.direct-financing-profit-or-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a direct financing lease, the lessor is closer to a lender than a seller, and lenders earn their money as time passes. So a gain built into the deal is not taken on day one. It is folded into the lease and comes out as slightly higher interest each year.\n\nA loss gets no such treatment. If the asset is worth less than the lessor's books say, that is bad news already known, and spreading it out would only hide it. It is recognized right away.",
+          "followups": [
+            "What makes a lease direct financing?",
+            "How does the deferral change the interest rate?",
+            "Where do initial direct costs go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.direct-financing-profit-or-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. enters a direct financing lease of equipment with a fair value of $60,000.\n\n- **If the carrying amount is $54,000,** there is a $60,000 - $54,000 = $6,000 selling profit. Cub records none of it now. The net investment starts at $54,000, and because the payments do not change, the $6,000 comes in as extra interest over the lease.\n- **If the carrying amount is $63,000,** there is a $63,000 - $60,000 = $3,000 selling loss. Cub recognizes the full $3,000 at commencement, and the net investment starts at $60,000.\n\nIf the first lease had been sales-type, the $6,000 would have been income on day one.",
+          "followups": [
+            "What entry records the loss?",
+            "What if carrying amount equals fair value?",
+            "What would make this lease sales-type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.direct-financing-profit-or-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A guarantee from an insurer, not the customer, can be all that separates this lease from a sales-type one. If the profit could be taken up front here as well, a dealer could report a full year's earnings on assets that its customers had not really bought.\n\nThe rule for losses protects people from the opposite error. A lessor that deferred a $3,000 loss would carry a lease at more than it is worth, and a bank lending against that lease would be lending against value that is already gone.",
+          "followups": [
+            "How do the three lease types compare on income?",
+            "Does total income differ from a sales-type lease?",
+            "When does a selling loss make a lease operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.direct-financing-profit-or-loss.card-plain": 1,
+        "bar-leases.direct-financing-profit-or-loss.card-example": 1,
+        "bar-leases.direct-financing-profit-or-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.payment-at-commencement-interest",
+      "hash": "8034ebd9f0c2",
+      "answers": [
+        {
+          "id": "bar-leases.payment-at-commencement-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer pays the first $20,000 on the very day the lease begins. No time has passed, so there is no interest in it. It simply cuts what the customer owes.\n\nFrom that day until the next payment, the lessor has only $80,000 out on loan. Interest is a charge for money outstanding over time, so Year 1's 5% applies to $80,000, not to the $100,000 the deal started with.",
+          "followups": [
+            "How is Year 2's interest computed?",
+            "What entry is made for the first payment?",
+            "How does this change if payments are at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.payment-at-commencement-interest.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Apply the first payment.** It arrives at commencement, before any interest builds up: $100,000 - $20,000 = $80,000.\n2. **Year 1 interest.** $80,000 × 5% = **$4,000**.\n\nTo carry on into Year 2:\n\n3. **Balance before the second payment.** $80,000 + $4,000 = $84,000.\n4. **After it.** $84,000 - $20,000 = $64,000, which earns $64,000 × 5% = $3,200 in Year 2.\n\nIt is easy to compute $100,000 × 5% = $5,000, as if the payment came at year-end. Look for words such as \"at the start of each year,\" \"in advance,\" or \"due at commencement\" before you touch the rate.",
+          "followups": [
+            "What is the entry at the end of Year 1?",
+            "How are the payments discounted when paid in advance?",
+            "Does the lessee's liability work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.payment-at-commencement-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reading the timing wrong puts $1,000 too much into Year 1 income, and every later balance is off as well, because each year starts from the one before. By the last payment, the schedule will not close, and someone has to rebuild it.\n\nTiming also changes the deal itself. Two leases with the same $20,000 payments and the same number of years are not equal if one asks for the money in advance. The customer paying in advance has less of the lessor's money at any moment, so it is paying more for what it gets.",
+          "followups": [
+            "How does timing affect the implicit rate?",
+            "Does this rule apply to sales-type leases too?",
+            "What is the net investment made of?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.payment-at-commencement-interest.card-plain": 1,
+        "bar-leases.payment-at-commencement-interest.card-steps": 1,
+        "bar-leases.payment-at-commencement-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.direct-financing-entries",
+      "hash": "2ac66a901679",
+      "answers": [
+        {
+          "id": "bar-leases.direct-financing-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessor swaps a truck for a claim worth exactly the same amount. The truck cost $50,000 and is worth $50,000, so there is no gain on the swap. All of its income will come from being paid over time.\n\nAt year-end, the first payment covers that year's interest, 4% of $50,000, and the rest returns part of the investment. The truck is no longer on the lessor's books, so there is no depreciation to record.",
+          "followups": [
+            "What is next year's interest?",
+            "What if the truck had cost only $46,000?",
+            "What happens to the truck when the lease ends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.direct-financing-entries.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Selling profit?** Fair value less cost: $50,000 - $50,000 = $0. Nothing to defer.\n2. **Commencement.** Take the truck off the books and record a $50,000 net investment.\n3. **Interest for Year 1.** $50,000 × 4% = $2,000.\n4. **Reduction.** $10,000 - $2,000 = $8,000.\n5. **New net investment.** $50,000 - $8,000 = **$42,000**, which earns 4% in Year 2.\n\nThe usual slip is to keep the truck on the books, record $10,000 of rent, and depreciate the truck. That is operating lease accounting. In a direct financing lease the truck is gone from the balance sheet until it comes back, and only the $2,000 is income.",
+          "followups": [
+            "How does a guaranteed residual affect the ending balance?",
+            "What if the first payment came at commencement?",
+            "Which tests made this lease direct financing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.direct-financing-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lessor of this kind reports as a lender does: receivables and interest, not trucks, rent, and depreciation. An analyst who compares it with a company that rents trucks under operating leases will see fewer trucks and lower revenue, and might conclude that it is a smaller business, unless the difference in accounting is taken into account.\n\nRecording the $10,000 as rent would be an error that flatters. Revenue in Year 1 would be five times the $2,000 really earned, and a lender judging the lessor by its revenue would misread it.",
+          "followups": [
+            "What does the lessor's balance sheet show each year?",
+            "How is total income over the lease found?",
+            "Is the lessee's accounting the mirror of this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.direct-financing-entries.card-plain": 1,
+        "bar-leases.direct-financing-entries.card-steps": 1,
+        "bar-leases.direct-financing-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.leased-asset-returned",
+      "hash": "1546e963e2cf",
+      "answers": [
+        {
+          "id": "bar-leases.leased-asset-returned.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Through the lease, the customer's payments paid for part of the truck. What is left in the net investment, $16,000, stands for the truck itself at the end. When it rolls back into the yard, the claim turns into the thing it was a claim on.\n\nSo the entry only changes the label: from an investment in a lease to a truck. There is no gain or loss, because the lessor expected to end up with $16,000 of value and it did.",
+          "followups": [
+            "Where did the $16,000 come from?",
+            "What does the lessor do with the truck next?",
+            "What if the truck is worth more than $16,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leased-asset-returned.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries leased out a generator in a direct financing lease, with a $9,000 residual guaranteed by an insurer. At the end, $9,000 is left in the net investment. The generator comes back worth only $7,000, so the insurer pays the $2,000 difference:\n\n```journal\nDr. Generator[a] 7,000\nDr. Cash[a] 2,000\nCr. Net Investment in Lease[a] 9,000\n```\n\nPanda is whole: it has a $7,000 generator and $2,000 of cash for its $9,000 claim. The drop in used-generator prices cost the insurer, not Panda. That is what the guarantee was for.",
+          "followups": [
+            "What if no one had guaranteed the residual?",
+            "What if the generator were worth $10,000?",
+            "Is the generator depreciated again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leased-asset-returned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss this entry, and the books still show a $16,000 claim on a customer who has paid everything and gone. Meanwhile, a real truck sits in the yard with no record: nobody insures it, depreciates it, or lists it for sale.\n\nThe value used also matters. Bringing the truck back at $16,000 when it is worth $11,000 carries a loss forward into the next lease or sale, and lets the guarantor off without paying. Someone has to check what the truck is worth on the day it returns.",
+          "followups": [
+            "Who can guarantee a residual value?",
+            "How did interest affect the final $16,000?",
+            "What happens if the lessor leases the truck again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.leased-asset-returned.card-plain": 1,
+        "bar-leases.leased-asset-returned.card-example": 1,
+        "bar-leases.leased-asset-returned.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.operating-lease-lessor-accounting",
+      "hash": "7296ca10511b",
+      "answers": [
+        {
+          "id": "bar-leases.operating-lease-lessor-accounting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessor is a landlord. It owns the property, the property ages on its books, and it collects rent. Nothing has been sold and nothing has been lent.\n\nThe straight-line rule exists because the tenant gets the same use of the property every year, whatever the payment schedule says. A free first year or rent that steps up is a matter of cash timing. So the total rent is spread evenly, and each year of use earns the same income.",
+          "followups": [
+            "How are sales-based rents handled?",
+            "What happens to commissions paid to sign the lease?",
+            "What if the tenant may not pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-lease-lessor-accounting.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. leases a warehouse to a tenant for 3 years, with rent of $10,000, $20,000, and $30,000. Total rent is $60,000, so income is $60,000 ÷ 3 = $20,000 every year.\n\nIn Year 1, Kodiak has earned $20,000 but collected $10,000:\n\n```journal\nDr. Cash[a] 10,000\nDr. Accrued Rent Receivable[a] 10,000\nCr. Lease Income[r] 20,000\n```\n\nIn Year 3, it collects $30,000, and the extra $10,000 clears the receivable. All along, the warehouse stays on Kodiak's balance sheet, and Kodiak depreciates it over the building's useful life.",
+          "followups": [
+            "What is recorded in Year 2?",
+            "What if the lease also charged 2% of sales?",
+            "How does the tenant record its expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-lease-lessor-accounting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord that gives a free first year to fill a building would otherwise report nothing for that year and then a jump, although the tenant used the same space throughout. Investors in property companies would be reading lease terms, not performance.\n\nStraight-line income has a catch of its own: it is not cash. When rent steps up, income runs ahead of collections in the early years. A lender deciding whether the landlord can make its loan payments should look at the rent coming in, because reported income includes money that will not arrive for years.",
+          "followups": [
+            "Why does the lessor keep depreciating?",
+            "When is a lease operating for the lessor?",
+            "How is the lessor's net margin computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.operating-lease-lessor-accounting.card-plain": 1,
+        "bar-leases.operating-lease-lessor-accounting.card-example": 1,
+        "bar-leases.operating-lease-lessor-accounting.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.operating-doubtful-collection",
+      "hash": "4b151e66e901",
+      "answers": [
+        {
+          "id": "bar-leases.operating-doubtful-collection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally a landlord counts rent as it is earned and trusts that the cash will follow. When the tenant probably will not pay, that trust is gone, so the landlord counts only what has actually come in.\n\nThere is a ceiling as well. If the tenant happens to pay ahead, the landlord still cannot record more than the regular straight-line amount to date. Take whichever is lower, and income is never more than what has been both earned and received.",
+          "followups": [
+            "What happens if collection becomes probable again?",
+            "How is a doubtful sales-type lease different?",
+            "Does the lessor still depreciate the asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-doubtful-collection.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. leases equipment under an operating lease with straight-line income of $24,000 a year. The tenant is in trouble, and collection is not probable.\n\n- **The tenant pays $15,000 in Year 1.** Income is the lower of $24,000 and $15,000, so Koala records **$15,000** and no receivable for the rest.\n- **The tenant pays $30,000 in Year 1,** including some of next year's rent. Income is the lower of $24,000 and $30,000, so Koala records **$24,000**.\n\nIf this lease were sales-type, Koala would record no income at all. The cash would sit in a deposit liability until the doubt was settled.",
+          "followups": [
+            "Where does the extra $6,000 go in the second case?",
+            "What would Koala record if collection were probable?",
+            "What does the tenant record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-doubtful-collection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord that keeps accruing rent from a failing tenant builds up a receivable that will never be collected. Profit looks steady until the tenant leaves, and then several quarters of income are written off at once. Owners may have drawn dividends on that income in the meantime.\n\nThe limit brings the bad news forward. As soon as collection is in doubt, reported income drops to the cash received, so lenders and investors see the problem while there is still time to find another tenant.",
+          "followups": [
+            "Why does doubt rule out direct financing?",
+            "How is straight-line income computed with uneven rent?",
+            "What would trigger a judgment that collection is not probable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.operating-doubtful-collection.card-plain": 1,
+        "bar-leases.operating-doubtful-collection.card-example": 1,
+        "bar-leases.operating-doubtful-collection.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.operating-lease-margin",
+      "hash": "4f7a9fe54288",
+      "answers": [
+        {
+          "id": "bar-leases.operating-lease-margin.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rent is $45,000, but the landlord does not get to keep all of it as profit, because the building is slowly being used up. Each year takes 1/25 of its cost, or $20,000.\n\nThe tenant's five years have nothing to do with that. When the tenant leaves, the building will still be standing, ready for the next one, with 20 years of life to go. So its cost is spread over the time it will last, not the time one tenant stays.",
+          "followups": [
+            "What if the rent rose each year?",
+            "What entries does the lessor record?",
+            "Would a salvage value change the margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-lease-margin.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Lease income.** The rent is level, so straight-line income equals the yearly rent: $45,000.\n2. **Depreciation.** The building stays on the lessor's books and is spread over its useful life: $500,000 ÷ 25 = $20,000.\n3. **Net margin.** $45,000 - $20,000 = **$25,000** a year.\n\nA common mistake is to use the 5-year lease term for depreciation: $500,000 ÷ 5 = $100,000, which turns a $25,000 margin into a $55,000 loss. The lease term matters to a lessee amortizing its right to use the building. The lessor owns the building itself, so it uses the building's life.",
+          "followups": [
+            "What if the first year were rent-free?",
+            "Where do leasing commissions fit in?",
+            "What makes this lease operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-lease-margin.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord uses this number to decide whether a tenant is worth having. With depreciation figured over the lease term, the deal seems to lose $55,000 a year, and a good tenant gets turned away.\n\nWith depreciation left out, it seems to earn $45,000, and the owner may spend all of it. In 25 years the building is worn out, and nothing was set aside to replace it. The $25,000 is the honest figure: 5% a year on the $500,000 the building cost, which the owner can compare with other uses of the money.",
+          "followups": [
+            "How does margin change if the building sits empty?",
+            "How would a sales-type lease report income instead?",
+            "What if rent includes a share of sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.operating-lease-margin.card-plain": 1,
+        "bar-leases.operating-lease-margin.card-steps": 1,
+        "bar-leases.operating-lease-margin.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.index-vs-usage-payments",
+      "hash": "a3dde98a7f94",
+      "answers": [
+        {
+          "id": "bar-leases.index-vs-usage-payments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Rent tied to an inflation index will be paid no matter what the tenant does. Only the exact amount is uncertain, so it counts as a lease payment, set at today's index level with no guessing about the future.\n\nRent based on sales or usage is different. If the store sells nothing or the machine sits idle, the tenant may owe nothing. It depends on what the tenant does later, so neither side counts it until it happens.",
+          "followups": [
+            "What happens when the index goes up?",
+            "Which one affects the lease liability?",
+            "How do these payments affect the classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.index-vs-usage-payments.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries rents a store for $50,000 a year, adjusted each year for consumer prices, plus 3% of its sales.\n\n- **The indexed rent** is a lease payment. Panda and its landlord both measure it at $50,000 a year, the level at commencement, even though everyone expects prices to rise. If next year's rent becomes $51,000, the extra $1,000 is recognized then.\n- **The sales rent** is not a lease payment. In Year 1, Panda sells $400,000 and owes 3% × $400,000 = $12,000. That is its expense, and the landlord's income, in Year 1.",
+          "followups": [
+            "What is included in Panda's lease liability?",
+            "What is the landlord's total Year 1 income?",
+            "What if the sales rent had a $10,000 minimum?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.index-vs-usage-payments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides how much debt a lessee shows. A retailer that pays mostly a share of its sales reports a small lease liability, while a competitor with the same stores on fixed rent reports a large one. A lender comparing the two needs to know that the first one's rent is not on the balance sheet, though it does shrink in a bad year.\n\nFor the landlord, the risk is in the income. Estimating the tenant's future sales and spreading the rent would report money that depends on customers who may never walk in.",
+          "followups": [
+            "When does usage-based rent force operating classification?",
+            "How is a payment tied to an interest rate treated?",
+            "Why is no inflation forecast allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.index-vs-usage-payments.card-plain": 1,
+        "bar-leases.index-vs-usage-payments.card-example": 1,
+        "bar-leases.index-vs-usage-payments.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.operating-lease-income-computation",
+      "hash": "53d9dce9eef0",
+      "answers": [
+        {
+          "id": "bar-leases.operating-lease-income-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two kinds of rent in this lease, and they behave differently. The fixed rent steps up each year, but the tenant uses the same space every year, so the landlord evens it out to $50,000.\n\nThe sales rent cannot be evened out, because nobody knows what the store will sell next year. It counts when the sales happen. This year the store sold $200,000 more than the threshold, and 5% of that is $10,000.",
+          "followups": [
+            "What if Year 2 sales are only $450,000?",
+            "How much cash did the landlord collect in Year 1?",
+            "Would inflation-linked rent be treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-lease-income-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total fixed rent.** $40,000 + $50,000 + $60,000 = $150,000.\n2. **Straight-line share.** $150,000 ÷ 3 = $50,000 for each year, whatever is paid that year.\n3. **Sales above the threshold.** $700,000 - $500,000 = $200,000.\n4. **Variable rent.** 5% × $200,000 = $10,000, income in Year 1 because the sales were in Year 1.\n5. **Year 1 income.** $50,000 + $10,000 = **$60,000**.\n\nTwo slips to avoid: using the $40,000 cash rent in place of the $50,000 average, which gives $50,000 in total, and taking 5% of all $700,000 instead of the part above $500,000.",
+          "followups": [
+            "What is Year 3's income if sales are $600,000?",
+            "What entry records the Year 1 fixed rent?",
+            "What does the tenant report as expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.operating-lease-income-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the landlord guessed at three years of sales rent and spread it evenly. If the store closed in Year 2, income already reported would have to be reversed, and investors would learn that part of last year's profit was a forecast.\n\nReporting the fixed rent as it is paid would mislead in another way. Income would climb from $40,000 to $60,000, and a buyer of the property might take that for a business that is growing. It is only how the contract was written.",
+          "followups": [
+            "How does the lessor's cash differ from its income?",
+            "What if the tenant stops paying?",
+            "Does the lessor also record depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.operating-lease-income-computation.card-plain": 1,
+        "bar-leases.operating-lease-income-computation.card-steps": 1,
+        "bar-leases.operating-lease-income-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.three-lessor-classes",
+      "hash": "70cb1d51dd7e",
+      "answers": [
+        {
+          "id": "bar-leases.three-lessor-classes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sale, a loan, and a rental. In a **sales-type** lease, the lessor has really sold the asset on credit, so it earns a seller's profit now and a lender's interest later. In a **direct financing** lease, it is only a lender, so everything it earns comes as interest over time. In an **operating** lease, it is a landlord, collecting rent on something it still owns and that wears out on its books.\n\nOnce you know which role the lessor is playing, you know what its income statement will look like.",
+          "followups": [
+            "What test separates the first two?",
+            "In which types is the asset derecognized?",
+            "How are initial direct costs treated in each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.three-lessor-classes.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. leases out equipment for 5 years. Its carrying amount is $80,000, and its fair value is $100,000. What Grizzly reports depends on the classification:\n\n- **Sales-type:** a $20,000 selling profit on day one, then interest on a $100,000 net investment.\n- **Direct financing:** nothing on day one. The net investment starts at $80,000, and the $20,000 comes in over 5 years as extra interest.\n- **Operating:** nothing on day one. The equipment stays at $80,000 and is depreciated, and rent is recorded evenly.\n\nIn the first two, the total income over the lease is the same. Only its timing differs.",
+          "followups": [
+            "What if the carrying amount were $110,000?",
+            "Which one reports the most income in Year 1?",
+            "Who else's guarantee could change the classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.three-lessor-classes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same machine, customer, and cash can produce three different income statements. An executive whose bonus depends on this year's profit would like every lease to be sales-type, since that is the only one with a gain on day one.\n\nAn investor comparing two equipment makers should ask how much of each one's profit came from new sales-type leases. That profit is earned once, at signing. A company that relies on it must sign more every year, while one with operating leases has income already lined up for the years ahead.",
+          "followups": [
+            "What balance sheet accounts does each type create?",
+            "Can the same lease be classified differently by the lessee?",
+            "What happens in each type if collection is doubtful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.three-lessor-classes.card-plain": 1,
+        "bar-leases.three-lessor-classes.card-example": 1,
+        "bar-leases.three-lessor-classes.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.lessor-initial-direct-costs",
+      "hash": "fb478eb40281",
+      "answers": [
+        {
+          "id": "bar-leases.lessor-initial-direct-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are costs of getting the lease signed, such as a commission. The rule is to let the cost follow the income it helped to earn.\n\nIf the lessor books a profit on day one, the commission goes against it on day one. If the income arrives over the years as interest or rent, the commission is spread over those years too, either by adding it to the net investment, which lowers the interest rate earned, or by expensing it bit by bit.",
+          "followups": [
+            "What if a sales-type lease has no selling profit?",
+            "What kinds of costs count as initial direct costs?",
+            "How does including them change the interest rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lessor-initial-direct-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. pays a $3,000 commission on each of three new leases.\n\n1. **Sales-type,** with fair value of $90,000 and a carrying amount of $70,000. The two differ, so there is a day-one profit, and the $3,000 is an **expense now**.\n2. **Direct financing,** with both amounts at $50,000. The commission joins the net investment, which starts at $50,000 + $3,000 = $53,000, and lowers interest income a little each year.\n3. **Operating,** for 3 years. Bear defers the cost and expenses $3,000 ÷ 3 = $1,000 a year.",
+          "followups": [
+            "What if the first lease had no selling profit?",
+            "What about a selling loss in the first lease?",
+            "Does the lessee have initial direct costs as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lessor-initial-direct-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expense every commission at signing, and a landlord that fills a building in December reports a poor year for doing well. A leasing manager judged on yearly profit might even put off good tenants until January.\n\nDeferring a commission on a sales-type lease with a selling profit is the opposite error. The full gain shows on day one, and part of what it took to get it is pushed into later years. Profit on new leases looks better than it is, and the company may go on paying commissions that eat up more of its margin than anyone sees.",
+          "followups": [
+            "How is selling profit computed before commissions?",
+            "Which lease types spread income over time?",
+            "Where is the deferred cost shown for an operating lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.lessor-initial-direct-costs.card-plain": 1,
+        "bar-leases.lessor-initial-direct-costs.card-example": 1,
+        "bar-leases.lessor-initial-direct-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.leaseback-no-sale-situations",
+      "hash": "9e7e944aefc1",
+      "answers": [
+        {
+          "id": "bar-leases.leaseback-no-sale-situations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company \"sells\" its building and goes on using it. The question is whether it truly let go. If it will use up most of the building's life, or can take the building back at a set price, the buyer never gained real control. It handed over cash and will get it back in payments, which is a loan with the building as security.\n\nThe narrow exception covers assets that are easy to replace. If you can buy yours back only at whatever it is worth that day, and could as easily buy another one like it, the option gives you no special hold.",
+          "followups": [
+            "How does the seller account for a failed sale?",
+            "What makes a leaseback a finance lease?",
+            "What does the buyer record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-no-sale-situations.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells its headquarters and leases it back for 10 of its remaining 30 years, in an operating lease. So far, the transfer is a **sale**. Now add an option to buy the building back.\n\n- **At a fixed $900,000 in Year 5:** not a sale. Koala can take the building back at a set price, so the buyer does not control it.\n- **At fair value when exercised:** most likely still not a sale. The price is fine, but each building has its own location, so it is hard to say that substantially similar ones are readily available.\n\nIf the asset were a standard delivery van, with many like it on the market, the second option would not prevent a sale.",
+          "followups": [
+            "What if there were no repurchase option at all?",
+            "How would Koala record the cash received?",
+            "What if the leaseback covered 25 of the 30 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-no-sale-situations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company short of cash and close to its debt limit has every reason to call a loan a sale. Done that way, the building disappears, a gain appears, and no debt is added. Lenders would think the company had raised money by selling property when it had borrowed against it.\n\nThese two situations are where that usually shows, so someone needs to read the whole contract, side letters included, before the gain is recorded. If a repurchase option turns up a year later, the gain has to come out and the debt go in.",
+          "followups": [
+            "Which five criteria decide a finance leaseback?",
+            "How is a real sale and leaseback recorded?",
+            "What if the option price is fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.leaseback-no-sale-situations.card-plain": 1,
+        "bar-leases.leaseback-no-sale-situations.card-example": 1,
+        "bar-leases.leaseback-no-sale-situations.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.leaseback-gain-at-fair-value",
+      "hash": "512b2670aa60",
+      "answers": [
+        {
+          "id": "bar-leases.leaseback-gain-at-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two deals happen on the same day. First, the company sells a building at a fair price, so it takes the whole gain, as it would with any sale. Then it becomes a tenant and records its lease, as any tenant would.\n\nStaying in the building does not reduce the gain. The price was fair, the buyer now controls the building, and the lease gives the company only a right to use it for a while. The company pays for that right with rent.",
+          "followups": [
+            "How do we know the transfer is a sale?",
+            "What expense follows each year?",
+            "What if the price were above fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-gain-at-fair-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare price with fair value.** Both are $650,000, so there is nothing to adjust.\n2. **Gain.** $650,000 - $500,000 = **$150,000**, all recognized now.\n3. **Record the sale.** Cash of $650,000 comes in, and the building goes out at $500,000.\n4. **Record the leaseback.** The right-of-use asset and the lease liability are both the present value of the payments, $280,000.\n\nAs a check on the word \"sale,\" $280,000 ÷ $650,000 = 43%, far below the 90% benchmark, so the payments do not make the leaseback a finance lease.\n\nDo not hold back part of the gain because the company still uses the building, and do not net the $280,000 against it. The two entries stand on their own.",
+          "followups": [
+            "What is Year 1's entry for the leaseback?",
+            "What if the leaseback were a finance lease?",
+            "What does the buyer-lessor record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-gain-at-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $150,000 is real, but it comes once. An investor who reads it as a sign of a better business will be let down next year, when the gain is gone and a new rent bill has taken its place. Judging the company means setting the gain aside and asking why it needed the cash.\n\nThe $280,000 liability belongs in that picture too. Before this standard, an operating leaseback could leave no debt on the balance sheet at all. Now a lender sees both sides: cash today, and years of rent the company cannot easily escape.",
+          "followups": [
+            "How is the lease liability measured?",
+            "When would there be no gain at all?",
+            "What happens to depreciation after the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.leaseback-gain-at-fair-value.card-plain": 1,
+        "bar-leases.leaseback-gain-at-fair-value.card-steps": 1,
+        "bar-leases.leaseback-gain-at-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.leaseback-price-above-fair-value",
+      "hash": "d0f932559596",
+      "answers": [
+        {
+          "id": "bar-leases.leaseback-price-above-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody pays $50,000 too much for a building without a reason. Here the buyer is also the landlord, and it will get the extra back through higher rent. So part of the \"price\" is really a loan.\n\nThe accounting takes the deal apart. The building was sold for what it is worth, $650,000, and that gives the gain. The other $50,000 was borrowed, so it sits on the balance sheet as something to be repaid.",
+          "followups": [
+            "How is the $50,000 repaid over time?",
+            "How does it affect the lease liability?",
+            "What does the buyer record for the extra $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-price-above-fair-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the excess.** Price less fair value: $700,000 - $650,000 = $50,000 above market.\n2. **Gain, based on fair value.** $650,000 - $500,000 = **$150,000**.\n3. **Excess.** The $50,000 is additional financing, recorded as a financial liability.\n4. **Check the entry.** Credits of $500,000 + $150,000 + $50,000 = $700,000, the cash received.\n\nThe slip is to subtract the carrying amount from the price: $700,000 - $500,000 = $200,000. That counts borrowed money as profit. Fair value, not the price in the contract, sets the gain whenever the two differ.\n\nLater, part of each payment to the buyer goes to repay the $50,000 with interest, and only the rest is rent.",
+          "followups": [
+            "What if the price were $620,000 instead?",
+            "What if the rent, not the price, were above market?",
+            "Does the higher price make this a failed sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-price-above-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this split, a company could order whatever gain it wanted. Agree on a price $50,000 too high, pay the buyer back through inflated rent, and report $200,000 of profit. Shareholders would cheer money the company has to return with interest.\n\nDebt would be understated by $50,000 as well, and rent expense overstated for years, so the location would look more expensive to run than it is. Whoever signs off on the deal needs an appraisal of the building, because the contract price cannot show the problem by itself.",
+          "followups": [
+            "How is fair value determined for a building?",
+            "What if fair value is below the carrying amount?",
+            "What is the seller's entry when the price is too low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.leaseback-price-above-fair-value.card-plain": 1,
+        "bar-leases.leaseback-price-above-fair-value.card-steps": 1,
+        "bar-leases.leaseback-price-above-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.leaseback-price-below-fair-value",
+      "hash": "e5a1b3f104ab",
+      "answers": [
+        {
+          "id": "bar-leases.leaseback-price-below-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company let its building go for $20,000 less than it was worth. It was not being generous. In a sale and leaseback, a low price usually comes with low rent, so the company has in effect paid $20,000 of rent in advance.\n\nThe accounting treats it that way. The gain is what it would have been at a fair price, and the $20,000 joins the right-of-use asset, to be used up over the lease along with the rest of the rent.",
+          "followups": [
+            "How does the $20,000 affect later expense?",
+            "What if the price were above fair value?",
+            "How does the buyer treat the shortfall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-price-below-fair-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the shortfall.** Fair value less price: $400,000 - $380,000 = $20,000 below market.\n2. **Gain, based on fair value.** $400,000 - $300,000 = **$100,000**.\n3. **Shortfall.** The $20,000 is prepaid rent, added to the right-of-use asset.\n\n```journal\nDr. Cash[a] 380,000\nDr. Right-of-Use Asset[a] 20,000\nCr. Building[a] 300,000\nCr. Gain on Sale of Building[g] 100,000\n```\n\nThe leaseback itself is a separate entry. The usual slip is to compute the gain from the price: $380,000 - $300,000 = $80,000. That ignores the $20,000 of cheaper rent the company received as part of the bargain.",
+          "followups": [
+            "What if the leaseback rent is at market anyway?",
+            "How large is the right-of-use asset in total?",
+            "What if the building's carrying amount were $390,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.leaseback-price-below-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report an $80,000 gain, and two things are wrong for years. This year's profit is $20,000 too low, and every later year's rent expense is too low as well, because the $20,000 paid in advance never shows up as a cost.\n\nA manager deciding whether to keep the location when the lease ends would then see it as cheaper than it really was. And in the year of sale, an owner might be told that the building was sold cheaply, without learning what the company got in return: lower rent.",
+          "followups": [
+            "Which comparison should always come first?",
+            "Is this adjustment made when there is no sale?",
+            "What does the buyer-lessor record as income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.leaseback-price-below-fair-value.card-plain": 1,
+        "bar-leases.leaseback-price-below-fair-value.card-steps": 1,
+        "bar-leases.leaseback-price-below-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.failed-sale-seller-lessee",
+      "hash": "c73705623f68",
+      "answers": [
+        {
+          "id": "bar-leases.failed-sale-seller-lessee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On paper, the building was sold. In substance, the company borrowed money and put up the building as security, so that is how it is recorded.\n\nSince nothing was sold, the building stays on the books and keeps aging there. The cash received is a debt. And the monthly \"rent\" is not rent: like any loan payment, part of it is interest, and the rest pays down what was borrowed. There is no gain, because there was no sale to have a gain on.",
+          "followups": [
+            "What causes a sale and leaseback to fail?",
+            "What does the other party record?",
+            "Can a failed sale become a sale later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.failed-sale-seller-lessee.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. transfers a plant with a carrying amount of $700,000 to an investor for $900,000 and leases it back for most of the plant's remaining life. That makes the leaseback a finance lease, so there is no sale.\n\n- Polar does **not** record a $200,000 gain.\n- The plant stays on its books at $700,000, and depreciation goes on.\n- The $900,000 is a financial liability.\n\nAt 5%, a first-year payment of $100,000 is $900,000 × 5% = $45,000 of interest and $100,000 - $45,000 = $55,000 of repayment, which leaves a liability of $845,000.",
+          "followups": [
+            "What if the leaseback were only 5 years long?",
+            "What entry records the $900,000?",
+            "Does Polar record a right-of-use asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.failed-sale-seller-lessee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often use a sale and leaseback to bring down debt: sell the building, pay off a loan, and rent. If the transfer fails, the result is the opposite. The building stays, a large new liability appears, and the gain that was going to improve the year is gone.\n\nA company near a debt limit in its loan agreement could break the limit with the very deal meant to help it. The time to find out is before signing, while the lease term or a repurchase option can still be changed.",
+          "followups": [
+            "Which contract terms could be changed to avoid failure?",
+            "How is the interest rate on the liability set?",
+            "How does the income statement differ from a real sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.failed-sale-seller-lessee.card-plain": 1,
+        "bar-leases.failed-sale-seller-lessee.card-example": 1,
+        "bar-leases.failed-sale-seller-lessee.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.failed-sale-entries",
+      "hash": "f0a708b1ea37",
+      "answers": [
+        {
+          "id": "bar-leases.failed-sale-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company received $600,000 and still has its building. That is a loan. At 6%, a year of borrowing $600,000 costs $36,000, so that much of the $70,000 payment is interest. The other $34,000 pays back part of the loan.\n\nThe contract may call the payment \"rent,\" but the company is not renting. It never gave up the building, so there is no rent expense, and it goes on depreciating the building separately.",
+          "followups": [
+            "What is Year 2's interest?",
+            "What other entry is made for the building?",
+            "What does the buyer-lessor record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.failed-sale-entries.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Is it a sale?** No, so no gain, and the building stays on the books.\n2. **Record the cash.** The full $600,000 is a financial liability.\n3. **Interest for Year 1.** $600,000 × 6% = $36,000.\n4. **Repayment.** $70,000 - $36,000 = $34,000 reduces the liability.\n5. **New balance.** $600,000 - $34,000 = **$566,000**.\n\nYear 2's interest is then $566,000 × 6% = $33,960.\n\nThe slip is to debit $70,000 of lease or rent expense because the contract is written as a lease. Also remember the third entry, which has no cash in it: depreciation of the building the company still has.",
+          "followups": [
+            "What would the entries be if it were a sale?",
+            "Is a gain ever recorded on this building?",
+            "What happens to the liability at the end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.failed-sale-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expense the $70,000 as rent, and the liability never comes down on the books, while the income statement shows no interest at all. A lender checking whether the company earns enough to cover its interest would find nothing to test and might lend more to a business that is already carrying $600,000 of debt.\n\nThe company's owners lose sight of something as well: $34,000 of that payment was not a cost. It bought back part of what they owe. Profit looks worse than it is, and debt looks frozen.",
+          "followups": [
+            "How do these entries mirror the buyer-lessor's?",
+            "Why is the cash not revenue?",
+            "What made this transfer fail as a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.failed-sale-entries.card-plain": 1,
+        "bar-leases.failed-sale-entries.card-steps": 1,
+        "bar-leases.failed-sale-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.failed-sale-buyer-lessor",
+      "hash": "da54339f31cb",
+      "answers": [
+        {
+          "id": "bar-leases.failed-sale-buyer-lessor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Holding the deed is not the same as having the building. If the seller never gave up control, the \"buyer\" has only handed over cash and will be paid back over time with interest. That makes it a lender, and lenders record a receivable, not a building.\n\nSo there is nothing for it to depreciate and no rent to report. What it holds is a claim on the other company, with the title as its protection if the payments stop.",
+          "followups": [
+            "When does the buyer-lessor record the building?",
+            "How does it know whether the sale failed?",
+            "What does the seller-lessee record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.failed-sale-buyer-lessor.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. pays $400,000 for a plant and leases it straight back to the seller. The leaseback is a finance lease for the seller, so there is no sale. Kodiak records a $400,000 receivable, even though the title is in its name.\n\nAt year-end it collects $50,000. At 7%, interest is $400,000 × 7% = $28,000, and the rest collects the receivable:\n\n```journal\nDr. Cash[a] 50,000\nCr. Interest Income[r] 28,000\nCr. Receivable from Seller-Lessee[a] 22,000\n```\n\nThe receivable is now $378,000. Kodiak has no plant and no depreciation.",
+          "followups": [
+            "What was Kodiak's entry when it paid the $400,000?",
+            "What is Year 2's interest income?",
+            "What if the leaseback had been an operating lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.failed-sale-buyer-lessor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If both companies recorded the building, it would be counted twice. If the buyer recorded it alone, investors would think it owned property that would hold its value whoever the tenant was. In truth, its money depends on one company's ability to pay, and that is a different risk.\n\nIncome would be wrong too. Reporting the whole yearly receipt as rent makes a loan look like a high-earning property, since part of each payment is just the buyer's own cash coming back. A fund that values itself on rental income could be badly overpriced.",
+          "followups": [
+            "Is title relevant to who has control?",
+            "What if the seller-lessee stops paying?",
+            "How are off-market prices handled when it is a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.failed-sale-buyer-lessor.card-plain": 1,
+        "bar-leases.failed-sale-buyer-lessor.card-example": 1,
+        "bar-leases.failed-sale-buyer-lessor.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.buyer-lessor-above-fair-value",
+      "hash": "39c149b59a34",
+      "answers": [
+        {
+          "id": "bar-leases.buyer-lessor-above-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying $700,000 for a building worth $650,000 does not make the building worth $700,000. The extra $50,000 went to the seller for another reason: it will come back through rent that is higher than the market rate.\n\nSo the buyer did two things with its cash. It bought a building for $650,000, and it lent the seller $50,000. Each gets its own line, and they match what the seller records: a sale at $650,000 and a $50,000 debt.",
+          "followups": [
+            "How is the $50,000 collected?",
+            "What rent does the buyer report as income?",
+            "What if the buyer had paid $620,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.buyer-lessor-above-fair-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the price with fair value.** $700,000 - $650,000 = $50,000 above market.\n2. **Building.** Record it at fair value: **$650,000**.\n3. **Loan receivable.** The excess is financing given to the seller-lessee: **$50,000**.\n4. **Check.** $650,000 + $50,000 = $700,000, the cash paid.\n\n```journal\nDr. Building[a] 650,000\nDr. Loan Receivable[a] 50,000\nCr. Cash[a] 700,000\n```\n\nThe slip is to record the building at the $700,000 paid, as in an ordinary purchase. In a sale and leaseback, price and rent are negotiated together, so the price alone does not show the building's cost.",
+          "followups": [
+            "What does the seller-lessee record?",
+            "Over how long is the building depreciated?",
+            "How are later receipts split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.buyer-lessor-above-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A building carried at $700,000 is $50,000 above what anyone would pay for it. Depreciation is too high every year, and if the buyer later sells the building or tests its value, a loss appears that was there from the start.\n\nThe rent misleads as well. Part of each payment is the seller repaying its $50,000, so counting all of it as rent makes the property look like a better investment than it is. Partners in a real estate fund could pay too much for a share of income that is really their own money coming back.",
+          "followups": [
+            "What evidence supports the building's fair value?",
+            "What if the rent is above market but the price is fair?",
+            "How is the leaseback usually classified for the buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.buyer-lessor-above-fair-value.card-plain": 1,
+        "bar-leases.buyer-lessor-above-fair-value.card-steps": 1,
+        "bar-leases.buyer-lessor-above-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.allocating-lease-components",
+      "hash": "4db811d6d6a9",
+      "answers": [
+        {
+          "id": "bar-leases.allocating-lease-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The $100,000 buys two things: the use of a machine and someone to look after it. Bought separately, they would cost $120,000, so the bundle comes with a discount.\n\nIt would be unfair to give the whole discount to either piece. So each takes its share in proportion. The machine is three quarters of the separate prices, so it gets three quarters of the $100,000. Only that part is a lease. The maintenance is a service, paid for as it is received.",
+          "followups": [
+            "How is the $25,000 accounted for?",
+            "What if the lessee elects not to separate?",
+            "Does separating affect the lease's classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.allocating-lease-components.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the standalone prices.** $90,000 + $30,000 = $120,000.\n2. **The machine's share.** $90,000 ÷ $120,000 = 75%.\n3. **Lease payment.** 75% × $100,000 = **$75,000** a year.\n4. **Maintenance.** 25% × $100,000 = $25,000 a year, expensed as the service is received.\n5. **Check.** $75,000 + $25,000 = $100,000.\n\nOnly the $75,000 goes into the present value that becomes the lease liability.\n\nTwo slips are common. One is to use the machine's $90,000 standalone price, which is more than its share of what is paid. The other is to subtract the maintenance price, $100,000 - $30,000 = $70,000, which gives the machine the whole discount.",
+          "followups": [
+            "How does this change the right-of-use asset?",
+            "What if the prices were $100,000 and $25,000?",
+            "Does the lessor separate components too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.allocating-lease-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $25,000 a year of maintenance never becomes debt if it is separated. Leave it in the lease, and the liability on a ten-year contract is a third larger than it needs to be. That can push a company past a debt limit, or raise the present value enough to turn an operating lease into a finance lease.\n\nSome companies accept that for the convenience of not splitting every contract. The election is fine as long as it is made knowingly. Splitting also tells a manager what the machine costs and what the service costs, which helps when it is time to shop around.",
+          "followups": [
+            "When does the single-component election make sense?",
+            "How is the election applied across assets?",
+            "What else counts as a nonlease component?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.allocating-lease-components.card-plain": 1,
+        "bar-leases.allocating-lease-components.card-steps": 1,
+        "bar-leases.allocating-lease-components.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.lease-term-with-options",
+      "hash": "b7e05d37f618",
+      "answers": [
+        {
+          "id": "bar-leases.lease-term-with-options.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lease term is how long the tenant can realistically be expected to stay, not just how long the contract forces it to. Five years are locked in. The next three are nearly certain, so they count. The two after that are only a possibility, so they do not.\n\nAn option to leave early is read the same way, from the other side. If the tenant is nearly certain not to use it, the years beyond it are part of the term.",
+          "followups": [
+            "What makes a renewal reasonably certain?",
+            "Does the term affect the classification?",
+            "When is the term looked at again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lease-term-with-options.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. leases a warehouse for 10 years and may terminate after Year 4 by paying a penalty.\n\n- **Cub has built $500,000 of cold storage into the building,** which it would lose by leaving. It is reasonably certain **not** to terminate, so the term is **10 years**.\n- **Cub has added nothing, and similar space is easy to find.** Suppose it is instead reasonably certain to leave after Year 4. The term is **4 years**, and the termination penalty becomes one of the lease payments.\n\nIt is the same contract in both cases. Cub's economic position decides which years count.",
+          "followups": [
+            "What if the penalty were very large?",
+            "How does the shorter term change the lease liability?",
+            "What if Cub builds the cold storage in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lease-term-with-options.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each year added to the term adds a year of rent to the liability. A retailer that leaves out renewals it is bound to use, because its stores are full of fixtures it cannot move, shows lenders five years of rent when it is really tied in for eight.\n\nThe term also feeds the classification. Eight years of a ten-year asset is a finance lease under the usual benchmark, and five years is not. So a wrong term changes how large the debt is, how the expense is reported, and what a lender believes about both.",
+          "followups": [
+            "Can the lessee change the term later?",
+            "Do market-rate renewals count?",
+            "How does the term affect amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.lease-term-with-options.card-plain": 1,
+        "bar-leases.lease-term-with-options.card-example": 1,
+        "bar-leases.lease-term-with-options.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.lease-payments-included",
+      "hash": "e22aaa9c4714",
+      "answers": [
+        {
+          "id": "bar-leases.lease-payments-included.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The list answers one question: what is the lessee really committed to pay? Fixed rent, clearly. Rent tied to inflation, yes, because it will be owed at some level whatever happens. A purchase price or penalty counts only when it goes with what the lessee is expected to do. A guarantee counts for the part it will probably have to pay.\n\nRent based on usage or sales is left out because the lessee controls it. Drive fewer miles or sell less, and it owes less.",
+          "followups": [
+            "How is an index-based payment measured?",
+            "Does the lessor use the same list?",
+            "Why is only part of a residual guarantee included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lease-payments-included.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. leases a truck for 5 years at $12,000 a year. The lessor gives it a $2,000 incentive. Bear guarantees that the truck will be worth $10,000 at the end but expects $7,000. It also pays $0.10 a mile.\n\n- Fixed payments: $12,000 × 5 = $60,000\n- Less the incentive: $2,000\n- Probable amount under the guarantee: $10,000 - $7,000 = $3,000\n\nThe lease payments total $60,000 - $2,000 + $3,000 = **$61,000** before discounting. The mileage charge is not included. Bear expenses it as the truck is driven.",
+          "followups": [
+            "What if Bear were sure to buy the truck?",
+            "What residual amount would the lessor include?",
+            "How are these payments discounted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.lease-payments-included.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every item left off the list is a bill nobody planned for. If Bear ignores a residual guarantee it will probably have to pay, a charge arrives in the last month that never appeared in its debt or its cost of running the truck.\n\nReading it from outside, a lender should remember what the list excludes. Two trucking companies with the same routes can show very different lease liabilities if one pays a flat rent and the other pays by the mile. The second one's obligation is real as long as it keeps driving, but it is not on the balance sheet.",
+          "followups": [
+            "Where are usage-based payments reported?",
+            "When does a termination penalty count?",
+            "How do maintenance charges fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.lease-payments-included.card-plain": 1,
+        "bar-leases.lease-payments-included.card-example": 1,
+        "bar-leases.lease-payments-included.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.is-there-a-lease",
+      "hash": "7874c53e22c5",
+      "answers": [
+        {
+          "id": "bar-leases.is-there-a-lease.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Are you renting a thing or buying a service? If there is a particular truck, building, or machine, and you decide how it is used and get nearly all the benefit from it, you are renting that thing, whatever the contract is called.\n\nIf the supplier can send a different truck any day it suits the supplier, you have not rented a truck. You have paid for deliveries. The word \"lease\" does not have to appear in a contract for one to exist, and having it there does not prove one.",
+          "followups": [
+            "What is a substantive right to substitute?",
+            "What does directing the use of an asset mean?",
+            "What comes after deciding there is a lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.is-there-a-lease.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries signs two trucking contracts.\n\n1. A dealer gives Panda truck number 12 for three years. Panda's own drivers choose the routes and loads, and nobody else uses the truck. The asset is identified and Panda controls its use, so this **contains a lease**.\n2. A carrier agrees to haul 1,000 loads a year. It uses whichever of its trucks is handy and swaps them when that saves it money. Panda cannot point to a truck or direct one, so this is a **service**.\n\nThe first goes on Panda's balance sheet. The second is expensed as loads are hauled.",
+          "followups": [
+            "What if the carrier dedicates one truck to Panda?",
+            "What if the dealer can swap trucks for repairs?",
+            "Is the driver's pay part of the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.is-there-a-lease.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lease puts a liability on the balance sheet, and a service contract does not. Leases can hide in outsourcing deals, supply agreements, and data center contracts, where a supplier sets aside particular equipment for one customer. If purchasing signs those and accounting never reads them, the company's debt is understated, and lenders are not told.\n\nThe reverse costs something too. Calling a cleaning or delivery contract a lease adds debt that is not there and could break a limit in a loan agreement. The answer depends on who controls the asset, so somebody has to read the terms.",
+          "followups": [
+            "How are lease and service components separated?",
+            "Who usually decides how the asset is used?",
+            "Does a short contract still count as a lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.is-there-a-lease.card-plain": 1,
+        "bar-leases.is-there-a-lease.card-example": 1,
+        "bar-leases.is-there-a-lease.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.purchase-option-effects",
+      "hash": "227893cfe645",
+      "answers": [
+        {
+          "id": "bar-leases.purchase-option-effects.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a company is almost certain to buy the asset at the end, it is not really renting it. It is buying it in installments, and the option price is the last installment.\n\nBoth effects follow from that. The last installment is money the company is going to pay, so it belongs in the liability with the rest. And because the deal is a purchase in substance, the lease is a finance lease, even if the lease term is short compared with the asset's life.",
+          "followups": [
+            "What makes exercise reasonably certain?",
+            "Over what period is the asset amortized?",
+            "How does the lessor classify this lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.purchase-option-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. leases a press with a 12-year life for 4 years at $20,000 a year. At the end it may buy the press for $5,000, when it should be worth about $30,000. Grizzly is reasonably certain to do so.\n\n1. The lease payments are ($20,000 × 4) + $5,000 = **$85,000** before discounting, not $80,000.\n2. It is a **finance lease**, although 4 ÷ 12 is only 33% of the press's life.\n\nSince Grizzly will own the press, it amortizes the right-of-use asset over the 12-year life, not the 4-year term.",
+          "followups": [
+            "What if the option price were $30,000?",
+            "When is the $5,000 discounted from?",
+            "What would the lessor's classification be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.purchase-option-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Overlook the option, and the company may report a four-year rental when it has bought a machine. The liability leaves out the final payment, so lenders see too little debt. And the lease may be treated as operating, with no interest shown at all.\n\nThe yearly cost can go wrong as well. Spread over 4 years in place of 12, the press seems to cost three times as much to use each year. A plant manager comparing it with an older machine might choose the wrong one, or price the products it makes too high to sell.",
+          "followups": [
+            "What if the lessee changes its mind later?",
+            "Which other criteria make a finance lease?",
+            "How is the lessee's expense reported each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.purchase-option-effects.card-plain": 1,
+        "bar-leases.purchase-option-effects.card-example": 1,
+        "bar-leases.purchase-option-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.finance-lease-first-year",
+      "hash": "37b40254f7fc",
+      "answers": [
+        {
+          "id": "bar-leases.finance-lease-first-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A finance lease is treated as if the company borrowed $100,000 and bought the right to use a machine. That gives it two costs instead of one rent expense: interest on what it owes, and the gradual using up of the right.\n\nThe machine will last 12 years, but the company has it for only 10 and must then give it back. What it bought was ten years of use, so that is the period over which the cost is spread.",
+          "followups": [
+            "What if ownership transferred at the end?",
+            "Does the total expense fall over time?",
+            "What would an operating lease show instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.finance-lease-first-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest.** Payments come at year-end, so the full liability is outstanding all year: $100,000 × 7% = $7,000.\n2. **Amortization period.** The asset goes back to the lessor, so use the shorter of the 10-year term and the 12-year life: 10 years.\n3. **Amortization.** $100,000 ÷ 10 = $10,000.\n4. **Total.** $7,000 + $10,000 = **$17,000**.\n\nDo not amortize over 12 years, which gives $8,333 and a total of $15,333. That would be right only if the company were going to keep the machine. Interest will be lower in Year 2, because part of the first payment reduces the liability, while amortization stays at $10,000.",
+          "followups": [
+            "How is the yearly payment split?",
+            "What are the entries at the end of Year 1?",
+            "What is Year 1's expense if payments are in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.finance-lease-first-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cost comes early. Paying off $100,000 over 10 years at 7% takes about $14,238 a year, so Year 1's $17,000 of expense is well above the cash paid, and the last years are below it. A manager judged on this year's profit may turn down a good machine because its first years look expensive.\n\nThe two costs also sit in different places from rent. An analyst who looks at earnings before interest and amortization sees none of this lease, but all of a competitor's rent on the same machine. Comparing the two takes an adjustment.",
+          "followups": [
+            "Why is a finance lease front-loaded?",
+            "How does the operating lease expense stay level?",
+            "What decides finance or operating classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.finance-lease-first-year.card-plain": 1,
+        "bar-leases.finance-lease-first-year.card-steps": 1,
+        "bar-leases.finance-lease-first-year.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.reasonably-certain-evidence",
+      "hash": "6dabc959da76",
+      "answers": [
+        {
+          "id": "bar-leases.reasonably-certain-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Do not ask managers what they plan to do. Ask what a sensible business in their place would do, given the money at stake. If leaving would mean abandoning expensive improvements, giving up very cheap rent, or shutting down a key operation, it will almost surely stay.\n\nIf the rent on renewal is simply the market rate and the space is easy to replace, there is nothing to hold it there. It might stay, and it might not. That is not reasonably certain, however sincerely someone says otherwise.",
+          "followups": [
+            "How high a threshold is reasonably certain?",
+            "Does past practice count for anything?",
+            "Do the same factors apply to purchase options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.reasonably-certain-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. leases a laboratory for 5 years with an option to renew for 5 more at market rent. Its president says the company will be there for decades.\n\nThat statement does not settle it. Market rent gives Koala no reason to stay rather than move, so the renewal is **not** counted, and the term is 5 years.\n\nNow suppose Koala spends $2,000,000 at the start on clean rooms that will last 10 years and cannot be moved. Leaving after 5 years would throw away half of that investment. The renewal is now **reasonably certain**, and the term is 10 years.",
+          "followups": [
+            "How does the longer term change the liability?",
+            "What if the clean rooms are built in Year 2?",
+            "What if renewal rent were half the market rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.reasonably-certain-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If intentions were enough, a company could choose its own debt. A chain with full, profitable stores could say it \"has not decided\" about renewals and report five years of rent when everyone knows it will stay for fifteen. Its lenders would find out only by watching.\n\nImprovements, relocation costs, and rent levels can be checked by an auditor. A statement of intent cannot. The test guards against too much debt as well: a company should not report rent for years it has no real reason to stay, just because someone in management was optimistic.",
+          "followups": [
+            "What evidence would an auditor ask for?",
+            "Which other judgments depend on this one?",
+            "When is the conclusion revisited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.reasonably-certain-evidence.card-plain": 1,
+        "bar-leases.reasonably-certain-evidence.card-example": 1,
+        "bar-leases.reasonably-certain-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.reassessing-lease-term",
+      "hash": "2754ffc5bf70",
+      "answers": [
+        {
+          "id": "bar-leases.reassessing-lease-term.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once the lease term is set, the company does not go back to it every time the world changes. It looks again only when the company itself does something big that changes whether it will stay, such as rebuilding the space or subletting it past the date when it could leave.\n\nMarket rents rising or falling may well affect what it ends up doing. But that is outside its control, and if every such change counted, the term would never sit still.",
+          "followups": [
+            "What happens to the liability after a reassessment?",
+            "Does it apply to purchase options as well?",
+            "Can a reassessment change the classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.reassessing-lease-term.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. leases a shop for 5 years. A 5-year renewal was not reasonably certain, so the term is 5 years.\n\n- **In Year 2, market rents in the area jump 20%.** The renewal looks more attractive, but Cub did not cause that. No reassessment.\n- **At the end of Year 3, Cub finishes a $400,000 refit that will last 8 years.** That is a significant change within its control. Leaving in two years would waste most of it, so the renewal is now reasonably certain. The remaining term becomes 2 + 5 = **7 years**, and Cub remeasures its lease liability.",
+          "followups": [
+            "What if the refit had cost only $5,000?",
+            "How is the right-of-use asset adjusted?",
+            "What if Cub decides to sublet instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.reassessing-lease-term.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine a retailer with 800 stores. If every move in local rents reopened the question, it would recalculate hundreds of liabilities each quarter, and its debt would bounce around for reasons that have nothing to do with its plans.\n\nNever looking again would be no better. A company that has just put $400,000 into a shop is tied to it, and a lender who still sees two years of rent on the balance sheet is missing five more. The rule picks out the moments when the company has truly changed its position and leaves the rest alone.",
+          "followups": [
+            "What if the lessee subleases past the option date?",
+            "Does a planned improvement count before it is built?",
+            "What factors made the option reasonably certain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.reassessing-lease-term.card-plain": 1,
+        "bar-leases.reassessing-lease-term.card-example": 1,
+        "bar-leases.reassessing-lease-term.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-leases.residual-guarantee-lessee-vs-lessor",
+      "hash": "074ae234f105",
+      "answers": [
+        {
+          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two sides are answering different questions. The lessor asks, \"What will I end up with?\" The answer is $40,000 for sure: a machine worth $28,000 and a $12,000 check, or some other mix that adds up to the same.\n\nThe lessee asks, \"What will I have to pay?\" It hands back the machine, which covers $28,000 of the promise, and writes a check only for the gap. So its number is $12,000.",
+          "followups": [
+            "What if the machine is expected to be worth $45,000?",
+            "Which amount is used to classify the lease?",
+            "What if an insurer gave the guarantee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Lessor.** It counts the full amount it is guaranteed, wherever it comes from: **$40,000**.\n2. **Lessee.** It counts only what it will probably owe, guaranteed less expected value: $40,000 - $28,000 = **$12,000**.\n3. **Explain the gap.** $40,000 - $12,000 = $28,000, the machine itself. The lessor expects to get that much back as a machine, and the lessee does not expect to pay it in cash.\n4. **Discount.** Each party then takes the present value of its own amount and adds it to the present value of the rent.\n\nMany people put the full $40,000 in the lessee's liability. The full amount belongs in the lessee's work in only one place: the 90% test for classification.",
+          "followups": [
+            "How does the lessee update the $12,000 later?",
+            "What are the present values at a 6% rate?",
+            "Why does classification use the full guarantee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lessee that records the full $40,000 reports far more debt than it will ever pay, since most of the promise is met by returning the machine. One that records nothing gets a $12,000 bill at the end that no budget included.\n\nThe $12,000 is also only an estimate, and the lessee carries the risk in it. If used-machine prices fall and the machine is worth $20,000, the bill becomes $20,000. A company with a fleet of guaranteed trucks should be watching the used-truck market, because its own obligations move with it.",
+          "followups": [
+            "What if the lessee expects no shortfall?",
+            "How does the guarantee affect the lessor's risk?",
+            "Is an unguaranteed residual treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-leases.residual-guarantee-lessee-vs-lessor.card-plain": 1,
+        "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps": 1,
+        "bar-leases.residual-guarantee-lessee-vs-lessor.card-matters": 1
+      }
+    }
+  ]
+}

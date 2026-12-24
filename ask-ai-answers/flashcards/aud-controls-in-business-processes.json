@@ -1,0 +1,1979 @@
+{
+  "chapter": "aud-controls-in-business-processes",
+  "cards": [
+    {
+      "question": "aud-controls-in-business-processes.control-type-matching",
+      "hash": "1e838e408866",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.control-type-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each type protects in its own way. Somebody with authority says yes first: authorization. Something is compared with what it ought to be, one item at a time: verification. Two records kept separately are brought together and their differences explained: reconciliation. A lock, on a door or on a screen, keeps people out: physical or logical. And a job is split so that nobody holds all of it: segregation of duties.\n\nTo name a control, ask what the action is. Approving, checking one item, comparing two records, locking, or splitting the work: every example will be one of those.",
+          "followups": [
+            "Which of these are preventive?",
+            "Can one control belong to two types?",
+            "Is a three-way match a verification or a reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.control-type-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "Five controls at Koala Co.:\n\n- A store manager approves any refund over $200: **authorization and approval**.\n- The system rejects an invoice number it has seen before: **verification**.\n- The cash account is agreed to the bank statement each month: **reconciliation**.\n- Only human resources can open the pay rate screen: **logical control**.\n- The person who orders supplies does not receive them: **segregation of duties**.\n\nThe second and third are the easiest to confuse. The system checks a single invoice as it arrives. The bank reconciliation looks back at a month's worth of entries and explains the difference between two totals.",
+          "followups": [
+            "Which of Koala's controls are detective?",
+            "Which could be automated?",
+            "What would each control leave as evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.control-type-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The types act at different moments, and a company needs more than one. If all it has is a monthly reconciliation, it learns of a $60,000 payment to a false vendor about three weeks after the money left. If all it has is approvals, it never hears about what slipped past them.\n\nFor the auditor, the type also says what evidence to expect. An approval leaves a name and a date, a lock leaves a setting, and a split of duties leaves nothing at all, so someone has to look at who has access to what. Ask for the wrong thing, and a missing control can go unnoticed.",
+          "followups": [
+            "What is the difference between preventive and detective controls?",
+            "How does the auditor test segregation of duties?",
+            "Which type is most often automated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.control-type-matching.card-plain": 1,
+        "aud-controls-in-business-processes.control-type-matching.card-example": 1,
+        "aud-controls-in-business-processes.control-type-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.match-tolerance",
+      "hash": "30579d39c25a",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.match-tolerance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fence with wide gaps stands just as firmly as one with narrow gaps. It simply keeps less out.\n\nThe tolerance is the gap: how far a bill may differ from the agreed price before the system objects. At 8%, a bill for $107 on a $100 order goes straight through. At 1%, it stops. Both systems follow their instructions perfectly every time, and that is the trap. Being automatic tells you that a control is consistent. It does not tell you that it is strict enough to catch the errors that matter.",
+          "followups": [
+            "Why not set the tolerance at zero?",
+            "Who should be allowed to change the setting?",
+            "How does the auditor find out the tolerance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.match-tolerance.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. orders 1,000 parts at $50. The vendor bills $53.50 each, which is 7% too much:\n\n1,000 × $3.50 = $3,500\n\nWith an 8% tolerance, the system accepts any price up to $54.00, so the bill is paid and nobody hears about it. With a 1% tolerance, anything above $50.50 is held, and a clerk calls the vendor.\n\nOver a year with $10,000,000 of purchases, the looser setting could let through as much as $800,000 of overbilling, and the tighter one no more than $100,000. The control has the same name in both cases.",
+          "followups": [
+            "How does materiality affect the right tolerance?",
+            "What should happen to a held invoice?",
+            "Would the auditor test invoices within the tolerance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.match-tolerance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"The system performs a three-way match\" sounds complete, so it is easy to write down and move on. The number behind it may be 10%, chosen years ago to stop complaints from suppliers.\n\nA vendor who works that out can charge 7% extra on every order and never be questioned. The company pays, purchases and inventory are overstated, and each bill carries the word \"matched.\" If the auditor relies on the match without opening its settings, testing has been cut back for a control that was letting the errors in. Someone could also widen the setting tomorrow, which is why access to it counts too.",
+          "followups": [
+            "What general IT controls protect the setting?",
+            "Is a loose tolerance a design deficiency?",
+            "Which assertion does the price match address?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.match-tolerance.card-plain": 1,
+        "aud-controls-in-business-processes.match-tolerance.card-example": 1,
+        "aud-controls-in-business-processes.match-tolerance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.it-dependent-manual-control",
+      "hash": "de4882ecadf0",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.it-dependent-manual-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give a careful proofreader a copy with ten pages missing, and every error in those ten pages survives. The proofreader did nothing wrong. The copy did.\n\nA manager who reviews a system report is in that position. The review is a human control, but it can see only what the report shows. If the computer leaves out some customers, no amount of care brings them back. So there are two things to look into: whether the person reviews well, and whether the report hands them the whole picture. That second question is what \"IT-dependent\" adds.",
+          "followups": [
+            "How does the auditor test a report's completeness?",
+            "Do general IT controls matter for a manual review?",
+            "What are other examples of IT-dependent controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.it-dependent-manual-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Every month, Grizzly Inc.'s controller goes through an aging report line by line and calls the sales team about slow payers. The auditor compares the report's total with the ledger:\n\n$2,650,000 - $2,400,000 = $250,000 missing\n\nIt turns out that the report skips customers added in the last 90 days, because of a filter nobody remembered. The controller has been thorough about $2,400,000 and has never seen the rest.\n\nUntil the filter is fixed and the report tested, the auditor cannot rely on the review for all of receivables, however good the controller's notes are.",
+          "followups": [
+            "What other parameters might the auditor check?",
+            "Is Grizzly's problem one of design or operation?",
+            "Would the controller's own check have caught this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.it-dependent-manual-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A diligent reviewer is persuasive. The auditor watches the controller ask sharp questions, sees detailed notes, and marks the control as strong. Nothing in that scene reveals that the report is missing a tenth of the customers.\n\nIf those customers include the ones who are furthest behind, the allowance for credit losses is too small and receivables look healthier than they are, on the strength of a review that everyone admired. A bank lending against receivables carries the risk. Testing the report as well as the reviewer costs an hour or two, and it is the only step that would have shown the hole.",
+          "followups": [
+            "Which reports does the auditor need to test?",
+            "What is information produced by the entity?",
+            "How does a fully automated control differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.it-dependent-manual-control.card-plain": 1,
+        "aud-controls-in-business-processes.it-dependent-manual-control.card-example": 1,
+        "aud-controls-in-business-processes.it-dependent-manual-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.purchasing-segregation",
+      "hash": "a81e3d0efe94",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.purchasing-segregation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow the ways to cheat, and the rule explains itself. A buyer who could also sign for deliveries could order goods, say that they came, and take them home, or say that they came when nothing did. A buyer who could add vendors could invent a supplier. A payables clerk who could also send the money could pay any bill at all, with no one looking.\n\nSo the work is dealt out: one person orders, another counts, another sets up suppliers, another checks the bill, and another pays. Each can see something of what the one before did.",
+          "followups": [
+            "Who should be able to add vendors?",
+            "How do these duties support the three-way match?",
+            "What can a small company do with few staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.purchasing-segregation.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., the buyer can also add vendors and record receipts. The buyer sets up \"Northside Supply,\" run by a relative, orders $18,000 of paper, and records that it arrived.\n\nThe invoice comes in, and the three-way match passes. The order, the receipt, and the invoice agree, because one person was behind two of them and a relative was behind the third.\n\nHad the dock recorded receipts and someone else set up vendors, the scheme would have failed twice: a stranger would have checked who Northside was, and the dock would have said that no paper had come.",
+          "followups": [
+            "How would the auditor look for vendors like Northside?",
+            "Is this a design deficiency?",
+            "What if the buyer had used a real vendor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.purchasing-segregation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The three-way match gets most of the credit in purchasing, and it depends on these splits. It compares three documents and assumes that three different people stand behind them. If one person can produce two, the match is comparing that person with themselves.\n\nThe company loses the cash, and the evidence is all in order, so the loss shows up only as office costs that are a little high. An auditor who tests the match and never asks who can do what may rely on it completely. The better question comes first: whose word is each document?",
+          "followups": [
+            "How does the auditor check who has which access?",
+            "Can two employees together still defeat this?",
+            "Which assertion does a false purchase affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.purchasing-segregation.card-plain": 1,
+        "aud-controls-in-business-processes.purchasing-segregation.card-example": 1,
+        "aud-controls-in-business-processes.purchasing-segregation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.purchasing-control-match",
+      "hash": "6dce8ce1fb62",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.purchasing-control-match.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The three risks sit at three different moments, so each needs a different kind of guard. Before anything is ordered, someone has to say yes. When the bill comes, someone has to compare it with what was ordered and what arrived. And later, someone has to look for bills that never came to light at all.\n\nThe last is the hard one. A lost invoice leaves nothing in the company's records to compare. So you turn to a list that someone else keeps: the vendor's statement, which shows everything the vendor believes you owe.",
+          "followups": [
+            "Which of the three is detective?",
+            "What if a vendor sends no statements?",
+            "Does the match help with goods not yet invoiced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.purchasing-control-match.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. gets a June statement from a vendor listing five invoices for $41,000. Kodiak's payables show four, for $33,500:\n\n$41,000 - $33,500 = $7,500\n\nThe fifth, dated June 12, was mailed to an office that Kodiak closed in the spring. The purchase had been approved, so the first control was satisfied. The three-way match never ran, because no invoice reached it. Only the comparison with the vendor's own list brought the $7,500 to light, and Kodiak records it before closing the month.",
+          "followups": [
+            "Which assertion was wrong before the correction?",
+            "Could the received-not-invoiced report have caught this?",
+            "What if the statement itself is wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.purchasing-control-match.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can be proud of one control and exposed to a risk it does not touch. A three-way match that never fails still says nothing about an invoice that sits in a drawer. Payables are too low, the supplier waits, and the lender sees a smaller debt than the true one.\n\nAuditors can slip in the same way, by noting that \"purchasing controls are strong.\" Strong against what? Matching each risk with its own control shows whether all three are covered. If one has nothing beside it, that is where the direct testing should go.",
+          "followups": [
+            "Where does the auditor record these matches?",
+            "Which control stops a duplicate payment?",
+            "What if one control addresses several risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.purchasing-control-match.card-plain": 1,
+        "aud-controls-in-business-processes.purchasing-control-match.card-example": 1,
+        "aud-controls-in-business-processes.purchasing-control-match.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.cash-handling-duties",
+      "hash": "0613d0e67af7",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.cash-handling-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a card game, you would not let one player hold the bank, write the scores, and settle any arguments about the count. Even an honest player should not want that job.\n\nSomeone who handles customers' payments and also posts them could take a check and still mark the customer as paid, so the customer never complains. Someone who handles payments and also reconciles the bank account could take a check and explain away the shortage. Splitting the jobs leaves one trail or the other uncovered: either a customer objects, or the bank balance does not fit.",
+          "followups": [
+            "What is lapping?",
+            "Who should reconcile the bank account?",
+            "How does a lockbox change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.cash-handling-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "A cashier at Bear Co. pockets a customer's $3,200 check.\n\nIf the cashier also posts receivables, the customer's account is credited anyway, and no complaint comes. If the cashier also prepares the bank reconciliation, the missing $3,200 appears there as a \"deposit in transit.\" Holding all three jobs, the cashier can hide the theft from both sides.\n\nNow take the two duties away. The receivables clerk has a remittance advice for $3,200, posts it, and shows cash that the bank never received. The person reconciling the account finds $3,200 that does not arrive, and asks the cashier about it.",
+          "followups": [
+            "Why is a \"deposit in transit\" a good hiding place?",
+            "What does the remittance list add?",
+            "What if the customer sent no remittance advice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.cash-handling-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cash is small, anonymous, and useful to everyone, and it leaves no gap on a shelf. In many small companies, one trusted bookkeeper opens the mail, posts the accounts, and balances the bank account, because it is efficient and nobody wants to seem suspicious.\n\nA theft there can run for years, growing as it goes, and end only when the bookkeeper falls ill and someone else opens the mail. The owner bears the loss. The auditor who sees this arrangement should treat it as an opportunity for fraud, whatever the bookkeeper's reputation, and test cash and receivables accordingly.",
+          "followups": [
+            "What can an owner of a tiny business do?",
+            "Which accounts would be misstated by such a theft?",
+            "Is this a design deficiency even without a theft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.cash-handling-duties.card-plain": 1,
+        "aud-controls-in-business-processes.cash-handling-duties.card-example": 1,
+        "aud-controls-in-business-processes.cash-handling-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.lockbox",
+      "hash": "a07a3a8f162b",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.lockbox.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The safest way to keep employees from stealing checks is for no check ever to pass through their hands. With a lockbox, customers' envelopes go to a post office box that the bank empties. The bank opens the mail, deposits the money, and sends the company a list of who paid what.\n\nThe company's staff then work from the list. They update each customer's account, but there is nothing on their desks to steal. It is a bit like having your salary sent to the bank in place of cash in an envelope.",
+          "followups": [
+            "What can still go wrong with a lockbox?",
+            "How are the bank's own controls evaluated?",
+            "Do electronic payments have the same benefit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.lockbox.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s 2,000 customers mail their payments to a box that the bank controls. On July 8, the bank deposits $146,000 and sends a file listing each payment with its customer and invoice.\n\nPolar's receivables staff load the file, and someone outside receivables agrees its total to the $146,000 on the bank's record. One payment of $900 has no invoice number, so it sits in an unapplied list until a clerk identifies the customer.\n\nAt no point did a Polar employee touch a check. The work that remains, applying payments correctly and clearing the unapplied list, still needs controls of its own.",
+          "followups": [
+            "Why agree the file to the deposit?",
+            "What risk does the unapplied list carry?",
+            "Who should review write-offs of customer balances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.lockbox.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A check is easiest to steal in the first few minutes, before anyone has written down that it arrived. If it vanishes then, the company believes that the customer has not paid. It may chase a good customer for a settled bill and in the end write the amount off as a bad debt.\n\nThe lockbox removes those minutes. It does not remove every risk. A clerk can still credit the wrong account, or write off a friend's balance, so an auditor who sees \"lockbox\" and relaxes about all of receivables has given it too much credit. The bank's own handling matters now as well.",
+          "followups": [
+            "Which assertion does a stolen payment affect?",
+            "What controls apply where checks still arrive by mail?",
+            "Does a lockbox also speed up cash collection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.lockbox.card-plain": 1,
+        "aud-controls-in-business-processes.lockbox.card-example": 1,
+        "aud-controls-in-business-processes.lockbox.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.opening-the-mail",
+      "hash": "f142c5188024",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.opening-the-mail.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Until someone writes it down, a check that arrived in the mail exists only in the memory of whoever opened the envelope. So the first person to see it makes a list and stamps each check so that it can go only into the company's bank account.\n\nFrom then on, a missing check leaves a hole in the list. The opener has no access to the books for a simple reason: someone who could take a check and also adjust the records could make the hole disappear. Without that access, taking one would be noticed.",
+          "followups": [
+            "Who compares the list with the deposit?",
+            "What does a restrictive endorsement do?",
+            "What if the opener leaves a check off the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.opening-the-mail.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s receptionist opens Monday's mail, lists 14 checks totaling $27,650, and stamps each one \"for deposit only.\" That afternoon, the bank's receipt shows 13 checks:\n\n$27,650 - $25,400 = $2,250\n\nThe assistant controller compares the two and can see at once which customer's check is missing, and that it disappeared between the front desk and the bank.\n\nIf nobody had made the list, the first sign would have come weeks later, when the customer objected to a reminder. By then, no one could say whether the check had ever arrived.",
+          "followups": [
+            "What would the assistant controller do next?",
+            "Would the postings show the same difference?",
+            "Could the missing check still be cashed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.opening-the-mail.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything later in the process compares one record with another. If a check disappears before the first record is made, there is nothing to compare, and the best controls downstream stay silent.\n\nThe company then tells itself a false story: this customer is slow to pay. Receivables include $2,250 that was collected and stolen, the customer is sent angry letters, and the balance may be written off as uncollectible, which buries the theft for good. For an auditor testing cash receipts, the list made at the mail desk is often the only evidence of what came in before anyone could interfere.",
+          "followups": [
+            "How does the auditor use the remittance list?",
+            "Should two people open the mail together?",
+            "Which control catches a check left off the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.opening-the-mail.card-plain": 1,
+        "aud-controls-in-business-processes.opening-the-mail.card-example": 1,
+        "aud-controls-in-business-processes.opening-the-mail.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.checks-and-remittance-advices",
+      "hash": "f9f8c4655eb4",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.checks-and-remittance-advices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The envelope holds two things: money, and a slip that says who sent it and which bill it pays. The trick is to separate them right away.\n\nThe money goes to a desk that can only take it to the bank. The slip goes to a desk that can only update the customer's account. So the person with the money cannot change who is shown as having paid, and the person who changes the accounts never has any money to take. Each desk's work can then be checked against the other's.",
+          "followups": [
+            "What if a customer sends no slip?",
+            "Who separates the two?",
+            "What does \"intact\" mean for the deposit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.checks-and-remittance-advices.card-example.v1",
+          "preset": "card-example",
+          "text": "An envelope reaches Panda Industries with a check for $5,800 and a stub marked \"invoice 2207.\" The check goes to the cashier, and the stub goes to receivables.\n\nSuppose the cashier keeps the check. Receivables still posts $5,800 from the stub, so the postings are $5,800 more than the day's deposit, and the daily comparison shows it.\n\nSuppose instead that receivables credits the wrong customer. The deposit is right, and the customer who paid soon asks why invoice 2207 is still open. Each mistake or theft shows up in a record that its author does not control.",
+          "followups": [
+            "Who makes the daily comparison?",
+            "What if both people worked together?",
+            "How does this change with electronic payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.checks-and-remittance-advices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the money and the accounts on the same desk, and one person can steal from one customer, cover it with the next customer's payment, and keep going for months. Nothing looks wrong until the chain breaks.\n\nIt is a common economy in small companies: why have two people handle one envelope? The answer comes when customers start to complain about payments that were never credited, and the company cannot tell which of them are right. It has lost the money, some goodwill, and any confidence in its receivables balance. Where the two are combined, the auditor will want many more customers to confirm what they owe.",
+          "followups": [
+            "How do customer statements help detect this?",
+            "What is the risk if the cashier posts accounts?",
+            "Which control exposes lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.checks-and-remittance-advices.card-plain": 1,
+        "aud-controls-in-business-processes.checks-and-remittance-advices.card-example": 1,
+        "aud-controls-in-business-processes.checks-and-remittance-advices.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.daily-deposit",
+      "hash": "5db2497581a5",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.daily-deposit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Intact\" means all of it: nothing taken out for lunch, nothing kept back for tomorrow. If every dollar that came in on Monday goes to the bank on Monday, then the bank's figure for the day should equal the company's own list. Anyone can compare two numbers.\n\nOnce people dip into the money, that simple test is gone. The deposit is always a bit less than the receipts, there is always a story, and a real theft looks like all the other stories. The bank is useful here because it is an outsider with no reason to bend its records.",
+          "followups": [
+            "How should small cash expenses be paid instead?",
+            "Who should compare the list with the deposit?",
+            "What if a deposit is made a day late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.daily-deposit.card-example.v1",
+          "preset": "card-example",
+          "text": "On Monday, Bear Co.'s remittance list shows $9,430, and the bank's receipt shows $9,430. The check takes ten seconds.\n\nOn Tuesday, the list shows $7,120 and the deposit $6,820. The cashier explains that $300 in cash went to a delivery driver. Perhaps it did. The person comparing the figures cannot tell a paid driver from a missing $300.\n\nBear's rule should be to deposit all $7,120 and pay the driver from petty cash, with a receipt. Then both facts can be checked: what came in, and what was spent.",
+          "followups": [
+            "How does petty cash get replenished?",
+            "What would the auditor do about Tuesday?",
+            "Does the same rule apply to checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.daily-deposit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Money that waits is money that can be borrowed. Holding back today's checks is how a dishonest clerk gets time to cover yesterday's theft, and cash in a drawer overnight tempts more than one person.\n\nThere is also a loss of evidence. The bank's record is among the best that an auditor can get about cash, since it comes from outside the company. If deposits do not line up with receipts, that evidence no longer answers the question \"Did everything we collected get to the bank?\" Cash that was skimmed is missing from the balance, and nobody can show when it went.",
+          "followups": [
+            "How does a delayed deposit help lapping?",
+            "What is a validated deposit slip?",
+            "Which assertion about cash is at stake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.daily-deposit.card-plain": 1,
+        "aud-controls-in-business-processes.daily-deposit.card-example": 1,
+        "aud-controls-in-business-processes.daily-deposit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.remittance-list-comparison",
+      "hash": "22c97cbc0fed",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.remittance-list-comparison.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Lapping is robbing Peter to pay Paul. A clerk keeps Peter's payment. When Paul pays, the clerk marks Peter as paid with Paul's money. Now Paul's account is short, until the next customer pays. It has to go on forever.\n\nThree records of the same money give it away: the list made when the mail was opened, the bank's record, and the credits to customers' accounts. In an honest week they agree, name by name. In lapping, the list says that Paul paid today, and the accounts say that Peter did.",
+          "followups": [
+            "Why isn't comparing totals enough?",
+            "Who should make the comparison?",
+            "What other signs suggest lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.remittance-list-comparison.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Cub Co. handles checks and posts accounts.\n\n- **Monday:** the mail list shows $1,000 from customer A. The clerk steals it. The deposit is $1,000 short of the list.\n- **Tuesday:** the list shows $1,000 from customer B, and the bank receives it. The clerk credits **A**, so that A will not complain.\n\nMonday's theft shows at once to an independent employee who compares the list with the deposit. Tuesday is subtler, because all the totals agree. But the list names B, and the posting names A, so the comparison has to go name by name.",
+          "followups": [
+            "What will the clerk have to do on Wednesday?",
+            "Would a bank reconciliation reveal this?",
+            "What would customer B's statement show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.remittance-list-comparison.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lapping scheme never pays itself off. Each day's theft is covered by the next customer, so the hole stays open and usually grows, and receivables include money that customers have already paid. When it collapses, the company finds dozens of accounts wrong at once and customers who can prove that they paid.\n\nIf the receivables clerk is the one who does the comparing, it is worthless, since the clerk will report that everything agrees. That is why independence is part of the control and not a nicety. The first thing to ask about a neat comparison is who prepared it.",
+          "followups": [
+            "How much are receivables overstated by lapping?",
+            "Why do lapping clerks avoid taking vacations?",
+            "How do segregated duties prevent lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.remittance-list-comparison.card-plain": 1,
+        "aud-controls-in-business-processes.remittance-list-comparison.card-example": 1,
+        "aud-controls-in-business-processes.remittance-list-comparison.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.customer-statements",
+      "hash": "a5d0bc28536f",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.customer-statements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody knows better than the customer what the customer has paid. A monthly statement asks them, in effect, \"Is this what you owe us?\" A customer whose payment was stolen or credited to someone else will call to say no.\n\nThat only works if the call reaches an honest ear. A clerk who took the payment could change the statement before it goes out, or answer the phone and say, \"Sorry, just a delay, please ignore it.\" So the statements go out from another desk, and the calls come in there too.",
+          "followups": [
+            "What if customers ignore their statements?",
+            "How is this different from an auditor's confirmation?",
+            "Who could take this job in a small company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.customer-statements.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer of Kodiak Co. gets a statement dated April 30 showing $6,700 due. It includes a $2,500 invoice that the customer paid on April 3, so the customer calls the number on the statement.\n\nThe call goes to an assistant in the controller's office, not to receivables. The assistant finds the check on the mail list for April 5 and sees that the $2,500 was credited to a different customer.\n\nIt may be a slip or the first thread of a theft. Either way, someone outside receivables now knows about it, and the customer's true balance is $6,700 - $2,500 = $4,200.",
+          "followups": [
+            "What should Kodiak check next?",
+            "Could the receivables clerk have hidden this?",
+            "What if the billing address had been changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.customer-statements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Controls inside a company can be beaten by people inside the company. The customer is outside, keeps separate records, and has a personal reason to speak up. Few checks are as cheap or as independent.\n\nRoute the complaints to the wrong desk, and that witness is silenced. The thief hears about each problem first, makes a soothing excuse, and shifts another payment to cover it. The company may be the last to know, months later, with receivables overstated and customers leaving. An auditor should find out not only that statements are sent but where the replies go.",
+          "followups": [
+            "Which assertion do customer statements support?",
+            "Why does control over customer addresses matter here?",
+            "How do statements help reveal lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.customer-statements.card-plain": 1,
+        "aud-controls-in-business-processes.customer-statements.card-example": 1,
+        "aud-controls-in-business-processes.customer-statements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.who-reconciles-the-bank",
+      "hash": "e7c7e392e5dc",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.who-reconciles-the-bank.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bank reconciliation holds two stories side by side: what the company says happened to its cash, and what the bank says. It is worth doing only if the person holding them has no story of their own to protect.\n\nSomeone who handles the money could take some and invent a reason for the gap. Someone who posts customers' accounts could mark a payment as received, keep the customer quiet, and then explain why the bank never got it. Give the job to a third person, and the gap becomes a question that somebody else must answer.",
+          "followups": [
+            "What are normal reconciling items?",
+            "Should someone review the reconciliation too?",
+            "How often should it be prepared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.who-reconciles-the-bank.card-example.v1",
+          "preset": "card-example",
+          "text": "A cashier at Cub Co. takes $1,900 and also prepares the bank reconciliation. On June 30, the cashier lists the amount as a deposit in transit. On July 31, it is there again.\n\nA deposit takes a day or two to reach the bank, not a month. An independent preparer would look for the $1,900 on July's bank statement, fail to find it, and go to the cashier with a question.\n\nThe reconciliation balanced both times. That is the lesson: balancing shows only that every difference was given a name, not that the name was true.",
+          "followups": [
+            "How would the auditor test a deposit in transit?",
+            "What other items could hide a theft?",
+            "What entry corrects the cash balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.who-reconciles-the-bank.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A signed reconciliation that balances is comforting to an owner, a lender, and an auditor. Prepared by the wrong person, it is the cover for the theft. Cash on the balance sheet includes money that is gone, and the document that should have revealed it is what everyone points to as proof.\n\nThat is why an auditor asks who prepared it before reading it. If the answer is the cashier, the auditor puts little weight on the document, gets information straight from the bank, and follows each old outstanding item to see whether it ever cleared.",
+          "followups": [
+            "How does the auditor confirm cash with the bank?",
+            "What if the owner prepares it?",
+            "Is this weakness about design or operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.who-reconciles-the-bank.card-plain": 1,
+        "aud-controls-in-business-processes.who-reconciles-the-bank.card-example": 1,
+        "aud-controls-in-business-processes.who-reconciles-the-bank.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.payroll-functions",
+      "hash": "a4a73b964325",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.payroll-functions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying someone takes four answers. Does this person work here, and at what rate? How many hours did they work? What does that come to? And who sends the money?\n\nFour groups each give one answer. Human resources knows who was hired. The supervisor knows who showed up. Payroll does the arithmetic. Treasury moves the money. If one person could answer all four, that person could pay anybody any amount, and every record would back it up. With the answers split, inventing a paycheck takes several people working together.",
+          "followups": [
+            "Which function should control pay rates?",
+            "Who reconciles the payroll bank account?",
+            "What if payroll is outsourced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.payroll-functions.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. hires a welder.\n\n- **Human resources** adds the welder to the file at $32 an hour.\n- The **supervisor** approves 40 hours for the week.\n- **Payroll** calculates gross pay: 40 × $32 = $1,280.\n- **Treasury** releases the net pay, after deductions.\n\nNow suppose a payroll clerk wants to pay a cousin who does not work there. The clerk cannot add a name to the file, has no supervisor to approve the hours, and cannot send the money. Any one of those obstacles would probably be enough, and the clerk faces three.",
+          "followups": [
+            "What if human resources added the cousin?",
+            "What does treasury do with unclaimed pay?",
+            "How would the auditor test the split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.payroll-functions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Payroll goes out on schedule whether or not anyone thinks about it. A false name that gets in once is paid every two weeks until someone takes it out:\n\n26 × $1,500 = $39,000 a year\n\nNo supplier is waiting to be paid and no customer is there to complain, so there may be no outside signal at all. Splitting the four functions is the main defense. Where one person holds two or more, wages expense may include pay for no work, and an auditor who only recalculates hours times rate will find that every paycheck is correct.",
+          "followups": [
+            "Which two functions are most dangerous to combine?",
+            "Which assertion is affected by a false employee?",
+            "What after-the-fact checks help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.payroll-functions.card-plain": 1,
+        "aud-controls-in-business-processes.payroll-functions.card-example": 1,
+        "aud-controls-in-business-processes.payroll-functions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.employee-master-file",
+      "hash": "202ddfd1ccb4",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.employee-master-file.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The master file is the guest list for payday. Whoever is on it gets paid, at the rate written beside the name. So the rule is that one department writes the list and another reads it.\n\nHuman resources adds and removes people, and sets rates from signed papers. Payroll sees the list and does the sums, but cannot change a letter of it. The split protects in both directions. Payroll cannot invent a person to pay, and human resources, which could write in a false name, does not calculate or send the pay.",
+          "followups": [
+            "How are changes to the file documented?",
+            "Who should review the file's change log?",
+            "What if a rate must be corrected urgently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.employee-master-file.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc., an engineer's raise from $45 to $48 an hour is approved on a signed form. Human resources enters it, and payroll's next run picks up $48. Payroll's own screen shows the rate and will not let anyone edit it.\n\nSuppose it would. A payroll clerk raises a friend's rate from $25 to $35. The friend works 80 hours in each pay period:\n\n80 × $10 = $800 extra, every payday\n\nThe hours are real, the person is real, and the arithmetic is right. Only the rate is false, and the clerk who changed it is the one who runs the calculation.",
+          "followups": [
+            "How would the auditor test pay rates?",
+            "What control would catch the $35 afterward?",
+            "Is read-only access a logical control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.employee-master-file.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The pay run trusts the file completely. A bad line in it is not one mistake. It is a mistake on every payday until someone notices, and each paycheck agrees perfectly with the file it came from.\n\nAn auditor who recalculates pay will therefore find no errors. The check that works goes back to human resources: is there a signed form behind this rate, and does this person exist? If payroll staff can edit the file, even that comfort is weaker, because rates may have been raised and put back between the auditor's visits. The company pays the difference in cash.",
+          "followups": [
+            "Which general IT control protects this file?",
+            "Which assertions do false rates affect?",
+            "How quickly should terminations be processed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.employee-master-file.card-plain": 1,
+        "aud-controls-in-business-processes.employee-master-file.card-example": 1,
+        "aud-controls-in-business-processes.employee-master-file.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.fictitious-employees",
+      "hash": "41f3ac750eea",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.fictitious-employees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some names on a payroll have no worker behind them. Either the person never existed, or they left and the pay kept coming. Somebody is collecting that money.\n\nThe first control makes it hard to add an invented name. The second makes sure that a real name comes off when the person goes. The third assumes that the first two might fail and compares two lists: everyone who was paid, and everyone who works here. A name on the first and not on the second has to be explained. The wages were recorded, but no work happened, so the assertion is occurrence.",
+          "followups": [
+            "Who should compare the two lists?",
+            "How can a department manager help detect this?",
+            "What would the auditor do to find false employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.fictitious-employees.card-example.v1",
+          "preset": "card-example",
+          "text": "Once a quarter, Koala Co. compares its payroll register, 212 names, with human resources' list of 209 active employees. Three names appear only on the register.\n\nTwo are people who left on May 3 and May 17 and whose termination forms were still in a tray. The third has never been heard of in human resources, and has been paid $2,100 on each of the last ten paydays:\n\n10 × $2,100 = $21,000\n\nThe first two point to slow processing. The third points to someone who found a way to add a name, so Koala also needs to know who can change the file.",
+          "followups": [
+            "Why did the exclusive control over the file fail?",
+            "How would Koala trace the $21,000?",
+            "What if both lists had 212 names?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.fictitious-employees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No one inside the company misses this money. Real employees get their proper pay, the department is a little over budget, and a former worker who still receives deposits may say nothing. So the payments can go on for a very long time.\n\nWages expense is overstated, or the cost of inventory if the \"worker\" is in the factory, and the cash is gone. If the auditor tests payroll by tracing register entries to bank transfers, each one agrees, since the money really was sent. The question to ask is whether there is a person behind the name, and only a source outside payroll can answer it.",
+          "followups": [
+            "What evidence shows that an employee exists?",
+            "Which duties should be kept apart in payroll?",
+            "Does direct deposit make this easier or harder?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.fictitious-employees.card-plain": 1,
+        "aud-controls-in-business-processes.fictitious-employees.card-example": 1,
+        "aud-controls-in-business-processes.fictitious-employees.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.wrong-pay-amounts",
+      "hash": "cefd5ab26175",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.wrong-pay-amounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the employee is real and the pay is wrong. Since pay is hours times rate, there are two ways to go wrong and one guard for each.\n\nThe supervisor guards the hours, because the supervisor knows who stayed late on Thursday. The change log guards the rate, because it shows every time someone altered one, and a reader outside payroll can ask for the paperwork. The department manager's look at the finished register comes last. A manager who knows roughly what each person earns can spot an odd amount, though by then it may have been paid.",
+          "followups": [
+            "Why should the log's reviewer be outside payroll?",
+            "Which of these controls are detective?",
+            "What if supervisors approve hours without looking?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.wrong-pay-amounts.card-example.v1",
+          "preset": "card-example",
+          "text": "A warehouse worker at Panda Industries enters 58 hours. The supervisor knows that the shift was 48 and corrects it before payday. At $22 an hour:\n\n10 × $22 = $220 not overpaid\n\nIn the same month, the controller's assistant reads the log of changes to the employee file. One worker's rate went from $22 to $27 on the 14th, with no form from human resources. The assistant asks, and nobody can explain it.\n\nThe supervisor could not have caught the second problem, since the hours were right. The assistant could not have caught the first. Panda needs both.",
+          "followups": [
+            "What should Panda do about the unexplained rate?",
+            "Would overtime pay make the first error larger?",
+            "How would the auditor test the hours approval?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.wrong-pay-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each error is small, and there are many people. Five padded hours a week at $20, for 100 workers:\n\n5 × $20 × 100 = $10,000 a week\n\nNo single paycheck looks strange, and a sample of a few might not include a bad one. Wages expense creeps up, and managers price their products on labor costs that are too high.\n\nErrors go the other way as well. An employee whose hours are dropped is underpaid, and the company may face claims for back wages. A supervisor who approves a whole crew's hours in one click, without reading them, protects neither the company nor the crew.",
+          "followups": [
+            "Which assertion does a wrong pay rate affect?",
+            "How precise must a manager's register review be?",
+            "What evidence does an hours approval leave?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.wrong-pay-amounts.card-plain": 1,
+        "aud-controls-in-business-processes.wrong-pay-amounts.card-example": 1,
+        "aud-controls-in-business-processes.wrong-pay-amounts.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.materials-requisitions",
+      "hash": "fcbeed32b6b9",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.materials-requisitions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A pharmacist does not hand over medicine because someone at the counter says they need it. There must be a prescription: signed, and for a particular patient.\n\nThe storeroom works the same way. No slip, no fabric. Each word in the rule stops something different. \"Approved\" stops people from helping themselves. \"Prenumbered\" means that a lost slip leaves a gap that someone can see. \"Tied to a production order\" means that the cost lands on the job that used the material. The slip protects the goods and gets the bookkeeping right at the same time.",
+          "followups": [
+            "Who should approve a requisition?",
+            "How can a system replace the paper slip?",
+            "What happens to materials returned to the storeroom?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.materials-requisitions.card-example.v1",
+          "preset": "card-example",
+          "text": "Requisition 4471 at Bear Co. asks for 300 yards of tent fabric at $8 a yard, for production order P-220, with the production supervisor's approval. The storekeeper issues it, and the job is charged:\n\n300 × $8 = $2,400\n\nLater, a worker asks for 50 yards \"for a quick repair,\" with no order number. The storekeeper says no. If the storekeeper had said yes, the records would show 50 yards, or $400, that are no longer on the shelf, and no job would carry the cost. The next count would come up short, with no one able to say why.",
+          "followups": [
+            "What entry records the $2,400?",
+            "How should a genuine repair be handled?",
+            "Why should the storekeeper not approve requisitions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.materials-requisitions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Material that leaves without paper does two kinds of harm. The shelf holds less than the books say, so inventory is overstated until someone counts it. And the job that used it looks cheaper than it was.\n\nThe second is easy to overlook. A manager who sees that order P-220 cost $18,000, when it really took $20,000, will quote the next customer too low and lose money on every similar job without knowing why. Theft hides in the same gap. An auditor who finds that the storeroom hands out goods on request will expect differences at the count and plan for them.",
+          "followups": [
+            "How do perpetual records help detect such losses?",
+            "What do move tickets add to this?",
+            "Which assertion about inventory is affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.materials-requisitions.card-plain": 1,
+        "aud-controls-in-business-processes.materials-requisitions.card-example": 1,
+        "aud-controls-in-business-processes.materials-requisitions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.move-tickets",
+      "hash": "1809c5596e68",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.move-tickets.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A move ticket is a numbered tag that travels with finished goods from the factory floor to the warehouse. The number is the clever part. If accounting has tickets 1 to 50 and number 37 is absent, someone can ask where it went, even though nobody saw the goods move.\n\nWithout numbers, a batch that was finished and carried across the hall, and never written down, would leave no sign. The goods would be sitting in the warehouse while the records said that they were still being made, or did not mention them.",
+          "followups": [
+            "Who checks the number sequence?",
+            "What if the warehouse never confirms receipt?",
+            "Can system scans replace the tickets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.move-tickets.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. uses move tickets 880 to 920 in March. Accounting receives all of them but 903 and asks the warehouse, which finds 60 pumps that came over with that ticket:\n\n60 × $150 = $9,000\n\nThe records still show those pumps as work in process. Finished goods are $9,000 too low, and work in process is $9,000 too high. Total inventory happens to be right, but both lines behind it are wrong, and the sales team has been telling customers that the pumps are not ready.\n\nHad ticket 903 been spoiled and voided, a note saying so would close the question.",
+          "followups": [
+            "What entry corrects the two accounts?",
+            "Which control should have caught this in the warehouse?",
+            "What if the pumps had already been sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.move-tickets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goods that nobody recorded can leave as quietly as they came. If 60 finished pumps are not on the books and someone takes them, no count will show a shortage, because nothing says that they should be there.\n\nThe error also spreads. When those pumps are sold, the system has no cost for them, so gross profit looks better than it was, while the factory carries costs for units that left weeks ago. An auditor testing whether inventory is complete starts from the physical goods or from the numbered tickets and works toward the records, because the records cannot reveal what they leave out.",
+          "followups": [
+            "How does the auditor test the numbered tickets?",
+            "What are other uses of prenumbered documents?",
+            "What is the difference between completeness and existence here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.move-tickets.card-plain": 1,
+        "aud-controls-in-business-processes.move-tickets.card-example": 1,
+        "aud-controls-in-business-processes.move-tickets.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.perpetual-records-counts",
+      "hash": "657d90269022",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.perpetual-records-counts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three jobs, three people. One looks after the goods. One keeps the list of what should be there. One counts and compares.\n\nIf the person with the goods also kept the list, a missing box could be crossed off the list, and no one would know. If either of them did the counting, they would be marking their own work. And when the count and the list disagree, the list is not simply changed to match. First someone finds out why. A difference is a clue, and correcting it too quickly throws the clue away.",
+          "followups": [
+            "How often should goods be counted?",
+            "Who should approve the adjustment?",
+            "What usually causes differences?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.perpetual-records-counts.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s storekeeper holds the compressors, and an inventory accountant keeps the records, which show 500. Two people from finance count 488. The gap is 12 units at $250, or $3,000.\n\nBefore anyone touches the records, a manager looks into it. Eight units were shipped yesterday and not yet posted, so the records will catch up by themselves. Four remain unexplained:\n\n4 × $250 = $1,000\n\nThe manager approves an adjustment of $1,000. Had someone simply changed 500 to 488, the eight shipped units would have been taken off twice, and no one would have asked about the four.",
+          "followups": [
+            "What entry records the $1,000?",
+            "What if shortages of this item keep happening?",
+            "Would the auditor rely on Polar's records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.perpetual-records-counts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The quick fix is the dangerous one. If a storekeeper can lower the record whenever the shelf is short, theft never appears as theft. It appears as a series of small, tidy adjustments, and each count agrees with the books.\n\nWith the jobs separated, the same shortage reaches a person who had nothing to do with it. That matters to anyone relying on inventory, often one of the largest assets a manufacturer has. If the records are kept up by those who hold the goods, the auditor cannot put much weight on them and has to look harder at the goods themselves.",
+          "followups": [
+            "Which assertion do physical counts support?",
+            "How does the auditor observe a count?",
+            "Where should the auditor look for repeated adjustments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.perpetual-records-counts.card-plain": 1,
+        "aud-controls-in-business-processes.perpetual-records-counts.card-example": 1,
+        "aud-controls-in-business-processes.perpetual-records-counts.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.fixed-asset-direction",
+      "hash": "52cb3f364574",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take the list and go looking for each item, and you will discover what is on the list but gone. Start with the items in the room and look for each on the list, and you will discover what is there but was never written down.\n\nNeither walk can do the other's job. A scrapped machine is not in the room, so you will never bump into it. A machine that was never listed will not send you anywhere. So the starting point decides what you can find: from the list, things that do not exist; from the floor, things that are missing from the list.",
+          "followups": [
+            "Does the same logic apply to inventory counts?",
+            "Why might an asset's cost be expensed?",
+            "Who should perform these checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s internal auditor makes both walks.\n\n**From the register:** line 118 is a forklift that cost $24,000. It is not in the warehouse. A foreman says that it was scrapped in May. The register overstates assets, a problem of existence.\n\n**From the floor:** a packing machine has no tag. The register has never heard of it. The $15,000 invoice turns up in repairs expense, so assets are too low and this year's expenses too high, a problem of completeness.\n\nIf the internal auditor had made only the first walk, the packing machine would have been passed on the way to the forklift and never noticed.",
+          "followups": [
+            "What entry corrects the packing machine?",
+            "What is still wrong with the forklift's depreciation?",
+            "What control should have caught the May disposal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A test in the wrong direction always succeeds, which is what makes it misleading. An auditor worried about unrecorded equipment who picks 40 items from the register will find all 40, write \"no exceptions,\" and have learned nothing about the worry.\n\nThe two errors also hurt in different ways. Assets that no longer exist make a company look richer, and a lender may accept them as collateral. Assets that were expensed make this year's profit too low and later years' too high. The company may even pay insurance and property tax on machines it no longer owns.",
+          "followups": [
+            "Which direction addresses the risk of overstatement?",
+            "Does the register's reconciliation help with either?",
+            "What does tagging assets add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.fixed-asset-direction.card-plain": 1,
+        "aud-controls-in-business-processes.fixed-asset-direction.card-example": 1,
+        "aud-controls-in-business-processes.fixed-asset-direction.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.register-to-ledger-reconciliation",
+      "hash": "238f319805e6",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If two people copy down the same wrong phone number, comparing their notes will not help. The notes agree. You have to dial.\n\nThe register and the ledger are both told about an asset by the same paperwork. When a machine is scrapped and no one sends a notice, neither hears of it, so both go on listing it and both go on depreciating it. Setting them side by side shows a perfect match. The only way to learn that the machine is gone is to go and look for it, and the person looking should not be one of those who may have lost it.",
+          "followups": [
+            "What errors does this reconciliation find?",
+            "What should a disposal notice contain?",
+            "How often should assets be checked physically?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-example.v1",
+          "preset": "card-example",
+          "text": "In February, a foreman at Cub Co. sells an old delivery van for scrap and tells nobody in accounting. The van cost $38,000.\n\nEvery month, the register total and the ledger agree at $1,460,000, and the reconciliation is signed. It is accurate, and the van is in both figures.\n\nIn October, someone from the head office goes around with the register and cannot find the van. Now the questions begin: when did it go, who approved it, and where is the money from the sale? Eight clean reconciliations had raised none of them.",
+          "followups": [
+            "What entry removes the van?",
+            "What control should have applied in February?",
+            "Which assertion was wrong from February to October?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reconciliation with no difference is one of the most comforting pages in an audit file, and here it answers a question nobody asked. It shows that two records match each other. It does not show that either matches the world.\n\nAn auditor who accepts it as evidence that the equipment exists leaves assets overstated and depreciation running on things that are gone. If the machine was sold and the cash kept by whoever sold it, the theft is covered by a report that balances every month. The reconciliation is worth doing for posting errors. It just cannot stand in for a walk through the plant.",
+          "followups": [
+            "What procedure tests the existence of equipment?",
+            "Does this limit apply to the receivables reconciliation too?",
+            "Who counts as independent of the assets' users?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-plain": 1,
+        "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-example": 1,
+        "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.property-control-match",
+      "hash": "95453b9f18cd",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.property-control-match.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An asset has a life: it is bought, it is looked after, and one day it goes. Something different can go wrong at each point.\n\nAt the start, someone might buy a machine that nobody agreed to, so big purchases are held up against a budget approved in advance. In the middle, an ordinary repair might be dressed up as a new asset, so there is a written rule, and accounting reads the large repair bills. At the end, a machine might leave without a word, so a disposal needs permission and a note to accounting.",
+          "followups": [
+            "What separates a repair from an improvement?",
+            "Who approves the largest purchases?",
+            "What control catches a disposal with no notice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.property-control-match.card-example.v1",
+          "preset": "card-example",
+          "text": "Three things happen at Panda Industries.\n\n- A plant manager orders a $90,000 press. The capital budget has nothing for it, so the order waits until the CFO decides.\n- A $12,000 bill for replacing worn belts is coded to equipment. Under the policy, work that only keeps a machine running is an expense, and accounting's reviewer recodes it.\n- An old press is sold for $7,000. The sale was authorized in writing, and a notice goes to accounting, which removes the press and records any gain or loss.\n\nIf the second control had failed, equipment and income would both have been $12,000 too high, before any depreciation.",
+          "followups": [
+            "What if the budget had included the press?",
+            "How would Panda compute the gain or loss?",
+            "What repairs should be capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.property-control-match.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The middle one touches profit most directly. Recording ordinary costs as assets spreads them over future years, so today's income looks better. It is an old way to inflate earnings, and it needs nothing more than a choice of account.\n\nThe other two cost cash. Without a budget check, money goes to equipment that nobody needed. Without disposal notices, machines are sold and the proceeds drift away, while the balance sheet goes on listing them for the bank to see. Finding one of these controls in working order says nothing about the other two. Each risk has its own.",
+          "followups": [
+            "How does the auditor test repairs expense?",
+            "Which assertions do these three risks affect?",
+            "Why are property controls less automated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.property-control-match.card-plain": 1,
+        "aud-controls-in-business-processes.property-control-match.card-example": 1,
+        "aud-controls-in-business-processes.property-control-match.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.risk-control-matrix",
+      "hash": "fc3666bc9183",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.risk-control-matrix.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a table with your worries down one side and your protections beside them. \"The pipes could freeze\" sits next to \"the heating stays on in winter.\" When a worry has nothing next to it, you know what to do this weekend.\n\nA risk and control matrix is that table for a business process. Each line names something that could go wrong, says which part of the statements it would hurt, and names what the company really does about it. The empty spaces are the most useful part, so the table should show what happens and not what the manual promises.",
+          "followups": [
+            "What else does each row describe?",
+            "Can one control appear on several rows?",
+            "Who prepares the matrix, management or the auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.risk-control-matrix.card-example.v1",
+          "preset": "card-example",
+          "text": "Two rows from Kodiak Co.'s matrix:\n\n| What could go wrong | Assertion | Control |\n|---|---|---|\n| Customer billed twice for one shipment | Occurrence | System allows one invoice per shipment number |\n| Shipment never billed | Completeness | None in use |\n\nThe manual says that someone reviews unbilled shipments each week. In the walkthrough, the auditor learned that nobody has done so since spring. Copying the manual into the second row would have made the matrix look complete and hidden the most important thing in it.\n\nThe auditor treats the empty row as a finding and plans to compare shipping records with invoices directly.",
+          "followups": [
+            "Is the second row a design or operating deficiency?",
+            "What evidence would support the first row?",
+            "How does this change the audit plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.risk-control-matrix.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A list of controls makes a company feel safe in proportion to its length. Kodiak might have 40 controls over billing and not one that would notice goods leaving without a bill. The list does not show that. A table that starts from the risks does.\n\nIf the gap is missed, revenue goes unrecorded and the company loses the cash, while the audit file describes a well-controlled process. The same thing happens when the matrix is copied from policy: the auditor evaluates a company that exists on paper. The one that issues the statements is the other one.",
+          "followups": [
+            "How does the auditor choose which controls to test?",
+            "What if a control only partly addresses a risk?",
+            "How do assertions help find the gaps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.risk-control-matrix.card-plain": 1,
+        "aud-controls-in-business-processes.risk-control-matrix.card-example": 1,
+        "aud-controls-in-business-processes.risk-control-matrix.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.design-vs-operating",
+      "hash": "9dff35897c58",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.design-vs-operating.card-plain.v1",
+          "preset": "card-plain",
+          "text": "About a diet, you can ask two things. Would this plan work if someone followed it, and have you started? Those can be settled in one conversation and a look in the fridge. The other question is whether you kept to it all year, and that takes much more evidence.\n\nControls are the same. The first look asks whether the idea is good and whether it is in use. The second asks whether it was done properly in February, in July, and on the day when everyone was busy. A sensible plan in use today may have been ignored for months.",
+          "followups": [
+            "When must operating effectiveness be tested?",
+            "Which comes first, and why?",
+            "How much evidence does each need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-vs-operating.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s CFO reviews all customer balances over 60 days old each month and decides which to pursue.\n\n**Design and implementation:** the review covers every customer, happens monthly, and leads to action. The auditor inspects October's review, with the CFO's notes. Could it catch a serious problem? Yes. Is it in use? Yes.\n\n**Operating effectiveness:** the auditor picks several months across the year. The reviews for February and May are there. August's was never done, because the CFO was closing a loan.\n\nThe control is well designed and in use, and it did not operate every month.",
+          "followups": [
+            "What does the missed month mean for reliance?",
+            "Is this a deficiency in operation?",
+            "How many months would the auditor test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-vs-operating.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two answers buy different things. The first tells the auditor where the risks are and how to plan. Only the second allows less direct testing. Mix them up, and the testing of receivables is reduced because of a control seen once, while an overdue balance from August stays in the accounts at full value.\n\nThe order matters too. Testing a year of a control that could never have worked is wasted effort, and it gives a misleading result: every signature in place, and no protection. The people reading the statements would be better off with one hard question about the design.",
+          "followups": [
+            "How does this affect control risk?",
+            "Does an integrated audit require both?",
+            "Can one procedure provide evidence for both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.design-vs-operating.card-plain": 1,
+        "aud-controls-in-business-processes.design-vs-operating.card-example": 1,
+        "aud-controls-in-business-processes.design-vs-operating.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.redundant-controls",
+      "hash": "f6ae81de4f01",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.redundant-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If your belt holds your trousers up, there is no need to test the suspenders as well.\n\nCompanies often have several protections against the same mistake. The auditor's question is not \"Does every one work?\" but \"Is this risk taken care of?\" If one good control answers it, the others add nothing to the conclusion, and testing them only takes time away from another risk. The exception is a company that wants two on purpose, because a single failure would be too serious. Then having both is itself the goal, and both matter.",
+          "followups": [
+            "What makes a control \"important to the conclusion\"?",
+            "What if the chosen control fails its test?",
+            "Does this apply to a financial statement audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.redundant-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company with three controls against paying a vendor twice: the system blocks repeated invoice numbers, a clerk reviews a weekly list of possible duplicates, and an outside firm looks for overpayments once a year.\n\nThe auditor picks the block, tests it along with the general IT controls behind it, and finds it effective. The risk is addressed, so the other two are left untested.\n\nIf the block had failed, the auditor would have turned to the weekly review and tested that. Knowing about the backup was still useful. Testing it was not necessary.",
+          "followups": [
+            "Why start with the automated block?",
+            "Would the yearly review be precise enough?",
+            "Must the auditor document the untested controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.redundant-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit hours are limited, and hours spent on a third control over duplicate payments are not spent on revenue. The danger is a file with three tests for one risk and none for another, and an opinion on internal control that sounds complete to investors. If the untouched risk is where the company fails, the volume of testing will not excuse the gap.\n\nThe rule is phrased around \"each relevant assertion\" for that reason. The auditor counts risks covered, not controls tested. The company's shareholders, who pay for the audit, get more from it that way.",
+          "followups": [
+            "What is a key control?",
+            "How does the auditor decide which assertions are relevant?",
+            "When is redundancy a control objective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.redundant-controls.card-plain": 1,
+        "aud-controls-in-business-processes.redundant-controls.card-example": 1,
+        "aud-controls-in-business-processes.redundant-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.key-control-choice",
+      "hash": "42e976205213",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.key-control-choice.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At a concert, one person checks every ticket at the gate. Afterward, someone in the office notes whether the crowd seemed larger than expected. If you wanted to be sure that nobody got in free, you would ask about the gate.\n\nApproving each shift is the gate: every hour of overtime meets a person who knows whether it was needed. The budget comparison is the look at the crowd. A few false hours each week vanish in a total that moves for a dozen other reasons. It might notice a flood, and never a leak.",
+          "followups": [
+            "Is the budget comparison still worth having?",
+            "What makes a control precise?",
+            "How would the auditor test the shift approvals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.key-control-choice.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., the risk is refunds for goods that never came back. There are two controls:\n\n- The system will not issue a refund until the warehouse scans the returned item.\n- Each month, a manager compares total refunds with last year's.\n\nIn June, someone tries to create six false refunds of $250 each:\n\n6 × $250 = $1,500\n\nJune's refunds would have been $84,500, against $83,000 a year earlier. Nobody reading that comparison would blink. The scan requirement stops all six, one at a time. It is the key control, and the auditor tests it along with the general IT controls behind it.",
+          "followups": [
+            "How could someone get around the scan requirement?",
+            "What size of problem would the monthly comparison catch?",
+            "Would the auditor test both if hours allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.key-control-choice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The broad control is often the convenient one to test. There are four quarterly budget comparisons and thousands of shift approvals, and the comparisons are signed by someone senior. Choosing them saves hours and yields evidence about very little.\n\nIf padded overtime of $3,000 a week runs all year, that is about $156,000 of wages for work not done, spread thinly enough to pass each quarter as \"busier than planned.\" The audit file would report a tested, effective control over overtime. The company would go on paying, with its auditor's apparent agreement that someone was watching.",
+          "followups": [
+            "What if approvals are given without looking?",
+            "How do entity-level reviews fit into the audit?",
+            "Which assertion does false overtime affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.key-control-choice.card-plain": 1,
+        "aud-controls-in-business-processes.key-control-choice.card-example": 1,
+        "aud-controls-in-business-processes.key-control-choice.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.control-risk-after-design-work",
+      "hash": "e595f731425f",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.control-risk-after-design-work.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You have seen the new lock on the back door. It is a good lock, properly fitted. You still do not know whether the staff turn the key every night. Until you find out, you plan as if the door might be open.\n\n\"At the maximum\" is that kind of planning. It is not a criticism of the control or of the people who perform it. It says that the auditor has no evidence yet about how the control worked over the year, so it cannot be used as a reason to test less.",
+          "followups": [
+            "What evidence would lower control risk?",
+            "Why study the design at all, then?",
+            "May the auditor choose not to test operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.control-risk-after-design-work.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, every order from a customer over its credit limit needs the credit manager's approval. The auditor finds the control well designed, inspects one approval from October, and concludes that it is in use.\n\nTesting it across the year would take 25 approvals. The auditor decides that it is quicker to test receivables directly. So control risk stays at the maximum, and the auditor confirms 80 customer balances, where 45 might have been enough with a tested control.\n\nNothing is wrong with Panda's control. The auditor simply has not earned the right to lean on it.",
+          "followups": [
+            "What if testing the control had been cheaper?",
+            "Does the October approval count as part of that test?",
+            "Which risks require testing controls anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.control-risk-after-design-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We looked at the control and it was fine\" is how unsupported reliance begins. If control risk is marked down after one look, fewer balances are confirmed, and a control that lapsed from March to June goes unnoticed. The bad receivables from those months stay on the books, and the auditor has taken on more risk than the file admits.\n\nThe work on design is not wasted. It tells the auditor which errors are likely and where to aim. An auditor who knows that approvals pass through one person will look closely at the weeks when that person was away.",
+          "followups": [
+            "How does control risk affect detection risk?",
+            "What does the period of reliance mean?",
+            "Is this different in an integrated audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.control-risk-after-design-work.card-plain": 1,
+        "aud-controls-in-business-processes.control-risk-after-design-work.card-example": 1,
+        "aud-controls-in-business-processes.control-risk-after-design-work.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.extent-of-control-work",
+      "hash": "97123b6cdcdf",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.extent-of-control-work.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To find out whether a bus runs on your street, you need to see one. To find out whether it is usually on time, you have to stand there on a good many mornings.\n\n\"Is this control in use?\" is the first kind of question, so one example answers it. \"Did it work all year?\" is the second kind. A control done weekly gave 52 chances to slip, and one good week says little about the rest. How many weeks to look at depends on how often the control runs and how heavily the auditor plans to lean on it.",
+          "followups": [
+            "Why is one test enough for some automated controls?",
+            "How are the sampled weeks chosen?",
+            "Would a daily control need a larger sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.extent-of-control-work.card-example.v1",
+          "preset": "card-example",
+          "text": "A manager at Kodiak Co. reviews overtime every Friday.\n\n- **Implementation:** the auditor inspects the review for the week of September 14, with the manager's questions and the answers. One is enough.\n- **Operating effectiveness:** the auditor wants to rely on the review, so it picks, say, 10 of the 52 weeks, spread from January to December, and looks for the same evidence in each.\n\nKodiak's system also blocks any time entry over 24 hours in a day. With effective general IT controls, one test of that block may do for the year, because a program does not have good and bad weeks.",
+          "followups": [
+            "What if one of the 10 weeks has no review?",
+            "Can the September week be one of the 10?",
+            "What if the manager changed in July?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.extent-of-control-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Too small a sample can miss a whole season. If the auditor looks at two weeks in October and both are fine, nobody learns that the reviews stopped for six weeks in the summer, when overtime was at its highest. Wages from that stretch were never questioned, and the auditor has cut the testing of payroll on the strength of the control.\n\nWhere the items fall matters as much as how many there are: ten weeks all taken from November say nothing about spring. The opposite waste is real too. Examining 30 items just to show that a control exists spends the client's money on a settled question.",
+          "followups": [
+            "What does \"period of reliance\" mean?",
+            "How does planned reliance change the sample size?",
+            "What happens after an interim test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.extent-of-control-work.card-plain": 1,
+        "aud-controls-in-business-processes.extent-of-control-work.card-example": 1,
+        "aud-controls-in-business-processes.extent-of-control-work.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.design-flaw-types",
+      "hash": "b64028cbaf63",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.design-flaw-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture fishing with a net. The holes can be too big, so the fish you want swim through: that is precision. The net can cover only part of the river: that is coverage. Or the person who counts the catch can be the one who was told to catch more: that is the performer.\n\nIn each case, the net was used exactly as planned. Nobody was lazy or careless. The plan itself lets something through, and working harder at it would not help. That is what makes these flaws in design.",
+          "followups": [
+            "What are the other design questions?",
+            "How does each flaw get fixed?",
+            "Can a control have more than one flaw?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-flaw-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Name the flaw in four of Polar Inc.'s controls, with materiality at $400,000:\n\n- Manual entries are reviewed only above $1,000,000: **precision**.\n- Inventory is counted at the main warehouse and not at the two outside ones: **coverage**.\n- A payables clerk checks the vendor changes that the clerk entered: **performer**.\n- December's reconciliations are reviewed in April, after the statements are issued: **timing**, another of the seven questions.\n\nEvery one of these is carried out faithfully. The auditor would rely on none of them.",
+          "followups": [
+            "What threshold would make the first one work?",
+            "Which of these raises the most concern about fraud?",
+            "What would the auditor do about the outside warehouses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-flaw-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Naming the flaw tells the auditor where to dig. If the trouble is precision, errors can sit in the range that nobody reviews, so that range gets tested. If it is coverage, the two uncovered offices get the attention. If it is the performer, someone had an opportunity to hide something, and fraud moves up the list.\n\n\"The control is weak\" gives no direction, so the extra work is spread evenly over everything, including the parts that were well guarded. It also leaves management guessing what to repair. A company told only that its review \"needs improvement\" may train the reviewer, when the threshold was the problem.",
+          "followups": [
+            "How are design flaws reported to the client?",
+            "What if another control covers the gap?",
+            "How does a flaw in design affect control risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.design-flaw-types.card-plain": 1,
+        "aud-controls-in-business-processes.design-flaw-types.card-example": 1,
+        "aud-controls-in-business-processes.design-flaw-types.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.design-deficiency",
+      "hash": "c5747e14d981",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.design-deficiency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You get wet for one of two reasons: you have no umbrella, or you have one with a large hole in it. In the second case, holding it up faithfully makes no difference.\n\nA design deficiency is either of those. A protection that ought to exist does not, or one exists that could not do the job even on its best day. In both cases, the people involved may be doing everything they were asked. That is why it makes no sense to check whether they did it every week: you would only learn how faithfully the broken umbrella was carried.",
+          "followups": [
+            "How does this differ from a deficiency in operation?",
+            "What does the auditor do next?",
+            "Who decides how serious the deficiency is?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-deficiency.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has one of each.\n\n**Missing:** nobody compares shipping records with invoices, so a shipment that was never billed would not be noticed.\n\n**Not up to the job:** the sales manager approves every customer credit over $10,000. Out of 900 credits this year, 870 were smaller. The manager approved all 30 of the others, on time, with notes.\n\nThe auditor could test those 30 approvals and find no exceptions. That would show only that the manager is reliable. It would not change the fact that 870 credits were seen by nobody, so the auditor skips that test and examines the small credits directly.",
+          "followups": [
+            "What would a better design for credits look like?",
+            "Which assertion does the missing comparison affect?",
+            "What pattern in the small credits would be suspicious?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-deficiency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A control that is performed perfectly and cannot work is harder to notice than one that is ignored. There are signatures, meetings, and a proud manager. Management believes that the risk is covered and stops thinking about it.\n\nIf the auditor starts by testing the operation, the result is clean, and control risk may be lowered because of it. False credits or unbilled shipments then pass through a gap that both the company and its auditor have marked as closed. Asking about the design first takes less time, and it is the question that could have protected the owners.",
+          "followups": [
+            "What seven questions test a control's design?",
+            "Can a design deficiency be a material weakness?",
+            "What if the control was well designed but never used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.design-deficiency.card-plain": 1,
+        "aud-controls-in-business-processes.design-deficiency.card-example": 1,
+        "aud-controls-in-business-processes.design-deficiency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.seven-design-questions",
+      "hash": "99627b04cdc4",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.seven-design-questions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seven questions follow the life of a control. Is it aimed at a real danger? Does it reach everything it should? Is it fine enough to notice an error that matters? Does it happen soon enough to do some good? Is the person doing it free to say that something is wrong? Is the information in front of them right? And when something turns up, does anyone act?\n\nThey work like links in a chain. Six strong links and one broken one still drop the load, so a single \"no\" is enough to call the design deficient.",
+          "followups": [
+            "What makes a control precise enough?",
+            "Is the performer's competence a design question?",
+            "How do IT controls fit into the sixth question?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.seven-design-questions.card-example.v1",
+          "preset": "card-example",
+          "text": "At Grizzly Inc., the sales manager reviews overdue customer balances every month. Run the questions:\n\n1. **Risk:** balances that may not be collected (valuation). Yes.\n2. **Coverage:** every customer. Yes.\n3. **Precision:** every balance more than 60 days old. Yes.\n4. **Timing:** monthly, before closing. Yes.\n5. **Performer:** the sales manager also approved these customers' credit. **No.**\n6. **Information:** the report agrees with the ledger. Yes.\n7. **Follow-up:** notes on every account. Yes.\n\nSix out of seven is not a pass. A person who granted the credit has a reason to believe that it will be paid. Moving the review to someone outside sales would fix the design.",
+          "followups": [
+            "Who would be a better reviewer at Grizzly?",
+            "What does the auditor do about receivables now?",
+            "Could another control make up for this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.seven-design-questions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most controls sound right when someone describes them, and the flaw is usually in a question that was not asked. \"The controller reviews every reconciliation\" is reassuring until you learn that it happens three months later, or that the open items are listed each time and never cleared.\n\nFollow-up is the one most easily forgotten. A report that finds 46 problems and leaves them on the page has not protected anyone. If the auditor stops at \"relevant and performed,\" an error that the control actually found can still reach the statements, and the investors who read them.",
+          "followups": [
+            "What evidence shows that exceptions were resolved?",
+            "Which question does a high review threshold fail?",
+            "What happens after a \"no\" answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.seven-design-questions.card-plain": 1,
+        "aud-controls-in-business-processes.seven-design-questions.card-example": 1,
+        "aud-controls-in-business-processes.seven-design-questions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.credit-check-coverage",
+      "hash": "29309ff6b33e",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.credit-check-coverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bartender checks the identification of new faces only and pours for the regulars without a glance. The checking is done well. It is just not done for most of the people in the room.\n\nThe system here does what it was told: stop new customers who go over their limits. Nobody told it to look at anyone else. So it can work without a single failure and still let an old customer run up a debt it will never repay. The sales are real, so the question is not whether the receivable exists but what it is worth. That is valuation.",
+          "followups": [
+            "Does a monthly look at the aging fix this?",
+            "Is the control implemented even though it is deficient?",
+            "How would the auditor respond at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.credit-check-coverage.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells $40,000,000 a year, of which $2,000,000 goes to new customers. The credit hold covers only those:\n\n$2,000,000 ÷ $40,000,000 = 5%\n\nAn established customer with a limit of $50,000 keeps ordering until it owes $85,000. The system says nothing. In the spring, the customer closes its doors.\n\nThe $85,000 was a genuine sale to a genuine customer, properly recorded. Only its value was wrong. If the auditor had tested the hold on new customers' orders, it would have passed every time, and 95% of sales would have been left out of the test.",
+          "followups": [
+            "How would the auditor find other over-limit customers?",
+            "What setting would Kodiak need to change?",
+            "What does this mean for Kodiak's allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.credit-check-coverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Old customers feel safe, and their balances are often the largest. A business that has paid on time for ten years can fail in the eleventh, and no one is told, since the system was never asked to watch it.\n\nReceivables then look better than they are, the allowance is too small, and profit is overstated. A bank that lends against receivables finds out after the customer has collapsed. The auditor's trap is a test with a perfect score. \"The credit check works\" is a true statement about one sale in twenty, and it is easily read as a statement about all of them.",
+          "followups": [
+            "How does this affect the allowance for credit losses?",
+            "What if clerks can also change the limits?",
+            "Which design question does this control fail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.credit-check-coverage.card-plain": 1,
+        "aud-controls-in-business-processes.credit-check-coverage.card-example": 1,
+        "aud-controls-in-business-processes.credit-check-coverage.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.evidence-of-implementation",
+      "hash": "015c2bf6b114",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.evidence-of-implementation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cookbook on the shelf does not mean that anyone has made dinner. And a row of initials on the restroom cleaning chart does not mean that the floor was mopped.\n\nThe manual tells you what the company meant to do. The initials tell you that somebody held a pen. Neither shows that the thinking part happened: that a person read the page, noticed what was odd, and asked about it. The way to find out is to have them show you. \"What did you do about this line here?\" is hard to answer if you never looked at it.",
+          "followups": [
+            "What procedures provide better evidence?",
+            "What are good probing questions for a reviewer?",
+            "Is a signature ever enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.evidence-of-implementation.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' manual says that a manager compares each month's price changes with the approved list. The auditor finds 12 lists, all signed.\n\nThe auditor picks October and says, \"Show me how you did this one. What did you find out about this item, approved at $41 and entered at $14?\" The manager has not noticed it.\n\nThe manual is real, and so are the signatures. The review is not. The auditor concludes that the control has not been placed in operation, and wonders how many customers have been buying that item for $14.",
+          "followups": [
+            "What would a genuine review have looked like?",
+            "How would the auditor measure the pricing error?",
+            "Is this a deficiency in design or operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.evidence-of-implementation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Signatures are the easiest evidence to collect, so files fill up with them. An auditor with 25 signed reviews and no conversation has learned that 25 pages were signed. If that is taken as proof, control risk goes down, testing goes down, and the errors that the reviewer never saw are never seen by the auditor either.\n\nThe company is misled in the same way. Management believes that a second person looks at every price change, so it does not worry about the clerk who enters them. When customers are undercharged for a year, there is a complete set of initials to go with the loss.",
+          "followups": [
+            "How does the auditor document what was learned?",
+            "Do electronic approvals have the same weakness?",
+            "What does \"placed in operation\" require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.evidence-of-implementation.card-plain": 1,
+        "aud-controls-in-business-processes.evidence-of-implementation.card-example": 1,
+        "aud-controls-in-business-processes.evidence-of-implementation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.documenting-the-conclusion",
+      "hash": "6b40e2f936a8",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Write it for a colleague who was not in the room. They need to know what you looked at and why it matters, what you did to check it, what you decided, and what we are going to do differently as a result. If they would have to call you to understand it, it is not finished.\n\nThe third part holds two answers, not one: whether the control is a good idea, and whether it is in use. The fourth is the one people leave out, and it is the reason for the other three.",
+          "followups": [
+            "How long should such a conclusion be?",
+            "What details identify the documents examined?",
+            "Is this documentation required by the standards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-example.v1",
+          "preset": "card-example",
+          "text": "A conclusion in the file for Grizzly Inc. might read:\n\n\"The ERP will not pay an invoice until the order, the receipt, and the invoice agree within 2%. It addresses paying for goods not received or at the wrong price (occurrence, accuracy). We inspected the setting, agreed invoice 7719 for $6,150 to receipt 3302 and its order, and watched a mismatched invoice being blocked. Effectively designed and implemented. We plan to rely on it, so we will test the general IT controls over the ERP. If they are effective, we will examine fewer payments.\"\n\nA stranger could repeat that work, or challenge it.",
+          "followups": [
+            "What would change if the IT controls failed?",
+            "How would a negative conclusion read?",
+            "Why record the invoice number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Control looks good\" helps no one. The reviewing partner cannot tell what was examined, next year's team starts from nothing, and if a lender later claims that the audit was careless, the file cannot show that the work was ever done.\n\nThe missing link to the plan does the most damage. A team concludes in October that nobody reviews credit memos and then, in January, tests the same small sample as last year, because the conclusion was filed and never carried forward. The auditor knew about the hole, and the misstatement went through it anyway.",
+          "followups": [
+            "Who reviews this documentation?",
+            "How does the risk and control matrix fit in?",
+            "What does the auditor do after a \"no\" conclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.documenting-the-conclusion.card-plain": 1,
+        "aud-controls-in-business-processes.documenting-the-conclusion.card-example": 1,
+        "aud-controls-in-business-processes.documenting-the-conclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.design-vs-operation-deficiency",
+      "hash": "1febd80c1bc9",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.design-vs-operation-deficiency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here is a quick test. Put the best, most honest employee you can imagine into the job. Is the problem solved?\n\nIf the cashier reconciles the bank account, no. Even a perfect cashier would be checking their own work, so the job was given to the wrong seat. That is a flaw in the design. If the job belongs to an independent accountant who has never learned how to do it, then yes, a capable person would fix it. The plan is sound, and the carrying out is not. That is a flaw in operation.",
+          "followups": [
+            "How is each kind of deficiency fixed?",
+            "Does the auditor's response differ between them?",
+            "What if the control is skipped when staff are busy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-vs-operation-deficiency.card-example.v1",
+          "preset": "card-example",
+          "text": "Two problems with bank reconciliations at Koala Co.:\n\n- At the **east office**, the job description gives the reconciliation to the cashier, who is skilled and careful. It is a **design** deficiency, because the duties are incompatible whoever does them.\n- At the **west office**, it belongs to a staff accountant with no access to cash. The accountant, new to the work, leaves a $12,000 difference labeled \"miscellaneous\" for three months. It is an **operation** deficiency.\n\nThe remedies differ. The east office has to move the job to someone else. The west office can keep the design and train or replace the person.",
+          "followups": [
+            "What should be done about the $12,000?",
+            "Is the west office's reviewer at fault too?",
+            "Which office worries the auditor more about fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.design-vs-operation-deficiency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides the cure. Send the cashier on a training course, and the company has spent money on the wrong problem, while the opportunity to take cash and hide it remains exactly as it was.\n\nIt also shapes the auditor's next question. With a flaw in operation, the control may have worked well until the previous person left, so it is worth asking when that was. A flaw in design has no good months. In both cases the auditor stops relying on the control, but the period that needs heavier testing may be the whole year in one case and three months in the other.",
+          "followups": [
+            "How does the auditor judge severity?",
+            "Which deficiencies must be reported in writing?",
+            "Can one control have both kinds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.design-vs-operation-deficiency.card-plain": 1,
+        "aud-controls-in-business-processes.design-vs-operation-deficiency.card-example": 1,
+        "aud-controls-in-business-processes.design-vs-operation-deficiency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.response-to-deficient-control",
+      "hash": "84b8576e28f7",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.response-to-deficient-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You learn that your car's brakes are bad. You stop counting on them. You see whether anything else could slow you down. You drive differently until they are fixed. You wonder whether someone tampered with them. And you tell the owner how serious it is, in writing if it is serious enough.\n\nThe auditor's five steps follow the same sense. The control is out, so something must take its place: another control or, more often, more direct testing. And a gap in a company's defenses is also a chance for someone to steal, so that possibility gets a look of its own.",
+          "followups": [
+            "What makes another control a good substitute?",
+            "How do substantive procedures change?",
+            "Who receives the written communication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.response-to-deficient-control.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc., service staff can issue customer credits under $1,000 with no approval, and issued $310,000 of them this year. The auditor:\n\n1. relies on nothing here, so control risk is at the maximum;\n2. looks for a backup and finds a monthly review of total credits, too broad to help;\n3. analyzes all the credits by employee and customer, and traces a sample to returned goods;\n4. asks about one employee with 70 credits between $950 and $999; and\n5. compares what could go wrong with materiality, judges the severity, and writes to those charged with governance if the deficiency is significant or worse.",
+          "followups": [
+            "Why are credits just under $1,000 suspicious?",
+            "What would make this a material weakness?",
+            "What should Polar change in its design?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.response-to-deficient-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stopping at the first step is the usual failure. The auditor writes \"not relied on\" and then does the same testing as last year, so a known hole has nothing over it. If $200,000 of false credits passed through, revenue is wrong, and the file shows that the auditor saw where it could happen.\n\nThe last step protects people who cannot see the problem. The owners and the board do not watch employees issue credits. If nobody tells them, the gap is there next year, and so is anyone who has learned to use it.",
+          "followups": [
+            "What is the difference between a significant deficiency and a material weakness?",
+            "When does the auditor consider fraud first?",
+            "Does a deficient control always mean a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.response-to-deficient-control.card-plain": 1,
+        "aud-controls-in-business-processes.response-to-deficient-control.card-example": 1,
+        "aud-controls-in-business-processes.response-to-deficient-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.control-fixed-before-year-end",
+      "hash": "89f0dc764396",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.control-fixed-before-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One opinion is a photograph taken on the last day of the year. The other is a film of all twelve months.\n\nFix a control in November, and the photograph improves: on December 31 the control is there and working, provided it has run long enough for someone to check. The film still shows January to October, when it was missing. Sales, purchases, and wages from those months are in the annual totals, and repairing the control did not go back and correct them. So one repair can satisfy one opinion and leave work to do for the other.",
+          "followups": [
+            "How long is \"long enough to be tested\"?",
+            "What if the fix came on December 28?",
+            "Do private companies need both opinions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.control-fixed-before-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. From January to October, nobody reviewed unusual sales contracts before the revenue was recorded. A review began on November 1.\n\n**For internal control:** the auditor tests 15 contracts reviewed in November and December. The review worked, so it can support the opinion as of December 31.\n\n**For the statements:** the contracts signed from January to October were recorded with no review. The auditor reads many more of those directly, and finds one for $700,000 whose revenue belonged in the next year.\n\nThe new review did nothing about that contract. The auditor's extra reading did.",
+          "followups": [
+            "What if the review had failed in December?",
+            "Does the $700,000 error affect the opinion on controls?",
+            "What if only two contracts had been reviewed by year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.control-fixed-before-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It has been fixed\" has a way of ending conversations. If the auditor accepts it for both opinions, ten months of transactions that passed through an open gap get no extra attention, and an error from March sits in revenue under a clean opinion.\n\nLeave the repair too late, and the company has the opposite problem. A control repaired on December 28 may not have run often enough to be tested. A material weakness still there at year-end means an adverse opinion on internal control, which investors read as a warning, even if the numbers themselves turn out to be right.",
+          "followups": [
+            "Can the statements get a clean opinion with adverse ICFR?",
+            "What does \"as of year-end\" mean for ICFR?",
+            "What must management report about the weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.control-fixed-before-year-end.card-plain": 1,
+        "aud-controls-in-business-processes.control-fixed-before-year-end.card-example": 1,
+        "aud-controls-in-business-processes.control-fixed-before-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.investigation-threshold",
+      "hash": "2a67e06bc75e",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.investigation-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the speed limit is 60 and the camera flashes only above 100. The camera never breaks down. Drivers doing 90 are never bothered.\n\nMateriality marks the size of error that would matter to readers, here $300,000. The review asks no questions until the difference passes $500,000. So an error of $400,000, big enough to mislead someone, goes by with nobody obliged to look, and the reviewer has followed the rules exactly. Lowering the threshold would help. Trying harder at the present one would not.",
+          "followups": [
+            "What threshold would be precise enough?",
+            "What does entity-level monitoring mean?",
+            "Is this a deficiency in design or operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.investigation-threshold.card-example.v1",
+          "preset": "card-example",
+          "text": "At Grizzly Inc., materiality is $200,000, and the review investigates regional sales that differ from budget by more than $250,000.\n\nSales in the west are overstated by $220,000. The difference from budget is $220,000, so nobody asks. In the south, sales are overstated by $260,000, but the region was also $90,000 below budget for real:\n\n$260,000 - $90,000 = $170,000\n\nThat passes too, although the error is larger than the threshold. A budget is a guess, so a real shortfall can hide a false increase. With a threshold of $50,000, both regions would have been questioned.",
+          "followups": [
+            "What would a more direct control over sales be?",
+            "Can several small variances add up to a material error?",
+            "How does the auditor respond to this design?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.investigation-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A senior person does this review every month and signs it, so everyone feels that revenue is being watched. Between $300,000 and $500,000, it is not. An error in that range goes into the statements, and investors rely on a figure that is wrong by an amount that could have changed their decisions.\n\nPeople inside the company know the number too. Someone who wants to lift a region's sales has only to keep the increase under $500,000. The auditor who notes that \"management reviews variances\" and does not ask about the threshold gives credit for protection where there is none.",
+          "followups": [
+            "Which of the seven design questions does this fail?",
+            "What happens to control risk here?",
+            "Could the review still catch a very large error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.investigation-threshold.card-plain": 1,
+        "aud-controls-in-business-processes.investigation-threshold.card-example": 1,
+        "aud-controls-in-business-processes.investigation-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.clerks-who-change-limits",
+      "hash": "0d30d88b82d9",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.clerks-who-change-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a cashier who can also print discount coupons. Nobody has to break in. The tools for giving things away are at the till.\n\nThese clerks take customers' orders. They have also been given the power to decide how much a customer may owe and to cancel part of a bill. Those are decisions that somebody else is supposed to make, so that the order taker cannot wave through whatever is convenient. The clerks may all be honest. The trouble is that nothing would stop, or even show, one who was not.",
+          "followups": [
+            "Who should control credit limits?",
+            "What review would reduce the risk?",
+            "Which assertions are affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.clerks-who-change-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer of Panda Industries with a limit of $20,000 wants to order $30,000 of goods. The clerk raises the limit to $35,000, saves the order, and sets the limit back. The system's credit hold never objects.\n\nOver the next months, the same clerk issues that customer eight credits of $900 for \"damaged goods\":\n\n8 × $900 = $7,200\n\nNothing was returned. Each credit was below the amount that needs approval, and nobody reads the log of changes. If a manager had to approve credits, or if someone outside the department read the log each week, both moves would have come to light.",
+          "followups": [
+            "What would the auditor look for in the log?",
+            "Which is worse here, the limit or the credits?",
+            "How could Panda redesign the clerk's role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.clerks-who-change-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One loose role undoes several good controls. The credit hold still works, but it compares orders with a number that the clerk can change, so it protects nothing. Statements still go to customers, but a clerk who can also edit the address decides where they go.\n\nThe company gives away goods and money: receivables that will not be collected, and credits that shrink revenue for no reason. The auditor is affected as well. Confirmation letters are usually sent to the addresses in the customer file, and if a clerk could change those, the replies need to be treated with care.",
+          "followups": [
+            "How would the auditor verify customer addresses?",
+            "Is this a significant deficiency or a material weakness?",
+            "What does \"authorization with recordkeeping\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.clerks-who-change-limits.card-plain": 1,
+        "aud-controls-in-business-processes.clerks-who-change-limits.card-example": 1,
+        "aud-controls-in-business-processes.clerks-who-change-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.revenue-control-match",
+      "hash": "3a54eefbe909",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.revenue-control-match.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each risk has its own question. Wrong price: who can touch the price? If clerks cannot, they cannot get it wrong. Billed but not shipped: did anything leave the building? If the system needs a shipment before it makes an invoice, a false bill has nothing to stand on. Shipped but never billed: did everything that left get billed?\n\nThe last two sound alike and run in opposite directions. One starts with the bill and looks for the shipment. The other starts with the shipment and looks for the bill.",
+          "followups": [
+            "Which assertion goes with each risk?",
+            "Which of these controls is detective?",
+            "Who should be able to change the price file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.revenue-control-match.card-example.v1",
+          "preset": "card-example",
+          "text": "One week at Koala Co.:\n\n- A clerk tries to type $70 for an item priced at $80. The field is locked, and the invoice goes out at $80.\n- On December 30, a salesperson asks for an invoice on an order that ships on January 4. The system has no shipment, so it makes no invoice.\n- A truck leaves with $5,600 of goods, and the overnight transfer to billing skips it. The next morning's report lists the shipment as not invoiced, and the billing supervisor bills it.\n\nThe second control could not have helped with the third problem. A system that bills only the shipments it knows about cannot bill one it was never told about.",
+          "followups": [
+            "What if nobody had read the morning report?",
+            "Why does the December 30 request matter?",
+            "What if a special price had been agreed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.revenue-control-match.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Attention tends to go to sales that are too high, since that is what flatters a company. So the first two controls get built and tested, and the third is a report that goes to someone's inbox. When that person leaves, goods go out and no bill follows. The company loses the cash, and nobody complains, least of all the customer.\n\nAn auditor who writes \"billing controls effective\" after testing prices and shipments has covered two risks out of three. Revenue could be short by a material amount in a busy December, with every issued invoice in perfect order.",
+          "followups": [
+            "How does the auditor test the unbilled shipments report?",
+            "Can one of these controls cover for another?",
+            "What role does the warehouse system play?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.revenue-control-match.card-plain": 1,
+        "aud-controls-in-business-processes.revenue-control-match.card-example": 1,
+        "aud-controls-in-business-processes.revenue-control-match.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-controls-in-business-processes.unbilled-shipments",
+      "hash": "de4e481fe1e6",
+      "answers": [
+        {
+          "id": "aud-controls-in-business-processes.unbilled-shipments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two friends both forget a birthday. Ask each of them, and they agree: nothing special today. Their agreement tells you nothing about the calendar.\n\nThe detailed list of what customers owe and the total in the ledger are both fed by invoices. If no invoice was made, neither one hears about the sale, so both are short by the same amount and match to the dollar. To find the missing sale, you have to ask someone who saw the goods leave. That is the shipping record, set beside the invoices.",
+          "followups": [
+            "What does the receivables reconciliation catch?",
+            "Why is cutoff affected as well?",
+            "Who should compare shipments with invoices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.unbilled-shipments.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 30, Grizzly Inc. ships $45,000 of pumps, and no invoice is made. At year-end, the receivables subledger shows $3,200,000 and so does the ledger. The reconciliation is signed, with no difference.\n\nThe auditor takes the warehouse's shipping log and looks for an invoice for each shipment. Number 6620 has none. The correction:\n\n```journal\nDr. Accounts receivable[a] 45,000\nCr. Sales revenue[r] 45,000\n```\n\nGrizzly also has to take the pumps out of inventory and into cost of goods sold, unless the warehouse system already did. Both sides of the reconciliation rise to $3,245,000, and it balances again.",
+          "followups": [
+            "What if the pumps were shipped FOB destination?",
+            "How would Grizzly's own control have caught this?",
+            "What if the shipping log is incomplete too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-controls-in-business-processes.unbilled-shipments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers rarely call to ask why they have not been billed. If the company does not notice, the goods are simply gone, and the sale never appears.\n\nThe reconciliation makes it worse by looking like an answer. A controller who sees no difference each month believes that receivables are complete, and an auditor who relies on it believes the same. Near year-end, a failed transfer between the shipping and billing systems can leave out a few days of sales, enough to make the year look weaker than it was. An owner who sells the business on those figures gets too little for it.",
+          "followups": [
+            "How does the auditor test completeness of revenue?",
+            "What other errors can this reconciliation not find?",
+            "What causes shipments to go unbilled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-controls-in-business-processes.unbilled-shipments.card-plain": 1,
+        "aud-controls-in-business-processes.unbilled-shipments.card-example": 1,
+        "aud-controls-in-business-processes.unbilled-shipments.card-matters": 1
+      }
+    }
+  ]
+}

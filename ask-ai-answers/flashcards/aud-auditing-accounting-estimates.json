@@ -1,0 +1,710 @@
+{
+  "chapter": "aud-auditing-accounting-estimates",
+  "cards": [
+    {
+      "question": "aud-auditing-accounting-estimates.inherent-risk-factors",
+      "hash": "9f4007de8f74",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.inherent-risk-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some numbers in the books are guesses, and some guesses are easier than others. Three questions sort them out.\n\nHow close can anyone get to the right answer? How hard is the calculation? And how much of it is somebody's opinion? Guessing next month's electricity bill does well on all three. Guessing how a lawsuit will end does badly on the first and the last. Where opinion fills the gap, a hopeful manager can fill it in their own favor without telling a single lie, so those are the estimates the auditor watches most closely.",
+          "followups": [
+            "Which factor makes a lawsuit so risky?",
+            "How do these factors lead to a significant risk?",
+            "Why assess inherent and control risk separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.inherent-risk-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has two estimates in its accounts.\n\nIts **returns allowance** covers a simple product with ten years of returns between 3.0% and 3.2%. The answer can be measured closely, the math is one multiplication, and little opinion is involved.\n\nIts **credit loss allowance** comes from a model with 14 inputs, including a forecast of unemployment in two years' time. Nobody can measure that closely, the model is complicated, and someone chose the forecast.\n\nThe auditor assesses inherent risk as low for the first and high for the second, and plans most of the estimate work, including a specialist, around the second.",
+          "followups": [
+            "What if Bear launched a completely new product?",
+            "Which controls would the auditor look at?",
+            "How would the auditor test the unemployment forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.inherent-risk-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two estimates can be the same size and deserve very different treatment. An auditor who judges by the amount alone may spend as long on a predictable reserve as on one that rests on a chief executive's optimism.\n\nThe second is where profit gets managed. A small change to one assumption can add millions, and nobody can show that it was wrong on the day it was made. If the auditor has not marked it as high risk, it gets routine testing, and investors get a figure that says more about what management hoped than about what the evidence showed.",
+          "followups": [
+            "What is a retrospective review?",
+            "How does bias enter a reasonable estimate?",
+            "What disclosures does high uncertainty call for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.inherent-risk-factors.card-plain": 1,
+        "aud-auditing-accounting-estimates.inherent-risk-factors.card-example": 1,
+        "aud-auditing-accounting-estimates.inherent-risk-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.higher-risk-estimates",
+      "hash": "6b42217a7896",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.higher-risk-estimates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Compare guessing how many umbrellas your shop will take back this year with guessing what a friend's unlisted startup is worth. For the umbrellas, you have years of your own records. For the startup, you have a story, a spreadsheet, and hope.\n\nThat is the difference here. A mature product's warranty costs repeat themselves, so the past answers most of the question. A Level 3 value has no market price and no history to lean on. Someone picks the growth rate and the discount rate, and a small nudge to either moves the answer a long way.",
+          "followups": [
+            "What would make a warranty reserve high risk?",
+            "Why is goodwill impairment on the risky side?",
+            "What does Level 3 mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.higher-risk-estimates.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. reports a $500,000 warranty reserve and a $500,000 stake in a private battery maker.\n\nFor the reserve, claims have run at 2% for eight years. Using 1.9% or 2.1% changes it by 5%, or $25,000.\n\nFor the stake, management's model uses a 12% discount rate. The auditor tries 15%, which is equally defensible for a young company, and the value falls to $360,000. That is a change of **$140,000** from one reasonable choice.\n\nThe two amounts are the same size. The auditor assesses the second as the higher inherent risk and brings in a valuation specialist for it.",
+          "followups": [
+            "Would the stake be a significant risk?",
+            "What if the battery maker had just sold shares?",
+            "Which disclosures would the stake need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.higher-risk-estimates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit hours are limited, so ranking the estimates decides what gets looked at. Put them in the wrong order, and the file will hold a splendid recalculation of straight-line depreciation and two paragraphs on a goodwill model that supports half the balance sheet.\n\nGoodwill, private investments, and pension obligations are where companies tend to report good news for years and then a sudden, enormous loss. The owners who bought in the meantime pay for it. The ranking cannot make those values certain, but it makes sure that the hardest questions are asked about the softest numbers.",
+          "followups": [
+            "What does a spectrum of inherent risk mean?",
+            "How does the auditor's response change with risk?",
+            "When does the auditor need a specialist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.higher-risk-estimates.card-plain": 1,
+        "aud-auditing-accounting-estimates.higher-risk-estimates.card-example": 1,
+        "aud-auditing-accounting-estimates.higher-risk-estimates.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.significant-risk-requirements",
+      "hash": "5528f84be040",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.significant-risk-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some estimates are risky enough to come with house rules. Whatever else the auditor plans, three things are not optional.\n\nFirst, find out how the company itself guards against getting this number wrong, and see that the guard is really there. Second, if you mean to lean on that guard, test it this year. Last year's test says how it worked last year. Third, if you decide not to lean on it, look at the actual pieces of the estimate. Comparing this year's total with last year's and finding it \"about right\" is not enough.",
+          "followups": [
+            "What makes an estimate a significant risk?",
+            "What counts as a test of details for an estimate?",
+            "How does the auditor check that a control is implemented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.significant-risk-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a private company, has an impairment model for goodwill that its auditor assesses as a **significant risk**.\n\nThe auditor plans to do substantive work only. Even so, the auditor learns how the finance director reviews the model, judges whether that review could catch an error, and sees evidence that it took place.\n\nA junior then suggests comparing the model's result with last year's, noting that it moved by 2%, and stopping there. That is an analytical procedure, and it cannot be the only response. The team instead traces the cash flows to approved budgets, checks the discount rate against comparable companies, and recalculates the model.",
+          "followups": [
+            "What if the team wanted to rely on the review?",
+            "Could controls tested last year be used?",
+            "Why isn't the 2% comparison enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.significant-risk-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The number most likely to be wrong is also the one people find easiest to wave through, because it is hard to argue with. \"It came out close to last year\" sounds reasonable, and if last year's was too high, it proves nothing except that the error is steady.\n\nEach requirement blocks one shortcut: not asking who checks the model, relying on a control that stopped working, or accepting a total without opening it. When an inflated goodwill balance finally collapses, investors lose the money, and the auditor's file has to show more than a comparison.",
+          "followups": [
+            "How do ordinary risks differ in what they require?",
+            "What if the control review finds a weakness?",
+            "Can the three approaches be combined here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.significant-risk-requirements.card-plain": 1,
+        "aud-auditing-accounting-estimates.significant-risk-requirements.card-example": 1,
+        "aud-auditing-accounting-estimates.significant-risk-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.three-approaches",
+      "hash": "da26b7d765ae",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.three-approaches.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a friend says that the drive will take five hours. You could wait and see when they arrive. You could ask how they worked it out: which route, what speed? Or you could work it out yourself and compare.\n\nThe auditor has the same three options for a guess in the accounts. Sometimes the answer turns up before the report is signed. Sometimes the client's reasoning can be checked piece by piece. And sometimes it is best to make an independent estimate. For a guess that matters a lot, using two of them is safer than one.",
+          "followups": [
+            "Which approach is usually the most efficient?",
+            "Does the auditor need a different model from management's?",
+            "When is waiting for later events no use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.three-approaches.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries records a $200,000 reserve for a lawsuit, a $350,000 warranty reserve, and a $2 million private investment. The auditor picks an approach for each.\n\n- **Lawsuit:** it settles for $210,000 on February 12, before the report date. The later event nearly answers the question.\n- **Warranty:** good claim records exist, so the auditor tests how management made it, tracing the claim rate and recalculating.\n- **Investment:** no market price and a doubtful growth rate. The auditor builds a range with a specialist, and also tests management's data.\n\nNo single approach would have suited all three.",
+          "followups": [
+            "What happens to the $10,000 lawsuit difference?",
+            "What range would be too wide to be useful?",
+            "What does the PCAOB call these approaches?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.three-approaches.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An estimate cannot be confirmed with a bank or counted in a warehouse, so an auditor without a method tends to fall back on a conversation. Management explains, the auditor nods, and the file says \"appears reasonable\".\n\nChoosing the wrong approach is nearly as bad. Checking the arithmetic of a flawed model gives a precise wrong answer. Waiting for later events tells almost nothing about a pension. The estimate then reaches investors with an opinion attached and little behind it. Knowing the three lets the auditor match the evidence to the kind of guess being tested.",
+          "followups": [
+            "When should approaches be combined?",
+            "How is a misstatement measured from a range?",
+            "What evidence do events after year-end give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.three-approaches.card-plain": 1,
+        "aud-auditing-accounting-estimates.three-approaches.card-example": 1,
+        "aud-auditing-accounting-estimates.three-approaches.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.testing-managements-process",
+      "hash": "054dbbdcfde5",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.testing-managements-process.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An estimate is like a dish: there is a recipe, some choices made by the cook, and the ingredients. It can go wrong at any of the three.\n\nThe recipe is the method. Is it a proper way to work out this kind of number, and is it the one used last year? The cook's choices are the assumptions, such as how many customers will not pay. Is there a reason for them? The ingredients are the data. Are the sales figures complete and correct? Good arithmetic cannot rescue a poor ingredient, so each part is checked separately.",
+          "followups": [
+            "Which of the three is most open to bias?",
+            "How does the auditor test the data?",
+            "What if the method changed this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.testing-managements-process.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. reserves $84,000 for sales returns: 3% of $2,800,000 of fourth-quarter sales. The auditor takes it apart.\n\n- **Method:** a percentage of recent sales, the same as last year. Suitable.\n- **Assumption:** 3%. Returns ran at 3%, 4%, and 5% in the last three years, so 3% looks low.\n- **Data:** the sales report leaves out $200,000 of online sales, so the base should be $3,000,000.\n\nRecalculating gives $84,000 every time, since the arithmetic was never the problem. With a 5% rate on the full base, the reserve would be 5% × $3,000,000 = **$150,000**. The auditor asks management to support its 3%.",
+          "followups": [
+            "What if management has a good reason for 3%?",
+            "Would later returns help test this reserve?",
+            "How would the auditor trace the sales data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.testing-managements-process.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reserve can fail in one part and look fine in the others. The auditor who recalculates and gets the same answer has shown only that the client can multiply.\n\nIf the sales report behind it left out a whole channel, or the rate was picked because it made the quarter, the error survives. Profit is too high, and when the returns arrive next year, new shareholders absorb the cost of last year's sales. Naming the three parts makes the auditor ask a separate question about each one, and management answer for each.",
+          "followups": [
+            "What makes an assumption significant?",
+            "When is building an independent estimate better?",
+            "What representations does management give about these parts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.testing-managements-process.card-plain": 1,
+        "aud-auditing-accounting-estimates.testing-managements-process.card-example": 1,
+        "aud-auditing-accounting-estimates.testing-managements-process.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.warranty-recalculation",
+      "hash": "882e57837bfa",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.warranty-recalculation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sold a lot of products and promised to fix the ones that break. Those repairs have not happened yet, but the promise already exists, so the cost belongs with the sales.\n\nHow much? Work out how many will come back, and what each will cost. The company set aside $30,000. Its own figures lead to $40,000, so the promise is worth more than it admits. And if the figures themselves are wrong, so is the $40,000. That is why the auditor also asks where the 2% came from.",
+          "followups": [
+            "What if some claims had already been paid?",
+            "What entry corrects the reserve?",
+            "How is the $50 cost per claim tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.warranty-recalculation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Estimate the number of claims:** 40,000 units × 2% = 800 claims.\n2. **Price them:** 800 × $50 = $40,000. No claims have been paid, so the whole amount is still owed.\n3. **Compare it with the books:** $40,000 - $30,000 = $10,000.\n\nThe reserve is **understated by $10,000**, and warranty expense with it. The arithmetic is the easy part. The slip is to stop here: if actual claims have run at 3%, the reserve should be 1,200 × $50 = $60,000, and the misstatement is $30,000. The auditor traces the rate and the cost to past claims before relying on either.",
+          "followups": [
+            "What if $12,000 of claims had been paid?",
+            "Would January's claims help here?",
+            "What if the auditor's range were $36,000 to $44,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.warranty-recalculation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A thin reserve moves cost out of the year of the sale. Profit looks $10,000 better now, and next year has to pay for repairs on products someone else got the credit for selling. A manager whose bonus follows this year's profit may not mind.\n\nThe figure also tells buyers of the business how reliable its products are. Recalculating with the client's own inputs catches the careless error. Tracing the claim rate catches the deliberate one, where the formula is right and the 2% is wishful. Without the second step, the test only repeats management's opinion.",
+          "followups": [
+            "Which later events would test this reserve?",
+            "Is a warranty reserve usually high risk?",
+            "How would last year's reserve help the auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.warranty-recalculation.card-plain": 1,
+        "aud-auditing-accounting-estimates.warranty-recalculation.card-steps": 1,
+        "aud-auditing-accounting-estimates.warranty-recalculation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.outside-the-range",
+      "hash": "9ac684ba8250",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.outside-the-range.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor cannot say exactly what the allowance should be, only that anything from $240,000 to $300,000 would be reasonable. Management's $210,000 is below all of those.\n\nHow far off is it? The auditor can be sure only of the distance to the closest reasonable amount. If management had recorded $240,000, nobody could have objected. So $30,000 is the part that is certainly wrong. The true gap might be larger, which is why the answer says \"at least\", but the auditor cannot claim more than the evidence supports.",
+          "followups": [
+            "What if management had recorded $245,000?",
+            "Why isn't the midpoint used?",
+            "What if the allowance were above the range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.outside-the-range.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See where management's amount falls.** $210,000 is below the low end of the range, $240,000, so it is outside.\n2. **Find the nearest end.** From below, that is $240,000, not $300,000.\n3. **Measure the distance:** $240,000 - $210,000 = $30,000.\n\nThe allowance is understated by **at least $30,000**, which goes on the summary of misstatements as a judgmental misstatement. Two slips are common: measuring to the midpoint, $270,000 - $210,000 = $60,000, or to the far end, $300,000 - $210,000 = $90,000. Any amount within the range is acceptable, so the misstatement ends where the range begins.",
+          "followups": [
+            "What if management corrects to exactly $240,000?",
+            "What makes a range too wide to use?",
+            "How does a judgmental misstatement differ from a factual one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.outside-the-range.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The size of the misstatement decides what happens next. It is added to the others and compared with materiality, so $30,000 might be tolerable where $90,000 would lead to a qualified opinion.\n\nOverstate it, and the auditor forces a correction the evidence does not support, and loses the argument when management asks why $240,000 was not good enough. Leave it out because \"it's only an estimate\", and receivables go to the bank at more than anyone thinks they will bring in. The nearest-end rule gives both sides an answer that can be defended.",
+          "followups": [
+            "What if several estimates are just outside their ranges?",
+            "What does the auditor do if management refuses to adjust?",
+            "When is a point estimate used instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.outside-the-range.card-plain": 1,
+        "aud-auditing-accounting-estimates.outside-the-range.card-steps": 1,
+        "aud-auditing-accounting-estimates.outside-the-range.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.when-later-events-help",
+      "hash": "f4223317b82c",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.when-later-events-help.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes you do not have to argue about a forecast, because the result comes in while you are still talking. That is a great help to an auditor, under two conditions.\n\nThe result has to come in time, before the report is signed. And it has to be the result of something that was already true on December 31. A customer who pays in January shows that December's debt was good. A customer ruined by a flood in January shows nothing about December. Same month, but only one of them speaks about year-end.",
+          "followups": [
+            "What about a customer already failing at year-end?",
+            "Which estimates get no help from later events?",
+            "How late can the event happen and still count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.when-later-events-help.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Grizzly Inc. carries slow-moving pumps at $90,000 after a write-down. The auditor's report is due on March 10.\n\nOn February 6, Grizzly sells all of the pumps for $62,000. The pumps had been slow sellers since the summer, and nothing about them or their market changed in January. Both conditions hold: the sale came before the report date, and it reflects a problem that existed at year-end.\n\nSo the inventory was worth about **$62,000**, and the write-down was $28,000 too small. A sale on April 20 would have been just as informative, but too late for this audit.",
+          "followups": [
+            "What if a rival had launched a better pump in January?",
+            "Do selling costs change the $62,000?",
+            "What if only a few pumps had been sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.when-later-events-help.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Later events are the cheapest strong evidence there is for an estimate, and they get wasted in two ways. Some auditors do not look, and spend days on a model while the answer sits in the February bank statement.\n\nOthers look and use too much. If a loss that struck in January is pushed back into December, last year's owners bear a cost that belongs to this year, and the balance sheet describes a disaster that had not happened. The two conditions keep the hindsight honest, so that year-end shows what was true at year-end.",
+          "followups": [
+            "How is a new January condition reported instead?",
+            "What are examples for inventory and lawsuits?",
+            "Does this approach replace testing the process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.when-later-events-help.card-plain": 1,
+        "aud-auditing-accounting-estimates.when-later-events-help.card-example": 1,
+        "aud-auditing-accounting-estimates.when-later-events-help.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.when-later-events-do-not-help",
+      "hash": "af97c7aa24e6",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.when-later-events-do-not-help.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Waiting for the answer works only if the answer is coming soon and is about the right day.\n\nA pension will be paid out over forty years, and two months of payments say almost nothing about the rest. A fair value has the opposite problem. It asks what the market would have paid on December 31. If the price drops in February, the market has changed its mind since, because of February's news. That does not make December's price wrong, any more than today's rain means yesterday was not sunny.",
+          "followups": [
+            "How does the auditor test a pension obligation then?",
+            "Can a January sale ever support a fair value?",
+            "Would a drop in value need disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.when-later-events-do-not-help.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor considers two estimates in early March.\n\nThe **five-year warranty** on roofs sold this year is recorded at $800,000. Claims through February come to $6,000, which is tiny and expected. It shows almost nothing about Years 2 to 5, so the auditor tests the claim rate against older roofs instead.\n\nA **bond** was carried at $250,000 fair value on December 31. By March 1 it trades at $205,000, after interest rates jumped in February. The auditor proposes no adjustment. The auditor checks the December 31 price, and asks whether the fall is large enough to be disclosed as a subsequent event.",
+          "followups": [
+            "What approaches work for the roof warranty?",
+            "What if the bond's issuer had been failing in December?",
+            "Who prices bonds like this one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.when-later-events-do-not-help.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both mistakes feel like diligence. An auditor who sees few warranty claims by February and concludes that the reserve is ample has judged a five-year promise by its first weeks, when almost nothing breaks. The repairs come later, and later owners pay for them.\n\nAn auditor who marks an investment down to its February price rewrites December with news no one had. Investors comparing two companies on December 31 then get one of them measured on a different day. When later events cannot answer the question, the work has to go into the assumptions.",
+          "followups": [
+            "How does the auditor choose another approach?",
+            "What kinds of later events are good evidence?",
+            "Is a pension obligation a high-risk estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.when-later-events-do-not-help.card-plain": 1,
+        "aud-auditing-accounting-estimates.when-later-events-do-not-help.card-example": 1,
+        "aud-auditing-accounting-estimates.when-later-events-do-not-help.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.uncertainty-not-addressed",
+      "hash": "0cf0bf93fa7c",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A weather forecaster who says \"exactly 71 degrees\" and nothing about how wrong that might be has left out something important. A company that books whatever its model produces, without asking how far off it could be, has done the same.\n\nThe first move is to send it back. The estimate is management's job, so management gets the chance to think again, pick a better number, or tell readers about the uncertainty. Only if that is still not good enough does the auditor work out a figure of their own to compare.",
+          "followups": [
+            "What disclosure would address the uncertainty?",
+            "Is management's failure a control deficiency?",
+            "How is a misstatement measured afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a private company, records $400,000 for cleaning up a polluted site. That is the output of a single model run. Nobody asked what would happen if the pollution went deeper, and the notes are silent.\n\nThe auditor asks management to look again. Management returns with an added sentence saying that \"actual costs may vary\". That does not address the problem.\n\nSo the auditor, with an engineer's help, develops a range of **$550,000 to $700,000**. Management's figure is at least $550,000 - $400,000 = $150,000 too low. The auditor also considers whether Bear's failure to assess the uncertainty is a control deficiency to report.",
+          "followups": [
+            "What if management had raised its figure to $560,000?",
+            "What would a good disclosure say?",
+            "Could the auditor skip straight to building a range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single figure on the balance sheet looks certain. If the cost of a cleanup could be $400,000 or $700,000 and only the first appears, a buyer of the company learns about the second after the purchase.\n\nThe order of the steps matters too. An auditor who jumps in with their own number is doing management's job, and management never learns to do it. One who asks, gets a vague sentence back, and lets it go has reported a problem to the file and not to the reader. Asking first, then filling the gap, avoids both.",
+          "followups": [
+            "What procedures could management perform?",
+            "When can the auditor not develop a range?",
+            "Who receives the report on the control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-plain": 1,
+        "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-example": 1,
+        "aud-auditing-accounting-estimates.uncertainty-not-addressed.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.outside-a-point-estimate",
+      "hash": "13188afa12de",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.outside-a-point-estimate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually the auditor can say only that a reserve should be somewhere between two amounts. Here the evidence is good enough to name one: $175,000.\n\nWhen there is one right answer, there is no comfortable zone around it. Anything management recorded that is different is off by the full difference. It is like a ruler and a tape measure disagreeing about the length of a board. If you trust the tape, the error is all of the gap, and you do not get to split it.",
+          "followups": [
+            "When would evidence support a point and not a range?",
+            "What if the difference were only $2,000?",
+            "Is this a factual or a judgmental misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.outside-a-point-estimate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check what the evidence supports.** It is a single amount, $175,000, not a range, so there is no nearest end to measure to.\n2. **Take the whole difference:** $175,000 - $150,000 = $25,000.\n\nThe warranty reserve is **understated by $25,000**, and warranty expense is too low by the same amount, so income is too high.\n\nThe slip is to borrow the rule for ranges and look for some allowed distance around $175,000. If the evidence had supported a range of $160,000 to $190,000, the misstatement would be at least $160,000 - $150,000 = $10,000. What the evidence supports decides which rule applies.",
+          "followups": [
+            "What entry would correct the reserve?",
+            "What if management's amount were $180,000?",
+            "How is this added to other misstatements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.outside-a-point-estimate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor treats the $25,000 as \"within a reasonable margin\", it never reaches the summary of misstatements, and nobody adds it to the others. Several small amounts waved away like that can add up to a material error that no one decided to accept.\n\nBeing strict has a fair side too. The auditor has to have evidence good enough to stand behind one number, or else use a range and claim less. Management is asked to correct an amount that can be explained, and a buyer of the company sees repair costs that match its records.",
+          "followups": [
+            "What if management disagrees with the auditor's estimate?",
+            "How does the auditor develop a point estimate?",
+            "When does the range rule apply instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.outside-a-point-estimate.card-plain": 1,
+        "aud-auditing-accounting-estimates.outside-a-point-estimate.card-steps": 1,
+        "aud-auditing-accounting-estimates.outside-a-point-estimate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.contradictory-evidence",
+      "hash": "8b3cd2a343a6",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.contradictory-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company tells its auditor that sales will grow 8% a year. In another room, it is planning to close its biggest store. Both cannot be the honest view of the future.\n\nThe auditor does not get to choose the convenient one and file the other. Somebody has to explain. Perhaps new stores will make up for the lost one, and there is evidence to show it. More likely, the model was built before the decision, or despite it. In that case management rebuilds it with the closing included, and the auditor tests the new version.",
+          "followups": [
+            "What if management says that the minutes are only a discussion?",
+            "What evidence would support 8% growth?",
+            "Is this a sign of management bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.contradictory-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s impairment model for a factory assumes that it will run at full capacity for ten years. The result is no impairment. The production plan for next year, which the auditor reads for another test, cuts the factory to one shift.\n\nThe auditor puts the two side by side and asks. Management says that the model is \"last year's version\". With one shift, expected cash flows fall from $5 million to $3 million, below the factory's $4 million carrying amount.\n\nManagement revises the model, and the auditor tests the new inputs. The factory is **not recoverable**, so Polar has to measure an impairment loss against its fair value.",
+          "followups": [
+            "What if management had refused to revise the model?",
+            "How would the auditor test the fair value?",
+            "Where else might contradictory evidence turn up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.contradictory-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Anyone can collect evidence that supports a conclusion already reached. A growth forecast, an industry report, and a confident finance director will fill a folder. The one document that disagrees is worth more than all of them, and it is the easiest to leave out.\n\nIf the auditor does, the assets stay at a value the company's own board does not believe. Shareholders learn about the closing and the write-down on the same day. And the minutes, which the auditor had read, will be the first thing anyone points to when asking how the model was accepted.",
+          "followups": [
+            "How does the auditor document a conflict like this?",
+            "Which other company plans should match the model?",
+            "What does professional skepticism require here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.contradictory-evidence.card-plain": 1,
+        "aud-auditing-accounting-estimates.contradictory-evidence.card-example": 1,
+        "aud-auditing-accounting-estimates.contradictory-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.bias-indicators",
+      "hash": "0e330c91f1b0",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.bias-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bias is a thumb on the scale. It does not take a false document, only a habit of choosing the answer you would like.\n\nYou notice it the way you notice a friend who is \"unlucky\" with every restaurant bill. The method changes just when the old one would have hurt. Each guess lands on the pleasant side. The story told in one model does not fit the story told in another. And reserves swell in good years and shrink in bad ones, so that profits glide along with no bumps. Any one of these could be innocent.",
+          "followups": [
+            "What does the auditor do after spotting an indicator?",
+            "Is bias the same as fraud?",
+            "How does a retrospective review help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.bias-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. needs $2.0 million of income to pay bonuses. In December it is at $1.9 million.\n\nIt cuts its warranty rate from 3% to 2%, though claims have not changed, which adds $120,000. The auditor also sees that its impairment model assumes strong growth, while its budget, sent to the bank, assumes none.\n\nIncome comes out at **$2.02 million**. Three signs appear together: a change with no reason behind it, assumptions that disagree with the company's own plans, and a target just met. The auditor reconsiders the fraud risk and looks at all of the year's estimates together, not only the warranty.",
+          "followups": [
+            "Is the warranty reserve misstated?",
+            "What would justify a new claim rate?",
+            "Whom does the auditor tell about possible bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.bias-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each estimate has a reasonable explanation if you ask about it alone, and management will have one ready. An auditor who takes them one at a time agrees with every step and never sees where they lead.\n\nInvestors value steady profits, and they pay extra for a company whose steadiness was arranged. When the reserves run out, several years of trouble arrive together. Knowing the signs also changes the audit itself: once they appear, management's word on other matters deserves less trust, and more of the estimates need independent evidence.",
+          "followups": [
+            "Can estimates be biased and still in range?",
+            "Why would management build reserves in a good year?",
+            "What if the bias turns out to be intentional?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.bias-indicators.card-plain": 1,
+        "aud-auditing-accounting-estimates.bias-indicators.card-example": 1,
+        "aud-auditing-accounting-estimates.bias-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.bias-within-the-range",
+      "hash": "afe567456350",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.bias-within-the-range.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Shave a little off every measurement, always in the same direction, and the shelf will not fit, even though no single cut was far off.\n\nEach estimate here is inside what the auditor would accept. But honest guesses scatter, some high and some low. When every one of them falls on the side that raises profit, the small advantages add up, and the total may be large enough to mislead. So the auditor looks at each number, and then at the direction they all lean, before deciding whether the statements as a whole are fair.",
+          "followups": [
+            "How does the auditor add up the effects?",
+            "Does bias alone make an estimate misstated?",
+            "What if some estimates lower income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.bias-within-the-range.card-example.v1",
+          "preset": "card-example",
+          "text": "Materiality for Cub Co. is $100,000. The auditor's supported ranges, and what management recorded:\n\n| Reserve | Range | Recorded |\n|---|---|---|\n| Warranty | $200,000 to $280,000 | $200,000 |\n| Inventory | $150,000 to $220,000 | $150,000 |\n| Credit losses | $300,000 to $390,000 | $300,000 |\n\nEvery amount is acceptable, and every one sits at the lowest point. Measured from the middle of each range, the three are low by $40,000, $35,000, and $45,000, or **$120,000** together, more than materiality.\n\nThe auditor does not call any one of them misstated. The auditor does raise the pattern with management and weighs whether income as a whole is overstated.",
+          "followups": [
+            "What might management be asked to do?",
+            "Is $120,000 recorded as a misstatement?",
+            "What would last year's estimates add to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.bias-within-the-range.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Checking estimates one at a time gives management a safe route: stay just inside every line, and pass. A company with ten estimates can raise its profit a great deal this way, with nothing marked as an error.\n\nThe investor cares about the total, not about whether each part could be defended. Profit that depends on ten optimistic guesses tends to come back as ten disappointments. By stepping back at the end, the auditor sees the one thing no single test can show. The opinion covers the statements taken as a whole, so that is where the question has to be asked.",
+          "followups": [
+            "How does bias affect the risk assessment?",
+            "What are common indicators of bias?",
+            "What if the direction changes from year to year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.bias-within-the-range.card-plain": 1,
+        "aud-auditing-accounting-estimates.bias-within-the-range.card-example": 1,
+        "aud-auditing-accounting-estimates.bias-within-the-range.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-accounting-estimates.estimates-representations",
+      "hash": "e8088c814995",
+      "answers": [
+        {
+          "id": "aud-auditing-accounting-estimates.estimates-representations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At the end of the audit, management signs a letter that says, in effect, \"These estimates are ours, and we stand behind how we made them.\" It covers the way each number was worked out, the main assumptions, and the information fed in.\n\nThe signature does not make the numbers right, and the auditor still has to test them. What it does is settle who owns the judgment. A finance director who has to sign for a growth rate may think again about it, and nobody can say later that the auditor picked it.",
+          "followups": [
+            "Can the letter replace testing an estimate?",
+            "Who signs the representation letter?",
+            "What if management refuses to sign?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.estimates-representations.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has a $1.2 million credit loss allowance. In January the auditor tested its method, assumptions, and data and found support for all three.\n\nBefore the report is dated, Panda's chief executive and finance director sign a letter saying that the methods, significant assumptions, and data used for the allowance and other estimates are appropriate.\n\nSuppose instead that the finance director says, \"I'm not comfortable signing for the loss rates.\" That is **evidence too**. The auditor goes back to the loss rates, asks what the concern is, and does not issue the report until it has been resolved.",
+          "followups": [
+            "How does this letter relate to the report date?",
+            "What else goes in a representation letter?",
+            "What if testing contradicts the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-accounting-estimates.estimates-representations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An estimate cannot be traced to a contract or a bank statement. Part of what supports it is in management's head: what it expects, and what it knows and has not mentioned. The letter asks for that in writing.\n\nIt gets misused when it stands in for work. An auditor with a signed letter and no testing has only management's word, on the very numbers management most wants to be believed. If the allowance fails, the letter shows who made the judgment, but it does not help the shareholders, and it does not excuse the auditor for not checking.",
+          "followups": [
+            "What evidence should support an estimate besides the letter?",
+            "How does the letter address disclosures?",
+            "How reliable are written representations generally?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-accounting-estimates.estimates-representations.card-plain": 1,
+        "aud-auditing-accounting-estimates.estimates-representations.card-example": 1,
+        "aud-auditing-accounting-estimates.estimates-representations.card-matters": 1
+      }
+    }
+  ]
+}

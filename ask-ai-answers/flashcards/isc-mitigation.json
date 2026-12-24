@@ -1,0 +1,2355 @@
+{
+  "chapter": "isc-mitigation",
+  "cards": [
+    {
+      "question": "isc-mitigation.segmentation-techniques",
+      "hash": "d69d04eaed3f",
+      "answers": [
+        {
+          "id": "isc-mitigation.segmentation-techniques.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A ship is built with sealed compartments so that one hole doesn't sink it. Segmentation does the same for a network: break it into parts, and trouble in one part stays there.\n\nThe three choices differ in how strong the wall is. Web servers have to meet strangers all day, so they go in a front room, the **DMZ**, with a second barrier before the company's own systems. Guests can share the building's cables and Wi-Fi equipment as long as their traffic is kept apart, which is what a **VLAN** does in software. And a system too dangerous to expose at all gets no connection to anything, an **air gap**.",
+          "followups": [
+            "What is microsegmentation?",
+            "Why does the database server stay out of the DMZ?",
+            "What controls traffic between two segments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.segmentation-techniques.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. runs an online store, a visitor lounge, and a chemical plant.\n\n- The store's web servers sit in the **DMZ**. Customers reach them, but the database of orders is on the internal network behind another set of rules.\n- The lounge Wi-Fi is on its own **VLAN**. A visitor's infected laptop uses the same wireless equipment as the staff, yet it can't reach the accounting server.\n- The computers that control the chemical mixing are **air gapped**. No cable or wireless link joins them to anything else.\n\nOne month a hacker does take over a web server. They have a machine full of public web pages, and the way to the ledger is still closed.",
+          "followups": [
+            "How could malware still reach an air-gapped system?",
+            "Could a VLAN protect the accounting servers as well?",
+            "What else should guard the web servers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.segmentation-techniques.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Attackers rarely land where the money is. They get in through a receptionist's laptop or a forgotten test machine, then look around for the payroll server, the customer files, and the backups.\n\nOn one flat network, that walk takes minutes, and a single click on a bad link can end with every system encrypted and the business shut for weeks. With zones, the same click costs one department an afternoon. The choice of technique matters too: put the web server on the internal network \"to keep it simple\", and every stranger on the internet is one flaw away from the ledger.",
+          "followups": [
+            "What is lateral movement?",
+            "How does segmentation limit ransomware?",
+            "How does segmentation fit into zero trust?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.segmentation-techniques.card-plain": 1,
+        "isc-mitigation.segmentation-techniques.card-example": 1,
+        "isc-mitigation.segmentation-techniques.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.vpn-types-split-tunneling",
+      "hash": "45814f6e6519",
+      "answers": [
+        {
+          "id": "isc-mitigation.vpn-types-split-tunneling.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The internet is a public road, and anyone along it might look at what passes. A VPN wraps the traffic in encryption, so that it crosses the public road as if through a private tunnel.\n\nWhat differs is who stands at each end. With **remote access**, one end is a single person's laptop. With **site-to-site**, both ends are whole offices, and the staff inside don't have to do anything.\n\n**Split tunneling** sends only the work traffic through the tunnel. Everything else the laptop does goes straight out to the internet. That is faster, but the company's filters and monitoring never see that other traffic.",
+          "followups": [
+            "Why would a company allow split tunneling?",
+            "What else does a secure VPN need?",
+            "Does a VPN protect against a stolen password?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.vpn-types-split-tunneling.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. opens a warehouse across the state. Forty people there need the inventory system all day, so Kodiak sets up a **site-to-site VPN** between the warehouse and headquarters. Nobody at the warehouse signs in to it.\n\nIts controller works from home on Fridays and starts a **remote access VPN** on a laptop, with a password and a code.\n\nThe laptop has split tunneling on. During lunch the controller opens a recipe site that carries malware. That traffic goes straight to the internet, past Kodiak's web filter, and the laptop is infected. The tunnel to headquarters is still open, so the malware now has a way in.",
+          "followups": [
+            "What if split tunneling had been turned off?",
+            "Which endpoint tool might have caught the malware?",
+            "What happens to VPN access when someone leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.vpn-types-split-tunneling.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A VPN is a door into the network from anywhere in the world, so whoever holds the key gets in from anywhere too. A departed employee's working VPN login, or one protected by a password alone, gives a stranger the same reach as a person at a desk.\n\nSplit tunneling is a quieter hole. Management believes that every company laptop is behind the firewall, and tells its customers and auditors so. In fact each one is on the open internet at the same time as it is on the company's network, and an infection picked up on one side can cross to the other with no alarm.",
+          "followups": [
+            "Which encryption protocols do VPNs use?",
+            "How should VPN logins be monitored?",
+            "How does zero trust treat a VPN user?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.vpn-types-split-tunneling.card-plain": 1,
+        "isc-mitigation.vpn-types-split-tunneling.card-example": 1,
+        "isc-mitigation.vpn-types-split-tunneling.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.weak-wireless-measures",
+      "hash": "29bfc60e1d8a",
+      "answers": [
+        {
+          "id": "isc-mitigation.weak-wireless-measures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Taking the number off your house doesn't lock the door. Hiding a Wi-Fi network's name is like that: casual visitors don't see it in the list, but the network still sends radio signals, and free tools show it to anyone who looks.\n\nMAC address filtering is a guest list of approved devices, checked by a number that each device announces about itself. The trouble is that a device can announce any number it likes. An attacker listens, copies the number of an approved laptop, and is let in.\n\nReal protection comes from scrambling the signal and making each person or device prove who it is.",
+          "followups": [
+            "Is a MAC address the same as mandatory access control?",
+            "What does 802.1X check?",
+            "How does WPA3 differ from WPA2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.weak-wireless-measures.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs a small office over a coffee shop. Its Wi-Fi has a hidden name and accepts only the 12 laptops on a list of device addresses. The owner considers it secure, so the encryption was never updated.\n\nSomeone in the shop downstairs runs a scanning tool. The hidden network appears at once, along with the addresses of the laptops using it. They set their own device to one of those addresses, and the filter waves it through.\n\nCub changes to WPA3, has each employee sign in through 802.1X, and gives visitors a separate network. The same person downstairs now sees the network and can't join it or read its traffic.",
+          "followups": [
+            "Should Cub keep the hidden name as well?",
+            "Why does the guest network need to be separate?",
+            "What happens when an employee leaves Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.weak-wireless-measures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Wi-Fi doesn't stop at the wall. Someone in a parked car can try to join, unseen by any guard or badge reader, and from there reach the same servers that staff reach from their desks.\n\nWhat makes these two measures harmful is the comfort they give. A manager ticks \"wireless secured\", spends nothing on proper encryption or sign-in, and reports the risk as handled. Whoever then slips in can read customer data as it passes, and the log shows only a device address that belongs to an honest employee's laptop.",
+          "followups": [
+            "What would an auditor check on a wireless network?",
+            "How does segmentation limit a wireless breach?",
+            "Can weak measures still be one layer of defense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.weak-wireless-measures.card-plain": 1,
+        "isc-mitigation.weak-wireless-measures.card-example": 1,
+        "isc-mitigation.weak-wireless-measures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.endpoint-security-tools",
+      "hash": "0058307aad78",
+      "answers": [
+        {
+          "id": "isc-mitigation.endpoint-security-tools.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two worries about the laptops and phones that staff carry around: is something bad happening on this device right now, and was the device set up safely in the first place?\n\n**EDR** answers the first. It sits on the machine like a guard who knows the usual routine, notices when a word processor suddenly starts changing hundreds of files, and can cut that machine off without waiting for a person.\n\n**MDM** answers the second. It is the company's remote control for phones and tablets: every one has a passcode, every one is encrypted, and if one is left in a taxi, the office can erase it.",
+          "followups": [
+            "How does EDR differ from ordinary antivirus?",
+            "What does remote wipe erase on a personal phone?",
+            "Which other controls protect an endpoint?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.endpoint-security-tools.card-example.v1",
+          "preset": "card-example",
+          "text": "Two things go wrong at Grizzly Inc. in one week.\n\nOn Monday a salesperson's phone is stolen from a restaurant. The phone is enrolled in **MDM**, so it already had encryption and a six-digit passcode, and IT wipes it from the office within the hour.\n\nOn Thursday an accountant opens a harmless-looking invoice file, and it quietly starts copying passwords. No antivirus signature exists for it yet. The laptop's **EDR** agent notices a document reader doing something no document reader does, stops the process, takes the laptop off the network, and alerts the security team.\n\nMDM would have done nothing on Thursday, and EDR couldn't have saved the lost phone.",
+          "followups": [
+            "What if the phone had not been enrolled?",
+            "Is EDR preventive, detective, or corrective?",
+            "What should IT do with the laptop next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.endpoint-security-tools.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Company data no longer lives in one building. It rides in bags and pockets, and the firewall at headquarters protects none of it.\n\nBuy the wrong tool, and the gap stays open while the budget is spent. A firm with MDM alone has tidy, encrypted laptops on which an intruder can work for months unnoticed. A firm with EDR alone watches closely for attacks, then has to tell its clients that a phone full of their files was lost with no passcode and no way to erase it.",
+          "followups": [
+            "What should a BYOD policy require of phones?",
+            "How does device encryption help with a lost laptop?",
+            "Who should respond to EDR alerts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.endpoint-security-tools.card-plain": 1,
+        "isc-mitigation.endpoint-security-tools.card-example": 1,
+        "isc-mitigation.endpoint-security-tools.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.system-hardening",
+      "hash": "038d121ca0a4",
+      "answers": [
+        {
+          "id": "isc-mitigation.system-hardening.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A new server arrives ready for anyone's needs: dozens of features switched on, a few sample programs, and an administrator account whose password is printed in the manual. You will use perhaps a tenth of it. An attacker can use all of it.\n\nHardening means turning off and taking out whatever the job doesn't call for. Each unused feature is one more place where a flaw could turn up, and one that nobody would be watching. What is gone can't be attacked. That is why it counts as preventive: the work is done before anyone tries.",
+          "followups": [
+            "What is a secure configuration baseline?",
+            "Why are default passwords so dangerous?",
+            "How is hardening different from patching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.system-hardening.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sets up a server whose only job is to print warehouse labels. Out of the box it also runs a web server, a file-sharing service, and remote desktop, and it has a \"guest\" account.\n\nBefore connecting it, IT turns off the three services, closes their ports, deletes the guest account, replaces the default administrator password, and removes the trial software.\n\nTwo months later a flaw is announced in that file-sharing service, and attackers sweep the internet and company networks for it. Bear's label server isn't affected. There is nothing there to answer the knock.",
+          "followups": [
+            "How could Bear harden every server the same way?",
+            "What if a service turns out to be needed later?",
+            "Would a vulnerability scan show unhardened servers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.system-hardening.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Default passwords are public. They are in the maker's manuals, and automated tools try them on every device they find. Many break-ins need no skill at all: someone left a door that the maker had installed, and the company never knew it was there.\n\nThe people who pay are the customers whose data sat behind it. An unneeded service also costs work forever, because someone has to patch it, scan it, and explain it to the auditor. Removing it once ends all of that.",
+          "followups": [
+            "Who decides what a server needs?",
+            "How does hardening support defense in depth?",
+            "What would an auditor inspect to test hardening?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.system-hardening.card-plain": 1,
+        "isc-mitigation.system-hardening.card-example": 1,
+        "isc-mitigation.system-hardening.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.ids-vs-ips",
+      "hash": "07b73dbcdb30",
+      "answers": [
+        {
+          "id": "isc-mitigation.ids-vs-ips.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a burglar at a shop. An **IDS** is the camera with an alarm: it sees the burglar and calls someone. An **IPS** is the guard in the doorway: the burglar doesn't get past.\n\nThe difference comes from where each one stands. The IDS looks at a copy of the traffic, off to the side, so it can shout but has nothing to grab. The IPS has every message pass through its hands, so it can drop the bad ones. A guard can also turn away an honest customer by mistake, which a camera never does.",
+          "followups": [
+            "Can one product do both jobs?",
+            "How does each decide what is suspicious?",
+            "When would a company choose an IDS over an IPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.ids-vs-ips.card-example.v1",
+          "preset": "card-example",
+          "text": "At 2 a.m. someone starts sending a known exploit at Panda Industries' file server.\n\n*With an IDS:* it recognizes the pattern and sends an alert. The person on call is asleep and reads it at 6:30. The attack finished at 2:04.\n\n*With an IPS:* it recognizes the same pattern and drops the traffic at 2 a.m. The server never receives it, and the morning report says what was blocked.\n\nThe next week the IPS mistakes a large order file from a new customer for an attack and blocks that too. The order arrives a day late. That is the price of a device that acts on its own.",
+          "followups": [
+            "How could Panda reduce false blocks?",
+            "What if the attack were brand new?",
+            "Who should receive IDS alerts at night?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.ids-vs-ips.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers often buy the detector and believe they bought the lock. \"We have an intrusion system\" goes into the board report, nobody is assigned to read its alerts, and the intruder is on record, alert after alert, while the customer database leaves the building.\n\nAn IDS protects the business only as fast as a person responds. An IPS protects it at once but can cut off paying customers. A company that knows which one it has can staff the first or tune the second. One that doesn't will plan on protection that was never there.",
+          "followups": [
+            "What makes a detective control effective?",
+            "Does an IPS remove the need for patching?",
+            "How do IDS alerts reach a SIEM system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.ids-vs-ips.card-plain": 1,
+        "isc-mitigation.ids-vs-ips.card-example": 1,
+        "isc-mitigation.ids-vs-ips.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.signature-vs-anomaly",
+      "hash": "38c27db99b7a",
+      "answers": [
+        {
+          "id": "isc-mitigation.signature-vs-anomaly.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A zero-day attack uses a flaw that defenders haven't seen before, so no wanted poster exists for it. Signature detection works from wanted posters: it compares what it sees with a file of known attacks, and a new face walks right by.\n\nAnomaly detection works like a neighbor who knows the street. It has learned what an ordinary day looks like, and it speaks up when something is off, even without knowing what. That way it can notice an attack nobody has ever named. But plenty of odd things are innocent, so it also raises the alarm for a delivery at an unusual hour.",
+          "followups": [
+            "Why must signatures be updated so often?",
+            "How does the system learn what is normal?",
+            "Can an IDS use both methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.signature-vs-anomaly.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s database server normally sends about 2 GB a day, all in business hours. One Sunday night it sends 60 GB to an address abroad, using a program written the week before.\n\nThe signature engine compares the program with its list, finds no match, and stays silent. The anomaly engine has never seen that server send so much, or anything at that hour, and raises an alert.\n\nAt month-end it raises another: the server is sending 15 GB to headquarters. That one is the new consolidation report. An analyst spends 20 minutes learning that nothing is wrong.",
+          "followups": [
+            "Which engine produces fewer false alarms?",
+            "How could Koala cut the month-end alerts?",
+            "What if the thief had sent only 2 GB?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.signature-vs-anomaly.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Relying on signatures alone leaves a company blind to exactly the attacks for which no patch or warning exists yet. The dashboard stays green while the data goes out.\n\nRelying on anomalies alone has its own cost. If 200 alerts a day are payroll runs and software updates, people stop opening them, and the 201st is the real one. So the choice is partly about staff: each method needs somebody to keep its list current or to work through its false alarms. A company that budgets for the software but not for those hours gets little from either.",
+          "followups": [
+            "What happens if signatures go six months without an update?",
+            "What is a false positive?",
+            "How does EDR use behavior analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.signature-vs-anomaly.card-plain": 1,
+        "isc-mitigation.signature-vs-anomaly.card-example": 1,
+        "isc-mitigation.signature-vs-anomaly.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.packet-filter-vs-stateful",
+      "hash": "17e3ab23a825",
+      "answers": [
+        {
+          "id": "isc-mitigation.packet-filter-vs-stateful.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Data travels in small pieces called packets, each with a label saying where it came from and where it is going. A packet filter reads one label, decides, and forgets. It can't tell an answer you asked for from a stranger who just turned up.\n\nA stateful firewall remembers. When someone inside opens a web page, it notes the request, and when the answer arrives, it matches the two and lets it in. A message that answers nothing is turned away.\n\nBoth read only the outside of the envelope. If you asked for something harmful, each will deliver it.",
+          "followups": [
+            "Which firewall does read the content?",
+            "Why would anyone still use packet filtering?",
+            "What is default deny?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.packet-filter-vs-stateful.card-example.v1",
+          "preset": "card-example",
+          "text": "An accountant at Polar Inc. opens the bank's website. The firewall sees the request go out, and a moment later the bank's page comes back.\n\nSeconds after that, a computer nobody at Polar has contacted sends a packet made to look like a web reply.\n\n- A **packet filter** checks the label against its rules. Replies from websites are allowed, and this looks like one, so it goes in.\n- A **stateful** firewall looks for the request that this answers. There isn't one, so it is dropped.\n\nThen the accountant downloads a file with malware from a site they chose to visit. Both firewalls let it in: it is a true reply, and neither looks inside.",
+          "followups": [
+            "What control would catch the infected download?",
+            "How long does the firewall remember a connection?",
+            "Does this protect a public web server?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.packet-filter-vs-stateful.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Staff can't work without replies from the internet. With a packet filter, the usual way to get them is to leave wide openings for anything that looks like one, and attackers simply dress up as replies. Remembering connections lets the company close those openings and keep working.\n\nThe more expensive mistake is trusting either one too far. A manager who hears \"we have a firewall\" may skip email filtering and endpoint protection, although a poisoned attachment that an employee asked for passes straight through. The firewall log then shows perfectly normal traffic, and the company has no idea how the thief came in.",
+          "followups": [
+            "What layers should sit behind the firewall?",
+            "What does a next-generation firewall add?",
+            "How would an auditor review firewall rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.packet-filter-vs-stateful.card-plain": 1,
+        "isc-mitigation.packet-filter-vs-stateful.card-example": 1,
+        "isc-mitigation.packet-filter-vs-stateful.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.proxy-vs-next-generation",
+      "hash": "86111c0d624a",
+      "answers": [
+        {
+          "id": "isc-mitigation.proxy-vs-next-generation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A basic firewall checks addresses, not contents. These two look further, in different ways.\n\nA **proxy** is a go-between. You never speak to the outside site: the proxy fetches the page, opens it, checks it, and hands it over. Because it opens everything, it catches harmful content, and because it opens everything, it takes time.\n\nA **next-generation firewall** is the ordinary remembering kind with more senses. It can tell that this is file sharing rather than web browsing and that it is the sales team rather than payroll, and it usually blocks known attacks as well. Several guards' jobs are done by one device.",
+          "followups": [
+            "What is stateful inspection?",
+            "Would a proxy hide a user's address from websites?",
+            "Is either one a substitute for a WAF?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.proxy-vs-next-generation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. wants two rules. First, no downloads that contain malware, whatever site they come from. Its web **proxy** handles that: it fetches each file for the user, reads it, and refuses to pass on an infected one. Staff notice that pages load a little slower.\n\nSecond, the marketing team may use a video-sharing service, and nobody else may. A rule about addresses and ports can't say that, because video and ordinary browsing look alike at that level. Kodiak's **NGFW** knows both the application and the user, so the rule is one line: allow this application for this group. Its built-in intrusion prevention also drops a known exploit that same afternoon.",
+          "followups": [
+            "How does an NGFW know who the user is?",
+            "What is the main risk of blocking automatically?",
+            "Which would Kodiak use for a public website?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.proxy-vs-next-generation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nearly everything now travels as web traffic: email, payroll, file sharing, and the thief's stolen copy of your customer list. A firewall that sees only \"web traffic, allowed\" can't tell one from another, so the company either blocks useful tools or lets everything out.\n\nEach upgrade has a cost that somebody has to weigh. A slow proxy in front of a busy order system loses sales. An NGFW gathers several layers in one box, so if that box fails or is set up badly, several protections go at once. Know which one a company runs, and you know what its \"firewall\" can and cannot be relied on to stop.",
+          "followups": [
+            "Why is relying on one device risky?",
+            "How does an NGFW differ from a separate IPS?",
+            "What does defense in depth say about this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.proxy-vs-next-generation.card-plain": 1,
+        "isc-mitigation.proxy-vs-next-generation.card-example": 1,
+        "isc-mitigation.proxy-vs-next-generation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.web-application-firewall",
+      "hash": "ebd8ac9f155c",
+      "answers": [
+        {
+          "id": "isc-mitigation.web-application-firewall.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A web form asks for your name, and an attacker types an instruction to the database instead. If the website passes it along carelessly, the database obeys. That is SQL injection.\n\nThe network firewall can't help, because its job was to let the public reach the website, and that is all the attacker did: visit the site and fill in a form. What is wrong is the *words*, and it doesn't read those.\n\nA **WAF** stands in front of the site and reads every form and request before the site does. A box that should hold a name and holds a database command never gets through.",
+          "followups": [
+            "What is cross-site scripting?",
+            "Would an NGFW stop this too?",
+            "Can the website itself be fixed instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.web-application-firewall.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells camping gear online. Its site has a search box, and one visitor types in a piece of database code meant to list every customer's email address.\n\nThe network firewall sees a visitor using the public web port, as thousands do daily, and passes the request. The WAF reads the text of the search, recognizes the shape of a database command, and blocks it. The visitor gets an error page, and Cub's security team gets an entry in the log.\n\nAnother shopper searches for \"4-person tent\" on the same page, through the same port. The WAF reads that too, and lets it by.",
+          "followups": [
+            "What if the WAF blocks a genuine customer?",
+            "Should Cub also fix the search page's code?",
+            "What kind of control is a WAF, by timing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.web-application-firewall.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shop can't close its front door to keep thieves out, and an online store can't close its web port. So the one opening that must stay open is the one attackers use, and it often leads straight to the database with every customer's name, address, and order.\n\nA company that answers \"we have a firewall\" to that risk has protected the wrong thing. The theft arrives as ordinary web visits, so no alarm sounds, and the first sign may be customers reporting fraud. They bear the loss, and the company has to explain why its records of the attack show only normal traffic.",
+          "followups": [
+            "Where does the WAF sit relative to the DMZ?",
+            "How would a penetration test check for this?",
+            "What does input validation do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.web-application-firewall.card-plain": 1,
+        "isc-mitigation.web-application-firewall.card-example": 1,
+        "isc-mitigation.web-application-firewall.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.vulnerability-management-definition",
+      "hash": "4efebeaa8a43",
+      "answers": [
+        {
+          "id": "isc-mitigation.vulnerability-management-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Software ships with mistakes nobody has noticed yet. Every week some are found and published, and from that day both the defenders and the attackers know about them. It becomes a race.\n\nVulnerability management is how a company runs that race on purpose instead of by luck: keep looking for weak spots, decide which matter most, fix them, and look again. \"Ongoing\" is the important word. A clean result in March says nothing about a flaw announced in April. The goal isn't zero weaknesses, which no one achieves, but as few days as possible between \"known\" and \"fixed\".",
+          "followups": [
+            "What are the steps of the cycle?",
+            "How is a patch different from a compensating control?",
+            "How fast should a critical flaw be fixed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.vulnerability-management-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "A flaw in a popular file-transfer program is announced on May 1, with a patch the same day. Two companies run it.\n\nKodiak Co. scans every week. Its May 4 scan finds the flaw on two servers, the team ranks it first because the servers face the internet, and both are patched and rescanned by May 6. The window was open for **5 days**.\n\nPanda Industries scans once a year, in November. Nobody there knows it has the program. Attackers find it on June 10. The window had been open for **40 days**, and the break-in is how Panda learns that it runs the program at all.",
+          "followups": [
+            "What if no patch had been available?",
+            "Why did facing the internet raise the priority?",
+            "How would Panda find out what software it runs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.vulnerability-management-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The painful breaches are often the avoidable ones: the flaw was public, the fix was free, and nobody applied it. That is hard to explain to customers whose data was taken, to a regulator, or to an insurer deciding whether to pay.\n\nA one-time cleanup gives false comfort. The report from January says \"all critical items fixed\", management repeats it in July, and in between a dozen new flaws were published. An organization that can show a running process, with dates, knows its exposure today. One that can't is guessing, and so is anyone who relies on it.",
+          "followups": [
+            "What evidence shows that the process runs?",
+            "Who should accept the risk of an unfixed flaw?",
+            "How does a penetration test fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.vulnerability-management-definition.card-plain": 1,
+        "isc-mitigation.vulnerability-management-definition.card-example": 1,
+        "isc-mitigation.vulnerability-management-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.vulnerability-management-cycle",
+      "hash": "b0029d5eb68b",
+      "answers": [
+        {
+          "id": "isc-mitigation.vulnerability-management-cycle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Keeping an old building safe goes much the same way. First you need a list of the rooms (**discover**). Then you inspect each one (**scan**). You find 40 problems and can't fix them all today, so the frayed wire over the oil tank comes before the squeaky door (**prioritize**). You make the repair, or put up a barrier until you can (**remediate**). Then you go back and look, because \"it's been fixed\" and \"it's fixed\" aren't always the same (**verify**).\n\nAnd then around again, since buildings keep aging and software keeps changing. A room missing from the first list is never inspected at all.",
+          "followups": [
+            "What counts as a compensating control here?",
+            "How is severity measured?",
+            "What evidence shows that a fix worked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.vulnerability-management-cycle.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs one round of the cycle.\n\n1. **Discover:** the inventory lists 210 devices. A network sweep finds 214, and one of the extra four is an old test server.\n2. **Scan:** the test server has a critical flaw, and so does a printer controller.\n3. **Prioritize:** the server holds a copy of customer data, so it goes first.\n4. **Remediate:** the server is patched. The printer's maker has no patch, so Grizzly blocks it from the rest of the network.\n5. **Verify:** a rescan still shows the flaw on the server. The patch needed a restart. After the restart, the scan is clean.\n\nWithout step 1 the server would never have been scanned, and without step 5 it would have been marked done.",
+          "followups": [
+            "Which remediation did the printer get?",
+            "What if both flaws had the same score?",
+            "When should Grizzly start the next round?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.vulnerability-management-cycle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each step guards against a different way of fooling yourself. Skip **discover**, and the reports are clean because the weak machine isn't in them. Skip **prioritize**, and the team spends a month on easy, harmless items to bring the count down while the one dangerous flaw waits. Skip **verify**, and a patch that failed silently is recorded as a success.\n\nIn all three cases, management reads good news. Then comes a breach through a server nobody listed, or through one marked \"fixed\", and customers learn that the company's own records had been wrong for months.",
+          "followups": [
+            "Why do forgotten servers cause so many breaches?",
+            "What does an auditor test in this cycle?",
+            "How do deadlines by severity help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.vulnerability-management-cycle.card-plain": 1,
+        "isc-mitigation.vulnerability-management-cycle.card-example": 1,
+        "isc-mitigation.vulnerability-management-cycle.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.scan-vs-penetration-test",
+      "hash": "4de4b2416efe",
+      "answers": [
+        {
+          "id": "isc-mitigation.scan-vs-penetration-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One walks around the house with a checklist and notes that a window latch looks loose. The other climbs through the window and sees how far into the house it can get.\n\nA **scan** is the checklist. Software does it, it takes little effort, and it breaks nothing, so it can run every week. But it reports what *might* be a problem.\n\nA **penetration test** is the climb. Skilled people try the weak latch, then the inner door, then the safe. It shows what an attacker could really do, including by joining several small weaknesses together. It costs more and may disturb the systems, so it happens perhaps once a year.",
+          "followups": [
+            "What do black-box and white-box mean?",
+            "Can a scan give a false positive?",
+            "Which one should be done first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.scan-vs-penetration-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s monthly scan lists 60 possible weaknesses. Among them are an outdated web program, rated medium, and an old account that uses a common password, rated medium.\n\nIn October Bear hires testers. They use the outdated program to get onto the web server, find the old account there, sign in to the database with it, and copy a sample of customer records. It takes a day and a half.\n\nThe scan had listed both weaknesses, but separately, as two medium items far down a list. The penetration test showed that together they were a way to the customer data. Bear fixes both that week, and the next monthly scan checks that they stay fixed.",
+          "followups": [
+            "Who should perform a penetration test?",
+            "Why not run a penetration test every month?",
+            "How should Bear confirm the fixes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.scan-vs-penetration-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that confuses the two buys the wrong assurance. Hand a customer a scan report titled \"penetration test\", and they believe skilled people tried to break in and failed. Nobody tried.\n\nThe opposite mistake leaves long gaps. An annual penetration test describes one week in October. A flaw published in November sits unseen for eleven months if no scans run in between. The customer who trusted the certificate, and the CPA who relied on the report without asking what was actually done, both find that out after the breach.",
+          "followups": [
+            "What should a CPA ask about a test report?",
+            "What does \"intrusive\" mean in practice?",
+            "How often should scans run?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.scan-vs-penetration-test.card-plain": 1,
+        "isc-mitigation.scan-vs-penetration-test.card-example": 1,
+        "isc-mitigation.scan-vs-penetration-test.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.cve-vs-cvss",
+      "hash": "878a0fc15b14",
+      "answers": [
+        {
+          "id": "isc-mitigation.cve-vs-cvss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A **CVE** is a name tag. Before it, one vendor's \"mail server bug\" and another's \"remote access flaw\" might be the same thing, and nobody could be sure. With one agreed number for each flaw, everybody knows they are talking about the same one.\n\n**CVSS** is more like the grade on a storm. It says how bad this flaw could be, from 0 to 10, and the words Low, Medium, High, and Critical are just bands on that scale. 7.4 falls between 7.0 and 8.9, so it is High.\n\nThe first tells you *which* one. The second tells you *how bad*.",
+          "followups": [
+            "Does a high score always mean fix it first?",
+            "What does a score of 0.0 mean?",
+            "How do scores feed into patching deadlines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.cve-vs-cvss.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s scan report has two lines:\n\n| Identifier | Score | Severity |\n|---|---:|---|\n| CVE-A | 9.8 | Critical |\n| CVE-B | 6.5 | Medium |\n\n(Real ones carry a year and a number, such as CVE-2024-12345.)\n\nThe technician uses the **CVE** number to look up each flaw and find the vendor's patch for that exact problem. The **CVSS** score sets the order under Koala's policy, which gives critical items a few days and medium items longer.\n\nThen judgment comes in. CVE-A is on a training machine with no network connection, and CVE-B is on the public payment site. Koala fixes CVE-B first and records why.",
+          "followups": [
+            "Which severity band would 7.0 fall in?",
+            "Why does the system's importance matter as well?",
+            "Who should approve going against the policy's order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.cve-vs-cvss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A scan of a mid-sized company can return thousands of findings, and the staff can fix a few dozen a week. Without a common name, the same flaw gets logged three times under three descriptions, or a patch goes on for the wrong one. Without a common scale, whoever complains loudest gets served first.\n\nThe score has a trap of its own: it rates the flaw, not your company. A 9.8 on a machine that holds nothing may matter less than a 6.5 in front of the customer database. Teams that work strictly from the top of the list can leave the real door open while they polish the rest.",
+          "followups": [
+            "What else goes into prioritizing a flaw?",
+            "What does it mean to accept the risk?",
+            "What deadlines might a policy set by severity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.cve-vs-cvss.card-plain": 1,
+        "isc-mitigation.cve-vs-cvss.card-example": 1,
+        "isc-mitigation.cve-vs-cvss.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.credentialed-scan",
+      "hash": "673a397b6654",
+      "answers": [
+        {
+          "id": "isc-mitigation.credentialed-scan.card-plain.v1",
+          "preset": "card-plain",
+          "text": "From across the room, a doctor can see that you limp. A blood test shows what nobody could see from outside.\n\nAn **uncredentialed** scan looks from across the room. It sees what a computer shows to the network, which is also what a stranger would see. A **credentialed** scan signs in and reads which programs are installed and which updates are missing, so it finds much more and doesn't have to guess.\n\nTo do that, the scanner needs a login with wide rights on every machine it checks. Whoever steals that login gets in everywhere, so it has to be guarded like an administrator's.",
+          "followups": [
+            "Is there still a use for uncredentialed scans?",
+            "Why do credentialed scans give fewer false positives?",
+            "How should the scanner's password be stored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.credentialed-scan.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries scans the same 50 laptops twice.\n\nThe first scan has no login. It sees that the laptops offer almost nothing to the network and reports 3 minor items. The IT manager is pleased.\n\nThe second scan signs in. On 41 of the laptops it finds a two-year-old version of a PDF reader with a known critical flaw. The reader never listens on the network, so nothing outside could reveal it. But one emailed PDF would be enough to exploit it.\n\nNothing about the laptops changed between the two scans. Only the scanner's view did.",
+          "followups": [
+            "Which kind shows what outsiders can see?",
+            "How would Panda fix 41 laptops at once?",
+            "What if the scanner's login failed on some machines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.credentialed-scan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A nearly empty scan report can mean \"we are in good shape\" or \"we didn't look inside\", and the two read the same. A board that sees only the total will take it as good news, and unpatched machines stay that way until someone opens the wrong attachment.\n\nSo the question to ask of any clean report is how the scan was run. The other half is the scanner's own account. It has broad rights on every machine it touches, and a thief who gets that password has something better than any single flaw it was meant to find.",
+          "followups": [
+            "What controls protect a privileged account?",
+            "How should an auditor read a clean scan report?",
+            "What makes a finding a false positive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.credentialed-scan.card-plain": 1,
+        "isc-mitigation.credentialed-scan.card-example": 1,
+        "isc-mitigation.credentialed-scan.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.unpatched-critical-flaw",
+      "hash": "b2ac6c816add",
+      "answers": [
+        {
+          "id": "isc-mitigation.unpatched-critical-flaw.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lock on the back door was broken, the maker had already offered a free replacement, and for 45 days nobody fitted it. That is the first failure, and it is the one that let the thief in.\n\nThe second is in what the director says. An intrusion detection system is a smoke alarm. It can tell you there is a fire, but it doesn't put it out. Saying that the alarm \"should have prevented\" the fire means the director has been counting on protection that the company never owned.",
+          "followups": [
+            "How bad is a CVSS score of 9.2?",
+            "Would an IPS certainly have blocked this attack?",
+            "What could have protected the server before patching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.unpatched-critical-flaw.card-example.v1",
+          "preset": "card-example",
+          "text": "Compare how Kodiak Co. handles a similar case. A flaw scored 9.4 is announced, and the patch breaks Kodiak's shipping program in testing.\n\nPolicy says critical flaws must be dealt with in 7 days. On day 3 Kodiak can't patch yet, so it adds a **compensating control**: it blocks the affected port from the internet and sets the IPS to drop that exploit. The CIO approves the delay in writing. The corrected patch goes in on day 15, a rescan is clean, and the block comes off.\n\nKodiak ran unpatched for 15 days. But somebody knew, decided, and did something about it, and in the other company nobody did so for 45.",
+          "followups": [
+            "Why isn't an IPS alone enough for 45 days?",
+            "What evidence would show the flaw was closed?",
+            "Is applying a patch preventive or corrective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.unpatched-critical-flaw.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The director's sentence would lead to the wrong repair. If the company believes the IDS failed, it will buy a better IDS, and the next critical patch will wait 45 days as well.\n\nCustomers whose records were taken will ask a simple question: did you know? The flaw was public, it was rated critical, and the fix was available. That is about the hardest position from which to defend the company's care of their data. Getting the cause right points the money at the process that failed: finding critical flaws, setting a deadline, and checking that somebody met it.",
+          "followups": [
+            "What patching deadline would be reasonable for critical flaws?",
+            "Who should be told when a patch is overdue?",
+            "What is the IDS still good for here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.unpatched-critical-flaw.card-plain": 1,
+        "isc-mitigation.unpatched-critical-flaw.card-example": 1,
+        "isc-mitigation.unpatched-critical-flaw.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.defense-in-depth",
+      "hash": "c82f81426292",
+      "answers": [
+        {
+          "id": "isc-mitigation.defense-in-depth.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two copies of the same lock on one door look twice as safe. But whoever has learned to pick the first picks the second in the same way, a few seconds later.\n\nLayers help when they fail for *different* reasons. A thief who gets past the lock meets a dog. One who calms the dog finds a safe. Each needs another skill and more time, and leaves more chances to be noticed.\n\nSo the test isn't how many controls there are but this: if one is beaten, does the trick that beat it also beat the next?",
+          "followups": [
+            "Would a firewall from another vendor be better?",
+            "What are the usual layers, from outside to inside?",
+            "Can a policy count as a layer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.defense-in-depth.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has money for one more control and two proposals.\n\n**Proposal A:** a second firewall, same maker, same rules. An attacker who sends a poisoned email attachment never has to beat either firewall, because email is allowed through both.\n\n**Proposal B:** encryption of the customer database. The same attacker gets in with the same email, reaches the server, and copies the database files. What they have is unreadable without the key.\n\nGrizzly picks B. Its firewall, its staff training, and its encryption now each have to fail, separately, before a customer's data is exposed.",
+          "followups": [
+            "What if the attacker steals the encryption key?",
+            "When does a second identical firewall make sense?",
+            "Which type of control is staff training?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.defense-in-depth.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every control fails sometime: a flaw is found, a rule is mistyped, a person clicks. What decides whether that is an incident report or a disaster is what stands behind it.\n\nSpending on more of the same hides the danger, because the budget and the diagram both look impressive. Then one flaw in one product opens every \"layer\" on the same day. The customers whose records leak were told that the company had multiple lines of defense. In truth it had one, bought twice.",
+          "followups": [
+            "How do detective controls add to the layers?",
+            "What is the innermost layer?",
+            "How does segmentation add depth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.defense-in-depth.card-plain": 1,
+        "isc-mitigation.defense-in-depth.card-example": 1,
+        "isc-mitigation.defense-in-depth.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.control-type-classification",
+      "hash": "2d1ed7506047",
+      "answers": [
+        {
+          "id": "isc-mitigation.control-type-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what does the protecting. If it is something you could bump into, such as a wall, a guard, or a card reader on a door, it is **physical**. If software or a device setting does the work, it is **technical**. If it is a rule, a decision, or the way people are chosen and trained, it is **administrative**.\n\nA background check is a step in hiring, so it is about people. Splitting duties is one too: no machine is needed for a rule that the person who enters a bill can't approve it, even if software later enforces it.",
+          "followups": [
+            "Is a badge reader partly technical?",
+            "Where does security training belong?",
+            "Why use all three types together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.control-type-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow one contractor's first week at Polar Inc.\n\nBefore starting, the contractor signs the acceptable use policy and takes the security course. Both are **administrative**.\n\nAt the data center a guard checks their ID, and a camera records them going in. Both are **physical**.\n\nAt the keyboard the system asks for a password and a code, and lets them open only the project folder. Both are **technical**.\n\nOn Wednesday the contractor plugs in a USB drive. The policy forbids it (administrative), and the laptop refuses to read it (technical). It is the same goal, protected by two different types.",
+          "followups": [
+            "Which type is a visitor log at the front desk?",
+            "Which type is an intrusion detection system?",
+            "How does this differ from preventive, detective, and corrective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.control-type-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies tend to spend on the type they like. A technology firm buys excellent software and leaves the server room unlocked, and someone walks out with the drives. A bank with thick doors hires a systems administrator without checking their past.\n\nSorting controls into three types shows the empty column. It also points to the right repair: when staff keep sharing passwords, another firewall won't help, and a rule with training might. Without that sorting, a long list of controls can look complete while a whole route in, by the door, the network, or a person, has nothing on it.",
+          "followups": [
+            "Can one risk need all three types?",
+            "Who is responsible for administrative controls?",
+            "How do the types fit into defense in depth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.control-type-classification.card-plain": 1,
+        "isc-mitigation.control-type-classification.card-example": 1,
+        "isc-mitigation.control-type-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.least-privilege-vs-need-to-know",
+      "hash": "c5f797820446",
+      "answers": [
+        {
+          "id": "isc-mitigation.least-privilege-vs-need-to-know.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two separate questions about anyone's access: *how much can they do*, and *what can they see*.\n\nThe clerk works in the right system on the right invoices. What is held back is a power: they may enter, but not approve. That is **least privilege**, enough authority for the job and no more.\n\nThe accountant may have full power over a client's file, but only for their own clients. What is held back is the information itself. That is **need to know**: being trusted and senior isn't a reason to read something your work doesn't call for.",
+          "followups": [
+            "Can one rule serve both principles?",
+            "How does job role fit into this?",
+            "Do the principles apply to managers too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.least-privilege-vs-need-to-know.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co. a benefits specialist needs employees' health claims for the people in one plan.\n\nTwo requests come in. The specialist's manager asks that the specialist be able to *read* claims but not change them. That limits the level of access: **least privilege**.\n\nThen the CFO, who can open nearly everything in the accounting system, asks to see individual claims out of curiosity about costs. The answer is no: the CFO gets a report of totals. It isn't a question of rank or trust. The CFO's job doesn't need to know who had which treatment, so that is **need to know**.",
+          "followups": [
+            "What would least privilege say about the CFO's access?",
+            "Which access model could enforce both limits?",
+            "How often should these limits be reviewed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.least-privilege-vs-need-to-know.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Watching only one side leaves the other open. A company that carefully limits powers but lets every employee read everything has a payroll file that any curious colleague, or any thief with one stolen password, can copy. Read-only access is all a data thief wants.\n\nA company that hides information well but gives full rights inside each area has the opposite trouble: a clerk who sees only their own vendors can create one, enter its bill, and pay it. The first failure harms the people in the data. The second costs the company its cash.",
+          "followups": [
+            "How does segregation of duties relate to least privilege?",
+            "What happens when someone changes jobs?",
+            "What would an auditor look for in user access?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.least-privilege-vs-need-to-know.card-plain": 1,
+        "isc-mitigation.least-privilege-vs-need-to-know.card-example": 1,
+        "isc-mitigation.least-privilege-vs-need-to-know.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.allowlist-vs-denylist",
+      "hash": "3b9b209571e5",
+      "answers": [
+        {
+          "id": "isc-mitigation.allowlist-vs-denylist.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A nightclub can keep a list of troublemakers and let in everyone else, or keep a guest list and let in no one else. A troublemaker nobody has met yet walks past the first door and is stopped at the second.\n\nNew malware is that unknown troublemaker. The denylist has nothing on it, so in it goes. The allowlist doesn't have to recognize it as bad. It asks only \"are you on my list?\", and the answer is no.\n\nThe price is inconvenience. Every honest newcomer is stopped too, until someone adds them.",
+          "followups": [
+            "Which kind of list does antivirus software resemble?",
+            "Is whitelisting the same as allowlisting?",
+            "Where else is default deny used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.allowlist-vs-denylist.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. protects two groups of machines differently.\n\nIts 80 warehouse terminals run three programs and nothing else, ever. Bear puts those three on an **allowlist**. When a worker plugs in a USB drive with a never-seen piece of ransomware, the terminal refuses to run it, because it isn't one of the three.\n\nIts designers try new tools every week, and an allowlist would stop them daily. They have a **denylist** of known-bad programs. The same ransomware runs there, since nobody has reported it yet, and Bear has to rely on its other layers to catch it.",
+          "followups": [
+            "What other layers could protect the designers?",
+            "Who should approve additions to the allowlist?",
+            "What if the approved program itself has a flaw?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.allowlist-vs-denylist.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New malware appears faster than anyone can list it, so a denylist is always a step behind, and the first victims are the ones whose attack isn't on it yet. For a hospital's equipment or a store's payment terminals, being first can mean days without service or thousands of stolen card numbers.\n\nChoosing the other way without thought does harm as well. If every small tool takes a week to approve, people find ways around the list, on personal laptops nobody controls. So the choice should follow the machine: strict where the work is fixed, looser where it changes, with other controls to make up the difference.",
+          "followups": [
+            "How does allowlisting relate to zero trust?",
+            "Can email senders be allowlisted?",
+            "What should a firewall's last rule say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.allowlist-vs-denylist.card-plain": 1,
+        "isc-mitigation.allowlist-vs-denylist.card-example": 1,
+        "isc-mitigation.allowlist-vs-denylist.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.zero-trust-ideas",
+      "hash": "99c82b1109e6",
+      "answers": [
+        {
+          "id": "isc-mitigation.zero-trust-ideas.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most security used to rest on one question at the gate: are you one of us? Zero trust keeps asking, everywhere, and the three ideas are how.\n\n- Don't guess from where someone sits. Check who they are, what device they hold, and what they want, each time.\n- Say yes to as little as possible, for as short a time as possible.\n- Plan as if somebody bad already got in, because one day somebody will. Then the locked inner doors and the watching make sense, not just the front gate.\n\nThe first makes a break-in harder. The other two limit what it costs.",
+          "followups": [
+            "Can a company buy zero trust as a product?",
+            "Which controls carry out \"assume breach\"?",
+            "Does the user have to sign in every time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.zero-trust-ideas.card-example.v1",
+          "preset": "card-example",
+          "text": "An engineer at Kodiak Co. asks for the production database at 9 a.m. from the office.\n\n**Verify explicitly:** the system checks the engineer's identity with a security key, sees that the laptop is company-managed and up to date, and only then goes on. Being in the office earns nothing.\n\n**Least privilege:** the engineer gets read access to one table, for four hours.\n\n**Assume breach:** the database sits in its own segment, the data is encrypted, and the queries are logged and watched. When the engineer's account suddenly asks for the whole customer table, the session is cut off and security gets an alert, as if the account had been stolen. This time it had been.",
+          "followups": [
+            "What if the laptop had been out of date?",
+            "Which of the three ideas limited the damage most?",
+            "Which access model suits zero trust?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.zero-trust-ideas.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each idea answers a way in which companies lose data. Stolen passwords work because nobody looks past the password. Small break-ins become large ones because accounts can reach far more than their owners use. And intruders stay for months because everyone assumed that nobody was inside, so nobody looked.\n\nAdopt only the first, and a company has a strict front desk and an open interior. It may tell its customers that it \"runs zero trust\" after buying one product, while a single taken-over account can still reach everything. Those customers would be relying on a label.",
+          "followups": [
+            "How does segmentation limit a stolen account?",
+            "What does access for a minimum time look like?",
+            "How does this compare with castle and moat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.zero-trust-ideas.card-plain": 1,
+        "isc-mitigation.zero-trust-ideas.card-example": 1,
+        "isc-mitigation.zero-trust-ideas.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.zero-trust-vs-castle-and-moat",
+      "hash": "b74b2bcd9304",
+      "answers": [
+        {
+          "id": "isc-mitigation.zero-trust-vs-castle-and-moat.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a castle, the hard part is crossing the moat. Once across, you are assumed to be a friend, and you may wander into the kitchen, the armory, or the treasury.\n\nOld networks worked that way: strict at the edge, relaxed inside. It made sense when everyone and everything was in one building. Now staff work from home, the data sits with cloud providers, and one stolen password carries an enemy across the moat in a friend's clothes.\n\nZero trust stops asking which side of the moat you are on. Every door inside checks you too, and being at headquarters counts for nothing.",
+          "followups": [
+            "Does zero trust mean dropping the firewall?",
+            "What signals are checked besides the password?",
+            "Why did cloud services weaken the perimeter idea?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.zero-trust-vs-castle-and-moat.card-example.v1",
+          "preset": "card-example",
+          "text": "A thief gets one salesperson's password at Cub Co. and signs in through the VPN.\n\n*Castle and moat:* the thief is now \"inside\". The file server, the payroll share, and the test systems all trust the internal network, so they open. Three days later the thief has a copy of everything.\n\n*Zero trust:* the sign-in comes from a laptop the company doesn't manage, so most systems refuse it. The one that does answer shows the salesperson's own customers and nothing else, and the odd device raises an alert.\n\nA real salesperson at a desk in headquarters passes through the same checks that morning. Their laptop is healthy and managed, so they hardly notice.",
+          "followups": [
+            "What if the thief had stolen the laptop as well?",
+            "How would MFA have changed this story?",
+            "Is a VPN still needed under zero trust?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.zero-trust-vs-castle-and-moat.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Trusting the inside also means trusting every insider, every visitor's cable in a meeting room, and every infected machine that happens to sit there. Many large thefts have started small, at a supplier or a branch office, and grew because nothing inside asked a second question.\n\nThe older design gives management a misleading measure. They test the wall, the wall holds, and they report that the network is secure. The damage is decided by what happens *after* someone gets past it, which nobody tested. The customers in the database pay for that gap, whatever the wall cost.",
+          "followups": [
+            "What is lateral movement?",
+            "How would a tester show that the inside is open?",
+            "How does zero trust treat contractors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.zero-trust-vs-castle-and-moat.card-plain": 1,
+        "isc-mitigation.zero-trust-vs-castle-and-moat.card-example": 1,
+        "isc-mitigation.zero-trust-vs-castle-and-moat.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.acceptable-use-policy",
+      "hash": "c79f61fa57a9",
+      "answers": [
+        {
+          "id": "isc-mitigation.acceptable-use-policy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give someone a laptop, an email address, and a link to the company's systems, and you should tell them what they are for. An acceptable use policy is the house rules: what is fine, what isn't, and what happens if you ignore them.\n\nIt does two jobs. For most people it answers honest questions, such as \"may I check personal email at lunch?\" or \"may I install this?\" For the few who misuse things, it means nobody can say that they were never told. A rule that was written down, given out, and signed is one the company can enforce.",
+          "followups": [
+            "What sections does such a policy have?",
+            "Do contractors have to follow it?",
+            "What kind of control is a policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.acceptable-use-policy.card-example.v1",
+          "preset": "card-example",
+          "text": "A designer at Panda Industries installs a free file-sharing program to send large drawings, and customer files end up on a public server.\n\nPanda's acceptable use policy says that only approved software may be installed, that company data stays in approved systems, that use may be monitored, and that violations can lead to discipline. The designer signed it in January.\n\nSo Panda can act: it issues a written warning, and the policy points to the approved tool the designer should have used. A second firm in the same building has no policy. When the same thing happens there, the employee says, truthfully, \"Nobody told me\", and the manager has nothing to point to.",
+          "followups": [
+            "What technical control could have blocked the program?",
+            "How would Panda show that the designer agreed?",
+            "How often should the policy be updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.acceptable-use-policy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Technology can't block everything people might do, so part of the protection rests on them knowing the rules. When the rules live only in the IT manager's head, the employee who emails payroll to a home account may believe they are being diligent.\n\nThen the consequences spread. A dismissal is challenged because no rule was ever given out. A review of someone's email is disputed because they were never told that use may be monitored. And the customers whose data went to the home account were relying on safeguards that the company never told its own staff about.",
+          "followups": [
+            "Why must the policy mention monitoring?",
+            "How does training support the policy?",
+            "What would an auditor check about it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.acceptable-use-policy.card-plain": 1,
+        "isc-mitigation.acceptable-use-policy.card-example": 1,
+        "isc-mitigation.acceptable-use-policy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.acceptable-use-policy-contents",
+      "hash": "349c476c4790",
+      "answers": [
+        {
+          "id": "isc-mitigation.acceptable-use-policy-contents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The six sections are the six things a sensible person would ask on being handed a company laptop. Does this apply to me? What may I do with it? What must I never do? What am I supposed to look after? Are you watching? And what happens if I break a rule?\n\nLeave one out, and the policy has a hole exactly there. Rules with no scope let the contractor say that they weren't covered. Rules with no consequences are only advice. And watching people who were never told they might be watched leads to a different kind of trouble.",
+          "followups": [
+            "Who should approve the policy?",
+            "What personal use do companies usually allow?",
+            "Where do rules for personal phones belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.acceptable-use-policy-contents.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a two-page policy that says who may use its systems, for what, what is forbidden, and what discipline follows. A temp from an agency forwards a customer list to a personal account. Kodiak finds it by reading the temp's mailbox.\n\nTwo gaps show up at once:\n\n- **Scope** says \"employees\". The temp works for the agency, so did the policy bind them?\n- There is no **monitoring** section. The temp says that nobody ever mentioned that mail could be read.\n\nThe prohibited act itself was clearly described. Kodiak rewrites the scope to cover employees, contractors, and vendors, adds the notice, and has everyone sign again.",
+          "followups": [
+            "Which section tells staff to report incidents?",
+            "Would a technical control have stopped the email?",
+            "How can Kodiak show that everyone signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.acceptable-use-policy-contents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A policy is tested on its worst day, when someone has done damage and the company wants to act. That is when a missing section turns out to be expensive: discipline that can't be upheld, a contractor nobody can hold to the rules, or an employee with a fair complaint about being watched in secret.\n\nIt fails quietly before that as well. If security duties aren't spelled out, the person who notices a strange email deletes it and tells no one, and the attacker gets another day inside. Reporting suspected incidents takes one line in the document, and it may be the most useful one.",
+          "followups": [
+            "What should \"security responsibilities\" list?",
+            "Why notify people about monitoring?",
+            "How does an acceptable use policy support compliance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.acceptable-use-policy-contents.card-plain": 1,
+        "isc-mitigation.acceptable-use-policy-contents.card-example": 1,
+        "isc-mitigation.acceptable-use-policy-contents.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.byod-policy-responses",
+      "hash": "0c05043ecebc",
+      "answers": [
+        {
+          "id": "isc-mitigation.byod-policy-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When an employee reads work email on their own phone, company data lives on something the company doesn't own, didn't choose, and can't see. So the policy sets conditions: use your own phone if you like, but here is the deal.\n\nEach condition answers one thing that can go wrong. The phone may be lost, so what is on it must be scrambled, locked, and erasable from a distance. It may be years out of date and full of known holes, so old software isn't let in. And some game or free scanner on it may be nosy, so work data opens only in apps the company has checked.",
+          "followups": [
+            "Can the company erase my personal photos?",
+            "What does MDM do on a personal phone?",
+            "What if an employee refuses the conditions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.byod-policy-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people at Grizzly Inc. ask to use their own phones.\n\nThe first has a new phone with a passcode and encryption, and agrees to remote wipe. **Allowed.**\n\nThe second has a six-year-old phone that no longer gets updates. Grizzly's minimum operating system version is newer than anything it can run. **Refused** until it is replaced.\n\nThe third has a suitable phone but wants to open contracts in a free PDF app from an unknown maker. **Allowed**, but contracts open only in Grizzly's approved app, and the free one can't reach them.\n\nA month later the first phone is left on a train. Grizzly wipes it that evening. Whoever finds it has a locked, empty phone.",
+          "followups": [
+            "How would Grizzly check a phone's version?",
+            "What about data mixed with personal files?",
+            "What happens when one of them leaves Grizzly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.byod-policy-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People will read work email on their phones whether or not there is a policy. Without one, the company learns what was on a phone only after it is gone, from an employee trying to remember.\n\nMatch the wrong response to a risk, and it stays open. A strict passcode does nothing about an app that copies the contact list, and approved apps don't fix an operating system with a known flaw. The people exposed are the customers and coworkers in those messages, who never agreed to have their details carried around on a stranger's old phone.",
+          "followups": [
+            "What should employees be told about privacy?",
+            "How does containerization help?",
+            "Which risk is hardest to control on personal devices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.byod-policy-responses.card-plain": 1,
+        "isc-mitigation.byod-policy-responses.card-example": 1,
+        "isc-mitigation.byod-policy-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.byod-containerization",
+      "hash": "453c9322fb83",
+      "answers": [
+        {
+          "id": "isc-mitigation.byod-containerization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine lending a colleague a locked briefcase to keep in their house. The papers in it are yours. You can take the briefcase back, or destroy what is in it, without going through their drawers.\n\nA work container on a personal phone is that briefcase. Company email and files stay inside, under the company's rules, and can't be copied into the owner's own apps. The family photos are outside, where the company can't see or touch them.\n\nThat settles the usual argument. Staff don't want an employer who can erase their whole phone, and the employer doesn't need to. It needs to erase only what belongs to it.",
+          "followups": [
+            "How is a selective wipe different from a full wipe?",
+            "Can the company see my personal messages?",
+            "What if the phone itself is infected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.byod-containerization.card-example.v1",
+          "preset": "card-example",
+          "text": "A manager at Polar Inc. resigns and takes a job with a competitor. For three years they have used their own phone for work.\n\nThe work container holds 9,000 emails, a price list, and customer contacts. Outside it are 12,000 photos, a banking app, and years of family messages.\n\nOn the last day at 5 p.m., Polar sends a **selective wipe**. The container and everything in it is gone. The photos, the banking app, and the messages are untouched, and the manager keeps the phone.\n\nA colleague who was never given a container used the phone's ordinary mail app instead. For that one Polar must choose between erasing the whole phone and trusting the colleague to delete the mail.",
+          "followups": [
+            "What if the phone is offline when the wipe is sent?",
+            "Does this help if the phone is stolen?",
+            "What should the policy tell staff about wiping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.byod-containerization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When the only tool is \"erase the entire phone\", two bad things happen. Employees refuse to enroll, and then use their phones for work anyway, unseen. And when a phone goes missing, IT hesitates, because it may destroy someone's only photos of a child, and the company's data stays exposed while they argue.\n\nSeparation takes away the reason to refuse and the reason to wait. It also keeps company files from drifting into a personal cloud backup, where they would remain long after the person had left, out of reach of any policy.",
+          "followups": [
+            "How does MDM manage the container?",
+            "Which BYOD risks does a container not solve?",
+            "What privacy terms should the policy state?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.byod-containerization.card-plain": 1,
+        "isc-mitigation.byod-containerization.card-example": 1,
+        "isc-mitigation.byod-containerization.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.coso-cyber-erm-components",
+      "hash": "00ad3e65bce6",
+      "answers": [
+        {
+          "id": "isc-mitigation.coso-cyber-erm-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The five components are the questions a board would ask about any big risk, put in order.\n\n1. Who is in charge of this, and do our people take it seriously?\n2. How much of it are we willing to live with, given where we want to go?\n3. What could happen, how bad would it be, and what are we doing about it?\n4. Has anything changed since we last looked?\n5. Is the news getting to the people who need it?\n\nNothing in the list mentions firewalls. It is the way of running a company into which the firewalls fit, and it works the same for a flood, a lawsuit, or a hacker.",
+          "followups": [
+            "Which component covers choosing a risk response?",
+            "What is risk appetite?",
+            "How do these differ from the internal control components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.coso-cyber-erm-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries plans to sell through a mobile app.\n\n- The board gives a committee charge of cyber risk (**governance and culture**).\n- It decides that Panda will accept a few hours of downtime a year but no exposure of card data (**strategy and objective-setting**).\n- The team lists what could go wrong, ranks a leak of card data first, and hands card processing to a specialist (**performance**).\n- Six months later Panda buys a rival with its own app, so the team goes over the list again (**review and revision**).\n- Each quarter the committee reads one page on incidents and open risks (**information, communication, and reporting**).\n\nTake away the second step, and nobody could say whether the plan in the third was enough.",
+          "followups": [
+            "Which risk response is using a specialist processor?",
+            "What other changes should trigger a review?",
+            "What should a report to the board contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.coso-cyber-erm-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cyber risk often goes wrong between departments. The security team knows about a serious weakness, the finance team knows what an outage would cost, and the board knows how much loss it could bear, but the three never meet. So the weakness stays, and after the breach each can say it was somebody else's.\n\nA shared structure makes gaps visible. If no one has set an appetite, the security team is deciding alone how much of the shareholders' money to put at risk. If nothing flows upward, directors tell investors that the risk is under control because no one told them otherwise.",
+          "followups": [
+            "What happens when no risk appetite has been set?",
+            "Who approves accepting a serious cyber risk?",
+            "How does culture affect security in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.coso-cyber-erm-components.card-plain": 1,
+        "isc-mitigation.coso-cyber-erm-components.card-example": 1,
+        "isc-mitigation.coso-cyber-erm-components.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.coso-cyber-guide",
+      "hash": "fe98b0494502",
+      "answers": [
+        {
+          "id": "isc-mitigation.coso-cyber-guide.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Companies already know how to handle risk. They weigh a new market, insure a factory, and watch what customers owe. Then a computer problem comes along, and everyone points down the hall to the IT department.\n\nThe guide says not to do that. A break-in can stop sales, empty a bank account, and ruin a name, which makes it a business problem that happens to arrive by wire. So use the same method you use for the others: the board oversees it, somebody decides how much is acceptable, and it is weighed against the company's goals.",
+          "followups": [
+            "What are the five ERM components?",
+            "Is this guide about controls or about risk?",
+            "What does the board need to know about technology?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.coso-cyber-guide.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s IT manager asks for $400,000 to replace an old order system that can't be patched. The request goes into the IT budget, competes with new laptops, and is turned down.\n\nThe next year Grizzly treats it as a business risk. The question put to the board is a different one: if this system is attacked, no orders ship for about ten days. A day of orders is worth $300,000. Is the company willing to carry that?\n\nThe facts are the same. The directors compare a possible $3,000,000 of delayed sales with $400,000, check it against the risk appetite they have set, and approve the money.",
+          "followups": [
+            "What if the board had chosen to accept the risk?",
+            "Could insurance have been the answer instead?",
+            "Who should present cyber risk to the board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.coso-cyber-guide.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An IT department can see that a server is weak. It can't see, or decide, whether the company should stop selling online, buy insurance, or live with the danger. Leave the matter there, and those choices get made by default, usually by someone with no authority to make them.\n\nThe owners then learn of the risk by suffering it. After a serious breach, directors are asked what they knew and what they did. \"We left it to IT\" tells investors that one of the largest risks to their money had no one watching it at the level where it could be weighed.",
+          "followups": [
+            "How often should the board hear about cyber risk?",
+            "What does COSO say about risk appetite?",
+            "How does this guide relate to the Trust Services Criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.coso-cyber-guide.card-plain": 1,
+        "isc-mitigation.coso-cyber-guide.card-example": 1,
+        "isc-mitigation.coso-cyber-guide.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.erm-or-internal-control",
+      "hash": "5db2d7b7f6cb",
+      "answers": [
+        {
+          "id": "isc-mitigation.erm-or-internal-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "COSO wrote two frameworks, and each has five parts, so they blur together. What they are *for* tells them apart.\n\n**ERM** is about steering: which risks to take on the way to the company's goals. So its parts talk about governance, culture, strategy, and objectives.\n\n**Internal control** is about keeping to the road: making sure that operations, reports, and compliance come out as intended. So its parts are about control: the control environment, control activities, monitoring.\n\nA quick test: two of the internal control names have the word \"control\" in them. None of the ERM names does. \"Strategy\" and \"culture\" belong to ERM alone.",
+          "followups": [
+            "What are the other internal control components?",
+            "Which framework does the cyber risk guide use?",
+            "Do the two frameworks overlap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.erm-or-internal-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s directors and its auditor both cite \"COSO\" in the same meeting and mean different things.\n\nThe directors are deciding whether to launch a customer app at all, given how much cyber risk they will tolerate. They are working in **ERM**, under strategy and objective-setting.\n\nThe auditor is testing whether access to the app's database is approved before it is granted. That is **internal control**, a control activity.\n\nIf the directors settle only the auditor's question, they will have a well-guarded app that perhaps should never have been built. If they settle only their own, they will have a sound strategy and a database anyone can open.",
+          "followups": [
+            "Which framework do the Trust Services Criteria restate?",
+            "Where does risk assessment belong?",
+            "Which component covers board oversight of cyber risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.erm-or-internal-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The Trust Services Criteria are built on the internal control framework, and COSO's cyber risk guide is built on ERM. Mix them up, and a company measures itself with the wrong ruler.\n\nA management team that has ticked off control activities and monitoring may tell its board that cyber risk is \"managed under COSO\". But nobody has asked how much of that risk the company wants, or whether a new product is worth it. The reverse happens too: a fine risk strategy is presented to a customer who asked for evidence that the controls work. In both cases someone relies on an answer to a question they didn't ask.",
+          "followups": [
+            "How many principles does the internal control framework have?",
+            "Does a company need both frameworks?",
+            "Which framework names the five risk responses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.erm-or-internal-control.card-plain": 1,
+        "isc-mitigation.erm-or-internal-control.card-example": 1,
+        "isc-mitigation.erm-or-internal-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.coso-risk-responses",
+      "hash": "ae378066a24e",
+      "answers": [
+        {
+          "id": "isc-mitigation.coso-risk-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say your street sometimes floods. You can live with it (**accept**), move away (**avoid**), build a wall (**reduce**), or buy insurance so that someone else pays part of the bill (**share**). You might even buy the cheap house next door *because* others fear the water, and make money on it (**pursue**).\n\nThe insurer's check helps with the bill, but it is still your living room that is wet. In the same way, a company that insures against a data breach, or hires someone to hold the data, still answers to its customers.",
+          "followups": [
+            "When is accepting a risk reasonable?",
+            "What do \"mitigate\" and \"transfer\" correspond to?",
+            "Can a company use several responses at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.coso-risk-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. goes through its list of cyber risks.\n\n- An old, low-rated flaw on a machine in the training room: leave it. **Accept.**\n- A plan to store customers' passport scans: drop the feature. **Avoid.**\n- Stolen staff passwords: add multi-factor authentication. **Reduce.**\n- The cost of a large breach: buy a cyber policy that covers up to $2 million. **Share.**\n- A new app that collects customer data, expected to double online sales: launch it, knowing that the risk goes up. **Pursue.**\n\nLater a breach costs Koala $3 million. The insurer pays $2 million. Koala bears the rest, and it is Koala whose customers want an explanation.",
+          "followups": [
+            "Is outsourcing also a form of sharing?",
+            "What decides whether a risk can be accepted?",
+            "Who should approve pursuing a risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.coso-risk-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word people get wrong is *share*. After buying a policy or moving to an outside provider, managers sometimes strike the risk off the list as if it had left the building. They cut the controls, the breach comes, and the insurer covers part of the money and none of the lost customers.\n\nNaming the choice has another use. A risk nobody has dealt with looks just like one that was accepted, until someone asks who accepted it. Writing down \"accept\" with a name beside it turns neglect into a decision, which can be questioned and changed.",
+          "followups": [
+            "How does risk appetite guide the choice?",
+            "What should be recorded when a risk is accepted?",
+            "Why do many policies leave out \"pursue\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.coso-risk-responses.card-plain": 1,
+        "isc-mitigation.coso-risk-responses.card-example": 1,
+        "isc-mitigation.coso-risk-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.control-timing-classification",
+      "hash": "497f5a312910",
+      "answers": [
+        {
+          "id": "isc-mitigation.control-timing-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Place each control on a timeline of something going wrong.\n\n*Before:* training makes the person less likely to click, and encryption means that a stolen file is useless. *While or after:* a log stops nothing, but it shows what happened. *Afterward, to put things right:* quarantine locks the infected file away, and a patch repairs the hole.\n\nPatches feel like prevention, since you apply them so that you won't be attacked. But look at what the patch does. The flaw is already there, a mistake in the software, and the patch corrects it. That is why it is classed as corrective, even though being early also keeps attackers out.",
+          "followups": [
+            "Can one control belong to two groups?",
+            "Why is encryption preventive and not corrective?",
+            "Does an unread log still count as detective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.control-timing-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow one bad email through Cub Co.\n\nA phishing message arrives. Most staff have had training and delete it (**preventive**). One clicks, and malware lands on a laptop. The malware tries to read the customer file, which is encrypted, so it gets nonsense (**preventive**).\n\nThat night a review of the logs shows the laptop calling an unknown address (**detective**). Security quarantines the file it finds there (**corrective**). It turns out that the malware used a flaw in the laptop's browser, so IT patches the browser everywhere (**corrective**).\n\nThe two corrective steps did different things: one cleaned up this laptop, and the other fixed the weakness that let the trouble in.",
+          "followups": [
+            "What if the browser had been patched a month earlier?",
+            "Which control would have caught this sooner?",
+            "Is restoring from backup corrective too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.control-timing-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can own thirty controls and still be lopsided. Firms that put everything into prevention find out about a break-in from a customer or the police, months late, because nothing was looking. Firms that only watch and never plan to repair know precisely how they are being robbed and can't stop it or recover.\n\nSorting controls by when they act shows which stage is empty. It also keeps promises honest: a manager who calls logging \"protection\" has told the board that something will be stopped, when at best it will be noticed.",
+          "followups": [
+            "Which stage do companies most often neglect?",
+            "What makes a corrective control work well?",
+            "How do these types map onto defense in depth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.control-timing-classification.card-plain": 1,
+        "isc-mitigation.control-timing-classification.card-example": 1,
+        "isc-mitigation.control-timing-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.detection-prevention-timing",
+      "hash": "8fb9968ea000",
+      "answers": [
+        {
+          "id": "isc-mitigation.detection-prevention-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask of each one: does it stop the thing, notice the thing, or clean up after it?\n\nAn IDS notices. An IPS stops, because it stands in the path and can drop the traffic. One letter apart, and they land in different groups. Restoring a backup does nothing about the attack itself; it gets you back to work afterward. Hardening happens long before anyone attacks: you take away what they could have used, so it belongs with prevention.",
+          "followups": [
+            "Where does a firewall fit?",
+            "Is making the backup also corrective?",
+            "What if an IPS is set only to alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.detection-prevention-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Ransomware reaches Kodiak Co. on a Tuesday.\n\n1. It tries an old file-sharing service on the accounting server. **Hardening** had removed that service, so this route fails.\n2. It tries a known exploit on the mail server. The **IPS** drops it.\n3. It gets onto the design server through a route nobody had thought of. The **IDS** sees unusual traffic from that server and alerts the team, which unplugs it.\n4. The drawings on that server are already scrambled, so Kodiak **restores the backup** from Monday night and loses one morning's work.\n\nThe first two kept things from happening, the third told someone, and the fourth undid the damage.",
+          "followups": [
+            "Which type is unplugging the server?",
+            "What if Monday's backup had been encrypted too?",
+            "Why did the IPS miss the third attempt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.detection-prevention-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each type covers for the failure of the one before. Prevention stops most attacks, detection shortens the ones that get by, and correction decides whether the business opens on Monday.\n\nPut a control in the wrong group, and a stage is empty without anyone noticing. A company that counts its IDS as prevention has nothing in the way of the attack. One that counts its backups as protection may skip hardening, and restore the same server again and again to the same weak state, with customers waiting each time.",
+          "followups": [
+            "Which of the four acts fastest during an attack?",
+            "Why should backups be kept offline?",
+            "How would an auditor test each type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.detection-prevention-timing.card-plain": 1,
+        "isc-mitigation.detection-prevention-timing.card-example": 1,
+        "isc-mitigation.detection-prevention-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.anti-malware-control-type",
+      "hash": "f091f5da7837",
+      "answers": [
+        {
+          "id": "isc-mitigation.anti-malware-control-type.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most controls act at one moment. This one acts at three.\n\nWhen a file arrives, the software checks it and refuses to run it if it knows that the file is bad: that is *before*. It also searches what is already on the machine and finds things that slipped in earlier: that is *during or after*. And when it finds one, it locks the file away where it can't do more harm, which is putting things right *afterward*.\n\nSo there is no single correct label for the product. There is one for each thing it does, and the right one depends on which moment you are looking at.",
+          "followups": [
+            "What is its main purpose in most scenarios?",
+            "Does it work against brand-new malware?",
+            "What other controls play more than one role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.anti-malware-control-type.card-example.v1",
+          "preset": "card-example",
+          "text": "Three things happen at Panda Industries in one day, all handled by the same program.\n\nAt 9:00 a clerk downloads a file with well-known malware. The program recognizes it and won't let it open. In that moment it is **preventive**.\n\nAt noon the weekly scan of a designer's laptop finds a password-stealing program that has been there since last month, before it was on any list. That is **detective**.\n\nAt 12:01 it moves the file into quarantine, so that it can't run again. That is **corrective**.\n\nAn auditor who asks \"how does Panda find infections already on its machines?\" is asking about the noon event, so for that purpose the control is detective.",
+          "followups": [
+            "What should Panda do about the stolen passwords?",
+            "Why wasn't the program caught last month?",
+            "How does EDR go further than this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.anti-malware-control-type.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because it seems to do everything, companies lean on it for everything. But each role has its own way of failing. Prevention depends on current signatures, detection depends on scans that actually run, and quarantine depends on the software being allowed to act and not merely warn.\n\nA laptop where the updates stopped in spring still shows the program's icon in the corner. Its owner believes all three jobs are being done, and perhaps none is. Knowing the three roles tells an auditor to test three things. Seeing that it is installed tests none of them, and the customers' data on that laptop depends on the difference.",
+          "followups": [
+            "How would an auditor test each role?",
+            "What backs this control up when it fails?",
+            "Which kind of detection relies on signatures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.anti-malware-control-type.card-plain": 1,
+        "isc-mitigation.anti-malware-control-type.card-example": 1,
+        "isc-mitigation.anti-malware-control-type.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.siem-correlation",
+      "hash": "2ddced294047",
+      "answers": [
+        {
+          "id": "isc-mitigation.siem-correlation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three neighbors each notice something small. One saw a strange van. One heard a dog bark at midnight. One found a gate open. None would call the police. Put the three in one room, and they realize that somebody was robbed.\n\nEach system in a company keeps its own diary: the firewall, the mail server, the payroll program. A SIEM collects the diaries, puts them in the same format, and reads them side by side, looking for entries that together tell a story. When it finds one, it raises its hand. Somebody still has to answer.",
+          "followups": [
+            "What kinds of events do logs record?",
+            "Who writes the rules that link events?",
+            "How does a SIEM differ from an IDS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.siem-correlation.card-example.v1",
+          "preset": "card-example",
+          "text": "Four entries from one evening at Polar Inc.:\n\n| Time | System | Event |\n|---|---|---|\n| 6:40 | Badge reader | The controller leaves the building |\n| 7:15 | Sign-in server | The controller signs in at an office computer |\n| 7:20 | Payment system | A new vendor is created |\n| 7:31 | Payment system | The new vendor is paid $48,000 |\n\nEach line is normal in its own log: people leave, sign in, add vendors, and pay them. The SIEM has a rule that no one should sign in at the office after badging out, and it sees the money moving right after. It raises an alert at 7:32, and the bank is reached in time to hold the transfer.",
+          "followups": [
+            "What if the clocks on these systems disagreed?",
+            "What kind of control is this alert?",
+            "How else could the payment have been prevented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.siem-correlation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investigators often find that the evidence was there all along, spread over five logs that nobody compared. The intruder was visible for months, one unremarkable line at a time.\n\nBuying the system doesn't fix that by itself. If alerts go to a mailbox no one opens, the company has paid for a very complete record of its own robbery. That is worse in one respect: management can no longer say that it couldn't have known. Customers will ask why an alert on the 3rd was first read on the 28th.",
+          "followups": [
+            "How do you keep analysts from drowning in alerts?",
+            "What would an auditor test about a SIEM?",
+            "Why is it detective rather than preventive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.siem-correlation.card-plain": 1,
+        "isc-mitigation.siem-correlation.card-example": 1,
+        "isc-mitigation.siem-correlation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.trustworthy-logs",
+      "hash": "35eef061fb60",
+      "answers": [
+        {
+          "id": "isc-mitigation.trustworthy-logs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A log is a witness, and a witness is worth something only if you can believe them.\n\nFirst, their watch must be right. If one system's clock runs an hour behind, you can't tell whether the password was changed before or after the money moved. Second, nobody involved can have edited their statement, so the record goes at once to a place that the people it describes can't touch. Third, they must still be around when you ask. A break-in found in November may have started in March, and a log that was erased after 30 days can't tell you about it.",
+          "followups": [
+            "Why do attackers go after local logs first?",
+            "How long should logs be kept?",
+            "Who should have access to the central store?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.trustworthy-logs.card-example.v1",
+          "preset": "card-example",
+          "text": "A database administrator at Grizzly Inc. looks up coworkers' salaries at night and then deletes the entries from the database's own log.\n\nThe deletion achieves nothing. Every entry was copied to a central server the moment it was written, and administrators of the database have no rights there. The clocks all follow one time source, so the lookup at 23:14 lines up with the administrator's VPN sign-in at 23:09. And Grizzly keeps a year of logs, so when a colleague complains five months later, the evidence is still there.\n\nHad logs stayed on the database server, the investigation would have ended with a gap in the record and no name.",
+          "followups": [
+            "What if the administrator had used a shared account?",
+            "Would a SIEM have noticed this at the time?",
+            "Who should review what administrators do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.trustworthy-logs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After a breach, the first questions are what was taken and whose it was. With poor logs a company can't answer. It may have to assume the worst and tell every customer, or guess low and leave some people exposed without a warning.\n\nThe same records decide what happens to individuals. An employee accused of misuse deserves better evidence than a file their accuser could have edited. An auditor who relies on a log to test a control needs to know that the person being tested couldn't change it, or the test proves only that somebody tidied up well.",
+          "followups": [
+            "How would you check that logs can't be altered?",
+            "What does accountability have to do with logs?",
+            "How does a SIEM use synchronized time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.trustworthy-logs.card-plain": 1,
+        "isc-mitigation.trustworthy-logs.card-example": 1,
+        "isc-mitigation.trustworthy-logs.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.access-control-chain",
+      "hash": "b4eddde584f4",
+      "answers": [
+        {
+          "id": "isc-mitigation.access-control-chain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Checking in for a flight shows all four. You say your name (**identification**). Saying it proves nothing, so you hand over your passport (**authentication**). The boarding pass then says which plane and which seat are yours, not that you may walk into the cockpit (**authorization**). And the airline keeps a record that you, not merely \"a passenger\", boarded at gate 12 (**accountability**).\n\nThe order matters. Nobody can decide what you may do until they are sure who you are, and the record at the end is worth something only if the first step pointed to one person.",
+          "followups": [
+            "Which link does a shared account break?",
+            "Is a username ever enough on its own?",
+            "Which link do DAC, RBAC, and MAC belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.access-control-chain.card-example.v1",
+          "preset": "card-example",
+          "text": "A payroll clerk at Koala Co. starts the day.\n\n- Types the ID `clerk07`: **identification**.\n- Enters a password, then a code from an authenticator app: **authentication**.\n- Opens the hours screen, then tries the bonus screen and is refused: **authorization**. The system knows exactly who is asking, and the answer is still no.\n- Changes one employee's hours from 38 to 40. The log records `clerk07`, the time, the old value, and the new one: **accountability**.\n\nIn June that employee's hours are questioned. The log leads to one person, who has the signed timesheet. Without the last link, Koala would know only that the number had changed.",
+          "followups": [
+            "What would happen if `clerk07` were used by three people?",
+            "Which link does a stolen password attack?",
+            "How should the refusal be logged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.access-control-chain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When something goes wrong, the link that failed tells you what to repair. A stranger using a real password is a failure of authentication, so stronger factors help. An employee signed in properly who can see the whole payroll is a failure of authorization, and no extra code or fingerprint will fix it.\n\nCompanies often buy the wrong cure because \"access\" sounds like one thing. They add another sign-in step, staff grumble, and the clerk can still pay a vendor they created. The money goes out through the link that nobody looked at.",
+          "followups": [
+            "How would an auditor test each link?",
+            "What are the authentication factors?",
+            "What does least privilege have to do with authorization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.access-control-chain.card-plain": 1,
+        "isc-mitigation.access-control-chain.card-example": 1,
+        "isc-mitigation.access-control-chain.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.authentication-factors",
+      "hash": "f4d7e49d5988",
+      "answers": [
+        {
+          "id": "isc-mitigation.authentication-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are only three ways to show that you are you. Say something only you should know, like a password. Show something only you should hold, like a card. Or be measured, like a fingerprint.\n\nEach fails differently. A secret can be guessed, or coaxed out of you, and you won't notice that it's gone. An object can be stolen, but you will notice when it is. Your body can't be left in a taxi, but you can't get a new fingerprint if a copy of yours leaks. That is why combining two *kinds* works so well: a thief has to succeed in two unrelated ways.",
+          "followups": [
+            "Which factor is a one-time code from an app?",
+            "What makes a combination multi-factor?",
+            "How is the accuracy of biometrics measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.authentication-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sorts what its staff use to sign in:\n\n- The cashier's 4-digit PIN: **know**.\n- \"What was your first pet's name?\" on the help desk's list: **know**. It is also on the pet owner's social media.\n- The driver's badge with a chip: **have**.\n- The code from the app on the controller's phone: **have**, because what it proves is possession of the phone, even though the code is typed in like a password.\n- The palm reader at the vault: **are**.\n\nThe fourth one catches people. Typing a number doesn't make it something you know. Nobody memorized that code, and in 30 seconds it will be useless.",
+          "followups": [
+            "Which of these could be combined into MFA?",
+            "Is a digital certificate something you have?",
+            "Why are security questions weak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.authentication-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The category tells you how a control will fail, so it tells you what to add. If staff keep falling for fake emails, a longer password is more of the same category, and it will be typed into the fake page as well. A key they must hold changes the attacker's problem.\n\nIt matters for recovery as well. A leaked password is changed in a minute, and a lost card is canceled. A stolen file of fingerprints can't be reissued, so the people in it carry that loss for life. A company that collects biometrics takes on a duty to those people that it doesn't have with a PIN.",
+          "followups": [
+            "Which factors resist phishing?",
+            "What is SIM swapping?",
+            "Should every system require more than one factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.authentication-factors.card-plain": 1,
+        "isc-mitigation.authentication-factors.card-example": 1,
+        "isc-mitigation.authentication-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.mfa-different-categories",
+      "hash": "60b63e8466be",
+      "answers": [
+        {
+          "id": "isc-mitigation.mfa-different-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two locks help only if they need two different keys. A thief who tricks you into telling your password can trick you into telling your PIN in the same phone call. Both are secrets in your head, so both leak in the same way.\n\nA card and a PIN are different. Someone who learns the PIN still has no card. Someone who finds the card doesn't know the PIN. To get in, they need two separate crimes.\n\nSo count the *kinds*, not the steps. Two scans of your body are one kind. Three passwords in a row are still one kind.",
+          "followups": [
+            "Is a password plus a security question MFA?",
+            "Is a one-time code something you have?",
+            "Are all MFA combinations equally strong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.mfa-different-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s insurer asks whether its payroll system uses MFA. The IT manager says yes: staff enter a password and then answer \"What city were you born in?\"\n\nThe insurer says no. Both are **something you know**, and a single fake sign-in page would collect both.\n\nCub changes the second step to a code from an app on the employee's phone, which is **something you have**. In April someone at Cub does type a password into a fake page. The next day the thief tries it on payroll, is asked for the current code, and has no phone to read it from.\n\nThe old setup had just as many steps, and the thief would have been in.",
+          "followups": [
+            "What if the fake page had asked for the code too?",
+            "Would a password and a fingerprint count?",
+            "Which systems should get MFA first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.mfa-different-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We have two-step sign-in\" can be true and still leave a company open to one stolen secret. The person who fills in the insurer's form or the customer's questionnaire writes \"MFA: yes\" in good faith, and others rely on it.\n\nThen one convincing email collects both answers, and the payroll of 300 people goes to new bank accounts. The employees aren't paid on Friday. The customer learns that what they were told wasn't so, and the insurer may question the claim, because the policy was priced on a protection that didn't exist.",
+          "followups": [
+            "How would an auditor verify that MFA is in place?",
+            "What is phishing-resistant MFA?",
+            "Why pair single sign-on with MFA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.mfa-different-categories.card-plain": 1,
+        "isc-mitigation.mfa-different-categories.card-example": 1,
+        "isc-mitigation.mfa-different-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.single-sign-on",
+      "hash": "7b3fe4f811d2",
+      "answers": [
+        {
+          "id": "isc-mitigation.single-sign-on.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Twelve keys on a ring are a nuisance, so people label them, copy them, and leave them under the mat. One master key is easier to look after, and people do look after it. But if it is lost, every door is open.\n\nWith SSO you sign in once in the morning, and the email, the calendar, the expense tool, and the ledger all accept that. People who have one password to remember are less likely to reuse a weak one or write it on a note. The danger has been gathered into a single place, so that place deserves the best lock you have: a second factor.",
+          "followups": [
+            "Does SSO decide what I can do in each application?",
+            "Which second factor is strongest here?",
+            "How does SSO help when an employee leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.single-sign-on.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s staff have eight work applications.\n\n*Before SSO:* one accountant uses \"Kodiak2\" for all eight. The training website is hacked, the password leaks, and seven other systems are open too. Nobody knows that, since each keeps its own accounts.\n\n*With SSO and nothing else:* the accountant has one strong password. A fake email gets it, and all eight open for the thief at once.\n\n*With SSO and a security key:* the same fake email gets the same password. The thief is asked for the key, doesn't have it, and opens nothing.\n\nWhen the accountant leaves in June, IT turns off one account, and all eight close together.",
+          "followups": [
+            "Is SSO itself an authentication factor?",
+            "Would a text message code be enough here?",
+            "Which application might need an extra check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.single-sign-on.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Too many passwords make people careless, and carelessness is what attackers count on. So SSO makes most companies safer, and it cuts the calls to the help desk as well.\n\nPut in without a second factor, though, it changes the size of the accident. A stolen login used to cost one application. Now it costs the mail, the files, the customer list, and the payment system in one evening. The same goes for the system that grants the sign-in: if that is badly run, every application behind it inherits the problem, along with every customer whose data sits in one of them.",
+          "followups": [
+            "What should an auditor check about an SSO system?",
+            "How does single sign-on affect accountability?",
+            "How should failed SSO sign-ins be handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.single-sign-on.card-plain": 1,
+        "isc-mitigation.single-sign-on.card-example": 1,
+        "isc-mitigation.single-sign-on.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.biometric-error-rates",
+      "hash": "27706091daf0",
+      "answers": [
+        {
+          "id": "isc-mitigation.biometric-error-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fingerprint reader never says \"yes, that's exactly the same finger\". It says \"close enough\", and someone has to choose how close is enough.\n\nSo it can be wrong in two ways: letting a stranger in, or turning an employee away. Set it to be strict, and fewer strangers get by, but more staff are left at the door. Set it to be easy, and the reverse happens.\n\nAs one error falls, the other rises, and at some setting they meet. That meeting point is a fair way to compare two readers: the one where they meet at a lower error is simply better at telling people apart.",
+          "followups": [
+            "Which error is worse for a data center?",
+            "Can the sensitivity be adjusted?",
+            "Is biometrics alone multi-factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.biometric-error-rates.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **False acceptance: strangers let in.** Compare them with everyone who should have been refused, the unauthorized tries: 10 ÷ 1,000 = **1%**.\n2. **False rejection: staff kept out.** Compare them with everyone who should have been admitted, the authorized tries: 20 ÷ 500 = **4%**.\n3. **Crossover error rate.** This isn't something these counts give you. It is the error rate at the setting where the two are equal. Here they are 1% and 4%, so this reader isn't at that setting: it is on the strict side.\n\nThe usual slip is to divide both by all the attempts, 1,000 + 500 = 1,500. Each error can happen to only one group, so each has its own denominator. The other slip is to swap the names: *acceptance* is the one that lets the wrong person in.",
+          "followups": [
+            "What happens to both rates if the reader is loosened?",
+            "Which of two readers is better, by crossover rate?",
+            "When would a company prefer a strict setting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.biometric-error-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two mistakes hurt different people. A false acceptance lets a stranger into the server room, and it is silent: nobody complains about being let in. A false rejection is loud, with a line of employees at the door at 8:55 and a guard who starts waving people through.\n\nThat second effect is why a strict reader can end up less safe than it looks. A buyer who hears only \"just 1% of strangers get in\" hasn't been told how often it stops staff, or that the seller chose the setting which made the first number look good. The crossover rate gives one figure to compare that no setting can flatter.",
+          "followups": [
+            "Which error matters more for a phone unlock?",
+            "What second factor could back up the reader?",
+            "What should staff do when wrongly refused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.biometric-error-rates.card-plain": 1,
+        "isc-mitigation.biometric-error-rates.card-steps": 1,
+        "isc-mitigation.biometric-error-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.shared-accounts",
+      "hash": "aea72948768e",
+      "answers": [
+        {
+          "id": "isc-mitigation.shared-accounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If four people share one signature, the signature tells you nothing. The log says \"warehouse\" deleted the record, and four people can each say, honestly or not, \"It wasn't me.\"\n\nThe other links still hold. The shared ID was entered, the password was right, and the action was allowed. What is lost is the last step, tying the act to a human being.\n\nSome systems come with one built-in account that can't be split. Then the trick is to put the sign-out sheet *around* it: whoever wants the password asks a vault under their own name, and the password is changed when they are done.",
+          "followups": [
+            "Why change the password after each use?",
+            "What else goes wrong with shared passwords?",
+            "Which CC6 criterion covers shared logins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.shared-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Five technicians at Panda Industries know the password of the router's built-in \"admin\" account. One night a firewall rule is changed, and the next morning customers can't order. The log says \"admin, 1:12 a.m.\" Five people, no answer.\n\nPanda can't delete the account, so it puts the password in a vault. A technician now checks it out under their own ID, uses it, and checks it in, and the vault then sets a new one.\n\nIn August another rule is changed at 2:40 a.m. The router's log still says only \"admin\". The vault's log says who had the password from 2:31 to 2:55. Now there is one person to ask, and it turns out they had an approved change request.",
+          "followups": [
+            "What if two people had the password at once?",
+            "How does the vault help when a technician leaves?",
+            "What would an auditor test here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.shared-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Money goes missing from a till used by three people, and the honest two are under the same suspicion as the thief. That is the human cost of a shared login. The thief usually knows it, and may have waited for exactly that cover.\n\nFor the business, it takes away the evidence that other controls rely on. An auditor asks who approved a payment, and \"accounts\" is no answer, so an approval that may well have happened can't be shown. And when one of the sharers leaves on bad terms, they still know a working password, since nobody wanted to change it for everyone.",
+          "followups": [
+            "Can cashiers share a register without sharing a login?",
+            "How do logs support accountability?",
+            "When is a shared account allowed at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.shared-accounts.card-plain": 1,
+        "isc-mitigation.shared-accounts.card-example": 1,
+        "isc-mitigation.shared-accounts.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.phishing-resistant-mfa",
+      "hash": "6b674bb7198e",
+      "answers": [
+        {
+          "id": "isc-mitigation.phishing-resistant-mfa.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A code is a secret you read out. Read it to the right door, and it opens. Read it to a fake door, and a thief runs to the real one and says it there, within seconds. The code works, because a code doesn't know who heard it.\n\nA security key isn't read out. It holds its own private half of a secret and checks *who is asking*. The genuine site gets an answer, and a look-alike gets silence. You may be completely fooled by the page, but the key isn't looking at the logo or the colors. It is looking at the address.",
+          "followups": [
+            "What is number matching?",
+            "Is an authenticator app still better than text messages?",
+            "Do passkeys work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.phishing-resistant-mfa.card-example.v1",
+          "preset": "card-example",
+          "text": "The same fake page is sent to two people at Grizzly Inc.\n\nThe sales manager uses an authenticator app. They enter the password, then the code. The fake page passes both to the real site at once, and the attacker is signed in as the sales manager.\n\nThe treasurer has a FIDO2 key. They enter the password too, being just as convinced. The page asks for the key, they touch it, and nothing happens: the key was registered with Grizzly's real site, and this address is another one. The attacker has a password and no way to use it.\n\nNeither person noticed anything wrong. Only one of them needed to.",
+          "followups": [
+            "Who at a company should get security keys first?",
+            "How do smart cards achieve the same thing?",
+            "What should the sales manager do now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.phishing-resistant-mfa.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies turned on MFA and considered phishing solved. Attackers adjusted: kits that pass codes along in real time are sold ready to use, and somebody woken at 3 a.m. by the thirtieth approval request may press \"yes\" to make it stop.\n\nWhat follows is often a payment. The attacker, signed in as the treasurer, reads the mail for a week and then sends one believable instruction to change a supplier's bank account. The company loses the money, the supplier isn't paid, and the log shows a proper two-factor sign-in, which makes the theft hard to spot and awkward to explain.",
+          "followups": [
+            "What is MFA fatigue?",
+            "Does training still matter with security keys?",
+            "What does CISA recommend for MFA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.phishing-resistant-mfa.card-plain": 1,
+        "isc-mitigation.phishing-resistant-mfa.card-example": 1,
+        "isc-mitigation.phishing-resistant-mfa.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.dac-rbac-mac",
+      "hash": "a2a10a8ece5c",
+      "answers": [
+        {
+          "id": "isc-mitigation.dac-rbac-mac.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three answer the question \"who decides whether you get in?\"\n\nUnder **DAC**, it is whoever owns the thing, the way you decide who may borrow your car. Quick and friendly, and nobody checks your judgment.\n\nUnder **RBAC**, it is your job. All nurses can open the medicine room, and when you stop being a nurse, you can't. No one decides about you personally.\n\nUnder **MAC**, it is a fixed rule that nobody in the room can bend. The document says Secret, your clearance says Confidential, and even the author can't hand it to you.\n\nFrom first to last, freedom shrinks and control grows. Most businesses settle in the middle.",
+          "followups": [
+            "Why don't most businesses use mandatory access control?",
+            "How does RBAC support segregation of duties?",
+            "Where does attribute-based access fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.dac-rbac-mac.card-example.v1",
+          "preset": "card-example",
+          "text": "A new cost analyst at Kodiak Co. needs three things on the first day.\n\nThe product team's planning folder belongs to its manager, who clicks \"share\" and adds the analyst: **DAC**.\n\nThe accounting system asks HR for the job title, gives the Cost Analyst role, and with it the right to read inventory costs but not post entries: **RBAC**.\n\nThe third is a set of drawings for a defense contract, labeled Secret. The analyst's boss would like to send them. The system compares the label with the analyst's clearance, finds none, and refuses, and the boss has no button to change that: **MAC**.",
+          "followups": [
+            "What happens to each access if the analyst changes jobs?",
+            "Who sets up the roles in RBAC?",
+            "What risk does the shared folder carry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.dac-rbac-mac.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choose too loose a model, and nobody is in charge. With owners deciding everything, an accounting system of 200 people ends up with thousands of private favors that no one can list, and an auditor asking \"who can approve payments?\" gets a shrug.\n\nChoose too tight a one, and work stops. A retailer that labels every file and clears every employee will find staff mailing things to each other to get around it, which is worse than having no labels.\n\nRoles suit most businesses because a few dozen can be read, questioned, and tested. That is what lets a company show that the person who creates a vendor can't pay one.",
+          "followups": [
+            "How are roles reviewed over time?",
+            "Can one company use all three models?",
+            "When would one policy replace many roles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.dac-rbac-mac.card-plain": 1,
+        "isc-mitigation.dac-rbac-mac.card-example": 1,
+        "isc-mitigation.dac-rbac-mac.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.dac-or-mac-scenario",
+      "hash": "3640d94e5ce1",
+      "answers": [
+        {
+          "id": "isc-mitigation.dac-or-mac-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Listen for who has the last word.\n\nIn the first, a person does. The file is theirs, so they choose who sees it, and they could choose differently tomorrow. Having that *discretion* is what the name means.\n\nIn the second, no person does. The data has a label, the user has a clearance, and the system compares the two. The one who wrote the file can't make an exception for a friend. The rule is *mandatory* for everyone, owners included.\n\nSo if someone in the story can say \"go on, I'll let you in\", it isn't mandatory access control.",
+          "followups": [
+            "What clue would point to role-based access instead?",
+            "Who assigns the labels and clearances?",
+            "Which of the two is riskier for payroll data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.dac-or-mac-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Two colleagues ask for a file they can't open.\n\nAt Cub Co., the marketing lead owns the campaign folder. A designer asks, the lead adds the designer's name, and it is done in a minute. That is **discretionary**.\n\nAt a defense agency, an analyst wrote a report that is labeled Top Secret. A teammate with a Secret clearance asks to read it. The analyst is willing, the need is real, and the system still refuses, because Secret is below Top Secret. Only a change to the clearance, made by the security office, would alter that. That is **mandatory**.\n\nBoth owners wanted to share. Only one was allowed to decide.",
+          "followups": [
+            "Would need to know still apply with the right clearance?",
+            "What if the designer passes the folder on?",
+            "What would RBAC do in the first case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.dac-or-mac-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Under discretionary control, every file's safety rests on one person's judgment on a busy afternoon. Owners share a folder with \"everyone\" to save time and forget about it. If it holds salaries or patients' records, the people in it have been exposed by someone who had every right to click that button.\n\nMandatory control removes that human weakness, at a cost few businesses can bear, because every file needs a label and every person a clearance. Confuse the two, and a company may promise a government customer that its data is under strict central control when any project manager can give it away.",
+          "followups": [
+            "How can a company limit careless sharing under DAC?",
+            "Why does MAC suit the military?",
+            "What would a periodic access review find here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.dac-or-mac-scenario.card-plain": 1,
+        "isc-mitigation.dac-or-mac-scenario.card-example": 1,
+        "isc-mitigation.dac-or-mac-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.access-control-list",
+      "hash": "a369ec3ac328",
+      "answers": [
+        {
+          "id": "isc-mitigation.access-control-list.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a clipboard hanging on a door: \"Finance may come in and read. The CFO may also write. Nobody else.\" The guard checks the clipboard each time and needs to know nothing more.\n\nAn ACL is that clipboard, and each door has its own. It is attached to the *thing*, such as a folder, a printer, or a network port, not to the person. So to learn who can reach a folder, you read one list. To learn everything one person can reach, you would have to walk around and read every clipboard in the building.",
+          "followups": [
+            "Which access models use such lists?",
+            "What does the last line of a list usually say?",
+            "How do lists get out of date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.access-control-list.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s folder \"Year-end close\" has this list:\n\n| Who | Access |\n|---|---|\n| Accounting group | Read, change |\n| Internal audit group | Read |\n| Everyone else | None |\n\nAn internal auditor opens the trial balance and tries to correct a typing error. Opening works, saving doesn't: the list says *how* as well as *who*. A sales manager can't open the folder at all.\n\nThen an accountant moves to sales. The list needs no edit, because it names the group, not the person. But someone must take them out of the accounting group, or the clipboard will go on letting them in.",
+          "followups": [
+            "Why list groups instead of people?",
+            "Who decides what goes on the list?",
+            "How does an ACL carry out least privilege?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.access-control-list.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A policy that says \"only finance sees the payroll\" protects nothing until some list on some folder says so. The list is where the promise is kept or broken.\n\nIt is broken in ordinary ways: someone adds \"all staff\" for one urgent afternoon and never takes it off, or a copy of the file is saved in a folder with an open list. Employees then find their salaries passed around the office. An auditor who wants to know who can really see something reads the lists, not the policy, since the system obeys only one of them.",
+          "followups": [
+            "How often should access lists be reviewed?",
+            "Is an ACL preventive or detective?",
+            "How do login hours add to the protection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.access-control-list.card-plain": 1,
+        "isc-mitigation.access-control-list.card-example": 1,
+        "isc-mitigation.access-control-list.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.role-based-vs-rule-based",
+      "hash": "2b030abab082",
+      "answers": [
+        {
+          "id": "isc-mitigation.role-based-vs-rule-based.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shop that closes at six is closed to everyone. The door doesn't care whether you are a customer, a supplier, or the owner's cousin. That is a rule: it looks at the *situation*, and it is the same for all.\n\n\"Only staff may go behind the counter\" is different. It looks at *who you are* in the business.\n\nThe weekend ban on payroll is the first kind. The payroll manager has the right job, on Tuesday the system welcomes them, and on Saturday it turns them away, because of the day and not because of the role.",
+          "followups": [
+            "Can a system use both at once?",
+            "Is a firewall's rule list the same idea?",
+            "How does attribute-based control combine the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.role-based-vs-rule-based.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s purchasing system has two settings.\n\n1. Buyers can create purchase orders, and receiving clerks can't.\n2. No one can sign in from outside the country.\n\nA buyer in the office creates an order: it works. A receiving clerk in the office tries and is refused, because of the job. That is **role-based**.\n\nThe buyer then flies to a trade show abroad and tries from the hotel. Refused, although the job hasn't changed. The rule applies to every sign-in, the CEO's included. That is **rule-based**.\n\nTo tell them apart, change the person's job in your mind. If the answer changes, it is the role that decides.",
+          "followups": [
+            "How should Grizzly handle a genuine need abroad?",
+            "Who sets the rules in rule-based control?",
+            "Which one enforces segregation of duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.role-based-vs-rule-based.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two catch different trouble. Roles stop the clerk from doing the manager's work. They don't stop a thief who has the manager's password, since to the system that thief *is* the manager. A rule about hours or places can, because the thief signs in at 3 a.m. on a Sunday.\n\nBecause the initials can be the same, two people can agree to \"implement RBAC\" and mean different things. The company gets time limits and no segregation of duties, or roles and no limits, and finds out which one it was missing when a vendor payment goes out that no one person should have been able to make.",
+          "followups": [
+            "What other conditions can a rule check?",
+            "Which model is most common in business systems?",
+            "What happens if a rule locks out someone important?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.role-based-vs-rule-based.card-plain": 1,
+        "isc-mitigation.role-based-vs-rule-based.card-example": 1,
+        "isc-mitigation.role-based-vs-rule-based.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.attribute-based-access",
+      "hash": "6dd358c831e5",
+      "answers": [
+        {
+          "id": "isc-mitigation.attribute-based-access.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some decisions can't be made from a job title alone. \"May this manager approve this invoice?\" depends on whose budget it is, how large it is, and whether they are asking from a safe computer.\n\nABAC lets the system ask all of that at the moment of the request, like a thoughtful supervisor who says \"it depends\" and then checks the facts. One written policy covers everybody, since the answer comes from the facts and not from a list of names.\n\nThe difficulty is the same as with the supervisor. The more it depends on, the harder it is to say in advance who can do what.",
+          "followups": [
+            "What are examples of environment attributes?",
+            "What happens if an attribute is wrong?",
+            "When is role-based access good enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.attribute-based-access.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' policy says: a manager may approve an invoice if it is for the manager's own department, the amount is within their limit, and the device is company-managed.\n\nA marketing manager has a limit of $10,000.\n\n- Marketing invoice, $8,000, office laptop: **approved**.\n- Marketing invoice, $14,000, office laptop: refused, over the limit.\n- Sales invoice, $2,000, office laptop: refused, wrong department.\n- Marketing invoice, $8,000, home tablet: refused, wrong device.\n\nIt is one person with one title, and there are four answers. With roles alone, 12 departments and 5 limits would call for 12 × 5 = 60 roles, and the device still wouldn't be checked.",
+          "followups": [
+            "What happens when the manager moves to sales?",
+            "Who keeps the attributes up to date?",
+            "How would an auditor test this policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.attribute-based-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When roles are the only tool, companies with many departments and limits either create hundreds of roles that nobody can review or give managers wider rights than they need, \"to keep it simple\". The second is how someone ends up able to approve invoices for a department they have never worked in.\n\nABAC closes that gap but moves the risk. Now the answer depends on data: if HR forgets to update a department or a limit, the policy faithfully makes the wrong decision. And since no list says who can approve what, an auditor has to test the policy itself, which is harder to do and easier to skip.",
+          "followups": [
+            "How does ABAC support zero trust?",
+            "Can ABAC and roles be combined?",
+            "What makes an ABAC policy hard to test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.attribute-based-access.card-plain": 1,
+        "isc-mitigation.attribute-based-access.card-example": 1,
+        "isc-mitigation.attribute-based-access.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.segregation-through-roles",
+      "hash": "c3a54b1750f4",
+      "answers": [
+        {
+          "id": "isc-mitigation.segregation-through-roles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The idea is that no one person should be able to do something wrong *and* hide it. If one employee can both invent a supplier and pay it, there is nobody to notice.\n\nBuilding that into roles takes two checks, because there are two ways to slip. A single role may contain both powers, so everyone who gets it can do both. Or each role is harmless by itself, but one person has been given two of them, and together they add up to the same thing.\n\nMany companies do the first check with care when the system is set up. The second is the one that decays, as people change jobs and collect roles.",
+          "followups": [
+            "Which other duties should be kept apart?",
+            "How does a person end up with two roles?",
+            "What if the company is too small to split duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.segregation-through-roles.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. designs its roles well. *Vendor Clerk* can add vendors. *AP Manager* can approve payments. Neither can do both, so step 1 is met.\n\nIn April the AP manager goes on leave, and a vendor clerk is given the AP Manager role to fill in. In May the manager returns. Nobody removes the clerk's extra role.\n\nEach role is still clean, and a review of roles alone would find nothing. But one person can now create \"Kodiak Supplies\", with their own bank account, and approve its invoice.\n\nBear's quarterly check compares users with a list of conflicting pairs. It finds the clerk in June, and the extra role is removed.",
+          "followups": [
+            "How should Bear have covered the leave?",
+            "What should Bear check about April through June?",
+            "Could the system refuse a conflicting assignment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.segregation-through-roles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fake-vendor schemes need no technical skill, only two permissions in one pair of hands. The payments look approved, because they were, by the thief. They tend to be small and regular, and they can run for years before the owners, who bear the loss, find out.\n\nFor an auditor, the point is what can be relied on. If the approver could also have created the vendor, an approval on file proves little, and testing 40 approved payments shows only that the same person clicked twice. The auditor has to look for other evidence, and the company pays for the extra work as well as the risk.",
+          "followups": [
+            "How would an auditor test for conflicting roles?",
+            "What compensating control could help a small company?",
+            "Is segregation of duties an administrative control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.segregation-through-roles.card-plain": 1,
+        "isc-mitigation.segregation-through-roles.card-example": 1,
+        "isc-mitigation.segregation-through-roles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.access-life-cycle",
+      "hash": "186216047422",
+      "answers": [
+        {
+          "id": "isc-mitigation.access-life-cycle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your job changes over the years, and what you can open in the company's systems should change with it. That needs attention at four moments: when you start, now and then while nothing seems to be happening, when you move, and when you go.\n\nThe first moment looks after itself, because a new person without access can't work and says so. The rest don't. Nobody calls IT to complain that they can still see last year's department, and someone who has left isn't there to mention that their login still works. So the other three happen only if the company makes them happen.",
+          "followups": [
+            "Who should review a user's access?",
+            "How does IT learn that someone has left?",
+            "Why does old access pile up unnoticed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.access-life-cycle.card-example.v1",
+          "preset": "card-example",
+          "text": "A Koala Co. employee is hired in Year 1 as a buyer. The buying manager approves the request, and only then does IT set up access.\n\nIn Year 2 they move to accounts payable. IT adds the payables role and forgets to take away the buying role. For two months one person can order goods and process the bills for them.\n\nThe quarterly review catches it: the buying manager looks at the list, sees someone who no longer works in buying, and has the role removed.\n\nIn Year 3 they resign on a Friday. HR's system tells IT automatically, and the account is off by 6 p.m. That Sunday someone tries the old password from abroad, and nothing opens.",
+          "followups": [
+            "Would a yearly review have been often enough?",
+            "Which step failed when they changed jobs?",
+            "What would an auditor sample to test removals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.access-life-cycle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accounts that outlive their purpose are a favorite way in. Nobody is watching the mailbox of someone who left in spring, so nobody notices when it signs in during the fall. A former employee with a grudge doesn't need to hack anything.\n\nAccess that piles up is the quieter half. After four jobs in ten years, a trusted colleague can do almost everything, and one stolen password takes all of it. The company believes its duties are divided, since the organization chart says so, while the system says otherwise. Customers and owners find out which one was true.",
+          "followups": [
+            "How fast should access be removed?",
+            "What happens with contractors HR doesn't know about?",
+            "Which Trust Services Criteria cover these steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.access-life-cycle.card-plain": 1,
+        "isc-mitigation.access-life-cycle.card-example": 1,
+        "isc-mitigation.access-life-cycle.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-mitigation.privileged-accounts",
+      "hash": "33abe6593109",
+      "answers": [
+        {
+          "id": "isc-mitigation.privileged-accounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a clerk's account is stolen, the thief gets what the clerk could see. If an administrator's is stolen, they get everything: they can read every file, create new users, and even switch off the alarms.\n\nSo the few accounts with that power are used as little as possible, and never casually. An administrator reads email and browses with an ordinary account, and changes to the powerful one only for the work that needs it. A password alone won't open it. What is done with it is written down where someone else can read it. And the power is lent for the job at hand, then taken back.",
+          "followups": [
+            "Why shouldn't administrators read email with that account?",
+            "Who should review the administrators' logs?",
+            "What other accounts count as privileged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.privileged-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "A systems administrator at Kodiak Co. has two accounts. The ordinary one is for mail and the web. The other, `adm-07`, can manage the servers.\n\nOn Tuesday they open a bad link while reading mail. The malware gets the rights of the ordinary account, which can't touch a server. Had they been signed in as `adm-07`, it would have had all of them.\n\nOn Wednesday a server needs repair. They ask for access, sign in to `adm-07` with a password and a security key, and have two hours. Each command goes to a log that administrators can't edit. At the end of the two hours the rights expire, and a password stolen from that session is of little use.",
+          "followups": [
+            "What if the repair takes longer than two hours?",
+            "How does this differ from a shared \"admin\" account?",
+            "What should the log reviewer look for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-mitigation.privileged-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With an ordinary account an attacker can steal a department's files. With an administrator's they can encrypt every server, delete the backups, and erase the record of how they did it. That is the difference between a bad week and a business that doesn't reopen, and employees and customers share the result.\n\nAdministrators are also people whom few others can check. Most are honest, but if they can act unseen, neither the company nor its auditor can show it. A change made directly in the database bypasses every approval built into the accounting system, and the numbers in the reports rest on nobody having made one.",
+          "followups": [
+            "How would an auditor test privileged access?",
+            "How do these controls relate to zero trust?",
+            "Why send administrators' logs to a central store?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-mitigation.privileged-accounts.card-plain": 1,
+        "isc-mitigation.privileged-accounts.card-example": 1,
+        "isc-mitigation.privileged-accounts.card-matters": 1
+      }
+    }
+  ]
+}

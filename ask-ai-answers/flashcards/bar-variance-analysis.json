@@ -1,0 +1,1321 @@
+{
+  "chapter": "bar-variance-analysis",
+  "cards": [
+    {
+      "question": "bar-variance-analysis.static-vs-flexible-budget",
+      "hash": "ab41d19fbd52",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.static-vs-flexible-budget.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You plan a dinner for 100 people, and 80 come. The food bill is lower than planned. Did you shop well? You cannot tell by comparing it with the plan for 100. You have to ask what dinner for 80 should have cost.\n\nThe **static budget** is the plan for 100, fixed before anyone arrives. The **flexible budget** is worked out afterward: same prices, same recipe, but for the 80 who came. Comparing the real bill with that one shows whether the money was spent well, because the number of guests no longer gets in the way.",
+          "followups": [
+            "When is the static budget the right comparison?",
+            "What happens to fixed costs in the flexible budget?",
+            "What do you call the gap between the two budgets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.static-vs-flexible-budget.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. plans to make 1,000 birdhouses at a variable cost of $10 each. It makes 800, and they cost $8,400.\n\n- Against the static budget of $10,000, Cub seems to be $1,600 **favorable**.\n- Against the flexible budget, 800 × $10 = $8,000, it is $400 **unfavorable**.\n\nThe first comparison gives Cub credit for the 200 birdhouses it never made. The second asks the fair question: what should 800 have cost? Each one came to $10.50 rather than $10, so there is something to look into.",
+          "followups": [
+            "What if Cub had made 1,200 birdhouses?",
+            "How would $3,000 of fixed costs fit in?",
+            "How do I split the $400 further?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.static-vs-flexible-budget.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A plant manager in a weak year can overspend on every unit and still be congratulated for coming in \"under budget,\" because the budget was set for more units. The waste goes on, and the owners pay for it. In a strong year, a careful manager is scolded for going over, when the extra spending only followed the extra orders.\n\nPeople who are judged that way learn to steer around the measure, not to control costs. A budget restated for the real volume puts the praise and the questions where they belong.",
+          "followups": [
+            "Who should answer for the drop in volume?",
+            "Can a favorable variance be bad news?",
+            "Where do standard costs fit into this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.static-vs-flexible-budget.card-plain": 1,
+        "bar-variance-analysis.static-vs-flexible-budget.card-example": 1,
+        "bar-variance-analysis.static-vs-flexible-budget.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.flexible-budget-computation",
+      "hash": "9c4f92626f44",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.flexible-budget-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Costs here behave like a phone plan with a flat monthly fee and a charge for each gigabyte. Use 20% more data, and only the second part goes up.\n\nThe plan had $6 of cost for each unit and $40,000 that is due whatever happens. Making 12,000 units instead of 10,000 adds 2,000 × $6 = $12,000 to the first part and nothing to the second. The $100,000 plan becomes $112,000. That is what 12,000 units should have cost, and it is the fair figure to hold the real spending against.",
+          "followups": [
+            "What is the relevant range?",
+            "What if volume needed a second supervisor?",
+            "How do I flex budgeted revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.flexible-budget-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the variable cost per unit in the plan.** $60,000 ÷ 10,000 = $6.\n2. **Flex it to the actual volume.** 12,000 × $6 = $72,000.\n3. **Keep the fixed costs as budgeted.** $40,000.\n4. **Add them.** $72,000 + $40,000 = **$112,000**.\n\nThe trap is to scale the whole budget: $100,000 × 120% = $120,000. That assumes that rent and salaries grew with output, and it allows $8,000 more spending than the plan's own cost behavior would. Split the costs first, then flex only the variable part.",
+          "followups": [
+            "What would the budget be for 9,000 units?",
+            "How do I use the $112,000 with actual cost?",
+            "How do I spot a mixed cost in the data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.flexible-budget-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the real cost of the 12,000 units was $117,000. Against $112,000, the plant overspent by $5,000. Against the careless $120,000, it seems to have saved $3,000. The same month is a problem or a success, depending on whether fixed costs were scaled up.\n\nA manager given too loose a target will not go looking for the $5,000, and may even earn a bonus. When volume falls, the error reverses: scaling fixed costs down sets a target that cannot be met, since the rent is still due.",
+          "followups": [
+            "How would the $5,000 be broken down?",
+            "What if fixed costs really did rise?",
+            "Why not just compare with last year's costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.flexible-budget-computation.card-plain": 1,
+        "bar-variance-analysis.flexible-budget-computation.card-steps": 1,
+        "bar-variance-analysis.flexible-budget-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.volume-vs-flexible-budget-variance",
+      "hash": "8e9fd4eeca74",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.volume-vs-flexible-budget-variance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When profit misses the plan, there are two separate questions. Did we sell the number we said we would? And for what we did sell, did we get the prices and keep to the costs we said we would?\n\nThe flexible budget stands between the plan and the results so that each question gets its own answer. From the plan to the flexible budget, only the number of units changes. From the flexible budget to the results, only prices and spending change. Add the two gaps, and you have the whole miss.",
+          "followups": [
+            "What if the two variances cancel out?",
+            "How can the volume variance be split by product?",
+            "Which one do standard cost variances explain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.volume-vs-flexible-budget-variance.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. plans to sell 1,000 lamps with a contribution margin of $30 each and fixed costs of $10,000: income of $20,000. It sells 900 and earns $18,500.\n\n- Flexible budget: 900 × $30 - $10,000 = $17,000.\n- **Sales volume variance:** $17,000 - $20,000 = $3,000 **unfavorable**, from 100 lamps not sold.\n- **Flexible budget variance:** $18,500 - $17,000 = $1,500 **favorable**.\n\nBear missed its plan by $1,500 in all. Demand was the weak spot; prices and costs, taken together, came out better than planned.",
+          "followups": [
+            "What could explain the $1,500 favorable variance?",
+            "What if Bear had sold 1,100 lamps?",
+            "Why does the volume variance use contribution margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.volume-vs-flexible-budget-variance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two halves have different owners. Falling volume is a matter for sales, for marketing, or for the product itself. Overspending is a matter for purchasing and the plant. Hand everyone one number for the whole miss, and each group can point at the other.\n\nWorse, the halves can offset. A big jump in volume may hide poor cost control for months, and the leak becomes visible only when sales slow, at the moment the company can least afford it. Splitting the number shows the problem while there is still money to fix it.",
+          "followups": [
+            "Can higher volume itself cause higher unit costs?",
+            "Which variance would a price cut affect?",
+            "How do I read a favorable volume variance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.volume-vs-flexible-budget-variance.card-plain": 1,
+        "bar-variance-analysis.volume-vs-flexible-budget-variance.card-example": 1,
+        "bar-variance-analysis.volume-vs-flexible-budget-variance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.operating-income-variances",
+      "hash": "d7a4a365a56b",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.operating-income-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company beat its plan by $12,000, $52,000 against $40,000. That sounds like a good year, and in one way it was: it sold 1,000 more units than planned, and at $20 each those should have added $20,000.\n\nThey added only $12,000. So $8,000 went missing somewhere between the prices charged and the costs paid. The flexible budget is what makes that visible, because it says what income **should** have been at 6,000 units: $60,000.",
+          "followups": [
+            "How do I find where the $8,000 went?",
+            "Why don't fixed costs change at 6,000 units?",
+            "What if only 4,000 units had been sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.operating-income-variances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Static budget income.** 5,000 × $20 - $60,000 = $40,000.\n2. **Flexible budget income.** Use actual units, with the budgeted margin and fixed costs: 6,000 × $20 - $60,000 = $60,000.\n3. **Sales volume variance.** $60,000 - $40,000 = **$20,000 F**. It is also the 1,000 extra units × $20.\n4. **Flexible budget variance.** $52,000 - $60,000 = **$8,000 U**.\n5. **Check.** $20,000 - $8,000 = $12,000, and $52,000 - $40,000 = $12,000.\n\nThe slip is to stop at the $12,000 and call the year favorable. It is the sum of two very different results.",
+          "followups": [
+            "What details would split the $8,000 further?",
+            "What if fixed costs had come in at $65,000?",
+            "How would I explain these two numbers to an owner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.operating-income-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who sees only \"$12,000 better than plan\" may hand out bonuses and change nothing. But the company gave up $8,000 on the units it sold, through lower prices, higher costs, or both.\n\nIf the leak goes on and sales return to 5,000 units, income will not return to $40,000; it will land below it. Growth covered the problem this time. Showing the $20,000 and the $8,000 separately lets the owner thank the sales team and, in the same meeting, ask what happened to prices and costs.",
+          "followups": [
+            "Did price cuts cause the extra volume?",
+            "Who should explain the $8,000?",
+            "Could extra volume itself have raised costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.operating-income-variances.card-plain": 1,
+        "bar-variance-analysis.operating-income-variances.card-steps": 1,
+        "bar-variance-analysis.operating-income-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.fixed-costs-flexible-budget",
+      "hash": "f064ad46ad23",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.fixed-costs-flexible-budget.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The sales volume variance shows what changed only because a different number of units was sold. Rent does not care how many units were sold. It is the same in the plan and in the flexible budget, so the difference between them is zero.\n\nThe confusion comes from a similar name. When a standard costing system attaches a slice of fixed overhead to each unit made, making fewer units leaves some slices unattached. That leftover is the **production** volume variance, and it comes from how the product is costed, not from the budget.",
+          "followups": [
+            "What variance do fixed costs create, then?",
+            "When do fixed costs change with volume?",
+            "Does variable costing have a production volume variance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.fixed-costs-flexible-budget.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. budgets $50,000 of fixed costs, all of it factory overhead, and plans to make and sell 2,000 units. It makes and sells 1,500, and fixed costs come to $51,000.\n\n- Static budget: $50,000. Flexible budget: $50,000. Sales volume variance: **$0**.\n- Flexible budget variance: $51,000 - $50,000 = **$1,000 U**, real overspending.\n\nIf Grizzly also uses standard costing at $25 a unit, it applies 1,500 × $25 = $37,500, and a $12,500 unfavorable **production volume variance** appears. That is the cost of 500 units never made, and it is measured outside the flexible budget.",
+          "followups": [
+            "How is the $25 rate set?",
+            "What if output had passed 2,000 units?",
+            "Who answers for the $12,500?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.fixed-costs-flexible-budget.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Shrink the fixed costs along with the volume, and a manager gets a target that no one could meet. Say $50,000 of rent and salaries is cut to $37,500 on paper because output fell by a quarter. Real spending of $51,000 now looks like a $13,500 overrun, and the $1,000 that did go wrong is lost inside it.\n\nThat leads to bad decisions in a slow year: cutting maintenance or letting trained people go to chase savings that the budget invented. Holding fixed costs at the planned amount keeps attention on what was overspent.",
+          "followups": [
+            "Which fixed costs can a manager really control?",
+            "How should unused capacity be reported?",
+            "What if fixed costs were cut on purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.fixed-costs-flexible-budget.card-plain": 1,
+        "bar-variance-analysis.fixed-costs-flexible-budget.card-example": 1,
+        "bar-variance-analysis.fixed-costs-flexible-budget.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.step-cost-flexible-budget",
+      "hash": "40fd5c2ef398",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.step-cost-flexible-budget.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some costs climb like stairs. One supervisor can handle up to 4,000 units; past that, another is needed, and the cost jumps from $10,000 to $16,000. The plan said so from the start.\n\nThe department made 5,000 units, so it was already on the higher step. A fair budget for 5,000 units has to include that step: $41,000. It spent $42,000, so it was $1,000 over. The other $6,000 came from making more units, not from spending carelessly.",
+          "followups": [
+            "What other costs behave like steps?",
+            "What if output had been exactly 4,000 units?",
+            "Where does the extra $6,000 show up instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.step-cost-flexible-budget.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the step for the actual volume.** 5,000 units is above 4,000, so the fixed part is $16,000.\n2. **Flex the variable part.** 5,000 × $5 = $25,000.\n3. **Add them.** $25,000 + $16,000 = $41,000, the flexible budget.\n4. **Compare with actual cost.** $42,000 - $41,000 = **$1,000 U**.\n\nThe slip is to flex only the $5 and keep the lower step: $25,000 + $10,000 = $35,000, which shows a $7,000 overrun. Six thousand dollars of that is a cost the plan itself called for once volume passed 4,000 units.",
+          "followups": [
+            "What would the budget be at 3,500 units?",
+            "What if the second supervisor was never hired?",
+            "How does the relevant range fit in here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.step-cost-flexible-budget.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who is blamed for the second supervisor learns the lesson quickly: turn down extra work at 4,000 units, or run 5,000 with one supervisor and hope that nothing goes wrong. Either costs the company more than the $6,000, in lost sales or in mistakes and injuries.\n\nThe step also belongs in the decision to accept the volume in the first place. The extra 1,000 units have to earn enough to cover $6,000 of added cost. That is a question for whoever took the orders, not for the person who staffed the shift.",
+          "followups": [
+            "How much must each extra unit earn to pay for the step?",
+            "Does a step make a cost variable?",
+            "How would this look in a sales volume variance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.step-cost-flexible-budget.card-plain": 1,
+        "bar-variance-analysis.step-cost-flexible-budget.card-steps": 1,
+        "bar-variance-analysis.step-cost-flexible-budget.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.flexible-budget-variance-parts",
+      "hash": "104d56a20823",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.flexible-budget-variance-parts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Given that it sold 5,400 units, the company earned $14,200 less than it should have. Three things explain the gap.\n\nIt charged $2 less than planned for every unit, which cost $10,800. Each unit cost $1 more to make and sell, which cost another $5,400. And it saved $2,000 on fixed costs, which softened the blow.\n\nVolume plays no part here. The number of units is the same on both sides, so all that is left is price and spending.",
+          "followups": [
+            "Which part should the company look at first?",
+            "Why use actual units, not budgeted ones?",
+            "How is the $1 of variable cost explained further?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.flexible-budget-variance-parts.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Every part uses the actual 5,400 units, because the flexible budget is already set at that volume.\n\n1. **Sales price.** 5,400 × ($80 - $78) = $10,800, unfavorable because less came in.\n2. **Variable cost.** 5,400 × ($51 - $50) = $5,400, unfavorable because more went out.\n3. **Fixed cost.** $100,000 - $98,000 = $2,000, favorable.\n4. **Combine.** $10,800 + $5,400 - $2,000 = **$14,200 U**.\n\nTo check, compare incomes. Flexible: 5,400 × $30 - $100,000 = $62,000. Actual: 5,400 × $27 - $98,000 = $47,800. The gap is $14,200.\n\nThe slip is with signs: a lower price is unfavorable, but a lower cost is favorable.",
+          "followups": [
+            "What would the sales volume variance need?",
+            "How do I split variable cost into price and quantity?",
+            "What if the price had been $82?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.flexible-budget-variance-parts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single figure of $14,200 invites the usual response, a round of cost cutting. But the largest piece, $10,800, came from charging $2 less, and no saving in the factory fixes that. The question there is whether the discount was planned and whether it won enough extra sales to be worth it.\n\nThe $5,400 goes to purchasing and the plant. Even the $2,000 of good news deserves a look, because it could be thrift, or it could be repairs put off until something breaks. Each part leads to a different person with a different remedy.",
+          "followups": [
+            "How do I tell whether the price cut paid off?",
+            "When is a favorable cost variance a warning?",
+            "Which variances depend on each other?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.flexible-budget-variance-parts.card-plain": 1,
+        "bar-variance-analysis.flexible-budget-variance-parts.card-steps": 1,
+        "bar-variance-analysis.flexible-budget-variance-parts.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.attainable-vs-ideal-standards",
+      "hash": "90290e187689",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.attainable-vs-ideal-standards.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Telling a good runner to match the world record every morning does not make them faster. They miss it every day, and soon they stop looking at the clock.\n\nAn **ideal** standard is that record: no breaks, no waste, no machine ever down. An **attainable** standard is a good, honest time that a trained crew can reach when it works well. When the crew misses that one, something really happened, and it is worth finding out what. A target is useful only if missing it means something.",
+          "followups": [
+            "Who should set the standards?",
+            "How often should standards be updated?",
+            "Can a standard be too easy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.attainable-vs-ideal-standards.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sews pillows. With no breaks and no jams, one takes 10 minutes. Allowing for normal stops, a good crew needs 12. This month the crew sews 100 pillows in 1,230 minutes.\n\n- Against the attainable standard, 1,200 minutes, it is 30 minutes over. That is small, but worth a question.\n- Against the ideal standard, 1,000 minutes, it is 230 minutes over.\n\nNext month the crew improves to 1,190. The attainable standard shows it 10 minutes ahead. The ideal one still shows a failure of 190 minutes, as it will every month.",
+          "followups": [
+            "How do the minutes become a dollar variance?",
+            "What if new machines cut the time to 9 minutes?",
+            "What counts as normal downtime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.attainable-vs-ideal-standards.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When every report is red, no one can tell a bad month from an ordinary one. A machine that is slowly failing adds a few more minutes to a variance that was large already, and the warning passes unnoticed until the machine stops.\n\nIdeal standards also understate what a product costs. If the cost card says 10 minutes of labor and the work always takes 12, a price built on the card is too low on every unit sold, and the shortfall collects in the variance accounts until someone closes them at year-end.",
+          "followups": [
+            "What happens to variances at year-end?",
+            "Do ideal standards ever make sense?",
+            "How are standards used in setting prices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.attainable-vs-ideal-standards.card-plain": 1,
+        "bar-variance-analysis.attainable-vs-ideal-standards.card-example": 1,
+        "bar-variance-analysis.attainable-vs-ideal-standards.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.standard-quantity-allowed",
+      "hash": "240c52bc2d9a",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.standard-quantity-allowed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To judge whether too much material was used, ask what the units you **made** should have needed. The plant made 2,200, at 4 pounds each, so 8,800 pounds is the fair allowance.\n\nThe plan for 2,500 units says how much the plant hoped to make, not how carefully it worked. A baker who planned 25 cakes and baked 22 should be judged on the flour that 22 cakes need. \"Standard quantity allowed\" is just the recipe multiplied by the actual output.",
+          "followups": [
+            "What if some units are only partly finished?",
+            "Does the same idea apply to labor hours?",
+            "Where is the plan of 2,500 units used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.standard-quantity-allowed.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the units actually made.** 2,200, not the 2,500 planned.\n2. **Multiply by the recipe.** 2,200 × 4 pounds = **8,800 pounds** allowed.\n\nThis figure is then set against the pounds really used. If the plant used 9,000, it used 200 more than allowed, an unfavorable variance.\n\nThe slip is to use the plan: 2,500 × 4 = 10,000 pounds. Against that, 9,000 pounds would look like a saving of 1,000, although the plant used more than its output needed.",
+          "followups": [
+            "How do I turn the 200 pounds into dollars?",
+            "What if the plant had made 2,700 units?",
+            "Does the price paid affect the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.standard-quantity-allowed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Set the allowance on the plan, and a plant can look thrifty by falling behind. Every unit it fails to make leaves pounds \"unused,\" so a bad month for production becomes a good month for materials. A supervisor could be praised while scrap is piling up behind the machines.\n\nIn a busy month, the same error punishes a crew for the extra material that extra units had to take. Tying the allowance to actual output removes volume from the question, so that what is left is waste, spoilage, or poor material: things someone can act on.",
+          "followups": [
+            "What usually causes an unfavorable quantity variance?",
+            "Could cheap material cause extra waste?",
+            "Who is responsible for the quantity variance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.standard-quantity-allowed.card-plain": 1,
+        "bar-variance-analysis.standard-quantity-allowed.card-steps": 1,
+        "bar-variance-analysis.standard-quantity-allowed.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.price-and-quantity-formulas",
+      "hash": "a3946243c0db",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.price-and-quantity-formulas.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your grocery bill is higher than you expected. Either things cost more, or you bought more of them. These two variances split the bill in just that way.\n\nFor the price part, take what you really bought and ask how much extra you paid for each item. For the quantity part, take the extra items and value them at the price you **expected**. If you used the new, higher price there, the price increase would creep into both answers and be counted against the person who only used too much.",
+          "followups": [
+            "Which quantity goes in the price formula, bought or used?",
+            "What are the two called for labor?",
+            "How do the two add up to the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.price-and-quantity-formulas.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. makes 100 curtains. The standard is 2 yards each at $10 a yard, so 200 yards are allowed. It buys and uses 210 yards at $9.\n\n- **Price:** ($9 - $10) × 210 = -$210, or **$210 favorable**.\n- **Quantity:** (210 - 200) × $10 = $100, or **$100 unfavorable**.\n\nTogether they are $110 favorable. Check: the standard cost is 200 × $10 = $2,000, the actual cost is 210 × $9 = $1,890, and the difference is $110. The cheap cloth may be the reason that extra yards were needed, so the two are best read together.",
+          "followups": [
+            "What if Bear had bought 250 yards?",
+            "Was buying the cheaper cloth a good decision?",
+            "How would the entry for this look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.price-and-quantity-formulas.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides who has to answer for the overrun. The buyer controls the price; the plant controls how much is used. Value the extra pounds at the price actually paid, and a rise in the market makes the plant look more wasteful than it was, for something the plant could not influence.\n\nPeople who are blamed for what they cannot control stop trusting the report. And the company looks for savings in the wrong place: retraining a careful crew when it should be finding another supplier, or changing suppliers when scrap is the trouble.",
+          "followups": [
+            "When should a buyer accept a higher price?",
+            "Is a favorable price variance always good?",
+            "Which variances are linked to each other?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.price-and-quantity-formulas.card-plain": 1,
+        "bar-variance-analysis.price-and-quantity-formulas.card-example": 1,
+        "bar-variance-analysis.price-and-quantity-formulas.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.materials-variances",
+      "hash": "e612dc83f59f",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.materials-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things went wrong, in two different places. The buyer paid 10 cents too much for each of the 8,000 pounds that came in: $800. The plant used 300 more pounds than its output called for, and at the usual $4 that is $1,200.\n\nThe other 500 pounds that were bought but not used are not waste. They are on the shelf for next month. That is why the buyer is judged on everything bought and the plant only on what it used.",
+          "followups": [
+            "What if the price variance were measured at use?",
+            "Where do the 500 unused pounds appear?",
+            "Could the two variances have one cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.materials-variances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Price variance, on pounds bought.** It is measured at purchase, so use 8,000: 8,000 × ($4.10 - $4.00) = **$800 U**.\n2. **Excess usage.** 7,500 used - 7,200 allowed = 300 pounds.\n3. **Quantity variance, at the standard price.** 300 × $4.00 = **$1,200 U**.\n\nThere are two easy slips. Using 7,500 pounds in step 1 gives $750, which is the variance at **use**. Using the 8,000 bought in step 2 gives 800 extra pounds and $3,200, which charges the plant for material still sitting in the storeroom. Pricing the 300 pounds at $4.10 is wrong too; price has had its turn in step 1.",
+          "followups": [
+            "What are the entries for the purchase and the use?",
+            "At what value do the 500 pounds stay in inventory?",
+            "What does the $50 between the two price figures represent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.materials-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Seen as one lump, materials cost too much, and the natural reaction is to press the supplier. The split shows that the larger share, $1,200 of $2,000, came from the plant floor: 300 pounds that should not have been needed. A better price would not have stopped that.\n\nIt also protects the budget from false alarms. If the 500 unused pounds were counted as usage, the plant would seem to be wasting far more than it is, and someone might replace a machine or a supervisor that is doing fine.",
+          "followups": [
+            "What should the plant manager check first?",
+            "Might poor quality at a high price explain both?",
+            "When is a variance too small to investigate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.materials-variances.card-plain": 1,
+        "bar-variance-analysis.materials-variances.card-steps": 1,
+        "bar-variance-analysis.materials-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.price-variance-timing",
+      "hash": "2aeb810e4185",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.price-variance-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you overpay for a year's supply of paper in January. When should that show up: on the day you bought it, or a little at a time as you print?\n\nMeasured **at purchase**, the whole overpayment is reported at once, while the buyer still remembers the deal and can try to do better next time. The stock then sits in the books at the normal price. Measured **at use**, it dribbles out over the months, matched to the work the paper went into. Both describe the same overpayment; they differ in when it is told.",
+          "followups": [
+            "Which method is more common?",
+            "How do the entries differ between the two?",
+            "Does the quantity variance change with this choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.price-variance-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "In March, Grizzly Inc. buys 1,000 boards at $11. The standard is $10. It uses 600 in March and 400 in May.\n\n- **At purchase:** 1,000 × $1 = **$1,000 U** in March. The boards are carried at $10 each.\n- **At use:** 600 × $1 = **$600 U** in March, and 400 × $1 = **$400 U** in May.\n\nThe total is the same. But if the buyer signs another order in April, only the first method has shown the full cost of the last one. At the end of March the two differ by $400, the overpayment on the 400 boards still in the yard.",
+          "followups": [
+            "What are the boards worth in inventory under each?",
+            "What if all 1,000 boards were used in March?",
+            "Would labor ever have this choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.price-variance-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "News that arrives late is hard to act on. When a buyer overpays in March and the report waits until the material is used, the buyer may have placed several more orders at the same price before anyone asks. The market may have moved by then too, and nobody can say whether it was a poor deal.\n\nThe choice also has to be stated. When a report gives both pounds bought and pounds used, a reader who picks the wrong one misstates the buyer's performance by the price difference on everything still in the storeroom.",
+          "followups": [
+            "Who is responsible for the price variance?",
+            "When does measuring at use make more sense?",
+            "How is the variance closed if materials remain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.price-variance-timing.card-plain": 1,
+        "bar-variance-analysis.price-variance-timing.card-example": 1,
+        "bar-variance-analysis.price-variance-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.materials-purchase-entry",
+      "hash": "ea0984f6c745",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.materials-purchase-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has decided that a pound of this material is worth $2.00 in its books, whatever it happens to pay. So the 5,000 pounds go on the shelf at $10,000.\n\nThe supplier, though, is owed what was agreed: $9,500. The $500 between them is the buyer's good deal, and it gets an account of its own instead of being mixed into the material. It is a credit because it is a saving: it will lower cost when the variance is closed.",
+          "followups": [
+            "What if the price had been $2.10?",
+            "What happens when the material is used?",
+            "When is the variance account closed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.materials-purchase-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Raw Materials at standard.** 5,000 × $2.00 = $10,000, a debit.\n2. **Accounts Payable at the real price.** 5,000 × $1.90 = $9,500, a credit.\n3. **Price variance for the difference.** 5,000 × ($1.90 - $2.00) = -$500. The company paid less than standard, so it is favorable, a credit.\n\n```journal\nDr. Raw Materials[a] 10,000\nCr. Accounts Payable[l] 9,500\nCr. Materials Price Variance[var] 500\n```\n\nThe slip is to debit Raw Materials for $9,500 and look for the variance later. When the variance is recorded at purchase, the inventory never carries the actual price. The debit and credits must also balance: $9,500 + $500 = $10,000.",
+          "followups": [
+            "What entry moves the material into production?",
+            "What would the entry be at $2.15 a pound?",
+            "Where does the variance go at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.materials-purchase-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Keeping materials at one standard price stops the buyer's luck from spilling into the plant's results. If this batch went in at $1.90 and the next at $2.15, two identical products would show different costs, and a supervisor might be asked to explain a rise that happened in a supplier's office.\n\nIt also puts a name on the saving. The $500 stands in its own account in the month of the purchase, where someone can ask whether it was good bargaining, a large order that ties up cash, or cheaper material that will cause waste later on.",
+          "followups": [
+            "How could cheap material hurt other variances?",
+            "Is inventory at standard cost allowed under GAAP?",
+            "What if standard prices are badly out of date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.materials-purchase-entry.card-plain": 1,
+        "bar-variance-analysis.materials-purchase-entry.card-steps": 1,
+        "bar-variance-analysis.materials-purchase-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.labor-variances",
+      "hash": "48f03b98865a",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.labor-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The crew was paid $1 an hour less than expected but took 100 hours longer than it should have. The first saved $2,100; the second cost $2,000.\n\nThe two may well be connected. Less experienced workers earn less and often need more time, so the company may have traded one for the other and come out about even, $100 ahead. Looking at the total payroll alone, you would think that nothing had happened.",
+          "followups": [
+            "Who decides which workers go on a job?",
+            "What other variance moves with the extra hours?",
+            "Is a favorable rate variance good news here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.labor-variances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Rate variance, on the hours worked.** 2,100 × ($19 - $20) = -$2,100, so **$2,100 F**. The lower rate was paid for every hour, including the extra ones.\n2. **Efficiency variance, at the standard rate.** (2,100 - 2,000) × $20 = **$2,000 U**.\n3. **Check the total.** Actual payroll is 2,100 × $19 = $39,900, and the standard cost is 2,000 × $20 = $40,000. The difference is $100 F, which is $2,100 F less $2,000 U.\n\nThe slip is to mix the pairs: the rate variance on the 2,000 allowed hours ($2,000), or the extra hours priced at $19 ($1,900). Either one alone breaks the check in step 3.",
+          "followups": [
+            "What is the entry to record this labor?",
+            "How would overtime pay affect these variances?",
+            "What does this do to variable overhead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.labor-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On the payroll line this month looks fine: $100 under standard. A manager who stops there may decide to staff every job with the cheaper crew.\n\nBut the 100 extra hours have costs outside payroll. They take power and supplies with them, they hold up the next order, and slower, less experienced work often wastes material too. If those are added in, the bargain may be a loss. The split also keeps two people from being judged on each other's work: whoever agreed the pay, and whoever ran the shift.",
+          "followups": [
+            "How do I count the overhead cost of extra hours?",
+            "When is it worth paying a higher rate?",
+            "What else could cause extra labor hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.labor-variances.card-plain": 1,
+        "bar-variance-analysis.labor-variances.card-steps": 1,
+        "bar-variance-analysis.labor-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.solving-for-actual-hours",
+      "hash": "38241b35b689",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.solving-for-actual-hours.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The variance is a sum of money, but behind it is a number of hours, each worth $15. So $1,500 is 100 hours.\n\nNow, 100 hours in which direction? Favorable means that the crew did better than the standard, and with time, better means less. It was allowed 3,000 hours and finished in 2,900.",
+          "followups": [
+            "What if the variance were unfavorable?",
+            "How do I get the rate variance from here?",
+            "Could I solve for the standard hours the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.solving-for-actual-hours.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn dollars into hours.** The efficiency variance is priced at the standard rate: $1,500 ÷ $15 = 100 hours.\n2. **Use the direction.** Favorable means fewer hours than allowed: 3,000 - 100 = **2,900 hours**.\n3. **Check.** (2,900 - 3,000) × $15 = -$1,500, and a negative cost variance is favorable.\n\nThe slip is to add the 100 hours, because \"favorable\" sounds like more. For a cost, favorable means less was used. If the question also gives an actual wage rate, leave it alone here: the efficiency variance always uses the standard rate.",
+          "followups": [
+            "What if the standard rate were $20?",
+            "How do I solve for actual pounds of material?",
+            "What is the labor rate variance at $16 an hour?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.solving-for-actual-hours.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reports often show the dollars and leave out the hours, but the hours are what a manager can use: 100 hours saved is time to take another order.\n\nWorking backward also has to be right for the next step. Suppose the payroll was $46,400. At 2,900 hours, that is $16 an hour, and the rate variance is $2,900 unfavorable: the crew was fast but expensive. Read the direction wrong and use 3,100 hours, and the same payroll looks $100 **favorable**. The pay increase that caused the problem disappears from view.",
+          "followups": [
+            "How do I check the $2,900 rate variance?",
+            "What if the crew was paid more for being faster?",
+            "Which other variances can be solved backward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.solving-for-actual-hours.card-plain": 1,
+        "bar-variance-analysis.solving-for-actual-hours.card-steps": 1,
+        "bar-variance-analysis.solving-for-actual-hours.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.labor-entry",
+      "hash": "4dd7149f7e18",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.labor-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The product is charged what the labor **should** have cost for the work produced: 1,000 hours at $20. The workers are owed what they really earned: 950 hours at $22. The two rarely match, and the variance accounts explain why.\n\nThe higher pay added $1,900, an extra cost, so it is a debit. Finishing 50 hours early saved $1,000, so it is a credit. Put together, the product's cost stays clean, the workers are paid correctly, and the reasons for the gap are on record.",
+          "followups": [
+            "Why does a favorable variance get a credit?",
+            "What happens to these variance balances later?",
+            "How does this compare with the materials entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.labor-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Work in Process at standard.** 1,000 allowed hours × $20 = $20,000, a debit.\n2. **Wages Payable at actual.** 950 × $22 = $20,900, a credit.\n3. **Rate variance.** 950 × ($22 - $20) = $1,900 U, a debit.\n4. **Efficiency variance.** (950 - 1,000) × $20 = -$1,000, or $1,000 F, a credit.\n\n```journal\nDr. Work in Process[a] 20,000\nDr. Labor Rate Variance[var] 1,900\nCr. Labor Efficiency Variance[var] 1,000\nCr. Wages Payable[l] 20,900\n```\n\nBoth sides total $21,900. The slip is to charge Work in Process for the 950 hours worked, $19,000. It gets the hours **allowed**, so that each unit carries the same labor cost.",
+          "followups": [
+            "How would the entry look with both variances unfavorable?",
+            "What is the net effect on cost of goods sold?",
+            "Where does variable overhead enter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.labor-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the actual payroll of $20,900 went straight into Work in Process. The units would carry $900 more labor than standard, inventory would absorb the pay increase, and no one would be told that the rate had gone up by $2 an hour. Managers would find out months later, from a thinner margin.\n\nRecording at standard brings it into the open the same month, in an account named for the problem. It keeps product costs steady too, so the price list does not have to follow who happened to be on shift.",
+          "followups": [
+            "What if the standard rate is no longer realistic?",
+            "Who should explain the $1,900?",
+            "When must these variances be prorated to inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.labor-entry.card-plain": 1,
+        "bar-variance-analysis.labor-entry.card-steps": 1,
+        "bar-variance-analysis.labor-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.variable-overhead-efficiency-meaning",
+      "hash": "a2e1dbd2d634",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.variable-overhead-efficiency-meaning.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The name promises more than it delivers. This company charges overhead by the labor hour, on the idea that every hour of work brings some power and supplies along. So when the crew works 50 hours too many, the formula assumes that 50 hours' worth of overhead came with them.\n\nThat is all this variance is: an echo of the extra labor hours. Nobody measured whether the lights were left on. If the plant really wasted power or paid too much for supplies, it shows in the **spending** variance.",
+          "followups": [
+            "What if overhead were based on machine hours?",
+            "Can the spending variance be favorable at the same time?",
+            "What usually causes the extra labor hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.variable-overhead-efficiency-meaning.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. budgets variable overhead at $6 per labor hour. Its output allows 500 hours, but the crew works 540. Overhead comes to $3,100.\n\n- **Efficiency:** (540 - 500) × $6 = **$240 U**.\n- **Spending:** $3,100 - (540 × $6) = $3,100 - $3,240 = **$140 F**.\n\nKodiak was careful with its power and supplies: it spent less than 540 hours would normally take. The unfavorable $240 is there only because the work took 40 hours too long, and those same 40 hours give an unfavorable labor efficiency variance as well.",
+          "followups": [
+            "What is Kodiak's total variable overhead variance?",
+            "What should Kodiak look into first?",
+            "What if the crew had taken 480 hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.variable-overhead-efficiency-meaning.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taken at its word, this variance sends people on the wrong errand. A plant manager sees \"overhead efficiency, unfavorable\" and starts checking light switches and supply closets, while the real cause is on the production line: a slow machine, poor material, or an untrained crew.\n\nIt is also easy to count the same trouble twice, once under labor and once under overhead. Seen correctly, the two together show what the lost hours cost: wages plus the overhead that came with them. Fix the hours, and both variances go away.",
+          "followups": [
+            "How do I add up the full cost of extra hours?",
+            "Who is responsible for the spending variance?",
+            "Is there an efficiency variance for fixed overhead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.variable-overhead-efficiency-meaning.card-plain": 1,
+        "bar-variance-analysis.variable-overhead-efficiency-meaning.card-example": 1,
+        "bar-variance-analysis.variable-overhead-efficiency-meaning.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.variable-overhead-variances",
+      "hash": "1983d875b342",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.variable-overhead-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Variable overhead cost $900 more than the output should have needed. There are two reasons.\n\nThe crew worked 100 hours more than allowed, and each hour is expected to use $5 of power and supplies. That explains $500. For the 2,000 hours it did work, overhead should have been $10,000, and it came to $10,400. The other $400 is the real overspending: each hour used $5.20 of overhead instead of $5.",
+          "followups": [
+            "What might push overhead to $5.20 an hour?",
+            "Would the labor efficiency variance be unfavorable too?",
+            "How do I record these variances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.variable-overhead-variances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What the hours worked should have cost.** 2,000 × $5 = $10,000.\n2. **Spending variance.** $10,400 - $10,000 = **$400 U**.\n3. **Efficiency variance.** (2,000 - 1,900) × $5 = **$500 U**.\n4. **Check.** The hours allowed justify 1,900 × $5 = $9,500, and $10,400 - $9,500 = $900, which is $400 + $500.\n\nThe slip is to compare the $10,400 with the $9,500 and call all $900 a spending variance. That blames the price of power and supplies for the 100 extra hours. Spending is measured against the hours **worked**; efficiency compares hours worked with hours **allowed**.",
+          "followups": [
+            "What if actual overhead had been $9,800?",
+            "How do these fit into the three-way analysis?",
+            "What if the base were machine hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.variable-overhead-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two amounts call for different fixes. The $400 is about what an hour of work uses up: energy prices, supplies, a machine running hot. The $500 is about how long the work took, so it belongs with whatever slowed the crew down.\n\nReport a single $900 as overspending, and purchasing may squeeze its suppliers for savings while more than half of the problem sits on the shop floor. The 100 extra hours also cost wages, so the overhead figure is the smaller sign of a larger bill.",
+          "followups": [
+            "How big would the labor efficiency variance be?",
+            "When is a $400 variance worth investigating?",
+            "What does a favorable spending variance suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.variable-overhead-variances.card-plain": 1,
+        "bar-variance-analysis.variable-overhead-variances.card-steps": 1,
+        "bar-variance-analysis.variable-overhead-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.fixed-overhead-variances",
+      "hash": "ba2dc1c136eb",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.fixed-overhead-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two unrelated questions are being asked about the same factory.\n\nDid the bills match the budget? They came to $47,000 instead of $48,000, so the company spent $1,000 less than it meant to.\n\nDid the factory do as much work as it was set up for? It was sized for 4,000 hours of work and turned out only 3,500 hours' worth. Each hour was supposed to carry $12 of the factory's cost, so 500 hours' worth, $6,000, had nothing to land on. That is idle capacity, not overspending.",
+          "followups": [
+            "Which of these can the plant manager control?",
+            "What if output had passed 4,000 hours?",
+            "Why is there no efficiency variance here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.fixed-overhead-variances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set the rate.** $48,000 ÷ 4,000 hours = $12 an hour.\n2. **Spending variance.** $47,000 - $48,000 = -$1,000, so **$1,000 F**.\n3. **Overhead applied.** 3,500 allowed hours × $12 = $42,000.\n4. **Production volume variance.** $48,000 - $42,000 = **$6,000 U**, the same as 500 hours × $12.\n5. **Check.** Underapplied overhead is $47,000 - $42,000 = $5,000, which is $6,000 U less $1,000 F.\n\nThe slip is to use the actual $47,000 in step 4, which gives $5,000. The volume variance compares the **budget** with the amount applied; what was really spent belongs only to the spending variance.",
+          "followups": [
+            "What would the variance be at 4,300 hours?",
+            "How would a higher denominator change the answer?",
+            "What if hours worked differ from hours allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.fixed-overhead-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lump the two together, and the report says that fixed overhead is $5,000 short. The obvious response is to cut spending, but spending was already $1,000 under budget. More cuts would mean skipped maintenance and no gain, because the shortfall comes from 500 hours of work that the plant did not do.\n\nKept apart, the $6,000 raises the right question: why is the plant not full? The answer may be weak orders, a breakdown, or more capacity than the business needs, and those are decisions for people well above the shop floor.",
+          "followups": [
+            "What can a company do with idle capacity?",
+            "Does closing the $5,000 change income?",
+            "Is an unfavorable volume variance always bad?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.fixed-overhead-variances.card-plain": 1,
+        "bar-variance-analysis.fixed-overhead-variances.card-steps": 1,
+        "bar-variance-analysis.fixed-overhead-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.production-volume-variance-meaning",
+      "hash": "25d39a5d06dc",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.production-volume-variance-meaning.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restaurant pays rent for 50 tables. If only 40 fill up, the rent is no higher, but a fifth of it is paying for empty chairs.\n\nThe unfavorable production volume variance puts a price on the empty chairs. The company built its cost per unit on a certain level of output, and it made less, so part of the fixed cost was not attached to any product. Not a dollar more was spent than planned. The variance says that the plant was underused, and it does not say why.",
+          "followups": [
+            "What does a favorable volume variance mean?",
+            "How is the denominator level chosen?",
+            "Where does the unapplied cost end up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.production-volume-variance-meaning.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. budgets $30,000 of fixed overhead for 10,000 tubs, or $3 a tub. It makes 8,000 and spends exactly $30,000.\n\n- **Spending variance:** $30,000 - $30,000 = **$0**. Costs were on budget to the dollar.\n- **Production volume variance:** $30,000 - (8,000 × $3) = **$6,000 U**.\n\nThe $6,000 is the share of the factory that 2,000 missing tubs would have carried. Polar's bank balance shows no trace of it. What it did lose is the profit on tubs that it might have sold, and this variance does not measure that.",
+          "followups": [
+            "What if Polar had made 11,000 tubs?",
+            "What would lost profit on 2,000 tubs be based on?",
+            "Should Polar shrink its factory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.production-volume-variance-meaning.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mistake it for overspending, and managers will hunt for cuts in a budget that was kept. Rent and depreciation do not respond, so what goes is training and maintenance, and the plant comes out of the slow season in worse shape.\n\nThere is a subtler harm. A manager who is scored on this variance can make it vanish by producing more, orders or no orders. The warehouse fills, cash is spent on materials and wages, and the report turns favorable. Ask first whether customers wanted the missing units. If they did not, making fewer was the right decision.",
+          "followups": [
+            "Who should be held responsible for this variance?",
+            "How does variable costing avoid this temptation?",
+            "How do I spot production without orders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.production-volume-variance-meaning.card-plain": 1,
+        "bar-variance-analysis.production-volume-variance-meaning.card-example": 1,
+        "bar-variance-analysis.production-volume-variance-meaning.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.denominator-level-effect",
+      "hash": "31b458540f2a",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.denominator-level-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take a factory that could make 25,000 units but expects to sell 20,000. You can share its cost among the 20,000, and each unit looks expensive. Or you can share it among the 25,000 it could make; each looks cheaper, and the cost of the unused fifth is left standing on its own.\n\nThe second way is practical capacity. The rent is the same; what changes is whether the cost of the empty space is hidden inside each product or shown as a separate amount, which is the larger volume variance.",
+          "followups": [
+            "How is practical capacity different from theoretical capacity?",
+            "What is normal capacity utilization?",
+            "Does the choice change net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.denominator-level-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has $100,000 of budgeted fixed overhead. It expects to make 20,000 units, but the plant could realistically make 25,000. It makes 20,000.\n\n| Rate based on | Rate per unit | Applied | Volume variance |\n|---|---:|---:|---:|\n| Expected demand | $5 | $100,000 | $0 |\n| Practical capacity | $4 | $80,000 | $20,000 U |\n\nThe first line suggests that all is well. The second says that $20,000 a year pays for space nobody uses. If Cub spent $103,000, the spending variance would be $3,000 U on both lines, because it compares spending with the $100,000 budget.",
+          "followups": [
+            "What if Cub made 22,000 units?",
+            "What could Cub do with the spare capacity?",
+            "How would each rate affect inventory cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.denominator-level-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Hide idle capacity in the unit cost, and customers are asked to pay for it. Orders fall, so next year's expected volume is lower, the rate goes up, the product looks more expensive still, and the price rises again. A company can price itself out of its market this way while the factory's real cost has not changed at all.\n\nWith a rate based on practical capacity, the unit cost stays steady when demand dips, and the cost of the unused space becomes a decision for managers: find work for it, rent it out, or let it go.",
+          "followups": [
+            "What does theoretical capacity leave out?",
+            "What happens to each rate if demand falls further?",
+            "When is spare capacity worth keeping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.denominator-level-effect.card-plain": 1,
+        "bar-variance-analysis.denominator-level-effect.card-example": 1,
+        "bar-variance-analysis.denominator-level-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.variable-costing-overhead-variances",
+      "hash": "63068362ffdd",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.variable-costing-overhead-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The production volume variance exists because absorption costing tries to hand out a fixed cost, a slice to each unit. If too few units are made, some slices are left over.\n\nVariable costing never slices it. The whole fixed cost of the period goes to expense, whether the plant makes one unit or a million, so nothing can be left over. The only question that remains is a simple one: did we spend what we said we would? That is the spending variance.",
+          "followups": [
+            "Do variable overhead variances change under variable costing?",
+            "Which method does GAAP require?",
+            "Where can I see unused capacity under variable costing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.variable-costing-overhead-variances.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. budgets $90,000 of fixed overhead for 10,000 units, or $9 a unit. It makes 9,000 units and spends $93,000.\n\n**Absorption costing** reports two variances:\n- Spending: $93,000 - $90,000 = $3,000 U\n- Production volume: $90,000 - (9,000 × $9) = $9,000 U\n\n**Variable costing** reports one: spending, **$3,000 U**. All $93,000 is this period's expense, so there is no applied amount to compare the budget with. The 1,000 units that were not made still matter to Grizzly, but any harm shows up as sales it missed, not as a cost variance.",
+          "followups": [
+            "What if Grizzly had made 11,000 units?",
+            "How would income differ between the two methods?",
+            "Is the $3,000 the plant manager's responsibility?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.variable-costing-overhead-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager can erase an unfavorable volume variance by making goods nobody ordered. Under variable costing there is nothing to erase, so production can follow demand, and cash is not turned into stock just to improve a report.\n\nThe price of that is silence. A plant that runs half empty shows no variance for it, and an owner reading a variable costing report might not realize how much capacity is going unused. Companies that use it inside have to watch capacity some other way, such as hours available against hours used.",
+          "followups": [
+            "How does absorption costing reward overproduction?",
+            "Which reports use variable costing?",
+            "Can a company run both methods at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.variable-costing-overhead-variances.card-plain": 1,
+        "bar-variance-analysis.variable-costing-overhead-variances.card-example": 1,
+        "bar-variance-analysis.variable-costing-overhead-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.overhead-variance-groupings",
+      "hash": "1ec1300976ac",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.overhead-variance-groupings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are four overhead variances: two about spending, one about hours, and one about volume. The different \"ways\" are just how many piles you sort them into.\n\nThree-way puts the two spending variances in one pile. Two-way goes further and puts spending and hours together, leaving one pile for what managers can control and one for how full the plant was. Nothing is recalculated and nothing is lost: every version adds up to the same over- or underapplied overhead.",
+          "followups": [
+            "How do I compute the three-way spending variance directly?",
+            "Why is volume always kept apart?",
+            "Which version tells a manager the most?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.overhead-variance-groupings.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has four overhead variances: variable spending $300 U, efficiency $500 U, fixed spending $200 F, and volume $1,000 U.\n\n| Version | Spending | Efficiency | Volume |\n|---|---:|---:|---:|\n| Three-way | $100 U | $500 U | $1,000 U |\n\n- The spending figure is $300 U less $200 F.\n- **Two-way** adds the first two columns: a budget variance of **$600 U**, and the same volume variance of $1,000 U.\n\nEither way the total is $1,600 U, Kodiak's underapplied overhead.",
+          "followups": [
+            "Why did the $200 F reduce the spending variance?",
+            "How do I compute the $600 without the parts?",
+            "What if the volume variance were favorable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.overhead-variance-groupings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each time variances are combined, good news can cover bad. A saving on insurance may offset supplies that ran well over, and the combined spending figure looks harmless. A plant manager reading a two-way report sees even less, since slow work and high prices are in the same number.\n\nThe shorter versions still have their place. If the records do not separate actual overhead into fixed and variable, a four-way split cannot be done. And a senior manager may want only two answers: how much was within the plant's control, and how much came from volume.",
+          "followups": [
+            "What does controllable mean here?",
+            "How do I go back from two-way to four-way?",
+            "Which variances is a supervisor responsible for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.overhead-variance-groupings.card-plain": 1,
+        "bar-variance-analysis.overhead-variance-groupings.card-example": 1,
+        "bar-variance-analysis.overhead-variance-groupings.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.two-way-budget-variance",
+      "hash": "0a9b0b4c043a",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.two-way-budget-variance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What should overhead have cost for the work that was produced? The output called for 4,500 hours, so the answer is $30,000 plus 4,500 hours at $4, or $48,000. It cost $50,000, so the plant ran $2,000 over.\n\nThat $2,000 has two causes mixed together: paying too much, and taking 200 hours too long. The three-way method pulls them apart. It allows for the 4,700 hours really worked, so that its $1,200 is spending alone, and the other $800 is the extra time.",
+          "followups": [
+            "What is left out of this variance?",
+            "Why is it called controllable?",
+            "How would I compute the volume variance here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.two-way-budget-variance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Flex the variable part to hours allowed.** 4,500 × $4 = $18,000.\n2. **Add budgeted fixed overhead.** $30,000 + $18,000 = $48,000.\n3. **Compare with actual overhead.** $50,000 - $48,000 = **$2,000 U**.\n\nThe slip is to use the 4,700 hours worked, which gives the **three-way** spending variance: $50,000 - ($30,000 + 4,700 × $4) = $50,000 - $48,800 = $1,200 U.\n\nThe $800 between the two answers is the efficiency variance, (4,700 - 4,500) × $4. Two-way takes it in; three-way shows it separately.",
+          "followups": [
+            "What if fewer hours were worked than allowed?",
+            "What more do I need for the volume variance?",
+            "How do I find total underapplied overhead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.two-way-budget-variance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The hours in the formula decide how much slack the plant is given. Use the 4,700 hours worked, and the budget grows to cover the 200 hours that should not have been needed. A plant could take ever longer over the same output, and its allowance would rise right along with it.\n\nUsing the hours allowed holds the plant to what its output justified, so slow work counts against it as much as high prices do. The figure is only a starting point, though: $2,000 does not say which of the two happened, and the remedy depends on that.",
+          "followups": [
+            "How do I split the $2,000 for the manager?",
+            "Is fixed overhead spending really controllable?",
+            "What would a favorable budget variance mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.two-way-budget-variance.card-plain": 1,
+        "bar-variance-analysis.two-way-budget-variance.card-steps": 1,
+        "bar-variance-analysis.two-way-budget-variance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.disposing-of-variances",
+      "hash": "6a5672bb5669",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.disposing-of-variances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All year, products were recorded at what they **should** have cost. The variance accounts collected the difference from what they really cost, and at year-end that difference needs a home.\n\nIf it is small, it goes to cost of goods sold, and no one is misled. If it is large, that would be unfair to the year, because the goods it relates to are not all sold. Some are on the shelf and some are half finished, so each gets its share. An overpayment for materials goes back one step further, to the materials still in the storeroom.",
+          "followups": [
+            "Why doesn't a labor variance go to Raw Materials?",
+            "How do I decide what is material?",
+            "Which way does a favorable variance move income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.disposing-of-variances.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. ends the year with a $20,000 unfavorable materials quantity variance, a material amount. The standard materials cost of the year's output sits 10% in work in process, 30% in finished goods, and 60% in cost of goods sold.\n\n- Work in process: 10% × $20,000 = $2,000\n- Finished goods: 30% × $20,000 = $6,000\n- Cost of goods sold: 60% × $20,000 = $12,000\n\nSo $12,000 lowers this year's income, and $8,000 waits in inventory. A **price** variance recorded at purchase would be spread over Raw Materials too, because some of the overpriced material may not have been used yet. A variance of $200 would simply go to cost of goods sold.",
+          "followups": [
+            "What entry records this proration?",
+            "What if the variance were favorable?",
+            "Why use standard materials cost as the basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.disposing-of-variances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Loose standards make this a real risk. Suppose a company sets its standards too high, so that every unit is recorded above what it cost and a large **favorable** variance builds up. Close all of it to cost of goods sold, and income jumps, while the goods in the warehouse stay on the balance sheet above cost. Investors see a profit that was created by the choice of standard.\n\nThat is why GAAP accepts standard costs for inventory only when they come reasonably close to actual cost. Prorating a large variance brings both inventory and income back to what was really spent.",
+          "followups": [
+            "What happens to income next year if this is skipped?",
+            "How often should standards be revised?",
+            "What does an unfavorable variance do to COGS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.disposing-of-variances.card-plain": 1,
+        "bar-variance-analysis.disposing-of-variances.card-example": 1,
+        "bar-variance-analysis.disposing-of-variances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.prorated-variance-income-effect",
+      "hash": "85c7efa290ee",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.prorated-variance-income-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The crew's extra hours cost $50,000 more than standard. Which year should pay for it? Only the units sold this year belong in this year's income, and they hold 70% of the labor. So 70% of the extra cost, $35,000, goes with them.\n\nThe rest belongs to units still in the building. Their recorded cost goes up by $15,000, and that amount becomes an expense when a customer finally buys them.",
+          "followups": [
+            "What if all the units had been sold?",
+            "How is the $15,000 split between the two inventories?",
+            "What if the variance were favorable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.prorated-variance-income-effect.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide the treatment.** The variance is material, so prorate it by the standard labor cost in each account.\n2. **Find the share for goods sold.** 70% × $50,000 = **$35,000**, which raises cost of goods sold and lowers income.\n3. **Find what stays in inventory.** Work in process gets 10% × $50,000 = $5,000, and finished goods 20% × $50,000 = $10,000, for $15,000 in all.\n4. **Check.** $35,000 + $5,000 + $10,000 = $50,000.\n\nThe slip is to answer $50,000, the effect when the variance is **immaterial** and closed to cost of goods sold. Also use the labor in each account, not its total balance, since this is a labor variance.",
+          "followups": [
+            "What is the entry for this proration?",
+            "When does the $15,000 reach income?",
+            "What if 90% of the labor were in COGS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.prorated-variance-income-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take all $50,000 this year, and profit is $15,000 too low now and $15,000 too high later, when the remaining units sell at a cost that was never corrected. A company near a limit in its loan agreement could report a breach it did not have, or miss a target its managers had really met.\n\nThe balance sheet is wrong as well: inventory would stay at a standard that everyone knows is far below what the goods cost. A buyer or a lender valuing the company on it would be relying on a figure that the company's own accounts contradict.",
+          "followups": [
+            "Would GAAP allow inventory to stay at standard?",
+            "Does this apply to idle or abnormal labor costs?",
+            "How might a company avoid large variances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.prorated-variance-income-effect.card-plain": 1,
+        "bar-variance-analysis.prorated-variance-income-effect.card-steps": 1,
+        "bar-variance-analysis.prorated-variance-income-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.rate-variance-from-payroll",
+      "hash": "6a411bd76dac",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.rate-variance-from-payroll.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You know the total paid and the hours worked. To see whether the **pay** was too high, ask what those same hours would have cost at the agreed $20: $78,000. The company paid $79,950, so $1,950 is the price of paying more per hour. Over 3,900 hours, that is 50 cents each.\n\nThe 4,000 hours allowed answer another question, whether the work took too long. It did not: the crew finished 100 hours early.",
+          "followups": [
+            "What is the efficiency variance here?",
+            "Why would a company pay above the standard rate?",
+            "Does overtime pay show up in this variance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.rate-variance-from-payroll.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost the actual hours at the standard rate.** 3,900 × $20 = $78,000.\n2. **Compare with the payroll.** $79,950 - $78,000 = **$1,950 U**.\n3. **Check with the actual rate.** $79,950 ÷ 3,900 = $20.50, and 3,900 × $0.50 = $1,950.\n\nThe slip is to use the 4,000 hours allowed: $79,950 - $80,000 = -$50, which looks $50 **favorable**. That is the total labor variance. It combines $1,950 U of rate with an efficiency variance of (3,900 - 4,000) × $20 = $2,000 F.",
+          "followups": [
+            "What is the entry for this payroll?",
+            "What if 4,050 hours had been worked?",
+            "How do I find actual hours if they are not given?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.rate-variance-from-payroll.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Against the budget for the output, this payroll is $50 under, and a busy manager would move on. Beneath it, the plant is now paying 50 cents more an hour, and only an unusually quick month covered it. Let the crew return to standard speed, and labor runs over by about $2,000 a month with no new cause to point to.\n\nSeparating the rate tells whoever sets pay, or plans overtime, that the standard no longer holds. It may also show that experienced, better-paid workers are worth the money, since here they gave back slightly more than they cost.",
+          "followups": [
+            "How can I tell whether the two variances are linked?",
+            "Should the standard rate be raised to $20.50?",
+            "Who is responsible for a rate variance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.rate-variance-from-payroll.card-plain": 1,
+        "bar-variance-analysis.rate-variance-from-payroll.card-steps": 1,
+        "bar-variance-analysis.rate-variance-from-payroll.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-variance-analysis.underapplied-fixed-overhead",
+      "hash": "28eac665a493",
+      "answers": [
+        {
+          "id": "bar-variance-analysis.underapplied-fixed-overhead.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The factory's fixed bills were $61,200, but its products were charged only $55,000 of them. The $6,200 left over has two separate causes.\n\nOne is small and ordinary: the bills came in $1,200 above the budget. The other is larger and different in kind: the plant expected 12,000 hours of work and turned out 11,000 hours' worth, so 1,000 hours, at $5 each, never took their share of the cost. Most of the gap comes from quiet machines, not from high bills.",
+          "followups": [
+            "Where does the $6,200 go at year-end?",
+            "What if the plant had produced 13,000 hours' worth?",
+            "Which cause can the production manager fix?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.underapplied-fixed-overhead.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set the rate.** $60,000 ÷ 12,000 hours = $5 an hour.\n2. **Find what was applied.** 11,000 allowed hours × $5 = $55,000.\n3. **Find the shortfall.** $61,200 - $55,000 = **$6,200 underapplied**.\n4. **Explain it.**\n   - Spending: $61,200 - $60,000 = $1,200 U\n   - Production volume: (12,000 - 11,000) × $5 = $5,000 U\n5. **Check.** $1,200 + $5,000 = $6,200.\n\nThe slip is to stop at the $1,200, as if spending over budget were the whole story. The budget is the stepping stone between what was spent and what was applied, and each side of it is a variance.",
+          "followups": [
+            "What if spending had been $1,200 under budget?",
+            "Do hours actually worked matter here?",
+            "How does variable overhead add to this total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-variance-analysis.underapplied-fixed-overhead.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the owner treats the whole $6,200 as waste, the plant will be told to cut $6,200 of fixed cost. Only $1,200 of it was ever overspent. The rest would have to come out of rent already promised and people already needed for the next busy month.\n\nThe $5,000 is a message for someone else. It says that the plant had room for 1,000 more hours of work than it was given, which is a matter of orders and scheduling. Until the balance is closed, profit is also overstated, because $6,200 of real cost has not been charged to any product.",
+          "followups": [
+            "How does closing the balance affect income?",
+            "Would a different denominator make the $5,000 smaller?",
+            "What if part of the balance belongs in inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-variance-analysis.underapplied-fixed-overhead.card-plain": 1,
+        "bar-variance-analysis.underapplied-fixed-overhead.card-steps": 1,
+        "bar-variance-analysis.underapplied-fixed-overhead.card-matters": 1
+      }
+    }
+  ]
+}

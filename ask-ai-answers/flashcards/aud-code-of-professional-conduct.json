@@ -1,0 +1,2355 @@
+{
+  "chapter": "aud-code-of-professional-conduct",
+  "cards": [
+    {
+      "question": "aud-code-of-professional-conduct.principles-rules-interpretations",
+      "hash": "35a9afae81a4",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The Code speaks at three depths. At the top are ideals, such as serving the public. They set the direction, but nobody is disciplined for missing an ideal alone, because an ideal is too broad to say exactly what it demands.\n\nBelow them are rules, written firmly enough that breaking one can cost a CPA a membership or a license. Last come interpretations, which take a rule and say what it means in a real situation, such as a gift from a client. You may depart from one, but then the burden is on you to explain why.",
+          "followups": [
+            "Who issues the interpretations?",
+            "What are the six principles?",
+            "Which rules apply to CPAs who work in business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-example.v1",
+          "preset": "card-example",
+          "text": "A member of the team auditing Bear Co. accepts a $5,000 watch from its CFO. All three levels of the Code have something to say:\n\n- **Principle:** auditors should be objective and independent. True, but not enforceable alone.\n- **Rule:** the Independence Rule requires independence in an audit. This is what the member can be disciplined under.\n- **Interpretation:** the guidance on gifts says independence is impaired unless a gift is clearly insignificant to the person who gets it.\n\nThe rule makes the conduct punishable. The interpretation is what tells everyone that a $5,000 watch breaks it.",
+          "followups": [
+            "What counts as a clearly insignificant gift?",
+            "Can a firm ever justify departing from an interpretation?",
+            "Who can discipline a CPA who breaks a rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A CPA who files interpretations under \"helpful advice\" is in for a shock. Suppose a firm lets an old invoice stay unpaid past the limit the interpretation on fees sets, then issues the audit report anyway. When a state board asks why, \"it was only an interpretation\" is no answer: the firm has to justify the departure, and usually it cannot.\n\nThe client pays too. If the firm was not independent, the bank that asked for audited statements may refuse them, and the client buys a second audit. Knowing which level you are reading tells you how much room you have.",
+          "followups": [
+            "What does the unpaid fees interpretation say?",
+            "What happens to an audit when independence is impaired?",
+            "Do principles ever affect how a rule is read?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.principles-rules-interpretations.card-plain": 1,
+        "aud-code-of-professional-conduct.principles-rules-interpretations.card-example": 1,
+        "aud-code-of-professional-conduct.principles-rules-interpretations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.six-principles",
+      "hash": "b4703b1886cf",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.six-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These describe the kind of person you would want behind an audit report. Read in order, they move from whom you serve, to who you are, to how you work.\n\nYou use moral judgment in all you do. You remember that strangers rely on you, not only the client who pays. You tell the truth and stay out of conflicts. You keep your skills up and do the work carefully. The last one is a pause before saying yes: does this service fit with the other five, for this client?",
+          "followups": [
+            "Can a CPA be disciplined for breaking a principle alone?",
+            "How does integrity differ from objectivity?",
+            "Who counts as \"the public\" here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.six-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., an audit client, asks its firm to run its payroll as well, including approving each payment. The firm tests the request against the principles:\n\n- **Scope and nature of services:** should it offer this at all, to this client?\n- **Objectivity and independence:** approving payments would make it part of Kodiak's management.\n- **The public interest:** Kodiak's bank relies on the audit, so more than Kodiak's convenience is at stake.\n- **Due care:** does the firm know payroll well enough?\n\nThe firm turns down the approvals. The rules on independence would lead it to the same place.",
+          "followups": [
+            "Which nonattest services can an auditor provide?",
+            "Why is approving payments a management responsibility?",
+            "What does due care require of a CPA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.six-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The client signs the check, so it is easy to slide into thinking the client is the only one being served. The principles say otherwise: a CPA's work belongs partly to investors, creditors, and others who never hired anyone.\n\nPicture a client that wants a doubtful receivable left alone because a loan is pending. A CPA who sees the job as pleasing the client lets it go, and the bank lends against money that will never arrive. The principles settle that conflict in advance, and they explain why the rules beneath them are as strict as they are.",
+          "followups": [
+            "Which rule turns the integrity principle into a requirement?",
+            "Do the principles apply to CPAs outside public practice?",
+            "What does independence add to objectivity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.six-principles.card-plain": 1,
+        "aud-code-of-professional-conduct.six-principles.card-example": 1,
+        "aud-code-of-professional-conduct.six-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.integrity-and-objectivity-rule",
+      "hash": "05e574e22b53",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tell the truth, do not serve two masters, and do not let someone else do your thinking.\n\nThe last part surprises people. If you believe a number is wrong and record it because your boss said so, you have broken the rule, even though the idea was your boss's. Your professional judgment is the thing people trust, so you cannot hand it over.\n\nNotice who is covered. Independence is asked only of people who audit, review, or do other attest work. Honesty is asked of everyone, including the CPA who keeps a company's own books.",
+          "followups": [
+            "What should I do if my supervisor insists?",
+            "How does the rule treat conflicts between two clients?",
+            "How is objectivity different from independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "A staff accountant at Panda Industries, who is an AICPA member, is told by the CFO to record $200,000 of January shipments as December sales.\n\nShe knows when the goods left. If she posts the entry, she breaks two duties at once: she **knowingly misrepresents facts**, and she **subordinates her judgment** to the CFO's. It does not help that she works in business rather than public practice, or that the CFO gave the order.\n\nWhat the rule asks of her is to object to the CFO first, then take it higher in the company if he will not change his mind.",
+          "followups": [
+            "How far up the company should she go?",
+            "Must she quit if nobody listens?",
+            "What if the CFO's view is an acceptable alternative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most misstatements start inside a company, at someone's keyboard, long before an auditor arrives. If only auditors owed a duty of honesty, the accountant who made the entry could say \"I was told to,\" and nobody would answer for it.\n\nThis rule closes that gap. It makes the controller, the tax preparer, and the consultant personally responsible for what they put their names to. When one of them gives way, a lender ends up trusting inflated profits, and the member faces discipline. The boss's order explains the entry, but it does not excuse it.",
+          "followups": [
+            "Which part of the Code covers members in business?",
+            "What is subordination of judgment?",
+            "Does this rule cover a client's illegal acts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-plain": 1,
+        "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-example": 1,
+        "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.general-standards-rule",
+      "hash": "190d708ce9a2",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.general-standards-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Know how to do the job, do it carefully, organize it and check your helpers' work, and gather enough facts before you reach a conclusion. That is what anyone would expect from a professional they hired, and the rule applies it to every service a CPA offers, whether an audit, a tax return, or advice.\n\nCompetence does not mean knowing everything on the first day. A CPA can accept work in a new area if study or help from someone who knows it will bring them up to speed before the work is done. Hoping for the best does not count.",
+          "followups": [
+            "Does this rule apply to tax and consulting work?",
+            "How does due care apply when software does the work?",
+            "What does the Compliance With Standards Rule add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.general-standards-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. asks its CPA to prepare sales tax filings for eight states. The CPA has only ever worked with one.\n\nShe may accept if she can learn the other states' rules, or bring in someone who knows them, before the filings are due. She then sets a calendar of due dates and reviews what her assistant prepares, which covers planning and supervision.\n\nNow suppose Koala sends only its total sales for the year, and she splits the total evenly among the eight states. That fails the last requirement: she does not have **sufficient relevant data**, and she needs sales by state before she can file anything.",
+          "followups": [
+            "What if she cannot become competent in time?",
+            "Who is responsible for the assistant's mistakes?",
+            "Which other rules cover the quality of a CPA's work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.general-standards-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client usually cannot tell good work from bad until the damage arrives. The tax notice comes two years later, or the buyer of the business finds that the figures behind the price were guesses.\n\nAudits have detailed standards of their own, but plenty of CPA work, such as advice and tax planning, has far fewer. This rule is the floor under all of it. When a CPA takes on work beyond their skill to keep a client happy, the client pays the penalties and interest, and the CPA answers for accepting the job in the first place.",
+          "followups": [
+            "Can a CPA be disciplined for poor consulting work?",
+            "What does \"sufficient relevant data\" mean?",
+            "How is competence linked to the due care principle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.general-standards-rule.card-plain": 1,
+        "aud-code-of-professional-conduct.general-standards-rule.card-example": 1,
+        "aud-code-of-professional-conduct.general-standards-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.accounting-principles-rule",
+      "hash": "45cd0f1c2dc4",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.accounting-principles-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally, following GAAP and telling the truth lead to the same place. So if statements break GAAP in a way big enough to matter, a CPA may not say they follow it.\n\nOnce in a great while the two part ways: a standard, applied to facts its authors never pictured, would paint a false picture. Then the company may do something else, and the CPA may still stand behind the statements, as long as readers are told what was done, how much it changed, and why. The exception protects the reader. It is not there for a company that simply dislikes the answer GAAP gives.",
+          "followups": [
+            "What must be disclosed about the departure?",
+            "Does the rule cover small departures from GAAP?",
+            "Which part of the Code holds this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.accounting-principles-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. wants to leave a $900,000 loss out of its income statement, because reporting it would worry its bank. Its CPA cannot say the statements follow GAAP. Bad news is not misleading, so the exception does not apply, and disclosing the omission would not cure it.\n\nNow change the facts. A law passed after the accounting standard was written makes the standard's result plainly misleading for one of Grizzly's transactions. Grizzly uses another treatment and explains in the notes what it did, the effect on each amount, and why following GAAP would have misled readers. Here the member may still say the statements follow GAAP.",
+          "followups": [
+            "Who decides that following GAAP would mislead?",
+            "What if the departure is not disclosed?",
+            "Would an immaterial departure cause a problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.accounting-principles-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders and investors can compare companies because everyone keeps score by the same rulebook. If any company could call its own case special, the comparison would be worthless, and the companies with the most to hide would be first in line.\n\nThat is why the opening is so narrow and why disclosure comes with it: a reader who sees the amount and the reason can undo the departure and compare anyway. A CPA who accepts a weak excuse puts the profession's name on numbers that break the rules, and a bank may lend on profit that was never there.",
+          "followups": [
+            "What does the Compliance With Standards Rule require?",
+            "Can a CPA be disciplined for getting this wrong?",
+            "Does this rule let a CPA share confidential information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.accounting-principles-rule.card-plain": 1,
+        "aud-code-of-professional-conduct.accounting-principles-rule.card-example": 1,
+        "aud-code-of-professional-conduct.accounting-principles-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.contingent-fees",
+      "hash": "d6c5007a9c6d",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.contingent-fees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A contingent fee is paid only if things turn out a certain way, or grows with the result: a share of the money saved, for instance. Whoever earns one wants the result to look good.\n\nThat is harmless between a business and its adviser. It is a problem when strangers rely on the same firm's word about the business. So the bar follows the clients whose numbers the firm vouches for. A compilation is on the list only when outsiders will use it and nothing in it warns them that the firm is not independent.",
+          "followups": [
+            "Can a firm charge contingent fees to other clients?",
+            "For what period does the bar apply?",
+            "Are commissions treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.contingent-fees.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP offers to review shipping contracts for 20% of whatever it saves the client. Two clients say yes.\n\n- **Kodiak Co.** gets only consulting from the firm. The fee is allowed. If the review saves $50,000, the firm earns 20% × $50,000 = $10,000.\n- **Polar Inc.** is an audit client. The same fee is **barred**, although the shipping review has nothing to do with the audit.\n\nFor Polar, the firm could charge by the hour or a fixed amount agreed in advance, so that its pay does not depend on how much Polar saves.",
+          "followups": [
+            "What if Polar were only a review client?",
+            "Would telling Polar's bank about the fee help?",
+            "What else must hold before consulting for an audit client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.contingent-fees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine a firm that earns a quarter of every dollar of cost savings its client reports, and then audits those savings. The higher the number, the bigger its paycheck. A lender reading the clean opinion has no idea that the auditor was paid by the result.\n\nTiming catches people as well. The bar covers the engagement and the period the financial statements cover. A firm that agrees to a results-based consulting fee in the spring may find it cannot take on that year's audit in the fall, and the client has to look for another auditor.",
+          "followups": [
+            "Which threat does a contingent fee create?",
+            "Is a success fee allowed on a tax refund claim?",
+            "Why does a disclosure matter for compilations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.contingent-fees.card-plain": 1,
+        "aud-code-of-professional-conduct.contingent-fees.card-example": 1,
+        "aud-code-of-professional-conduct.contingent-fees.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.contingent-fee-on-a-refund",
+      "hash": "18ad9ca6a31b",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tax return is supposed to show the right tax, whatever that is. Pay the preparer a slice of the refund, and every doubtful deduction becomes a raise.\n\nFor most work, whether a contingent fee is allowed depends on **who the client is**: fine for a consulting client, barred for an audit client. Tax returns and refund claims are different, because here the ban attaches to **the work itself**. It makes no difference that the firm has never audited the client and never will. The CPA has to charge in a way that does not depend on the refund.",
+          "followups": [
+            "How can the CPA charge for an amended return?",
+            "When are contingent fees allowed for other work?",
+            "Does the ban cover original returns too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, which has no audit or review, discovers that it missed an $80,000 deduction last year. Its CPA offers to amend the return for 25% of whatever refund comes back.\n\n**Not allowed.** The CPA performs no attest work for Panda, but that does not matter: the fee depends on the result of an amended return.\n\nThe CPA quotes $1,500 instead, or an hourly rate. Panda owes it whether the refund is large, small, or denied, so the CPA has no stake in the amount claimed. If the same CPA helped Panda cut its freight costs, a fee based on savings would be fine.",
+          "followups": [
+            "Would the answer change if Panda agreed in writing?",
+            "Why is the freight work treated differently?",
+            "What if Panda later becomes an audit client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With a percentage fee, the preparer collects when the refund arrives and the taxpayer carries the risk afterward. If the deduction does not hold up, it is the taxpayer who repays the refund with interest and perhaps penalties, on a claim that may have been stretched to raise somebody's fee.\n\nThe public loses as well, since inflated refunds come out of money everyone else paid in. A CPA who assumes that a contingent fee is fine for any client without an audit walks straight into a violation, often on a small job, and can be disciplined for it.",
+          "followups": [
+            "Which rule contains this ban?",
+            "Are referral fees banned for tax clients as well?",
+            "What makes a fee contingent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-plain": 1,
+        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-example": 1,
+        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.client-records-unpaid-fees",
+      "hash": "7e21c12c864a",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.client-records-unpaid-fees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a tailor you have not paid. The cloth you brought in is yours, and you can have it back at any time. The suit made from it can stay on the rack until you settle the bill. The tailor's own patterns were never yours at all.\n\nA CPA's files sort the same way. What the client brought in goes back, paid or not. What the firm was hired to make can wait for payment for that work. The firm's notes on how it did its job stay with the firm. The one thing a CPA may never do is hold your cloth hostage.",
+          "followups": [
+            "When does the 45-day clock start?",
+            "Can the firm charge for making copies?",
+            "What are supporting records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.client-records-unpaid-fees.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. leaves its CPA firm while still owing $4,000 for bookkeeping. On June 1 it asks for everything the firm has.\n\n- **Bank statements Cub supplied:** the firm returns them as soon as practicable, and by July 16 at the latest, 45 days later. The unpaid bill is no excuse.\n- **Journals the firm prepared:** the firm may hold them until the $4,000 is paid, since that is the work the bill is for.\n- **The firm's own analysis from its engagement:** this stays with the firm, even after Cub pays.\n\nIt may also charge Cub a reasonable fee for finding and copying the records.",
+          "followups": [
+            "What if the unpaid fee were for different work?",
+            "Is a tax return the firm prepared a client record?",
+            "Which rule does withholding records break?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.client-records-unpaid-fees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A business without its invoices and bank statements cannot file its tax return, answer an auditor, or show a lender its figures. Holding them back over a bill gives the CPA leverage far beyond the size of the debt, and it uses property that belongs to the client.\n\nCPAs get into trouble here for understandable reasons: they are owed money and the box of records is right there. But an act discreditable can bring discipline over a few thousand dollars that ordinary collection could have handled. The rule still protects the firm, which can hold its own unpaid work product.",
+          "followups": [
+            "What makes an act discreditable?",
+            "Must the firm hand over its audit documentation?",
+            "What counts as an extenuating circumstance for lateness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.client-records-unpaid-fees.card-plain": 1,
+        "aud-code-of-professional-conduct.client-records-unpaid-fees.card-example": 1,
+        "aud-code-of-professional-conduct.client-records-unpaid-fees.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.commission-vs-referral-fee",
+      "hash": "7f7b6dabbd69",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.commission-vs-referral-fee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are thank-you money for sending someone business. What separates them is what you recommended.\n\nA **commission** comes from recommending a thing: insurance, software, an investment. A **referral fee** comes from recommending another CPA's services. The Code worries more about the first when the client is audited, because a firm paid by an outside seller no longer looks like a neutral judge, and telling the client does not repair how that looks to outsiders. For sending a client to another CPA, the Code asks only that the client know about the payment.",
+          "followups": [
+            "Can I pay someone for sending me a client?",
+            "Which other attest clients does the commission ban cover?",
+            "Must the disclosure go to the client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.commission-vs-referral-fee.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is an audit client. In one month its firm makes two recommendations:\n\n- A payroll software vendor pays the firm $2,000 for steering Grizzly to its product. That is a **commission**. The firm cannot accept it, even if it tells Grizzly.\n- A CPA who handles foreign tax filings pays the firm $1,000 for sending Grizzly over. That is a **referral fee**. The firm may keep it once it discloses it to Grizzly.\n\nIf Grizzly were only a tax client, with no attest work, the firm could keep both payments by disclosing them.",
+          "followups": [
+            "What if Grizzly got only a compilation?",
+            "Does the size of the payment matter?",
+            "Would a commission from Grizzly itself be allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.commission-vs-referral-fee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When your CPA says \"buy this policy,\" you assume the advice is for your benefit. If the insurer is paying for that sentence, you may end up with a worse policy at a higher price and never learn why. Disclosure lets a client weigh the advice.\n\nFor an audit client, the people at risk also include lenders and investors, who will never see the disclosure. That is the trap: a firm that carefully discloses an insurance commission to an audit client believes it is covered, and it has broken the rule anyway.",
+          "followups": [
+            "Which threat does taking a commission create?",
+            "When does the commission ban start and end?",
+            "How do contingent fees compare with commissions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.commission-vs-referral-fee.card-plain": 1,
+        "aud-code-of-professional-conduct.commission-vs-referral-fee.card-example": 1,
+        "aud-code-of-professional-conduct.commission-vs-referral-fee.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.non-cpa-owners",
+      "hash": "5092e70039dc",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.non-cpa-owners.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Modern firms need people who are not CPAs, such as technology and valuation specialists, and good ones often want a share of the business. The Code allows that, as long as CPAs keep hold of the steering wheel.\n\nSo CPAs hold more than half, both of the money and of the votes. Everyone else who owns a piece has to work there, serving clients as their main job. Someone who only puts in money wants a return and has no license to lose. And whoever owns what, a CPA answers for the audits.",
+          "followups": [
+            "What forms can a CPA firm take?",
+            "Can a retired founder's name stay in the firm's name?",
+            "When may a firm call itself \"Members of the AICPA\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.non-cpa-owners.card-example.v1",
+          "preset": "card-example",
+          "text": "Three CPAs own all of Ursa & Cub CPAs. They want to give 30% to a cybersecurity specialist and 25% to a valuation expert, both of whom would work for the firm's clients full time.\n\nBoth would be active owners, so that condition is met. But the CPAs would be left with 100% - 30% - 25% = 45%, which is not a majority. **Not permitted.**\n\nWith shares of 25% and 20%, the CPAs keep 100% - 25% - 20% = 55%. That works, provided they also hold a majority of the votes and a CPA has ultimate responsibility for the attest work.",
+          "followups": [
+            "What if the valuation expert stopped working for clients?",
+            "Could the non-CPAs hold equal voting rights?",
+            "Could an outside investor own just 5%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.non-cpa-owners.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit quality costs money: more hours, more testing, sometimes a lost client. An outside investor sees those as expenses to trim. If such owners could outvote the CPAs, the pressure to cut a week of testing would come from people whom no state board can discipline, and the lenders relying on the report would never know.\n\nFor the members in the firm, getting the ownership wrong is serious too. They may practice only in a permitted form of organization, so a single share sale to the wrong buyer puts every CPA in the firm in breach.",
+          "followups": [
+            "What makes a firm name misleading?",
+            "Does owning a share make a non-CPA a covered member?",
+            "Who decides which forms of organization are permitted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.non-cpa-owners.card-plain": 1,
+        "aud-code-of-professional-conduct.non-cpa-owners.card-example": 1,
+        "aud-code-of-professional-conduct.non-cpa-owners.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.independence-mind-vs-appearance",
+      "hash": "b16e616b73d0",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.independence-mind-vs-appearance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the referee at your child's game is the other team's coach's sister. She may call every play fairly. You still would not be happy, and nobody could blame you.\n\n**Of mind** is about what is really going on in the referee's head: is she honest and unswayed? **In appearance** is about what a sensible person in the stands would think after learning the facts. Auditors need both, because the public cannot look inside anyone's head. All it can see are the relationships, so those have to be clean as well.",
+          "followups": [
+            "Who is the \"reasonable, informed third party\"?",
+            "Can safeguards restore independence in appearance?",
+            "Is objectivity the same as independence of mind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.independence-mind-vs-appearance.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s engagement partner spends every winter holiday with Kodiak's CFO. Each pays their own way. On the audit, the partner is tough and insists on a $300,000 adjustment that the CFO hates.\n\n- **Of mind:** intact. The friendship did not stop the partner from pressing the point.\n- **In appearance:** doubtful. An outsider who knew about the holidays could well conclude that objectivity was compromised, so the firm assigns another partner.\n\nIt can fail the other way too. A senior with no ties to Kodiak accepts a weak explanation just to avoid an argument. That looks fine from outside, but the judgment was compromised.",
+          "followups": [
+            "Which threat does the friendship create?",
+            "Would owning Kodiak stock be treated the same way?",
+            "What if no other partner is available?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.independence-mind-vs-appearance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What an auditor sells is belief. A bank cannot check the auditor's private thoughts, only the facts it can find. If it learns that the partner owned shares in the borrower, it will stop trusting the report, even if every number in it is right, and the client may have to pay for the audit twice.\n\nA failure of mind is quieter and more dangerous. Nothing looks wrong, the report reads normally, and a misstatement the auditor chose not to chase goes out to everyone who relies on it. The Code asks for both because each covers what the other cannot.",
+          "followups": [
+            "Which relationships always impair independence?",
+            "How do professional skepticism and independence relate?",
+            "Which CPA services require independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.independence-mind-vs-appearance.card-plain": 1,
+        "aud-code-of-professional-conduct.independence-mind-vs-appearance.card-example": 1,
+        "aud-code-of-professional-conduct.independence-mind-vs-appearance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.conceptual-framework-steps",
+      "hash": "12ccb0bb2869",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.conceptual-framework-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "No rulebook can list every relationship a CPA might have. For the ones it misses, the Code gives a way of thinking instead of an answer.\n\nAsk what could pull on your judgment here. Ask how strong that pull is. If it is strong, find something that weakens it, such as putting someone else in charge. If nothing weakens it enough, say no to the work. The last step is the one that hurts, since it costs a fee, and it is there so that \"we thought about it\" is never the end of the story.",
+          "followups": [
+            "How do I judge whether a threat is significant?",
+            "When should I use a specific rule instead?",
+            "Do members in business have a framework too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.conceptual-framework-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. hires a new controller, and she turns out to be the audit manager's closest friend since college. No specific rule covers friends, so the firm works through the steps:\n\n1. **Identify:** a familiarity threat.\n2. **Evaluate:** the controller prepares the statements that the manager reviews, and the two are very close. The threat is significant.\n3. **Apply a safeguard:** another manager takes over the Koala audit.\n4. **Decline or end:** not needed, because the safeguard works.\n\nIn a tiny firm with nobody else who could do the job, step 3 might fail, and the firm would have to give up the audit.",
+          "followups": [
+            "What if the friend worked in Koala's warehouse instead?",
+            "What other safeguards could the firm use?",
+            "What if the controller were the manager's sister?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.conceptual-framework-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a method, a firm facing an odd situation tends to reason, \"No rule forbids it, so it is fine.\" That is how a partner ends up auditing a company run by a lifelong friend, and how a generous estimate gets waved through.\n\nSkipping straight to safeguards is the other failure. A firm writes \"second partner review\" in the file without asking whether it truly weakens the threat. If it does not, independence is still impaired, and the lender who relied on the opinion is holding a report from a firm that was not independent.",
+          "followups": [
+            "What does an \"acceptable level\" of threat mean?",
+            "Where do safeguards come from?",
+            "What happens to an audit if the threat remains?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.conceptual-framework-steps.card-plain": 1,
+        "aud-code-of-professional-conduct.conceptual-framework-steps.card-example": 1,
+        "aud-code-of-professional-conduct.conceptual-framework-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.acceptable-level-of-threat",
+      "hash": "68985102ae11",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.acceptable-level-of-threat.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The test is not whether you feel sure of your own honesty. It is whether a sensible stranger who knew the whole story would trust your work.\n\nEach word pulls its weight. **Reasonable** rules out the cynic who suspects everyone. **Informed** means the stranger knows the safeguards too, as well as the worrying part. And \"acceptable\" is not zero: every audit client pays its auditor, which is a small pull on judgment in itself. The question is whether the pull is strong enough that a fair-minded outsider would doubt the result.",
+          "followups": [
+            "What if the threat is above an acceptable level?",
+            "Which safeguards can bring a threat down?",
+            "Does this test apply when a rule already prohibits something?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.acceptable-level-of-threat.card-example.v1",
+          "preset": "card-example",
+          "text": "A staff auditor on the Bear Co. engagement has a cousin who works there. No specific rule covers cousins, so the firm asks what an informed outsider would think.\n\n- **The cousin drives a forklift in Bear's warehouse** and has no part in the accounting. An outsider would shrug. The threat is at an acceptable level, and nothing more is needed.\n- **The cousin is Bear's treasurer, and the staff auditor tests cash.** Now the outsider would worry. The threat is too high, so the firm moves the staff auditor off the engagement.\n\nThe relationship is the same in both cases. What changed is how much it could bend the work.",
+          "followups": [
+            "What if the cousin were a brother?",
+            "Which threat does the cousin create?",
+            "Would extra review of the cash work be enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.acceptable-level-of-threat.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People judge their own motives kindly. The partner deciding whether a friendship is a problem is the same partner who would lose the client if it were. An outside yardstick takes that decision away from the person with the most to lose.\n\nSet the bar wrong in either direction and somebody pays. If \"I am comfortable with it\" were enough, a lender would be relying on a judgment the auditor made about themselves. If the bar were zero threat, no firm could audit anyone who pays its bill, and clients would lose good auditors over trivial connections.",
+          "followups": [
+            "How does this relate to independence in appearance?",
+            "Which threats does the Code name?",
+            "Are fees from a client a threat by themselves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.acceptable-level-of-threat.card-plain": 1,
+        "aud-code-of-professional-conduct.acceptable-level-of-threat.card-example": 1,
+        "aud-code-of-professional-conduct.acceptable-level-of-threat.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.safeguard-sources",
+      "hash": "ea9e7e04d975",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.safeguard-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A safeguard is anything that keeps a pull on your judgment from bending it. The list answers one question: who put the protection there?\n\nSome protections come from outside, and every CPA lives under them: laws, licensing, required education. Some sit inside the client's own house, such as a well-informed manager or board that keeps an eye on the work. The rest the firm builds itself, by changing who does the work or adding a second pair of eyes. The last group is the one a firm can adjust for a particular problem on a particular engagement.",
+          "followups": [
+            "What is an example of a client's safeguard?",
+            "When is a safeguard strong enough?",
+            "Can a safeguard fix a prohibited relationship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.safeguard-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm audits Polar Inc., a private company, and also helps it with tax planning. Both teams will touch some of the same numbers, which creates a self-review threat. Three layers stand against it:\n\n- **Profession or law:** the firm's CPAs have continuing education and peer review whether or not this problem exists.\n- **Client:** Polar's experienced tax director reviews the advice and makes the decisions.\n- **Firm:** nobody from the tax work joins the audit team, and a partner from outside both teams reviews the tax accounts.\n\nThe third layer was designed for this exact threat, so it does the most here.",
+          "followups": [
+            "What is a self-review threat?",
+            "What must the client do when it gets nonattest services?",
+            "What if the threat is still too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.safeguard-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing the source tells you how much comfort you really have. Peer review and licensing exist for every engagement, so pointing to them does little about a specific friendship or fee. A client's safeguards depend on the client: a board made up of the CEO's friends protects no one.\n\nA firm that leans on those two and changes nothing itself may believe it has dealt with a threat it only described. The audit then goes ahead with the compromised person still in charge, and the investor reading the report has no way to tell.",
+          "followups": [
+            "How does an additional partner review reduce a threat?",
+            "Who judges whether safeguards are enough?",
+            "What does the firm do if no safeguard works?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.safeguard-sources.card-plain": 1,
+        "aud-code-of-professional-conduct.safeguard-sources.card-example": 1,
+        "aud-code-of-professional-conduct.safeguard-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.safeguards-vs-specific-rule",
+      "hash": "68e4806b8e0c",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.safeguards-vs-specific-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Driving with extra care does not make it legal to go through a red light. Once a rule has said no, how carefully you do the forbidden thing is beside the point.\n\nSafeguards belong to the gray areas, where the Code has not given an answer and you have to weigh things yourself. When the Code has given one, the weighing has already been done by the people who wrote it. So the first question is always \"Does a specific rule cover this?\" Only if it does not do you start thinking about threats and ways to reduce them.",
+          "followups": [
+            "When does the conceptual framework apply?",
+            "Which relationships does the Code prohibit outright?",
+            "Can expert witness work for an audit client be safeguarded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.safeguards-vs-specific-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "The partner who will lead the Cub Co. audit owns five Cub shares, worth $200 in all. The firm offers three protections: a second partner will review the whole file, the partner will not vote the shares, and Cub's board will be told.\n\n**None of it helps.** A direct financial interest in an attest client impairs independence at any size, so there is no threat left to weigh. The only cure is to be rid of the shares before the engagement period begins.\n\nHad the worry been that the partner and Cub's CFO belong to the same small club, no rule would decide it, and those protections would be worth discussing.",
+          "followups": [
+            "What if the partner held a mutual fund instead?",
+            "What if the shares had been inherited?",
+            "When does the engagement period begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.safeguards-vs-specific-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clever people can talk themselves into almost anything, and a thick file of safeguards feels like diligence. A firm that documents its way around a prohibition ends up with written evidence that it knew about the problem and issued the report anyway.\n\nThe client gets the worst of it. Its lender learns that the auditor was not independent, the opinion cannot be relied on, and a new firm must start over. A flat no is cheaper: the partner sells the shares, or another firm does the audit, before anybody has relied on anything.",
+          "followups": [
+            "What are examples of safeguards that do work?",
+            "How do I tell a rule from a gap?",
+            "Can a client consent to impaired independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.safeguards-vs-specific-rule.card-plain": 1,
+        "aud-code-of-professional-conduct.safeguards-vs-specific-rule.card-example": 1,
+        "aud-code-of-professional-conduct.safeguards-vs-specific-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.relationship-no-rule-covers",
+      "hash": "bb69dea710d4",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.relationship-no-rule-covers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The Code's family rules work from two lists: the people in your household, and your parents, siblings, and grown children. An in-law is on neither, so no rule hands you an answer.\n\nThat does not make the situation fine. It means the firm has to think it through. The two families may share dinners and holidays, and it is hard to press someone about a doubtful number when you will be sitting across from them on Sunday. Putting a partner with no such tie in charge removes the problem at its source.",
+          "followups": [
+            "Who counts as a close relative?",
+            "What if the CFO were the partner's own brother?",
+            "What would make the threat insignificant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.relationship-no-rule-covers.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries promotes a new controller, who is the aunt of the firm's audit manager. An aunt is neither immediate family nor a close relative, so the firm turns to the framework.\n\nThe aunt raised the manager, and she now prepares the statements the manager reviews. The firm finds a significant familiarity threat and gives the engagement to another manager.\n\nChange two facts: the pair meet once every few years, and the aunt runs Panda's cafeteria. An informed outsider would see little to worry about, so the firm could keep the manager on the audit and record why.",
+          "followups": [
+            "Which steps does the framework follow?",
+            "What if the aunt were the manager's mother?",
+            "What if no safeguard reduced the threat enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.relationship-no-rule-covers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gap in a list is easily mistaken for permission. The partner reads the family rules, does not find \"brother-in-law,\" and carries on. Then a CFO's generous estimate of what customers will pay goes unchallenged, because nobody wants a quarrel in the family, and a bank lends against receivables that will not be collected.\n\nThe opposite mistake costs something too. If a firm treated every distant in-law as a forbidden tie, clients would lose their auditors for no gain. Weighing how close the people are, and what the relative does at the client, gets both cases right.",
+          "followups": [
+            "What is a familiarity threat?",
+            "Is a cousin treated the same way?",
+            "Must the firm document its evaluation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.relationship-no-rule-covers.card-plain": 1,
+        "aud-code-of-professional-conduct.relationship-no-rule-covers.card-example": 1,
+        "aud-code-of-professional-conduct.relationship-no-rule-covers.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.seven-threats",
+      "hash": "dca1450b1b5f",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.seven-threats.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each one names a different way that good judgment bends:\n\n- You are fighting the client, or cheering for it.\n- You like the people there too much.\n- You are doing management's job.\n- You stand to gain or lose money.\n- You are grading your own homework.\n- Someone is leaning on you.\n\nNone of these says that the auditor is dishonest. They describe ordinary pressures that work on decent people without their noticing. Giving a pressure its proper name is the first step toward dealing with it, because each one calls for a different remedy.",
+          "followups": [
+            "Which threat comes from auditing a client for many years?",
+            "Can one service create two threats?",
+            "What do I do after naming a threat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.seven-threats.card-example.v1",
+          "preset": "card-example",
+          "text": "Three things are true of the Koala Co. audit. The firm drew up Koala's depreciation schedules. The engagement partner has led the audit for 12 years. And Koala's CEO has just said she will change firms if a $150,000 adjustment is not dropped.\n\nThose are three separate threats: **self-review**, **familiarity**, and **undue influence**.\n\nThey need separate answers. Bringing in a new partner deals with the 12 years, but does nothing about the schedules the firm will be auditing, and a new partner can be threatened as easily as the old one. A firm that wrote down \"independence concern\" and stopped would miss two of the three.",
+          "followups": [
+            "What safeguard fits a self-review threat?",
+            "What if the firm approved Koala's payments too?",
+            "When does a threat impair independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.seven-threats.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Name the problem wrongly and you will fix the wrong thing. A partner who owns client shares is not helped by a fresh reviewer, and a partner being bullied by a CEO is not helped by selling shares.\n\nThese seven also catch pressures that feel normal from the inside. Few auditors think of a long friendship with a CFO as a risk, or of last year's helpful bookkeeping. Yet those are the engagements where an overstated balance slides through unquestioned, and the people who find out later are the ones who lent money or bought in on the strength of the report.",
+          "followups": [
+            "Which threats can money create?",
+            "How do safeguards reduce a threat?",
+            "Do these threats apply outside independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.seven-threats.card-plain": 1,
+        "aud-code-of-professional-conduct.seven-threats.card-example": 1,
+        "aud-code-of-professional-conduct.seven-threats.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.adverse-interest-vs-advocacy",
+      "hash": "cfb6440938b7",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the client on one side of a table and an opponent on the other. An auditor should be sitting at neither.\n\nWith an **adverse interest** threat, the auditor has moved to the opponent's chair: the two are fighting, and each wants the other to lose. With **advocacy**, the auditor has pulled up a chair beside the client and is arguing its case. One pushes judgment toward hostility and secrecy, the other toward loyalty. Either way, the neutral seat is empty, and that is the seat the public is paying attention to.",
+          "followups": [
+            "Which threat does expert witness work create?",
+            "Does every lawsuit with a client impair independence?",
+            "Is recommending a client's product advocacy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa & Cub CPAs audits Polar Inc., and lawyers appear in two different stories.\n\n- Polar sues Ursa & Cub, claiming the audit missed a theft. Firm and client now face each other in court: **adverse interest**.\n- Polar sues a supplier, and a partner of Ursa & Cub speaks for Polar in the case, arguing that it lost $2,000,000. Firm and client are on the same side: **advocacy**.\n\nBoth involve a lawsuit, so \"lawsuit\" is not the clue. Ask instead whether the firm is facing the client or standing next to it.",
+          "followups": [
+            "What if Polar has only threatened to sue?",
+            "What if shareholders sue both Polar and the firm?",
+            "Can safeguards cure the advocacy in this example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two do opposite damage, so watching for one can blind you to the other. When a client and its auditor are suing each other, managers stop volunteering bad news, and the auditor starts writing files to defend itself. Facts go missing.\n\nWhen the auditor has been promoting the client, the trouble is what it will overlook. Having told investors that Grizzly's shares are a fine buy, a firm will find it awkward to report that Grizzly's inventory is overstated. An investor who heard the pitch and then read the clean opinion was, without knowing it, hearing from the same salesperson twice.",
+          "followups": [
+            "When does threatened litigation impair independence?",
+            "Which services put a firm on the client's side?",
+            "How do the other five threats differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-plain": 1,
+        "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-example": 1,
+        "aud-code-of-professional-conduct.adverse-interest-vs-advocacy.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.self-review-vs-management-participation",
+      "hash": "30fa52a79440",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.self-review-vs-management-participation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "**Self-review** is grading your own homework. You did the work honestly, but you are the last person likely to spot your own mistake, because it looked right the first time.\n\n**Management participation** is sitting in the client's chair. You are making choices that belong to the people who run the business: who gets hired, which bill gets paid. After that, you are no longer an outsider looking in.\n\nThe quick test is to ask whether the firm *prepared* something or *decided* something. One service can involve both.",
+          "followups": [
+            "Can self-review be reduced with safeguards?",
+            "Which acts count as management responsibilities?",
+            "Is preparing a client's tax return self-review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.self-review-vs-management-participation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s audit firm sends a staff member to help out in the accounting department.\n\nIn the first month, she prepares Kodiak's bank reconciliations, and Kodiak's controller reviews and approves them. The firm will later audit the cash balance those reconciliations support, so there is a **self-review** threat, to be evaluated and reduced.\n\nIn the second month, the controller is busy, so she starts approving payments herself. Now she is acting for management: **management participation**. That is a different kind of problem, because no safeguard lets an auditor take on management's responsibilities, and independence is impaired.",
+          "followups": [
+            "What must the controller do to keep independence intact?",
+            "Would having custody of cash be the same problem?",
+            "Who could audit the cash instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.self-review-vs-management-participation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An audit adds something only if it is a second look. If the firm built the depreciation schedule with a wrong useful life, the same firm is likely to nod at the same wrong life when it audits.\n\nManagement participation goes a step further: there is no longer a separate management to question. If the auditor approved a payment to a fake vendor, who is left to catch it? The client's bank believes two independent parties have looked at the books. It has really had one, looking twice, and it is the bank's money at risk.",
+          "followups": [
+            "Which nonattest services create self-review threats?",
+            "What are the requirements for bookkeeping services?",
+            "When does a valuation create too much self-review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.self-review-vs-management-participation.card-plain": 1,
+        "aud-code-of-professional-conduct.self-review-vs-management-participation.card-example": 1,
+        "aud-code-of-professional-conduct.self-review-vs-management-participation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.name-the-threat",
+      "hash": "2138b3c1d02d",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.name-the-threat.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To sort situations like these, ask what is bending the person's judgment.\n\nAfter 14 years, it is **comfort**: the partner has stopped checking because the client has always been right. With the angry CEO, it is **fear**: someone is applying pressure, and giving in would make it stop. With the shares, it is **gain**: the partner's own wallet moves with the client's results.\n\nComfort, fear, and gain feel very different from the inside, which is why they carry separate names. Notice that nobody in the second case has to be fired for the threat to be real. The pressure is enough.",
+          "followups": [
+            "What safeguard would fit the 14-year partner?",
+            "Do client shares impair independence regardless of size?",
+            "What are the other four threats?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.name-the-threat.card-example.v1",
+          "preset": "card-example",
+          "text": "Here are three new facts from the Bear Co. audit:\n\n- The audit manager and Bear's controller have been close friends since school. **Familiarity.**\n- Bear's CFO says the fee will be cut by 30% unless the team stops asking about an old receivable. **Undue influence.**\n- Bear pays 35% of the firm's total revenue. **Self-interest.**\n\nThe last two both involve money, so look at who is acting. In the second, the client uses money to push for a result. In the third, nobody has said a word: the firm simply has a lot to lose. That dependence can turn into undue influence as soon as the client uses it.",
+          "followups": [
+            "What must the firm do about fee dependency?",
+            "Which threat arises if the firm keeps Bear's books?",
+            "What if the friend were the manager's spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.name-the-threat.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each threat has its own remedy, so a wrong label sends the firm after the wrong one. New eyes on the engagement answer 14 years of comfort. They do nothing about a CEO who will threaten the new partner just as readily, which calls for the firm's leadership and the client's board to step in. And no reviewer cures shares in the client. Those have to go.\n\nWhen the label is wrong, the pressure is still there while the file says it was handled. The aggressive accounting position stays in the statements, and a lender prices a loan on it.",
+          "followups": [
+            "Which threat does suing a client create?",
+            "Which threat arises from promoting a client's shares?",
+            "How do I judge whether a threat is significant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.name-the-threat.card-plain": 1,
+        "aud-code-of-professional-conduct.name-the-threat.card-example": 1,
+        "aud-code-of-professional-conduct.name-the-threat.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.expert-witness",
+      "hash": "5abf4ff507fb",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.expert-witness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An expert witness hired by one side is there to help that side win. The testimony may be honest, but it is still part of the client's case. Going back to the office to judge the same client's books with a neutral eye is a change of role nobody would believe.\n\nFor most gray areas, a firm can look for a safeguard. Here the Code has looked already and says none is enough, whoever in the firm testifies. The exception fits because, in a very large group, the audit client is one face in the crowd, so the firm is hardly speaking for it.",
+          "followups": [
+            "How small a part must the client play?",
+            "Which other services create advocacy threats?",
+            "Can the firm testify for a client it does not audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.expert-witness.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, an audit client, is suing a former supplier for $3,000,000 and wants its audit firm to testify about the profits it lost. The firm suggests using a partner from another city who has never worked on Panda.\n\n**Still impaired.** The advocacy comes from the firm taking Panda's side, not from who does the talking. Panda should hire a different CPA firm as its expert.\n\nSuppose instead that 500 retailers sue together, and Panda is an ordinary member with a tiny share of the claim. It does not lead the case and cannot choose the expert. The firm could testify for the group.",
+          "followups": [
+            "What if Panda were the lead plaintiff?",
+            "What if the firm does only Panda's taxes?",
+            "Which threat arises if Panda sues the firm itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.expert-witness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Think about what happens in the courtroom and then in the audit file. Having sworn that its client lost $3,000,000, the firm next has to judge how the client reports and describes that claim. Finding a weakness would mean contradicting its own testimony.\n\nThe client gets hurt on both fronts. The other side's lawyer will ask why the auditor is acting as an advocate, and the client's lender will ask why an advocate is acting as auditor. The client may lose a persuasive witness and an auditor together, and must find a new firm in the middle of the year.",
+          "followups": [
+            "What is the advocacy threat?",
+            "Can the client's consent solve this?",
+            "When would a firm have to resign the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.expert-witness.card-plain": 1,
+        "aud-code-of-professional-conduct.expert-witness.card-example": 1,
+        "aud-code-of-professional-conduct.expert-witness.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.covered-members",
+      "hash": "00c38e26caf1",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.covered-members.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a large firm, thousands of people have nothing to do with a given audit, and it would be pointless to police all of their investments for it. So the Code asks who is close enough to bend this one.\n\nFirst come the people doing the audit, then those who could lean on them, such as a boss who sets their pay. Next are partners and managers who know the client through other work, and partners who share an office with the person in charge. The firm's own money counts, and so does anything these people control, so nobody can hide shares in a company they own.",
+          "followups": [
+            "Do the rules reach a covered member's spouse?",
+            "Is a staff accountant doing tax work covered?",
+            "What may a covered member not own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.covered-members.card-example.v1",
+          "preset": "card-example",
+          "text": "A partner in Denver leads the audit of Polar Inc. Three colleagues outside the audit team each own a few Polar shares:\n\n- A tax manager in Seattle who spent 12 hours on Polar's state tax returns this year. **Covered**, because she passed 10 hours.\n- A tax partner in Denver who has never worked for Polar. **Covered**, because it is the lead partner's office.\n- An audit senior in Seattle who does nothing for Polar. **Not covered.**\n\nThe first two holdings impair the firm's independence, small as they are. The third does not.",
+          "followups": [
+            "What if the Seattle manager had worked only 6 hours?",
+            "What if the Seattle senior joined the team?",
+            "Would a Seattle partner be covered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.covered-members.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that checks only its audit team for client stock will miss the tax partner down the hall. If that comes to light after the report is out, the firm was not independent, and the client has paid for an audit its bank may refuse to accept. All of it could turn on a few hundred dollars of shares owned by someone who never opened the audit file.\n\nThe other reason to know the list is restraint. A line around everyone would cost ordinary staff their savings choices and make it hard for large firms to accept clients at all.",
+          "followups": [
+            "How does the period of the engagement affect covered members?",
+            "What about parents and siblings of covered members?",
+            "Are specialists the auditor hires on the engagement team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.covered-members.card-plain": 1,
+        "aud-code-of-professional-conduct.covered-members.card-example": 1,
+        "aud-code-of-professional-conduct.covered-members.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.network-firms",
+      "hash": "5fbe906188d6",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.network-firms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many accounting firms look like one big firm to the public: same name on the door, shared profits or methods, separate legal companies underneath. If one of them owns a piece of a company and another one audits it, an outsider sees a brand checking its own investment.\n\nSo the Code treats them as linked, but in proportion. For audits and reviews that anyone may read, all of them have to be independent. For other work, where fewer people rely on the result, each firm only has to deal with problems it knows about or has good reason to suspect.",
+          "followups": [
+            "What makes a group of firms a network?",
+            "What if the report's use is restricted?",
+            "Do covered member rules reach people at network firms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.network-firms.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa & Cub CPAs and Birch LLP are separate firms that share a brand name. Birch audits Grizzly Inc., and Grizzly gives the report to any lender who asks.\n\nUrsa & Cub has never worked for Grizzly and wants to buy a stake in it as an investment. **It cannot.** Grizzly is a network firm's audit client, and the report is not restricted, so Ursa & Cub must be independent too.\n\nIf Birch had only done a narrow attest engagement on Grizzly's software controls, there would be no automatic bar. Birch would consider any threats it knew the investment created.",
+          "followups": [
+            "What if the two firms only referred clients to each other?",
+            "Does the bar cover review clients as well?",
+            "What threats could such an investment create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.network-firms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The danger comes from a colleague you have never met. One firm in the network signs a consulting contract or buys an interest, and an audit that another firm has done carefully for years is spoiled overnight. The client then needs a new auditor, through nothing its own auditor did.\n\nThat is why network firms have to check one another's client lists before accepting work. For a lender, the point is simpler: it recognizes the brand, not the legal structure behind it. If the brand has a stake in the borrower, the opinion carries less weight.",
+          "followups": [
+            "What are common signs that firms form a network?",
+            "Which services could impair a network firm's independence?",
+            "Who else must be independent besides the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.network-firms.card-plain": 1,
+        "aud-code-of-professional-conduct.network-firms.card-example": 1,
+        "aud-code-of-professional-conduct.network-firms.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.period-of-professional-engagement",
+      "hash": "f0638f40deac",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.period-of-professional-engagement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The independence clock starts as early as it can and stops as late as it can. It starts the moment you commit or the moment you get to work, whichever happens first, because either one makes you the client's auditor. It stops only when both things are over: the report is out, and somebody has said goodbye.\n\nThe stretch in between can be years. With a client you audit annually, handing over one report does not stop the clock, since nobody has ended the relationship. The rules on stocks and loans apply the whole time.",
+          "followups": [
+            "Does the notice have to be in writing?",
+            "Do any rules reach back before this period?",
+            "Can I buy client stock between two audits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.period-of-professional-engagement.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. hires a new audit firm. The team starts planning the inventory count on September 12, and the engagement letter is signed on September 20. The period **begins on September 12**, so a covered member who still owned Bear stock on September 15 had a problem.\n\nOn February 20, Bear tells the firm it will use someone else next year. The report comes out on March 10. The period **ends on March 10**, the later of the two.\n\nIf Bear had said nothing until May 5, the period would have run until May 5, even with the report long finished.",
+          "followups": [
+            "What if the letter had been signed in August?",
+            "What if the firm, not Bear, ended the relationship?",
+            "When could a team member buy Bear stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.period-of-professional-engagement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whether a shareholding ruins an audit often comes down to a date. A firm that thinks the period starts with the signed letter may let staff begin work while they still own client stock, and independence is gone before the paperwork is finished.\n\nThe end matters as much. Someone who buys shares in April because \"the audit is done\" has bought them while still the client's auditor. For a purchase of perhaps $1,000, the client may have to find another firm and the lender may have to wait months for a report it can use.",
+          "followups": [
+            "What happens with stock sold before the period begins?",
+            "Which interpretations also cover the financial statement period?",
+            "Who must follow the rules during this period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.period-of-professional-engagement.card-plain": 1,
+        "aud-code-of-professional-conduct.period-of-professional-engagement.card-example": 1,
+        "aud-code-of-professional-conduct.period-of-professional-engagement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.stock-sold-before-engagement",
+      "hash": "ca5823e4fcac",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.stock-sold-before-engagement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What matters is whether you have something to gain while you are judging the company. If the shares are gone before you become its auditor, nothing the audit concludes can make you a dollar richer or poorer.\n\nThe word \"year\" is what trips people up. The statements cover last January, and you owned the stock last January, so it feels wrong. But the auditor's judgment is made during the engagement, and that is when this rule looks. A judge who sold shares in a company years before the case was filed has no stake in the verdict.",
+          "followups": [
+            "When exactly does the engagement period begin?",
+            "Which rules do look back to the audited year?",
+            "Does the same answer hold for the member's spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.stock-sold-before-engagement.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. signs an engagement letter with a new audit firm on October 1, Year 1, for the audit of calendar Year 1. No work was done before that. The partner who will lead the audit held $8,000 of Kodiak shares from January and sold them on August 15.\n\n**Not impaired.** The shares were gone before the period began, although the partner owned them for more than seven months of the year being audited.\n\nHad the sale gone through on October 10 instead, the partner would have held a direct interest for nine days of the engagement period, and independence would be impaired.",
+          "followups": [
+            "What if the team had begun work in July?",
+            "Would a smaller holding on October 10 have been fine?",
+            "What if Kodiak were a recurring client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.stock-sold-before-engagement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies change auditors, and any firm big enough to take on a sizable client will have partners who once owned its stock. If past ownership counted, that client could struggle to find an auditor at all. This rule lets a firm clear the holdings first and then accept the work.\n\nThe order is everything, though. A firm that signs first and tidies up afterward has already lost its independence, and the client must begin its search again. It is also a mistake to stretch the rule: doing the client's bookkeeping during the audited year is judged by a different interpretation, which does look back.",
+          "followups": [
+            "Which family positions are judged over the audited year?",
+            "What should a firm check before accepting a client?",
+            "What if the stock was inherited after the engagement began?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.stock-sold-before-engagement.card-plain": 1,
+        "aud-code-of-professional-conduct.stock-sold-before-engagement.card-example": 1,
+        "aud-code-of-professional-conduct.stock-sold-before-engagement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.stock-between-engagements",
+      "hash": "f3057ec3142b",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.stock-between-engagements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A teacher is still the school's teacher in July, even with the classrooms empty. An auditor who comes back each year is in the same position between reports.\n\nWhat ends the relationship is one side saying so, together with the last report going out. If neither the firm nor the client has said it is over, everyone expects the next audit to happen, and the auditor has a client whose shares they may not own. The quiet months are part of the job. They only look like a gap because there is no fieldwork to do.",
+          "followups": [
+            "What counts as notice that the relationship is over?",
+            "Would selling before the next letter help?",
+            "Does this apply to a spouse's shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.stock-between-engagements.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm audits Cub Co. every year. It issues the Year 1 report on February 28, Year 2, and signs the next letter on September 15. In April, a manager on the audit team buys $1,500 of Cub shares and sells them in August.\n\n**Impaired.** No audit work took place while the manager held the shares, but the relationship never ended.\n\nNow suppose Cub had written on March 5 to say it was changing auditors, then came back and signed a new letter in September. The first period ended on March 5 and a new one began in September, so an April to August holding would fall in between.",
+          "followups": [
+            "Does the profit or loss on the shares matter?",
+            "What if the manager worked in a distant office?",
+            "What if the shares were in a mutual fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.stock-between-engagements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Summer is when people relax, move their savings around, and stop thinking about winter's clients. A manager buys a familiar company's stock, sells it before the next letter, and sincerely believes nothing happened. The firm's independence for the coming audit is already gone.\n\nThere is a real risk behind the technical one. Someone fresh from the audit knows things about the company that other buyers do not, and an owner in spring has a reason to like the results in winter. The client, meanwhile, has to find and train a new auditor because of one small trade it never heard about.",
+          "followups": [
+            "How long can one engagement period last?",
+            "Which other interests are banned during this period?",
+            "Who in the firm is a covered member?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.stock-between-engagements.card-plain": 1,
+        "aud-code-of-professional-conduct.stock-between-engagements.card-example": 1,
+        "aud-code-of-professional-conduct.stock-between-engagements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.direct-vs-indirect-interest",
+      "hash": "12dfb01086ea",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning a slice of the client yourself is different from owning a basket that happens to have a crumb of it inside.\n\nWith shares in your own name, you gain directly when the client looks good, and you chose to be there. The Code draws that line at zero, so there is never an argument about how many shares are too many. With a broad fund, someone else picks the stocks, and the client is one of hundreds. Your savings barely move with it. That interest becomes a problem only if it is big enough to matter to you.",
+          "followups": [
+            "Whose holdings count besides the member's own?",
+            "What if the shares were a gift?",
+            "Is a bond in the client a direct interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "A senior on the Grizzly Inc. audit has two holdings to check:\n\n- Her husband owns two Grizzly shares worth $90. He is immediate family, so this is a **direct** interest, and independence is **impaired**.\n- She has $40,000 in a diversified mutual fund that keeps 0.5% of its assets in Grizzly. Her share of that is $40,000 × 0.5% = $200, an **indirect** interest and plainly not material to her. **No problem.**\n\nThe $90 does the damage and the $200 does not. Size decides the second question only.",
+          "followups": [
+            "What if her adult brother owned the two shares?",
+            "How could the couple fix the problem in advance?",
+            "What if the fund held only Grizzly stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It is only $90\" sounds like common sense, and that is why the rule leaves no room for it. If size could be debated, each auditor would be the judge of their own stake, and investors would have to take that on trust.\n\nThe cost of a miss is wildly out of proportion to the holding. The usual culprit is a spouse's brokerage account nobody asked about. Selling two shares before the engagement takes a minute. Finding them after the report means telling the client that its auditor was not independent, and its lender that the opinion cannot be relied on.",
+          "followups": [
+            "Can safeguards cure a small direct interest?",
+            "When must the shares be sold to avoid impairment?",
+            "Are loans from a client treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-plain": 1,
+        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-example": 1,
+        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.inherited-client-stock",
+      "hash": "0a68368e6b1d",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You choose what you buy, but not what a relative leaves you. The rule against owning client shares would be harsh if a death in the family could break it overnight.\n\nSo the Code gives you time to get out. The clock starts only when two things are true: you know about the shares, and you are allowed to sell them. From then on, you sell as soon as you reasonably can, with 30 days as the outer limit. The time is for getting rid of the shares, and waiting for a better price is a choice to stay invested in your client.",
+          "followups": [
+            "Does the relief cover gifts as well as inheritances?",
+            "What if I bought the shares by mistake?",
+            "Does it matter how many shares there are?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-example.v1",
+          "preset": "card-example",
+          "text": "A manager on the Panda Industries audit learns on May 1 that an uncle has left her 40 Panda shares. The estate still has to be settled, and she gains the right to sell on June 10.\n\nHer 30 days run from June 10, when she both knows of the shares and can sell them, so July 10 is the last possible day. She places the order on June 11, and independence is **not impaired**.\n\nIf she had held on until August in the hope of a better price, she would have become an ordinary shareholder of her own audit client, and independence would be impaired.",
+          "followups": [
+            "What if she could have sold in May?",
+            "What if her husband inherited the shares?",
+            "What if she had moved to another office?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this relief, a client could lose its auditor in the middle of the year because of a funeral. Nobody did anything wrong, and nobody would be better protected.\n\nThe relief is easy to abuse, though, or simply to forget in a hard month. A manager who treats the 30 days as a free holding period is betting on the client while deciding whether its earnings are right. And someone who says nothing to the firm leaves it unable to act. The report goes out, the holding surfaces later, and the client's investors are told that the auditor was a shareholder.",
+          "followups": [
+            "Why is a direct interest banned at any size?",
+            "Can the member just step off the audit instead?",
+            "When would these shares not matter at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.inherited-client-stock.card-plain": 1,
+        "aud-code-of-professional-conduct.inherited-client-stock.card-example": 1,
+        "aud-code-of-professional-conduct.inherited-client-stock.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.permitted-loans",
+      "hash": "42f7ab8cecd4",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.permitted-loans.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owing money to the company you audit gives it a hold over you. It could demand payment or let a late one slide. So loans from a client are generally out.\n\nThe four that survive share a feature: the bank is hardly taking a chance on you. If you stop paying the car loan, it takes the car. The policy's cash value or your own deposit covers the next two. A credit card kept to a small balance is an everyday convenience on standard terms. In none of them is the bank doing you a favor, so you owe it nothing but the money.",
+          "followups": [
+            "Can I keep a mortgage I already had?",
+            "Is an unsecured personal loan ever allowed?",
+            "Does it matter what terms the bank offers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.permitted-loans.card-example.v1",
+          "preset": "card-example",
+          "text": "An audit partner's client is a bank, and the partner is offered three things there on the bank's normal terms:\n\n- A $30,000 loan to buy a car, with the car as collateral. **Allowed.**\n- A $25,000 personal loan with no collateral. **Impairs independence.**\n- A credit card. One month the statement shows $14,000, and the partner pays $5,000 by the due date, which leaves $14,000 - $5,000 = $9,000. **Allowed**, because the balance is down to $10,000 or less by then.\n\nIf the partner had paid only $3,000, $11,000 would remain, and the card would become a problem.",
+          "followups": [
+            "What if the car loan came before the audit?",
+            "What if the partner's spouse had the card?",
+            "Why does a deposit make a loan acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.permitted-loans.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bank's auditor has to say whether the bank has set aside enough for loans that will go bad. That is hard to do freely when one of the loans is yours, and harder still if you are behind on it.\n\nNobody loses independence over a scheme here. They lose it over a kitchen remodeled on a personal loan, or a card left at $11,000 after the holidays. Depositors and investors in the bank then learn that its auditor was also its borrower. Auditors of banks do best to keep their own borrowing somewhere else.",
+          "followups": [
+            "Which threat does a client loan create?",
+            "Do these limits apply to every partner in the firm?",
+            "What if a covered member lends money to a client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.permitted-loans.card-plain": 1,
+        "aud-code-of-professional-conduct.permitted-loans.card-example": 1,
+        "aud-code-of-professional-conduct.permitted-loans.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.grandfathered-mortgage",
+      "hash": "5e11875d3890",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A mortgage can run for 30 years, and firms win new clients all the time. It would be harsh to make someone refinance their house because their firm landed the bank as a client.\n\nA loan made before the bank was a client could not have been a favor to its auditor, since there was no auditor to please. That is the first condition. The second keeps it that way: as long as you pay on time under the original deal, the bank has no decision to make about you. Fall behind, and its patience starts to look like a gift.",
+          "followups": [
+            "Does this cover loans other than mortgages?",
+            "What if I refinance with the same bank?",
+            "Which loans can I take out after the audit begins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-example.v1",
+          "preset": "card-example",
+          "text": "Two partners in the same office have home loans from a bank that became the firm's audit client in Year 4.\n\nThe first borrowed $300,000 in Year 1 and has never missed a payment. She may **keep the loan**. In Year 6 money gets tight, and she asks the bank to stretch out the payments. If it agrees, she is no longer on the original terms, and the protection is **lost**.\n\nThe second takes out his mortgage in Year 5. He is just as reliable, but the bank was already a client, so his loan **impairs independence** from the start.",
+          "followups": [
+            "Could the second partner have borrowed for a car?",
+            "What if the first partner misses one payment?",
+            "Would extra collateral help the second partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Few loans give a lender as much power over a person as the one on their home. If a partner falls three months behind, the bank decides whether the partner's family keeps the house, while the partner decides whether the bank's own books are right.\n\nKnowing both conditions lets a firm accept a bank as a client without upending its people's lives, and warns it when the arrangement breaks. The trap is a loan that was fine for years. A new rate negotiated as a courtesy, or a run of late payments, ends the protection quietly, and the bank's investors are left with an auditor in its debt.",
+          "followups": [
+            "What should the firm do if payments fall behind?",
+            "Who in the firm counts as a covered member here?",
+            "Why are client loans generally prohibited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-plain": 1,
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-example": 1,
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.family-in-key-position",
+      "hash": "5db51461efbc",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.family-in-key-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The CFO is the person who produces the numbers. If your spouse produced them, you would be judging your own household's work, and your household's paycheck would depend on the client staying happy and healthy.\n\nThere is nothing to weigh here, so the Code does not ask you to weigh anything. It reaches every covered member, even one who never opens the audit file, because a spouse is treated much like the member. A different reviewer, or a promise not to talk about work at home, changes nothing.",
+          "followups": [
+            "What if my spouse has an ordinary job there?",
+            "What if the CFO is my brother instead?",
+            "Which jobs count as key positions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.family-in-key-position.card-example.v1",
+          "preset": "card-example",
+          "text": "A tax partner works in the same office as the partner who leads the Kodiak Co. audit. She has never done anything for Kodiak. In May, her husband becomes Kodiak's controller.\n\n**Independence is impaired.** She is a covered member because of her office, her husband is immediate family, and a controller is a key position. Her distance from the audit does not help.\n\nIf he had been hired to drive one of Kodiak's delivery trucks, the answer would change. A driver has no say over the accounting records or the statements, so the job is not a key position.",
+          "followups": [
+            "What if she worked in a different office?",
+            "What if he owned Kodiak stock as well?",
+            "Would a grown, self-supporting son be treated the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.family-in-key-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person who trips this rule is often someone nobody thought to ask. The firm checks its audit team, finds no problem, and issues the report. Later it turns out that a partner down the hall is married to the client's CFO.\n\nBy then the client's lenders hold a report from a firm that was not independent. A quick resignation may not save the situation either, because this interpretation also reaches the period that the financial statements cover. Firms ask their people about family jobs every year for that reason, and before they accept a client rather than after.",
+          "followups": [
+            "Which other rules look back to the audited year?",
+            "Does \"spousal equivalent\" include an unmarried partner?",
+            "Can the conceptual framework rescue this relationship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.family-in-key-position.card-plain": 1,
+        "aud-code-of-professional-conduct.family-in-key-position.card-example": 1,
+        "aud-code-of-professional-conduct.family-in-key-position.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.close-relative-in-key-position",
+      "hash": "51f16cee815b",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.close-relative-in-key-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your sister or your father matters to you, but does not share your bank account the way a spouse does. So the Code relaxes the rule and asks whether *you* are close enough to the audit for the tie to count.\n\nThree kinds of people are: those doing the audit, those who can lean on them, and partners who work beside the person in charge. Other covered members, such as a tax manager in another city, are far enough away that a relative's job at the client does not automatically spoil the audit.",
+          "followups": [
+            "Who counts as a close relative?",
+            "What if the relative only owns stock in the client?",
+            "Which jobs are key positions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.close-relative-in-key-position.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s new CFO has two sisters at Bear's audit firm. Neither has any part in the audit.\n\n- One is a partner in the office where the lead partner works. She is on the list, so her brother's job **impairs independence**.\n- The other is a tax manager in a distant office who did 20 hours of tax work for Bear this year. She is a covered member, but she is **not** one of the three. This rule does not reach her, though the firm still considers whether the tie creates a threat under the conceptual framework.",
+          "followups": [
+            "What if the second sister joined the audit team?",
+            "What if the CFO were a sister's husband?",
+            "Would 8 hours of tax work change anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.close-relative-in-key-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Firms tend to remember the first group and forget the third. A partner who shares an office with the lead partner shares its clients, its results, and probably its lunches, and could soften a hard conversation about her brother's numbers without ever being on the team.\n\nMiss her, and the audit of an entire company rests on a firm that was not independent. Go too far the other way, and a firm turns down a good client because the father of a tax manager three time zones from the audit is its controller. The list draws the line so that neither happens by guesswork.",
+          "followups": [
+            "Who can \"influence\" an engagement?",
+            "How does this differ from the rule for spouses?",
+            "Could moving the partner to another office help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.close-relative-in-key-position.card-plain": 1,
+        "aud-code-of-professional-conduct.close-relative-in-key-position.card-example": 1,
+        "aud-code-of-professional-conduct.close-relative-in-key-position.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.key-position-definition",
+      "hash": "b747655e4264",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.key-position-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question: could this person shape the numbers the auditor will be judging?\n\nSomeone who runs the accounting, prepares the statements, or can tell those people what to write has a key position. Someone who drives a truck, sells the product, or designs the packaging does not, however senior or well paid. The titles in the list are only the usual suspects. A small company may have no CFO at all, and the person who closes the books each month holds the key position whatever the business card says.",
+          "followups": [
+            "Is a chief accounting officer in a key position?",
+            "Does a board member hold a key position?",
+            "Why does the definition matter for family members?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.key-position-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "A senior on the Polar Inc. audit has a mother who works at Polar. Whether that impairs independence depends on what she does.\n\n- As **vice president of marketing**, she has a big title and a big salary, but no part in the accounting or the statements. Not a key position.\n- As **accounting supervisor**, she closes the books each month and drafts the financial statements. The title is modest, but the work is exactly what the auditor examines. Key position, so independence is impaired.",
+          "followups": [
+            "What if she only processed invoices?",
+            "What if the senior left the audit team?",
+            "What if she owned shares of Polar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.key-position-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that looks for titles will search for a CEO or CFO in the family, find none, and miss the \"accounting supervisor\" who writes the first draft of the statements. The auditor is then checking a parent's or a spouse's work, and a misstatement there is the last thing they will want to find.\n\nReading the term too broadly also does harm. If every job at the client counted, a firm would pull good people off audits because a cousin or a parent works in the warehouse, and the client would lose the staff who know its business.",
+          "followups": [
+            "What happens when a former partner takes a key position?",
+            "Which relatives matter for key positions?",
+            "Can an auditor hold a job at a client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.key-position-definition.card-plain": 1,
+        "aud-code-of-professional-conduct.key-position-definition.card-example": 1,
+        "aud-code-of-professional-conduct.key-position-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.close-relative-investment",
+      "hash": "1881a99e8f3b",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.close-relative-investment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions about the relative's shares. Would losing the money hurt them badly? And do they own enough to steer the company?\n\nThen one question about you: how close are you to the audit? If you are doing the work, a yes to either is too much, because you would know that your father's savings, or your father's company, was riding on what you find. If you are only a partner in the same office, you are a step removed, so it takes both before the Code steps in.",
+          "followups": [
+            "What if I do not know about the shares?",
+            "What is significant influence?",
+            "What if the relative also works for the client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.close-relative-investment.card-example.v1",
+          "preset": "card-example",
+          "text": "A father owns 2% of Panda Industries. That is half of his life savings, but it gives him no say in how Panda is run. His two children work at Panda's audit firm and both know about the shares.\n\n- His son is on the audit team. The holding is material to the father, and one test is enough: **impaired**.\n- His daughter is a partner in the lead partner's office, not on the team. She needs both tests, and there is no significant influence: **not impaired**.\n\nGive the father 30% and a seat on Panda's board, and both tests are met, so his daughter's position would impair independence too.",
+          "followups": [
+            "What if the father were the son's dependent?",
+            "What if the son moved to a different engagement?",
+            "Which test applies to someone who can influence the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.close-relative-investment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A team member whose brother's retirement money sits in the client has a painful reason to go easy on a write-down. Nobody else on the team would guess it. If the firm applies the gentler, two-test version to that person, it concludes that all is well, and the investors get an audit done by someone with a family stake in the answer.\n\nThe words \"knows or has reason to believe\" matter too. Deciding not to ask about a brother's portfolio, after years of hearing him talk about it, is no protection. Speaking up early lets the firm simply assign someone else.",
+          "followups": [
+            "Why are the rules stricter for team members?",
+            "How are a spouse's shares treated?",
+            "Does a mutual fund held by a relative count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.close-relative-investment.card-plain": 1,
+        "aud-code-of-professional-conduct.close-relative-investment.card-example": 1,
+        "aud-code-of-professional-conduct.close-relative-investment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.immediate-family-vs-close-relatives",
+      "hash": "b5741624cf05",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.immediate-family-vs-close-relatives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The dividing line is roughly whose money is your money.\n\nYour spouse or partner and the people you support share your household budget, so what they own might as well be yours, and the rules treat it that way. Your parents, your siblings, and your grown children run their own lives. You care about them, but their gains do not land in your pocket, so it takes more for them to cause a problem.\n\nChildren can be in either group. A daughter you support is immediate family. Once she supports herself, she becomes a close relative.",
+          "followups": [
+            "Where do in-laws fit?",
+            "When does a close relative's stock matter?",
+            "Is a parent I support a dependent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.immediate-family-vs-close-relatives.card-example.v1",
+          "preset": "card-example",
+          "text": "A manager on the Cub Co. audit has two daughters, and each owns 10 Cub shares worth $300.\n\n- The 17-year-old is his dependent. She is **immediate family**, so her shares count as if he held them: a direct interest, and independence is impaired.\n- The 30-year-old supports herself. She is a **close relative**. The $300 is not material to her and gives her no influence over Cub, so independence is **not** impaired.\n\nThe shares and the parent are the same. Only the daughter's group is different.",
+          "followups": [
+            "What if the older daughter were Cub's controller?",
+            "What if the older daughter held 25% of Cub?",
+            "How can the manager fix the younger daughter's holding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.immediate-family-vs-close-relatives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sort someone into the wrong group and the answer flips. A sister's $500 of client stock is usually harmless, while a wife's $500 ends the firm's independence. A firm that hears \"a relative owns a little\" and stops there has not learned what it needs.\n\nDependents are the ones people overlook. An auditor will think of a spouse's brokerage account but forget the shares a grandparent put in a teenager's name. Those few hundred dollars can force a client to replace its auditor and leave its lender without a report it can use.",
+          "followups": [
+            "What key positions can family members not hold?",
+            "Which covered members do these rules apply to?",
+            "What if a dependent inherits client shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.immediate-family-vs-close-relatives.card-plain": 1,
+        "aud-code-of-professional-conduct.immediate-family-vs-close-relatives.card-example": 1,
+        "aud-code-of-professional-conduct.immediate-family-vs-close-relatives.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.former-partner-joins-client",
+      "hash": "0a61fb29e632",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.former-partner-joins-client.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Yesterday she was an owner of the audit firm. Today she produces the numbers it audits. The firm can stay independent only if the break is real.\n\nThe first two conditions deal with money. If the firm owes her a sum that matters to it, or one that rises with the firm's profits, the two still share a financial fate. A small, fixed amount is just an old debt being paid off. The third deals with presence. Someone who still shows up at firm events and gives advice has not really left, and her old colleagues will find it hard to question her.",
+          "followups": [
+            "Does this apply to staff who were never partners?",
+            "What if she joins the board instead?",
+            "Should the audit team change after she leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.former-partner-joins-client.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. hires a former partner of its audit firm as CFO. The firm owes him a $240,000 retirement benefit, a small sum for the firm, paid at $24,000 a year for 10 years no matter how the firm does. He gives up his office and his firm email.\n\nAll three conditions are met, so independence can be **preserved**.\n\nA year later the firm invites him back to speak at its client seminars and lists him as a senior adviser on its website. He now appears to participate in the firm's business. The third condition fails, and independence is **impaired**, although the payments never changed.",
+          "followups": [
+            "What if the $24,000 rose with firm profits?",
+            "What if the $240,000 were large for the firm?",
+            "What if he had become Grizzly's sales trainer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.former-partner-joins-client.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies hire from their auditors all the time, and with good reason. The danger is an auditor whose client's CFO can call on old loyalties, or whose own pension depends on the firm keeping its clients.\n\nThat CFO also knows how the firm works: which accounts it tests heavily and which it barely looks at. Someone who wanted to hide a misstatement would know where to put it. So even when all three conditions hold, the firm considers changing the team or the audit plan. If it carries on as before, shareholders are relying on tests the CFO can predict.",
+          "followups": [
+            "Which threat remains after the conditions are met?",
+            "What counts as appearing to participate?",
+            "What must a team member do while considering such a job?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.former-partner-joins-client.card-plain": 1,
+        "aud-code-of-professional-conduct.former-partner-joins-client.card-example": 1,
+        "aud-code-of-professional-conduct.former-partner-joins-client.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.job-offer-from-client",
+      "hash": "832b0d624e07",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.job-offer-from-client.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot fairly grade someone you hope will hire you. Even without meaning to, you would soften a question or let a small thing go.\n\nSo as soon as you are considering the offer, you do two things. You tell the firm, because it cannot deal with a problem it does not know about. And you stop working on that audit, because your judgment is in doubt while the job is a possibility. Once you have turned it down or stopped looking, the pull is gone and you can come back.",
+          "followups": [
+            "Do I have to report an offer I refuse at once?",
+            "What if I accept the job?",
+            "Can partners work for a client part time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.job-offer-from-client.card-example.v1",
+          "preset": "card-example",
+          "text": "On February 3, in the middle of the Kodiak Co. audit, Kodiak's CFO asks the audit senior whether she would like to be its assistant controller. She is interested.\n\nShe tells the engagement partner that day and stops work on Kodiak. The firm gives her sections to a colleague and looks over what she did recently.\n\nOn February 20 she decides against the job and tells both sides. She may now return to the Kodiak audit. If she had kept working until February 20 and then mentioned it, she would have broken both duties, even though she never took the job.",
+          "followups": [
+            "What if she accepted the job?",
+            "What if she had asked Kodiak for a job herself?",
+            "Would the job she was offered be a key position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.job-offer-from-client.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone negotiating a salary with the client's CFO on Tuesday is a poor choice to challenge the CFO's $100,000 estimate on Wednesday. What makes this risky is that only two people know about it, and neither has much reason to speak.\n\nIf the auditor stays silent, the firm signs a report resting partly on that person's testing, and lenders rely on it. When the hiring is announced a month later, everyone goes back over the file and wonders. Speaking up costs very little and lets auditors change jobs without a cloud over their last audit.",
+          "followups": [
+            "What independence issues remain after an auditor joins a client?",
+            "Which threat does a job offer create?",
+            "What should the firm do with the auditor's earlier work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.job-offer-from-client.card-plain": 1,
+        "aud-code-of-professional-conduct.job-offer-from-client.card-example": 1,
+        "aud-code-of-professional-conduct.job-offer-from-client.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.nonattest-service-requirements",
+      "hash": "879cd8a90441",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.nonattest-service-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The firm may help, but the client has to drive.\n\nThat takes more than a signature. The client makes the decisions and puts forward a person who understands the subject well enough to judge the work and own the result. That person does not need to be able to do the work, only to follow it and push back. If nobody at the client can do that, the firm is making the decisions, whatever the paperwork says. Writing the arrangement down first keeps both sides honest about who does what.",
+          "followups": [
+            "What are examples of management responsibilities?",
+            "Which services does the Code limit further?",
+            "Can the firm keep a client's books on these terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.nonattest-service-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. asks its audit firm to prepare its tax return. For the overseer, the owner names a nephew who is spending the summer there and has never seen a tax return.\n\nThat fails the **second requirement**. The nephew can sign, but he cannot judge the work or truly accept responsibility for it.\n\nCub then names its controller. She reads the draft, asks why a deduction was limited, decides between two choices the firm lays out, and accepts responsibility for the return. The firm had put the arrangement in writing before it began. Independence is intact.",
+          "followups": [
+            "What if Cub has no qualified employee?",
+            "Who should make the tax elections?",
+            "What belongs in the written understanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.nonattest-service-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small companies often need their auditor's help with taxes or bookkeeping, and these terms make that possible. They break down when the client's part becomes a rubber stamp: the owner signs whatever arrives, unread.\n\nFrom then on, the firm is choosing the accounting and later auditing its own choices. An error in the firm's thinking goes straight through, because the second look has disappeared. The bank believes that management prepared the numbers and an outsider checked them. If the loan goes bad, the firm will have to explain who at the client was really in charge.",
+          "followups": [
+            "Which threats do nonattest services create?",
+            "What must be true of the person the client names?",
+            "Does approving transactions ever fit these terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.nonattest-service-requirements.card-plain": 1,
+        "aud-code-of-professional-conduct.nonattest-service-requirements.card-example": 1,
+        "aud-code-of-professional-conduct.nonattest-service-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.bookkeeper-approving-transactions",
+      "hash": "fcdafd026a64",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Writing down what a business did is clerical work. Deciding what it does is management's work. When you approve a payment, you are spending the company's money on its behalf, and at that moment you are part of its management.\n\nAn auditor's job is to check what management did, from the outside. Nobody can stand outside and inside at once. The same goes for holding the client's cash or signing its checks: once the firm has its hands on the money, it is no longer just looking.",
+          "followups": [
+            "What bookkeeping may an auditor do?",
+            "Who at the client must approve entries?",
+            "Which of the seven threats is this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm audits Koala Co. and also keeps its books.\n\nOn Monday, a staff member records 60 vendor invoices that Koala's controller has already approved. That is fine: Koala made the decisions, and the firm wrote them down.\n\nOn Friday, the controller is on vacation and a $6,500 invoice is due. The staff member checks it, approves it, and releases the payment. The invoice was real and the amount was right, but the firm has authorized a transaction, and independence is **impaired**. It should have reached the controller, or someone else at Koala with authority, before paying.",
+          "followups": [
+            "Can safeguards undo one approval?",
+            "What if Koala's controller approves it afterward?",
+            "Is preparing the payroll allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say a dishonest vendor sends a fake invoice and the auditor's own bookkeeper approves it. At year-end, the firm that let it through is the one supposed to catch it. Admitting the mistake would mean admitting its own fault.\n\nThese violations usually begin as kindness. The controller is away, the bill is due, and saying yes is easier than waiting. But the owner loses the independent check they were paying for, the bank relies on an opinion the firm was not entitled to give, and the business may need a new audit over one payment.",
+          "followups": [
+            "What are the three requirements for nonattest services?",
+            "Is choosing accounting policies a management responsibility?",
+            "What other tasks give the firm custody of assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-plain": 1,
+        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-example": 1,
+        "aud-code-of-professional-conduct.bookkeeper-approving-transactions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.valuation-two-tests",
+      "hash": "83bc95991cda",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.valuation-two-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions decide it. Is the number big enough to matter? And is it mostly a matter of opinion?\n\nIf both answers are yes, the firm would later be auditing its own opinion about something important, and few people argue well against themselves. Take either one away and the worry shrinks. A small number cannot mislead anyone much. And where accepted methods bring different experts to about the same figure, there is little opinion in it to defend.",
+          "followups": [
+            "Which valuations are generally subjective?",
+            "Why is a pension valuation treated differently?",
+            "What if several small valuations add up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.valuation-two-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a private company with total assets of $20,000,000, asks its audit firm to value two things:\n\n- Its stake in a young technology company. The answer is about $5,000,000 and depends on guesses about growth. It is **material and subjective**, so doing this one would impair independence.\n- A painting in the lobby, worth perhaps $10,000. Art prices are a matter of opinion too, but the amount is **immaterial**. The firm may do it, if Bear meets the usual requirements for nonattest services.\n\nFor the first, Bear hires a separate appraiser, and the firm later audits the number with no stake in it.",
+          "followups": [
+            "What are the usual requirements for nonattest services?",
+            "What if Bear were buying the technology company?",
+            "Which threat does a valuation create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.valuation-two-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that told its client an investment was worth $5,000,000 will not be eager to conclude, a few months later, that the figure should have been $3,000,000. The write-down would be an admission. So the overstated asset stays, and an investor pays for value that is not there.\n\nFirms go wrong by looking at one test only. \"It is only an estimate\" and \"it is a big number\" are each half of the question. Another mistake is to rely on the client's careful oversight, which is needed for any nonattest service but does not save a valuation that meets both tests.",
+          "followups": [
+            "Can the client's review cure a prohibited valuation?",
+            "Who should perform the valuation instead?",
+            "How does a business combination affect the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.valuation-two-tests.card-plain": 1,
+        "aud-code-of-professional-conduct.valuation-two-tests.card-example": 1,
+        "aud-code-of-professional-conduct.valuation-two-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.pension-vs-intangibles-valuation",
+      "hash": "9176c8b90fda",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.pension-vs-intangibles-valuation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give two actuaries the same employee records and they will come back with similar pension figures, because they use established methods on known facts. Give two appraisers the same brand name and they may be millions apart, because the answer rests on guesses about customers who have not bought anything yet.\n\nAn auditor can later check the first kind of number without defending a personal opinion. With the second, the number *is* the opinion. So being big does not decide the matter by itself. What matters is how much of the figure came out of the firm's own head.",
+          "followups": [
+            "What must the client do for the pension work?",
+            "What if the intangibles were immaterial?",
+            "What are the two tests for valuation services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.pension-vs-intangibles-valuation.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a private company, buys a snack business and asks its audit firm for two figures, both material: its $12,000,000 pension liability and the $7,000,000 or so that the acquired customer list may be worth.\n\nThe firm **accepts the pension work**. Polar's finance director understands it, makes the decisions about assumptions, reviews the result, and takes responsibility for it.\n\nThe firm **declines the customer list**. Its value depends on how long customers stay and what they will spend, which is anyone's guess. Polar hires an outside appraiser, and the audit firm audits that appraiser's work with nothing of its own to protect.",
+          "followups": [
+            "What if nobody at Polar understood the pension work?",
+            "Would a smaller customer list change the answer?",
+            "Why are acquisition values so subjective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.pension-vs-intangibles-valuation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a customer list or brand is valued too high in an acquisition, it sits on the balance sheet for years until someone calls it impaired. The auditor who set the original value has every reason not to be that someone, and shareholders go on believing in an asset that has faded.\n\nRefusing everything has a cost as well. A company with a pension plan would pay a second firm to produce much the same figure its auditor could have produced, and learn nothing new. The line falls where the firm's own judgment, and so its pride, enters the number.",
+          "followups": [
+            "Which threat arises from auditing your own valuation?",
+            "Is every appraisal considered subjective?",
+            "What do the general nonattest requirements demand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.pension-vs-intangibles-valuation.card-plain": 1,
+        "aud-code-of-professional-conduct.pension-vs-intangibles-valuation.card-example": 1,
+        "aud-code-of-professional-conduct.pension-vs-intangibles-valuation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.unpaid-fees",
+      "hash": "d0d7d224f9eb",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.unpaid-fees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Let a bill go unpaid long enough and you have become a lender. A lender wants the borrower to look healthy, and may be careful not to upset anyone until the money arrives. That is a poor frame of mind for an auditor.\n\nThe Code draws the line at a year, counted back from the date of the report. Work done in February, Year 2, is about 14 months old by April 10, Year 3, so it is over the line. More recent bills can stay open, because every business waits a while to be paid.",
+          "followups": [
+            "Does the kind of service matter?",
+            "What if Koala pays only part of it?",
+            "Which threat do overdue fees create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.unpaid-fees.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm plans to date its report on Panda Industries June 1, Year 3. Panda has two unpaid bills:\n\n- $30,000 for tax work done in March, Year 2. That was more than a year before June 1, Year 3, so it **must be paid before the report is issued**.\n- $50,000 for advice given in October, Year 2. That is about eight months old, so it may stay open.\n\nPanda offers to pay $30,000 toward the larger, newer bill, which it finds more pressing. That would not help. What matters is the age of the unpaid work, not the total owed.",
+          "followups": [
+            "What if the report were delayed until November?",
+            "Does it matter that the old work was tax work?",
+            "What happens if the firm issues the report anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.unpaid-fees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Think of an auditor deciding whether to warn readers that a client may not survive the year, while that client owes the firm a large overdue sum. A warning could sink the client and the debt with it. Readers of the report deserve an auditor without that problem.\n\nThe practical pain is timing. The audit is finished, the bank wants the report on Friday, and someone finds a forgotten invoice for last winter's tax work. The report cannot go out until the client pays, so a quarrel over an unrelated bill can hold up a loan. Checking old invoices early avoids it.",
+          "followups": [
+            "What if the client disputes the old bill?",
+            "How is the one-year period measured?",
+            "Which other fee arrangements threaten independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.unpaid-fees.card-plain": 1,
+        "aud-code-of-professional-conduct.unpaid-fees.card-example": 1,
+        "aud-code-of-professional-conduct.unpaid-fees.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.fee-dependency",
+      "hash": "bc1065732957",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.fee-dependency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that one customer pays half your rent. You would think twice before giving that customer bad news.\n\n**Self-interest** is your own fear of losing the money. **Undue influence** is the client noticing that fear and using it. Neither one means that the auditor will give in, which is why the Code starts by asking the firm to weigh the threat instead of banning the client. But dependence that goes on year after year becomes a habit. At five years, the Code stops asking whether something should be done and says that it must.",
+          "followups": [
+            "Which safeguards might help with fee dependency?",
+            "Does the Code set a percentage of fees?",
+            "Do fees for other services count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.fee-dependency.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa & Cub CPAs earns $2,000,000 a year, and $700,000 of it comes from Bear Co., an audit client. That is $700,000 ÷ $2,000,000 = 35% of its revenue.\n\nIn the first year, the firm evaluates the threats. Losing Bear would mean letting people go, and Bear's CEO knows it, so the firm asks an outside CPA to review the audit.\n\nThe share stays near 35% for five years running. By then the firm **must** have safeguards in place, whatever it thinks of its own backbone. If no safeguard brought the threat down to an acceptable level, it would have to give up the audit.",
+          "followups": [
+            "How do I judge whether a threat is acceptable?",
+            "What if Bear threatened to leave over an adjustment?",
+            "What if the fees were for consulting, not the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.fee-dependency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A small firm is asked to accept a receivable that will probably never be collected. Refusing may cost it a third of its income and several employees their jobs. The client does not have to say so out loud.\n\nNothing in the audit report tells a lender about that pressure. The bank sees a clean opinion, not a firm that could not afford to disagree. Watching the share of fees from each client brings the problem into view while there is still time to act, by adding a review or finding other clients, and before one hard decision has to be made alone.",
+          "followups": [
+            "How do unpaid fees threaten independence?",
+            "What is an undue influence threat?",
+            "How should a firm set its attest fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.fee-dependency.card-plain": 1,
+        "aud-code-of-professional-conduct.fee-dependency.card-example": 1,
+        "aud-code-of-professional-conduct.fee-dependency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.gifts-vs-entertainment",
+      "hash": "e43078dd849a",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.gifts-vs-entertainment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A gift goes home with you. A dinner with the client is something you shared, and business is often done over meals. So the Code asks a different question about each.\n\nFor a gift: is it so trivial that nobody would feel they owed anything? A pen passes. A watch does not. For entertainment: does this look like normal business hospitality? A lunch at the end of a long week does. A weekend at a resort does not. It helps if the host comes along, since tickets handed over for you to use alone are hard to tell from a gift.",
+          "followups": [
+            "Whose gifts does the rule cover?",
+            "What does \"clearly insignificant\" mean?",
+            "What should I do with a gift that is too large?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.gifts-vs-entertainment.card-example.v1",
+          "preset": "card-example",
+          "text": "During the Grizzly Inc. audit, its CFO is generous with the audit manager:\n\n- A $25 box of pastries for the team. Trivial, so it is **fine**.\n- A $600 watch. Not clearly insignificant, so accepting it **impairs independence**.\n- Lunch with the team and Grizzly's controller on the last day of fieldwork. Ordinary cost, a normal occasion, and the client is there: **reasonable**.\n- Two $900 playoff tickets for the manager's own use, with nobody from Grizzly going. Costly and not really a shared occasion, so it **does not look reasonable**.\n\nThe manager should refuse the watch and the tickets. Asking the firm first is wise when in doubt.",
+          "followups": [
+            "What if the CFO had come to the game?",
+            "What if the lunches happened every week?",
+            "Does the entertainment test cover people off the team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.gifts-vs-entertainment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People repay kindness without noticing. An auditor wearing a watch from the CFO will find it a little harder to insist on a correction the CFO dislikes, and a reader who heard about the watch would wonder about every number.\n\nThe two tests let auditors behave like normal people and still stay clear of obligation. Mix them up and you get trouble both ways: turning down a sandwich offends a client for no reason, while calling expensive tickets \"just entertainment\" can cost the firm its independence and the client a report its lenders will accept.",
+          "followups": [
+            "Which threat does an expensive gift create?",
+            "What makes entertainment unreasonable?",
+            "Can safeguards fix accepting a large gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.gifts-vs-entertainment.card-plain": 1,
+        "aud-code-of-professional-conduct.gifts-vs-entertainment.card-example": 1,
+        "aud-code-of-professional-conduct.gifts-vs-entertainment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.threatened-litigation",
+      "hash": "9f1798b08242",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.threatened-litigation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People say \"I'll sue you\" when they are angry, and mostly they do not. If every outburst ended an audit, a client could get rid of its auditor by shouting.\n\nSo the firm asks whether the claim is likely to be filed. Once the answer is yes, the two are opponents in all but paperwork, and nobody judges an opponent's books fairly. A shareholder suit against both is different. There, the firm and the client are being sued together, so the suit does not set one against the other.",
+          "followups": [
+            "What if the firm sues the client's management?",
+            "Does a billing dispute impair independence?",
+            "Which threat does a lawsuit create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.threatened-litigation.card-example.v1",
+          "preset": "card-example",
+          "text": "At a tense meeting, Koala Co.'s CFO says, \"We ought to sue you people\" over an inventory error the audit missed. A week later he apologizes, and no lawyer is involved. The firm concludes that a claim is not probable, records its reasoning, and carries on. **Not impaired.**\n\nTwo months later, a letter arrives from Koala's lawyers with a draft complaint asking for $1,200,000. The firm now thinks a claim will probably be filed. **Impaired**, even though nothing has reached a court.\n\nThe amount is not what changed the answer. The likelihood is.",
+          "followups": [
+            "What if Koala's shareholders had sued both parties?",
+            "What if the dispute were about a consulting bill?",
+            "Can the firm finish the audit already under way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.threatened-litigation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor about to be sued by its client has one eye on the financial statements and one on its own defense. Every problem it finds this year may be used against it for last year. Managers, for their part, will not hand candid explanations to a future opponent. Information dries up from both directions, and the lender gets a report built on less than it should be.\n\nWaiting for the lawsuit to be filed would be too late, because the damage starts when both sides expect it. That is why \"probable\" is the trigger, and why a firm should judge a threat when it is made.",
+          "followups": [
+            "Who decides whether a claim is probable?",
+            "Why does a class action get different treatment?",
+            "What is an adverse interest threat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.threatened-litigation.card-plain": 1,
+        "aud-code-of-professional-conduct.threatened-litigation.card-example": 1,
+        "aud-code-of-professional-conduct.threatened-litigation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.conflict-of-interest",
+      "hash": "0fa3cb836140",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two clients want opposite things from you. A better deal for one is a worse deal for the other, and you know things about both.\n\nEach of them deserves to know that and to decide whether to keep you. Their consent, though, answers only the question of whether *they* mind. There is a second question: can you actually serve both fairly? If the honest answer is no, even two willing clients cannot make it work, and you have to step away from one or both.",
+          "followups": [
+            "What safeguards help with a conflict of interest?",
+            "Which rule covers conflicts of interest?",
+            "Can consent fix impaired independence too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA firm advises Polar Inc., which wants to buy Cub Co. Cub's owner, also a client, asks the firm for help in getting the best price.\n\nThe conflict is significant. The firm tells both, and both agree in writing. It then sets up two teams that do not share files or discuss the deal, with a partner outside both to oversee them. If that brings the threat to an acceptable level, the firm may go ahead.\n\nIf it is a small practice where one partner would advise both sides on price, no safeguard is available. The firm **declines** one of them, although both said yes.",
+          "followups": [
+            "What if only one client consents?",
+            "What if the conflict were insignificant?",
+            "What may the firm tell one client about the other?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone selling a business might accept $200,000 less than it is worth on the advice of a CPA who was also helping the buyer, and might never learn why the advice was so relaxed. That is the harm: a client pays for loyalty and gets half of it.\n\nFor the CPA, two shortcuts lead to trouble. One is staying quiet because raising the conflict might lose a client. The other is treating a signed consent as the end of the matter. Neither will satisfy a client who discovers the loss later, or a state board that asks why the firm took both jobs.",
+          "followups": [
+            "What else does the Integrity and Objectivity Rule require?",
+            "When is a threat at an acceptable level?",
+            "Does the rule apply outside audits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.conflict-of-interest.card-plain": 1,
+        "aud-code-of-professional-conduct.conflict-of-interest.card-example": 1,
+        "aud-code-of-professional-conduct.conflict-of-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.noclar-steps",
+      "hash": "f3272fc4178d",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.noclar-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are working for a client and come across something that looks illegal. Two impulses are natural, and both are wrong: looking away, and calling the authorities on the spot.\n\nThe Code puts a sequence between them. First find out what happened, since a strange payment may have an innocent explanation. Then tell the people inside who can stop it. Then see what they do, and decide whether you can go on working with them. You still owe the client confidentiality throughout, so going outside needs a law behind you or the client's permission.",
+          "followups": [
+            "What does NOCLAR stand for?",
+            "Do small violations count?",
+            "When does a law require telling an authority?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.noclar-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "While preparing Kodiak Co.'s tax return, a CPA notices $60,000 paid to a \"consultant\" whose address matches that of a city building inspector.\n\n1. She asks for the contract and what the consultant did. Nobody can say.\n2. The CFO signed the checks, so she raises it with the CEO and tells the board.\n3. The board says it is \"how things get done here.\" She decides to withdraw and takes legal advice.\n\nWhat she does not do is phone the city or a reporter. Unless a law requires the disclosure or Kodiak agrees to it, that would break the confidentiality rule.",
+          "followups": [
+            "What if the board had investigated and stopped the payments?",
+            "What if a subpoena arrived later?",
+            "Would this apply on an audit as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.noclar-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Illegal acts rarely stay small. A bribe leads to fines, a canceled permit, or a lost license, and the owners or lenders who were never told carry the loss. A CPA who spots it and says nothing has let their good name cover for it.\n\nActing in the wrong order hurts too. Accuse someone before understanding the facts and an innocent manager is damaged. Go outside without a legal basis and the CPA has broken a duty to the client. Raising it inside, at the right level, gives the company a chance to stop the harm early.",
+          "followups": [
+            "Whom should I tell if top management is involved?",
+            "How does the confidentiality rule limit reporting?",
+            "What other further action might be needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.noclar-steps.card-plain": 1,
+        "aud-code-of-professional-conduct.noclar-steps.card-example": 1,
+        "aud-code-of-professional-conduct.noclar-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.subordination-of-judgment",
+      "hash": "f9c473eaa97a",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If your boss tells you to record something you believe is seriously wrong, saying \"it was the boss's decision\" does not get you off the hook. Your professional judgment is yours, and you are expected to stand by it.\n\nThat does not mean quitting in protest on day one. You start with the person you disagree with, who may have a reason you missed. Then you go up a level at a time. Only when the whole organization has said no do the harder questions arise, about records, lawyers, outsiders, and whether to stay. Those are to be weighed, since no single answer fits every case.",
+          "followups": [
+            "What if the supervisor's view is acceptable under GAAP?",
+            "Who are those charged with governance?",
+            "Does this apply to CPAs who are not auditors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s controller tells a staff accountant to record $150,000 of routine repairs as new equipment, which would materially overstate profit. She explains why it is wrong. He tells her to post it anyway.\n\nShe goes to the CFO, who had not known, and the repairs are recorded as an expense. The matter **ends at step 2**.\n\nCompare a different argument: the controller prefers straight-line depreciation, she prefers an accelerated method, and both are acceptable. Nothing would be misrepresented, so there is nothing to escalate. She can follow his choice without giving up her judgment.",
+          "followups": [
+            "What if the CFO had sided with the controller?",
+            "Should she keep a written record?",
+            "May she tell Cub's outside auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accounting frauds need hands. The executive who wants a better profit seldom posts the entry; someone in the department does. If that person has no path between obeying and walking out, most will obey.\n\nThis rule provides a path. It also makes plain what is at stake for the accountant: a lender relies on profit that is overstated by the entry, and the member who posted it, knowing better, can be disciplined alongside whoever gave the order. Going up the line often solves it, because the people at the top may have no idea what they are about to sign.",
+          "followups": [
+            "What does the Integrity and Objectivity Rule forbid?",
+            "Must I resign if nobody acts?",
+            "When should legal counsel be consulted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.subordination-of-judgment.card-plain": 1,
+        "aud-code-of-professional-conduct.subordination-of-judgment.card-example": 1,
+        "aud-code-of-professional-conduct.subordination-of-judgment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.confidentiality-exceptions",
+      "hash": "7e6ca8218ad4",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.confidentiality-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What a client tells its CPA stays there unless the client says otherwise. These four are the doors in that wall, and each opens for a reason bigger than the client's preference for silence: honest financial statements, the courts and the law, checks on the CPA's own work, and the bodies that discipline CPAs.\n\nNotice who is missing from the list. The client's bank, a possible buyer, a curious relative, and a lawyer who simply phones and asks are all outside. However reasonable they sound, they need the client's consent.",
+          "followups": [
+            "What makes a subpoena enforceable?",
+            "Is using an AI tool a disclosure?",
+            "Must the client's consent be specific?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.confidentiality-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Three requests for Grizzly Inc.'s files reach its CPA in one week:\n\n- **Monday:** an enforceable court subpoena for the working papers. The CPA may comply without asking Grizzly's permission.\n- **Tuesday:** Grizzly's bank calls to ask for its customer list, \"just to speed up the loan.\" The CPA says no until Grizzly agrees.\n- **Wednesday:** a peer reviewer picks the Grizzly engagement to check the firm's quality. Allowed.\n\nThe bank's request is the friendliest of the three, and it is the only one that needs consent. Being helpful to the client is not on the list.",
+          "followups": [
+            "What if the state board asked about Grizzly?",
+            "What if a lawyer asked without a subpoena?",
+            "Can the firm send Grizzly's files to an outside processor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.confidentiality-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients show their CPA payroll, lawsuits, and shaky customers because they trust it will go no further. Tell the bank that a big customer is leaving, and the client may lose its loan before it can explain. After that it will share less, and its next audit or tax return will be worse for it.\n\nThere is a mistake in the other direction. A CPA who cites confidentiality to ignore an enforceable subpoena or a state board's inquiry is not protecting anyone. The rule never blocked those, and refusing puts the CPA's own license at risk.",
+          "followups": [
+            "How does the rule treat a client's illegal acts?",
+            "What if a professional standard requires disclosure?",
+            "Does the duty continue when a client changes accountants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.confidentiality-exceptions.card-plain": 1,
+        "aud-code-of-professional-conduct.confidentiality-exceptions.card-example": 1,
+        "aud-code-of-professional-conduct.confidentiality-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.third-party-tools-and-ai",
+      "hash": "6ec9ca002d17",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.third-party-tools-and-ai.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Typing a client's figures into a chatbot feels private, because no person is on the other end. In fact you have handed the file to the company that runs it, and that company may keep it or use it to train its product.\n\nSo treat the tool as you would any outsider who offers to help. Either the outsider has promised, by contract, to keep the secret and seems able to, or the client has said yes to this particular use. And tell the client first, since it is the client's information.",
+          "followups": [
+            "What if the tool's provider cannot see the data?",
+            "Who is responsible for errors in the tool's output?",
+            "Does ordinary cloud storage raise the same issue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.third-party-tools-and-ai.card-example.v1",
+          "preset": "card-example",
+          "text": "A senior wants help summarizing 40 of Panda Industries' leases.\n\n- A **free chatbot**, whose terms let the provider keep whatever is entered, is out unless Panda specifically consents. Deleting Panda's name does not solve it, because the addresses and rents still give Panda away.\n- The firm's **licensed AI tool** is usable. The contract bars the provider from keeping or using client data, and the firm has checked that the provider has procedures to comply. The firm has also told Panda that it uses the tool.\n\nEither way, the senior compares the summaries with the leases, because the firm answers for the work.",
+          "followups": [
+            "What should the contract with the provider say?",
+            "What counts as specific consent?",
+            "Does due care apply to AI output?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.third-party-tools-and-ai.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Once pasted, the data cannot be called back. A client's rents, payroll, or unannounced results could sit on someone else's servers for years, or turn up in front of a competitor, and the client would have had no say.\n\nThe person who did it was usually just trying to save an hour. That will not help the firm, which broke its duty to the client the moment the information left without a contract or consent. The provider owes the client nothing. The client's complaint, and the state board's questions, come to the CPA.",
+          "followups": [
+            "When can client information be shared without consent?",
+            "Can a firm use AI tools at all?",
+            "Do these rules cover outsourced tax preparers too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.third-party-tools-and-ai.card-plain": 1,
+        "aud-code-of-professional-conduct.third-party-tools-and-ai.card-example": 1,
+        "aud-code-of-professional-conduct.third-party-tools-and-ai.card-matters": 1
+      }
+    }
+  ]
+}

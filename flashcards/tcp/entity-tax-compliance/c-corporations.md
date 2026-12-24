@@ -488,11 +488,11 @@ Worthless shareholder loan: investment motive vs. job motive
 
 ???
 
-**Investment:** a nonbusiness bad debt, which is a **short-term capital loss** however long the loan was outstanding, and deductible only when the debt is **wholly** worthless.
+**Investment:** a nonbusiness bad debt, a **short-term capital loss** however old the loan, and only once the debt is **wholly** worthless.
 
-**Job:** a business bad debt, deductible as an **ordinary loss**.
+**Job:** a business bad debt, an **ordinary loss**. For an employee, though, it is a miscellaneous itemized deduction, no longer allowed.
 
-Section 1244 cannot help with a loan, because it applies only to stock.
+Section 1244 covers only stock, not loans.
 
 ## income-sourcing
 title: Sourcing rules by type of income

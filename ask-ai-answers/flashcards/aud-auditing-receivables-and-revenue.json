@@ -1,0 +1,710 @@
+{
+  "chapter": "aud-auditing-receivables-and-revenue",
+  "cards": [
+    {
+      "question": "aud-auditing-receivables-and-revenue.billing-match",
+      "hash": "eaea5e002f93",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.billing-match.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before sending a bill, the clerk should be able to answer two questions. Did this customer ask for it? Did we send it? The sales order answers the first, and the bill of lading, signed when the truck leaves, answers the second.\n\nWith only an order, the company might bill for goods still sitting on its shelf. With only a shipping record, it might bill for something nobody ordered. Each paper comes from a different department, so one person inventing a sale would need help from both.",
+          "followups": [
+            "Who prepares the sales order and the bill of lading?",
+            "Where does credit approval fit in?",
+            "Which assertion does this match support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.billing-match.card-example.v1",
+          "preset": "card-example",
+          "text": "A billing clerk at Koala Co. has a sales order from Alder Shop for 200 lamps at $50. The bill of lading shows that 160 were shipped, because the rest were out of stock.\n\nMatching the two, the clerk invoices 160 × $50 = **$8,000**, not $10,000. The other 40 wait until they ship.\n\nLater that day the clerk finds a sales order from Birch Shop with no bill of lading. No invoice goes out. Without the match, Koala would have recorded $2,000 of sales too early for Alder and an entire sale too early for Birch.",
+          "followups": [
+            "What if goods were shipped with no sales order?",
+            "How would the auditor test this control?",
+            "What happens to the 40 lamps on back order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.billing-match.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An invoice is what creates revenue in the books. If clerks can issue one from an order alone, sales are recorded for goods that have not left, and customers get bills they refuse to pay.\n\nIt is also how fake sales begin. A manager short of a target can type up an order, but a shipping document signed by a carrier is harder to produce. Where billing skips the match, revenue and receivables can both grow with nothing behind them, and lenders extend credit against receivables no customer owes. An auditor who finds the control missing has to test many more sales.",
+          "followups": [
+            "Why is revenue presumed to be a fraud risk?",
+            "How does the auditor find sales with no shipment?",
+            "What if shipments are never billed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.billing-match.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.billing-match.card-example": 1,
+        "aud-auditing-receivables-and-revenue.billing-match.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.approving-write-offs",
+      "hash": "cc07df32715b",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.approving-write-offs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Writing off a balance makes it disappear. The company stops asking for the money, and nobody sends another statement. That is right when a customer has gone broke, and a perfect hiding place when the customer has actually paid.\n\nA clerk who takes a customer's check has one worry: the account still shows a balance due. If the same clerk can declare the account uncollectible, the worry is gone. So the decision goes to someone who never touches the incoming cash or the customer records, and so gains nothing by saying yes.",
+          "followups": [
+            "What evidence should support a write-off?",
+            "What entry records a write-off?",
+            "What happens if a written-off customer later pays?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.approving-write-offs.card-example.v1",
+          "preset": "card-example",
+          "text": "At Bear Co., an accounts receivable clerk may write off balances under $5,000 alone. Over the year the clerk keeps six customers' checks, totaling $21,000, and writes off their accounts as uncollectible.\n\nThe books balance. The customers get no reminders, so they never complain. Nothing links the write-offs to the missing checks.\n\nBear then changes its rule: every write-off needs approval from the treasurer's office, with proof of failed collection efforts. The next request concerns a customer that placed an order last week. The treasurer calls, learns that the customer paid in full, and the scheme comes to light.",
+          "followups": [
+            "How would the auditor test the write-offs?",
+            "Why is the allowance account involved?",
+            "Is this scheme the same as lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.approving-write-offs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most thefts of customer payments are found because a customer objects to a bill it already paid. A false write-off removes that alarm. The loss then shows up as ordinary bad debt, and management may respond by tightening credit on good customers instead of looking at its own clerk.\n\nThe owner pays for the stolen cash, and pays again when next year's allowance is built on a loss history that is partly theft. When auditors see write-offs approved by someone in receivables or cash receipts, they vouch more of them and look for signs that the customer had paid.",
+          "followups": [
+            "What other duties should be separated in this cycle?",
+            "How does the auditor vouch a write-off?",
+            "Do write-offs change net receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.approving-write-offs.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.approving-write-offs.card-example": 1,
+        "aud-auditing-receivables-and-revenue.approving-write-offs.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.revenue-fraud-response",
+      "hash": "b6bc37b78861",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.revenue-fraud-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Audit rules tell the auditor to assume that someone might be faking sales until the evidence says otherwise. So where would a fake sale leave traces?\n\nIt may rest on a secret promise the contract does not mention, so ask the customer. It is often squeezed into the last days of the year, so look closely at those days. It tends to be undone soon after, so read January's returns and credits. And it bends the overall picture, with sales jumping in one month or customers taking longer to pay. Each response checks one of those places.",
+          "followups": [
+            "What is a side agreement?",
+            "When can the presumption be overcome?",
+            "What does rising days sales outstanding suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.revenue-fraud-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells about $2 million a month. December shows $3.4 million, half of it in the last week. The auditor follows up:\n\n- Credit memos for $900,000 were issued in January, all for late-December sales to two distributors.\n- Asked to confirm terms, one distributor writes that it was told it could \"send back anything unsold\". The contract says nothing of the kind.\n\nThat promise is a side agreement. The distributors were never committed to keep the goods, so the auditor questions whether the December revenue should have been recorded, and takes the matter to those charged with governance.",
+          "followups": [
+            "How does a right of return affect revenue?",
+            "Which assertion do the fake sales violate?",
+            "What else would the auditor test at Grizzly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.revenue-fraud-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Revenue drives stock prices, loan approvals, and bonuses, so it is the figure managers under pressure are most likely to bend. Ordinary tests can miss it, because the paperwork for a dressed-up sale looks complete: an order, an invoice, even a shipment.\n\nWhat gives it away lies outside that file, with the customer or in the following month. An auditor who only vouches December invoices may report record sales that are reversed by February. By then investors have bought in at a price those sales justified, and they carry the loss when the truth comes out.",
+          "followups": [
+            "Which revenue schemes are most common?",
+            "How does the auditor document overcoming the presumption?",
+            "Why test sales by month rather than by year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.revenue-fraud-response.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.revenue-fraud-response.card-example": 1,
+        "aud-auditing-receivables-and-revenue.revenue-fraud-response.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.testing-bill-and-hold",
+      "hash": "e50e715c7ead",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.testing-bill-and-hold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you buy a sofa and ask the shop to keep it until you move in, the sofa is yours. It has your name on it, and the shop cannot sell it to the next customer. If the shop rings you up on December 30 because it needs one more sale, and \"your\" sofa is any one of twenty in the back, you do not really own anything yet.\n\nRevenue follows ownership in that sense. When the delay was the seller's idea and no particular goods belong to the buyer, all the seller has done is send an early bill.",
+          "followups": [
+            "What are all four bill-and-hold criteria?",
+            "What counts as a substantive reason?",
+            "When would the seller finally record the revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.testing-bill-and-hold.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. bills Alder Shop $120,000 on December 29 for heaters and keeps them in its warehouse. The auditor asks for the customer's request and gets an email from Polar's sales manager: \"Can we invoice you now and ship in February? It helps us close the year.\"\n\nIn the warehouse, the heaters are stacked with all the others, and some have since been sent to another customer.\n\nThe reason came from the seller, the goods are not set apart, and Polar is free to use them. The auditor proposes taking the **$120,000** out of December's revenue and receivables and putting the heaters' cost back into inventory.",
+          "followups": [
+            "What if Alder had asked for the delay in writing?",
+            "What would the auditor confirm with Alder?",
+            "Does it matter that Alder agreed to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.testing-bill-and-hold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goods that never leave the building are the easiest kind of sale to invent. There is no truck, no carrier's signature, and a polite customer may go along with an early invoice as a favor.\n\nUsed this way, bill-and-hold borrows next year's sales. This year looks strong, next year starts with a hole, and the pressure to do it again grows. Investors see growth that is really a shift in dates. An auditor who accepts the invoice without walking to the warehouse and reading the customer's own words lets it through, since every document in the sales file says that a sale took place.",
+          "followups": [
+            "Can a bill-and-hold sale ever be recognized early?",
+            "Why does later delivery and payment matter as evidence?",
+            "Which entity's documents carry the most weight here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.testing-bill-and-hold.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.testing-bill-and-hold.card-example": 1,
+        "aud-auditing-receivables-and-revenue.testing-bill-and-hold.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales",
+      "hash": "e1e014d6b4c3",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fake sale exists in only one place: the books. No customer ordered anything, and nothing left the warehouse. If you start in the warehouse, picking shipping papers and checking that each was recorded, you will never meet the fake, because it has no shipping paper to pick.\n\nYou have to start where the lie is. Pick sales from the journal and ask each one to show its order and its shipping document. The invented ones cannot. Starting from the shipping papers answers a different question: did we forget to record any real shipments?",
+          "followups": [
+            "What is the difference between vouching and tracing?",
+            "What if the supporting documents are forged?",
+            "Which assertion is the bigger risk for payables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s December sales jumped, and its auditor suspects invented sales. A first sample takes 40 bills of lading and traces them to the sales journal. All 40 were recorded. That says shipments are complete, and nothing about fakes.\n\nA second sample takes 40 sales from the journal and vouches each to its order and bill of lading. Three have an invoice and nothing else: no order, no shipment, and a customer whose address does not exist.\n\nSame number of items, same documents, opposite direction. Only the second sample could find the three fictitious sales.",
+          "followups": [
+            "What would the auditor do about the three sales?",
+            "Would confirming receivables also find these?",
+            "How does data analytics help in this search?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor can do a great deal of careful work in the wrong direction and learn nothing about the risk in front of them. The file shows a full sample with no exceptions, and the invented sales sit untouched because they could never have been selected.\n\nRevenue is then overstated, along with receivables nobody will pay. A bank lending against those receivables finds this out when it tries to collect. For the auditor, the sample itself becomes the problem: having chosen the wrong starting point is hard to explain when fraud was the suspicion that prompted the test.",
+          "followups": [
+            "When is tracing the right choice?",
+            "Does this logic apply to inventory counts too?",
+            "How does the presumed fraud risk shape this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-example": 1,
+        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.sales-cutoff-error",
+      "hash": "01728a5dee0f",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "FOB shipping point means the goods become the customer's when they leave the seller's dock. On December 31 they were still on the dock, so at midnight the seller still owned them and the customer owed nothing.\n\nBooking the sale that day claims this year's credit for next year's event. Income gets a sale it has not made, and the balance sheet shows a customer who does not owe the money yet. Three days later everything would have been right, but the year-end figures are a snapshot, and the picture was taken before the truck left.",
+          "followups": [
+            "What if the terms were FOB destination?",
+            "What happens to inventory and cost of goods sold?",
+            "How does the auditor find such errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-error.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. records a $90,000 sale on December 30. The bill of lading shows that the goods, which cost $55,000, left on January 4, FOB shipping point.\n\nThe auditor proposes reversing the sale at December 31:\n\n```journal\nDr. Sales revenue[r] 90,000\nCr. Accounts receivable[a] 90,000\n```\n\nIf Bear also recorded the cost, that comes back too: $55,000 moves from cost of goods sold to inventory. Pretax income had been overstated by $90,000 - $55,000 = **$35,000**. In January, when the goods shipped, Bear records the sale as usual.",
+          "followups": [
+            "What if the goods had been counted in inventory?",
+            "Which assertion does this error break?",
+            "How many days around year-end does the auditor test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A few days seem harmless, since the sale is real and the customer will pay. But a company that is just short of a target can reach it by pulling January's first week into December, and nobody has to forge anything.\n\nThe next year then opens short, so the same trick is needed again, only bigger. Shareholders see steady growth where there was none, and a manager may collect a bonus for sales the following year had to give up. That is why the last week's shipping dates get a close look even when every customer exists.",
+          "followups": [
+            "What documents show when control transferred?",
+            "Why do January returns matter for cutoff?",
+            "Can cutoff errors understate revenue too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.sales-cutoff-error.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.sales-cutoff-error.card-example": 1,
+        "aud-auditing-receivables-and-revenue.sales-cutoff-error.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.sales-cutoff-test",
+      "hash": "d4778a0829da",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a line drawn at midnight on December 31. Every sale belongs on one side or the other, and mistakes gather close to the line. A sale from June is not going to be in the wrong year; one from December 30 might be.\n\nSo the auditor takes the shipping papers from a few days on each side and asks, for each, when did the goods go, who owned them on the way, and which year got the sale? Then there is a look at January's returns, because a December \"sale\" that comes straight back may never have been one.",
+          "followups": [
+            "How do FOB terms change the answer?",
+            "Why test shipments after year-end as well?",
+            "What does a large January credit memo suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries closes its year on December 31. The auditor lines up bills of lading for December 27 to January 5 with the sales journal:\n\n| Shipped | Terms | Recorded |\n|---|---|---|\n| Dec 30 | FOB shipping point | Dec 30 |\n| Dec 31 | FOB destination, arrived Jan 3 | Dec 31 |\n| Jan 2 | FOB shipping point | Jan 2 |\n\nThe first and third are right. The second, for $45,000, left in December but passed to the customer on delivery in January. The auditor proposes moving the **$45,000** sale to the new year. A test that looked only at shipping dates would have passed it.",
+          "followups": [
+            "What if the December 31 goods never reached the customer?",
+            "Would a consignment shipment pass this test?",
+            "What evidence shows the delivery date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sales can be perfectly genuine and still land in the wrong year, and most other tests will not notice. The customer confirms the balance, the invoice is real, and the cash arrives. Only the dates give it away.\n\nSkip this test and annual revenue becomes whatever management chose to record by December 31. An investor comparing two years sees growth where there was only an early invoice. A lender measuring a covenant on year-end income is misled too. Checking only December's shipments leaves half the test undone, since a January shipment booked in December is the more tempting error.",
+          "followups": [
+            "What are the signs of revenue pulled forward?",
+            "How do confirmations help with cutoff?",
+            "Does purchases cutoff work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-example": 1,
+        "aud-auditing-receivables-and-revenue.sales-cutoff-test.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale",
+      "hash": "7b0acaa8774c",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Leave a painting with a gallery and you have not sold it. The gallery will pay you when someone buys it, and if nobody does, the painting comes home. Until then it is still yours.\n\nA company that ships goods to a dealer on those terms is in the same spot. Calling the shipment a sale claims income that has not been earned and a debt the dealer does not owe. It also drops the goods from inventory, though the company still owns them. Those are the three errors: two figures too high, one too low.",
+          "followups": [
+            "When exactly does the consignor record revenue?",
+            "How can the dealer's right to return goods be spotted?",
+            "What happens to cost of goods sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. ships goods to a dealer on consignment in December and records a $200,000 sale and $120,000 of cost. By year-end the dealer has sold a quarter of them.\n\nOnly that quarter counts: 25% × $200,000 = $50,000 of revenue. For the rest, the auditor proposes:\n\n- Reduce revenue and receivables by $200,000 - $50,000 = $150,000.\n- Move 75% × $120,000 = $90,000 from cost of goods sold back to inventory.\n\nPretax income falls by $150,000 - $90,000 = **$60,000**. The goods in the dealer's store belong on Grizzly's balance sheet, even though Grizzly cannot see them from its own warehouse.",
+          "followups": [
+            "How does the auditor learn how much the dealer sold?",
+            "Would shipping dates have revealed this?",
+            "How is inventory held by a dealer verified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can fill its dealers' shelves in December and report a wonderful year, even if no shopper has bought a thing. The dealers do not object, because they owe nothing unless they sell.\n\nThe profit then unwinds in January as goods come back. Investors who paid for the growth absorb the fall, and a lender finds that its collateral, the receivables, was never owed. Because the goods did ship, the usual documents all exist, so an auditor who never reads the dealer agreement can test the sale, find everything in order, and still be wrong about all three accounts.",
+          "followups": [
+            "Which procedures uncover consignment shipments?",
+            "What does a surge of January returns mean?",
+            "Is a sale with a return right always a consignment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-example": 1,
+        "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.finding-consignments",
+      "hash": "f85a1ba69d7b",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.finding-consignments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A consignment shipment looks exactly like a sale from the loading dock: a truck, a bill of lading, a customer's address. The difference is in the deal, so that is where the auditor has to look.\n\nThe agreement says whether the dealer has to pay before it sells. The dealer knows what it is holding and for whom, and has no reason to pretend. And the calendar tells its own story, since goods sent out in a rush before year-end and returned soon after were probably never bought.",
+          "followups": [
+            "Which contract terms signal a consignment?",
+            "Why won't a cutoff test catch it?",
+            "What if the dealer's answer contradicts the contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.finding-consignments.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. records $300,000 of sales to a dealer on December 28. The shipping papers are dated the same day, so the cutoff test finds nothing.\n\nThe auditor reads the dealer agreement. It says that the dealer pays \"within 10 days of resale\" and may return unsold goods at any time. The auditor then confirms with the dealer, which answers that it holds the whole shipment for Cub and has sold none. In January, $180,000 of the goods come back.\n\nAll three signs agree: this was a consignment. The auditor proposes removing the entire **$300,000** from revenue and receivables, and putting the goods' cost back into inventory.",
+          "followups": [
+            "How much revenue if the dealer had sold some?",
+            "Who should the confirmation be addressed to?",
+            "What if only the January returns had been noticed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.finding-consignments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The standard sales tests all pass here. The goods left, the date is right, the invoice matches. An auditor who relies on them reports as sales what are really goods stored at someone else's shop.\n\nThe reader who suffers is anyone judging demand. A supplier or investor sees strong December sales and concludes that shoppers want the product, when the dealers simply had room on their shelves. The three procedures work because each reaches past the company's own sales file, to the contract, the dealer, or what happened afterward.",
+          "followups": [
+            "Which of the three gives the strongest evidence?",
+            "What accounts are misstated by a hidden consignment?",
+            "How large a dealer is worth confirming with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.finding-consignments.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.finding-consignments.card-example": 1,
+        "aud-auditing-receivables-and-revenue.finding-consignments.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.confirmation-assertions",
+      "hash": "33acb7b8d634",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.confirmation-assertions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask someone, \"Do you owe my friend $500?\" and a yes tells you the debt is real. It does not tell you whether they have $500.\n\nA customer's reply to the auditor works the same way. The customer has no reason to admit to a debt that does not exist, so the answer is strong proof that the receivable is real. But nothing in the question touches the customer's bank balance. A company days away from bankruptcy can truthfully sign that it owes every cent, and the seller may still collect none of it.",
+          "followups": [
+            "What evidence does test collectibility?",
+            "Does a confirmation test completeness?",
+            "What if the customer disagrees with the balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.confirmation-assertions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor confirms two receivables. Alder Shop agrees that it owes $60,000. Birch Shop agrees that it owes $80,000. Both balances exist.\n\nThen the auditor looks at January and February. Alder paid the full $60,000 on January 20. Birch has paid nothing, its oldest invoice is 150 days past due, and its credit file holds a letter from its bank calling in a loan.\n\nBirch's signature did not make its $80,000 collectible. The auditor evaluates whether the **allowance** covers the expected loss, and asks the credit manager what Kodiak expects to recover.",
+          "followups": [
+            "Why is cash collected in January better evidence?",
+            "What if Birch had not replied at all?",
+            "How does the aging schedule fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.confirmation-assertions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A pile of signed confirmations is reassuring, and it is easy to let it stand for the whole account. If the auditor stops there, receivables can be entirely real and still worth far less than reported.\n\nThe allowance is then too small and income too high. A bank that lends 80% of receivables is lending against customers who agree that they owe and cannot pay. Keeping the two questions apart sends the auditor to other evidence for the second one: later cash receipts, the age of each invoice, and the customers' credit files.",
+          "followups": [
+            "When is a positive confirmation used?",
+            "How is the allowance audited?",
+            "Are negative confirmations weaker evidence of existence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.confirmation-assertions.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.confirmation-assertions.card-example": 1,
+        "aud-auditing-receivables-and-revenue.confirmation-assertions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables",
+      "hash": "149ac3fa20d5",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both rule books want the auditor to hear from someone outside the company about what customers owe. They differ in how firmly they say it.\n\nFor a private company, the rule is \"do this unless you have one of three good reasons, and write the reason down\". The reasons are that the balance is too small to matter, asking would not work, or the risk is low and other tests cover it.\n\nFor a public company, there is no such list of excuses. The auditor confirms, or looks directly at an outside party's own records, which gives evidence just as independent.",
+          "followups": [
+            "What if neither option is feasible for an issuer?",
+            "When must the audit committee be told?",
+            "Which type of confirmation request is strongest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is private and sells to hospitals that have ignored every confirmation request for three years. Its auditor may skip confirmation as **ineffective**, records that reason with the past response rates, and tests cash received after year-end instead.\n\nPolar Inc. is public and sells to similar customers. Its auditor cannot simply point to the presumption. It must confirm, or get the evidence by directly accessing an outside source's records. If neither can be done, it performs other procedures that bring in external evidence indirectly, such as examining later receipts, and, if receivables carry a significant risk, tells the audit committee.",
+          "followups": [
+            "What if Bear's receivables were immaterial?",
+            "Are later cash receipts external evidence?",
+            "Could Polar's auditor use only negative confirmations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fictitious receivables are supported by documents the client wrote, so an audit that never leaves the client's files can miss them completely. Some of the worst audit failures involved customers who, had anyone asked, would have said that they owed nothing.\n\nMixing up the two rules has a cost. An auditor of a public company who skips confirmation because \"risk is low\" has used a private-company exception and violated the PCAOB's standard. An auditor of a private company who skips it without writing down why has not overcome the presumption. In both cases, investors or lenders rely on balances no outsider verified.",
+          "followups": [
+            "What does direct access look like in practice?",
+            "What must the documentation say?",
+            "Does the same rule apply to cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-example": 1,
+        "aud-auditing-receivables-and-revenue.expectation-to-confirm-receivables.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.evidence-of-collectibility",
+      "hash": "33975280dfdb",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.evidence-of-collectibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The best way to know whether someone will pay you is that they did. By the time the auditor arrives in February, many of December's customers have answered the question with a check.\n\nCash that comes in after year-end settles two matters at once: the debt was real, and it was worth its full amount. For customers who still have not paid, nobody knows yet, so the auditor turns to clues. How late are they? How often did customers this late pay in the past? What does the credit file say about this one?",
+          "followups": [
+            "How does the auditor trace a later collection?",
+            "Why look at forecasts as well as history?",
+            "What does the aging schedule show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.evidence-of-collectibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has three large receivables at December 31. By February 20:\n\n- Alder's $90,000 has been paid. The auditor traces it to the remittance and the bank statement. Collectible, with nothing more to argue about.\n- Birch's $70,000 is unpaid but not yet due, and Birch has always paid on time.\n- Cedar's $50,000 is 120 days late, and the credit file shows two broken payment promises.\n\nThe auditor's time goes to Cedar. Management has allowed only $5,000 for it. The auditor discusses the account with the credit manager and challenges that figure, given what similar late accounts have cost Panda in the past.",
+          "followups": [
+            "What if Alder had paid only half?",
+            "Could Birch still need an allowance?",
+            "Which assertions does Alder's payment support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.evidence-of-collectibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An allowance is management's opinion, and management has a reason to be cheerful, since a smaller allowance means higher income. Cash in the bank is not an opinion.\n\nLeaving it unexamined wastes the best evidence available, and it can hide a warning as well. If customers who usually pay in January have not paid by March, the loss rates built on past years may already be too low. A lender relying on the reported receivables would be counting on money that is not coming. The auditor who looks first at what was collected knows exactly which balances still need judgment.",
+          "followups": [
+            "Can a later payment be faked?",
+            "What if collections after year-end are unusually slow?",
+            "How does last year's allowance help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.evidence-of-collectibility.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.evidence-of-collectibility.card-example": 1,
+        "aud-auditing-receivables-and-revenue.evidence-of-collectibility.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.testing-the-aging-schedule",
+      "hash": "3e76efadb4fe",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.testing-the-aging-schedule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An aging schedule sorts unpaid invoices by how late they are, because an old bill is less likely to be paid than a new one. Management then applies a higher loss rate to each older column. If an invoice sits in the wrong column, the wrong rate is applied.\n\nSo the auditor checks two things. Does the schedule add up, across and down? And do the invoices belong where they were put? Pull a few, read the date on the actual invoice, count the days, and see whether each is in the right column.",
+          "followups": [
+            "How are the loss rates themselves tested?",
+            "Which system report produces the aging?",
+            "Should the schedule agree to the general ledger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.testing-the-aging-schedule.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. reserves 2% of receivables under 30 days old and 40% of those over 90 days. Its aging puts a $50,000 invoice to Alder Shop in the newest column.\n\nThe auditor pulls the invoice. It is dated August 14, so at December 31 it is well over 90 days old. A clerk had \"re-dated\" it in the system in December.\n\nThe allowance for it should be 40% × $50,000 = $20,000, not 2% × $50,000 = $1,000. That one invoice understates the allowance by **$19,000**. The auditor widens the sample to see how many others were re-dated.",
+          "followups": [
+            "Why would someone re-date an old invoice?",
+            "Would recalculating the schedule have caught this?",
+            "What entry corrects the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.testing-the-aging-schedule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The allowance can be computed flawlessly from a schedule that is wrong. Moving old invoices into newer columns is quiet and effective: no estimate is changed, no rate looks unreasonable, and income goes up.\n\nAn auditor who debates loss rates with management but never opens an invoice is arguing about the wrong thing. Receivables end up reported at more than they will bring in, and a bank that lends against \"current\" receivables advances cash on bills that are months late. The recalculation takes minutes, and the sample of invoices is what makes everything built on the schedule believable.",
+          "followups": [
+            "Which other data feeds the allowance estimate?",
+            "Can software test every invoice's age?",
+            "What if the aging does not match the ledger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.testing-the-aging-schedule.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.testing-the-aging-schedule.card-example": 1,
+        "aud-auditing-receivables-and-revenue.testing-the-aging-schedule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.allowance-rollforward",
+      "hash": "5c788fedb2ec",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the allowance as a jar that holds the company's estimate of what customers will never pay. There is no cash in it, only a number. During the year, each account given up on is taken out of the jar. A little goes back in when one of those customers pays after all. At year-end, management decides how full the jar should be.\n\nThe expense is whatever has to be poured in to reach that level. It is not a prediction by itself; it is the top-up. A year with heavy write-offs empties the jar and needs a larger one, even if the target never changed.",
+          "followups": [
+            "Why doesn't a write-off create expense?",
+            "How does the auditor test the year-end estimate?",
+            "Where does a recovery get recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See where the allowance stands before the expense.** Beginning balance, less write-offs, plus recoveries: $30,000 - $25,000 + $4,000 = $9,000.\n2. **Compare it with where it must end.** Management's estimate, which the auditor evaluates, is $40,000.\n3. **The expense fills the gap:** $40,000 - $9,000 = $31,000.\n\nCredit loss expense is **$31,000**. A common slip is to compare only the two balances and answer $40,000 - $30,000 = $10,000, which ignores the $25,000 the write-offs used up. Another is to add the recoveries, giving $39,000. Recoveries already refill the allowance, so they reduce the expense needed.",
+          "followups": [
+            "What if the allowance ran negative before year-end?",
+            "What entries record a recovery?",
+            "What if the books show expense of $27,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rollforward ties together four numbers that are often tested one at a time. Suppose the client's books show $35,000 of expense here. The $4,000 difference is a lead: perhaps recoveries were recorded as income rather than put back in the allowance.\n\nWithout the tie-out, each piece can look fine while the total is wrong. Write-offs charged straight to expense, or recoveries booked as other income, distort the cost of selling on credit. Management then sets credit terms, and lenders judge customer quality, on a loss figure that does not reflect what happened.",
+          "followups": [
+            "How does the auditor test the write-offs?",
+            "Who should approve each write-off?",
+            "Do write-offs change net receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps": 1,
+        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables",
+      "hash": "2e2048420c19",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A customer may really owe the money, and may well be about to pay. The question here is, pay whom?\n\nFactoring sells receivables to a finance company for cash today. Pledging keeps them but promises them to a lender if the company cannot repay its loan. In either case the company's claim is not as free and clear as the balance sheet suggests. So the auditor asks who has the right to that cash. Readers also need to be told in the notes, since the amount alone does not reveal that someone else may have first call on it.",
+          "followups": [
+            "What is the difference between pledging and factoring?",
+            "Where would the auditor find evidence of a pledge?",
+            "Does a confirmation test rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. reports receivables of $800,000. Customers confirm that they owe it, so existence is well supported.\n\nWhile reading Grizzly's bank correspondence, the auditor finds a contract from November: Grizzly sold $300,000 of those receivables to a finance company, with no obligation to buy back any that go unpaid. The cash received was recorded as a loan.\n\nThe customers' answers were true, but $300,000 is no longer owed to Grizzly. The auditor proposes removing it from receivables and clearing the loan. If the receivables had only been pledged, they would stay on the balance sheet, with the **pledge disclosed** in the notes.",
+          "followups": [
+            "What if Grizzly had to buy back unpaid accounts?",
+            "Which board minutes might mention this contract?",
+            "What other receivable disclosures are needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two lenders can end up counting on the same receivables. The first took them as collateral. The second reads a balance sheet that shows $800,000 owed by good customers, with no mention of the pledge, and lends against it too. When the company fails, only one of them gets paid.\n\nConfirming balances does not protect anyone from this, because customers can confirm the debt without knowing that it was sold. If the auditor tests only whether the receivables exist, the notes can stay silent, and the lender who relied on them learns too late that the cash was promised elsewhere.",
+          "followups": [
+            "Why disclose receivables from related parties?",
+            "What is a concentration of credit risk?",
+            "How do loan agreements reveal pledged assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-plain": 1,
+        "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-example": 1,
+        "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-matters": 1
+      }
+    }
+  ]
+}

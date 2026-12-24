@@ -1,0 +1,1603 @@
+{
+  "chapter": "aud-information-technology-controls",
+  "cards": [
+    {
+      "question": "aud-information-technology-controls.it-environment",
+      "hash": "d6d7482c0238",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.it-environment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restaurant serves dishes, cooks them in a kitchen, and has house rules about who holds the keys, who may change a recipe, and who checks the fridge at night.\n\nA company's IT has the same three layers. The applications are the dishes: the programs people use, such as billing or payroll. The infrastructure is the kitchen behind them: servers, databases, networks. The processes are the house rules that keep both safe and working. A bad number can come from any layer, so the auditor looks at all three, and at the people who run them.",
+          "followups": [
+            "Which layer holds the general IT controls?",
+            "Does cloud software change these three parts?",
+            "How much of this must the auditor understand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.it-environment.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries pays 800 employees each month. The auditor maps what lies behind that one number:\n\n- **Application:** the payroll package that turns hours and rates into pay.\n- **Infrastructure:** the server it runs on and the database that stores the rates.\n- **Processes:** how logins are granted, how updates to the package are installed, and how the monthly pay job is scheduled and backed up.\n\nAn inflated pay rate could enter through any of them: a wrong setting in the package, an edit made directly in the database, or a login that should have been closed.",
+          "followups": [
+            "Which part would a direct database edit bypass?",
+            "What if payroll is run by an outside provider?",
+            "Which controls protect the pay rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.it-environment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A system can look secure on every screen that its users see and still have an open back door. The sales program may reject every invoice without a customer number, while someone with access to the database underneath changes amounts without ever opening the program.\n\nIf that layer was never mapped, nobody asks who can reach it. The auditor then uses a receivables report that looks clean, and a bank lends against customers' balances that were typed in by hand. Listing the layers is how the auditor finds out where to ask.",
+          "followups": [
+            "Who can usually access a database directly?",
+            "What are the risks arising from the use of IT?",
+            "How does the auditor learn about the IT environment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.it-environment.card-plain": 1,
+        "aud-information-technology-controls.it-environment.card-example": 1,
+        "aud-information-technology-controls.it-environment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.relevant-applications",
+      "hash": "921669b6a0c1",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.relevant-applications.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company may run dozens of programs, and most have no bearing on the audit. What singles one out is that the auditor is going to lean on it.\n\nThere are two common ways to lean. The auditor may trust the program to stop errors by itself, such as blocking a duplicate invoice. Or the auditor may use something it prints, such as a list of unpaid bills, as evidence. Either way, a program that somebody tampered with would mislead the auditor. So for those programs, the auditor asks what could go wrong with the technology and whether sensible protections are in place.",
+          "followups": [
+            "What are typical risks from the use of IT?",
+            "Is this already a test of operating effectiveness?",
+            "What if a relevant application runs in the cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.relevant-applications.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs four programs:\n\n- An ERP system that refuses to pay an invoice without a purchase order. The auditor plans to rely on that block: **relevant**.\n- A warehouse system whose aging list the auditor will use to test the inventory write-down: **relevant**.\n- A tool for booking meeting rooms: not relevant.\n- A service that sends marketing emails: not relevant.\n\nFor the first two, the auditor identifies risks such as unauthorized program changes, then evaluates whether the general IT controls over them are well designed and in use. Whether they worked all year is a later question, for the controls the auditor relies on.",
+          "followups": [
+            "How would the auditor test the aging list?",
+            "Which general IT controls address unauthorized program changes?",
+            "Could a spreadsheet be relevant for the same reasons?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.relevant-applications.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the auditor tests the allowance for credit losses with an aging report and never asks which system produced it. If that system drops invoices more than a year old, the report looks tidy, the allowance comes out too low, and income is overstated. The auditor's careful work rested on a bad list.\n\nCasting the net too wide has a cost as well. Studying the controls over forty programs that touch nothing in the statements uses up hours the client pays for, and leaves less time for the two or three that carry the numbers.",
+          "followups": [
+            "What is information produced by the entity?",
+            "How do weak general IT controls affect system reports?",
+            "What does evaluating a control's design involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.relevant-applications.card-plain": 1,
+        "aud-information-technology-controls.relevant-applications.card-example": 1,
+        "aud-information-technology-controls.relevant-applications.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.packaged-vs-custom",
+      "hash": "754e34eb4a66",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.packaged-vs-custom.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sealed appliance has knobs, but you cannot rewire it. Something built in your own workshop can be rewired any afternoon by the people who made it.\n\nPackaged software is the sealed appliance. The buyer cannot get at its code, so the questions are who may turn the knobs and how they are set. Custom software is the workshop project. The company's own programmers can change how it calculates, so the auditor also wants to know what was changed, who asked for it, and whether anyone tested it before it went live.",
+          "followups": [
+            "What counts as a configuration setting?",
+            "What are the key program change controls?",
+            "Where does a heavily modified ERP system fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.packaged-vs-custom.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. keeps its ledger in a package bought off the shelf and bills customers with a program that its two programmers wrote.\n\nFor the ledger package, the auditor looks at who has a login and at settings, such as whether anyone can post to a month that has been closed.\n\nFor the billing program, the auditor also obtains the list of the 23 changes made during the year and checks how they were requested, tested, and approved. One change altered the discount formula, with no test on file. That kind of problem could not arise in the ledger package, whose code Koala cannot touch.",
+          "followups": [
+            "What would the auditor do about the untested change?",
+            "Who tests changes to packaged software?",
+            "Does access still matter for custom software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.packaged-vs-custom.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Looking in the wrong place is costly in both directions. Hunt for code changes in a sealed package, and you find none, and may never notice a setting that lets any clerk post to last quarter.\n\nWith custom software, the danger is an error that repeats perfectly. If a programmer breaks a pricing formula in April, every invoice after that is wrong by the same percentage. Each one looks normal beside its neighbors, so checking a few against each other shows nothing. Customers are misbilled, revenue is misstated, and the clue was in a change log nobody asked for.",
+          "followups": [
+            "How do testing and approval catch a broken formula?",
+            "What if the programmer moved the change live alone?",
+            "Which risks remain with packaged software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.packaged-vs-custom.card-plain": 1,
+        "aud-information-technology-controls.packaged-vs-custom.card-example": 1,
+        "aud-information-technology-controls.packaged-vs-custom.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.cloud-models",
+      "hash": "9b025a3b7484",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.cloud-models.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each model is a different amount of ready-made computing for rent.\n\nWith IaaS, you rent the machines and set up everything on them yourself. With PaaS, the machines arrive with their operating software in place, and you bring only the programs. With SaaS, you rent the finished program: open a browser, log in, and work.\n\nThe more the provider supplies, the more of the controls sit with the provider rather than the customer. What never moves is the customer's own part: deciding who gets in, and answering for the data.",
+          "followups": [
+            "What does a SaaS customer still control?",
+            "Which model leaves the customer the most to manage?",
+            "How does the auditor learn about a provider's controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.cloud-models.card-example.v1",
+          "preset": "card-example",
+          "text": "Three companies move their order systems to the cloud:\n\n- **Bear Co.** rents servers and installs its own operating system, database, and order program: IaaS.\n- **Polar Inc.** rents servers that come with the operating system and database ready, and installs an order program its own staff wrote: PaaS.\n- **Cub Co.** logs in to an order program that the provider built and runs: SaaS.\n\nNow suppose a security patch for the operating system was missed. At Bear, that is Bear's own failure. At Polar and Cub, it is the provider's. If the order program itself has a bug, only Cub can point to the provider.",
+          "followups": [
+            "Who manages user access in each case?",
+            "Which company would need program change controls?",
+            "What would a SOC 1 report cover for Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.cloud-models.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It is in the cloud\" does not tell an auditor whose controls to look at. The model does.\n\nTake a client that uses IaaS. The provider's report covers its buildings, servers, and networks. The client still runs its own database, and perhaps six of its employees can edit it. An auditor who files the provider's report and moves on has looked at the locks on the data center and at nothing that protects the receivables. The mistake can run the other way too: asking a SaaS customer for its program change records leads nowhere, because the provider writes the code.",
+          "followups": [
+            "Is a cloud provider a service organization?",
+            "Which general IT controls stay with an IaaS customer?",
+            "What if the provider has no SOC 1 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.cloud-models.card-plain": 1,
+        "aud-information-technology-controls.cloud-models.card-example": 1,
+        "aud-information-technology-controls.cloud-models.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.saas-entity-controls",
+      "hash": "588826b7abf5",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.saas-entity-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a furnished rental, the landlord looks after the roof and the boiler. You still decide who gets a key, how the thermostat is set, and what you carry in through the door.\n\nOnline software works the same way. The provider keeps the program running and up to date. The customer decides who can log in and what they may do, chooses the settings (approval limits, for example), and enters the data. If the customer hands a key to the wrong person, the best landlord in the world cannot help. So the auditor has two places to look: the provider and the client.",
+          "followups": [
+            "What does the provider's SOC 1 report cover?",
+            "How do IaaS and PaaS differ from this?",
+            "Which access controls should the customer have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.saas-entity-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. uses an online service for expense reports. The provider runs it well. At Polar, the auditor finds:\n\n- **User access:** a manager who left in August could still log in and approve reports in October.\n- **Configuration:** the limit for automatic approval is set at $5,000, though Polar's policy says $500.\n- **Data:** a clerk loaded the March credit card file twice.\n\nThe provider's SOC 1 report could be spotless, and none of the three would appear in it. They are all Polar's to prevent, so the auditor has to look for them at Polar.",
+          "followups": [
+            "How would the auditor find the March duplicate?",
+            "Which control should have removed the manager's access?",
+            "Who is responsible for the service's backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.saas-entity-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Trouble starts when each side believes the other has it covered. The controller says, \"The vendor handles our IT.\" The vendor assumes that its customers manage their own users. Between the two, a former employee keeps a working login for months.\n\nThe provider will not make good a loss that came from the customer's own settings, so the customer bears it. For the auditor, the trap is a well-written report from the provider that seems to settle the matter. It covers the provider's half. Payments approved by someone who no longer works there sit in the other half.",
+          "followups": [
+            "What are complementary user entity controls?",
+            "How should the client review its user list?",
+            "Does the client need any change controls under SaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.saas-entity-controls.card-plain": 1,
+        "aud-information-technology-controls.saas-entity-controls.card-example": 1,
+        "aud-information-technology-controls.saas-entity-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.general-vs-application",
+      "hash": "7eda472c7cf0",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.general-vs-application.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In an apartment building, the lock on the front door protects everyone. A timer on one kitchen's stove protects one kitchen.\n\nTo tell the two kinds of control apart, ask what would suffer if this control stopped working. If program changes went live unapproved, or people who left kept their logins, every program in the company could be affected: those are general controls. If the system stopped rejecting bad invoices, invoices would suffer and payroll would not: that is an application control. General controls protect the systems. Application controls protect particular transactions inside them.",
+          "followups": [
+            "Can a general IT control be manual?",
+            "Why do application controls depend on general ones?",
+            "Are ITGC and general IT control the same thing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.general-vs-application.card-example.v1",
+          "preset": "card-example",
+          "text": "Sort five controls at Grizzly Inc.:\n\n- Payroll rejects a time sheet with more than 80 hours: **application**, since it works on payroll alone.\n- Managers confirm each spring who still needs a login: **general**.\n- The server room opens only with a badge: **general**.\n- The order system computes sales tax on every sale: **application**.\n- IT tests twice a year that backups can be restored: **general**.\n\nIf the badge reader broke, payroll, sales, and the ledger would all be exposed. If the 80-hour check broke, only payroll would.",
+          "followups": [
+            "Which IT process does the badge reader belong to?",
+            "Is the 80-hour check an input control?",
+            "Could a weak login review affect the sales tax calculation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.general-vs-application.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The category tells the auditor how far a problem reaches. Suppose the auditor finds that former employees can still log in, notes it as a payables issue because that is where it turned up, and tests more vendor invoices. The same people can still get into payroll and the general ledger, where nobody is now looking.\n\nThe reverse mistake wastes work. If one edit check on invoices is missing, there is no reason to doubt every system in the company. Extra testing of invoices will do, and the client is not billed for the rest.",
+          "followups": [
+            "What does a pervasive weakness mean?",
+            "How does the auditor respond to a missing edit check?",
+            "Which should the auditor evaluate first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.general-vs-application.card-plain": 1,
+        "aud-information-technology-controls.general-vs-application.card-example": 1,
+        "aud-information-technology-controls.general-vs-application.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.itgc-foundation",
+      "hash": "31be6dd6a458",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.itgc-foundation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shop's scale shows the right weight when you test it. But suppose anyone can open the back and adjust it, and no one keeps track. Your test tells you about today, and nothing about last month.\n\nA control built into a program is like that scale. It does the same thing every time, as long as nobody has touched the program. If programmers can change it without approval or a record, the control may have been switched off for a week and switched back on. It could look perfect on the day the auditor checks it and still have let bad transactions through.",
+          "followups": [
+            "What can the auditor do instead of relying on it?",
+            "Which general IT controls matter most here?",
+            "Does a manual control depend on IT too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-foundation.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' order system blocks any sale that would take a customer over its credit limit. On November 3, a clerk enters a test order that is too large while the auditor watches, and the system refuses it.\n\nThe auditor then learns that Panda's programmers can change the live program with no approval and no log. Someone could have turned the block off in June for a favored customer and turned it on again in July. The November test cannot rule that out.\n\nSo the auditor does not rely on the block for the year. One alternative is to compare actual orders with credit limits across all twelve months.",
+          "followups": [
+            "What if a log showed no changes all year?",
+            "Why isn't testing the block each month enough?",
+            "Which assertion does the credit check relate to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-foundation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Computers earn trust because they do the same thing every time, and that trust is easy to misplace. Say a programmer loosens the invoice match for two weeks and lets through $90,000 of bills from a friend's company. The auditor, having seen the match work, had already cut back on testing payments.\n\nNow the statements carry $90,000 of false expense, the money is gone, and the audit report says nothing about it. When someone asks why so few payments were tested, \"the system checks them\" is no answer if no one was guarding the system.",
+          "followups": [
+            "How do access controls protect an automated control?",
+            "What evidence shows that a program was unchanged?",
+            "How does this affect assessed control risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.itgc-foundation.card-plain": 1,
+        "aud-information-technology-controls.itgc-foundation.card-example": 1,
+        "aud-information-technology-controls.itgc-foundation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.sort-itgc-processes",
+      "hash": "3e79577b2d07",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.sort-itgc-processes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three plain questions sort almost any general IT control. Who can get in? What was altered, and did someone check it? Does everything keep running?\n\nClosing a login when someone leaves answers the first. Trying out a new version before using it answers the second. Making a copy of the data each night answers the third. When you are unsure, ask what would happen if the control failed: the wrong person inside the system, a wrong calculation in the program, or missing and unrecoverable data.",
+          "followups": [
+            "Where do physical locks on servers belong?",
+            "Is data conversion part of managing changes?",
+            "Which process covers job failures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.sort-itgc-processes.card-example.v1",
+          "preset": "card-example",
+          "text": "Four things happen at Cub Co. in one week of May:\n\n- A new hire gets read-only access to payroll after a manager approves it: **managing access**.\n- IT tries a database update on a test copy, then installs it: **managing program and other changes**. The \"other\" covers databases and infrastructure, not just programs.\n- An alert at 2 a.m. says that the nightly posting job stopped, and IT reruns it: **managing IT operations**.\n- The lock on the server room is replaced: **managing access**, the physical kind.",
+          "followups": [
+            "What should IT confirm after rerunning the job?",
+            "Why does a database update need testing?",
+            "What makes the payroll access \"least privilege\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.sort-itgc-processes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each kind of failure leaves a different kind of damage, so the sorting tells the auditor what to look for. Weak access means that someone may have entered or altered records they had no business touching. Weak change control means that a calculation may be wrong across thousands of transactions. Weak operations may mean that a job never ran and a night's sales never reached the ledger.\n\nAn auditor who writes down only \"IT controls weak\" cannot aim the extra work. Testing whether recorded sales are real, for instance, will never turn up the sales that a failed job left out.",
+          "followups": [
+            "Which assertion suffers when a posting job fails?",
+            "How does the auditor respond to weak access controls?",
+            "Can one weakness affect all three processes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.sort-itgc-processes.card-plain": 1,
+        "aud-information-technology-controls.sort-itgc-processes.card-example": 1,
+        "aud-information-technology-controls.sort-itgc-processes.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.access-principles",
+      "hash": "cb4a9918240a",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.access-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Office keys make sense of the whole list. You get keys only to the rooms you work in. Nobody holds both the key to the cash room and the key to the cash records. The master key is kept for the few people who need it. You hand your keys back when you leave or change jobs. And once in a while, someone checks the list of keys against the people who are still there.\n\nThe last one is needed because the others slip. People change desks, projects end, and nobody remembers to ask for the key.",
+          "followups": [
+            "What makes two kinds of access incompatible?",
+            "How often should access reviews happen?",
+            "Who should perform the periodic review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.access-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "On June 1, an employee of Bear Co. moves from accounts payable to sales. IT adds the sales access the same day, and nobody removes the payables access. For now, the employee can still enter vendor invoices. That breaks two principles: least privilege and prompt removal.\n\nIn September, the payables manager goes through a list of 14 people with payables access, questions the name, and IT removes the access. The periodic review caught what the job change missed.\n\nThe auditor would still ask what that login did in payables from June to September.",
+          "followups": [
+            "What evidence of the September review would exist?",
+            "Is a review once a year enough here?",
+            "What if the employee had entered no invoices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.access-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Access tends to pile up without anyone deciding it should. An employee who has held five jobs in ten years may keep the rights from all five, and one day can create a vendor, approve its invoice, and send the payment. If money disappears, the company loses it, and every step was done with a valid login.\n\nIt also weakens evidence that the auditor would like to use. An approval in the system shows only that someone with the right to approve clicked a button. If forty people have that right and ten of them left the company, the click says very little.",
+          "followups": [
+            "How does the auditor test access removal?",
+            "Why is administrator access a special case?",
+            "What if a small company cannot separate duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.access-principles.card-plain": 1,
+        "aud-information-technology-controls.access-principles.card-example": 1,
+        "aud-information-technology-controls.access-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.incompatible-access",
+      "hash": "b1ff2aca19e3",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.incompatible-access.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Students do not grade their own exams, however honest they are. Each half of these pairs is harmless alone. Trouble comes when one person holds both.\n\nSomeone who can add a supplier and also approve payments can invent a supplier and pay it. Someone who writes a program change and also puts it into live use can slip in anything, and no one else ever looks. Splitting the two means that a bad act needs a second person to agree, and an honest mistake gets a second pair of eyes.",
+          "followups": [
+            "What other duties should be kept apart?",
+            "Can two people working together defeat this?",
+            "What can a very small company do instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.incompatible-access.card-example.v1",
+          "preset": "card-example",
+          "text": "A payables clerk at Kodiak Co. can add vendors and approve payments up to $10,000. The clerk sets up \"KD Supplies\" with a personal bank account and approves three invoices of $9,000 each:\n\n3 × $9,000 = $27,000\n\nEvery payment shows an approved vendor and an approved invoice. Had the two rights been split, someone else would have set up the vendor after checking who it was, and the clerk would have needed a partner. When the auditor lists the users who hold both rights, the clerk's name is on it, and that points to where to test.",
+          "followups": [
+            "How would the auditor test for false vendors?",
+            "Would a three-way match have stopped this?",
+            "Is Kodiak's control badly designed or badly operated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.incompatible-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A theft of this kind leaves tidy records. The vendor exists in the system, the invoice was approved, and the payment agrees with both. Someone who tests payments one at a time can pass them all, while the company pays for goods that never came and reports expenses that bought nothing.\n\nA programmer who puts their own code into production is a quieter risk. No one has to intend harm: a mistake in one line can misprice a whole year's orders, and the first person to notice may be a customer. Asking who holds both halves finds the exposure before the loss does.",
+          "followups": [
+            "What does an independent review of new vendors do?",
+            "How do administrators get around separated access?",
+            "Which principle does \"least privilege\" add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.incompatible-access.card-plain": 1,
+        "aud-information-technology-controls.incompatible-access.card-example": 1,
+        "aud-information-technology-controls.incompatible-access.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.privileged-access-risk",
+      "hash": "703d5fa2a16e",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.privileged-access-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ticket gates stop passengers at a station. They do nothing about a worker with a key to the service door, who never walks through a gate.\n\nApproval screens, limits, and matching rules in a program are the gates. They work on people who use the program the normal way. An administrator can go underneath and change the data directly, so none of those checks ever sees what happened. Someone has to hold that key, because systems need repair. What a company can do is give out few keys and record every use of them.",
+          "followups": [
+            "Which controls limit privileged access?",
+            "Who in a company usually has privileged access?",
+            "Why can't an administrator review their own log?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.privileged-access-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc., changing a vendor's bank account takes two people: a clerk enters it and a supervisor approves it.\n\nA database administrator opens the vendor table directly, swaps in another account for a vendor that is owed $180,000, lets Friday's payment run go out, and changes it back on Monday. No approval screen ever appeared, because the administrator did not use the program that shows it.\n\nThe two-person rule worked exactly as designed, and the money is still gone. The only trace is in the database log, if there is one and the administrator cannot edit it.",
+          "followups": [
+            "What would the auditor look for in the log?",
+            "Would a bank reconciliation reveal this?",
+            "How could Polar have prevented the direct change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.privileged-access-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor can test an approval step fifty times, find nothing wrong, and still be mistaken about the numbers, since the harmful change never came near the approval step.\n\nIt is also a route for management. If a chief financial officer asks an administrator to alter posted entries after the quarter closes, revenue can rise with no new journal entry for anyone to question. Investors then price the shares on a figure that no transaction supports. That is why the auditor asks who holds these powers, and who watches them, before trusting the controls inside the application.",
+          "followups": [
+            "How does this relate to management override?",
+            "What if logging is switched off?",
+            "Which application controls become unreliable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.privileged-access-risk.card-plain": 1,
+        "aud-information-technology-controls.privileged-access-risk.card-example": 1,
+        "aud-information-technology-controls.privileged-access-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.privileged-access-controls",
+      "hash": "e0a252036ac2",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.privileged-access-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone has to hold the master key, so the company makes four things true about it. Only a few copies exist, each signed out to one person by name. It stays in the drawer during ordinary work. Extra keys for a special job are approved, then handed back. And a camera watches the door, with the recording checked by someone else.\n\nTogether they answer the questions you would ask after a problem: how many people could have done this, who did it, were they allowed to, and would anyone have seen?",
+          "followups": [
+            "Why are shared administrator logins a problem?",
+            "Who is independent enough to review the log?",
+            "Do these controls prevent misuse or detect it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.privileged-access-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has three administrators and nine administrator accounts. One is a shared login, ADMIN1, whose password five people know. In October, the log shows that ADMIN1 changed a customer's balance by $40,000. Nobody can say who did it.\n\nCub cuts back to three accounts, one for each named administrator. They read email and browse with ordinary accounts. When a programmer needs extra access for one repair, a manager approves it and it ends that night. Each Monday the controller compares the log with approved requests and asks about anything that does not match.",
+          "followups": [
+            "What should Cub do about the $40,000 change?",
+            "Why should administrators avoid daily use of these accounts?",
+            "Can the controller really be independent here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.privileged-access-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With a shared login, even a perfect log leads nowhere. It shows that a $400,000 entry was altered at 11 p.m. by \"admin,\" and there is no one to ask. An honest administrator suffers as much as the company, because suspicion falls on everyone who had the password.\n\nUsing a powerful account for daily work is a different danger. If an administrator opens a bad email attachment while logged in with full rights, a stranger inherits those rights. The auditor who finds either habit can put much less trust in every record that the account could have changed.",
+          "followups": [
+            "How does the auditor test the log review?",
+            "What if the entity cannot limit administrators further?",
+            "Which general IT control process covers this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.privileged-access-controls.card-plain": 1,
+        "aud-information-technology-controls.privileged-access-controls.card-example": 1,
+        "aud-information-technology-controls.privileged-access-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.privileged-activity-review",
+      "hash": "696ed6099d4d",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.privileged-activity-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody asks drivers to write their own speeding tickets. A driver who did nothing wrong has nothing to write, and one who did has every reason to stay quiet. Either way, you learn nothing.\n\nA log of what administrators did is useful only if someone else reads it, and only if the administrators cannot edit it first. Those are two separate protections. An outside reader who gets a log that was already cleaned up learns as little as one who never gets it.",
+          "followups": [
+            "Who would be independent of the administrators?",
+            "What should the reviewer compare the log with?",
+            "How can a log be protected from administrators?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.privileged-activity-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s administrator receives a printout of administrator activity every Friday and signs it \"reviewed, no exceptions.\" The auditor finds 52 signatures, one for each week.\n\nIn one of those weeks, the printout shows that the administrator gave their own account the payroll manager's role. It is signed like all the others.\n\nFifty-two signatures here add up to no control at all. A better design would send the log automatically to the controller, keep it where the administrator cannot change it, and have the controller match each entry to an approved request.",
+          "followups": [
+            "What should the auditor do about the payroll role?",
+            "Is this a design or an operating problem?",
+            "What if the controller finds an unmatched entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.privileged-activity-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On paper, this weakness looks like strength: a log exists, a review happens, and there is a signature. Check only for the signature, and the conclusion is that administrators are being watched and their systems can be trusted.\n\nMeanwhile, the one person able to alter any record in the ledger has no one looking over their shoulder. If they change a vendor's bank details or adjust a balance, the evidence goes straight to them and stops there. The company may learn of the loss from an unpaid vendor, months later.",
+          "followups": [
+            "What are the other controls over privileged access?",
+            "Can a self-review ever count as a control?",
+            "How does this weakness affect automated controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.privileged-activity-review.card-plain": 1,
+        "aud-information-technology-controls.privileged-activity-review.card-example": 1,
+        "aud-information-technology-controls.privileged-activity-review.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.program-change-controls",
+      "hash": "4adb440f7c4a",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.program-change-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A newspaper story is assigned, drafted away from the public, read by an editor, and sent to print by the press room rather than the reporter. Each stop is a chance to catch something while it is still cheap to fix.\n\nA program change goes down the same road. Someone asks for it in writing, it is tried on a copy instead of the real system, the technical side and the department that uses it both say yes, and a different person makes it live. The writer never has the last word, because the writer is the one least likely to see their own mistake.",
+          "followups": [
+            "Why must the business owner approve too?",
+            "What happens when a fix cannot wait?",
+            "What records would the auditor ask to see?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.program-change-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s sales director requests a new volume discount in the billing program. A programmer writes it, and the team runs 40 old orders through a test copy. On orders above $50,000, the discount comes off twice.\n\nThe programmer corrects it, and the test is run again. The IT manager approves the technical side, the controller confirms that the calculation follows the sales contracts, and another IT employee moves the change into production.\n\nThe auditor can follow the whole path in the records: the request, both test runs, two approvals, and two different names for writing the change and moving it.",
+          "followups": [
+            "What if the same person had moved it?",
+            "Why test on a copy with old orders?",
+            "How many changes would the auditor inspect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.program-change-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who makes an error makes it once. A program makes it on every transaction. A change that miscalculates a fee by $0.50 on 200,000 invoices produces an error of $100,000 before anyone picks up a calculator.\n\nApproval by the business owner guards against a subtler failure: code that runs perfectly and computes the wrong thing. A programmer can tell that the program works, but the controller knows what the contract says. When these steps are skipped, customers are misbilled, and the auditor loses the right to trust any calculation that the program makes.",
+          "followups": [
+            "How do weak change controls affect system reports?",
+            "Do packaged programs need these controls?",
+            "Which misstatements could a bad change cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.program-change-controls.card-plain": 1,
+        "aud-information-technology-controls.program-change-controls.card-example": 1,
+        "aud-information-technology-controls.program-change-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.emergency-changes",
+      "hash": "ace4fccf0d8b",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.emergency-changes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Breaking a window to get out of a burning house is the right thing to do. The next morning, though, someone should repair the window and ask what happened.\n\nWhen a system fails at night, a programmer may need to fix the live program at once, with no time for tests or signatures. That is acceptable for a few hours. What makes it safe is what comes after: the special access is shut off, and the change is tested and approved as if it had come through the front door. The shortcut postpones the checks. It does not cancel them.",
+          "followups": [
+            "Who approves the change after the fact?",
+            "What if the later test shows a problem?",
+            "How should the emergency account be controlled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.emergency-changes.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s billing stops at 11 p.m. on a Thursday. The programmer on call gets a temporary account, repairs the program, and records what was changed. So far, all is well.\n\nThe account then stays open until the following Wednesday, and nobody ever tests the repair. That is the failure. The access should have ended when the repair was done, and the test and the approvals by the IT manager and the billing manager should have followed promptly, the next day perhaps.\n\nThe auditor now wants to know two things: whether the repaired program bills correctly, and what else was done with the account during those extra days.",
+          "followups": [
+            "Where would the auditor see that activity?",
+            "Is this a pervasive weakness?",
+            "What if billing had been correct anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.emergency-changes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The emergency path is a door through every other control, so people in a hurry learn to use it. If a company had 4 emergency changes last year and 31 this year, its systems probably did not get eight times worse. Staff found a way to skip the queue.\n\nA sample picked from the ordinary change tickets will contain only the tidy ones, each tested and approved. The untested code is on the other list. If one of those changes altered how interest is computed, every loan balance since then is suspect, and the sample gave no hint of it.",
+          "followups": [
+            "How would the auditor get the full list?",
+            "What should management do about a rising count?",
+            "Which normal controls are skipped in an emergency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.emergency-changes.card-plain": 1,
+        "aud-information-technology-controls.emergency-changes.card-example": 1,
+        "aud-information-technology-controls.emergency-changes.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.parallel-run",
+      "hash": "48f6822c4ec4",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.parallel-run.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you doubt a new watch, you wear it beside the old one for a week. When they agree day after day, the old one goes in a drawer. When they differ, you find out why before you trust the new one.\n\nA company that replaces a system can do the same: feed both the same transactions for a while and compare the answers. It is double work, which is why only some companies do it. In return, mistakes in the new system show up while the old one is still there to give the right answer.",
+          "followups": [
+            "What other controls apply to a conversion?",
+            "How long should a parallel run last?",
+            "What if both systems share the same error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.parallel-run.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs its June payroll through both the old system and the new one. The old system shows net pay of $412,000, and the new one $409,500:\n\n$412,000 - $409,500 = $2,500\n\nStaff trace the difference to five night workers whose shift premium of $500 each was never set up in the new system. They correct the setup, and the July runs agree to the dollar. Only then does Grizzly switch the old system off.\n\nThe auditor would inspect the comparison and, above all, what was done about the $2,500.",
+          "followups": [
+            "What if Grizzly had ignored the difference?",
+            "Would record counts have caught this error?",
+            "Does agreement in July prove the system is right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.parallel-run.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Once the old system is switched off, there is nothing left to compare with. Whatever the new one says becomes the only version, and a mistake in its setup can run for a year as the official figure. Employees are underpaid, or customers overbilled, by a system that everyone assumes is an improvement.\n\nA parallel run is not proof, because two systems given the same wrong pay rate will agree. And if a company skipped it, the auditor puts more weight on the other conversion checks, such as record counts and totals compared at the changeover, and on testing what the new system produced.",
+          "followups": [
+            "What do record counts and control totals show?",
+            "Who should sign off before the new system goes live?",
+            "Is a parallel run required?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.parallel-run.card-plain": 1,
+        "aud-information-technology-controls.parallel-run.card-example": 1,
+        "aud-information-technology-controls.parallel-run.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.conversion-and-reliance",
+      "hash": "f916d167622c",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.conversion-and-reliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a warehouse changes all its locks in May. Testing the new locks tells you nothing about whether the doors were secure in February. And there is a third question: did everything arrive safely when the goods were moved into the new building?\n\nA new system splits the year in the same way. The January sales went through one set of checks and the June sales through another, so each set needs its own evidence. The balances carried across in between need evidence too, because a move can lose or change records even when both systems work well.",
+          "followups": [
+            "What if the old system can no longer be tested?",
+            "How is the conversion itself tested?",
+            "Can the auditor rely on controls for part of a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.conversion-and-reliance.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. replaces its sales system on October 1. To rely on the credit approval control for the whole year, the auditor:\n\n- tests approvals in the old system for sales from January to September;\n- tests approvals in the new system for October to December; and\n- inspects the reconciliation showing 2,150 open invoices, $3.4 million in all, in both systems at the switch.\n\nIf the old system's records of approval were lost, the auditor could rely on the control only for October to December. For the other nine months, it would test the sales and receivables directly and more heavily.",
+          "followups": [
+            "Why reconcile both the count and the dollars?",
+            "What would testing the nine months directly involve?",
+            "Do general IT controls need testing for both systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.conversion-and-reliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The audit report covers twelve months. If the auditor tests controls only in the new system and relies on them for the whole year, the reliance for the months before the switch rests on nothing, and no one notices unless they compare the dates.\n\nThose untested months are often the riskier ones, too, since companies tend to replace systems that were giving trouble. Errors from an old billing system, such as invoices never sent, carry forward into the balances the new one starts with. The new system then reports them faithfully, and a lender reads a receivables figure whose mistakes were made before the evidence began.",
+          "followups": [
+            "Does a system change raise the assessed risk?",
+            "Which records are most often lost in a conversion?",
+            "How does a parallel run help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.conversion-and-reliance.card-plain": 1,
+        "aud-information-technology-controls.conversion-and-reliance.card-example": 1,
+        "aud-information-technology-controls.conversion-and-reliance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.it-operations-controls",
+      "hash": "3c657c921574",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.it-operations-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bakery that opens at six depends on things nobody sees: the ovens come on at four, an alarm sounds if one stays cold, a second copy of the recipes is kept elsewhere, and breakdowns are repaired instead of forgotten.\n\nA company's systems need the same steady care. Jobs that move data overnight must start on time and in the right order. Somebody must be told when one fails. A spare copy of the data must exist, and someone must have tried restoring it. And each problem must be followed until it is solved. None of this decides who gets in or what a program calculates. It keeps the work flowing.",
+          "followups": [
+            "Why does the order of batch jobs matter?",
+            "How often should backups be tested?",
+            "Which assertion do these controls support most?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.it-operations-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a job that moves store sales into the ledger at 1 a.m., after the last store closes. On October 31, it stops halfway, with $86,000 of sales left behind.\n\nAn alert reaches the technician on duty (**monitoring**), who opens a ticket and finds that a disk was full (**incident management**). The job is rerun, and in the morning IT confirms that all $86,000 arrived, once and only once.\n\nWithout the alert, October sales would have been $86,000 short. The ledger would have shown a slightly slow day, which would not have looked wrong to anyone.",
+          "followups": [
+            "What could go wrong when a job is rerun?",
+            "What evidence would the auditor inspect?",
+            "Where would job scheduling have mattered here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.it-operations-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong number can catch someone's eye. A number that never arrived rarely does. When a posting job fails without an alert, a day of purchases is simply absent, payables are too low, and the reports still look complete.\n\nBackups that have never been tested are the other trap. A company may copy its files every night for three years, lose a server, and find that the copies cannot be read. It then has to rebuild its receivables from customers' own records, and customers who owe money are in no hurry to help.",
+          "followups": [
+            "How do these controls relate to ransomware?",
+            "What is a batch process?",
+            "Does a failed backup affect the audit approach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.it-operations-controls.card-plain": 1,
+        "aud-information-technology-controls.it-operations-controls.card-example": 1,
+        "aud-information-technology-controls.it-operations-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.input-checks",
+      "hash": "382b1b9c2e6d",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.input-checks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each check asks its own question about what someone just typed. Is the amount sensible? Is the value on our list? Did you leave anything blank?\n\nNobody works 95 hours in an ordinary week, so the number itself is the problem. A customer number that is not on file may look fine, but the list says no such customer exists. A missing delivery date is neither too large nor unknown: it just is not there. To name the check, ask what the computer would have to compare the entry with: a limit, a list, or nothing but an empty box.",
+          "followups": [
+            "What happens to an entry that is rejected?",
+            "Which check catches swapped digits?",
+            "Can one field have several checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.input-checks.card-example.v1",
+          "preset": "card-example",
+          "text": "Four orders arrive at Panda Industries' order screen, where no order may exceed 1,000 units:\n\n- 40,000 units: stopped by the **limit check**.\n- Product code ZX-9, which Panda does not sell: stopped by the **validity check**.\n- No shipping address: stopped by the **completeness check**.\n- 60 units, though the customer asked for 50: accepted.\n\nThe last one is reasonable, on the list, complete, and wrong. These checks catch entries that could not be right. They cannot tell when a believable entry is a mistake, so Panda also needs something like an order confirmation sent back to the customer.",
+          "followups": [
+            "Would a batch total catch the 60-unit error?",
+            "Who should set the 1,000-unit limit?",
+            "What if clerks can override the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.input-checks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can have plenty of checks and still miss the error it has. Suppose a clerk types 95 hours for someone who worked 35. The employee number is on file, so the validity check is satisfied, and every box is filled, so the completeness check is too. Without a limit check, the company pays for 60 hours that nobody worked.\n\nThis is what the auditor weighs in judging design: does this check stop this error? \"The system has input controls\" is not an answer. A payroll with two good checks and no limit still overstates wages.",
+          "followups": [
+            "What makes an input control well designed?",
+            "Which general IT controls protect these checks?",
+            "How would the auditor test the limit check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.input-checks.card-plain": 1,
+        "aud-information-technology-controls.input-checks.card-example": 1,
+        "aud-information-technology-controls.input-checks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.check-digit",
+      "hash": "26c64a467bfa",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.check-digit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The last digit of the number works like a seal. It is worked out from the digits before it, so if two of them change places, the seal no longer matches, and the computer knows that the number was typed wrong. Credit card numbers carry a digit like this.\n\nLooking the number up on a list is a different test. The list can only say whether such a customer exists. If the swapped number happens to belong to someone else, the answer is yes, and the wrong customer gets the bill.",
+          "followups": [
+            "Can a check digit miss an error?",
+            "Should a company use both checks?",
+            "Which numbers usually carry a check digit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.check-digit.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. multiplies the first three digits of a customer number by 2, 3, and 4, adds the results, and puts the last digit of the sum at the end. For 352:\n\n(3 × 2) + (5 × 3) + (2 × 4) = 29\n\nSo the full number is 352**9**. A clerk types 5329 instead. The system recomputes:\n\n(5 × 2) + (3 × 3) + (2 × 4) = 27\n\nThe last digit should be 7, not 9, and the entry is rejected. If Bear used plain three-digit numbers, 532 might simply be another customer, and a validity check would let it through.",
+          "followups": [
+            "Would this formula catch a single wrong digit?",
+            "Is a check digit an input control?",
+            "What does the clerk do after a rejection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.check-digit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charging the wrong customer is an error that hides well. The invoice total is right, total receivables are right, and nothing fails to add up. Yet one customer is asked for $14,000 it does not owe, and the one that got the goods never hears about it.\n\nThe company may lose the $14,000 while it argues with the wrong party, and it may annoy a good customer in the process. The auditor may meet the error as two customers whose confirmation replies disagree with the books, one too high and one too low.",
+          "followups": [
+            "Which assertion does this error affect?",
+            "Would batch totals catch a wrong customer number?",
+            "How would the auditor follow up both replies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.check-digit.card-plain": 1,
+        "aud-information-technology-controls.check-digit.card-example": 1,
+        "aud-information-technology-controls.check-digit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.input-processing-output",
+      "hash": "ae617908026b",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.input-processing-output.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask when the control does its work: as data goes in, while the computer is working on it, or once the result comes out.\n\nPicture a bottling plant. Someone counts the crates of fruit at the door (input). Counters between the machines confirm that nothing fell off along the way (processing). And the finished bottles go only to the customers who ordered them (output). A batch total is the count at the door, a run-to-run total is the counter between machines, and limiting who receives a report is about the finished bottles.",
+          "followups": [
+            "What exactly is a run-to-run total?",
+            "Is reviewing an exception report an output control?",
+            "Are automated tax calculations processing controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.input-processing-output.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. pays 120 employees from paper time sheets.\n\n- **Input:** a clerk adds up the hours before typing them, 4,560 in all, and compares that with the system's total afterward.\n- **Processing:** the first program passes 4,560 hours to the program that computes pay, and the system confirms that the same total came out of one and went into the other.\n- **Output:** the finished pay register goes only to the payroll manager.\n\nIf the second program received 4,440 hours, the input check would have been satisfied, and only the processing check would show that 120 hours went missing between the two.",
+          "followups": [
+            "What might make hours disappear between programs?",
+            "Why restrict who gets the pay register?",
+            "Which control would catch a duplicate time sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.input-processing-output.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Errors can creep in at any stage, and a control watches only its own. A company may check carefully that 500 invoices were typed correctly and never learn that the next program dropped 30 of them. Its input controls report that all is well, and its receivables are too low.\n\nKnowing the stage lets the auditor see which hole is still open. Seeing three controls in a row at the front end is not three times the comfort. Out at the far end, a list of everyone's salary sent to the wrong printer harms real people even when every figure on it is right.",
+          "followups": [
+            "Which stage do reconciliations belong to?",
+            "How do these controls depend on general IT controls?",
+            "Which errors get past input controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.input-processing-output.card-plain": 1,
+        "aud-information-technology-controls.input-processing-output.card-example": 1,
+        "aud-information-technology-controls.input-processing-output.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.batch-totals",
+      "hash": "8229b8e52605",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.batch-totals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Travelers count their bags before a flight and again after it. The count means nothing by itself. What matters is that the two counts agree.\n\nA batch total does this for a stack of documents. Before typing, someone notes how many there are, what they add up to, or the sum of something meaningless, such as all the vendor numbers. That last one is the hash total: nobody cares what the figure is, only that it comes out the same afterward. If it does not, something in the stack was skipped, typed twice, or typed wrong.",
+          "followups": [
+            "What does a hash total catch that dollars miss?",
+            "When must the first total be computed?",
+            "What does staff do when the totals differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.batch-totals.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Cub Co. prepares a batch of vendor invoices and compares three totals:\n\n| | Before entry | After entry |\n|---|---:|---:|\n| Invoices | 50 | 50 |\n| Dollars | $64,200 | $64,200 |\n| Sum of vendor numbers | 231,875 | 231,965 |\n\nNothing was lost, and the dollars are right. The hash total is off by 90, so at least one vendor number was typed wrong. Without the third total, the batch would have gone through, and one vendor would have been paid for another vendor's invoice.",
+          "followups": [
+            "How would the clerk find the wrong vendor number?",
+            "Could two errors cancel each other out?",
+            "Would a check digit have caught this first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.batch-totals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When one invoice slips out of a stack of 200, the screen shows no gap. The total noted beforehand is the only thing that remembers it. Without that total, payables and expenses are too low, and the first complaint comes from a vendor who was never paid.\n\nThe order of events is what makes it work. If a clerk types the batch and then copies the system's own total onto the cover sheet, the two will always agree, because the system is being compared with itself. An auditor who inspects only the finished sheet should ask when the first figure was written down.",
+          "followups": [
+            "Which assertion do batch totals protect?",
+            "Who should compare the two totals?",
+            "Do electronic orders need batch totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.batch-totals.card-plain": 1,
+        "aud-information-technology-controls.batch-totals.card-example": 1,
+        "aud-information-technology-controls.batch-totals.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.sequence-check",
+      "hash": "d5e23989ddf4",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.sequence-check.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the pages of a report are numbered, you can tell at once that page 14 is missing, even though you have never seen page 14. Without numbers, you would have to read the whole thing and notice that something did not follow.\n\nNumbered documents give a computer the same power. It runs down the list and reports any number that is skipped or appears twice. A skipped number may be a transaction that was never recorded. A repeated one may be a transaction recorded twice.",
+          "followups": [
+            "Does a gap always mean an error?",
+            "Is this an input or a processing control?",
+            "Who should follow up on the missing numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.sequence-check.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries bills from shipping documents numbered 7001 to 7400. The system reports that 7212 is missing and 7305 was used twice.\n\nThe billing clerk looks into both. Goods worth $18,000 went out on 7212 and were never billed, so sales are too low (**completeness**). The customer on 7305 was billed $6,000 twice, so sales are too high by one of the two invoices (**occurrence**).\n\nHad 7212 been a form that was spoiled and voided, there would be nothing to correct. The check only raises the question, and someone still has to answer it.",
+          "followups": [
+            "What evidence supports a voided document?",
+            "What is the net effect on sales here?",
+            "How does the auditor test that gaps are cleared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.sequence-check.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Finding what is not there is one of the hardest jobs in accounting. Records show what happened, and an unbilled shipment leaves no record to look at. The numbering turns an absence into something visible: a gap.\n\nTake the gap report away, and goods can leave the building without an invoice. The company has given them away, its revenue is understated, and only the customer knows. A report that is printed and never read is no better. Auditors therefore ask who receives the list, how each gap was explained, and how long it took.",
+          "followups": [
+            "What are the risks if documents are not prenumbered?",
+            "How does this relate to the completeness assertion?",
+            "Could someone hide a transaction by voiding it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.sequence-check.card-plain": 1,
+        "aud-information-technology-controls.sequence-check.card-example": 1,
+        "aud-information-technology-controls.sequence-check.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.output-controls",
+      "hash": "7885a71ca4b3",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.output-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Clean data and a sound program are not the end of the story. Three questions remain once the results come out. Did everything that went in come out again? Did the results reach only the people who should see them? And did someone act on the items that the system could not handle?\n\nThe first is a comparison of totals. The second is about privacy and secrecy: pay lists, customer prices. The third is about people, because a list of problems fixes nothing until somebody reads it.",
+          "followups": [
+            "What is an exception report?",
+            "How do output controls differ from processing controls?",
+            "Who should review exception reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.output-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s month-end billing run takes in 640 orders worth $920,000. The invoice register that comes out shows 632 invoices worth $905,000. Comparing the two:\n\n640 - 632 = 8 orders\n\n$920,000 - $905,000 = $15,000\n\nThe exception report lists the eight, each rejected because it had no price. The billing manager has the prices entered, and the invoices go out the same day. The register, which shows what each customer pays, goes only to the heads of billing and sales.\n\nIf nobody had compared the totals or read the report, $15,000 of sales would have gone unbilled.",
+          "followups": [
+            "What would the auditor inspect here?",
+            "Could the missing prices have been caught at input?",
+            "What if the same orders fail every month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.output-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Systems reject items all the time, and a rejected item sits in a report until someone picks it up. If that report goes to an inbox nobody opens, sales go unbilled or bills go unpaid, while the main reports look finished and correct.\n\nA careful auditor therefore asks for more than the report. Its existence shows that the system did its part. The control is the person who clears each line, and that needs evidence of its own. As for distribution, a salary list sent to the whole office cannot be called back.",
+          "followups": [
+            "Is clearing exceptions a manual control?",
+            "What evidence shows that exceptions were cleared?",
+            "Which assertion suffers when rejects are ignored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.output-controls.card-plain": 1,
+        "aud-information-technology-controls.output-controls.card-example": 1,
+        "aud-information-technology-controls.output-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.automated-vs-manual",
+      "hash": "b7fae6a71c6b",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.automated-vs-manual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A subway turnstile checks a hundred thousand tickets and never gets bored. It has no idea what to do with a passenger whose ticket was stolen. For that, there is a person in a booth, who can listen and decide, but who could never check a hundred thousand tickets without mistakes.\n\nControls divide the same way. Give the computer the work that is large and always alike. Give people the odd cases, which need someone to read, ask, and judge. Neither is better in general. Each fails when it is handed the other's job.",
+          "followups": [
+            "Why do automated controls depend on general IT controls?",
+            "Can one control be part automated, part manual?",
+            "How does the auditor's testing differ between them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.automated-vs-manual.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes 90,000 online sales a month. It also signs one or two contracts a quarter with unusual terms.\n\nFor the online sales, the system compares every price with the approved price list and stops any that differ. For the contracts, the controller reads each one. The latest lets the customer return everything for two years, so the controller has to decide when the revenue may be recorded.\n\nSwap them, and both fail. A person comparing 90,000 prices would soon stop seeing them. A system told to record revenue at shipment would book the odd contract at once, without hesitation.",
+          "followups": [
+            "What evidence would the controller's review leave?",
+            "Why are unusual contracts riskier?",
+            "What if the price list itself is wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.automated-vs-manual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A signature on the three-thousandth invoice of the day is not a review. When a company relies on tired people for bulk work, duplicate bills and wrong prices pass with a neat set of initials on each one, and the company pays them.\n\nThe opposite failure is quieter. A system applies its rule to a contract that the rule never foresaw and records revenue two years early, with nobody asked to look. An auditor judging design should therefore ask not just whether a control exists but whether that kind of control could cope with that kind of transaction.",
+          "followups": [
+            "What is an IT-dependent manual control?",
+            "How does fatigue show up in an auditor's testing?",
+            "Can an automated control flag unusual items for people?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.automated-vs-manual.card-plain": 1,
+        "aud-information-technology-controls.automated-vs-manual.card-example": 1,
+        "aud-information-technology-controls.automated-vs-manual.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.one-test-of-automated-control",
+      "hash": "27ab5881fec8",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.one-test-of-automated-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A vending machine that gives the right change today will give it tomorrow, provided nobody has opened it in between. A cashier who gave the right change once might be tired tomorrow. So you could check the machine once, but you would want to watch the cashier on several days.\n\nA program is the vending machine. One test can speak for a whole year, but the locked door is what makes that true. General IT controls are the lock: they show that nobody changed the program or found a way around it. If the lock is broken, the single test speaks only for the day it was done.",
+          "followups": [
+            "How does the auditor show the program was unchanged?",
+            "What counts as bypassing a control?",
+            "How many times is a manual control tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.one-test-of-automated-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s system refuses a vendor invoice number it has already seen. On September 12, the auditor has a clerk enter the same invoice twice, and the second is rejected.\n\nThe auditor also tests the general IT controls. The change log, which programmers cannot edit, shows no change to the payables program all year, and nobody could switch the check off without approval. Together, the one test and the general controls support the check from January to December.\n\nBear's payables manager also reviews vendor statements every month. That is a person's work, so the auditor looks at several of the twelve reviews, not one.",
+          "followups": [
+            "What if the program had been updated in May?",
+            "Why inspect the change log and not just ask?",
+            "What if one of the monthly reviews was skipped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.one-test-of-automated-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Used properly, this saves a great deal. A company may process 80,000 invoices, and one well-chosen test can replace a large sample, which the client would otherwise pay for.\n\nUsed carelessly, it stretches one day's evidence over a year. Suppose the match was turned off from March to May and the auditor tested it in October without looking at who could change the program. The auditor has now cut back on testing payments for exactly the months when anything could have been paid. False or duplicate bills from the spring stay in the expenses, and the working papers say that the control works.",
+          "followups": [
+            "What are the alternatives when general controls are weak?",
+            "Does this shortcut work for a manual review?",
+            "Would testing in each quarter solve the problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.one-test-of-automated-control.card-plain": 1,
+        "aud-information-technology-controls.one-test-of-automated-control.card-example": 1,
+        "aud-information-technology-controls.one-test-of-automated-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.end-user-computing",
+      "hash": "3fe54a4f082c",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.end-user-computing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company's main system is like a bank vault: guards, a sign-in book, and rules about who changes the combination. A spreadsheet is a cash box on somebody's desk. The money in it may all be there, but anyone passing could have opened it, and no book says who did.\n\nThat is the whole difference. A formula in the main system changes only after a request, a test, and an approval. A formula in a spreadsheet changes when someone leans on the keyboard. Nothing about the file looks different afterward.",
+          "followups": [
+            "What controls could protect a key spreadsheet?",
+            "What else counts as end-user computing?",
+            "Why do companies keep using spreadsheets for this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.end-user-computing.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. works out its warranty reserve in a spreadsheet, at 2% of the year's sales. Someone adds a row for December, but the total still stops at the row above it. December's $600,000 of sales is left out:\n\n- As calculated: 2% × $4,400,000 = $88,000\n- Correct: 2% × $5,000,000 = $100,000\n\nThe reserve is $12,000 too low, and the file gives no warning. The auditor finds it by comparing the sales in the spreadsheet with the ledger and recalculating the reserve independently.",
+          "followups": [
+            "Which control should have caught this at Kodiak?",
+            "What is the effect on Kodiak's income?",
+            "How would a locked formula have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.end-user-computing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Spreadsheets turn up exactly where the numbers are softest: reserves, allocations, fair values. Those amounts often go into the ledger as a single entry, so one bad formula moves income directly.\n\nIt is easy to be reassured by the wrong thing. The sales came from a well-controlled system, so the reserve must be fine. But the last step happened in a file that one employee maintains and nobody else reads. If the allowance for bad debts comes out too small there, profit is overstated, and a bank lends against receivables that will not be collected.",
+          "followups": [
+            "How does the auditor test the exported data?",
+            "Can the auditor recalculate instead of testing controls?",
+            "Do good ERP controls cover spreadsheets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.end-user-computing.card-plain": 1,
+        "aud-information-technology-controls.end-user-computing.card-example": 1,
+        "aud-information-technology-controls.end-user-computing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.ai-risks",
+      "hash": "12a11c0e90e9",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.ai-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a new assistant who learned the job by reading ten years of old files. The answers come instantly and sound certain. But if the old files were wrong or lopsided, so are the answers. Ask for the reasoning, and you may get something smooth that explains nothing. And after each new round of training, the assistant may start doing things differently without telling you.\n\nAn ordinary program follows rules that somebody wrote down, so you can look them up. An AI tool follows patterns it picked up, and that is where these four worries come from.",
+          "followups": [
+            "What controls address these risks?",
+            "Is an AI tool treated as an IT application?",
+            "How does the auditor evaluate AI output as evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.ai-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. uses an AI tool to assign invoices to accounts.\n\n- It learned from years in which truck repairs were booked as equipment, so it keeps doing that (**data**).\n- In June, the tool was retrained, and the next day freight went to a different account. Nobody had approved it (**change**).\n- It coded a $45,000 legal bill to advertising. Its explanation was fluent and wrong (**hard to explain**).\n- It flags small foreign vendors far more than others, because past reviewers did (**bias**).\n\nThe first error matters most here: repairs recorded as assets make both equipment and income too high.",
+          "followups": [
+            "Who should review the tool's coding?",
+            "How could Polar fix the training data problem?",
+            "What should have happened before the June retraining?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.ai-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong answer that looks polished gets less scrutiny than a messy one. If a tool codes $300,000 of repairs as equipment and sounds sure about it, busy staff may click \"accept,\" and the year's income is overstated.\n\nThe auditor has a second problem. An ordinary automated control can be tested once if the program has not changed. If a tool is retrained every few months, the one running in December is not the one that was tested in March, and there may be no record of the difference. Treating it like fixed software claims more evidence than there is.",
+          "followups": [
+            "What change management should apply to a model?",
+            "Can management rely on the tool without reviewing outputs?",
+            "Which general IT controls apply to AI tools?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.ai-risks.card-plain": 1,
+        "aud-information-technology-controls.ai-risks.card-example": 1,
+        "aud-information-technology-controls.ai-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.ai-controls",
+      "hash": "37d8bdcd295d",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.ai-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Treat the tool as a gifted trainee. Decide who is allowed to instruct it. Write down when its way of working changes, and check the new way before relying on it. Keep score, so you notice if it gets worse. And read its work before it goes out under your name.\n\nThe first two are the controls that any program needs. The last two are there because this one can drift, or be confidently wrong, without breaking down. An ordinary program that fails usually stops. This one keeps going.",
+          "followups": [
+            "What are the main risks of AI tools?",
+            "How might a company measure the tool's accuracy?",
+            "Is management's review a manual control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.ai-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s tool codes 5,000 invoices a month.\n\n- **Access:** only two analysts can alter the model or the data it learns from.\n- **Changes:** a new version is tried on 500 past invoices and approved before use.\n- **Monitoring:** staff recheck 100 invoices each month. In August, accuracy falls from 97 correct to 88, and they look into why.\n- **Review:** the payables manager checks proposed coding above $10,000 before it posts.\n\nThe August drop came from a new vendor whose bills the tool had never seen. Monitoring showed the pattern, and the manager's review kept the large errors out of the ledger.",
+          "followups": [
+            "What about errors under $10,000?",
+            "Which of these would the auditor test?",
+            "What if the tool's vendor makes the changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.ai-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave one of these out and a particular hole opens. With monitoring but no review, the company learns about mistakes after they are in the ledger. With review but no control over changes, the manager is checking a tool that behaves differently from last month's and does not know why the errors have grown.\n\nManagement also remains responsible for the statements. \"The software coded it\" will not satisfy a lender who relied on an expense figure that was too low, or an auditor asking who approved the entry. Someone has to be able to say that they looked.",
+          "followups": [
+            "How does the auditor test the monthly monitoring?",
+            "Can the tool's own confidence score replace review?",
+            "How is this like ordinary program change control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.ai-controls.card-plain": 1,
+        "aud-information-technology-controls.ai-controls.card-example": 1,
+        "aud-information-technology-controls.ai-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.cyber-incident",
+      "hash": "874356eeea2e",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.cyber-incident.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a shop's cash register dies on a busy Saturday, customers keep buying. The staff scribble sales on scraps of paper. Afterward, nobody worries that the scribbled sales were invented. The worry is that some scraps were lost and never entered.\n\nA locked billing system creates the same worry. The business goes on: goods ship, services are delivered. What may be missing is the record. \"Was everything recorded?\" is the completeness question, so that is where the auditor looks first. After that come the costs of the attack itself, and whether readers were told.",
+          "followups": [
+            "How would the auditor test completeness here?",
+            "Could the attack also affect accuracy or occurrence?",
+            "When may an insurance recovery be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.cyber-incident.card-example.v1",
+          "preset": "card-example",
+          "text": "Ransomware locks Cub Co.'s billing system from December 10 to 16. The warehouse keeps shipping, using handwritten slips.\n\nThe auditor starts from the slips, not from the invoices. Of 140 slips, 9 have no invoice, for goods priced at $27,000. December's sales and receivables are too low by that amount until Cub bills them.\n\nThe auditor also finds an unrecorded $50,000 bill from the firm that restored the system, asks whether any customers have made claims, and reads the insurance policy to see what Cub may recover. Testing the invoices that did exist would have turned up none of this.",
+          "followups": [
+            "What if some handwritten slips were lost too?",
+            "Does the $50,000 belong to this year?",
+            "How would the auditor check the restored data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.cyber-incident.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The usual habit with sales is to look for ones that are not real. After an outage, that habit points the wrong way: every recorded sale can check out while a week of shipments goes unbilled. The company loses the cash, and its owners see a December that looks weaker than it was.\n\nRestoring from a backup adds a second gap, since whatever was entered after the last copy is gone. And if customers whose data was stolen are preparing claims, investors who read statements with no mention of them are deciding without a fact that could cost the company dearly.",
+          "followups": [
+            "What backup controls would reduce this risk?",
+            "How are possible customer claims accounted for?",
+            "Does a cyber incident change the audit plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.cyber-incident.card-plain": 1,
+        "aud-information-technology-controls.cyber-incident.card-example": 1,
+        "aud-information-technology-controls.cyber-incident.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.cybersecurity-considerations",
+      "hash": "9360db88544d",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.cybersecurity-considerations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you store your things at a neighbor's house, you might ask four questions. Have you thought about burglars? What locks do you have? Has anyone broken in lately? And if so, did you work out what was taken?\n\nThe auditor asks a company much the same, with one difference in purpose. The goal is not to grade its security. It is to find out whether an attack could have changed, hidden, or created amounts in the financial statements. That is why the list ends with the statements and not with the firewall.",
+          "followups": [
+            "Which systems does the auditor focus on?",
+            "Does the auditor give an opinion on cybersecurity?",
+            "What incidents affect the financial statements most?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.cybersecurity-considerations.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., the auditor asks all four questions:\n\n- **Risks assessed?** Yes. In February, management named stolen passwords as its main threat.\n- **Access and network controls?** The ledger needs a password and a phone code. An old payroll server does not.\n- **Incidents?** In July, an intruder used a stolen password to divert a $60,000 vendor payment.\n- **In the statements?** The $60,000 is sitting in other receivables, though nobody expects to get it back.\n\nThe last answer leads to an adjustment: the amount is a loss, not an asset. The second leads the auditor to look harder at payroll.",
+          "followups": [
+            "What entry corrects the $60,000?",
+            "What might be wrong in payroll?",
+            "What if insurance covers part of the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.cybersecurity-considerations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management may not mention an attack it considers solved. \"IT fixed it in July\" sounds like old news, but the stolen payment, the altered records, or the customer's lawsuit may still be missing from the books. If the auditor does not ask, the first word of it may come from a newspaper after the report is out.\n\nThere is a limit worth stating too. The audit report speaks about the financial statements, not about whether the company can be hacked. A customer who reads a clean opinion as a promise that its data is safe has been given no such promise.",
+          "followups": [
+            "What contingent liabilities can a breach create?",
+            "Who at the client should the auditor ask?",
+            "How does a breach affect data the auditor uses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.cybersecurity-considerations.card-plain": 1,
+        "aud-information-technology-controls.cybersecurity-considerations.card-example": 1,
+        "aud-information-technology-controls.cybersecurity-considerations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.pervasive-itgc-weakness",
+      "hash": "3eea0910e23d",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.pervasive-itgc-weakness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If something is wrong with the water main, you do not test the kitchen tap and declare the house safe. Every tap draws from the same pipe.\n\nControls over program changes are the main. All of the automatic checks inside the ERP system, and all of its reports, depend on programs that only authorized people should be able to alter. If anyone could have altered them, there is no reason to trust the credit check more than the invoice match or the aging report. None of them has been shown to be wrong. The trouble is that none can be taken on trust.",
+          "followups": [
+            "Does the weakness reach applications outside the ERP?",
+            "Are system reports affected as well?",
+            "Can the auditor still test one control more extensively?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.pervasive-itgc-weakness.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' auditor had planned to rely on three things the ERP does by itself: the credit hold, the invoice match, and the depreciation calculation. It also planned to use the ERP's aging report.\n\nIn a sample of 25 program changes, 7 have no test and no approval. None of the 7 mentions the invoice match. That is little comfort, because a process that lets 7 changes through could have let others through as well.\n\nAll three controls and the report are now in doubt, so the auditor plans more direct testing of receivables, payables, and depreciation. Payroll, which runs on a separate system with its own controls, is not affected.",
+          "followups": [
+            "How would the auditor test depreciation directly?",
+            "What would make the aging report usable again?",
+            "Is this deficiency a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.pervasive-itgc-weakness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tempting response is to patch one spot: retest the invoice match, find it working, and move on. Every other automatic check in the system keeps its place in the audit plan without having earned it, and so do the reports the auditor pulls from it.\n\nSay the aging report had been altered to show old balances as recent. The allowance built on it is too small, the auditor's test of the allowance uses the same report, and both agree. The bank relying on those receivables is the one who finds out. The word \"pervasive\" is there to keep the auditor from stopping at the first control checked.",
+          "followups": [
+            "Which other general IT controls have this effect?",
+            "What does moving to a substantive approach involve?",
+            "Who must be told about the weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.pervasive-itgc-weakness.card-plain": 1,
+        "aud-information-technology-controls.pervasive-itgc-weakness.card-example": 1,
+        "aud-information-technology-controls.pervasive-itgc-weakness.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.itgc-effect-on-approach",
+      "hash": "96e866af96a1",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A pilot who trusts the instruments can fly by them, with a look out of the window now and then. If the instruments may have been tampered with, the pilot has to look outside the whole way.\n\nFor an auditor, a client's automated controls are the instruments. When the controls over IT are sound, the auditor can test those automated controls, rely on them, and check fewer transactions directly. When they are not, the auditor checks far more of the invoices, balances, and data themselves. Both routes aim at the same amount of assurance. They differ in where it comes from.",
+          "followups": [
+            "What is a combined approach?",
+            "Can the auditor ever skip substantive work entirely?",
+            "What does testing the data itself mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-example.v1",
+          "preset": "card-example",
+          "text": "Two private companies each send 60,000 invoices a year.\n\nAt **Bear Co.**, access and program change controls were tested and work. The auditor tests the automatic price check, relies on it, and confirms a modest number of customer balances. Some direct testing remains.\n\nAt **Koala Co.**, twelve programmers can edit the live pricing program. The auditor does not rely on the price check. It confirms many more balances, compares a large sample of prices with signed price lists, and agrees the aging report to invoices before using it.\n\nThe goal is the same for both, and Koala's audit costs more.",
+          "followups": [
+            "What would let Koala's auditor rely on controls next year?",
+            "Why must the aging report be tested at Koala?",
+            "What if Koala had almost no paper records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reducing direct tests is a trade: the auditor gives up some checking in return for controls that can be trusted. If the controls over IT turn out to be weak and the plan is not changed, the auditor has made half the trade. Few transactions were tested, and nothing stands in for the rest, so a pricing error across thousands of invoices can pass into revenue unseen.\n\nTiming matters as well. An auditor who looks at IT controls in the fall can plan the extra work. One who learns of the problem in January has to do it with the deadline close, while the lenders wait for the statements.",
+          "followups": [
+            "How does this affect assessed control risk?",
+            "When is a substantive approach alone not enough?",
+            "What if only one application has weak controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.itgc-effect-on-approach.card-plain": 1,
+        "aud-information-technology-controls.itgc-effect-on-approach.card-example": 1,
+        "aud-information-technology-controls.itgc-effect-on-approach.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.substantive-not-enough",
+      "hash": "cbb097deecfd",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.substantive-not-enough.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An auditor who distrusts a client's system can usually walk around it and look at signed orders, delivery receipts, and letters from customers. These exist outside the system, so they can contradict it.\n\nSometimes there is nothing to walk to. Orders arrive as data, are approved by a program, and are paid automatically, and the only record of any of it is what the system wrote down. Comparing the system with itself proves nothing. The one thing left to examine is the machinery that produced the records, which means testing the controls over it.",
+          "followups": [
+            "What kinds of businesses fit this description?",
+            "Which controls would the auditor test?",
+            "What if those controls turn out to be ineffective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.substantive-not-enough.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells games to download, 3,000,000 a year at $2 each:\n\n3,000,000 × $2 = $6,000,000\n\nThere is no order form and no delivery slip. Each sale is a line in a database, created when a customer's card is charged. If the auditor picks 100 sales, there is little to compare them with except other records from the same system.\n\nSo the auditor tests how the system works: whether a sale is recorded only when a payment goes through, whether every paid download is recorded, and who can change the program or the data. Tests of details can add to that evidence but cannot replace it.",
+          "followups": [
+            "Would the card company's statements help?",
+            "Which general IT controls matter most here?",
+            "How would the auditor test that every sale is recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-information-technology-controls.substantive-not-enough.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We will just test more\" is the natural answer to weak controls, and this is the case where it fails. A larger sample drawn from a system that cannot be trusted is only a larger pile of untrusted data. The result is a thick file and an opinion on revenue that has little underneath it.\n\nThe client has a stake as well. A business that runs entirely on electronic records, with poor controls over them, may find that its auditor cannot gather enough evidence for a clean opinion, whatever the fee. That is awkward news for a company that needs a loan.",
+          "followups": [
+            "How does this fit with a substantive approach?",
+            "What happens to the opinion if evidence is insufficient?",
+            "Can automated audit tools solve this problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.substantive-not-enough.card-plain": 1,
+        "aud-information-technology-controls.substantive-not-enough.card-example": 1,
+        "aud-information-technology-controls.substantive-not-enough.card-matters": 1
+      }
+    }
+  ]
+}

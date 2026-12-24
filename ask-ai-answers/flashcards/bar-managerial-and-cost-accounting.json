@@ -1,0 +1,1227 @@
+{
+  "chapter": "bar-managerial-and-cost-accounting",
+  "cards": [
+    {
+      "question": "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior",
+      "hash": "052bdd27e4db",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are planning a party. The hall costs $1,000 however many people come, and dinner is $15 a head.\n\nIf 50 guests come, the hall works out to $20 each. If 100 come, it is $10 each. The bill for the hall didn't move, but each guest's share of it halved. That is a **fixed** cost. Dinner does the opposite: every guest costs $15 whether 50 or 100 show up, and the caterer's total bill doubles. That is a **variable** cost.\n\nSo each cost has one side that stands still and one that moves, and it is easy to look at the wrong one.",
+          "followups": [
+            "What happens to total cost per unit as volume rises?",
+            "How does a mixed cost behave per unit?",
+            "Does this hold at any volume?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. makes lamps. Rent is $60,000 a year, and materials are $4 a lamp.\n\n| | 10,000 lamps | 15,000 lamps |\n|---|---:|---:|\n| Rent, total | $60,000 | $60,000 |\n| Rent per lamp | $6 | $4 |\n| Materials, total | $40,000 | $60,000 |\n| Materials per lamp | $4 | $4 |\n\nAt the higher volume, a lamp costs $8 instead of $10. The whole $2 saving comes from rent being shared by more lamps. Bear did not find cheaper materials or work any faster.",
+          "followups": [
+            "What would a lamp cost at 20,000 units?",
+            "What if Bear needed a second building?",
+            "Which figure should Bear use to budget total cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who takes \"it costs us $10 a unit\" as a law of nature makes expensive mistakes in both directions. Planning for higher volume at $10, they budget too much money. Setting prices in a good year at the low unit cost, they have no margin left when volume falls and the same rent lands on fewer units.\n\nThe second one can turn into a spiral. Unit cost rises, so the company raises its price, sells less, and sees unit cost rise again. Someone who knows which part of the $10 is fixed can see that the problem is volume, not cost.",
+          "followups": [
+            "How do I split a unit cost into its two parts?",
+            "Which costs should set the lowest acceptable price?",
+            "How does this lead to the breakeven point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior.card-plain": 1,
+        "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior.card-example": 1,
+        "bar-managerial-and-cost-accounting.total-vs-per-unit-behavior.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.relevant-range",
+      "hash": "d5c75fa82476",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.relevant-range.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A family's car costs about the same to own whether they have one child or three. With a sixth child, they need a second car. The cost was \"fixed\" only while the family stayed a certain size.\n\nBusiness costs work the same way. Rent doesn't change with output, until output no longer fits in the building. Material costs $4 a unit, until the order gets large enough for a discount. \"Fixed\" and \"variable\" are descriptions of how costs behave in the band where the company normally operates. The **relevant range** is that band, and outside it the old numbers are only a guess.",
+          "followups": [
+            "How does a company know its relevant range?",
+            "Do variable costs have a relevant range too?",
+            "How is a step-fixed cost related to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.relevant-range.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s bakery has an oven that can bake up to 20,000 loaves a month. Its fixed costs are $9,000 a month, and it has always made between 10,000 and 20,000 loaves.\n\nA supermarket now wants enough bread to bring the total to 26,000. That is outside the range. Koala would need a second oven and more space, and its fixed costs would rise to $15,000.\n\nAt 12,000 or 19,000 loaves, \"$9,000 of fixed cost\" is a sound assumption. At 26,000 it is simply wrong, though nothing in the accounting records will say so.",
+          "followups": [
+            "Is the supermarket order still worth taking?",
+            "How would I compute breakeven with the second oven?",
+            "What if Koala added a night shift instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.relevant-range.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Plans to grow are exactly where this goes wrong, because growing means leaving familiar ground. Say a bakery earns $1 of contribution margin a loaf. At 20,000 loaves with fixed costs of $9,000, it makes $11,000 a month. The owner expects 26,000 loaves to bring $26,000 - $9,000 = $17,000.\n\nBut the extra volume needs a second oven, and fixed costs become $15,000. The profit is $26,000 - $15,000 = $11,000, the same as before, for 6,000 more loaves of work and a loan on the oven. Asking where the old cost figures stop being true would have changed the decision, or the price.",
+          "followups": [
+            "What volume would make the expansion worthwhile?",
+            "What other assumptions does breakeven analysis make?",
+            "How do I budget for a cost that steps up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.relevant-range.card-plain": 1,
+        "bar-managerial-and-cost-accounting.relevant-range.card-example": 1,
+        "bar-managerial-and-cost-accounting.relevant-range.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.unit-cost-at-new-volume",
+      "hash": "538aba2155f2",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The $13 unit cost is an average that was true at one volume only. Of it, $8 is spent again each time a unit is made. The other $5 is each unit's share of a $50,000 bill that has already been settled for the period.\n\nMake 2,500 more units, and you spend another $8 on each, but nobody sends a bigger bill for the fixed part. The same $50,000 is now shared by 12,500 units, so each one's share drops from $5 to $4. That is the whole reason that the unit cost falls from $13 to $12.",
+          "followups": [
+            "What would the unit cost be at 8,000 units?",
+            "What does one more unit really cost?",
+            "When would fixed cost not stay at $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the fixed cost back into a total.** It was spread over 10,000 units: 10,000 × $5 = $50,000. This stays put.\n2. **Variable cost at the new volume.** 12,500 × $8 = $100,000.\n3. **Total cost.** $100,000 + $50,000 = **$150,000**.\n4. **Unit cost.** $150,000 ÷ 12,500 = **$12**: $8 variable and $4 fixed.\n\nThe trap is 12,500 × $13 = $162,500. That is $12,500 too high, because it charges each of the 2,500 extra units $5 of fixed cost that the company will not spend.",
+          "followups": [
+            "What is total cost at 5,000 units?",
+            "What if 12,500 units needed another supervisor?",
+            "How does this connect to the high-low method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer offers $11 for each of the 2,500 extra units. A manager who believes that every unit costs $13 turns the offer down as a $2 loss. The extra units would cost only $8 each to make, so the refusal gives up 2,500 × $3 = $7,500, as long as there is spare capacity and other customers' prices are not affected.\n\nBudgets go wrong the same way. Planned at $13, the period gets $12,500 more than it needs, and the department that spends the surplus will look as if it came in right on target.",
+          "followups": [
+            "When is a price below full unit cost acceptable?",
+            "How does a flexible budget handle new volume?",
+            "Which costs are relevant to a special order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-plain": 1,
+        "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-steps": 1,
+        "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.classify-cost-behavior",
+      "hash": "7b6b9408d14f",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.classify-cost-behavior.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Draw each cost as a line, with volume running along the bottom.\n\nPackaging starts at zero and climbs steadily: no units, no cost, and $2 more for each one made. The copier starts at $300 before anybody prints a page, and climbs gently from there. The inspectors look like a staircase: flat for 5,000 units, then straight up by one salary, then flat again.\n\nSo two questions sort out most costs. Do you pay anything when activity is zero? And as activity grows, does the cost rise smoothly, in jumps, or not at all?",
+          "followups": [
+            "How do I split a mixed cost into its parts?",
+            "When can a step-fixed cost be treated as fixed?",
+            "What would a purely fixed cost look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.classify-cost-behavior.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs delivery vans and lists its monthly costs:\n\n- **Fuel at $0.20 a mile:** variable. A van that stays parked uses none.\n- **Van lease at $500 plus $0.10 a mile:** mixed. The $500 is due even if the van never moves.\n- **One dispatcher for every 10 vans, at $4,000 each:** step-fixed. Vans 1 to 10 need one dispatcher, and van 11 brings a second.\n- **Warehouse rent of $6,000:** fixed.\n\nSuppose Kodiak goes from 9 vans to 11 and drives more miles. Fuel rises with every mile, the lease cost rises partly, dispatcher pay doubles overnight, and the rent stays as it was.",
+          "followups": [
+            "What would one van cost for 2,000 miles?",
+            "What cost driver fits each of these costs?",
+            "How would I budget the dispatchers for 25 vans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.classify-cost-behavior.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put a cost in the wrong box and every forecast built on it bends. If the copier is treated as wholly variable, a slow month's budget is too low, because the $300 is due anyway. If inspectors are treated as fixed, a plan for 12,000 units pays for the two already on staff, and the third turns up as an unpleasant surprise.\n\nManagers are then judged against those budgets. A supervisor may be blamed for overspending when the cost behaved exactly as it always does, and the real fault was a plan that assumed otherwise. Pricing, breakeven, and profit targets all inherit the same error.",
+          "followups": [
+            "How does breakeven change with step-fixed costs?",
+            "What is the relevant range for a step-fixed cost?",
+            "How does regression help classify a cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.classify-cost-behavior.card-plain": 1,
+        "bar-managerial-and-cost-accounting.classify-cost-behavior.card-example": 1,
+        "bar-managerial-and-cost-accounting.classify-cost-behavior.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.direct-vs-indirect-costs",
+      "hash": "880ce64f8e15",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.direct-vs-indirect-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Direct\" is not a quality of the cost itself. It describes a relationship, like \"neighbor.\" You have to ask: direct cost **of what**?\n\nTake the manager's salary. Ask what the department costs, and the salary belongs to it entirely, with no sharing needed. Ask what one chair made in that department costs, and nobody can say how many minutes of the manager went into it. So the salary has to be divided among the products by some reasonable rule. Tracing means following a cost to where it went. Allocating means deciding on a fair share.",
+          "followups": [
+            "What is a cost object?",
+            "Is a direct cost always variable?",
+            "Why might glue in a chair be treated as indirect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.direct-vs-indirect-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. builds mountain bikes and road bikes in one factory.\n\n| Cost | Cost object: one mountain bike | Cost object: mountain bike line |\n|---|---|---|\n| Wheels | Direct | Direct |\n| Line supervisor's salary | Indirect | Direct |\n| Factory rent | Indirect | Indirect |\n\nThe wheels can be followed to a single bike. The supervisor looks after only mountain bikes, so the salary belongs to the line, but not to any one bike. The rent covers both lines, so it must be shared at either level. Make the whole factory the cost object, and even the rent becomes direct.",
+          "followups": [
+            "How might Grizzly allocate the factory rent?",
+            "Which of these costs are fixed?",
+            "What if the supervisor also covered road bikes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.direct-vs-indirect-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every allocation rule is somebody's choice, and the choice decides which product looks expensive. If a cost that belongs to one line is thrown into the shared pool, the other lines pay for part of it. Their prices go up to cover a cost they did not cause, and customers leave. The line that caused it looks like a bargain and gets more investment.\n\nTracing what can be traced removes that argument. It also gives managers a fair scorecard: a department head can be asked about costs that belong to the department, but not about a slice of rent that head office assigned.",
+          "followups": [
+            "How does activity-based costing improve allocation?",
+            "What is a traceable fixed cost?",
+            "When is tracing a cost not worth the effort?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.direct-vs-indirect-costs.card-plain": 1,
+        "bar-managerial-and-cost-accounting.direct-vs-indirect-costs.card-example": 1,
+        "bar-managerial-and-cost-accounting.direct-vs-indirect-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.relevant-cost",
+      "hash": "274e95fb8e2c",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.relevant-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You bought a concert ticket for $80, and tonight you feel ill. The $80 is gone whether you go or stay home, so it cannot help you decide. What matters is only what is still open: a miserable evening out, or a quiet one in bed.\n\nBusiness choices work the same way. Line up the options and cross out everything that is the same in both. Money already spent is the same in both. So is rent that must be paid either way. What is left, the costs that **change with your choice**, is all you need to compare.",
+          "followups": [
+            "Can a fixed cost ever be relevant?",
+            "Is an opportunity cost relevant?",
+            "Are all variable costs relevant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.relevant-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has fabric that cost $5,000 for a job that was canceled. It has no other use and no resale value. A customer offers $3,000 for a product that would use the fabric and need $2,000 of new labor.\n\nOn paper the job costs $7,000 and brings in $3,000, which looks like a terrible deal. But the fabric's $5,000 is spent either way.\n\n- Accept: $3,000 - $2,000 = $1,000 better off\n- Decline: nothing\n\nKoala should accept. If the fabric could be sold for $1,500, that would change things: using it would then mean giving up $1,500, a relevant cost.",
+          "followups": [
+            "What is the lowest price Koala should accept?",
+            "What if Koala's workers were already fully busy?",
+            "What if the $2,000 of labor were paid either way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.relevant-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We have already put $2 million into this\" has kept many bad projects alive. The $2 million feels as if finishing the job will bring it back. It won't. If completing the project takes another $900,000 and will bring in $600,000, going on loses $300,000 more, whatever was spent before.\n\nThe same mistake can kill good ideas. A manager refuses to replace a slow machine because it \"isn't paid off yet,\" and the company goes on paying higher running costs to honor a purchase that is over. Owners pay in both cases, for loyalty to money that is already gone.",
+          "followups": [
+            "How do I apply this to a make-or-buy decision?",
+            "Is depreciation on an old machine relevant?",
+            "Which costs matter when dropping a product line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.relevant-cost.card-plain": 1,
+        "bar-managerial-and-cost-accounting.relevant-cost.card-example": 1,
+        "bar-managerial-and-cost-accounting.relevant-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.traceable-vs-common-fixed",
+      "hash": "00d373e6b5ea",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.traceable-vs-common-fixed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Close your eyes and imagine that the segment is gone. Which fixed costs would, in time, be gone with it?\n\nThe product line's own advertising, its manager, and the machines that make nothing else have no reason to exist without it. Those are **traceable**. The head office, the chief executive, and the company's legal department would be there the next morning exactly as before. Those are **common**.\n\nCommon costs still have to be paid, so somebody must earn enough to cover them. But no single segment caused them, and charging each a share is a matter of arithmetic, not of cause.",
+          "followups": [
+            "Is a traceable cost always avoidable?",
+            "What is segment margin?",
+            "Can a cost be traceable for one segment and common for another?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.traceable-vs-common-fixed.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has three stores. For the downtown store:\n\n- **Traceable:** the store's lease, $90,000, and its manager's salary, $60,000. Both exist because the store does.\n- **Common:** the central warehouse that supplies all three stores, and the company president's salary. Close downtown, and they continue.\n\nThe label depends on what you call a segment. If Cub grouped its stores into regions, and the warehouse served only the northern region, the warehouse would be traceable to that region but still common to the stores within it. Ask each time what would disappear along with the thing you are measuring.",
+          "followups": [
+            "How would I compute the downtown store's segment margin?",
+            "Should Cub allocate the warehouse cost to stores?",
+            "What if the downtown lease cannot be canceled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.traceable-vs-common-fixed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose head office charges each of three stores a third of its $300,000 cost. The smallest store, which earns $80,000 before that charge, now shows a $20,000 loss, and the board votes to close it. The company loses the $80,000, and the $300,000 is split between two stores instead of three.\n\nNow one of those looks weak as well. Companies have closed one healthy location after another in this way. Keeping common costs on a separate line shows which segments truly help to pay for headquarters, and who would have to make up the difference if one were closed.",
+          "followups": [
+            "What is the right test for dropping a segment?",
+            "Why do companies allocate common costs at all?",
+            "How does segment margin differ from operating income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.traceable-vs-common-fixed.card-plain": 1,
+        "bar-managerial-and-cost-accounting.traceable-vs-common-fixed.card-example": 1,
+        "bar-managerial-and-cost-accounting.traceable-vs-common-fixed.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.segment-margin",
+      "hash": "87860b8c0d18",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.segment-margin.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Segment margin asks what this product line leaves behind for the rest of the company once it has paid for everything it causes: its materials, its labor, its own manager, and its own advertising.\n\nHere it leaves $50,000. That money helps to pay for headquarters. The $60,000 charge for common costs says that the line didn't cover its assigned share, which is true, but the share was assigned, not caused. If the line disappeared, the $60,000 would still be due, and the $50,000 that had been helping to pay it would be gone.",
+          "followups": [
+            "What if the segment margin were negative?",
+            "How is segment margin different from contribution margin?",
+            "How should common costs be covered, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.segment-margin.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Contribution margin.** Sales less variable costs: $300,000 - $180,000 = $120,000.\n2. **Take off the fixed costs the segment causes.** $120,000 - $70,000 = **$50,000**. This is the segment margin.\n3. **Stop there.** Going on to common costs gives $50,000 - $60,000 = -$10,000, a loss that describes the allocation, not the segment.\n\nTest it by imagining that the line is dropped. The company loses $120,000 of contribution margin and saves at most the $70,000 of traceable costs, so its income falls by at least $50,000. The $60,000 is simply moved to the other lines.",
+          "followups": [
+            "What is the segment's contribution margin ratio?",
+            "What if $20,000 of the traceable cost is unavoidable?",
+            "What sales would bring the segment margin to zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.segment-margin.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A product line is showing a $10,000 loss, so management drops it to \"stop the bleeding.\" The next year, total profit is $50,000 lower or worse, and no one can see why. The line had been paying $50,000 toward head office costs every year.\n\nThe people who worked on it lose their jobs because of an allocation formula. The customers who bought it, along with other products, may take all of their business elsewhere. And the remaining lines now carry the $60,000, so one of them may be next on the list. Looking at the segment margin first costs nothing.",
+          "followups": [
+            "When would dropping a line really help?",
+            "How should a segment manager's performance be judged?",
+            "What other effects should a drop decision consider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.segment-margin.card-plain": 1,
+        "bar-managerial-and-cost-accounting.segment-margin.card-steps": 1,
+        "bar-managerial-and-cost-accounting.segment-margin.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.traceable-not-always-avoidable",
+      "hash": "677efb954822",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Whose cost is it, and can we still get out of it? These are different questions.\n\nThe machine was bought for this line, so its depreciation clearly belongs to the line. But the money left the company when the machine was bought. Depreciation only spreads that old payment over the years. If the machine has no other use and nobody will buy it, dropping the line does not bring a dollar back.\n\nA manager's salary is traceable too, but it stops once the job does. So when you decide whether to drop a line, sort its costs by whether the cash would **stop**, not by whose name is on them.",
+          "followups": [
+            "What if the machine could be sold?",
+            "What if another line could use the machine?",
+            "Is a lease on the line's building avoidable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s snowboard line has a contribution margin of $60,000. Its traceable fixed costs are $25,000 of advertising and $45,000 of depreciation on a molding machine that has no other use and no resale value.\n\nThe segment margin is $60,000 - $70,000 = **-$10,000**, which looks like a reason to quit.\n\nNow count what would really change. Dropping the line loses $60,000 of contribution margin and stops the $25,000 of advertising. The depreciation carries on, or is written off, with no cash saved either way. Polar would be $60,000 - $25,000 = **$35,000 a year worse off** without its snowboards.",
+          "followups": [
+            "What if the machine could be sold for $50,000?",
+            "What happens when the machine wears out?",
+            "What if Polar could use the space for skis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The accounting report puts depreciation on the same list as salaries and advertising, in the same type, so nothing warns the reader that one of them can't be saved. A board that adds up the list believes it is cutting $70,000 of cost and cuts $25,000.\n\nThe timing makes it worse. The lost sales show up at once, while the \"savings\" never come, and by then the staff have gone and the customers have found another brand. A line can be a poor investment to start today and still be worth keeping, because the most expensive part has already been paid for.",
+          "followups": [
+            "When should the company stop investing in such a line?",
+            "How do sunk costs affect replacement decisions?",
+            "Which traceable costs are usually avoidable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-plain": 1,
+        "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-example": 1,
+        "bar-managerial-and-cost-accounting.traceable-not-always-avoidable.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.keep-or-drop-computation",
+      "hash": "e8acd37b83d5",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The report says that this line loses $20,000 a year. The question for the decision is narrower: how much cash stops coming in if we drop it, and how much stops going out?\n\nComing in, $50,000 of contribution margin would end. Going out, only $40,000 would end, because the other $30,000 is depreciation on something already bought. Losing $50,000 to save $40,000 is a bad trade.\n\nSo the line doesn't earn enough to justify what was once spent on it, and yet it still brings in $10,000 more than the company would have without it.",
+          "followups": [
+            "Would the answer change when the equipment wears out?",
+            "What if the line's space could be rented out?",
+            "Should allocated common costs enter this decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What dropping the line gives up.** The contribution margin: $50,000.\n2. **What it saves.** Only fixed costs that would really stop. Take the sunk depreciation out of the traceable costs: $70,000 - $30,000 = $40,000.\n3. **Compare.** $40,000 saved - $50,000 lost = **-$10,000**. Income would fall, so keep the line.\n\nThe usual slip is to use the segment margin, $50,000 - $70,000 = -$20,000, and conclude that dropping the line improves income by $20,000. That counts $30,000 of savings that will never happen. The gap between the two answers, $30,000, is exactly the sunk cost.",
+          "followups": [
+            "What contribution margin would make dropping it a tie?",
+            "What if all $70,000 could be avoided?",
+            "What if dropping it hurt sales of other lines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Drop the line on the strength of that -$20,000, and the company expects its profit to go up by $20,000. It goes down by $10,000, a swing of $30,000 from the plan, and people have been laid off to achieve it.\n\nThe figure is still worth remembering, because the answer has an expiry date. When the equipment wears out, a new machine becomes an avoidable cost: the company can decide not to buy it. At that point, a line that earns $50,000 a year and needs $70,000 to run should be allowed to end. Keep it now, but don't reinvest without looking again.",
+          "followups": [
+            "Which other costs change if a line is dropped?",
+            "How do customers of related products affect the choice?",
+            "What does a negative segment margin tell me, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-plain": 1,
+        "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-steps": 1,
+        "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.high-low-points",
+      "hash": "c1a2901de0a9",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-points.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are trying to learn how cost responds to activity, so you want the two months in which activity was furthest apart. That gives the widest view of its effect.\n\nChoosing by cost gets it backwards. The most expensive month may be expensive because a machine broke down, not because the factory was busy. Using it would blame activity for something else.\n\nOften the busiest month is also the costliest, and the two rules agree. When they don't, look at the hours column first, circle the highest and the lowest, and only then read across to see what those months cost.",
+          "followups": [
+            "What if two months tie for the highest activity?",
+            "What do I do after choosing the points?",
+            "Should an unusual month be left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-points.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s maintenance costs:\n\n| Month | Machine-hours | Cost |\n|---|---:|---:|\n| January | 1,000 | $7,000 |\n| March | 3,000 | $11,000 |\n| July | 2,500 | $12,500 |\n\nJuly cost the most because of an emergency repair, but March was the busiest. Use March and January: ($11,000 - $7,000) ÷ (3,000 - 1,000) = **$2.00 an hour**.\n\nChoosing July for its high cost gives ($12,500 - $7,000) ÷ (2,500 - 1,000) = $3.67 an hour. That rate has the repair bill mixed into it and would overstate the cost of every busy month.",
+          "followups": [
+            "What is Kodiak's fixed cost per month?",
+            "What would Kodiak budget for 2,200 hours?",
+            "How would regression treat July?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-points.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rate that comes out of this method gets used for a year or more: in budgets, in price quotes, and in deciding whether an extra shift is worth running. Pick the wrong month, and one broken pump in July is built into all of them.\n\nWith an hourly rate of $3.67 instead of $2.00, a job that takes 1,000 hours is quoted about $1,670 too high, and the customer goes elsewhere. Budgets for busy months are padded too, so real waste can hide inside them without anyone being asked about it.",
+          "followups": [
+            "How do I check whether my cost formula is reasonable?",
+            "What makes regression more reliable here?",
+            "What if the high month is outside the normal range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.high-low-points.card-plain": 1,
+        "bar-managerial-and-cost-accounting.high-low-points.card-example": 1,
+        "bar-managerial-and-cost-accounting.high-low-points.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.high-low-computation",
+      "hash": "be301ab1a7a3",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Compare the two months. The busy one had 3,000 more hours and cost $6,000 more. The fixed part of the bill was the same in both, so all of the extra $6,000 must have come from the extra hours: $2 for each.\n\nNow go back to either month and take out what the hours cost. In the busy month, 8,000 hours at $2 is $16,000 of the $25,000. The other $9,000 was there for no hours at all. That is the fixed part.\n\nWith both pieces known, you can price any month in between: $9,000 to open the doors, plus $2 for each hour.",
+          "followups": [
+            "Does the low month give the same fixed cost?",
+            "What would 0 hours really cost?",
+            "Can I use this formula for 12,000 hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Differences between the two months.** Cost: $25,000 - $19,000 = $6,000. Hours: 8,000 - 5,000 = 3,000.\n2. **Variable rate.** Only the variable part can explain the difference: $6,000 ÷ 3,000 = $2 an hour.\n3. **Fixed cost.** Remove the variable part from either month: $25,000 - ($2 × 8,000) = $9,000. The low month agrees: $19,000 - ($2 × 5,000) = $9,000.\n4. **Budget for 6,000 hours.** $9,000 + ($2 × 6,000) = **$21,000**.\n\nA tempting shortcut is the high month's average, $25,000 ÷ 8,000 = $3.125 an hour. For 6,000 hours it gives $18,750, too low, because it shrinks the fixed cost along with the hours.",
+          "followups": [
+            "What would be budgeted for 7,000 hours?",
+            "What if the high month cost $28,000?",
+            "Why does the shortcut understate slower months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A department is given $18,750 for a 6,000-hour month because someone multiplied by an average rate. It spends $21,000, exactly what the work should cost, and its manager is asked to explain a $2,250 overrun. Next month they cut corners on maintenance to avoid the conversation.\n\nA budget is only fair if it knows which costs can move. Splitting the bill into $9,000 that is always there and $2 that comes with each hour gives a target that people can really be held to, in a slow month and a busy one alike.",
+          "followups": [
+            "How does this formula feed a flexible budget?",
+            "How accurate is an estimate from two points?",
+            "How do I use the variable rate in breakeven analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.high-low-computation.card-plain": 1,
+        "bar-managerial-and-cost-accounting.high-low-computation.card-steps": 1,
+        "bar-managerial-and-cost-accounting.high-low-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.high-low-vs-regression",
+      "hash": "650e85a1cb6e",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-vs-regression.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You wouldn't review a restaurant after hearing about only its best night and its worst. Those are the nights when something unusual was most likely to be going on. You would ask everyone who ate there.\n\nHigh-low is the two-night review. It draws a line through the busiest month and the quietest, and ignores the rest. If either was odd, because of a strike or a broken boiler, the line tilts and nothing in the method notices.\n\nRegression draws the line that fits all the months together. An odd month still pulls on it, but all the ordinary months pull back.",
+          "followups": [
+            "When is high-low good enough?",
+            "What does regression tell me about reliability?",
+            "How should an outlier be handled in regression?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-vs-regression.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has 12 months of utility costs. Ten of them follow $5,000 plus $2 an hour closely.\n\n- **Quietest month:** 2,000 hours, $9,000, right on that pattern.\n- **Busiest month:** 6,000 hours. The pattern says $17,000, but an unusual repair made it $21,000.\n\nHigh-low uses just those two: ($21,000 - $9,000) ÷ (6,000 - 2,000) = $3 an hour, with fixed cost of $9,000 - ($3 × 2,000) = $3,000. It has turned a repair into a rate.\n\nRegression uses all 12 months. The busy month still pulls its line up, but the other 11 pull back, so the result lands closer to $2 and $5,000.",
+          "followups": [
+            "What would each method budget for 3,000 hours?",
+            "Would dropping the busy month be reasonable?",
+            "What does R-squared show about the fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-vs-regression.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the true rate is $2 an hour and high-low says $3. The company bids on a job that needs 10,000 hours of machine time and puts $10,000 too much into the price. A competitor with a better estimate wins. Or the error runs the other way, and the company wins the job and loses money on it.\n\nA spreadsheet runs a regression in seconds, so the extra accuracy is nearly free. High-low still has its place as a quick check, or when only two readings exist. The danger is in treating its answer as precise because it came out as a round number.",
+          "followups": [
+            "What are the steps of the high-low method?",
+            "What does the slope of a regression line represent?",
+            "How do I choose the right activity measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.high-low-vs-regression.card-plain": 1,
+        "bar-managerial-and-cost-accounting.high-low-vs-regression.card-example": 1,
+        "bar-managerial-and-cost-accounting.high-low-vs-regression.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.high-low-average-costs",
+      "hash": "ec52d7b911c8",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-average-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An average cost has fixed cost baked into it. At 1,000 units, each unit carries a thousandth of the fixed bill, and at 2,500 units, much less. So most of the drop from $30 to $18 comes from **sharing** the fixed cost more widely, not from units becoming cheaper to make.\n\nThe high-low method needs to compare whole bills, so turn each average back into one. The first month cost $30,000 in total and the second $45,000. The extra 1,500 units added $15,000, which is $10 each. Whatever is left in either bill after that, $20,000, is fixed.",
+          "followups": [
+            "What would the average cost be at 4,000 units?",
+            "Does the average ever fall below $10?",
+            "How do I spot that a problem gives averages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-average-costs.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn averages into totals.** $30 × 1,000 = $30,000, and $18 × 2,500 = $45,000.\n2. **Variable cost per unit.** ($45,000 - $30,000) ÷ (2,500 - 1,000) = $15,000 ÷ 1,500 = **$10**.\n3. **Fixed cost.** $30,000 - ($10 × 1,000) = **$20,000**. The other month agrees: $45,000 - ($10 × 2,500) = $20,000.\n\nThe usual slip is to compare the averages themselves. They differ by $30 - $18 = $12, which is neither the variable cost nor anything else useful. Part of that gap is fixed cost being spread over more units.",
+          "followups": [
+            "What is the total cost of 1,500 units?",
+            "Why does the difference between averages mislead?",
+            "What if the data came as cost per hour?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.high-low-average-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reports and suppliers love averages, so this is the form in which cost data often arrives. Suppose the company quotes for 4,000 units using its latest average of $18: $72,000. The real cost is $20,000 + ($10 × 4,000) = $60,000. A rival with the same costs, who knows how to split them, can bid $66,000, make a profit, and win the order.\n\nAt low volume the error reverses. Budgeting 500 units at $18 gives $9,000, when the fixed cost alone is $20,000. A manager who plans a quiet season that way runs out of money in the first weeks.",
+          "followups": [
+            "How do I budget for 500 units correctly?",
+            "Why do average costs fall as volume grows?",
+            "Which cost figure should be used for pricing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.high-low-average-costs.card-plain": 1,
+        "bar-managerial-and-cost-accounting.high-low-average-costs.card-steps": 1,
+        "bar-managerial-and-cost-accounting.high-low-average-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.contribution-margin-ratio",
+      "hash": "ef983c53f891",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each time a unit sells for $80, $52 goes straight out again to pay for making and selling it. The remaining $28 is that sale's **contribution**: first toward the fixed bills, and after they are paid, toward profit.\n\nYou can say this per unit ($28) or per sales dollar (35 cents). Which one you need depends on what you are counting. If the question is \"how many must we sell?\", divide by dollars per unit. If it is \"how much must we take in?\", divide by the ratio. A shop with a thousand different products usually has to think in sales dollars.",
+          "followups": [
+            "How does this differ from gross margin?",
+            "What raises the contribution margin ratio?",
+            "Which variable costs belong in the $52?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Contribution margin per unit.** $80 - $52 = **$28**.\n2. **Ratio.** Compare it with the price: $28 ÷ $80 = **35%**.\n3. **See each at work.** Suppose fixed costs are $70,000. In units, $70,000 ÷ $28 = 2,500. In dollars, $70,000 ÷ 35% = $200,000.\n4. **Check that they agree.** 2,500 × $80 = $200,000.\n\nThe common slip is to divide by the variable cost: $28 ÷ $52 = 54%. That is the markup on cost, and used as the ratio it would put breakeven far too low.",
+          "followups": [
+            "What if the price rose to $90?",
+            "How do I use the ratio to find profit changes?",
+            "What is the variable cost ratio here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say this company is thinking of a 10% price cut, to $72. It sounds small. But variable cost stays at $52, so contribution falls from $28 to $20, a drop of 29%. To cover $70,000 of fixed costs, it must now sell 3,500 units instead of 2,500.\n\nA manager who thinks in terms of price alone sees a 10% sacrifice and expects a little extra volume to make up for it. One who knows the contribution margin sees that sales have to rise by 40% just to stand still, and probably looks for another way to win customers.",
+          "followups": [
+            "How do price changes move the breakeven point?",
+            "Which products should a company push hardest?",
+            "What happens to the ratio when variable costs rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-plain": 1,
+        "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-steps": 1,
+        "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.breakeven-point",
+      "hash": "5640f96fe780",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.breakeven-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before the company sells anything, it already owes $80,000 for the year: rent, salaries, insurance. Each unit sold brings in $40, but $24 of that is spent on the unit itself, so $16 is left to chip away at the $80,000.\n\nHow many chips does it take? 5,000. At that point the bills are paid and there is nothing left over, neither profit nor loss. Unit 5,001 is the first one that earns the owners something.\n\nThe dollar version is the same place on the map, described by the cash register instead of the stockroom: 5,000 sales at $40 each.",
+          "followups": [
+            "What is operating income at 6,000 units?",
+            "What moves the breakeven point?",
+            "Does breakeven mean cash in equals cash out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.breakeven-point.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What each unit contributes.** $40 - $24 = $16.\n2. **Breakeven in units.** Fixed costs divided by that: $80,000 ÷ $16 = **5,000 units**.\n3. **Contribution margin ratio.** $16 ÷ $40 = 40%.\n4. **Breakeven in dollars.** $80,000 ÷ 40% = **$200,000**.\n5. **Check.** 5,000 × $40 = $200,000, and 5,000 × $16 = $80,000, exactly the fixed costs.\n\nThe usual slip is to divide the fixed costs by the price: $80,000 ÷ $40 = 2,000 units. That pretends that units cost nothing to make. At 2,000 units, the company would in fact be losing $80,000 - $32,000 = $48,000.",
+          "followups": [
+            "How many units would earn $40,000?",
+            "What if fixed costs rose by $16,000?",
+            "What is the margin of safety at 8,000 units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.breakeven-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone opening a business wants to know one thing before signing the lease: is it realistic to sell this much? If the neighborhood can support 3,000 units a year and breakeven is 5,000, no amount of hard work will rescue the plan, and it is far cheaper to learn that on paper than after a year of rent.\n\nA bank asks the same question before it lends. A borrower whose breakeven is close to its expected sales can miss a loan payment after one bad quarter. Knowing the number lets the owner change the price, the costs, or the location while that is still free.",
+          "followups": [
+            "What assumptions does the breakeven formula make?",
+            "How does breakeven work with several products?",
+            "What can lower a breakeven that is too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.breakeven-point.card-plain": 1,
+        "bar-managerial-and-cost-accounting.breakeven-point.card-steps": 1,
+        "bar-managerial-and-cost-accounting.breakeven-point.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.what-moves-breakeven",
+      "hash": "c540024065a2",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Breakeven is a hole to fill, one shovel at a time. The fixed costs are the size of the hole, and the contribution from each unit is the size of the shovel.\n\nA higher rent digs a deeper hole, so it takes more shovels. A higher price gives you a bigger shovel, so it takes fewer. A higher material cost makes the shovel smaller, so it takes more.\n\nSelling more units just means that you keep shoveling. It fills the hole and then builds a hill, which is profit, but the hole was never a different size. To move breakeven you have to change the costs or the price.",
+          "followups": [
+            "What does selling more do to operating income?",
+            "Which change has the largest effect?",
+            "What happens if price and variable cost both rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells a toy for $25, with variable cost of $15 and fixed costs of $40,000. Breakeven is $40,000 ÷ $10 = 4,000 units. Change one thing at a time:\n\n- **Rent rises by $10,000:** $50,000 ÷ $10 = 5,000 units, up.\n- **Price rises to $30:** $40,000 ÷ $15 = 2,667 units, down.\n- **Variable cost rises by $2:** $40,000 ÷ $8 = 5,000 units, up.\n\nNow suppose Koala sells 7,000 toys instead of 6,000. Breakeven is still 4,000. What grew is the distance above it, from 2,000 units to 3,000, along with $10,000 of extra income.",
+          "followups": [
+            "What price would offset the rent increase?",
+            "What if the price rise lost some customers?",
+            "What is Koala's income at 7,000 toys?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.what-moves-breakeven.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A struggling business decides that its breakeven point is too high and tells the sales team to bring it down by selling more. They work harder, offer discounts to close deals, and are puzzled when the target moves away from them. More volume was never going to lower it, and the discounts made each sale contribute less, so breakeven went **up**.\n\nAn owner who knows the three levers asks better questions. Can we renegotiate the rent? Can we raise the price a little without losing many customers? Can we use a cheaper box? Each of these moves the line itself, and keeps working in the slow months when no sales campaign can.",
+          "followups": [
+            "What does a discount do to contribution margin?",
+            "How do I weigh a higher price against lost sales?",
+            "What is the margin of safety?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-plain": 1,
+        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-example": 1,
+        "bar-managerial-and-cost-accounting.what-moves-breakeven.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.breakeven-after-cost-increase",
+      "hash": "072188b34dfb",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A $4 increase on a $30 cost sounds modest, about 13%. But look at what each sale leaves behind: $20 before, $16 now. That is where the damage is measured, and it is a fifth gone.\n\nWith each sale doing four fifths of the work it used to do, you need more sales to finish the same job. Not a fifth more, but a quarter more. Picture a crew whose members each slow down to four fifths of their old pace: work that took four people now takes five. Going from 8,000 units to 10,000 is that same extra quarter.",
+          "followups": [
+            "What price increase would restore the old breakeven?",
+            "What if fixed costs fell at the same time?",
+            "How does the contribution margin ratio change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Contribution margin before.** $50 - $30 = $20 a unit.\n2. **Breakeven before.** $160,000 ÷ $20 = **8,000 units**.\n3. **Contribution margin after.** Variable cost is now $34: $50 - $34 = $16 a unit.\n4. **Breakeven after.** $160,000 ÷ $16 = **10,000 units**.\n5. **Compare the changes.** Contribution margin fell by $4 ÷ $20 = 20%. Breakeven rose by 2,000 ÷ 8,000 = 25%.\n\nThe slip is to raise breakeven by the same 20%, to 9,600 units. The contribution margin is on the bottom of the fraction, and dividing by 80% is the same as multiplying by 1.25.",
+          "followups": [
+            "What is breakeven in sales dollars after the increase?",
+            "What if the price rose by $4 as well?",
+            "How would a $4 cost decrease change breakeven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take a company selling 9,000 of these units. Before the increase, it earned 9,000 × $20 - $160,000 = $20,000. Afterward, with the same sales, the same price, and the same staff, it earns 9,000 × $16 - $160,000, a **loss of $16,000**.\n\nA purchasing manager who reports \"materials are up $4 a unit\" has reported a change from profit to loss, and may not know it. If somebody works out the new breakeven the same day, the company can pass on part of the increase or find another supplier. If nobody does, the owners find out at year-end.",
+          "followups": [
+            "How much of the increase must be passed on?",
+            "What is the margin of safety after the change?",
+            "Which companies are hurt most by rising variable costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-plain": 1,
+        "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-steps": 1,
+        "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.target-profit-units",
+      "hash": "d8d2b438eda0",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.target-profit-units.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Treat the profit you want as one more bill. The company has $90,000 of fixed costs to pay, and it also wants to \"pay\" its owners $60,000. That makes $150,000 to collect, $15 at a time, so it takes 10,000 units.\n\nYou can also see it as two trips. The first 6,000 units cover the fixed costs and bring the company to breakeven. After that, every $15 is profit, and another 4,000 units bring in the $60,000. The formula simply does both trips at once.",
+          "followups": [
+            "How do I find the sales dollars instead?",
+            "What if the target is an after-tax profit?",
+            "What if the factory can make only 9,000 units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.target-profit-units.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up what the contribution margin has to cover.** Fixed costs and the profit: $90,000 + $60,000 = $150,000.\n2. **Divide by what each unit brings.** $150,000 ÷ $15 = **10,000 units**.\n3. **Check.** 10,000 × $15 = $150,000, less $90,000 of fixed costs, leaves $60,000.\n\nYou can also split it: $90,000 ÷ $15 = 6,000 units to break even, plus $60,000 ÷ $15 = 4,000 units for the profit.\n\nThe slip is to divide the profit by the full selling price, or to stop at breakeven's 6,000 units. Profit has to be earned out of contribution margin, not out of sales.",
+          "followups": [
+            "What would 11,000 units earn?",
+            "What if fixed costs rose to $105,000?",
+            "What if the contribution margin fell to $12?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.target-profit-units.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A target is only useful once it has been turned into something that people can do on a Monday morning. \"Earn $60,000\" gives a sales team nothing to work with. \"Sell 10,000 units, about 200 a week\" does, and by March everybody can see whether they are on pace.\n\nIt also tests the wish against the facts. If the market has never bought more than 7,000, then $60,000 is not a plan. Better to learn that before the owners promise it to a bank, or hire ahead of sales that can't happen, and to look at the price or the costs instead.",
+          "followups": [
+            "How do changes in price affect the units needed?",
+            "How realistic are the assumptions behind this formula?",
+            "How does the margin of safety help with planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.target-profit-units.card-plain": 1,
+        "bar-managerial-and-cost-accounting.target-profit-units.card-steps": 1,
+        "bar-managerial-and-cost-accounting.target-profit-units.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.target-profit-sales-dollars",
+      "hash": "224f8a6d5a82",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Out of every dollar this company takes in, 60 cents goes straight back out on variable costs and 40 cents stays. It needs those 40-cent pieces to add up to $200,000: $120,000 for the fixed costs and $80,000 for profit.\n\nIt takes $2.50 of sales to leave $1.00 behind, so it takes $500,000 of sales to leave $200,000.\n\nWorking in dollars suits a business that sells many different things. A hardware store can't count \"units,\" but it knows its sales and roughly how much of each dollar it keeps.",
+          "followups": [
+            "What are breakeven sales here?",
+            "What if the sales mix shifts to low-margin products?",
+            "When should I work in units instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total to cover.** $120,000 + $80,000 = $200,000 of contribution margin.\n2. **Sales that produce it.** Each sales dollar leaves 40 cents: $200,000 ÷ 40% = **$500,000**.\n3. **Check.** 40% × $500,000 = $200,000, less $120,000, leaves $80,000.\n\nA common slip is to find breakeven sales, $120,000 ÷ 40% = $300,000, and add the profit to it for $380,000. The extra $80,000 of sales would leave only 40% × $80,000 = $32,000 of income. The profit has to be divided by the ratio as well.",
+          "followups": [
+            "What sales would earn $100,000?",
+            "What if the ratio dropped to 32%?",
+            "What is operating income at $450,000 of sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The owner of a store wants to draw $80,000 from it. Breakeven is $300,000, so $380,000 of sales seems about right, and on that basis the owner signs for a house. At $380,000, the store actually earns $32,000.\n\nThe confusion is between a dollar of sales and a dollar of profit. Here, it takes $2.50 of the first to make $1.00 of the second. Anyone who sets sales targets, commissions, or loan payments without making that conversion will promise more than the business can deliver, and will not find out until the year is over.",
+          "followups": [
+            "How can the owner reach $80,000 without $500,000 of sales?",
+            "How does the contribution margin ratio change with price?",
+            "What income do extra sales bring after breakeven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-plain": 1,
+        "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-steps": 1,
+        "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.income-above-breakeven",
+      "hash": "2befb463e835",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.income-above-breakeven.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first $300,000 of sales is spent getting to zero. All of the contribution it brings in goes to the rent and the salaries.\n\nBy the time the next dollar arrives, those bills are paid, and they don't grow. The only cost that comes along with a new sale is its own variable cost, 70 cents on the dollar. The other 30 cents goes to profit.\n\nSo you don't need to know the fixed costs to answer this. You need only how far past breakeven the company got, $100,000, and how much of each dollar it keeps.",
+          "followups": [
+            "What are the fixed costs in this example?",
+            "What if sales had been $250,000?",
+            "Does this work in units too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.income-above-breakeven.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sales beyond breakeven.** $400,000 - $300,000 = $100,000.\n2. **What those sales add.** 30% × $100,000 = **$30,000**.\n3. **Check the long way.** Fixed costs equal the contribution margin at breakeven: 30% × $300,000 = $90,000. Total contribution margin is 30% × $400,000 = $120,000, and $120,000 - $90,000 = $30,000.\n\nTwo slips: treating the whole $100,000 as income, which forgets that these sales have variable costs too, and applying 30% to all $400,000, which gives contribution margin before any fixed costs are paid.",
+          "followups": [
+            "What would income be at $500,000 of sales?",
+            "What is the margin of safety here?",
+            "What if fixed costs rise once sales pass $450,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.income-above-breakeven.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Close to breakeven, small changes in sales make large changes in profit. If sales here rise by 10%, or $40,000, income rises by 30% × $40,000 = $12,000, which is 40% more than before. If sales fall by 10%, income falls by the same $12,000, and 40% of the profit is gone.\n\nAn owner who doesn't know this is thrilled by a good year and spends as if it were normal, then is stunned by how hard an ordinary dip hits. A lender who does know it asks how steady the sales are, not only how large the profit is.",
+          "followups": [
+            "What is operating leverage?",
+            "How does the margin of safety measure this risk?",
+            "Would lower fixed costs make income steadier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.income-above-breakeven.card-plain": 1,
+        "bar-managerial-and-cost-accounting.income-above-breakeven.card-steps": 1,
+        "bar-managerial-and-cost-accounting.income-above-breakeven.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.margin-of-safety",
+      "hash": "9466a46a98bd",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are driving with a full view of a cliff ahead. The margin of safety is how far you are from the edge.\n\nThe company expects $600,000 of sales and starts losing money below $450,000. So it can lose $150,000 of sales, a quarter of what it expects, and still come out even.\n\nThe percentage is measured from where the company **stands**, not from the edge, because the question is how large a fall from here would be a disaster. \"Sales can drop 25%\" is something an owner can weigh against past recessions or the loss of one big customer.",
+          "followups": [
+            "What is a comfortable margin of safety?",
+            "How do I express it in units?",
+            "How can a company widen its margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Distance to breakeven.** $600,000 - $450,000 = **$150,000**.\n2. **As a share of expected sales.** $150,000 ÷ $600,000 = **25%**.\n3. **Check.** A 25% fall takes sales down to 75% × $600,000 = $450,000, which is breakeven.\n\nThe usual slip is to divide by breakeven sales: $150,000 ÷ $450,000 = 33%. If sales really fell by a third, they would be $400,000, below breakeven, and the company would be losing money while the report still said that it was safe.",
+          "followups": [
+            "What is income at budget if the ratio is 40%?",
+            "What if fixed costs rise and breakeven becomes $500,000?",
+            "Can the margin of safety be negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies may each expect the same profit, and one of them is a single lost customer away from a loss. If 30% of this company's sales go to one buyer, a 25% margin of safety means that the buyer's departure puts it under water. Profit alone never shows that.\n\nIt is useful before a decision, too. Leasing a second warehouse adds fixed costs, raises breakeven, and eats into the cushion at the same time. An owner who watches the margin shrink from 25% to 8% may decide to wait. The people who would pay for a wrong guess are the owner's family, the staff, and the bank.",
+          "followups": [
+            "How do fixed costs affect the margin of safety?",
+            "How does operating leverage relate to it?",
+            "What sales forecast should the margin be based on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.margin-of-safety.card-plain": 1,
+        "bar-managerial-and-cost-accounting.margin-of-safety.card-steps": 1,
+        "bar-managerial-and-cost-accounting.margin-of-safety.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format",
+      "hash": "991cef82e697",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same costs can be sorted into boxes in two ways. The traditional statement sorts by **what the money was for**: making the product, or selling it and running the office. The contribution statement sorts by **how the cost behaves**: does it grow with each sale, or stay put?\n\nThe first tells you whether the factory's work is worth more than it cost. The second tells you what one more sale would bring in. The traditional format can't answer that, because its cost of goods sold mixes materials, which grow with sales, and factory rent, which doesn't.\n\nWhen production equals sales, both end at the same operating income.",
+          "followups": [
+            "Which format do outside investors see?",
+            "Why might the two give different incomes?",
+            "Where does a sales commission go in each format?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes and sells 1,000 units for $50,000. Its costs are $20,000 of variable and $10,000 of fixed manufacturing, plus $5,000 of commissions and $8,000 of office salaries.\n\n| Traditional | | Contribution | |\n|---|---:|---|---:|\n| Sales | $50,000 | Sales | $50,000 |\n| Cost of goods sold | $30,000 | All variable costs | $25,000 |\n| Gross margin | $20,000 | Contribution margin | $25,000 |\n| Selling and administrative | $13,000 | All fixed costs | $18,000 |\n| Operating income | $7,000 | Operating income | $7,000 |\n\nThe bottom line is the same. But only the right side tells Cub that sales of $60,000 would add 50% × $10,000 = $5,000 to income.",
+          "followups": [
+            "What is Cub's breakeven in sales dollars?",
+            "Why would the gross margin ratio give the wrong answer?",
+            "What if Cub made more units than it sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager holding only the traditional statement cannot answer the everyday questions. What happens to profit if we sell 10% more? Can we afford to drop the price? How bad would a slow quarter be? Each needs to know which costs would move, and the statement has stirred them together.\n\nSo people guess, usually with the gross margin, and approve a promotion that loses money or turn down an order that would have made some. The contribution format is made for these decisions inside the company. Outsiders still get the traditional layout, which is why both are kept.",
+          "followups": [
+            "How does the contribution format show breakeven?",
+            "How is a segment's income statement laid out?",
+            "Which costs move from one section to another?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-plain": 1,
+        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-example": 1,
+        "bar-managerial-and-cost-accounting.contribution-vs-traditional-format.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.gross-vs-contribution-margin",
+      "hash": "7499263d809c",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both margins start with sales and stop partway down, but they subtract different things on the way.\n\nGross margin takes away what it cost to **make** the goods, whether the cost moves with volume or not. So the $70,000 of fixed factory cost goes, and the $20,000 of variable selling cost stays. Contribution margin takes away whatever **moves with volume**, whether it was spent in the factory or on the road. So the $20,000 goes, and the $70,000 stays.\n\nSwapping those two explains the whole gap: $70,000 - $20,000 = $50,000, the difference between the two margins.",
+          "followups": [
+            "Can gross margin be higher than contribution margin?",
+            "Which margin should I use for breakeven?",
+            "Why is operating income the same either way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Gross margin** subtracts all manufacturing cost: $180,000 + $70,000 = $250,000, and $400,000 - $250,000 = **$150,000**.\n2. **Contribution margin** subtracts all variable cost: $180,000 + $20,000 = $200,000, and $400,000 - $200,000 = **$200,000**.\n3. **Operating income, traditional.** Take off all selling cost: $150,000 - $20,000 - $50,000 = $80,000.\n4. **Operating income, contribution.** Take off all fixed cost: $200,000 - $70,000 - $50,000 = $80,000.\n\nThe slip is to leave the $20,000 of variable selling cost out of the contribution margin because it isn't a product cost. It moves with sales, so it belongs there.",
+          "followups": [
+            "What are the two ratios here?",
+            "What would income be if sales rose by $50,000?",
+            "What if production were higher than sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use the wrong one and a decision tips over. This company keeps 50 cents of each extra sales dollar (the contribution margin), not 37.5 cents (the gross margin). Suppose a $20,000 campaign would add $48,000 of sales. By gross margin it earns $18,000 and looks like a loss. By contribution margin it earns $24,000 and pays for itself.\n\nAnother company, with large commissions and little factory overhead, would be fooled in the opposite direction, and approve campaigns that lose money. Neither margin is more correct. One describes how the past was spent, and the other what comes next.",
+          "followups": [
+            "Which margin do investors usually look at?",
+            "When is gross margin the better measure?",
+            "How does variable costing relate to contribution margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-plain": 1,
+        "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-steps": 1,
+        "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.income-effect-of-added-sales",
+      "hash": "c212706ef740",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To find what extra sales add to income, count only the costs that come along with them.\n\nFor each new sales dollar, 65 cents of variable cost comes along: materials, labor paid by the unit, commissions. The factory rent doesn't. It was paid before these sales existed and would be paid without them. So 35 cents is left, and $100,000 of new sales adds $35,000.\n\nThe gross margin ratio gets both sides wrong. It charges the new sales with a share of rent that isn't going up, and it forgets the commissions, which are.",
+          "followups": [
+            "Can the gross margin ratio be below the contribution ratio?",
+            "What if the extra sales needed another machine?",
+            "Does this work for a drop in sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the ratio that follows volume.** Contribution margin counts every variable cost and no fixed cost, so use 35%, not 45%.\n2. **Apply it to the change in sales.** 35% × $100,000 = **$35,000**.\n3. **Check what it assumes.** The price, the variable cost per unit, and total fixed costs all stay as they were, and the new volume is within the relevant range.\n\nThe gross margin ratio would give 45% × $100,000 = $45,000, which is $10,000 too high here, because it leaves out the variable selling costs that the new sales bring with them.",
+          "followups": [
+            "What if fixed costs rose by $20,000 as well?",
+            "How large a sales increase would add $70,000?",
+            "What if the increase came from higher prices alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The marketing team proposes a $40,000 campaign that should bring in $100,000 of sales. With the gross margin ratio, it earns $45,000 and clears its cost by $5,000. In reality it earns $35,000 and **loses $5,000**. Run it every quarter, and the company pays $20,000 a year for the pleasure of being busier.\n\nNobody sees the leak, because sales are up, the team celebrates, and the loss is spread thinly over commissions and shipping. The one ratio that would have shown it is not on the traditional income statement, so somebody has to know to work it out.",
+          "followups": [
+            "How do I get the contribution ratio from company records?",
+            "What sales increase would cover the $40,000?",
+            "What role does the relevant range play here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-plain": 1,
+        "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-steps": 1,
+        "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managerial-and-cost-accounting.step-fixed-target-profit",
+      "hash": "054ec9542786",
+      "answers": [
+        {
+          "id": "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The formula answers the question you give it, even when the answer is impossible. Ask how many units earn $20,000 with fixed costs of $70,000, and it says 9,000. But those fixed costs exist only up to 8,000 units. By the time you make 9,000, you have paid for something more, such as another shift, and the bill is $100,000.\n\nSo ask again with the higher bill. Now the answer is 12,000, and 12,000 really is above 8,000, so it holds together. An answer counts only if it lies in the range whose costs it used.",
+          "followups": [
+            "What are the breakeven points here?",
+            "What is the most this company can earn at 8,000 units?",
+            "Can there be two valid answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Try the lower level of fixed costs.** ($70,000 + $20,000) ÷ $10 = 9,000 units.\n2. **Test it against its range.** The $70,000 applies only up to 8,000 units, so 9,000 is not a solution.\n3. **Try the higher level.** ($100,000 + $20,000) ÷ $10 = **12,000 units**.\n4. **Test again.** 12,000 is above 8,000, where fixed costs are $100,000, so it holds.\n5. **Check.** 12,000 × $10 = $120,000, less $100,000, leaves $20,000.\n\nStopping at 9,000 is the usual slip. At that volume the company would earn 9,000 × $10 - $100,000, a loss of $10,000 instead of a $20,000 profit.",
+          "followups": [
+            "What if the target were only $8,000?",
+            "What profit does 10,000 units give?",
+            "How would a third step be handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Growing a little can be worse than not growing at all. At 8,000 units, this company earns $80,000 - $70,000 = $10,000. At 9,000 it loses $10,000. It has to reach 11,000 units before it is back to the $10,000 it was already making.\n\nA manager who never checks the step adds the second shift for a few extra orders, works everybody harder, and ends up with a loss that looks like bad luck. One who does check either stays at 8,000, perhaps with a higher price, or adds the shift only when there are enough orders to go well past 11,000.",
+          "followups": [
+            "How else could the company meet a small extra demand?",
+            "What does the relevant range have to do with this?",
+            "How does the margin of safety change with the second shift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-plain": 1,
+        "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-steps": 1,
+        "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-matters": 1
+      }
+    }
+  ]
+}

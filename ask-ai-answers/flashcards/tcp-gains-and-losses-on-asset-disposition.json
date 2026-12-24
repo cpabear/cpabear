@@ -1,0 +1,1744 @@
+{
+  "chapter": "tcp-gains-and-losses-on-asset-disposition",
+  "cards": [
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property",
+      "hash": "b36e03c58149",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people can each make $10,000 on a sale and owe different tax, because the law asks what the thing was for. Something you held hoping it would grow is a capital asset. Something you sell every day, such as stock on the shelf, is ordinary, like wages. Something you used to run the business sits in between.\n\nThat middle group, Section 1231, gets a generous deal. In a year when it nets to a gain, the gain is taxed at the lower long-term rates. In a year when it nets to a loss, the loss is deducted in full. The catch is recapture, which first takes back the benefit of past depreciation.",
+          "followups": [
+            "Where does business land fit?",
+            "Which group does cryptocurrency belong to?",
+            "What is recapture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava runs a sole proprietorship. This year Ava sells four things, each held 3 years and each at a $10,000 loss, and has no gains.\n\n- **Investment stock:** a capital loss. Only $3,000 is deductible this year, and the rest carries forward.\n- **Delivery truck used in the business:** a Section 1231 loss. With no gains to net against, it is ordinary, and all $10,000 is deductible.\n- **Old inventory:** an ordinary loss, deductible in full.\n- **Family car:** a personal-use loss, never deductible.\n\nFour sales lost the same amount, and the tax result depended only on which group the asset was in.",
+          "followups": [
+            "What if the truck had been sold at a gain?",
+            "How would a net Section 1231 gain change this?",
+            "What if Ava had held the truck six months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The group decides the rate on a gain and whether a loss helps at all. For an individual with no capital gains, a $50,000 loss saves tax on the whole $50,000 this year if it is ordinary, but on only $3,000 if it is capital. Put a machine on the capital list by mistake, and the client waits years for a deduction that was available at once.\n\nErrors in the other direction cost the client later. Calling inventory profit a capital gain understates the tax, and the difference comes due with interest. So the first question about any sale is what the owner used the asset for.",
+          "followups": [
+            "How is land held for investment classified?",
+            "What happens to business property held under a year?",
+            "Can the same asset change groups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.holding-period-count",
+      "hash": "9b412ee841a5",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.holding-period-count.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"More than one year\" means at least a year and a day. The day you buy something does not count, because you owned it for only part of that day. The day you sell it does count.\n\nSo the machine's first counted day is May 9, Year 1. A full year of counted days ends on May 8, Year 2, which makes exactly one year. The law asks for more than that, so May 9, Year 2, is the first safe date. A simple habit helps: find the anniversary of the purchase, then add a day.",
+          "followups": [
+            "How are short-term gains taxed?",
+            "How does the count work for a gift?",
+            "What is lost by selling a day early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.holding-period-count.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley buys stock on August 20, Year 1, and has a $12,000 gain a year later.\n\n- Sold on **August 20, Year 2:** held exactly one year, so the gain is **short-term** and taxed at Riley's ordinary rates.\n- Sold on **August 21, Year 2:** held more than one year, so the gain is **long-term**.\n\nIf Riley's ordinary rate is 32% and the long-term rate is 15%, one day changes the tax from 32% × $12,000 = $3,840 to 15% × $12,000 = $1,800. Waiting until the day after the anniversary saves $2,040, as long as the price holds.",
+          "followups": [
+            "Would waiting help if the stock had a loss?",
+            "How is the count done for inherited stock?",
+            "Is the rule the same for business equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.holding-period-count.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sale on the anniversary feels like \"a year later\", and brokers and clients alike describe it that way. The tax law does not. For an investor, that one day turns a long-term gain into one taxed at ordinary rates, which can be about twice as high.\n\nFor business equipment the damage goes further: the gain above the depreciation loses its Section 1231 treatment as well. Nobody can repair a sale date afterward, so the time to count is before the sale. A preparer who sees dates exactly one year apart should confirm them and not round in the client's favor.",
+          "followups": [
+            "Which document proves the purchase date?",
+            "What does Section 1231 require about time?",
+            "Do livestock have different holding periods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.holding-period-count.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.holding-period-count.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.holding-period-count.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over",
+      "hash": "70da507de95a",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes you step into someone else's shoes. If a parent gives you stock and you take over the parent's tax cost, you take over the parent's time as well. If you swap one building for another tax-free, the law sees one long investment, so the time on the first building counts for the second.\n\nAn inheritance is different. The heir gets a fresh cost, the value at death, so there is no old clock to continue. Rather than make heirs wait a year, the law simply calls the property long-term from the first day.",
+          "followups": [
+            "What if the gift's basis is its FMV instead?",
+            "What basis does an heir take?",
+            "Does boot in an exchange carry a holding period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai and Mira each get stock worth $30,000 and sell it two months later for $32,000.\n\n- **Kai** got it as a gift from a parent who had held it for 3 years with a $10,000 basis. Kai takes that basis and adds the parent's time, so the $22,000 gain is **long-term**.\n- **Mira** inherited it. Mira's basis is the $30,000 value at death, and the $2,000 gain is **long-term** although Mira owned the stock for only two months.\n\nHad either of them bought the stock on the market, a sale after two months would have been short-term.",
+          "followups": [
+            "What if the parent had held the stock four months?",
+            "How is Kai's $22,000 gain computed?",
+            "What if Mira had sold at a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients report the date they got the property, and tax software believes them. An heir who sells a month after a funeral shows up as a short-term seller unless someone corrects it, and may pay tax at up to 37% on a gain that qualifies for the lower long-term rates.\n\nThe same happens with gifts and exchanges, where the date that counts belongs to a donor or to a building sold years ago. Ask how the client got the asset before you enter any date. For gifts, that also means getting the donor's purchase records, which are far easier to find while the donor is alive.",
+          "followups": [
+            "What records should a donee get from the donor?",
+            "Does the donor's depreciation carry over too?",
+            "How is a like-kind replacement's date recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.holding-period-carried-over.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less",
+      "hash": "ea10e37f9817",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business van is not an investment, so it is not a capital asset. It could get the special treatment for business property, but only if it was held for more than a year. This one was held for exactly a year, one day short.\n\nWith neither label available, there is nothing left but ordinary income. That covers the whole $9,000: the part that only undoes past depreciation and also the part that is true profit. Normally that second part would have been taxed more kindly.",
+          "followups": [
+            "What if the van had been sold at a loss?",
+            "Does the length of time change the $5,000 part?",
+            "Is land used in a business treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the holding period.** The van was held exactly one year, which is not more than one year.\n2. **Classify it.** Depreciable business property is not a capital asset, and Section 1231 requires more than one year. So the van is ordinary property.\n3. **Characterize the gain.** All of it is ordinary: $5,000 matching the depreciation + $4,000 above it = **$9,000**.\n\nOne more day would have changed step 2. Then $5,000 would be Section 1245 ordinary income, and $9,000 - $5,000 = $4,000 would be Section 1231 gain.\n\nMany drafts split the gain that way because nobody checked the dates.",
+          "followups": [
+            "What tax rate could the $4,000 have had?",
+            "How is the first day of the count set?",
+            "Where does this sale go on Form 4797?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One day costs the owner the chance of long-term rates on $4,000. If the ordinary rate is 32% and the long-term rate is 15%, that is 17% × $4,000 = $680 of extra tax for selling on the anniversary.\n\nThe loss can go further. A Section 1231 gain could have been netted with Section 1231 losses from other sales, and this gain cannot join that netting at all. Businesses that replace vehicles every year should check the purchase date before they sign the sale. For the preparer, a van with one year between its dates deserves a second look, since software may split the gain automatically.",
+          "followups": [
+            "When does Section 1231 treatment begin?",
+            "Would a loss on the van be better off here?",
+            "How do short-held assets affect the lookback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services",
+      "hash": "4549dc1bfa9e",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Being paid in ether is like being paid in cash and using the cash to buy ether the same minute. The freelancer earned $6,000, so $6,000 is income. What the freelancer then did with the money is a separate story.\n\nThat second story is an investment that lost $1,500. The loss is real, but it is an investor's loss, not a cut in pay. The two results sit in different parts of the return and do not cancel out, which surprises people who end the year with only $4,500 in the bank.",
+          "followups": [
+            "What if the ether had risen to $7,000?",
+            "Does mining or staking work the same way?",
+            "When does the holding period start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Report the income on receipt.** The ether was worth $6,000 when the freelancer gained control of it, so $6,000 is ordinary income, subject to self-employment tax.\n2. **Set the basis.** The amount taxed becomes the basis: $6,000.\n3. **Compute the sale:** $4,500 - $6,000 = a **$1,500 loss**.\n4. **Characterize it.** Ether held as an investment is a capital asset, and five months is not more than one year, so the loss is **short-term capital**.\n\nReporting $4,500 of income, the cash finally received, is the common mistake. That leaves out $1,500 of income and of self-employment earnings, and it drops the capital loss, which has limits of its own.",
+          "followups": [
+            "How much of the $1,500 loss is deductible this year?",
+            "What if it had been held for 14 months?",
+            "How is the $6,000 value supported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The freelancer owes income tax and self-employment tax on $6,000, although only $4,500 is left. Someone paid largely in digital assets during a falling market can owe more tax than the coins are now worth, because the income was fixed on the day of payment.\n\nThe loss helps, but slowly: it offsets capital gains plus $3,000 a year of other income, and it never lowers self-employment tax. The practical defense is to sell enough on the day of payment to cover the tax. For the preparer, the day's market value has to be documented, since it sets both the income and the basis.",
+          "followups": [
+            "Are digital assets tracked wallet by wallet?",
+            "What if the freelancer spends the ether instead?",
+            "How are losses on digital assets limited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1231-property",
+      "hash": "f63e3d679962",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 1231 covers the lasting things a business works with: its machines, trucks, buildings, and land. The three tests keep out everything else.\n\nThe first test asks what it is: something that wears out over time, or real estate. The second asks what it is for: running the business, not selling to customers and not sitting as an investment. The third asks how long, because the favorable treatment is meant for assets the business truly put to use. All three have to be met. An asset that misses one goes into another group, with its own rules.",
+          "followups": [
+            "Is land included even though it is not depreciable?",
+            "What about a rental building?",
+            "Do livestock follow the same time test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells three assets this year.\n\n- **A forklift** used in its warehouse for 2 years. It is depreciable, used in the business, and held long enough: **Section 1231 property**.\n- **A delivery van** used for 8 months. It passes the first two tests and fails the third, so any gain or loss is **ordinary**.\n- **Vacant land** held 6 years in the hope that its price would rise. It is real property held long enough, but it was never used in the business. It is a **capital asset**.\n\nHad Cub parked its trucks on that land and used it in the business, the land would have passed all three tests.",
+          "followups": [
+            "How is a loss on the forklift treated?",
+            "What happens to depreciation recapture on the forklift?",
+            "What if the van had been held 13 months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An asset that passes all three tests gets something no other property gets: long-term capital gain treatment for a net gain and a full ordinary deduction for a net loss. Miss the label on a $60,000 loss, and an individual with no capital gains deducts $3,000 this year instead of $60,000.\n\nA C corporation is hit harder, since it cannot deduct a capital loss against other income at all. Calling investment land \"business land\" is the opposite error, and it claims an ordinary loss that the law does not allow. A record of how the asset was used settles most of these questions.",
+          "followups": [
+            "Which three groups can an asset fall into?",
+            "How are net Section 1231 gains limited by past losses?",
+            "Who bears the lookback in a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions",
+      "hash": "ecdc72670d33",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each item was doing for its owner during those 3 years. The land was working: the shop stood on it. That makes it business property.\n\nThe inventory was there to be sold, so selling it is just the business's daily trade, taxed like any other profit. The car drove the family around. The stock was an investment. Each of the last three has been held long enough, but time alone does not do it. Section 1231 is for property that a business *uses*, and those three were sold to customers, enjoyed, or held to grow.",
+          "followups": [
+            "What group does the investment stock fall into?",
+            "What if the car were used only for the business?",
+            "Is the shop building Section 1231 property too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a furniture store. After 4 years it sells everything, including:\n\n- **The store's display shelving:** depreciable and used in the business, so it is **Section 1231 property**.\n- **The unsold sofas:** inventory, so the result is **ordinary**, however long they sat there.\n- **Shares of Polar Inc.** bought with spare cash: a **capital asset**.\n\nKoala's owner also sells a sofa from home, bought from the store years ago. That is personal-use property: a gain would be capital, and a loss would not be deductible.\n\nThe same sofa can be inventory in the store and personal property in a living room. Use decides.",
+          "followups": [
+            "What about a delivery truck held 10 months?",
+            "How would the shelving's gain be taxed?",
+            "Are copyrights held by their creator included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Dealers and developers feel this most. A company that holds lots for sale to customers has inventory, so a $300,000 profit is ordinary income. Reporting it as Section 1231 gain would give the owner capital gain rates that were never available.\n\nLosses pull the other way. An individual who treats a stock loss as a Section 1231 loss deducts all of it against wages, when only $3,000 beyond capital gains is allowed. A loss on a family car is not deductible at all. Each mislabel understates tax, and the owner pays it back with interest when it is caught.",
+          "followups": [
+            "Are livestock Section 1231 property?",
+            "How is a gain on a family car taxed?",
+            "What does the netting do with qualifying assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231",
+      "hash": "d0f69f6987f5",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 1231 is mostly about business property that the owner chooses to sell. It also takes in property the owner is forced to give up, by a condemnation, a theft, or a disaster.\n\nHere the net is wider. Investment property, which would be an ordinary capital asset in a normal sale, also comes in when the loss of it was forced. The reason is fairness: a person whose investment land is taken at a loss by the county did not pick the time or the price, and should not be stuck with the small yearly limit on capital losses. Purely personal property, such as a family home, stays out.",
+          "followups": [
+            "How are casualty gains and losses netted?",
+            "Can a condemnation gain be deferred instead?",
+            "What if the property was held for 10 months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231.card-example.v1",
+          "preset": "card-example",
+          "text": "The county condemns land that Ben has held as an investment for 4 years. Ben's basis is $90,000, and the award is $60,000.\n\n- **As a condemnation,** the $30,000 loss is a Section 1231 loss. Ben has no other Section 1231 items, so it is an ordinary loss, deductible in full.\n- **In a voluntary sale** at the same price, the land would be a capital asset. Ben could use the $30,000 only against capital gains plus $3,000 a year of other income.\n\nThe land, the price, and the holding period are the same in both cases. Being forced out moved the loss into the better group.",
+          "followups": [
+            "What if the award had produced a gain?",
+            "Would Ben's home be treated this way?",
+            "How would other Section 1231 gains affect Ben's loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A condemnation loss on investment land looks like any other investment loss, so it often lands with the stocks and bonds. There it may be used at only $3,000 a year. A client with a $60,000 loss and no gains would wait two decades for a deduction the law gives at once.\n\nGains have to be put in the right place as well. A condemnation gain that is not deferred joins the Section 1231 netting, where past losses can turn part of it into ordinary income. Leaving it on the capital gain schedule skips that lookback and understates the tax.",
+          "followups": [
+            "What is the lookback rule?",
+            "Which form reports a condemnation?",
+            "What must the owner do to defer a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.involuntary-conversions-under-1231.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting",
+      "hash": "b68f44e5c392",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Businesses that replace their equipment sometimes win and sometimes lose. At the end of the year, all those results go into one pot, and the pot as a whole decides the treatment.\n\nIf the pot is positive, it is taxed like a long-term investment gain, at the lower rates. If it is negative, the loss counts in full against wages and business income, with no yearly cap. Investors do not get that second half: their losses are limited. Owners of business property get the kinder rule in each direction, which is why a separate check, the lookback, keeps them from timing gains and losses to use both.",
+          "followups": [
+            "What goes into the netting besides sales?",
+            "What is the lookback rule for?",
+            "Does recapture go into the pot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana owns a print shop and has no capital gains and no earlier Section 1231 losses.\n\n**Year 1:** Dana sells an old press at a $40,000 loss. It is the only Section 1231 item, so the net loss is **ordinary**, and all $40,000 comes off Dana's other income. A capital loss would have allowed $3,000.\n\n**A different Dana in Year 1:** the shop's parking land is sold at a $40,000 gain instead. The net gain is a **long-term capital gain**, taxed at the lower rates.\n\nLosing $40,000 and gaining $40,000 are both treated as well as the law allows.",
+          "followups": [
+            "What if both sales happened in the same year?",
+            "What if Dana gains $40,000 in Year 2 after the loss?",
+            "What if the press had been sold at a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Timing changes the tax. A net loss year gives a full ordinary deduction, and mixing a gain into the same year uses that loss up against income that would have been taxed lightly. For an owner with a $50,000 loss asset and a $50,000 gain asset, selling both this year nets to zero, while selling the gain asset first and the loss asset next year can keep the low rate on one and the full deduction on the other.\n\nThe order matters, though: loss first and gain later sets off the lookback, which turns the later gain into ordinary income. An owner who does not know the netting rule cannot plan either way.",
+          "followups": [
+            "How long does the lookback last?",
+            "How do gains from a partnership join the netting?",
+            "How are casualty losses handled in the netting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation",
+      "hash": "c79c0e73436d",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It would be nice to pay the low rate on the land's gain and also deduct the truck's loss against regular income. The law does not let one owner have both in the same year. Business property results are added together first, and only the total gets a label.\n\nHere the total is a $130,000 gain, so everything inside it is treated as long-term capital gain, the truck's loss included. That loss still helps: it shelters $20,000 of gain. It just does so at the gain's low rate, not at the higher rate on ordinary income.",
+          "followups": [
+            "What if the truck had been sold at a gain?",
+            "What if the truck's loss were $200,000?",
+            "Would selling in different years help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Classify each sale.** Both assets were used in the business and held 4 years, so both are Section 1231 property.\n2. **Check for recapture.** Land is not depreciable, and the truck was sold at a loss, so there is none.\n3. **Net the items:** $150,000 - $20,000 = **$130,000** net gain.\n4. **Apply the lookback.** There are no prior Section 1231 losses, so none of the gain turns ordinary.\n5. **Label the result:** $130,000 of **long-term capital gain**.\n\nThe usual slip is to report $150,000 of capital gain and a separate $20,000 ordinary loss. The net is still $130,000, but it puts the loss against income taxed at higher rates, which understates the tax.",
+          "followups": [
+            "What if there were $25,000 of prior losses?",
+            "How would a stock loss affect the $130,000?",
+            "Which form shows this netting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the owner's ordinary rate is 35% and the long-term rate is 15%. Taking the truck's $20,000 loss as an ordinary deduction would save $7,000. Inside the netting it saves $3,000. A return that splits the two understates the tax by **$4,000**, and the owner owes it back with interest.\n\nFor planning, the year of sale is the lever. Selling the land this year and the truck next year, with no other gains that year, makes the truck's loss a fully ordinary deduction. Doing it the other way around invites the lookback, which would turn $20,000 of the land's gain into ordinary income.",
+          "followups": [
+            "How does the lookback treat a loss taken later?",
+            "What is the limit on capital losses?",
+            "Do C corporations benefit from this planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback",
+      "hash": "deb723b28e94",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In Year 2, Avery deducted a business property loss at full strength against regular income. Now Avery has a gain on the same kind of property and wants the low rate. The law remembers. It asks Avery to pay back the earlier benefit first, by treating that much of the gain as regular income.\n\nAvery already paid back $10,000 in Year 4, so only $18,000 of the old loss is still outstanding. Once that has been covered, the rest of this year's gain gets the low rate. The memory lasts 5 years, and after that an old loss is forgotten.",
+          "followups": [
+            "What happens to a loss from six years ago?",
+            "Is the lookback the same as depreciation recapture?",
+            "Does the lookback change the total gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the window.** Year 2 falls within the 5 years before Year 5, so its loss counts.\n2. **Find what is still outstanding:** $28,000 - $10,000 = $18,000 of nonrecaptured losses.\n3. **Compare it with this year's net gain.** The gain of $45,000 is larger, so all **$18,000** becomes ordinary income.\n4. **Find what is left:** $45,000 - $18,000 = **$27,000** of long-term capital gain.\n5. **Update the record.** The Year 2 loss is now fully recaptured, so nothing carries into Year 6.\n\nThe usual slip is to use the full $28,000, which taxes $10,000 as ordinary income a second time.",
+          "followups": [
+            "What if the Year 5 gain were only $12,000?",
+            "Which part of a building's gain is recaptured first?",
+            "What if Avery had a new loss in Year 5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who sees only this year's sales will call the whole $45,000 a capital gain. If Avery's ordinary rate is 35% and the long-term rate is 15%, missing the $18,000 understates the tax by 20% × $18,000 = $3,600.\n\nThe information that prevents it is on old returns, sometimes prepared by someone else. A new client with a Section 1231 gain should be asked for the last five. The record of past recapture protects the client as well: without the note that $10,000 was already recaptured in Year 4, Avery would be charged twice for the same loss.",
+          "followups": [
+            "Which form tracks nonrecaptured losses?",
+            "Can an owner plan around the lookback?",
+            "Do partnership losses count in the lookback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231",
+      "hash": "d8c11e1831f2",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partnership pays no income tax itself. It passes each result to its owners with a label on it, and the owners finish the job on their own returns. A Section 1231 gain arrives with that label still attached, not yet called capital or ordinary.\n\nDana finishes it by looking at Dana's own past. Dana deducted $9,000 of these losses in recent years and has not paid that back, so $9,000 of the new gain is ordinary. Another partner with a clean record could treat the same kind of gain as entirely capital. The partnership's own history has no say.",
+          "followups": [
+            "What if Dana also sold equipment at a loss?",
+            "Does an S corporation work the same way?",
+            "Who reports the partnership's recapture income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Bring in the K-1 gain.** Dana's share is $25,000, and Dana has no other Section 1231 items here, so the net gain is $25,000.\n2. **Look at Dana's own losses.** From the past 5 years, $9,000 has not been recaptured.\n3. **Apply the lookback.** The first **$9,000** of the gain is ordinary income.\n4. **Take the rest:** $25,000 - $9,000 = **$16,000** of long-term capital gain.\n\nIt is easy to look for losses in the wrong place. The partnership had none, so a preparer who checks only its records would call all $25,000 capital. The lookback belongs to the person who deducted the earlier losses, wherever they came from.",
+          "followups": [
+            "What if Dana's prior losses were $30,000?",
+            "What if Dana had an $8,000 equipment loss this year?",
+            "What losses remain for next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The K-1 gives no warning. It shows $25,000 on one line, and nothing on it says that part of the gain is ordinary, because the partnership does not know what its owners deducted in earlier years. If Dana's preparer copies the number to the capital gain schedule, $9,000 gets the low rate by mistake.\n\nThe K-1 can also bring good news. Dana's own Section 1231 loss from this year could be set against the gain, and an owner planning to sell a machine should know the K-1 figure before choosing the year. Waiting for the K-1 is part of doing this return properly.",
+          "followups": [
+            "How do C corporations handle Section 1231?",
+            "Where does the K-1 show recapture income?",
+            "Can a partnership's loss trigger my lookback later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture",
+      "hash": "33bf4300bd6e",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner deducted $30,000 of depreciation, saying in effect that the machine was wearing out. Then it sold for more than its original cost. So the machine never really lost that $30,000, and the deductions are taken back, as the same kind of income they once reduced.\n\nWhat remains is real growth: the machine cost $80,000 and sold for $95,000. That $15,000 was never deducted by anyone, so it gets the kinder Section 1231 treatment. Payback comes first, and true profit comes second.",
+          "followups": [
+            "What if the machine had sold for $70,000?",
+            "Does the depreciation method matter?",
+            "Does recapture change the total gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the adjusted basis:** $80,000 - $30,000 = $50,000.\n2. **Find the gain:** $95,000 - $50,000 = $45,000.\n3. **Find the recapture,** the lesser of the gain ($45,000) and all the depreciation ($30,000): **$30,000** of ordinary income.\n4. **Find the rest:** $45,000 - $30,000 = **$15,000** of Section 1231 gain, which goes into the year's netting.\n5. **Check it.** The Section 1231 part should equal the price above original cost: $95,000 - $80,000 = $15,000.\n\nDo not call the whole $45,000 a Section 1231 gain. There is a Section 1231 gain on equipment only when it sells for more than it cost, which is uncommon.",
+          "followups": [
+            "What if the whole cost had been expensed?",
+            "How would an installment sale change the timing?",
+            "What happens to the $15,000 in the netting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without recapture, an owner could deduct $30,000 at a 35% rate, sell, and pay 15% on the same $30,000, keeping $6,000 of tax savings for wear that never happened. The rule closes that gap, and a return that misses it understates the tax.\n\nOwners are often surprised, because bonus depreciation makes the effect large. A machine written off completely in its first year has a basis of zero, so every dollar of a later sale, up to its cost, is ordinary income. A client who plans to sell or trade in equipment should set aside tax at the ordinary rate, not the capital gain rate.",
+          "followups": [
+            "Does giving the equipment away trigger recapture?",
+            "How do buildings differ from equipment here?",
+            "Is recapture income ever spread over installments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss",
+      "hash": "033a66c76a2d",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Recapture takes back depreciation that turned out to be too much. Here it was not enough. The owner wrote the equipment down to $15,000, and it was really worth $11,000. The earlier deductions did not overstate the wear, so there is nothing to take back.\n\nInstead, the owner gets the last $4,000 of the cost as a loss. Over the 4 years, the equipment cost $50,000 - $11,000 = $39,000 to own, and that is just what has been deducted: $35,000 as depreciation and $4,000 now.",
+          "followups": [
+            "Is the $4,000 loss ordinary?",
+            "What if it had sold for $18,000?",
+            "What if it had sold for exactly its basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Update the cost for depreciation:** $50,000 - $35,000 = $15,000.\n2. **Find the result:** $11,000 - $15,000 = a **$4,000 loss**.\n3. **Test for recapture.** It is the lesser of the gain and the depreciation. There is no gain, so recapture is **$0**, although $35,000 was deducted.\n4. **Characterize the loss.** The equipment was business property held 4 years, so this is a **Section 1231 loss**, which goes into the year's netting.\n\nSeeing $35,000 of depreciation, a hurried preparer may report some of it as ordinary income. Always settle whether there is a gain before you look at the depreciation.",
+          "followups": [
+            "How is the loss treated if there are other gains?",
+            "Can this loss come back through the lookback?",
+            "What if the buyer were the owner's child?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who applies recapture by habit might report $35,000 of ordinary income on a sale that lost money. At a 32% rate, that is $11,200 of tax on income that does not exist, plus the lost benefit of the $4,000 deduction.\n\nThe $4,000 has consequences too. If it is the year's only Section 1231 item, it is fully deductible against other income, but it stays on record: for the next 5 years, up to $4,000 of a Section 1231 gain would be ordinary. Note it in the client's permanent file.",
+          "followups": [
+            "What does the lookback do with this loss?",
+            "Why is this not a capital loss?",
+            "Which part of Form 4797 reports it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1245-property",
+      "hash": "e338b842824e",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 1245 is the strict rule: every dollar of depreciation is taken back when the asset sells at a gain. It covers the things a business uses that are not ordinary buildings.\n\nTwo members surprise people. A customer list cannot be touched, but its cost was written off over the years, so it belongs. And a henhouse or a greenhouse looks like a building, but it works more like a piece of equipment, built for one job. A plain warehouse gets the gentler building rule, Section 1250. Land never wears out, so it has no depreciation to take back.",
+          "followups": [
+            "How does Section 1250 treat the warehouse?",
+            "What is qualified production property?",
+            "Are patents Section 1245 property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, a sole proprietor, grows flowers. After many years Ava sells two structures, each at a $50,000 gain and each with $40,000 of straight-line depreciation.\n\n- **A greenhouse** built only for growing plants is a single-purpose horticultural structure, so it is **Section 1245 property**. Ava has $40,000 of ordinary income and $10,000 of Section 1231 gain.\n- **An office building** is Section 1250 property. The depreciation was straight-line, so nothing is recaptured as ordinary income. All $50,000 is Section 1231 gain, with $40,000 of it taxed at no more than 25% if the year's netting is a gain.\n\nThe deductions were the same, and the label on the structure decided the character.",
+          "followups": [
+            "What if Ava operated as a C corporation?",
+            "How is the land under them treated?",
+            "What if the greenhouse sold at a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The surprise usually comes when a business is sold. Goodwill and customer lists bought years ago have been written off, so the price paid for them now is largely ordinary income. A seller who expected capital gain rates on $200,000 of amortized intangibles may owe tens of thousands of dollars more than planned.\n\nStructures cause the reverse problem. Anyone who files a warehouse under Section 1245 taxes its depreciation at ordinary rates, when an individual would pay no more than 25%. Because the label turns on what the asset is, not on how the client's records describe it, \"building\" on a depreciation schedule needs a second look.",
+          "followups": [
+            "How much of an intangible's gain is recaptured?",
+            "How is a new factory's expensed cost treated?",
+            "What if goodwill was created, not bought?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death",
+      "hash": "37422265a0ba",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A gift passes along everything, including the tax history. The relative gets the equipment with its old low cost and with the donor's $28,000 of deductions still attached. Sell it, and those deductions are taken back from the new owner, who never claimed any of them.\n\nDeath works differently. The law gives the heir a clean start: the equipment is treated as if it were bought that day for what it is worth. The old cost, the old deductions, and the tax waiting inside them all disappear.",
+          "followups": [
+            "Does the donor owe any tax at the time of the gift?",
+            "What if the heir depreciates it before selling?",
+            "Do buildings follow the same two rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Gift**\n\n1. The donor's basis carries over: $12,000.\n2. Gain: $30,000 - $12,000 = $18,000.\n3. Recapture is the lesser of the gain ($18,000) and the donor's depreciation ($28,000): **$18,000** of ordinary income.\n\n**Inheritance**\n\n1. Basis is the value at death: $30,000.\n2. Gain: $30,000 - $30,000 = $0.\n3. With no gain there is **no recapture**, and the decedent's depreciation does not carry over.\n\nThe slip in the gift case is to report $28,000. Recapture can never be more than the gain. Equipment that cost $12,000 + $28,000 = $40,000 would have to sell for that much before all the depreciation came back.",
+          "followups": [
+            "What if the donee sold it for $45,000?",
+            "What if the heir sold it for $33,000?",
+            "What holding period does each relative have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At a 24% rate, the $18,000 of ordinary income costs the relative who got the gift $4,320. The relative who inherited pays nothing. Someone thinking of handing depreciated equipment to a child should hear this comparison first, since the child will owe the tax on deductions the parent used.\n\nThat is not always a reason to wait. A child in a low bracket may pay less on the recapture than the parent would, and equipment that is wearing out may have no gain left by the time it is inherited. But the choice should be made on purpose, with the donor's basis and depreciation records handed over with the keys.",
+          "followups": [
+            "What records does a donee need?",
+            "How is the heir's own depreciation treated later?",
+            "Does a sale to the child work differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.recapture-gift-vs-death.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation",
+      "hash": "baf1d165e0ed",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buildings get off lightly compared with machines. When a machine sells at a gain, all its depreciation is taken back as ordinary income. With a building, only the \"extra\" is: whatever the owner deducted beyond a steady, equal amount each year.\n\nSince 1987, the law has required that steady method for new buildings. No one can deduct extra, so there is usually nothing to take back. The rule still matters for older buildings that were written off faster, and for improvements inside a building that got bonus depreciation.",
+          "followups": [
+            "Is the rest of a building's depreciation taxed kindly?",
+            "Why does bonus depreciation count as excess?",
+            "What does a corporation do instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan sells two apartment buildings, each at a $120,000 gain and each with $200,000 of depreciation.\n\n- **Bought in 1984** and written off with an accelerated method. Straight-line would have been $170,000, so excess depreciation is $200,000 - $170,000 = $30,000. That much is **Section 1250 ordinary income**, and the other $90,000 is Section 1231 gain.\n- **Bought in 1995** and written off straight-line. Excess depreciation is $0, so there is **no recapture**, and all $120,000 is Section 1231 gain.\n\nIn both cases the Section 1231 part comes from depreciation, so Morgan, an individual, would pay no more than 25% on it if the year nets to a gain.",
+          "followups": [
+            "What if the 1984 building's gain were $20,000?",
+            "Why is the whole $90,000 taxed at up to 25%?",
+            "What if Morgan had expensed a new roof?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Applying the equipment rule to a building is a costly mistake. On a building with $200,000 of straight-line depreciation and a larger gain, it would report $200,000 of ordinary income, taxed at up to 37%, when an individual owes at most 25%. That overstates the tax by up to $24,000.\n\nAssuming zero without looking is the other risk. A building placed in service before 1987, or one with improvements that took bonus depreciation, can carry real excess depreciation that belongs in ordinary income. So the depreciation method on each line of the schedule needs checking, not just the total.",
+          "followups": [
+            "Where do I find the depreciation method used?",
+            "How is Section 291 different from this?",
+            "What counts as qualified improvement property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements",
+      "hash": "762d51ca76a3",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner wrote off $60,000 of interior improvements at once, when steady yearly deductions would have come to $15,000 by the time of the sale. So $45,000 was taken early. The building rule takes back only that early part as ordinary income.\n\nThe $15,000 that any owner would have deducted by then gets the friendlier treatment for building depreciation: a maximum rate of 25%. Bonus depreciation still helped, because the owner had the use of the tax savings for years. The price is a higher rate on the extra when the building is sold.",
+          "followups": [
+            "What if the owner had held the building longer?",
+            "What counts as qualified improvement property?",
+            "Would Section 179 have been treated the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Identify the property.** Interior improvements to a nonresidential building are Section 1250 property, so only excess depreciation is recaptured.\n2. **Find the excess:** $60,000 taken - $15,000 straight-line = $45,000.\n3. **Find the ordinary income,** the lesser of the gain ($60,000) and the excess ($45,000): **$45,000**.\n4. **Find what is left:** $60,000 - $45,000 = **$15,000**. It comes from depreciation, so for an individual it is unrecaptured Section 1250 gain, taxed at up to 25%.\n\nThe usual slip is to assume that Section 1250 recapture is always zero for a newer building. The building itself used straight-line, but bonus depreciation on the improvements did not.",
+          "followups": [
+            "What if the gain on the improvements were $30,000?",
+            "How is the building's own depreciation treated?",
+            "What if the owner were a C corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"New buildings have no recapture\" is a rule of thumb that fails here. A preparer who relies on it reports all $60,000 at the 25% rate and understates the tax. At a 35% ordinary rate, the shortfall is 10% × $45,000 = $4,500.\n\nIt also belongs in the decision to claim bonus depreciation in the first place. An owner planning to sell the building in two years gets a large deduction now and gives most of it back soon at ordinary rates. One who plans to hold it for 15 years gets the same deduction and sees the excess shrink every year. The expected sale date changes the advice.",
+          "followups": [
+            "When does the excess fall to zero?",
+            "What if the owner had held for 15 years?",
+            "Where is this ordinary income reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements",
+      "hash": "60ca1a23aafc",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A roof is part of a building, so you would expect the gentle building rule. But the owner used Section 179, a special choice to deduct the whole cost at once, and that choice comes with a string. Whatever was expensed this way is treated like equipment when the building is sold.\n\nEquipment gets the strict rule: every dollar deducted comes back as ordinary income, up to the gain. It makes no difference how many years have passed or what steady depreciation would have been.",
+          "followups": [
+            "What if the gain on the roof were only $40,000?",
+            "Does an HVAC system follow the same rule?",
+            "What happens to the rest of the building's gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Classify the roof.** The expensed cost is treated as Section 1245 property, not Section 1250 property.\n2. **Find the basis left in it:** $60,000 - $60,000 = $0.\n3. **Compare the gain with the deduction.** Recapture is the lesser of the $60,000 gain and the $60,000 deducted: **$60,000** of ordinary income.\n4. **Find what is left:** $60,000 - $60,000 = $0, so nothing is Section 1231 gain.\n\nWatch step 3. Subtracting straight-line depreciation first, as you would for bonus depreciation on interior improvements, belongs to Section 1250. Here the whole deduction comes back.",
+          "followups": [
+            "What if bonus depreciation had been used on improvements instead?",
+            "What if the roof's gain were more than $60,000?",
+            "Does holding the building longer reduce the recapture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice between two ways of writing off an improvement changes the tax at sale. Suppose straight-line depreciation would have been $20,000 by then. On an improvement that took bonus depreciation, $40,000 comes back as ordinary income and $20,000 is taxed at no more than 25%. Under Section 179, all $60,000 is ordinary. At a 35% rate, the last $20,000 costs up to $2,000 more.\n\nThe roof is easy to miss at sale time, because the depreciation schedule may show it as a separate line expensed years ago with a zero balance. Leaving it out understates ordinary income by the full $60,000.",
+          "followups": [
+            "Which improvements can be expensed under Section 179?",
+            "Is Section 179 still worth taking for a long hold?",
+            "How does the building itself get treated at sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-291-building",
+      "hash": "d75f7ab0e6ee",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An individual who sells a depreciated building pays a special rate, up to 25%, on the gain that comes from depreciation. A C corporation has no special rates at all: its gains are taxed the same as its other income. So the law reaches corporations in another way, by relabeling a fifth of that gain as ordinary.\n\nYou may wonder why the label matters if the rate is the same. It matters because a corporation can use capital losses only against capital gains. Ordinary income cannot soak up those losses, and Section 1231 gain usually can.",
+          "followups": [
+            "Does Section 291 apply to S corporation shareholders?",
+            "What would an individual owe on this gain?",
+            "Does Section 291 apply to equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the lesser** of the gain ($150,000) and the straight-line depreciation ($200,000): $150,000. The whole gain comes from depreciation.\n2. **Apply 20%:** 20% × $150,000 = **$30,000** of ordinary income under Section 291.\n3. **Find the rest:** $150,000 - $30,000 = **$120,000** of Section 1231 gain.\n4. **Skip the 25% rate.** It is only for noncorporate owners.\n\nA frequent error is to multiply 20% by all the depreciation: 20% × $200,000 = $40,000. The depreciation counts only up to the gain. If the gain had been larger than $200,000, then the depreciation would have been the smaller number.",
+          "followups": [
+            "What if the gain had been $250,000?",
+            "Would regular Section 1250 recapture apply first?",
+            "What could offset the $120,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say this corporation also has a $150,000 capital loss carryover about to expire. With no other gains or losses, the $120,000 of Section 1231 gain can absorb $120,000 of it. The $30,000 cannot, and it is taxed at 21%, which is $6,300. Someone who forgot Section 291 would show no tax on the sale.\n\nWhen a corporation has no capital losses, the total tax is the same either way, but the return is still wrong if the $30,000 is labeled as Section 1231 gain. And applying the 25% rate to a corporation is a plain error, since its flat rate is 21%.",
+          "followups": [
+            "How long can a corporation carry capital losses?",
+            "Where does Section 291 income go on Form 4797?",
+            "Does the lookback also apply to corporations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.building-gain-layers",
+      "hash": "7f50759963cf",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The gain has two sources. The building sold for $100,000 more than it cost, so that part is true growth. The other $180,000 comes from depreciation: the owner deducted that much for wear, and the price shows the wear did not cost anything.\n\nThe law treats the two differently. True growth gets the usual long-term rates. The depreciation part already saved the owner tax at ordinary rates, so it is taxed a bit more heavily, at up to 25%, though still not as regular income. That middle rate is a compromise between full recapture and none.",
+          "followups": [
+            "What if it had sold for $500,000?",
+            "Does the 25% rate apply to someone in a low bracket?",
+            "What if the owner were a C corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the adjusted basis:** $600,000 - $180,000 = $420,000.\n2. **Find the gain:** $700,000 - $420,000 = $280,000.\n3. **Check for recapture.** The depreciation was straight-line, so there is no excess and no ordinary income.\n4. **Find the 25% layer,** the lesser of the gain ($280,000) and the depreciation ($180,000): **$180,000**.\n5. **Find the top layer:** $280,000 - $180,000 = **$100,000**, taxed at 0%, 15%, or 20%.\n6. **Check it:** $700,000 price - $600,000 cost = $100,000 of growth.\n\nThis assumes no other business property sales and no Section 1231 losses from the past 5 years. The usual slip is to tax all $280,000 at 15% or 20%, or to treat the $180,000 as ordinary income.",
+          "followups": [
+            "How would a $30,000 lookback change the layers?",
+            "How would a short-term stock loss change them?",
+            "What happens to the gain on the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sellers tend to budget for a 15% tax on the whole gain: 15% × $280,000 = $42,000. With the 25% layer, an owner in the 15% capital gain bracket and a high ordinary bracket owes up to 25% × $180,000 + 15% × $100,000 = $60,000. The $18,000 difference shows up after the sale money has been spent.\n\nThe error can also go against the client. Software fed with the wrong asset class may recapture the $180,000 at ordinary rates of up to 37%. Checking that a building sale shows a separate 25% amount catches both.",
+          "followups": [
+            "Can an exchange postpone both layers?",
+            "How does an installment sale spread the layers?",
+            "Do heirs ever pay tax on the depreciation layer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering",
+      "hash": "3de3678fe9b2",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Not all long-term gains cost the same. Some are taxed at up to 28%, some at up to 25%, and most at 0%, 15%, or 20%. When you have a short-term loss to use, the question is which gain it wipes out.\n\nThe law gives the answer that helps you: the most expensive gain goes first. It is like using a coupon on the priciest item in the cart. Collectibles come first, then the depreciation part of a building's gain, then everything else. Losses carried over from earlier years work the same way.",
+          "followups": [
+            "Do long-term losses follow the same order?",
+            "What is unrecaptured Section 1250 gain?",
+            "What if the loss is larger than all the gains?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai has a $30,000 net short-term loss and these long-term gains:\n\n| Gain | Before | Loss used | After |\n|---|---:|---:|---:|\n| Coins (up to 28%) | $10,000 | $10,000 | $0 |\n| Building depreciation (up to 25%) | $50,000 | $20,000 | $30,000 |\n| Stock (0%, 15%, or 20%) | $40,000 | $0 | $40,000 |\n\nThe loss clears the coins, then takes $20,000 off the building's 25% layer, and never reaches the stock. Kai is taxed on $70,000 of net gain, and the part removed was the part with the highest rates.",
+          "followups": [
+            "What if Kai's loss were $75,000?",
+            "What if the loss on stock were long-term?",
+            "Would a carryover from last year change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the loss against the wrong layer overcharges the client. If a $30,000 loss is set against stock taxed at 15% when it should have reduced gain taxed at 25%, the tax is 10% × $30,000 = $3,000 too high. Nobody writes to tell the client, so the money is simply lost.\n\nIt also shapes year-end choices. An owner who has just sold a building has a layer taxed at up to 25%, so a short-term loss taken before December 31 is worth more this year than in a year with only stock gains. A long-term stock loss would first reduce the cheaper stock gains.",
+          "followups": [
+            "How does lookback recapture reduce the 25% layer?",
+            "What limits a capital loss with no gains?",
+            "Do C corporations need this ordering?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.capital-loss-ordering.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations",
+      "hash": "d1828c1e4ad1",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a sorting line. Each asset passes the first station, where past depreciation is taken back as ordinary income. What is left goes into one bin for business property held more than a year.\n\nAt the end of the year you look at the bin as a whole. If it holds a loss, that is an ordinary loss, and you are finished. If it holds a gain, you check whether earlier losses from the past 5 years still have to be paid back. Only what survives all that gets the low long-term rates. The order matters because each station works on what the one before it leaves.",
+          "followups": [
+            "Where does the 25% portion get computed?",
+            "What changes for a corporation?",
+            "What if the buyer is the seller's own company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations.card-example.v1",
+          "preset": "card-example",
+          "text": "Avery sells two business assets held 3 years and has $4,000 of unrecaptured Section 1231 losses from two years ago.\n\n- **Machine:** $50,000 gain, $30,000 of depreciation taken\n- **Land:** $5,000 loss\n\n1. Recapture on the machine: **$30,000** ordinary income.\n2. The rest is Section 1231 gain: $50,000 - $30,000 = $20,000.\n3. Net it with the land: $20,000 - $5,000 = $15,000.\n4. Lookback: **$4,000** more ordinary income.\n5. What is left: $15,000 - $4,000 = **$11,000** of long-term capital gain.\n\nCheck: $30,000 + $4,000 + $11,000 = $45,000, which equals $50,000 - $5,000.",
+          "followups": [
+            "What if the land's loss had been $25,000?",
+            "What if the machine had been held 11 months?",
+            "What losses are left for next year's lookback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take the steps out of order and the total stays right while the labels go wrong, which is why the error is hard to see. Say a machine brings $30,000 of recapture and $20,000 of Section 1231 gain, and land loses $20,000. Netting the land against the recapture leaves $10,000 of ordinary income and $20,000 of capital gain, when the right answer is $30,000 and $0. At rates of 35% and 15%, the client's tax is $4,000 too low.\n\nTwo of the steps also need facts from outside this year's sales: the depreciation taken in earlier years, and Section 1231 losses in the prior 5. A preparer who works through the list in order is reminded to ask for both.",
+          "followups": [
+            "Which parts of Form 4797 match these steps?",
+            "When does Section 1239 replace the first step?",
+            "Why does a net loss end the process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.character-order-of-operations.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements",
+      "hash": "870887e9d236",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most new companies fail, and the law wants people to invest in them anyway. So if you put money into a small corporation and lose it, you may deduct the loss against your salary, up to a limit, rather than a little each year as an investment loss.\n\nThe requirements follow from that purpose. The reward is for the person who actually funded the company, so the shares must come straight from it, in return for money or property. Someone who was paid in shares for work put in no capital. Someone who bought shares from another investor gave the company nothing.",
+          "followups": [
+            "Can a corporation hold Section 1244 stock?",
+            "What if I inherit the shares?",
+            "Is there a limit on the company's size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people own shares of Cub Co., a small domestic corporation that meets the size and receipts tests. Each has a $40,000 basis in the shares when Cub fails.\n\n- **Ava** paid Cub $40,000 in cash for new shares. The loss is **ordinary**.\n- **Sam** got shares as pay for legal work and reported $40,000 of income. The shares were issued for services, so the loss is **capital**.\n- **Jordan** bought shares from another shareholder. They did not come from the corporation, so the loss is **capital**.\n\nAva deducts all $40,000 against salary this year. With no capital gains, Sam and Jordan deduct $3,000 a year.",
+          "followups": [
+            "What if Ava had contributed equipment instead of cash?",
+            "What if Ava sold the shares at a gain?",
+            "What are the size and receipts tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference in cash is large. At a 32% rate, a $40,000 ordinary loss saves an investor $12,800 this year. As a capital loss with no gains to offset, it saves $960 a year, and it takes more than 13 years to use up.\n\nAll of it is settled on the day the shares are issued. A founder who takes shares for services, or a friend who buys out an early investor, has lost the ordinary deduction before anything goes wrong. Investors should therefore keep the subscription agreement and proof of payment, because they may have to show years later that they paid the company itself.",
+          "followups": [
+            "How much ordinary loss is allowed each year?",
+            "What if the stock becomes worthless rather than being sold?",
+            "Which stock rules help when the company succeeds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests",
+      "hash": "73ee162615fd",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions decide whether the company itself is the kind the law wants to help. Was it small when it sold you the shares? And was it a real business, rather than a pot of investments?\n\nSmall means that all the money and property it had ever taken in for stock came to no more than $1,000,000, counting your shares. It is fine if the company grows past that later. A real business means that more than half of its receipts came from doing something, such as selling goods or services, and not from rent, dividends, or interest.",
+          "followups": [
+            "Does the company's later growth hurt early investors?",
+            "Do loans to the company count toward the $1,000,000?",
+            "What counts as active income for the test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a manufacturer, raises money by issuing new stock for cash three times: $900,000 in Year 1, $2,000,000 in Year 2, and $300,000 in Year 3. It fails in Year 6.\n\n- **Ava** bought in Year 1, when Cub had received $900,000 in all. Ava's shares **pass** the size test, even though Cub grew later.\n- **Dana** bought in Year 3, when the total was already over $1,000,000. Dana's shares **fail** it.\n\nCub's receipts came from selling its products, so the receipts test is met. Had Cub mostly collected rent and interest during those 5 years, Ava's loss would have been capital too.",
+          "followups": [
+            "What else must Ava prove?",
+            "How much of Ava's loss can be ordinary?",
+            "When is Ava's loss treated as happening?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor can do everything right and still lose the ordinary deduction because of the company's history. Two shareholders in the same failed business may get different answers: one deducts $50,000 against salary, and the other, who came in after the company passed $1,000,000, is limited to capital gains plus $3,000 a year.\n\nThe proof sits in the company's records, which are hard to get once it has closed its doors. An investor who asks at the time of purchase how much the corporation has received for stock, and keeps the answer in writing, has the evidence when it is needed. Afterward there may be nobody left to ask.",
+          "followups": [
+            "What counts as passive receipts?",
+            "Can an S corporation issue Section 1244 stock?",
+            "What does the annual ordinary limit depend on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-corporate-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit",
+      "hash": "cb288950fc0e",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Dana lost $70,000 backing a small company. The law lets a single person deduct up to $50,000 of that against ordinary income such as a salary, as a kind of consolation for taking the risk. Whatever is over the limit goes back to the usual treatment for investors.\n\nSo the loss splits in two. The first $50,000 helps this year, at Dana's regular tax rate. The other $20,000 waits for capital gains to offset, or trickles out at $3,000 a year. The limit is for each year, not for each company, and a couple filing jointly gets twice as much.",
+          "followups": [
+            "What if Dana were married and filed jointly?",
+            "What if Dana had bought from another shareholder?",
+            "How would a loss in two companies work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss:** $20,000 - $90,000 = a $70,000 loss.\n2. **Check that the stock qualifies.** Dana bought it from the issuer for cash, and it is Section 1244 stock.\n3. **Apply the annual limit.** A single filer may treat up to $50,000 as ordinary: **$50,000**.\n4. **Find the excess:** $70,000 - $50,000 = **$20,000** of capital loss. The stock was held three years, so it is long-term.\n5. **See how it is used.** With no capital gains, $3,000 of the $20,000 is deducted this year and $17,000 carries forward.\n\nThe total deduction this year is $50,000 + $3,000 = $53,000. Two slips are common: using the $100,000 limit, which is only for a joint return, and calling the whole $70,000 ordinary.",
+          "followups": [
+            "What if Dana had $20,000 of capital gains?",
+            "What happens to the $17,000 next year?",
+            "Is the $50,000 limit adjusted for inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because the limit is annual, the calendar is worth money. Had Dana sold part of the shares in one year and the rest in the next, with no more than $50,000 of loss in each, the whole $70,000 could have been ordinary. At a 32% rate, moving $20,000 from capital to ordinary saves $6,400 in tax that otherwise comes back over many years.\n\nWorthless stock takes that choice away, since the entire loss falls in one year. An investor in a failing company who holds on out of hope may lose the chance to split it. The mistake on the return is to deduct all $70,000 against salary, which overstates the deduction this year.",
+          "followups": [
+            "When is stock considered worthless?",
+            "Does getting married change the limit?",
+            "Is there any benefit if the stock is sold at a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date",
+      "hash": "94f0c3ec784f",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company collapses, there is no buyer and no sale, yet the investor has plainly lost the money. The law needs a date for the loss, and the exact moment a stock dies is hard to pin down. So it picks one for everybody: pretend the shares were sold for zero on the last day of the year.\n\nThat date often turns a short holding period into a long one. The stock here lived only eight months, but the pretend sale comes 15 months after the purchase. It has to be truly worthless, though. A stock that has dropped 95% still has some value, so nothing is deductible until it is sold.",
+          "followups": [
+            "What if I am not sure which year it became worthless?",
+            "Can the loss be ordinary?",
+            "What if the stock trades for a penny?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben, who uses the calendar year, buys two stocks that fail.\n\n- **Koala Co. stock,** bought July 1, Year 1, is worthless by February, Year 2. The loss is dated December 31, Year 2, which is 18 months after the purchase, so it is **long-term**.\n- **Panda Industries stock,** bought February 1, Year 2, is worthless by October, Year 2. Its loss carries the same date, 11 months after the purchase, so it is **short-term**.\n\nBen also owns shares that fell from $10,000 to $400 and still trade. That $9,600 drop gives **no deduction** in Year 2 unless Ben sells them.",
+          "followups": [
+            "Why might Ben sell the $400 shares before year end?",
+            "How are Ben's two losses netted?",
+            "What if Koala stock were Section 1244 stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The loss belongs to one year only: the year the stock became worthless. An investor who notices two years later has to go back and claim it for that earlier year. The law allows 7 years instead of 3 for the refund claim, but someone who simply deducts it in the wrong year can lose the deduction.\n\nThe term matters too. A long-term loss is first set against long-term gains, which are taxed lightly, so it may save less than a short-term one would. An investor who can still find a buyer might sell before the first anniversary and fix both the date and the term without argument.",
+          "followups": [
+            "How long do I have to claim the loss?",
+            "What if the investor is a parent corporation?",
+            "How much capital loss can be deducted each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock",
+      "hash": "08779bcaa62a",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation usually gets little from a capital loss, because it can use one only against capital gains. But when a parent owns nearly all of another company that ran a real business, the subsidiary is less like an investment and more like a division. If a division had failed, its losses would have been ordinary. So the law lets the parent treat the worthless stock the same way.\n\nThe two tests check that picture. Owning 80% shows that it was truly part of the family. More than 90% active receipts shows that it was a working business, not a holder of investments.",
+          "followups": [
+            "What if the parent owns 75%?",
+            "What counts as passive income here?",
+            "Does this apply to an individual owner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-example.v1",
+          "preset": "card-example",
+          "text": "Two of Polar Inc.'s subsidiaries fail this year, and Polar has a $500,000 basis in the stock of each.\n\n- **A parts maker,** 85% owned by vote and value. All of its receipts over the years came from selling parts. Both tests are met, so the $500,000 is an **ordinary loss**.\n- **A property company,** 100% owned. Over its life, 40% of its receipts were rents and interest, so only 60% were active. It fails the second test, and the $500,000 is a **capital loss**.\n\nAt a 21% rate, the first saves Polar $105,000 against its regular income. With no capital gains, the second saves nothing this year.",
+          "followups": [
+            "What can Polar do with the capital loss?",
+            "On what date is each loss recognized?",
+            "What if Polar had owned 70% of the parts maker?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a corporation, this is often the difference between a deduction and none. A capital loss offsets only capital gains, and any excess lasts just 5 years into the future. A parent with a $1,000,000 loss and no gains may never use it, which costs $210,000 of tax savings at a 21% rate.\n\nSince ownership is measured by both voting power and value, a parent holding 78% has a reason to look at its position while the subsidiary is still alive. The receipts test covers all of the subsidiary's years, so its history should be checked early, before anyone promises the board an ordinary deduction.",
+          "followups": [
+            "How far forward does a corporate capital loss carry?",
+            "When is a subsidiary's stock considered worthless?",
+            "Can Section 1244 help a corporate shareholder?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.worthless-subsidiary-stock.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages",
+      "hash": "1b1aea907823",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law wants people to back young companies and stay with them. So it offers a deal on certain stock bought straight from a small C corporation: the longer you hold it, the more of your profit is tax-free. Three years frees half, four years frees three quarters, and five years frees all of it, up to a generous cap for each company.\n\nLeave before three years, and you get nothing. The part that stays taxable after a partial exclusion can be taxed at up to 28%, a bit more than the usual top rate for long-term gains, but on a much smaller amount.",
+          "followups": [
+            "Which companies can issue this kind of stock?",
+            "What can I do if I must sell before three years?",
+            "How large is the cap for each issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages.card-example.v1",
+          "preset": "card-example",
+          "text": "Casey buys qualified small business stock from Grizzly Inc. for $200,000 in 2027 and can later sell it for $1,200,000, a $1,000,000 gain.\n\n| Sold after | Excluded | Taxable at up to 28% |\n|---|---:|---:|\n| 2½ years | $0 | None; all $1,000,000 taxed as usual |\n| 3½ years | $500,000 | $500,000 |\n| 4½ years | $750,000 | $250,000 |\n| 5 years | $1,000,000 | $0 |\n\nThe gain is far below the cap for one issuer, so the cap does not matter here. Waiting from 4½ to 5 years frees the last $250,000, worth up to $70,000 in tax.",
+          "followups": [
+            "What if Casey had bought the stock in 2024?",
+            "What if Casey had bought from another investor?",
+            "When would the per-issuer cap matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A founder who sells a month before the third anniversary gives up the exclusion entirely. On a $2,000,000 gain at a 20% rate, that is $400,000 of tax. A month later, half is excluded and the rest is taxed at no more than 28%, or $280,000 at most. The sale date alone is worth $120,000.\n\nThe purchase date matters just as much. Stock acquired on or before July 4, 2025, follows the older rule, with nothing excluded until it has been held more than 5 years. An investor who bought in both periods and assumes one rule covers everything may sell the older shares too soon.",
+          "followups": [
+            "What is a Section 1045 rollover?",
+            "Can a service business issue qualifying stock?",
+            "Is the excluded gain subject to AMT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.qsbs-exclusion-percentages.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.installment-gain",
+      "hash": "a043ba289fde",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller made $60,000 on land that sold for $150,000. That means 40 cents of every dollar of the price is profit, and 60 cents is the seller's own money coming back.\n\nWhen the buyer pays over time, each payment is split the same way. The first $30,000 therefore contains $12,000 of profit, and only that is taxed this year. Tax follows the cash, so the seller does not have to pay tax on money that has not arrived. Over the four payments, all $60,000 of profit gets taxed, just spread out.",
+          "followups": [
+            "Is the interest on the note taxed the same way?",
+            "What if the buyer pays early?",
+            "Does this method apply to a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the gross profit:** $150,000 - $90,000 = $60,000.\n2. **Find the contract price.** The buyer assumes no mortgage, so it is the full $150,000.\n3. **Find the gross profit percentage:** $60,000 ÷ $150,000 = 40%.\n4. **Apply it to this year's payment:** 40% × $30,000 = **$12,000**.\n5. **Check the later years.** Each $40,000 payment brings 40% × $40,000 = $16,000, so the total is $12,000 + (3 × $16,000) = $60,000, the whole profit.\n\nSome sellers treat the early payments as a return of basis and report no gain until $90,000 has come in. That is wrong. Every payment carries its share of profit from the first day.",
+          "followups": [
+            "What if there were $6,000 of selling expenses?",
+            "What if the buyer had assumed a mortgage?",
+            "What if the property were depreciated equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this method, the seller would owe tax on $60,000 in the year of sale with only $30,000 in hand. At a 15% rate, that is $9,000 due at once, against $1,800 on the $12,000 reported here. The rest is paid as the buyer pays.\n\nIt has a price: the seller waits for the money, depends on the buyer to pay, and is taxed at whatever rates apply in the later years. For the preparer, the percentage has to be carried forward and applied every year. If a client changes preparers and the 40% is lost, later payments may be taxed in full, or not at all.",
+          "followups": [
+            "When does electing out make sense?",
+            "What happens if the seller sells the note?",
+            "Which sales cannot use this method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage",
+      "hash": "4efe7780c354",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is what share of each dollar the buyer hands over is profit. Profit goes on top of the fraction. On the bottom goes the amount the buyer will really pay the seller.\n\nThat bottom number is not always the price. If the buyer takes over the seller's mortgage, that money goes to the bank, so it comes out. There is one twist: if the mortgage is bigger than what the seller has invested, the extra is profit the seller has in effect already received, so it goes back in. Then every payment is multiplied by the same share until the note is paid.",
+          "followups": [
+            "When is the percentage 100%?",
+            "Does the percentage ever change from year to year?",
+            "How does depreciation recapture change the fraction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells land held as an investment for $250,000. Its basis is $80,000, and it pays $20,000 of selling expenses. The buyer assumes Kodiak's $50,000 mortgage and pays the other $200,000 in four equal yearly payments, starting at closing.\n\n- Gross profit: $250,000 - $80,000 - $20,000 = $150,000\n- Contract price: $250,000 - $50,000 = $200,000 (the mortgage is below basis, so nothing is added)\n- Gross profit percentage: $150,000 ÷ $200,000 = **75%**\n\nEach $50,000 payment brings 75% × $50,000 = $37,500 of gain. Four of them make $150,000, the whole gross profit.",
+          "followups": [
+            "What if the mortgage were $120,000?",
+            "What if Kodiak had used the selling price instead?",
+            "How much of each payment is tax-free?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one percentage multiplies every payment for the life of the note, so an error in it repeats every year. The common one is to divide by the selling price when the buyer took over a mortgage. With a $150,000 profit on a $250,000 price and a $50,000 mortgage, that gives 60% instead of 75%, and $30,000 of the seller's profit is never reported.\n\nLeaving out selling expenses does the opposite and taxes the seller on money paid to a broker. Since the note may run for ten years or more, check the figure by multiplying it by all the expected payments. The answer should be the total profit.",
+          "followups": [
+            "Where do I find the assumed mortgage balance?",
+            "Is interest part of the contract price?",
+            "What if the seller gives the note away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.gross-profit-percentage.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis",
+      "hash": "0d36a3998460",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller has only $100,000 invested in the land but owes $140,000 on it. At some point the seller borrowed against the land's growth and spent the money. When the buyer takes over that debt, the seller is freed from $40,000 more than was ever invested. That is profit the seller has already enjoyed, so it is taxed right away.\n\nWith the seller's whole investment used up by the mortgage, nothing is left to come back tax-free. Every later dollar the buyer pays is profit too, which is what 100% means.",
+          "followups": [
+            "What if the mortgage were $90,000?",
+            "How can there be a taxable payment without cash?",
+            "Do selling expenses change the excess?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the mortgage with basis:** $140,000 - $100,000 = $40,000 of excess, treated as a payment in the year of sale.\n2. **Find the gross profit:** $300,000 - $100,000 = $200,000.\n3. **Find the contract price:** $300,000 - $140,000 + $40,000 = **$200,000**.\n4. **Find the percentage:** $200,000 ÷ $200,000 = **100%**.\n5. **Check it.** The buyer pays $300,000 - $140,000 = $160,000 in cash. Together with the $40,000 deemed payment, that is $200,000, and 100% of it is the gross profit.\n\nStopping at $300,000 - $140,000 = $160,000 for the contract price is the trap. Then the percentage would be 125%, and no percentage can be more than 100%. If you see one, the excess was left out.",
+          "followups": [
+            "How much gain falls in the year of sale?",
+            "What if there were $10,000 of selling expenses?",
+            "How would a like-kind exchange treat this mortgage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The seller owes tax on $40,000 in the year of sale before counting any cash from the buyer. If the down payment is small, it may not cover the bill. An owner who refinanced for more than the land's basis and spent the money years ago rarely expects this.\n\nIt should be settled before the contract is signed. The seller can ask for a larger down payment, or expect the first year's tax and set cash aside. On the return, missing the deemed payment understates income by $40,000 and makes the percentage come out wrong for all the later years.",
+          "followups": [
+            "Could paying down the mortgage first avoid this?",
+            "What documents show the mortgage balance at closing?",
+            "Is electing out better in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture",
+      "hash": "6a1c754c52d0",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The installment method is a favor: pay tax as the money comes in. But the law does not extend the favor to depreciation the seller already deducted. Those deductions saved tax in past years, so they are paid back at once, in the year of sale, even if the buyer has paid little or nothing yet.\n\nWhat can wait is the true profit above that, $100,000 here. It is spread over the four payments, $25,000 each. So the first year carries both: the full $40,000 payback and one slice of the profit.",
+          "followups": [
+            "What if no cash is received in the first year?",
+            "Is a building's 25% gain also taxed at once?",
+            "What character do the two parts have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total gain:** $200,000 - $60,000 = $140,000.\n2. **Find the recapture,** the lesser of the gain ($140,000) and the depreciation ($40,000): $40,000, all taxed now.\n3. **Find the gain that can be spread:** $140,000 - $40,000 = $100,000.\n4. **Find the percentage** on that part: $100,000 ÷ $200,000 = 50%.\n5. **Apply it to the first payment:** 50% × $50,000 = $25,000.\n6. **Add them up:** $40,000 + $25,000 = **$65,000**.\n\nCheck: three later payments bring 3 × $25,000 = $75,000, and $65,000 + $75,000 = $140,000.\n\nThe usual slip is to use $140,000 ÷ $200,000 = 70% and also add the recapture. That taxes the $40,000 twice.",
+          "followups": [
+            "What if the equipment had been fully depreciated?",
+            "How is the $25,000 characterized?",
+            "What if the buyer is the seller's own company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The seller collects $50,000 and is taxed on $65,000. In extreme cases the tax alone can exceed the down payment. Fully written-off equipment that cost $400,000 and sells for $300,000 with 5% down brings in $15,000 of cash and $300,000 of ordinary income. At 35%, the tax is $105,000.\n\nBonus depreciation makes this common, since so much equipment has no basis left. A seller should know the recapture figure before agreeing to be paid over time and should ask for a down payment that at least covers the first year's tax. Once the contract is signed, the tax does not wait for the buyer.",
+          "followups": [
+            "How does recapture affect the gross profit percentage?",
+            "Would electing out change the first-year tax?",
+            "Is recapture on a building handled the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable",
+      "hash": "e1267026fa64",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Installment reporting exists for a seller who has a profit on paper and has not been paid yet. Each kind of barred sale is one where that problem does not exist or where the method would be abused.\n\nA store sells on credit as its everyday business, so its profits are taxed as usual. Listed stock can be turned into cash any day, so there is no hardship. A loss has no tax to postpone. And selling a depreciable asset to your own company would let one side deduct the full cost right away while the other side put off the income, all inside the same pocket.",
+          "followups": [
+            "What counts as a controlled entity?",
+            "Can land be sold to a controlled entity on installments?",
+            "Why is recapture treated separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan makes two sales this year, each at a $50,000 gain, to a friend who will pay in five equal yearly payments starting now.\n\n- **Investment land:** the installment method applies, so Morgan reports $10,000 of gain this year and $10,000 in each of the next four.\n- **Shares of a publicly traded company:** the method is barred, so Morgan reports the full **$50,000** this year, although only a fifth of the price has come in.\n\nThe payment terms are the same. The difference is that listed shares could have been sold for cash on the market, so Morgan chose to wait for the money.",
+          "followups": [
+            "What if the shares were in a private company?",
+            "What if the land had been sold at a loss?",
+            "What if Morgan were a land dealer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A seller who assumes that any sale paid over time can be reported over time may understate income badly in the first year. An owner who sells a $400,000 machine to a corporation the owner controls, for a ten-year note, can owe tax on the entire gain now, with cash trickling in for a decade. Section 1239 may also make the whole gain ordinary.\n\nThe buyer's identity and the type of property therefore belong at the top of the review, before any percentage is computed. If the sale is barred, all the later-year schedules disappear, and the client needs to know how much tax to find by the due date.",
+          "followups": [
+            "What does Section 1239 do to the gain?",
+            "How are timeshares and farm property treated?",
+            "How would the owner show there was no tax avoidance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-method-unavailable.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale",
+      "hash": "3920ed0e4820",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Alex sold to a daughter on easy terms and was allowed to pay tax slowly, because the cash was coming slowly. A year later the daughter sold the land to someone else for cash. Now the family has the money, so the reason for waiting is gone.\n\nThe law treats the daughter's cash as if it had reached Alex. Alex is taxed on it now, even though the daughter may keep every dollar and go on paying Alex over time. The rule lasts for 2 years after the first sale, long enough to stop a relative from being used as a quick go-between.",
+          "followups": [
+            "What if the daughter had waited three years?",
+            "Are Alex's later payments taxed again?",
+            "What if the daughter had died before the resale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the gross profit percentage:** $200,000 - $60,000 = $140,000 of profit, and $140,000 ÷ $200,000 = 70%.\n2. **Take the lesser price.** The resale at $180,000 is below the contract price of $200,000, so use $180,000.\n3. **Subtract what Alex has already been paid:** $180,000 - $50,000 = $130,000 is the deemed payment.\n4. **Apply the percentage:** 70% × $130,000 = **$91,000** of gain in the year of the resale.\n\nWith the 70% × $50,000 = $35,000 taxed at closing, Alex has now reported $126,000 of the $140,000.\n\nSkipping step 3 would tax the $50,000 down payment twice, and using the higher contract price would tax money the daughter never got.",
+          "followups": [
+            "When is the last $14,000 taxed?",
+            "What if the resale price were $230,000?",
+            "What if the daughter had paid another $30,000 before reselling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Alex owes tax on $91,000 without receiving a cent that year. At a 15% rate that is $13,650, and Alex may first hear of it when the return is prepared, or when the IRS asks. The daughter may never have thought to mention it.\n\nFamilies can guard against it by agreeing that the buyer will not resell within 2 years, or that a resale makes the note due at once. The preparer should ask every client with a related buyer's note one question each year: does the buyer still own the property? Missing the answer leaves $91,000 off the return.",
+          "followups": [
+            "Which relatives count as related buyers?",
+            "What exceptions excuse an early resale?",
+            "Does the daughter have a gain or loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-steps": 1,
+        "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment",
+      "hash": "1350a174f71f",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Spreading the gain is what happens if you say nothing. If you would rather be taxed all at once, you simply report the whole gain on that year's return, on time. Doing so is the election.\n\nWhy would anyone want that? Because postponing a tax is only good if the tax does not grow. If you have losses about to expire, or very low income this year, or expect higher rates later, paying now can cost less in total. But choose with care: changing your mind later takes the IRS's permission.",
+          "followups": [
+            "How are later payments taxed after electing out?",
+            "Is the interest on the note still taxed?",
+            "What if the return is filed late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a C corporation, has a $75,000 capital loss carryover that expires this year. It sells land held as an investment (basis $75,000) for $150,000: $30,000 now and the rest over four years. Its gross profit percentage is $75,000 ÷ $150,000 = 50%.\n\n- **Installment method:** it recognizes 50% × $30,000 = $15,000 this year. That uses $15,000 of the carryover, and $60,000 **expires unused**.\n- **Electing out:** it recognizes the full $75,000 this year, and the carryover wipes it out. The later principal payments bring no more gain.\n\nAt a 21% rate, electing out saves 21% × $60,000 = **$12,600**.",
+          "followups": [
+            "How long do a corporation's capital losses carry forward?",
+            "What if the carryover had three more years to run?",
+            "How is interest on the note taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Doing nothing has a cost that no one points out. The installment method applies by itself, so a corporation with $200,000 of expiring capital losses can report a small slice of gain, let most of the losses lapse, and then pay full tax on the later payments. The chance to fix it ends with the due date of that year's return, including extensions.\n\nElecting out too eagerly is also a mistake. A client with no losses to use pays the whole tax up front, before most of the cash has come in, and carries the risk that the buyer stops paying. Run both versions before the return is filed.",
+          "followups": [
+            "What facts make reporting the gain now attractive?",
+            "Can an election out be undone?",
+            "How does recapture affect this choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.electing-out-of-installment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition",
+      "hash": "913fbde5696c",
+      "answers": [
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Untaxed profit is stored inside the buyer's note. The law let the seller put off the tax on the understanding that the seller would sit and collect the payments. If the seller sells the note, gives it to a nephew, or tears it up, that understanding ends, and the stored profit is taxed right away.\n\nTwo moves are treated as keeping it in the family unit: passing the note to a spouse, and dying. The new holder simply takes over the collecting and pays tax on each payment, as the seller would have. Unlike most inherited property, the note gets no fresh start.",
+          "followups": [
+            "How is the note's basis computed?",
+            "Is the gain capital or ordinary?",
+            "What if a parent forgives a child's note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben sold investment land and holds the buyer's $100,000 note. The gross profit percentage is 40%, so $40,000 of the note is untaxed profit, and its basis is $100,000 - $40,000 = $60,000.\n\n- **Ben gives the note to a nephew** when it is worth $95,000. Ben recognizes $95,000 - $60,000 = **$35,000** of gain at once, with no cash coming in.\n- **Ben dies holding the note,** and the nephew inherits it. Nothing is taxed at death. As the buyer pays the $100,000, the nephew reports 40% of each payment, **$40,000** in all.\n\nA gift speeds the tax up and puts it on Ben. Death leaves it to arrive slowly, for the nephew.",
+          "followups": [
+            "What if Ben sold the note to a bank?",
+            "What if the nephew were the buyer who owed it?",
+            "What if Ben had given it to a spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forgiving a child's debt feels like kindness, not income. Yet a parent who sold land to a child for a $300,000 note with a 70% profit percentage, and then cancels it, is taxed on $210,000 of gain and gets nothing with which to pay. Because the buyer is related, the note counts at no less than its face amount.\n\nHeirs run into the opposite surprise. They expect inherited property to come free of old gain, and the note does not. An estate that treats it as stepped up leaves out income on every payment. Anyone who holds a large note should get advice before giving it away.",
+          "followups": [
+            "What if the buyer is not related?",
+            "What happens to the note in a divorce?",
+            "How are the buyer's payments affected by a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition.card-plain": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition.card-example": 1,
+        "tcp-gains-and-losses-on-asset-disposition.installment-note-disposition.card-matters": 1
+      }
+    }
+  ]
+}

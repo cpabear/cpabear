@@ -1,0 +1,1462 @@
+{
+  "chapter": "isc-evaluating-soc-2-controls",
+  "cards": [
+    {
+      "question": "isc-evaluating-soc-2-controls.suitably-designed",
+      "hash": "bf3669aee645",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.suitably-designed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Judge the recipe before you judge the cook. If you follow this recipe to the letter, do you get bread? That is the design question. Whether the cook followed it on a given day is another matter.\n\nA control is well designed when doing exactly what it says, every time, would keep the company's promises to customers. \"Reasonable\" is there because nothing is ever certain. And some recipes assume that you bring an ingredient: if the customer is supposed to remove its own departed staff, the design is judged as if the customer does.",
+          "followups": [
+            "What evidence shows whether a design is suitable?",
+            "What is a design deficiency?",
+            "How do CUECs and CSOCs affect the judgment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.suitably-designed.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. promises customers that it will tell them about a data breach within 48 hours. Its control: the security manager reviews confirmed breaches at a meeting every Friday and sends the notices afterward.\n\nSuppose the meeting never misses a week. A breach confirmed on Saturday still waits six days. Perfect performance breaks the promise, so the control is **not suitably designed**.\n\nKodiak changes it: the on-duty analyst starts the notice within 4 hours of confirming a breach, on any day. If that is always done, customers hear in time. The new design is suitable, and only then does it make sense to ask whether people follow it.",
+          "followups": [
+            "Would the Friday meeting be an operating deviation?",
+            "Does the new design fix the months before the change?",
+            "What if notices depend on a vendor's alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.suitably-designed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can work hard at a control that could never have done the job. Every Friday meeting is held, the minutes are perfect, and customers still learn about a breach a week late.\n\nIf the service auditor goes straight to checking that the meetings took place, the report shows no exceptions, and customers read that as protection. Asking about the design first catches the flaw at the root. It also tells management what to change: more diligence will not help, because the staff already do exactly what the control says.",
+          "followups": [
+            "How does a design flaw affect a Type 2 opinion?",
+            "Can another control make up for a weak design?",
+            "What question separates design from operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.suitably-designed.card-plain": 1,
+        "isc-evaluating-soc-2-controls.suitably-designed.card-example": 1,
+        "isc-evaluating-soc-2-controls.suitably-designed.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.missing-evidence",
+      "hash": "0ba4ccf41d98",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.missing-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"I did it, I just didn't write it down\" may be perfectly true. The trouble is that it sounds the same when it is not true. A manager who forgot the review, or who never does it, would say exactly those words.\n\nSo an auditor treats a review with no trace as a review not shown to have happened. This is not an accusation. It only means that a person's word, alone, cannot carry an opinion that strangers will rely on. If some other trace turns up, such as an email sent during the review or a system log showing it, the auditor can look again.",
+          "followups": [
+            "What evidence could support the manager's word?",
+            "Does one missing record mean the control failed?",
+            "How would the results describe this deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.missing-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s control says that the network lead reviews new firewall rules each week. The service auditor samples 5 weeks. For four, there is a signed checklist. For the fifth, nothing. The lead says, \"I remember that week. I reviewed them on my phone.\"\n\nThe auditor asks for anything that would show it: a login to the firewall console, a message, a change made as a result. There is none, so the result reports one deviation in the 5 weeks tested.\n\nHad the console log shown the lead opening the rule list that Tuesday and removing one, the auditor would have something beyond a recollection to weigh.",
+          "followups": [
+            "What happens to a sample of five with one deviation?",
+            "How should Koala document reviews from now on?",
+            "Is the missing record a design problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.missing-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accept one unrecorded review on trust, and the test stops testing anything, because every missing record comes with an explanation. The report then says \"no exceptions noted,\" and customers believe that someone looked at their provider's access list each quarter, when perhaps nobody did.\n\nThe company loses something as well. When a former employee's account is misused and the lawyers ask whether the review was done, \"the manager says so\" is all it will have. Treating the missing record as a deviation gives it a reason to keep evidence before it needs it.",
+          "followups": [
+            "What is inquiry, and why is it weak alone?",
+            "Can a deviation still leave the criterion met?",
+            "What test procedures go beyond inquiry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.missing-evidence.card-plain": 1,
+        "isc-evaluating-soc-2-controls.missing-evidence.card-example": 1,
+        "isc-evaluating-soc-2-controls.missing-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.type-1-findings",
+      "hash": "3c74fda758fc",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.type-1-findings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Type 1 report is a photograph: on this date, here are the controls, and here is whether they look capable of doing their job. A photograph cannot show whether someone skipped a step in March. For that you need film, which is a Type 2.\n\nWhat a photograph can show is a missing lock. If a needed control is not there, or could not work, you can see it on the day. That is a design deficiency, and in a Type 1 it has only one place to go: straight into the opinion on design.",
+          "followups": [
+            "What does a Type 2 report add?",
+            "Does the auditor test anything in a Type 1?",
+            "Can a Type 1 opinion be modified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.type-1-findings.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. gets a Type 1 report as of June 30. While looking around, the service auditor learns two things.\n\nFirst, the weekly backup test was skipped in April. A Type 1 has no tests of operation, so this is not reported as an operating deviation.\n\nSecond, backups are never copied away from the main building, although Cub Co. promises to recover from a fire there. On June 30 that gap exists, and even flawless backups would burn with the building. It is a **design deficiency**, and the opinion on suitability of design is modified for the criterion it affects.",
+          "followups": [
+            "Could the skipped backup test still be relevant?",
+            "What if the backup gap were fixed by June 29?",
+            "How would a Type 2 treat both findings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.type-1-findings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers often treat a Type 1 report with no exceptions as good news. It has no exceptions because nobody looked for any: the auditor did not test whether controls worked over time. A customer that hands over payroll data on that basis may be trusting reviews that are skipped every other month.\n\nLooking for operating deviations in a Type 1 also wastes effort on questions it does not answer. The useful questions are whether anything needed is missing and whether what exists could work. A weakness there leads to a modified opinion even in a company's first report.",
+          "followups": [
+            "When is a Type 1 report still useful?",
+            "What does \"implemented as of a date\" mean?",
+            "How long a period does a Type 2 cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.type-1-findings.card-plain": 1,
+        "isc-evaluating-soc-2-controls.type-1-findings.card-example": 1,
+        "isc-evaluating-soc-2-controls.type-1-findings.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.design-deficiency-opinions",
+      "hash": "caa765bdcc6f",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.design-deficiency-opinions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a bridge was designed for bicycles, it does not matter how carefully trucks are driven across it. It was never able to carry them.\n\nThe same goes here. \"Did the control work all year?\" really means \"Did it do what was needed all year?\" A control that could not do what was needed at its best cannot have done it on any ordinary day either. So one flaw in the design answers two questions with a no, and both opinions have to say so.\n\nIt does not run the other way. A sound control that people failed to follow leaves the design opinion alone.",
+          "followups": [
+            "Which opinion does an operating deviation affect?",
+            "What if another control covers the same criterion?",
+            "When would the modified opinion be adverse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.design-deficiency-opinions.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. promises to disable a leaver's access within 24 hours. Its only control is that managers review the user list every quarter. All four reviews were done on time.\n\nThe design fails: someone who leaves the day after a review can keep access for three months. So the opinion on **design** is qualified for that criterion. The four perfect reviews do not save the opinion on **operating effectiveness**. Doing the reviews on time never removed anyone within 24 hours, so that opinion is qualified too.\n\nIf instead Polar had an automatic daily removal that broke down for a month, only the operating effectiveness opinion would be at risk.",
+          "followups": [
+            "Does the opinion on the description change too?",
+            "What would a suitable design look like here?",
+            "Would exceptions be listed for the four reviews?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.design-deficiency-opinions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the auditor modified only the design opinion. A customer would read that the control was not capable of meeting the criterion and, a few lines later, that controls operated effectively to meet it. Both cannot be true, and a hurried reader would keep the comfortable one.\n\nThat customer might leave its own safeguards off, trusting that departed staff are locked out, when for the whole year no control could have done it in time. Carrying the finding into both opinions tells the customer plainly: this was not covered, at any point in the period.",
+          "followups": [
+            "What is the effect in a Type 1 report?",
+            "Is the opinion qualified or adverse?",
+            "How does the auditor find design deficiencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.design-deficiency-opinions.card-plain": 1,
+        "isc-evaluating-soc-2-controls.design-deficiency-opinions.card-example": 1,
+        "isc-evaluating-soc-2-controls.design-deficiency-opinions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.design-vs-operation-question",
+      "hash": "99e10c41760b",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.design-vs-operation-question.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that the control had a perfect year: never late, never skipped. Is the problem still there?\n\nIf it is, the control was the wrong tool, and trying harder would not have helped. That is design. If the problem disappears, the tool was fine and somebody failed to use it. That is operation. And sometimes nothing went wrong at all: the control did what it says, and only the outcome looks strange, as when data is kept past its deletion date because a court case requires it and the procedure allows for that.",
+          "followups": [
+            "Which opinions does each type affect?",
+            "Can a cause turn a deviation into a design problem?",
+            "What if the control never had to operate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.design-vs-operation-question.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. promises to review every new administrator account within one day. Apply the question to three findings:\n\n- The reviewer checks a weekly list. Even if it is always checked, a review can come seven days late. **Design deficiency.**\n- The list now runs daily, but the reviewer was on leave for two weeks and nobody stepped in. A perfect run would have met the promise. **Operating deviation.**\n- One account was reviewed the same day and approved, though it looked odd: it belonged to an outside auditor. The control did its job. **Neither.**",
+          "followups": [
+            "What if no backup reviewer is ever assigned?",
+            "How would the two-week gap be reported?",
+            "Which finding also hurts the design opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.design-vs-operation-question.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The answer decides what gets repaired and what customers are told. Call a design flaw a deviation, and management sends a reminder to staff who were already doing everything asked of them. The gap stays open, and the opinion on design goes out clean when it should not.\n\nCall a deviation a design flaw, and the company tears up a sound control because one person was on vacation, while customers are told that the control could never have worked. In both cases the reader of the report ends up worrying about the wrong thing.",
+          "followups": [
+            "Why must a deviation be investigated before classifying it?",
+            "What are common signs of a design deficiency?",
+            "Is a missing control always a design deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.design-vs-operation-question.card-plain": 1,
+        "isc-evaluating-soc-2-controls.design-vs-operation-question.card-example": 1,
+        "isc-evaluating-soc-2-controls.design-vs-operation-question.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.too-slow-control",
+      "hash": "8e547583a691",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.too-slow-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot fix what you have not noticed. If a serious flaw appears the day after a scan, a monthly scan will not see it for about four weeks, and the promise was to have it fixed in one.\n\nNobody was careless: every scan ran on the day it should have. That is what makes this confusing, because a perfect attendance record looks like a control that works. But the timetable itself is wrong. The company would need to look far more often, or have another way of hearing about new flaws, to have any hope of keeping a seven-day promise.",
+          "followups": [
+            "How often would the scan have to run?",
+            "Which opinions does this affect in a Type 2?",
+            "Could another control make up for the monthly scan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.too-slow-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. promises clients that it will spot and correct failed payroll uploads by the next morning. Its only check is a report that a supervisor reads each Friday. The supervisor has read it every Friday all year.\n\nAn upload that fails on Monday is found four days later. Ask the deciding question: if this worked perfectly every time, would it meet the promise? No. It is a **design deficiency**, and there is no deviation to report, since not one Friday was missed.\n\nIf the report were read every morning and the supervisor skipped a Tuesday, the answer would turn around: good design, one operating deviation.",
+          "followups": [
+            "What would the results say about the Friday reviews?",
+            "How could Bear Co. redesign the check?",
+            "Would a client complaint reveal this problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.too-slow-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tests of operation will not catch this one. The auditor samples the scans, finds each of them, and writes \"no exceptions noted.\" Unless someone compares the timetable with the promise, customers are told that flaws are handled in seven days while attackers may have a month.\n\nAttackers tend to use a new flaw soon after it becomes known, so those extra weeks are when customers' data is most exposed. And management, looking at a year of green check boxes, has no idea that it has been breaking its commitment all along.",
+          "followups": [
+            "Why does \"no exceptions noted\" not prove a criterion is met?",
+            "What other design flaws look like good performance?",
+            "Must the description disclose incidents this gap caused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.too-slow-control.card-plain": 1,
+        "isc-evaluating-soc-2-controls.too-slow-control.card-example": 1,
+        "isc-evaluating-soc-2-controls.too-slow-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.shared-cause-deviations",
+      "hash": "7aca125a0506",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.shared-cause-deviations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The access removal process waits for a message from HR. Contractors are not handled by HR, so no message ever comes. The people running the process did nothing wrong: they acted on every message they received.\n\nAt first glance it looks like a string of slips, because one contractor kept access, then another, then a third. Look closer, and it is the same hole each time. More care would not close it. Someone has to build a way for the news of a contractor's exit to reach the process. A problem that is built in is a problem of design.",
+          "followups": [
+            "What if only one contractor had been missed?",
+            "How could the process be redesigned?",
+            "Which opinions would this finding affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.shared-cause-deviations.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries deletes a customer's data when the billing system marks the account as closed. The service auditor finds 4 old customers whose data is still there. Four deviations?\n\nIt looks into the cause. All four were on free trials, and trial accounts never enter the billing system, so nothing ever tells the deletion job that they ended. Every trial customer who leaves will be missed in the same way.\n\nThe finding is a **design deficiency**. If the cause had been that the job crashed on one night in May, and the four accounts all closed that day, the design would be sound and these would be operating deviations.",
+          "followups": [
+            "Are the four customers still mentioned in the results?",
+            "Is a crash on one night isolated or systematic?",
+            "How should the auditor find other affected customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.shared-cause-deviations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Contractors often have the same access as employees and leave more often. If each one who kept access is written up as a separate slip, the company disables those three accounts, promises to be more careful, and goes on missing every contractor who leaves next year.\n\nCustomers are misled as well. \"3 deviations noted\" sounds like human error in a process that works. The truth is that a whole group of people was never covered, and any of them could still log in. Asking why, before choosing the label, is what brings that out.",
+          "followups": [
+            "What does investigating the cause involve?",
+            "Does a design deficiency also change the operating opinion?",
+            "What other groups do such processes often miss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.shared-cause-deviations.card-plain": 1,
+        "isc-evaluating-soc-2-controls.shared-cause-deviations.card-example": 1,
+        "isc-evaluating-soc-2-controls.shared-cause-deviations.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.control-never-operated",
+      "hash": "2535503383fc",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.control-never-operated.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sprinkler system in a building that had no fire this year neither failed nor proved itself. It simply was not called on. Saying \"the sprinklers worked perfectly\" would be untrue, even though nothing bad happened.\n\nSo the report says just that: there were no emergencies, so we could not see this control in action. Readers can take from that what they like. And since \"there were no emergencies\" is a convenient thing for a manager to say, the auditor checks the system's own records for the whole year before repeating it.",
+          "followups": [
+            "Can the design of such a control still be evaluated?",
+            "How would the auditor confirm no emergencies occurred?",
+            "Is an untested control a deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.control-never-operated.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s description says that when a customer reports a lost device, support blocks it within one hour. The support manager says that nobody reported one all year.\n\nThe service auditor searches all 2,300 support tickets for words such as \"lost,\" \"stolen,\" and \"device,\" and compares the blocked-device log with the tickets. Nothing turns up. The result reads: \"No lost devices were reported during the period. Therefore, the operating effectiveness of this control was not tested.\"\n\nIf the search had found one lost laptop, the control would have been called on after all, and the auditor would have tested what happened with it.",
+          "followups": [
+            "What if the lost laptop had never been blocked?",
+            "Is this a design deficiency?",
+            "How can the auditor evaluate the design here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.control-never-operated.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"No exceptions noted\" would tell a customer that the emergency path was tested and held up. It might then skip asking how the provider handles a rushed fix at 2 a.m., the moment when mistakes are likeliest. The first real emergency would also be the first time that anyone found out whether the control works.\n\nTaking management's word is the other trap. If three emergency changes were pushed through with nobody's approval, \"there weren't any\" is just what the person responsible would say, and customers would read that nothing of the kind took place.",
+          "followups": [
+            "Which system records could contradict management?",
+            "What other controls act only when an event happens?",
+            "How is this different from missing evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.control-never-operated.card-plain": 1,
+        "isc-evaluating-soc-2-controls.control-never-operated.card-example": 1,
+        "isc-evaluating-soc-2-controls.control-never-operated.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.customer-skipped-its-cuec",
+      "hash": "25a453fcf007",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.customer-skipped-its-cuec.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The provider and the customer each have jobs to do, and the report is about the provider's jobs. When a customer does not do its own, that is a problem for the customer. It says nothing about whether the provider built good controls or followed them.\n\nThe report even says so ahead of time: our opinion assumes that customers do their part. It can hardly count against the provider that one of them did not. What the provider did owe its customers was a clear statement of what they had to do.",
+          "followups": [
+            "How does the opinion mention CUECs?",
+            "What if the description never listed the CUEC?",
+            "Who checks whether customers perform CUECs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.customer-skipped-its-cuec.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s description lists as a CUEC that customers approve their own new users. One customer, Cub Co., lets an intern approve everyone without looking, and a stranger gets an account.\n\nIn Polar's examination this is **neither** a design deficiency nor a deviation. Polar's controls created the account exactly as designed, on an approval that Cub Co. gave.\n\nIt would be different if Polar's system had created accounts with no approval at all. That would be Polar's own control failing. And it would be different again if Polar had never told customers that approval was their job: then a needed CUEC would be missing from the description.",
+          "followups": [
+            "What should Cub Co.'s own auditor make of this?",
+            "Is this an incident Polar must disclose?",
+            "How is a carved-out vendor's failure treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.customer-skipped-its-cuec.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many customers receive a clean report and file it, believing that the provider has security handled. The CUEC list is where the report says otherwise: this part is yours. A customer that skips it can suffer a break-in while its provider's report stays spotless, and it cannot point to that report as proof that it was protected.\n\nFor the service auditor, writing up a customer's lapse as the provider's failure would tell thousands of other customers that something is wrong with the service when nothing is.",
+          "followups": [
+            "How should a customer work through the CUEC list?",
+            "What makes a customer duty a CUEC?",
+            "Why does suitable design assume CUECs are performed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.customer-skipped-its-cuec.card-plain": 1,
+        "isc-evaluating-soc-2-controls.customer-skipped-its-cuec.card-example": 1,
+        "isc-evaluating-soc-2-controls.customer-skipped-its-cuec.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.backups-in-the-same-region",
+      "hash": "096b9d7aa6d4",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.backups-in-the-same-region.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Keeping your spare house key inside the house is fine until you are locked out. These backups are the same: good copies, faithfully made, stored in the one place that will be gone when they are needed.\n\nThe promise was specifically about losing the whole region. In that event the live system and its copies disappear together, and there is nothing to restore from, in four hours or in four days. No amount of care in making the backups changes where they are. That is why the finding is about the design rather than about how the work was done.",
+          "followups": [
+            "Would copying backups to another region be enough?",
+            "Does it matter that no region has failed?",
+            "How is this finding reported in a Type 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.backups-in-the-same-region.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. promises to keep its service running through a power failure at its office. It has a generator, tested every month without a miss. The generator is wired to the lights and the elevators, but not to the server room.\n\nSuppose every monthly test is perfect. When the power fails, the servers still stop. The control could not keep the promise even at its best, so it is a **design deficiency**, and the spotless test record does not help.\n\nIf the generator were wired to the servers and two monthly tests had been skipped, the design would be suitable and the skipped tests would be operating deviations.",
+          "followups": [
+            "What would two skipped monthly tests mean for the conclusion?",
+            "Which risks should Koala's design have started from?",
+            "Can a battery system count as another control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.backups-in-the-same-region.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Regional outages are rare, which is why this gap can sit unnoticed for years. Every daily backup succeeds, every dashboard is green, and management sincerely believes that it can recover.\n\nThen a region goes down. Customers who planned for four hours without the service wait for days, and some data may never come back. A business that relied on the promise did not arrange its own copy. The auditor who asked \"where are the backups when the thing we fear happens?\" could have raised it while it was still a cheap change of settings.",
+          "followups": [
+            "Why do successful backup logs not reveal this?",
+            "Which opinions are modified in a Type 2 report?",
+            "What does criterion A1.2 cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.backups-in-the-same-region.card-plain": 1,
+        "isc-evaluating-soc-2-controls.backups-in-the-same-region.card-example": 1,
+        "isc-evaluating-soc-2-controls.backups-in-the-same-region.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.fraud-deviation",
+      "hash": "5a29f3bed19b",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.fraud-deviation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A forgotten review tells you about one review. A faked review tells you about the person who faked it, and about everything else that person touched.\n\nAn honest slip can be measured: how many, how often, why. Fraud breaks that logic, because someone was working to keep it from being seen. So the auditor steps back and asks bigger questions. Is the description itself honest? Were other controls built or run by the same people? Did somebody know how to get around them? The one bad item is counted, but it also changes how much the auditor believes about the rest.",
+          "followups": [
+            "How does this affect management's written representations?",
+            "Would the fraud have to be disclosed as an incident?",
+            "Can a fraud deviation be isolated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.fraud-deviation.card-example.v1",
+          "preset": "card-example",
+          "text": "The service auditor at Kodiak Co. samples 25 daily backup checks. One checklist is signed for a day when, according to the door system, the operator who signed it was not in the building. Kodiak admits that the operator filled in several checklists at once at the end of the month.\n\nHad the operator simply missed a day, that would be one deviation with a known cause. Here the auditor counts the deviation, looks for every checklist the operator signed, and then **reassesses the risks**: does the description overstate how carefully backups are watched, and could the operator's other duties be faked too?",
+          "followups": [
+            "Would extending the sample be enough here?",
+            "What evidence is hard for the operator to fake?",
+            "How would the results describe this checklist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.fraud-deviation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The plan for testing was built on certain beliefs about risk: that records are made by people telling the truth, for instance. Fraud shows that at least one of those beliefs was false. An auditor who records \"1 deviation in 25\" and moves on is still working from the old beliefs.\n\nWhat slips past then is usually larger than what was caught. The operator who forged one checklist may have hidden a month without backups, and customers would find that out on the day they needed a restore, holding a report that mentioned a single exception.",
+          "followups": [
+            "How does fraud change the evidence the auditor seeks?",
+            "Are all deviations investigated for cause?",
+            "What if senior management took part in the fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.fraud-deviation.card-plain": 1,
+        "isc-evaluating-soc-2-controls.fraud-deviation.card-example": 1,
+        "isc-evaluating-soc-2-controls.fraud-deviation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.isolated-vs-systematic",
+      "hash": "8725bdc09f24",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You find one bad apple. Was it dropped on the way in, or does this whole crate sit under a leak?\n\nIf it was dropped, check a few more. When they are all good, you can believe that it was a one-off. If there is a leak, picking more apples at random is pointless: you already know that everything under it is spoiled. What you need is a list of the crates that sat there.\n\nThat is the choice here. A one-time cause calls for a wider sample. A cause that keeps acting calls for finding everything it reached.",
+          "followups": [
+            "What clues suggest a systematic cause?",
+            "How many more items are usually tested?",
+            "Can one deviation be systematic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-example.v1",
+          "preset": "card-example",
+          "text": "Two deviations turn up in Bear Co.'s tests.\n\n**First:** one of 25 sampled changes was released without approval, because an engineer clicked the wrong ticket. The auditor tests 15 more changes, finds nothing, and evaluates all 40 together. The cause looks isolated.\n\n**Second:** one of 25 sampled leavers kept access, because an update on March 3 broke the link between HR and the login system until March 20. Testing 15 more leavers from all over the year would show little. The auditor lists **everyone who left from March 3 to 20** and checks each one.",
+          "followups": [
+            "What if the wider sample finds a second error?",
+            "How are the March leavers reported in the results?",
+            "Does fixing the link in March remove the deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong next step hides the size of the damage. If a broken link let 60 people keep access, and the auditor treats the one it found as bad luck, 15 more random items may well miss all the others. The report shows one exception, and customers never learn that 60 outsiders could still sign in.\n\nThe reverse mistake costs money for nothing: hunting through a year of records for a pattern behind a single mistaken click. Knowing the cause first tells the auditor where looking is worthwhile.",
+          "followups": [
+            "How does the auditor corroborate the stated cause?",
+            "When does a shared cause become a design deficiency?",
+            "What is the tolerable rate of deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-plain": 1,
+        "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-example": 1,
+        "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.clustered-deviations",
+      "hash": "74145815b4be",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.clustered-deviations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If three people in different cities catch a cold in different months, that is chance. If three people in the same office fall ill in the same week, you look at the office.\n\nRandom mistakes scatter. When they bunch up in one place and one month, something was going on there: a new employee who was never trained, a system that was down, a supervisor on leave. Whatever it was probably affected items that the sample did not pick too. So the auditor goes to that place and that month and looks at all of them.",
+          "followups": [
+            "What does the auditor test once a cluster appears?",
+            "Could a cluster happen by chance?",
+            "Can deviations also cluster around one employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.clustered-deviations.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs support centers in Dallas, Leeds, and Osaka. The service auditor tests 25 of the year's password resets and finds 3 where the caller's identity was not confirmed. All 3 are from Leeds, in September.\n\nAsked about it, Leeds says that its identity-check screen was broken for part of September, so agents skipped the step. The cause is **systematic**. Rather than draw more resets from three cities and twelve months, the auditor pulls every Leeds reset from the weeks when the screen was down.\n\nHad the 3 been spread over three centers and three months, each would have needed its own explanation.",
+          "followups": [
+            "How would the auditor confirm when the screen was broken?",
+            "Is the finding design or operation?",
+            "How would the results describe the Leeds resets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.clustered-deviations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Looked at only as a rate, 3 in 25 says \"this control is weak everywhere,\" which may be false. Looked at as a pattern, it says \"this control collapsed in one place for one month,\" which is more accurate and more alarming for the customers served there.\n\nMissing the pattern hurts in both directions. Customers of the sound locations are frightened for no reason, and the customers of the bad one are not told that nearly every reset that month went unchecked. Management, without the pattern, sends a general reminder and never finds the broken screen.",
+          "followups": [
+            "When would more random sampling help?",
+            "What other patterns should an auditor look for?",
+            "How does the cause affect the conclusion on the criterion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.clustered-deviations.card-plain": 1,
+        "isc-evaluating-soc-2-controls.clustered-deviations.card-example": 1,
+        "isc-evaluating-soc-2-controls.clustered-deviations.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.relying-on-another-control",
+      "hash": "a6977b7329ac",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.relying-on-another-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When one control fails, the company may point to a second one that covers the same risk. That can be fair, but the auditor asks three things about it first.\n\nWere readers told about it? If not, it is not part of what the report covers, so it has to be in the description. Did it work? Someone has to have tested it. And would it have caught the problem soon enough? Discovering in April that someone kept access from January is useful, but it does not keep a promise measured in hours. If any answer is no, the first control's failure stands alone.",
+          "followups": [
+            "What is a redundant control?",
+            "Is the first control's failure still reported?",
+            "What if the second control is not in the description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.relying-on-another-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. promises to detect a failed payment file by 8 a.m. the next day. The nightly check that should do it failed in testing. Cub Co. offers three substitutes:\n\n- An operator who \"usually notices\" problems. It is **not in the description**.\n- A monthly reconciliation, described and tested. It is **weeks too late**.\n- An automatic alert at 6 a.m. for any file that has not been processed, described, tested, and effective all period.\n\nOnly the alert meets all three conditions, and because of it the criterion can still be met. The failure of the nightly check is reported in the results either way.",
+          "followups": [
+            "Could the operator's habit be added to the description?",
+            "What opinion results if the alert had also failed?",
+            "How would the auditor test the alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.relying-on-another-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After a failure, there is always someone who says, \"But we would have caught it anyway.\" Sometimes that is true. More often the backup check was informal, never tested, or months too late.\n\nIf the auditor accepts it, the opinion rests on a safeguard that readers were never told about and nobody examined. A customer whose dismissed bookkeeper downloaded files in January gets little comfort from a review in March that finally removed the account. The three conditions separate a real second line of defense from a hopeful story.",
+          "followups": [
+            "What does compensating mean here?",
+            "How does timing relate to the commitment?",
+            "Can several weak controls together meet a criterion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.relying-on-another-control.card-plain": 1,
+        "isc-evaluating-soc-2-controls.relying-on-another-control.card-example": 1,
+        "isc-evaluating-soc-2-controls.relying-on-another-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.no-harm-done",
+      "hash": "34e0da8b49e9",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you drive home with your eyes closed and nothing happens, you were lucky, not safe. The promise was that access would be removed on time. It was not. That nobody used the old accounts this year is good news, but it is not something the control achieved.\n\nThe auditor is asking whether customers can count on the control. A run of luck says nothing about that. How often it failed, how powerful the accounts were, and how long they stayed open say a great deal.",
+          "followups": [
+            "What is the tolerable rate of deviation?",
+            "Does privileged access make the finding worse?",
+            "Could another control still meet the criterion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. promises to encrypt every laptop. The service auditor tests 25 and finds 4 that are not encrypted, all belonging to engineers with copies of customers' files. None of the 4 was lost or stolen, and Koala's manager says, \"So there's no issue.\"\n\n4 of 25 is 16%, far above what the auditor planned to tolerate. The laptops held sensitive data, and three had been unencrypted for most of the year. The control did not operate effectively. Unless another tested control protects those files, the criterion is not met, whether or not a thief ever came along.",
+          "followups": [
+            "What would the results say about the four laptops?",
+            "Would one unencrypted laptop change the conclusion?",
+            "Does encrypting them now fix the finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A report is used to decide about the future: should we keep our data here next year? If findings were excused because nothing bad came of them, a provider with careless access removal would look the same as one with careful removal, right up to the day an old account is used.\n\nThen it is too late for the customers whose files were taken, and the report they relied on will have said that the criterion was met. \"No harm\" also tends to mean \"no harm that we know of,\" since a stolen password leaves few traces when nobody is looking.",
+          "followups": [
+            "When would harm to customers have to be disclosed?",
+            "Where may management give its view of the matter?",
+            "What qualitative factors count besides the rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.no-harm-done.card-plain": 1,
+        "isc-evaluating-soc-2-controls.no-harm-done.card-example": 1,
+        "isc-evaluating-soc-2-controls.no-harm-done.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.deviation-outside-the-sample",
+      "hash": "6523a7eb5318",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.deviation-outside-the-sample.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You taste one spoonful of soup and it is fine. Then the cook tells you that a fork fell into the pot. The good spoonful does not make the fork go away.\n\nA sample is a way of guessing about what you have not seen. Once you know about a failure, there is no need to guess about that one. How you learned of it, whether from your own test, an internal report, or a customer's complaint, makes no difference to the fact that the control failed. It gets looked into, weighed, and reported like any other.",
+          "followups": [
+            "What other sources can reveal known failures?",
+            "Does the auditor add the three to the sample's rate?",
+            "How are such deviations described in the results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.deviation-outside-the-sample.card-example.v1",
+          "preset": "card-example",
+          "text": "The service auditor tests 25 of Grizzly Inc.'s data deletions, and all were done on time. It also reads the year's customer complaints. In one, a former customer writes that its files were still online five months after the contract ended, and Grizzly's reply admits it.\n\nThat is a known deviation. The auditor asks why it happened and learns that deletions requested by phone were not being logged. Now it wants to see every phone request, not 15 more random ones.\n\nThe results report the clean sample of 25, the late deletion, and the fact that it came to light through a complaint.",
+          "followups": [
+            "Is the phone request problem design or operation?",
+            "What if Grizzly disputes the complaint?",
+            "Would the population of deletions be complete here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.deviation-outside-the-sample.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sample of 25 from hundreds of items can easily miss a handful of failures. That is expected and nobody's fault. Ignoring failures that are already known is another matter: the report would say \"no exceptions noted\" while a document in the auditor's own files says otherwise.\n\nA customer who later sees the internal audit report would ask, fairly, why the CPA said nothing. It would also teach companies to keep quiet about what their own auditors find, when those findings are often the first sign of a broken process.",
+          "followups": [
+            "What can a clean sample of 25 really show?",
+            "How does the auditor use internal audit's reports?",
+            "Can the criterion still be met with three known failures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.deviation-outside-the-sample.card-plain": 1,
+        "isc-evaluating-soc-2-controls.deviation-outside-the-sample.card-example": 1,
+        "isc-evaluating-soc-2-controls.deviation-outside-the-sample.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.sample-size-factors",
+      "hash": "eb21bde7c148",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.sample-size-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor wants to look at enough items to be confident about the ones it never sees. Three things raise that number.\n\nIf it can accept very few failures, it needs more items to show that the real rate is that low. If it already expects a few failures, it needs more items to tell \"a few\" from \"too many.\" And a control that runs all day long leaves far more unseen items than one that runs four times a year, so a glance or two will not represent it.\n\nThe limits are chosen before looking, because a limit picked afterward tends to be whatever makes the result acceptable.",
+          "followups": [
+            "What is the difference between tolerable and expected rate?",
+            "How many items suit a daily control?",
+            "What happens if a sample finds one deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.sample-size-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "The service auditor plans tests of two controls at Bear Co.\n\nA supervisor signs off a tax table update **four times a year**. The firm's method calls for 2 items.\n\nClerks verify callers' identities **hundreds of times a day**. The method calls for 25.\n\nThen it learns that the identity check protects bank account changes, so it lowers the rate of failure it is willing to accept. It also hears that a few checks were skipped last spring, so it expects some deviations. Each fact on its own would push the second sample **above** 25, and it sets the larger number before pulling a single call record.",
+          "followups": [
+            "Why can the quarterly sample be so small?",
+            "Does every firm use the same sample sizes?",
+            "How many items suit a weekly control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.sample-size-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sample that is too small gives a comforting answer that means little. If a control really fails 10% of the time, 5 items will often come back clean, and customers are told that it works. With 25 items, a control that bad would come back clean only about 7% of the time.\n\nSetting the rates in advance guards against another problem. An auditor who finds 2 failures and then decides that 2 was acceptable all along has not tested anything. The customer who relies on the opinion has no way to see that the bar was moved.",
+          "followups": [
+            "What does a clean sample of 25 show?",
+            "Why test samples rather than every item?",
+            "Do last year's results reduce the sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.sample-size-factors.card-plain": 1,
+        "isc-evaluating-soc-2-controls.sample-size-factors.card-example": 1,
+        "isc-evaluating-soc-2-controls.sample-size-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.missed-quarterly-control",
+      "hash": "724b2fc4df4f",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.missed-quarterly-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A control that runs only four times a year gets four chances. Miss one, and a quarter of the year went by without it. That is not a small slip, the way one missed day out of 250 might be.\n\nThe sample shows the same thing. With 2 items tested and 1 missed, half of what the auditor looked at failed, and there are not enough other items to show that the miss was a rare exception. So the conclusion comes at once. The question then becomes whether some other control was covering the risk during that quarter.",
+          "followups": [
+            "What would let the criterion still be met?",
+            "Could the auditor just test the other two quarters?",
+            "How is a daily control with one miss treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.missed-quarterly-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. tests its recovery plan once each quarter. The service auditor picks the first and third quarters. The third-quarter test was canceled because of a product launch.\n\nOne miss out of 2 means that the control **did not operate effectively**. The results report the canceled test.\n\nNext, the auditor asks what else addresses recovery. Polar also restores a full copy of its system in a separate location every week, and that control is in the description, was tested, and had no deviations. If it shows in time that recovery works, the criterion may still be met. If the quarterly test were the only control, it would not be.",
+          "followups": [
+            "How many weekly restores would the auditor test?",
+            "Does the reason for canceling matter?",
+            "What would the results entry say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.missed-quarterly-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Quarterly and annual controls tend to be the broad safety nets: access reviews, recovery tests, vendor reviews. When one is skipped, whatever it would have caught stays in place for three more months. A dismissed contractor's account that a June review would have removed is still open in September.\n\nSomeone used to daily controls may think \"one miss, probably fine, take a few more.\" There are no more to take. Treating the miss lightly would leave customers believing that a check happened all year when for a full quarter nobody looked.",
+          "followups": [
+            "Why does a monthly control follow the same rule?",
+            "Can a compensating control rescue the criterion?",
+            "Is a late quarterly review a deviation too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.missed-quarterly-control.card-plain": 1,
+        "isc-evaluating-soc-2-controls.missed-quarterly-control.card-example": 1,
+        "isc-evaluating-soc-2-controls.missed-quarterly-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.extended-sample-rate",
+      "hash": "b0b120068b94",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You do not get to throw away the first batch because it had a bad one in it. All the items you looked at count together: 50 seen, 1 wrong, so 2%.\n\nThe extra 20 were there to answer a question. Was the failure a one-off, or the first of many? Since nothing else turned up, a one-off is believable, and the control may well be judged effective. The one failure still happened, though, so readers are told about it. \"It worked well enough\" and \"it never failed\" are different statements.",
+          "followups": [
+            "What if the extra items had shown another deviation?",
+            "When is extending the sample not useful?",
+            "Why must the deviation still be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count everything tested.** The second batch is added to the first, not used instead of it: 30 + 20 = 50 items.\n2. **Count every deviation.** 1 in the first batch and 0 in the second: 1 + 0 = 1.\n3. **Divide.** 1 ÷ 50 = **2%**.\n4. **Compare and report.** The service auditor weighs the 2% against the tolerable rate. Even if the control passes, the results say that 1 deviation was found in 50 items tested.\n\nTwo slips are common. One is to report 0 ÷ 20 = 0%, as if the clean batch replaced the first. The other is to stop at 1 ÷ 30 = 3.3%, which ignores the evidence that the extension added.",
+          "followups": [
+            "What would two deviations in 50 mean?",
+            "Would a systematic cause change this approach?",
+            "How should the results entry be worded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a second sample could replace the first, an auditor could keep drawing batches until one came back clean. Any control would pass eventually, and the customers reading \"no exceptions noted\" would never know how many tries it took.\n\nCombining the batches keeps the record honest. So does reporting the deviation even at 2%. The one item might be a change that affected a particular customer, or an account with wide access. The auditor cannot know which reader will care, so the reader gets the count and can ask.",
+          "followups": [
+            "Who decides what rate is tolerable?",
+            "Can the opinion be unmodified with this deviation?",
+            "Why must the cause be isolated before extending?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.extended-sample-rate.card-plain": 1,
+        "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps": 1,
+        "isc-evaluating-soc-2-controls.extended-sample-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.prior-year-evidence",
+      "hash": "9f88b4e2e2dd",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.prior-year-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Passing last year's driving test does not show that you stopped at every red light this year. People leave, systems are replaced, and a careful manager is followed by a hurried one.\n\nA Type 2 report makes a claim about a particular stretch of time: during these months, the controls worked. Only evidence from those months can support it. What the auditor learned last year is still useful for knowing how the system works and where to look, but it cannot stand in for even one of this year's test items.",
+          "followups": [
+            "Does last year's knowledge help with planning?",
+            "What if the control has not changed at all?",
+            "How are items spread across this year's period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.prior-year-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s service auditor tested 25 daily backup checks last year and found nothing wrong. This year, Kodiak's finance director suggests testing 10: \"You already know they work.\"\n\nThe auditor tests 25 from this year's period. In March, it turns out, the engineer who ran the checks left, and nobody was assigned for three weeks. 2 of the 25 days selected fall in that gap.\n\nLast year's clean result was true, and it said nothing about March. With only 10 items, the auditor would have been less likely to pick a day from the gap, and Kodiak's customers might never have heard of it.",
+          "followups": [
+            "What does the auditor do about the three-week gap?",
+            "What do two deviations in 25 suggest?",
+            "Can automated controls be tested with fewer items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.prior-year-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clean results create pressure to look less closely the next time, from the client who pays the fee and from the auditor who is short of time. Year after year, the sample would shrink, and the report would still say that the controls operated effectively \"throughout the period.\"\n\nCustomers read those words literally. They renew, they send more data, and they compare the report with those of other providers that were tested in full. If the control lapsed this spring, they are the ones exposed, while the report rests partly on tests of a year that is over.",
+          "followups": [
+            "What sets the sample size, if not last year's results?",
+            "Can internal audit's work this year reduce testing?",
+            "Why must the sample span the whole period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.prior-year-evidence.card-plain": 1,
+        "isc-evaluating-soc-2-controls.prior-year-evidence.card-example": 1,
+        "isc-evaluating-soc-2-controls.prior-year-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.test-of-one",
+      "hash": "a47773bf1b3a",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.test-of-one.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A person gets tired, distracted, or sick, so you check their work on many days. A computer setting does the same thing every time. Check it once and you have seen how it always behaves, as long as nobody has altered it since, or before.\n\nThat condition carries all the weight. The one test tells you about today. The locks around the software, meaning who can change it and whether changes are reviewed, tell you that today is like every other day of the year. Without them, one test is one test.",
+          "followups": [
+            "Which controls count as general IT controls?",
+            "Does the auditor test one item per condition?",
+            "What if a change was made properly during the period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.test-of-one.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s system locks an account after five wrong passwords. The service auditor tries it: four wrong attempts, still open; a fifth, locked. It does not repeat this 25 times.\n\nTo stretch that result over the year, it tests two other things. Were changes to the login settings approved and tested before going live? Could only the three authorized administrators make them? Both hold for the whole period, so the lockout tested in October is the lockout that ran in February.\n\nIf the rule also covered a second case, such as blocking logins from closed accounts, that would need its own single test.",
+          "followups": [
+            "What if one administrator should not have had access?",
+            "How would a manual lockout control be tested?",
+            "Where are deviations in change controls reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.test-of-one.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Testing one item instead of 25 saves real effort, and it is sound only under this condition. Skip the condition, and the report may promise a year of protection on the strength of a few minutes in October.\n\nSay an administrator turned the lockout off in April to stop complaints and turned it back on in September. The October test passes. For five months, anyone could guess passwords without limit, and customers read \"no exceptions noted.\" Checking who can change settings, and whether changes are approved, is how that comes to light.",
+          "followups": [
+            "What evidence is needed if general controls failed?",
+            "Would the April change be an operating deviation?",
+            "Why are manual controls tested with larger samples?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.test-of-one.card-plain": 1,
+        "isc-evaluating-soc-2-controls.test-of-one.card-example": 1,
+        "isc-evaluating-soc-2-controls.test-of-one.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.test-of-one-falls-short",
+      "hash": "4bc22415375d",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You check a thermostat today and it reads 68. If it is in a locked box, you can believe that it was 68 all winter. If anybody passing by could turn the dial, today's reading tells you about today.\n\nFailed general IT controls are the unlocked box. The software might have been the same all year, or somebody might have changed it and changed it back. The auditor does not have to assume the worst, but it needs something that speaks for the other days, such as a tamper-proof record of every turn of the dial, or readings taken throughout the winter.",
+          "followups": [
+            "What makes a change record reliable enough?",
+            "Is the automated control itself reported as deviating?",
+            "What are examples of general IT control failures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s payroll system rejects any timesheet over 80 hours. The service auditor's one test, in November, works. But its tests of change management show that 4 of 25 program changes went live without approval, so nobody can say that the limit was not altered at some point.\n\nThe auditor gets the system's own history of that setting. It shows one entry: 80 hours, set two years ago, never touched. It also confirms that administrators cannot edit the history.\n\nNow there is evidence for the whole period. The 4 unapproved changes are still reported, under the **change management** control, not as a failure of the 80-hour limit.",
+          "followups": [
+            "What if there were no history of the setting?",
+            "Does the criterion on changes fail here?",
+            "Could the auditor test the limit at several dates instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single passing test feels convincing, especially when the control is a computer rule that \"can't make mistakes.\" If anyone could have edited the rule, the comfort is false. Clients would be told that oversized timesheets were blocked all year, when the block may have been lifted for the summer and false hours paid out.\n\nThe opposite reaction, writing off every automated control because change management failed, is wasteful and unfair. One look at the setting's change record may answer the question. The point is to get evidence about the other days, whichever way it comes out.",
+          "followups": [
+            "Which criteria cover changes and access?",
+            "What if the change record shows a two-week change?",
+            "When does a test of one speak for the period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-plain": 1,
+        "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-example": 1,
+        "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.population-completeness",
+      "hash": "8e8bba66b155",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.population-completeness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you want to know whether the guest list missed anyone, you do not read the guest list. Everyone on it is, by definition, on it. You stand at the door, look at who actually came, and check each of them against the list.\n\nPayroll plays the part of the door. It knows who stopped being paid, whatever HR's list says. Take the names from payroll and look for them on the termination list. A name that is missing is someone whose access may never have been removed, and whom no sample from the list could have turned up.",
+          "followups": [
+            "What does tracing from the list to payroll show?",
+            "What makes a source independent?",
+            "What if payroll itself leaves out contractors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.population-completeness.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries gives the service auditor a list of 212 security incidents for the year. Before choosing any, the auditor wants to know whether it is all of them.\n\nPicking incidents from the list and finding their tickets would only show that the listed ones are real. So it goes the other way: it takes 30 alerts marked \"confirmed\" in the monitoring tool, a separate system, and looks for each on the list. Two are missing.\n\nNow the question is why they were left out and how many others were. A clean sample from the 212 would have said nothing about either.",
+          "followups": [
+            "What should the auditor do about the two missing incidents?",
+            "Could the missing incidents also affect the description?",
+            "How else can a system-made list be checked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.population-completeness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The items that are missing from a list are often the ones that went wrong. The employee whose departure HR never recorded is the employee whose access never got removed. Test 25 names from HR's list, and all 25 pass, because for them the process worked.\n\nThe report then assures customers that leavers lose their access promptly, while a former administrator still signs in. An incomplete list makes the sample look better than reality, and nothing in the test results hints at it. The few minutes spent comparing with payroll are what give the other 25 tests their meaning.",
+          "followups": [
+            "What are the query's filters, and why check them?",
+            "Does this apply to reports that a control relies on?",
+            "Is an incomplete list itself a control problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.population-completeness.card-plain": 1,
+        "isc-evaluating-soc-2-controls.population-completeness.card-example": 1,
+        "isc-evaluating-soc-2-controls.population-completeness.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.management-selected-items",
+      "hash": "dbd01dc56f73",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.management-selected-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask people for an example of their work, and they hand you a good one. That need not be dishonest. Everyone reaches for the example that is tidy, complete, and close at hand.\n\nA sample is supposed to speak for all the items nobody looked at. It can do that only if every item had a chance to be picked, including the embarrassing ones, and if nobody could prepare the chosen ones in advance. So the auditor does the picking. Management's job is to hand over the full list and then produce whatever is asked for.",
+          "followups": [
+            "What selection methods may the auditor use?",
+            "Can management at least suggest risky items?",
+            "How does the auditor know the list is complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.management-selected-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. made 900 system changes this year. To save time, its IT manager hands the service auditor a folder of 25 change tickets, \"a good cross-section.\" All 25 are approved and tested.\n\nThe auditor thanks the manager and sets the folder aside. It takes the full list of 900, starts at a random number, and picks every 36th change, which gives 25 spread from January to December. Two of them have no approval on file.\n\nNeither of the two was in the folder. The manager had simply pulled tickets that were easy to find, and the unapproved ones were hard to find for a reason.",
+          "followups": [
+            "What if the two tickets turn up a week later?",
+            "Why must the selection span the whole year?",
+            "Would testing all 900 changes be better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.management-selected-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If management picks, the test measures management's filing, not the control. Twenty-five perfect items can sit on top of a hundred bad ones, and the report would say \"no exceptions noted\" about all of them.\n\nCustomers have no way to detect this. The report tells them that 25 items were tested, and they assume that the auditor chose them. If an unapproved change later wipes out a week of their data, the CPA firm will be asked who selected the sample, and \"the client did\" is an answer that costs a firm its credibility.",
+          "followups": [
+            "What makes a sample representative?",
+            "May testing be done before the period ends?",
+            "Can the auditor use internal audit's selections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.management-selected-items.card-plain": 1,
+        "isc-evaluating-soc-2-controls.management-selected-items.card-example": 1,
+        "isc-evaluating-soc-2-controls.management-selected-items.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.two-deviations-in-forty",
+      "hash": "338e31dae151",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two misses in 40 sounds decent: 95% right. But 40 days are only a peek at the whole year, and the peek might have been a lucky one. The real rate of missed days could be a good deal higher than 5%.\n\nHow much higher? At the level of confidence the auditor wants, up to 12.8%. The most it was willing to accept was 10%. Since it cannot rule out that the control is worse than acceptable, it cannot tell customers that the control worked. The sample was planned to allow one miss, not two.",
+          "followups": [
+            "Why does the sample allow only one deviation?",
+            "Could testing even more days help?",
+            "What does 90% confidence mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compute the rate in the sample.** 2 ÷ 40 = **5%**.\n2. **Compare the count with the plan.** The sample of 40 supports the control with at most 1 deviation. There were 2, so it is not supported.\n3. **See why the plan is that strict.** The sample is only an estimate. At 90% confidence, 2 deviations in 40 mean that the true rate could be as high as 12.8%. With 1 in 40, the figure is 9.4%.\n4. **Compare with the tolerable rate.** 12.8% is more than 10%, so the control **did not operate effectively**.\n\nThe slip is to compare 5% with 10% and pass the control. The sample rate has to leave room for what the other days might hold.",
+          "followups": [
+            "What would one deviation in 40 have meant?",
+            "Can the criterion still be met by another control?",
+            "What must the results entry report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Passing this control because \"5% is under 10%\" would tell customers that a daily safeguard can be relied on, when it may have been missed on more than one day in ten. If the control is a daily look at suspicious sign-ins, those are the days on which an intruder has a free hand.\n\nThe auditor is exposed too. It set the limit before testing and then crossed it. Defending an unmodified opinion later, after a breach on one of the unwatched days, would mean explaining why its own rule did not apply that time.",
+          "followups": [
+            "What other controls might make up for this failure?",
+            "Would the opinion be qualified or adverse?",
+            "Why set the tolerable rate before testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-plain": 1,
+        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps": 1,
+        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.contents-of-an-exception",
+      "hash": "884daa260a4f",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.contents-of-an-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give the reader the count, not your feelings about it. \"We looked at 25 reviews; 2 were done nine days late\" lets each customer decide how worried to be. \"A minor exception was noted\" makes the decision for them and hides what it was based on.\n\nThe number tested matters as much as the number wrong, since 2 out of 25 and 2 out of 2 are different stories. Saying that the problem has been fixed is management's news to give, in its own section. It does not change what happened during the year.",
+          "followups": [
+            "Where does management's explanation go?",
+            "What does the entry say when nothing is wrong?",
+            "How is the type of test described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.contents-of-an-exception.card-example.v1",
+          "preset": "card-example",
+          "text": "A first draft of a result at Cub Co. reads: \"Minor delays noted in a few access reviews. Management has since corrected the issue.\"\n\nThe rewrite: \"Exception noted. For 1 of the 2 quarterly access reviews selected, the review was completed 34 days after the quarter ended rather than within the 10 days required. Inquiry of the IT manager and inspection of the staffing schedule indicated that the reviewer's position was vacant at the time.\"\n\nNow readers have the **number tested** (2), the **number** and **nature** of the deviations (1, late by 24 days), and the **cause**. The words \"minor\" and \"corrected\" are gone.",
+          "followups": [
+            "What would this deviation mean for the control's effectiveness?",
+            "Why inspect the staffing schedule as well as ask?",
+            "What does an entry with no exceptions look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.contents-of-an-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers and their auditors use these lines to judge their own risk. A bank reading \"minor exception\" moves on. The same bank reading \"for 3 of 25 departed employees, access remained for up to 60 days\" may ask whether any of the three could see its accounts, and check its own logs.\n\nSoft wording also shifts the blame. If a customer is harmed through a failure the report called \"not significant,\" that phrase came from the CPA, with nothing beside it to show how it was reached. Plain counts protect the reader and the firm.",
+          "followups": [
+            "Are deviations reported even if the criterion is met?",
+            "What if the cause cannot be identified?",
+            "How is a control that never operated reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.contents-of-an-exception.card-plain": 1,
+        "isc-evaluating-soc-2-controls.contents-of-an-exception.card-example": 1,
+        "isc-evaluating-soc-2-controls.contents-of-an-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.immaterial-deviation",
+      "hash": "c4af94fb7588",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.immaterial-deviation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two separate decisions. Does this failure change the overall verdict? That is where materiality comes in, and the answer may be no. Do readers get to know about it? That answer is always yes.\n\nThe reason is that the auditor does not know every reader's situation. One late access removal among 25 may mean nothing to most customers and a great deal to the one whose payroll that person could open. So the auditor reports it, and the reader decides.",
+          "followups": [
+            "What makes a criterion met despite a deviation?",
+            "How would the entry be worded?",
+            "Does an exception in the results alarm customers needlessly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.immaterial-deviation.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. removes departed users within 24 hours. The service auditor tests 40 and finds 1 removed after 30 hours, because of a mistyped name. The cause is isolated, the rate is within what was planned, and the criterion is met. The opinion is **unmodified**.\n\nThe results still say that for 1 of the 40 departed users tested, access was removed 30 hours after termination.\n\nA small charity reads that and shrugs. A law firm asks Polar whether the person had worked on its account in those extra six hours. Both had what they needed, and the auditor did not have to guess which one would care.",
+          "followups": [
+            "What if the delay had been 30 days?",
+            "Why were 40 users tested rather than 25?",
+            "May Polar respond to the exception in the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.immaterial-deviation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If auditors could leave out whatever they judged unimportant, \"no exceptions noted\" would come to mean \"none that we thought you should hear about.\" Customers would have no way of telling a perfect year from a year of small lapses, and no reason to ask.\n\nSmall lapses have a way of adding up, too. One late removal this year and five next year is a trend that a customer can spot only if both were printed. The customer who later learns of an unreported failure will doubt every other clean line in the report.",
+          "followups": [
+            "What makes a deviation change the opinion?",
+            "Can an unmodified report list several exceptions?",
+            "Which details of the deviation must appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.immaterial-deviation.card-plain": 1,
+        "isc-evaluating-soc-2-controls.immaterial-deviation.card-example": 1,
+        "isc-evaluating-soc-2-controls.immaterial-deviation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.evaluating-internal-audit",
+      "hash": "3708ab2773da",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.evaluating-internal-audit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you rely on a colleague's work, you would ask three things. Are they free to say what they find, or do they answer to the person they are checking? Do they know what they are doing? And do they work in an orderly way, with plans, records, and someone reviewing the result?\n\nAn internal auditor who reports to the IT director is in an awkward spot when the finding is about the IT director. Even after three good answers, the outside auditor redoes a few of the items. If the results match, the rest can be trusted further.",
+          "followups": [
+            "What work should the service auditor always do itself?",
+            "What if reperformance gives different results?",
+            "Does the opinion mention internal audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.evaluating-internal-audit.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies offer their internal audit work on password controls.\n\nAt Koala Co., the team reports to the audit committee, its members have security training, and each test has a plan, a record, and a reviewer's signature. The service auditor uses the work, after repeating 5 of the 25 tests and getting the same answers.\n\nAt Cub Co., one careful, well-trained person does the tests and reports to the head of IT, whose bonus depends on them. The work may be right, but **objectivity** is weak. The service auditor does its own testing there, and reads the internal findings for leads.",
+          "followups": [
+            "Can Cub Co. improve its internal auditor's objectivity?",
+            "Which tests at Koala should not rest on internal audit?",
+            "How would the report describe Koala's internal audit work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.evaluating-internal-audit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using internal audit's work can save a company weeks of repeated testing, so there is always interest in using more of it. The danger is relying on tests that were gentle by design. A team that answers to the managers it reviews learns which findings are welcome.\n\nIf the service auditor takes those tests at face value, customers get a report with an independent firm's name on it, resting on evidence from people who were not free to be frank. The failed access reviews that internal audit \"noted informally\" never reach the results, and the first to learn of them is an intruder.",
+          "followups": [
+            "What does a systematic and disciplined approach look like?",
+            "Does higher risk mean less reliance on internal audit?",
+            "Are failures found by internal audit counted as deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.evaluating-internal-audit.card-plain": 1,
+        "isc-evaluating-soc-2-controls.evaluating-internal-audit.card-example": 1,
+        "isc-evaluating-soc-2-controls.evaluating-internal-audit.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.internal-audit-in-the-report",
+      "hash": "96f57ba7310f",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.internal-audit-in-the-report.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In the pages that show the testing, readers deserve to know who did what: \"the company's own team checked 52 weeks, and we rechecked 5 of them.\" That lets them judge the evidence.\n\nThe opinion is a different kind of page. It is one firm saying, \"This is our conclusion, and we stand behind it.\" Mentioning the company's employees there would blur who is answerable, as if part of the responsibility had been handed to people who work for the company being examined. So the help is acknowledged where the work is shown and left out where the promise is made.",
+          "followups": [
+            "What must be evaluated before using internal audit?",
+            "How much of the work should the auditor reperform?",
+            "How are results based on internal audit worded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.internal-audit-in-the-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s internal auditors tested all 12 monthly vendor checks. The service auditor evaluated the team, repeated 2 of the 12, and agreed with both.\n\n**In the tests and results section:** \"Internal audit inspected evidence of the vendor check for each of the 12 months. The service auditor reperformed internal audit's inspection for 2 of the 12 months and noted no differences.\" Result: \"No exceptions noted.\"\n\n**In the opinion:** nothing. A draft that read \"in our opinion, based in part on the work of Bear Co.'s internal auditors\" would have to be changed, because it shares out a responsibility that belongs to the firm alone.",
+          "followups": [
+            "What if the two reperformed months had differed?",
+            "Are internal auditors ever independent of the company?",
+            "Why disclose internal audit's part at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.internal-audit-in-the-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each half of the rule protects the customer from a different misunderstanding. If the results said \"we inspected all 52 weeks\" when the company's own staff did most of it, the customer would think that the evidence was more independent than it was.\n\nIf the opinion mentioned internal audit, the customer might wonder who is responsible when it proves wrong, and the CPA firm might be tempted to point at the client's employees. Keeping the opinion free of any reference leaves one firm answerable for the whole conclusion, however the evidence was gathered.",
+          "followups": [
+            "How does the auditor test internal audit's work?",
+            "Which section of the report holds the test results?",
+            "What weakens an internal audit function's objectivity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.internal-audit-in-the-report.card-plain": 1,
+        "isc-evaluating-soc-2-controls.internal-audit-in-the-report.card-example": 1,
+        "isc-evaluating-soc-2-controls.internal-audit-in-the-report.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts",
+      "hash": "bacea62f7fac",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The opinion is about whether the goal was met, not about whether every single control behaved. The goal behind CC7.2 is to notice suspicious activity in time. If the person who reads the log each morning skipped some mornings, but an automatic alarm was ringing the whole year and was tested, the suspicious activity was still noticed.\n\nIf the morning reading was the only way of noticing, the goal was not met on the skipped days, and the opinion has to make an exception for it. In both cases readers are told that the reading was skipped.",
+          "followups": [
+            "What conditions must the alerts meet?",
+            "Would the opinion on design change as well?",
+            "When would the opinion be adverse instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has an analyst review the failed sign-in report every day. In a sample of 40 days, 5 had no review, so the control failed. The same criterion is also addressed by a rule that messages the on-call engineer after ten failed sign-ins in a minute. The rule is in the description and was tested, and the general IT controls around it worked all year. The opinion can be **unmodified**.\n\nNow suppose the rule was written into the description but switched off from May to July. Then nothing covered those months reliably, and the opinion on operating effectiveness is **qualified** for CC7.2.\n\nThe 5 missed days appear in the results in both versions.",
+          "followups": [
+            "How would the switched-off rule be reported?",
+            "What if the rule covered only some systems?",
+            "What would the qualified opinion say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two hasty readings are possible, and both mislead. One is that any failed control spoils the opinion. Then companies with several layers of protection would be marked down for one weak layer, and customers would avoid a provider that was in fact watching around the clock.\n\nThe other is that a failed control does not matter as long as someone mentions a backup. If the alarm was never tested, or alerts people a week later, customers are told that suspicious activity was caught when, on some days, nobody was looking. The opinion turns on what the other control was shown to do.",
+          "followups": [
+            "What if the backup control is not in the description?",
+            "How many criteria must fail for an adverse opinion?",
+            "Must a system incident be disclosed here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-plain": 1,
+        "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-example": 1,
+        "isc-evaluating-soc-2-controls.failed-review-with-backup-alerts.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-soc-2-controls.failure-at-a-vendor",
+      "hash": "7b5cf8dc313b",
+      "answers": [
+        {
+          "id": "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It depends on whether the vendor is in the picture. With the inclusive method, the company says, \"Examine our vendor along with us.\" The vendor's slip then counts just like one of the company's own.\n\nWith the carve-out method, the company says, \"The vendor is outside this report; we rely on it and we keep an eye on it.\" The vendor's slip is then not the company's deviation. But the keeping an eye on it is the company's own job, and that is what gets tested: did the company read the vendor's report, notice the problem, and act?",
+          "followups": [
+            "What does good vendor monitoring include?",
+            "Does the vendor give an assertion under the inclusive method?",
+            "What if the company failed to monitor the vendor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. keeps its servers in a data center run by another company. In May, the data center's staff let a visitor into the server room without signing in.\n\n**Inclusive:** the data center's visitor log is among the controls in Cub Co.'s description. The service auditor finds the lapse in its sample, asks why, and reports it as a deviation.\n\n**Carve-out:** the lapse is not a deviation of Cub Co.'s. The service auditor tests whether Cub Co. did its yearly review of the data center's own SOC report, spotted the exception, and followed up. If that review was skipped, *that* is Cub Co.'s deviation.",
+          "followups": [
+            "How does the opinion mention a carved-out vendor?",
+            "What if the vendor has no SOC report?",
+            "Which method gives readers more information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same event can appear as an exception in one report and be absent from another, and a customer who does not check the method will misread the silence. A carve-out report with no exceptions does not say that the data center was sound. It says that the data center was not examined, so the customer needs that company's own report.\n\nFor the service auditor, a wrong turn here either blames a company for controls it never claimed to perform or lets a vendor's failure inside the examination go unreported. In the second case, customers are told that the building was secure when a stranger had walked in.",
+          "followups": [
+            "What are CSOCs?",
+            "Can a vendor's deviation modify the opinion?",
+            "How can a customer tell which method was used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-plain": 1,
+        "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-example": 1,
+        "isc-evaluating-soc-2-controls.failure-at-a-vendor.card-matters": 1
+      }
+    }
+  ]
+}

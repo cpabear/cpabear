@@ -18,7 +18,7 @@ IT environment: three parts
 title: Applications relevant to the audit
 section: the-it-environment
 
-IT application relevant to the audit: two reasons
+IT application relevant to the audit: two common reasons
 
 ???
 

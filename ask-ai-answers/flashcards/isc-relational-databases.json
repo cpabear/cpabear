@@ -1,0 +1,1368 @@
+{
+  "chapter": "isc-relational-databases",
+  "cards": [
+    {
+      "question": "isc-relational-databases.tables-records-fields",
+      "hash": "e1a15a57aeb4",
+      "answers": [
+        {
+          "id": "isc-relational-databases.tables-records-fields.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a sign-in sheet at a front desk. The whole sheet is about one thing: visitors. Each line is one visitor, and each column holds one kind of fact, such as name, company, or time in.\n\nA database table works the same way, with stricter manners. Every line has the same columns, and every box holds one value of one kind. You cannot scribble \"with two colleagues\" in the name box.\n\nThe second set of names (relation, tuple, attribute) comes from the theory behind databases. They mean the same three things: the sheet, the line, and the column.",
+          "followups": [
+            "How is a table different from a spreadsheet?",
+            "What links one table to another?",
+            "What makes a record findable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.tables-records-fields.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. keeps a Drivers table:\n\n| DriverID | DriverName | LicenseExpires |\n|---|---|---|\n| 61 | Ana Ruiz | 2027-04-30 |\n| 62 | Sam Okoye | 2026-09-15 |\n| 63 | Lena Park | 2028-01-31 |\n\nThe **table** is about drivers and nothing else. Sam's whole row is a **record**. LicenseExpires is a **field**, with one date for each driver.\n\nKoala's trucks would go in a second table. Adding a \"truck and its mileage\" column here would mix two kinds of thing, and a driver with two trucks would not fit in one row.",
+          "followups": [
+            "Which field would be the primary key here?",
+            "How would the trucks table point to a driver?",
+            "What data type should LicenseExpires have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.tables-records-fields.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These words are how an accountant asks IT for data without getting the wrong thing back. \"Send me the customer records\" asks for rows. \"Send me the customer fields\" asks for a list of columns. Mix them up, and you wait a day for a file you cannot use.\n\nThey also let you count properly. If a file should hold 8,000 records and has 7,940, you know that 60 customers are missing. If it is short a field, every customer is there, but one fact about each of them is not. Those are different problems, and they need different questions.",
+          "followups": [
+            "How do I check that every record arrived?",
+            "What does \"one value per field\" prevent?",
+            "Where are a field's meaning and type written down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.tables-records-fields.card-plain": 1,
+        "isc-relational-databases.tables-records-fields.card-example": 1,
+        "isc-relational-databases.tables-records-fields.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.amounts-stored-as-text",
+      "hash": "ce59829bc4ed",
+      "answers": [
+        {
+          "id": "isc-relational-databases.amounts-stored-as-text.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a computer is told that something is text, it treats it like a word. It sorts words by their first letter, then their second, and pays no attention to how long they are.\n\nSo it looks at \"9500\" and \"30000\" the way you would look at \"pear\" and \"apples\". It compares only the first characters, 9 and 3, and decides that 9 comes later. That 30000 is a much bigger number never enters into it, because nobody told the computer that these were numbers.\n\nGive the field a number type, and it compares sizes, as you expected all along.",
+          "followups": [
+            "What is an exact decimal type?",
+            "What happens to dates stored as text?",
+            "Which fields made of digits should stay text?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.amounts-stored-as-text.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. imports vendor balances into a text field: 700, 65000, 8200, 1500.\n\n- **Sorted as text, largest first:** 8200, 700, 65000, 1500.\n- **Sorted as numbers, largest first:** 65000, 8200, 1500, 700.\n\nAn analyst asked for the two largest balances takes the top two rows of the first list: 8200 and 700. The $65,000 balance, by far the biggest, is third and gets no attention, while a $700 one does.\n\nChanging the field to `DECIMAL(12, 2)` fixes the order without changing a single amount.",
+          "followups": [
+            "Would a filter for amounts over 5000 also go wrong?",
+            "Why not use a floating-point type?",
+            "How would I spot this in an export?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.amounts-stored-as-text.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors often start from the top: test the ten largest invoices, or everything over a cutoff. If amounts are stored as text, the \"largest\" list is full of small invoices that happen to start with 9, and the truly large ones are buried in the middle.\n\nThe sample looks reasonable, since it is a list of real invoices with real amounts, so nobody questions it. The biggest items in the balance go **untested**, and a misstatement in one of them reaches the financial statements.\n\nChecking each field's type before sorting or filtering takes a minute and prevents it.",
+          "followups": [
+            "How do I find a field's data type?",
+            "Which integrity rule does the data type apply?",
+            "Can text amounts still be added up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.amounts-stored-as-text.card-plain": 1,
+        "isc-relational-databases.amounts-stored-as-text.card-example": 1,
+        "isc-relational-databases.amounts-stored-as-text.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.codes-that-look-like-numbers",
+      "hash": "c0a552662f3c",
+      "answers": [
+        {
+          "id": "isc-relational-databases.codes-that-look-like-numbers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some digits count things, and some are only names that happen to be written in digits. Your phone number is a name. Nobody adds two phone numbers together or asks whose is bigger.\n\nA computer told to store a number keeps only its value. To it, 0450 and 450 are the same amount, so it drops the zero as pointless. For a name, that zero is part of the spelling.\n\nSo ask what people do with the field. If they total it or average it, it is a number. If they only look it up or match it, treat it as text and keep every character.",
+          "followups": [
+            "Why are system-assigned keys an exception?",
+            "What data type suits an account code?",
+            "What check can be put on a code's format?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.codes-that-look-like-numbers.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sets up a vendor payment table with three fields made of digits:\n\n- **Payment amount:** it is summed every day, so it gets a decimal type.\n- **Bank routing number:** nobody ever adds them, so it gets text, exactly nine characters.\n- **Days until due:** people average it, so it gets a whole-number type.\n\nSuppose the routing number had been stored as a number. One that begins with a zero, such as 012345678, comes back as 12345678: eight digits. The bank rejects the payment file, and the vendor is paid late, though the clerk typed the number perfectly.",
+          "followups": [
+            "What type should a ZIP code have?",
+            "Can a CHECK enforce nine digits?",
+            "What about a TIN with a hyphen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.codes-that-look-like-numbers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The damage shows up when the code has to match something. Account 450 is not on a chart of accounts that lists 0450, so its entries find no partner when the two files are joined, and their amounts can drop out of the report. The trial balance is then **short**, and nobody deleted anything.\n\nIt also happens on the way to a spreadsheet, long after the database got it right. An auditor who opens an export can turn thousands of codes into the wrong ones just by letting the software guess the type. The original file still has the zeros, which is a good reason to keep it untouched.",
+          "followups": [
+            "What other fields are codes, not numbers?",
+            "How would I detect codes with missing zeros?",
+            "Does a wrong type break an integrity rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.codes-that-look-like-numbers.card-plain": 1,
+        "isc-relational-databases.codes-that-look-like-numbers.card-example": 1,
+        "isc-relational-databases.codes-that-look-like-numbers.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.database-view",
+      "hash": "308a20c94eeb",
+      "answers": [
+        {
+          "id": "isc-relational-databases.database-view.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A view is like a window cut in a wall. You see part of the room behind it, live, but the window holds no furniture of its own. Move a chair in the room, and it moves in the window at the same moment.\n\nSomeone writes a query once, gives it a name, and from then on people can read that name as if it were a table. What they see depends on where the window was cut: which rows and which columns the query lets through.\n\nThat is useful for hiding things. A person can be allowed to look through the window without ever getting into the room.",
+          "followups": [
+            "How does a view protect confidential fields?",
+            "Can a view hide rows as well as columns?",
+            "What happens to a view when the base table changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.database-view.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s Employees table includes pay rates. The mail room needs names and floors only, so IT writes a view:\n\n```sql\nCREATE VIEW MailList AS\nSELECT EmployeeName, Floor\nFROM Employees;\n```\n\nThe mail clerk may read MailList but not Employees. On Monday, Lena Park moves from floor 2 to floor 5, and HR updates the Employees table. When the clerk opens MailList on Tuesday, it already says 5. Nobody refreshed anything, because the view stores nothing: it read the table again.\n\nPay rates never appear, however the clerk searches.",
+          "followups": [
+            "How is a view different from a copy?",
+            "Who should be allowed to change the view?",
+            "What if the view also filtered out some employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.database-view.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many reports read views without saying so. The report's title says \"All open orders\", but what it shows is whatever the view's author decided to let through, perhaps years ago and for another purpose.\n\nThat has two consequences. Anyone who can change a view can change what a report says without touching a single transaction, so views belong under **change management**. And a view used to hide pay or tax numbers protects them only if people cannot also open the table behind it. A company that grants access to both has a privacy control on paper and none in practice.",
+          "followups": [
+            "What should I read first in a view's definition?",
+            "Can a view combine several tables?",
+            "How would an auditor test access to a view?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.database-view.card-plain": 1,
+        "isc-relational-databases.database-view.card-example": 1,
+        "isc-relational-databases.database-view.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.view-as-audit-source",
+      "hash": "8bf3d5553656",
+      "answers": [
+        {
+          "id": "isc-relational-databases.view-as-audit-source.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A view shows only what its author chose to show, and it never announces what it left out. So before trusting a list that comes from one, read the instructions behind it.\n\nThe name is no guide. \"OpenInvoices\" sounds like everything customers still owe. If its rule is \"status equals Open\", then invoices marked \"Disputed\" are missing, though customers have not paid those either. Someone simply decided, when writing the view, that disputes were not \"open\".\n\nThe two places to look are the filter, which removes rows on purpose, and the joins, which can remove rows by accident when something has no match.",
+          "followups": [
+            "How can a join drop rows by accident?",
+            "How do I get a view's definition?",
+            "What total could I compare the view with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.view-as-audit-source.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor receives a list of active vendors, drawn from a view:\n\n```sql\nSELECT VendorID, VendorName\nFROM Vendors\nWHERE LastPaid >= '2026-01-01';\n```\n\nIt shows 410 vendors. The Vendors table holds 640.\n\nReading the filter explains the difference: \"active\" here means paid this year. The 230 vendors left out include every one that has never been paid, whose LastPaid is NULL. Those are exactly the records an auditor looking for fake vendors waiting to be used would want to see. The auditor asks for the **whole table**.",
+          "followups": [
+            "Why does a NULL date fail this filter?",
+            "When would this view be a fine source?",
+            "What if the view's definition changed mid-year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.view-as-audit-source.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who draws a confirmation sample from a view of open invoices can never select a disputed one. Yet disputed invoices are the ones customers are most likely to say they do not owe. The test comes back clean **because** the risky items were never in the pool.\n\nThe client may have no idea either. The person who runs the extraction sees the name of a view, not its filter.\n\nReceivables that should have been written down stay on the balance sheet at full value, and a lender who advances money against them finds out only when they are not collected.",
+          "followups": [
+            "What other statuses might be left out?",
+            "How would comparing with the ledger reveal this?",
+            "Should auditors always extract from base tables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.view-as-audit-source.card-plain": 1,
+        "isc-relational-databases.view-as-audit-source.card-example": 1,
+        "isc-relational-databases.view-as-audit-source.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.primary-key-rules",
+      "hash": "9857c75a6737",
+      "answers": [
+        {
+          "id": "isc-relational-databases.primary-key-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every record needs one name tag that nobody else is wearing. A person's name will not do, since two customers can both be called Ana Ruiz. A number given to one customer and never to another will.\n\nThe two rules follow from that job. If two records wore the same tag, \"customer 12\" would not tell you which one you meant. If a record had no tag at all, you would have no way to call it. So the tag must be **different for everyone and never left off**.",
+          "followups": [
+            "Can a primary key use more than one field?",
+            "What makes a good primary key?",
+            "Which integrity rule does this apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.primary-key-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is choosing a primary key for its Assets table:\n\n| AssetTag | Description | SerialNo |\n|---|---|---|\n| 1 | Forklift | FX-88 |\n| 2 | Desk | NULL |\n| 3 | Desk | NULL |\n\n- Description repeats, so it fails the first rule.\n- SerialNo is missing for the desks, so it fails the second.\n- AssetTag is different on every row and always filled in, so it passes both.\n\nWith AssetTag as the key, an attempt to add another asset numbered 2 is refused by the database, not left for someone to notice later.",
+          "followups": [
+            "Could SerialNo still be declared UNIQUE?",
+            "What happens if AssetTag is left empty?",
+            "How do other tables refer to asset 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.primary-key-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without an enforced key, two checks can both be numbered 7020. A bank clears one of them. Which one was it? The person doing the reconciliation picks one, and the other stays listed as outstanding, or disappears.\n\nIt spreads from there. Payments, credits, and notes all refer to a record by its key, so once a key is shared, they may attach to the wrong record. A customer who paid gets a reminder letter, and the one who did not pay hears nothing.\n\nAn auditor who asks for document 7020 has the same problem: there is no single right answer to hand over.",
+          "followups": [
+            "How do I test a table for duplicate keys?",
+            "What does the database do with a repeated key?",
+            "Why is a TIN a poor primary key?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.primary-key-rules.card-plain": 1,
+        "isc-relational-databases.primary-key-rules.card-example": 1,
+        "isc-relational-databases.primary-key-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.candidate-vs-alternate-key",
+      "hash": "05c05b944818",
+      "answers": [
+        {
+          "id": "isc-relational-databases.candidate-vs-alternate-key.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Several fields may each be able to pick out one record. Those are the candidates. The designer elects one of them as the primary key, and the runners-up become alternate keys.\n\nThe part people forget is what happens to the runners-up. They are still supposed to be different for every record, but the database will not check that unless it is told to. Declaring them `UNIQUE` is the instruction.\n\n\"Minimal\" means nothing extra is thrown in. If the badge number alone picks out one employee, then badge number plus name is not a candidate. The name adds nothing.",
+          "followups": [
+            "Can a table have more than one alternate key?",
+            "Can an alternate key be empty?",
+            "Which candidate makes the best primary key?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.candidate-vs-alternate-key.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' Vehicles table has VehicleID (assigned by the system), PlateNumber, VIN, and Color.\n\n- VehicleID, PlateNumber, and VIN each belong to only one vehicle: three **candidate keys**.\n- Color is not one, since many vans are white.\n\nPanda picks VehicleID as the primary key, because plates change when a van is registered in another state. PlateNumber and VIN become **alternate keys**.\n\nIf nobody declares VIN `UNIQUE`, a clerk can add the same van a second time under a new VehicleID, and Panda ends up insuring and depreciating one van twice.",
+          "followups": [
+            "Is VehicleID plus Color a candidate key?",
+            "What kind of key is a VIN, natural or surrogate?",
+            "What would a UNIQUE constraint do here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.candidate-vs-alternate-key.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The primary key usually gets attention. The alternate keys are where duplicates slip in.\n\nA vendor table can have a flawless primary key and still list one vendor three times, because each entry got a fresh vendor number. The tax ID could have exposed the repeats, but only if someone declared it unique. An invoice can then be paid to each copy, and the company may never ask for the money back, because each payment matches a vendor that looks legitimate.\n\nSo when you examine a table, ask of every field that \"should\" be unique: **where is the constraint?**",
+          "followups": [
+            "Why doesn't the primary key stop these duplicates?",
+            "How do I find repeats in an alternate key?",
+            "Does a plain index protect an alternate key?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.candidate-vs-alternate-key.card-plain": 1,
+        "isc-relational-databases.candidate-vs-alternate-key.card-example": 1,
+        "isc-relational-databases.candidate-vs-alternate-key.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.foreign-key",
+      "hash": "ac052b8044dc",
+      "answers": [
+        {
+          "id": "isc-relational-databases.foreign-key.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An invoice does not need to repeat the customer's name, address, and credit limit. It only needs to say \"this belongs to customer 14\", and anyone can look up 14 in the customer list. That borrowed number is the foreign key.\n\nIt points from the many to the one. Lots of invoices can say 14, because one customer can buy often. In the customer list itself, 14 appears once.\n\n\"Parent\" and \"child\" describe who depends on whom. A customer can exist without any invoices. An invoice without a customer makes no sense.",
+          "followups": [
+            "Can a foreign key be empty?",
+            "What happens if customer 14 does not exist?",
+            "Can a table have several foreign keys?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.foreign-key.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. rents out equipment. It has a Machines table and a Rentals table:\n\n| RentalID | MachineID | Days |\n|---|---|---|\n| 901 | 5 | 3 |\n| 902 | 8 | 10 |\n| 903 | 5 | 1 |\n\nMachineID is the primary key of Machines and a **foreign key** here. Machine 5 appears twice, which is fine: it was rented twice.\n\nNow a clerk enters rental 904 for machine 88, a slip for 8. If the foreign key is enforced, the database looks for machine 88 in the parent table, finds none, and refuses the row.",
+          "followups": [
+            "Which table is the parent here?",
+            "What if the clerk had typed 5 instead?",
+            "What is an orphan record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.foreign-key.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The foreign key keeps each fact about a customer in one place. Change an address once, and every invoice that points to that customer prints the new one. Copy the address onto each invoice instead, and some go to the old building.\n\nAn enforced foreign key also stops transactions with nobody on the other end. A bill to a customer who is not on file has no credit limit to check it against and no address to send it to, so the company has booked revenue it may never collect.\n\nWhat it cannot do is notice the **wrong** customer. If 15 is keyed for 14 and both exist, the database is satisfied, and customer 15 gets the bill.",
+          "followups": [
+            "What control would catch a wrong but valid customer?",
+            "How do I find orphans in existing data?",
+            "Do foreign keys work across two systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.foreign-key.card-plain": 1,
+        "isc-relational-databases.foreign-key.card-example": 1,
+        "isc-relational-databases.foreign-key.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.composite-key-scenario",
+      "hash": "2db72df17a19",
+      "answers": [
+        {
+          "id": "isc-relational-databases.composite-key-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are looking for one line in a stack of timesheets. \"Ana's\" is not enough, because Ana worked 20 days this month. \"March 4\" is not enough, because 50 people worked that day. \"Ana's for March 4\" finds exactly one line.\n\nWhen it takes two facts together to point to one row, the two together are the key. Each may repeat as often as it likes. Only the **pair** must never repeat.\n\nFinding the key starts with the sentence \"one row per...\". Whatever comes after \"per\" usually tells you: per employee, per day.",
+          "followups": [
+            "What if an employee works two shifts in a day?",
+            "Could a system-assigned TimesheetID work instead?",
+            "Can part of a composite key be NULL?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.composite-key-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. counts its stock by warehouse, with one row per product per warehouse:\n\n| ProductID | WarehouseID | OnHand |\n|---|---|---:|\n| 17 | A | 40 |\n| 17 | B | 25 |\n| 30 | A | 60 |\n\nProduct 17 repeats, and so does warehouse A. The pair (17, A) appears once, so **(ProductID, WarehouseID)** is the key.\n\nSomeone now tries to add a second row for product 17 in warehouse A with 35 units. The database refuses it. Without the key, both rows would stand, and Kodiak would count 40 + 35 = 75 units on shelves that hold no more than 40.",
+          "followups": [
+            "What if Kodiak also tracked stock by week?",
+            "Which fields here are foreign keys?",
+            "Why not make OnHand part of the key?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.composite-key-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With the pair declared as the key, an employee's hours for a day can be entered once. Leave it off, and a timesheet submitted twice is accepted twice. The employee is paid double for March 4, or the client is billed for 16 hours of work that took 8.\n\nChoosing the wrong key fails in the other direction. Make EmployeeID the key by itself, and the database accepts Ana's first day and rejects every day after it.\n\nA wrong key also makes a table hard to analyze, since a reader who believes there is one row per employee will take one day's hours for the whole month.",
+          "followups": [
+            "How do I test a table for repeated pairs?",
+            "What does partial dependency have to do with this?",
+            "Where else are composite keys common?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.composite-key-scenario.card-plain": 1,
+        "isc-relational-databases.composite-key-scenario.card-example": 1,
+        "isc-relational-databases.composite-key-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.natural-vs-surrogate-key",
+      "hash": "304282876662",
+      "answers": [
+        {
+          "id": "isc-relational-databases.natural-vs-surrogate-key.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can identify a person at a hotel by their passport number or by their room number. The passport number means something everywhere: that is a natural key. The room number means something only here, and the hotel made it up: that is a surrogate.\n\nFor daily business, the made-up one is easier to live with. The guest may get a new passport or may have left it in the car. And you would not want the passport number printed on every restaurant bill.\n\nA surrogate number never has a reason to change, is there from the first moment, and gives nothing away.",
+          "followups": [
+            "What weakness do surrogate keys have?",
+            "Should the natural key still be stored?",
+            "Why does a changing key cause so much work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.natural-vs-surrogate-key.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. first used employees' Social Security numbers as the key to its Employees table. The number then had to appear in the payroll, benefits, parking, and training tables, since each refers to an employee.\n\nThree things went wrong. A new hire could not be set up until the number arrived. One number had been mistyped, and correcting it meant changing it in all of the tables. And a clerk who handled only parking could read everyone's Social Security number.\n\nKoala switched to EmployeeID, a number the system assigns, and kept the Social Security number in **one** protected table.",
+          "followups": [
+            "What constraint should the SSN field have?",
+            "Can EmployeeID ever be reused?",
+            "What data type suits each of these fields?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.natural-vs-surrogate-key.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A key is copied into every table that refers to the record. Make it a Social Security number, and the number travels wherever the employee does: into the training list, the badge system, and the export someone emails to a vendor. A small breach of a minor system then becomes identity theft for the whole staff.\n\nChange is the other cost. When a vendor reorganizes and gets a new taxpayer number, every invoice and payment that uses the old one has to follow. If some do not, the vendor's history **splits in two**, and open balances sit under a number nobody uses any more.",
+          "followups": [
+            "What does ON UPDATE CASCADE do?",
+            "When is a natural key acceptable?",
+            "How does a surrogate key allow duplicates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.natural-vs-surrogate-key.card-plain": 1,
+        "isc-relational-databases.natural-vs-surrogate-key.card-example": 1,
+        "isc-relational-databases.natural-vs-surrogate-key.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.surrogate-key-weakness",
+      "hash": "ebeb672fa186",
+      "answers": [
+        {
+          "id": "isc-relational-databases.surrogate-key-weakness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A library gives a new card number to everyone who fills in the form. Fill it in twice, and you hold two cards. The numbering worked perfectly: no two cards share a number. It just has no idea that both cards are yours.\n\nSurrogate keys work like those cards. Enter the same vendor twice, and the system hands out two fresh, valid numbers. To notice the repeat, it needs something that belongs to the vendor and not to the system, such as the taxpayer number. Tell the database that this must be unique, and the second entry is refused.",
+          "followups": [
+            "What if the vendor's TIN is missing?",
+            "How do I find duplicates already in the file?",
+            "Would comparing vendor names work as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.surrogate-key-weakness.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has these vendors on file:\n\n| VendorID | Name | TIN |\n|---|---|---|\n| 310 | Alder Freight | 36-5550101 |\n| 482 | Alder Freight LLC | 36-5550101 |\n\nOne clerk entered an Alder invoice for $6,400 under vendor 310. A second copy arrived by email, and another clerk entered it under 482. The system's duplicate check compares invoice numbers **within one vendor**, so it saw nothing wrong. Bear paid $12,800 for a $6,400 delivery.\n\nA `UNIQUE` constraint on TIN would have refused vendor 482 on the day someone tried to add it.",
+          "followups": [
+            "How should Bear merge the two vendor records?",
+            "Would the constraint work with these rows already there?",
+            "What if two branches of a vendor share a TIN?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.surrogate-key-weakness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Duplicate vendors cost cash. An invoice paid once to each record looks like two ordinary payments to two ordinary vendors, so it can go unnoticed until the vendor mentions it, if the vendor does.\n\nThey also hide things. Total spending with one supplier is split between two numbers, so a purchase limit that should have triggered an approval never does. An employee who wants to divert payments can create a second record for a real vendor with a different bank account, and it will blend in.\n\nA clean-looking key column proves only that the **numbers** are unique, not the vendors behind them.",
+          "followups": [
+            "What other field could reveal duplicate vendors?",
+            "Who should be able to add vendors?",
+            "Does the same problem affect customers and employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.surrogate-key-weakness.card-plain": 1,
+        "isc-relational-databases.surrogate-key-weakness.card-example": 1,
+        "isc-relational-databases.surrogate-key-weakness.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.gaps-in-assigned-numbers",
+      "hash": "3ef4b6551bef",
+      "answers": [
+        {
+          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of a deli counter's number roll. A customer pulls number 58, then walks out. Nobody was served as 58, and no one erased anything. The next person simply gets 59.\n\nA database hands out invoice numbers the same way. If saving an invoice fails, its number is often used up all the same. So missing numbers are normal, and most have an innocent story.\n\nThe auditor's job is to collect those stories one by one. When the error log explains six and nine are missing, three have no story yet. That is not an accusation. It is a **short list of things to ask about**.",
+          "followups": [
+            "What evidence explains a missing number?",
+            "What if policy forbids gaps altogether?",
+            "How are voided invoices handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the numbers in the range.** Both ends are included, so add one: 3250 - 3001 + 1 = 250.\n2. **Find how many are missing.** The table holds 241 of them: 250 - 241 = 9.\n3. **Take off the ones with evidence.** The error log shows 6 inserts that failed and used up a number: 9 - 6 = **3 unexplained**.\n4. **Follow up on those 3.** Identify the exact numbers, then ask what happened to each.\n\nThe usual slip is to subtract the ends without adding one. That gives 249 numbers, 8 missing, and only 2 unexplained, so one missing invoice is never looked into.",
+          "followups": [
+            "How would I list the exact missing numbers?",
+            "Could a server restart explain the last three?",
+            "What if more than 250 rows were found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two opposite mistakes are possible, and both hurt.\n\nTreat every gap as a deleted invoice, and you accuse a billing clerk of hiding sales when the server merely rejected a bad entry. Wave every gap away with \"the system skips numbers\", and a clerk who deletes invoices after pocketing the customers' cash has the perfect excuse. Revenue is **understated**, and the missing numbers were the only trace.\n\nMatching each gap to evidence, such as an entry in the error log, separates the two. The gaps that nothing explains are the ones worth an auditor's time.",
+          "followups": [
+            "Why not ask IT for a gapless sequence?",
+            "Who controls the error log?",
+            "What does a sequence test say about completeness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.gaps-in-assigned-numbers.card-plain": 1,
+        "isc-relational-databases.gaps-in-assigned-numbers.card-steps": 1,
+        "isc-relational-databases.gaps-in-assigned-numbers.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.one-to-many-foreign-key",
+      "hash": "a258a2f057af",
+      "answers": [
+        {
+          "id": "isc-relational-databases.one-to-many-foreign-key.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Try it the other way around, and you will see why. If the vendor's row had to list its purchase orders, it would need room for one order, or five, or five hundred. A field holds one value, so that does not work.\n\nNow ask the purchase order instead: \"Who is your vendor?\" There is always exactly one answer, and it fits in one box.\n\nSo let the side with **one answer** carry the link. A child can name its mother in a single space. A mother might need one line or a dozen to name all her children.",
+          "followups": [
+            "What if each side can have many?",
+            "How does a crow's foot diagram show this?",
+            "Can the many side be left empty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.one-to-many-foreign-key.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc., one warehouse holds many pallets, and each pallet sits in one warehouse.\n\n| PalletID | Contents | WarehouseID |\n|---|---|---|\n| 1 | Lamps | R |\n| 2 | Heaters | R |\n| 3 | Lamps | T |\n\nWarehouseID goes in **Pallets**, the \"many\" side. To see what is in warehouse R, find the rows that say R: pallets 1 and 2. When pallet 2 moves to T, one value changes.\n\nHad Polar put a PalletID field in Warehouses, warehouse R could name pallet 1 or pallet 2, but not both.",
+          "followups": [
+            "What if one pallet were split across two warehouses?",
+            "Should WarehouseID be NOT NULL here?",
+            "Can a warehouse exist with no pallets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.one-to-many-foreign-key.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the link on the wrong side, and people find ways around it. They add fields named Order1, Order2, and Order3 to the vendor table. The fourth order has nowhere to go, so it is left out or written over the first. A report of what the company has committed to buy is then **too low**.\n\nSeeing the foreign key also tells you what the business rule is. VendorID inside purchase orders means that each order has one vendor. If buyers sometimes split an order between two vendors, the design cannot record it, and someone is keeping the truth in a spreadsheet on the side.",
+          "followups": [
+            "What is wrong with fields like Order1 and Order2?",
+            "How do I read cardinality from a table design?",
+            "When would a one-to-one link be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.one-to-many-foreign-key.card-plain": 1,
+        "isc-relational-databases.one-to-many-foreign-key.card-example": 1,
+        "isc-relational-databases.one-to-many-foreign-key.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.junction-table",
+      "hash": "0b5cabfbacfe",
+      "answers": [
+        {
+          "id": "isc-relational-databases.junction-table.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A student takes several classes, and a class has several students. You cannot write all the classes on the student's card or all the students on the class's card, because the lists have no fixed length.\n\nThe school keeps a third list: enrollments. Each line says \"this student, this class\", and nothing more is needed to answer either question. The line is also the natural home for the grade, which belongs neither to the student alone nor to the class alone, but to the **two together**.\n\nA junction table is that third list.",
+          "followups": [
+            "What is a junction table's primary key?",
+            "Why not list the products in one field?",
+            "How do two one-to-many links come out of this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.junction-table.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., an employee can work on many projects, and a project has many employees. A ProjectStaff table links them:\n\n| EmployeeID | ProjectID | Hours |\n|---|---|---:|\n| 7 | A | 30 |\n| 7 | B | 10 |\n| 9 | A | 25 |\n\nEmployee 7 has two rows, one for each project. Project A has two rows, one for each person, and 30 + 25 = 55 hours.\n\nThe hours can live only here. In Employees, 40 hours would not say which project they were for. In Projects, 55 would not say whose they were.",
+          "followups": [
+            "What is the primary key of ProjectStaff?",
+            "Which fields here are foreign keys?",
+            "How would Cub bill each project's hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.junction-table.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the junction table, and somebody will squeeze \"Tent, Stove, Lantern\" into one box on the invoice. A person can read it. The database cannot add up how many stoves were sold, check that \"Lantern\" is a real product, or charge a different price for each.\n\nSales by product then come from guesswork or retyping, and the company reorders the wrong stock.\n\nThere is an analysis trap on the other side too. A junction table repeats each invoice once per product, so adding up an invoice total after joining to it counts that total **several times** and overstates sales.",
+          "followups": [
+            "How do I avoid counting an invoice total twice?",
+            "What does \"bridge table\" mean?",
+            "Which normal form does the list in one box break?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.junction-table.card-plain": 1,
+        "isc-relational-databases.junction-table.card-example": 1,
+        "isc-relational-databases.junction-table.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.three-integrity-rules",
+      "hash": "d07d543efa83",
+      "answers": [
+        {
+          "id": "isc-relational-databases.three-integrity-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each rule asks a different question about a record.\n\n- **Entity:** Who are you? Everyone needs an ID that is present and belongs to no one else.\n- **Referential:** Is the person you mention real? If a record says \"for customer 14\", customer 14 must exist.\n- **Domain:** Does what you say make sense? A date must be a date, and a status must be on the list.\n\nThey look at different places: the record's own ID, its links to others, and the values in its boxes. A record can pass two and fail the third, so you have to ask all three.",
+          "followups": [
+            "Which constraint applies each rule?",
+            "Can a record pass all three and still be wrong?",
+            "How do I test the data for each rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.three-integrity-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. receives this row for its Returns table, whose key is ReturnID:\n\n| ReturnID | InvoiceID | ReturnDate | Reason |\n|---|---|---|---|\n| 88 | 6120 | 2026-05-14 | Banana |\n\n- No other return is numbered 88, so **entity** integrity holds.\n- Invoice 6120 exists in Invoices, so **referential** integrity holds.\n- The allowed reasons are Damaged, Wrong item, and Unwanted. \"Banana\" is none of them, so **domain** integrity fails.\n\nA database that applies all three rules refuses the row. One that skips the last accepts it, and the monthly report of damaged goods quietly misses a return.",
+          "followups": [
+            "What constraint would refuse \"Banana\"?",
+            "What if ReturnID had been blank?",
+            "What if invoice 6120 had been deleted later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.three-integrity-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Naming the rule that failed tells you who is hurt and what to repair.\n\nAn entity failure means you cannot tell two records apart, so a payment may clear the wrong bill. A referential failure means a transaction has no one behind it, so the money may never be collected. A domain failure means a value falls outside every report's filters, so an invoice marked \"Pd\" is counted as neither paid nor open.\n\nThe repair differs as well: a primary key, a foreign key, or a check on the values. A finding that says only \"data errors were noted\" gives the client nothing to fix.",
+          "followups": [
+            "Which rule does a missing invoice date break?",
+            "Are these rules applied by default?",
+            "Does normalization belong to these rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.three-integrity-rules.card-plain": 1,
+        "isc-relational-databases.three-integrity-rules.card-example": 1,
+        "isc-relational-databases.three-integrity-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.classify-integrity-failures",
+      "hash": "be9dfc670a4a",
+      "answers": [
+        {
+          "id": "isc-relational-databases.classify-integrity-failures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To sort a bad record, look at **which box** is wrong.\n\nIf the trouble is in the record's own ID, such as two payments with one number, you cannot tell the records apart. That is entity integrity. If the trouble is in a box that points somewhere else, and nothing is there, that is referential. Vendor 77 may be typed perfectly, but no such vendor is on file. If the trouble is in an ordinary box holding something that makes no sense for it, that is domain.\n\n\"Clrd\" points nowhere and identifies nothing. It is simply not one of the words that box may hold.",
+          "followups": [
+            "What if the vendor field were simply empty?",
+            "What is an orphan record?",
+            "Which constraint would have refused each one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.classify-integrity-failures.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries finds three problems in its shipping database:\n\n1. A shipment lists carrier 30, but Carriers stops at 25. The value points to a record that does not exist: **referential**.\n2. A shipment weighs -400 pounds. The box holds a number, but not one that weight can take: **domain**.\n3. A shipment has no ShipmentID, which is the table's primary key. The record cannot be identified: **entity**.\n\nWatch the third. A missing value in most fields is a domain problem. A missing value in the **primary key** is an entity problem, because the key's job is to say which record this is.",
+          "followups": [
+            "What if a shipment had no carrier at all?",
+            "How would Panda fix the first problem?",
+            "Would data types have stopped the negative weight?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.classify-integrity-failures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each kind calls for its own repair, and the wrong one leaves the hole open. A company that answers a run of orphan payments by adding a check on the status field will keep producing orphan payments.\n\nThe stakes differ too. A payment coded to a vendor nobody has on file is a serious lead: money left the company, and the books cannot say **to whom**. It could be a typing slip, a deleted vendor, or a fraud. \"Clrd\" for \"Cleared\" is far more likely to be a nuisance, though it still drops the payment from the list of cleared checks and throws off the bank reconciliation.",
+          "followups": [
+            "What query lists payments with no matching vendor?",
+            "Could a deleted vendor explain the orphan?",
+            "Which failure should be investigated first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.classify-integrity-failures.card-plain": 1,
+        "isc-relational-databases.classify-integrity-failures.card-example": 1,
+        "isc-relational-databases.classify-integrity-failures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.referential-actions",
+      "hash": "3e573516c3a4",
+      "answers": [
+        {
+          "id": "isc-relational-databases.referential-actions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You want to remove a customer who still has invoices. The database has to decide what happens to them, and there are three answers.\n\n- **`RESTRICT`** says no: deal with the invoices first.\n- **`CASCADE`** says yes, and takes the invoices along with the customer.\n- **`SET NULL`** says yes, keeps the invoices, and rubs out the customer's name on them.\n\nOne protects the invoices, one destroys them, and one leaves them ownerless. The third works only if an invoice is allowed to have no customer. If the design requires one, the delete fails.",
+          "followups": [
+            "Which one is safe for financial records?",
+            "Does the same choice exist for updates?",
+            "What does NO ACTION do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.referential-actions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s department table is the parent of its employee table. Department 40 has three employees, and someone tries to delete it.\n\n- With `RESTRICT`, the delete is refused. Department 40 stays until its people are moved.\n- With `CASCADE`, the department **and its three employees** are gone, pay history and all if that cascades too.\n- With `SET NULL`, the three employees remain with an empty department field, and their wages belong to no department in the cost report.\n\nIf every employee must have a department (`NOT NULL`), the third choice is refused as well, because it would leave an empty box where none is allowed.",
+          "followups": [
+            "What would SET DEFAULT do here?",
+            "Which action would you choose for Koala?",
+            "Who is allowed to run a delete like this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.referential-actions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The setting is chosen once, by a developer, often as a convenience. It is felt years later, when someone deletes one record and has no idea what goes with it.\n\nUnder `CASCADE`, tidying up an old customer can wipe out receivables the customer still owes, with no message beyond \"1 row deleted\". Under `SET NULL`, the receivables survive, but nobody can say who owes them. In both cases the company loses real money, and the auditor loses the **trail** that would show what happened.\n\nIt is worth reading this one line of the table design before trusting any master file that people can delete from.",
+          "followups": [
+            "How can an auditor find rows already lost?",
+            "When is CASCADE the right choice?",
+            "What should happen to old customers instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.referential-actions.card-plain": 1,
+        "isc-relational-databases.referential-actions.card-example": 1,
+        "isc-relational-databases.referential-actions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.delete-rule-for-financial-records",
+      "hash": "aac4ab1357b7",
+      "answers": [
+        {
+          "id": "isc-relational-databases.delete-rule-for-financial-records.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A vendor you no longer use is still part of your history. You bought from it, you paid it, and someone may ask about that years from now. So you do not tear its page out of the book. You write \"closed\" at the top.\n\n`RESTRICT` enforces that habit. It refuses to remove a vendor while any invoice still mentions it.\n\nDeleting along with the parent is fine when the pieces have no life of their own. Throw away a draft invoice, and its lines should go too, since a line with no invoice means nothing.",
+          "followups": [
+            "How is a vendor deactivated?",
+            "Can new invoices be posted to an inactive vendor?",
+            "Would SET NULL be acceptable here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.delete-rule-for-financial-records.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. stops buying from Alder Freight, which has 85 paid invoices and one unpaid one for $9,000. A clerk tries to delete the vendor.\n\nWith `RESTRICT`, the database refuses, because 86 invoices point to Alder. The clerk sets an InactiveDate instead. The history stays, and Grizzly still sees that it owes $9,000.\n\nWith `CASCADE`, all 86 invoices would go with the vendor. Accounts payable would drop by $9,000 without a payment, and when Alder calls about its money, Grizzly has **no record** that it ever bought anything.",
+          "followups": [
+            "Does an InactiveDate stop new payments?",
+            "What about the lines of a posted invoice?",
+            "How would an auditor notice the drop in payables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.delete-rule-for-financial-records.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A liability can vanish without being paid. If deleting a vendor takes its open invoices with it, the balance sheet shows **less debt than the company owes**, and a lender reads a stronger position than the real one.\n\nIt is also a tidy way to hide a fraud. Someone who has been paying a made-up vendor could delete the vendor and take every payment record along. With `RESTRICT`, the vendor and its payments stay where an auditor can find them.\n\nTax authorities and courts can ask for these records for years. \"We cleaned up the vendor list\" is not an answer they accept.",
+          "followups": [
+            "Who should be able to deactivate a vendor?",
+            "Which other master files need RESTRICT?",
+            "How do payments to inactive vendors get found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.delete-rule-for-financial-records.card-plain": 1,
+        "isc-relational-databases.delete-rule-for-financial-records.card-example": 1,
+        "isc-relational-databases.delete-rule-for-financial-records.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.check-and-null",
+      "hash": "00baa407516f",
+      "answers": [
+        {
+          "id": "isc-relational-databases.check-and-null.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A guard at a gate has one instruction: \"Turn away anyone under 18.\" A person who says \"16\" is turned away. A person who says \"18\" goes in. A third shrugs and says nothing. The guard has no proof that this one is under 18, so they go in too.\n\n`CHECK` is that guard. It refuses a value only when it **knows** the rule is broken. A NULL means \"we do not know\", and \"we do not know\" is not the same as \"broken\".\n\nIf you want everyone to state an age, you need a second instruction: nobody passes without answering. That is `NOT NULL`.",
+          "followups": [
+            "Is zero the same as NULL?",
+            "Can both constraints be put on one field?",
+            "Does NOT NULL stop a blank piece of text?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.check-and-null.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. declares its pay rate field like this:\n\n```sql\nHourlyRate DECIMAL(6, 2)\n  CHECK (HourlyRate BETWEEN 15 AND 90)\n```\n\nFour new employees are entered:\n\n| Rate entered | Result |\n|---|---|\n| 24.00 | Accepted: in the range |\n| 240.00 | Refused: out of the range |\n| 12.00 | Refused: out of the range |\n| NULL | **Accepted**: unknown, not false |\n\nThe fourth employee is now on the payroll with no rate, and the pay run may skip them. Adding `NOT NULL` to the declaration makes the clerk supply a rate before the record can be saved.",
+          "followups": [
+            "Would 15.00 exactly be accepted?",
+            "Why does the database treat NULL as unknown?",
+            "How do I find rates already missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.check-and-null.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People see `CHECK (CreditLimit >= 0)` in a table design and believe that every customer has a sensible limit. Some have none at all. When the order system asks whether an order exceeds the limit, the answer for those customers is \"unknown\", and depending on how the program was written, the order may sail through. The company ships goods on credit to someone nobody ever approved.\n\nAn examiner who ticks off \"range check: yes\" and moves on misses it. The two questions are separate: **Is every value in range?** And **is every value there?**",
+          "followups": [
+            "What query lists customers with no credit limit?",
+            "Does WHERE treat NULL the same way?",
+            "When should a missing value be allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.check-and-null.card-plain": 1,
+        "isc-relational-databases.check-and-null.card-example": 1,
+        "isc-relational-databases.check-and-null.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.blank-is-not-null",
+      "hash": "f4d38f604e13",
+      "answers": [
+        {
+          "id": "isc-relational-databases.blank-is-not-null.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a form with a box marked \"required\". One person skips the box. Another draws a tiny dash in it, or taps the space bar, and hands it in. The clerk who checks only that something was put in the box accepts the second form.\n\n`NOT NULL` is that clerk. It asks whether there is a value, not whether the value says anything. To the computer, \"nothing was entered\" and \"a piece of text with no letters in it\" are two different things.\n\nSo to find missing tax IDs, look for both: the boxes that were skipped, and the ones filled with nothing.",
+          "followups": [
+            "What does TRIM do in the query?",
+            "How can the table refuse blanks in the future?",
+            "What about fake values such as 00-0000000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.blank-is-not-null.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s customer file has a required Email field:\n\n| CustomerID | Email |\n|---|---|\n| 1 | `ana@example.com` |\n| 2 | (empty text) |\n| 3 | (three spaces) |\n| 4 | N/A |\n\nA search for `Email IS NULL` finds **no rows**, so the file looks complete. Adding `OR TRIM(Email) = ''` finds customers 2 and 3.\n\nCustomer 4 still escapes, because N/A is real text. Counting how often each value occurs would expose it: a genuine address appears once, while N/A turns up again and again. One in four customers here can actually be emailed.",
+          "followups": [
+            "What constraint would refuse all three bad values?",
+            "Why do clerks type placeholders?",
+            "Does every database treat empty text this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.blank-is-not-null.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client says, \"Tax ID is a required field, so every vendor has one.\" An auditor who searches only for NULLs finds none and agrees. Both are wrong.\n\nMeanwhile, the vendors with a blank ID are the ones worth a look. A real supplier can produce a taxpayer number, and a fake one set up by an employee often cannot. A test that reports the file as **complete** steers everyone away from exactly those records.\n\nIt costs the company in a duller way as well: filings that need the vendor's tax ID cannot be prepared, and someone has to chase the numbers in January.",
+          "followups": [
+            "How do I count vendors that share a tax ID?",
+            "Which data quality dimension is this?",
+            "Would a UNIQUE constraint catch the blanks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.blank-is-not-null.card-plain": 1,
+        "isc-relational-databases.blank-is-not-null.card-example": 1,
+        "isc-relational-databases.blank-is-not-null.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.lookup-table",
+      "hash": "17ef5661655f",
+      "answers": [
+        {
+          "id": "isc-relational-databases.lookup-table.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to control who gets into a party. You can write the names on the door itself, which is fine for three guests. Or you can keep a guest list at the door and check each arrival against it.\n\nA `CHECK` with a fixed list is the writing on the door. A lookup table is the guest list. When someone new is invited, you add a line to the list. You do not have to repaint the door.\n\nThe checking itself is done by a foreign key: the value you type must match a row in the list, or the database refuses it.",
+          "followups": [
+            "Who should be allowed to add a value?",
+            "What else can a lookup table store?",
+            "When is a CHECK list good enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.lookup-table.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells in 14 countries and adds one or two a year. Orders.CountryCode is a foreign key to a Countries table:\n\n| CountryCode | CountryName | Currency |\n|---|---|---|\n| CA | Canada | CAD |\n| MX | Mexico | MXN |\n\nA clerk who types \"MEX\" is refused, because no row has that code. When Koala opens in Brazil, the sales manager adds one row, BR, and orders can use it at once.\n\nOrder **status**, by contrast, has been New, Shipped, or Cancelled for ten years. A simple `CHECK` list does that job, with no extra table to maintain.",
+          "followups": [
+            "Could someone delete Mexico from the list?",
+            "Why store the currency in the lookup table?",
+            "What would adding Brazil take with a CHECK?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.lookup-table.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If any text is allowed as an account code, a journal entry can be posted to account 4100 when the company has no such account. The amount belongs nowhere, and it drops off the financial statements or lands in a suspense line for someone to sort out at month-end.\n\nA lookup table closes that door and opens a smaller one: whoever can add a row can **widen what the system accepts**. Someone who adds an account called \"Miscellaneous clearing\" has made a new place to hide entries. So additions to the list need an owner's approval and a log, like any change to master data.",
+          "followups": [
+            "How would I test for codes not on the list?",
+            "What stops deletion of a code in use?",
+            "Which integrity rules are at work here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.lookup-table.card-plain": 1,
+        "isc-relational-databases.lookup-table.card-example": 1,
+        "isc-relational-databases.lookup-table.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.primary-key-vs-unique",
+      "hash": "11b1375d43c7",
+      "answers": [
+        {
+          "id": "isc-relational-databases.primary-key-vs-unique.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both say \"no two alike\". The difference is how many you may have, and whether a blank is allowed.\n\nA table has one official ID, so one primary key. But plenty of other facts should not repeat either, such as a tax number, an email address, or a serial number, and each can have its own `UNIQUE` rule.\n\nAs for blanks: the official ID must always be there. A `UNIQUE` field may be empty, even on many records, because two unknown numbers are not known to be the same. Ten vendors with no tax ID break no rule, unless you also say `NOT NULL`.",
+          "followups": [
+            "Why aren't two NULLs treated as equal?",
+            "Do all databases allow many NULLs?",
+            "What is a candidate key?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.primary-key-vs-unique.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s Employees table has EmployeeID as its primary key and declares BadgeNo as `UNIQUE`.\n\n| EmployeeID | BadgeNo |\n|---|---|\n| 1 | B-20 |\n| 2 | NULL |\n| 3 | NULL |\n\n- Adding employee 4 with badge B-20 is refused: a repeat.\n- Employees 2 and 3 are both accepted, though neither has a badge.\n- Adding an employee with no EmployeeID is refused.\n\nIf nobody may work at Polar without a badge, the design does not say so. BadgeNo should be `NOT NULL UNIQUE`, and then rows 2 and 3 could not have been saved.",
+          "followups": [
+            "Could BadgeNo have been the primary key?",
+            "Would an empty piece of text be accepted twice?",
+            "How do I add NOT NULL when blanks already exist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.primary-key-vs-unique.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company adds `UNIQUE` to its vendors' tax ID and announces that duplicate vendors are now impossible. They are not. A clerk can set up the same vendor five times by leaving the tax ID empty, and the rule never objects.\n\nThat matters most for the vendors someone would rather not identify. The fake supplier is the one **without** a number, and it walks straight past a control everyone believes in.\n\nSo an examiner reads a `UNIQUE` field together with its NULL setting. \"Unique\" answers half the question. \"Unique and required\" answers all of it.",
+          "followups": [
+            "How do I count vendors with no tax ID?",
+            "What else could a clerk type to get around it?",
+            "Does a unique index work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.primary-key-vs-unique.card-plain": 1,
+        "isc-relational-databases.primary-key-vs-unique.card-example": 1,
+        "isc-relational-databases.primary-key-vs-unique.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.plain-vs-unique-index",
+      "hash": "cef3676c6bd5",
+      "answers": [
+        {
+          "id": "isc-relational-databases.plain-vs-unique-index.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The index at the back of a book tells you that \"leases\" is on pages 40 and 212. It helps you find things. It does not stop the author from writing about leases twice.\n\nA plain database index is the same: a sorted list that saves the computer from reading every row. Two vendors with one tax ID simply appear next to each other in it.\n\nA `UNIQUE` index adds a rule to the list. Each entry may appear once, so the second vendor with that ID is turned away. One word in the definition separates a **speed aid** from a **control**.",
+          "followups": [
+            "How do I tell them apart in a schema?",
+            "Is a unique index the same as a UNIQUE constraint?",
+            "Does a unique index allow NULLs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.plain-vs-unique-index.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s developer writes two lines for the Assets table:\n\n```sql\nCREATE INDEX ix_tag\n  ON Assets (AssetTag);\nCREATE UNIQUE INDEX ux_serial\n  ON Assets (SerialNo);\n```\n\nA clerk then enters a laptop that is already on file, with the same tag, T-90, and the same serial number, S-4417.\n\nThe first index does not care: a second T-90 would be accepted. The second index refuses the row because S-4417 is already there. If the clerk mistypes the serial number, though, the laptop goes in **twice under one tag**, since nothing protects AssetTag.",
+          "followups": [
+            "How should AssetTag be declared?",
+            "Would a primary key on AssetTag be enough?",
+            "What happens if duplicates exist before the index is made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.plain-vs-unique-index.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A schema listing that shows an index on vendor tax ID looks reassuring. Someone skimming it can write \"duplicate vendors prevented\" in the workpapers when nothing of the kind is true.\n\nThe company then relies on a control that does not exist. Duplicate vendors build up, invoices are paid twice, and every report to management says that the risk is covered.\n\nThe fix is small, one word in the definition. But it can be applied only after the existing duplicates are found and merged, so the **longer** the mix-up lasts, the more work it leaves.",
+          "followups": [
+            "How do I list existing duplicate tax IDs?",
+            "Why do databases build indexes for primary keys?",
+            "Which rule in the dictionary should I compare with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.plain-vs-unique-index.card-plain": 1,
+        "isc-relational-databases.plain-vs-unique-index.card-example": 1,
+        "isc-relational-databases.plain-vs-unique-index.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.declared-vs-enforced",
+      "hash": "cb8b85442dea",
+      "answers": [
+        {
+          "id": "isc-relational-databases.declared-vs-enforced.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sign on a door says \"Alarm on.\" That does not prove that the alarm is on. Someone may have switched it off to move furniture and forgotten to switch it back.\n\nA rule in a database design is the sign. To load a million old records quickly, staff often turn the rules off for a night. Or the rule was put up only after the bad records were already inside, and nobody checked them.\n\nSo you look at two things: what the design says, and whether the data actually obeys it. If one invoice points to a customer who does not exist, the rule **was not working** when that invoice was saved, whatever the sign says.",
+          "followups": [
+            "What query finds orphan records?",
+            "How would I learn a constraint was disabled?",
+            "Why are screen checks weaker than database rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.declared-vs-enforced.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. declares `CHECK (Quantity > 0)` on its stock movements. During a system migration, an administrator disables it to load 300,000 old rows, then turns it back on without checking them.\n\nAn auditor reads the table design, sees the rule, and still runs a test:\n\n```sql\nSELECT COUNT(*)\nFROM StockMoves\nWHERE Quantity <= 0;\n```\n\nIt returns 412. New rows are being checked, but 412 bad ones came in **during the load**. The design was right, and the data was not. Kodiak must correct those rows and find out who approved the load.",
+          "followups": [
+            "Would this query find missing quantities too?",
+            "What if new bad rows keep appearing?",
+            "Who should approve disabling a constraint?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.declared-vs-enforced.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If you read only the design, you can sign off on a control that has been switched off for two years. Meanwhile, invoices to customers who do not exist sit in receivables, and any report that joins invoices to customers leaves them out without a word. The subledger and the report then differ, and nobody can say why.\n\nChecks built into an entry screen need the same doubt. The screen protects against the clerk who uses it. It does nothing about the overnight import, or about an administrator who types straight into the table, and that is the route a **fraud** would take.",
+          "followups": [
+            "What tests cover all three integrity rules?",
+            "Which changes to constraints should be logged?",
+            "Is a rule in the application ever enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.declared-vs-enforced.card-plain": 1,
+        "isc-relational-databases.declared-vs-enforced.card-example": 1,
+        "isc-relational-databases.declared-vs-enforced.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.distinct-count-gap",
+      "hash": "64ed0a999d1d",
+      "answers": [
+        {
+          "id": "isc-relational-databases.distinct-count-gap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people count the same pile of tickets. One counts pieces of paper: 1,200. The other counts **different numbers** and gets 1,198. Two papers added nothing to the second count.\n\nThat can happen in two ways. A ticket may carry a number already counted, or a ticket may have no number at all, so there is nothing to count. From the totals alone, you cannot tell which.\n\nEither way, the numbers are not doing their job. If every ticket had its own, the two counts would match. The gap proves that the system let tickets in without checking.",
+          "followups": [
+            "What queries would show which rows are at fault?",
+            "What if the two counts are equal?",
+            "Could three rows share one number here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.distinct-count-gap.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has five receipts:\n\n| ReceiptID | Amount |\n|---|---:|\n| 1 | 100 |\n| 2 | 250 |\n| 2 | 250 |\n| NULL | 80 |\n| 3 | 60 |\n\n```sql\nSELECT COUNT(*),\n  COUNT(DISTINCT ReceiptID)\nFROM Receipts;\n```\n\n`COUNT(*)` counts every row: 5. `COUNT(DISTINCT ReceiptID)` counts the values 1, 2, and 3: 3. It skips the second 2 and the NULL.\n\nThe gap is 2, made up here of **one duplicate and one missing number**. Two duplicates, or two missing numbers, would have given the same gap.",
+          "followups": [
+            "What would COUNT(ReceiptID) return?",
+            "Is receipt 2 a true duplicate or two receipts?",
+            "How should Bear stop this from happening again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.distinct-count-gap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is about the cheapest test there is: two counts, a few seconds, and you know whether each document can be told from every other.\n\nA gap means that some later step may go wrong. If one invoice was loaded twice, sales are **overstated**. If two different invoices share a number, a payment meant for one can clear the other, and a customer who paid is chased for the money. An invoice with no number cannot be selected, confirmed, or traced at all.\n\nIt also tells you something about the system: the primary key was not being enforced when these rows were saved, so the other rules in the design deserve a test as well.",
+          "followups": [
+            "How do I tell a double load from shared numbers?",
+            "Why might a primary key not be enforced?",
+            "Should this test run on every extract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.distinct-count-gap.card-plain": 1,
+        "isc-relational-databases.distinct-count-gap.card-example": 1,
+        "isc-relational-databases.distinct-count-gap.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.finding-duplicate-ids",
+      "hash": "82006b4413ed",
+      "answers": [
+        {
+          "id": "isc-relational-databases.finding-duplicate-ids.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort the invoices into piles, one pile for each invoice number. Count each pile. Then show me only the piles with more than one sheet in them.\n\nThat is the whole query, line by line. `GROUP BY` makes the piles, `COUNT(*)` counts them, and `HAVING` keeps the tall ones. `HAVING` comes after the piles are made, which is why it can ask about their size. `WHERE` looks at single sheets before any piles exist, so it cannot.\n\nInvoices with no number at all need their own search, because there is no number to report them under.",
+          "followups": [
+            "Why can't WHERE test the count?",
+            "What if several invoices have no number?",
+            "How do I see the full duplicate rows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.finding-duplicate-ids.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has these checks:\n\n| CheckNo | Payee |\n|---|---|\n| 700 | Alder Freight |\n| 701 | Birch Supply |\n| 701 | Cedar Tools |\n| 702 | Birch Supply |\n\n```sql\nSELECT CheckNo, COUNT(*)\nFROM Checks\nGROUP BY CheckNo\nHAVING COUNT(*) > 1;\n```\n\nThe groups are 700 (1 row), 701 (2 rows), and 702 (1 row). Only 701 has more than one, so the result is a single row: **701, 2**.\n\nNext, look at both rows. The payees differ, so these are two checks sharing a number, not one check entered twice.",
+          "followups": [
+            "What if both rows had the same payee?",
+            "How would I find duplicate payees instead?",
+            "What would the query return if nothing repeated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.finding-duplicate-ids.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Finding out that a file has \"some duplicates\" helps nobody. This query names them, so someone can pull the two documents and see what happened.\n\nThe answer decides the correction. If one invoice was recorded twice, sales and receivables are both **overstated**, and one record must go. If two real invoices share a number, deleting one would erase a genuine sale. The query cannot tell these apart, and a person has to look.\n\nRun it before other tests. A total, an aging, or a sample drawn from a file with repeats in it carries the error along.",
+          "followups": [
+            "Can the query show the total amount repeated?",
+            "How do I test for repeated vendor and amount?",
+            "What constraint would make this query unnecessary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.finding-duplicate-ids.card-plain": 1,
+        "isc-relational-databases.finding-duplicate-ids.card-example": 1,
+        "isc-relational-databases.finding-duplicate-ids.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.data-dictionary",
+      "hash": "d938e4c779b5",
+      "answers": [
+        {
+          "id": "isc-relational-databases.data-dictionary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A map has a legend. Without it, you can see a blue line, but you cannot say whether it is a river or a railway. A data dictionary is the legend for a database.\n\nA field called Amt2 tells you almost nothing. The dictionary says that it is the invoice total before sales tax, in dollars, always above zero, calculated from the lines, and owned by the controller.\n\nIt also states the rules the data should follow, and that gives you something to test against. If the dictionary says \"always above zero\" and the data holds a negative, you have found a problem, and nobody can say it was meant to be that way.",
+          "followups": [
+            "Who writes and updates the dictionary?",
+            "What does metadata mean?",
+            "What if there is no dictionary at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.data-dictionary.card-example.v1",
+          "preset": "card-example",
+          "text": "An auditor testing year-end cutoff at Grizzly Inc. finds two dates on each sale: OrderDate and TransDate. The dictionary says:\n\n| Field | Meaning | Source |\n|---|---|---|\n| OrderDate | Day the order was taken | Web store |\n| TransDate | Day the goods shipped | Warehouse |\n\nGrizzly records revenue on shipment, so the test must use **TransDate**. \"TransDate\" could easily have been taken for the date the entry was posted.\n\nAn order taken on December 29 and shipped on January 4 belongs to next year. A test built on OrderDate would have put it in this one.",
+          "followups": [
+            "What else would the dictionary say about TransDate?",
+            "What if the data disagrees with the dictionary?",
+            "Who should be asked when a field is not listed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.data-dictionary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a dictionary, people guess what fields mean, and different people guess differently. One analyst subtracts returns from the sales field, and another assumes that they were already taken off. Management gets two revenue figures and trusts the one it likes.\n\nFor an examiner, the loss is bigger. The dictionary is where someone wrote down what the database is **supposed** to do. Without it, a missing date or an odd code is hard to call an error, because nobody ever said that it was not allowed. The client can explain anything away.",
+          "followups": [
+            "How do I test a schema against the dictionary?",
+            "What makes a dictionary go out of date?",
+            "Does the dictionary store the data itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.data-dictionary.card-plain": 1,
+        "isc-relational-databases.data-dictionary.card-example": 1,
+        "isc-relational-databases.data-dictionary.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.active-vs-passive-dictionary",
+      "hash": "73c26e5798c0",
+      "answers": [
+        {
+          "id": "isc-relational-databases.active-vs-passive-dictionary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is a mirror, and the other is a photograph.\n\nAn active dictionary is the mirror. The database keeps a record of its own structure, and the dictionary reads from it, so when a field changes, the dictionary shows it right away. A passive dictionary is the photograph: a document someone wrote on a certain day. It was right that day. If the structure changes and nobody takes a new picture, it goes on showing the past.\n\nYou usually need both. The database knows a field's type and size, but only a person can write down what it **means** and who answers for it.",
+          "followups": [
+            "What is a system catalog?",
+            "How can a passive dictionary be kept current?",
+            "Which half holds the business meaning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.active-vs-passive-dictionary.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. keeps its dictionary in a spreadsheet. In March, a developer lengthens CustomerCode from 6 to 8 characters and adds a field named HoldFlag. The spreadsheet is not touched.\n\nIn October, an auditor asks for the dictionary and gets one that says 6 characters and mentions no HoldFlag. The database's **catalog**, which updated itself in March, shows both changes.\n\nThe auditor now has two findings: a wrong entry, and a field whose meaning nobody has recorded. HoldFlag turns out to block shipments to certain customers, which matters a good deal to anyone testing sales.",
+          "followups": [
+            "What control would have kept the spreadsheet current?",
+            "How would the auditor query the catalog?",
+            "Could the catalog explain what HoldFlag means?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.active-vs-passive-dictionary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An out-of-date dictionary is more dangerous than none, because people believe it. A programmer who builds an interface from it cuts 8-character customer codes to 6, and two customers suddenly look like one. Payments land on the wrong account.\n\nAn auditor is misled in a quieter way: tests are designed around fields and rules that no longer exist, and the new field, where the risk may now sit, is never looked at.\n\nSo with a passive dictionary, the first question is always **when it was last updated**, and whether changes to the database require someone to update it.",
+          "followups": [
+            "Where does change management come in?",
+            "Who owns the business half of the dictionary?",
+            "How do I compare a passive dictionary with the schema?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.active-vs-passive-dictionary.card-plain": 1,
+        "isc-relational-databases.active-vs-passive-dictionary.card-example": 1,
+        "isc-relational-databases.active-vs-passive-dictionary.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-relational-databases.dictionary-schema-mismatch",
+      "hash": "3c50cdd698c7",
+      "answers": [
+        {
+          "id": "isc-relational-databases.dictionary-schema-mismatch.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The dictionary is the rule book, and the catalog is a list of the locks actually fitted. The rule book says, \"This door is always locked.\" The list shows no lock on that door.\n\nNobody may have walked through it yet. But nothing is stopping them, and that is a finding in itself: the rule exists only on paper.\n\nThen comes the second question: has it already happened? Open the table, and look for records with the box left empty. The missing lock is one finding. Any empty boxes are its **result**.",
+          "followups": [
+            "What if no empty rows are found?",
+            "What other mismatches can appear?",
+            "Which finding is worse, the rule or the rows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.dictionary-schema-mismatch.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s dictionary says every purchase order must have an ApproverID. The catalog lists ApproverID with IS_NULLABLE = YES.\n\nSo the database would save an order nobody approved. The auditor checks whether it has:\n\n```sql\nSELECT PO_ID, Amount\nFROM PurchaseOrders\nWHERE ApproverID IS NULL;\n```\n\nIt returns 14 orders. Koala has **two** things to do: find out who, if anyone, approved those 14, and add `NOT NULL` so it cannot happen again. The constraint has to come second, because it cannot properly be put in place while 14 rows still break it.",
+          "followups": [
+            "What if the entry screen already requires an approver?",
+            "Would NOT NULL prove the approver was authorized?",
+            "What if the query had returned nothing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-relational-databases.dictionary-schema-mismatch.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everyone at the company believes that the field is always filled in, because the document says so. Managers design other controls on top of that belief. If the shipping date is \"required\", nobody writes a report of missing shipping dates, and the sales that lack one slip past every **cutoff** test at year-end.\n\nThe comparison is cheap, too. Reading the catalog against the dictionary covers every field in the database in one pass, before anyone opens a single record. It tells you which of hundreds of fields deserve a closer look, and which rules the company only thinks it has.",
+          "followups": [
+            "How do I read IS_NULLABLE from the catalog?",
+            "What if the catalog shows a field the dictionary lacks?",
+            "Does a matching schema prove the data is clean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-relational-databases.dictionary-schema-mismatch.card-plain": 1,
+        "isc-relational-databases.dictionary-schema-mismatch.card-example": 1,
+        "isc-relational-databases.dictionary-schema-mismatch.card-matters": 1
+      }
+    }
+  ]
+}

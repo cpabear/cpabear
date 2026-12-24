@@ -1,0 +1,475 @@
+{
+  "chapter": "aud-other-information-in-audited-documents",
+  "cards": [
+    {
+      "question": "aud-other-information-in-audited-documents.other-information-definition",
+      "hash": "0f8ea5d245c9",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.other-information-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An annual report is a package. In the middle sit the audited financial statements. Around them the company puts things it wrote itself: a letter from the CEO, charts, five years of highlights, a page on sustainability.\n\n\"Other information\" is the name for that wrapping. It can be numbers or words. What makes it \"other\" is that nobody audited it, even though it is bound into the same document as something that was.\n\nThe boundary is the annual report. A brochure or a web page that is not part of that report is outside the term, however financial it looks.",
+          "followups": [
+            "How do I tell whether a document is an annual report?",
+            "Is required supplementary information part of it?",
+            "What does the auditor have to do with it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.other-information-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is private. Each March it sends its owners a 40-page booklet called \"Our Year\". It holds the audited statements and notes, the auditor's report, a letter from the president, a chart of units shipped, and a page on safety training.\n\nThe booklet is an annual report, whatever its title says, because it tells the owners each year how the business did and contains the audited statements. The letter, the shipping chart, and the safety page are all **other information**, although one of them has no dollar figures at all. The statements, the notes, and the auditor's report are not.",
+          "followups": [
+            "What if the booklet left out the audited statements?",
+            "What if the president's letter were mailed separately?",
+            "Must the auditor see the booklet before reporting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.other-information-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender leafing through a glossy report sees one document, not two. If page 4 boasts of record profit and page 22 shows a loss, the lender may remember page 4 and assume that the auditor stands behind it.\n\nDrawing a line around \"other information\" settles who owes what. Management wrote it and answers for it. The auditor must read it, and must say in a nonissuer's report that the opinion does not cover it. If the auditor misjudges which documents are in the package, it may never read the page that contradicts its own opinion.",
+          "followups": [
+            "What happens if the CEO's letter contradicts the statements?",
+            "Who decides which documents make up the annual report?",
+            "What if part of it arrives after the report date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.other-information-definition.card-plain": 1,
+        "aud-other-information-in-audited-documents.other-information-definition.card-example": 1,
+        "aud-other-information-in-audited-documents.other-information-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.inside-or-outside-the-term",
+      "hash": "14eaa8ec3308",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort each item with two questions. Is it inside the annual report? And does some other auditing standard already deal with it?\n\nThe CEO's letter and the operating statistics are inside, and nothing else covers them, so they fall into the \"other information\" bin. Required supplementary information is inside too, but a standard setter demands it, and it has its own set of procedures. The earnings release fails the first question: it went out alone, weeks earlier, to the newswires.\n\nSo the term is a leftover category: whatever is in the annual report that is not audited and has no standard of its own.",
+          "followups": [
+            "What procedures apply to required supplementary information?",
+            "Where do offering documents such as prospectuses fit?",
+            "Is supplementary information the same as other information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a private ski maker, plans to publish these:\n\n- A chart of its stores by region, on page 6 of the annual report\n- A table of selected data for five years, on page 30\n- A schedule of selling expenses that it hired the auditor to report on, after the notes\n- A press release about its best season ever, sent out in February\n\nThe chart and the five-year table are **other information**. The expense schedule is supplementary information, and the auditor reports on it under a different standard. The press release stands alone, outside the annual report. So the auditor reads and considers two of the four items as other information.",
+          "followups": [
+            "What if the press release were reprinted in the annual report?",
+            "What does reporting on a supplementary schedule involve?",
+            "Does the auditor ignore the press release completely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each bin comes with different work and different words in the report. Suppose that an auditor treats a city's required schedules as mere other information. It reads them and moves on, and skips the inquiries and comparisons that required supplementary information calls for. Its report then describes work that does not match what the reader is looking at.\n\nThe opposite slip costs money. An auditor who treats every press release as other information takes on reading and reporting duties that the standard never gave it, and may appear to be connected with claims it never saw in final form.",
+          "followups": [
+            "How does the report treat required supplementary information?",
+            "Which government schedules are supplementary information?",
+            "Which items in an ACFR are other information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-plain": 1,
+        "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-example": 1,
+        "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.mdna-company-vs-government",
+      "hash": "b8a21ff03beb",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.mdna-company-vs-government.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two reports can each have a section titled \"Management's Discussion and Analysis\", and the auditor treats them differently. What counts is not the title but who asked for the section.\n\nAccounting standards do not make a private company include an MD&A with its statements. If it adds one, that is management talking in its own annual report, so the auditor reads it and considers whether it fits.\n\nFor a city, the accounting standard setter, GASB, says that the statements must come with an MD&A. It is still not audited, but it is part of what the framework requires, so the auditor does somewhat more: the limited procedures for required supplementary information.",
+          "followups": [
+            "What are the limited procedures for RSI?",
+            "Is a city's MD&A covered by the opinion?",
+            "What if a city leaves its MD&A out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.mdna-company-vs-government.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA firm audits both Cub Co., a private toy maker, and Bear City.\n\nCub Co.'s annual report has an MD&A that says sales rose 9%. The auditor compares that with the income statement, considers whether the rest fits what it learned in the audit, and names the MD&A in the report's **Other Information** section.\n\nBear City's MD&A explains why the general fund balance fell by $2 million. The auditor applies the **RSI procedures**: it asks management how the section was prepared and compares it with the statements and with management's answers. The report mentions it under required supplementary information instead.\n\nThe two sections look alike, and neither gets an opinion.",
+          "followups": [
+            "Which other parts of a city's report are RSI?",
+            "What about the city's letter of transmittal?",
+            "How is a public company's MD&A treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.mdna-company-vs-government.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who audits companies all year and then takes on a town can easily carry over the wrong habit. The town's MD&A gets a quick read, the inquiries that RSI calls for are never made, and the report puts it under the wrong heading.\n\nThe people who rely on it are bondholders and council members, who lean on the MD&A because it is the plain-language part of a very long report. If it leaves out something GASB requires, they should be told in the auditor's report. An auditor who thinks of it as optional reading would not notice that anything was missing.",
+          "followups": [
+            "Is a city's statistical section treated the same way?",
+            "Does missing RSI change the opinion?",
+            "Which other government information is RSI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.mdna-company-vs-government.card-plain": 1,
+        "aud-other-information-in-audited-documents.mdna-company-vs-government.card-example": 1,
+        "aud-other-information-in-audited-documents.mdna-company-vs-government.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.level-of-assurance",
+      "hash": "fc4a11c3c365",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.level-of-assurance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Assurance is a promise about work done. An audit makes a strong promise. A review makes a weaker one. For the CEO's letter and the charts, the auditor makes no promise at all.\n\nIt may sound odd, since the auditor has read every page. But reading is not testing. If the letter says that customers love the new product, the auditor has not called a single customer. It has only asked itself, \"Does this clash with the statements, or with what I know?\"\n\nFinding no clash is a much smaller thing than saying the letter is right, so the report states plainly that it gives no opinion or any form of assurance on it.",
+          "followups": [
+            "How is this different from limited assurance?",
+            "What does the auditor do if something does clash?",
+            "Does the auditor need outside evidence for it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.level-of-assurance.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s annual report says that 94% of customers would buy again. The auditor has seen no survey and has no reason to doubt the figure. It asks for no evidence, writes to no customers, and moves on.\n\nTwo pages later, the report says that Koala has no debt. The auditor knows that there is a $3 million bank loan in the balance sheet. That does clash, so it goes to management.\n\nThe report gives **no assurance** on either sentence. Reading was enough to catch the second, and it left the first exactly where it was: a claim made by management alone.",
+          "followups": [
+            "Should the auditor ask for the customer survey?",
+            "What if management refuses to fix the debt sentence?",
+            "Which claims must be compared with the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.level-of-assurance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors tend to assume that the auditor's signature covers everything between the covers. A buyer who pays more for a company because of an unaudited \"order backlog of $80 million\" may later say, \"But it was in the audited report.\"\n\nSaying \"no assurance\" out loud protects both sides. The buyer learns to check the backlog before paying for it. The auditor is not held to a promise it never made. If a report hinted at even limited comfort, readers would stop checking the very pages where management has the most freedom to put things favorably.",
+          "followups": [
+            "Where in the report is this stated?",
+            "Does an issuer's report say the same thing?",
+            "What does the auditor's reading actually catch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.level-of-assurance.card-plain": 1,
+        "aud-other-information-in-audited-documents.level-of-assurance.card-example": 1,
+        "aud-other-information-in-audited-documents.level-of-assurance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.read-and-consider",
+      "hash": "89c7429bcbaf",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.read-and-consider.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor reads the annual report's extra pages with two references at hand. One is on paper: the audited statements. If the letter says revenue was $52 million, the statements should say the same.\n\nThe other is in the auditor's head. After months in the business, it knows how many plants there are, which product was dropped, and which lawsuit is still open. None of that may appear in the statements, but a letter that gets it wrong will sound wrong.\n\nEverything else, such as a claim about the climate or market share, it cannot check against either one. There it simply does not switch off its attention.",
+          "followups": [
+            "Must every number in the report be compared?",
+            "What if a claim is outside the auditor's expertise?",
+            "Does the auditor look for things management left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.read-and-consider.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s annual report has three sentences the auditor marks.\n\n- \"Net income rose to $6.4 million.\" The income statement shows $4.6 million. This clashes with the **statements**.\n- \"Our Denver plant ran at full capacity all year.\" In December the auditor counted inventory there, and half the lines had been idle since August. This clashes with its **knowledge from the audit**.\n- \"Our packaging decomposes in 30 days.\" The auditor knows nothing about that. It sees no sign that the claim is wrong, so it does not investigate.\n\nIt raises the first two with management. The first may be a typing error. The second may be wishful thinking.",
+          "followups": [
+            "What happens if management corrects both sentences?",
+            "What if the income statement were the one in error?",
+            "When should management consult an outside expert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.read-and-consider.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Checking only against the statements would catch wrong totals and miss wrong stories. A letter could say that the company \"opened 40 stores\" when the auditor knows that it closed 12. No line in the balance sheet would contradict it, yet an investor deciding whether the company is growing would be badly misled.\n\nThe auditor is one of the few outsiders who knows the truth from the inside. Asking it to use that knowledge costs almost nothing, and it gives readers a check that a proofreader with a calculator could never provide.",
+          "followups": [
+            "Is the auditor blamed for errors it did not notice?",
+            "How does the auditor pick which items to compare?",
+            "What counts as a misstatement of other information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.read-and-consider.card-plain": 1,
+        "aud-other-information-in-audited-documents.read-and-consider.card-example": 1,
+        "aud-other-information-in-audited-documents.read-and-consider.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.statements-are-wrong",
+      "hash": "4728b0dc46a2",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.statements-are-wrong.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two documents disagree, and it is natural to assume that the unaudited one is wrong. Sometimes it is the other way around: the MD&A has the right number, and the audited statements do not.\n\nThen this is no longer a question about other information. The auditor has found an error in the very thing it is giving an opinion on. It asks management to fix the statements. If management will not, and the amount is material, the opinion has to say so: qualified, or adverse if the error is also pervasive.\n\nThe MD&A was only the messenger.",
+          "followups": [
+            "How does the auditor find out which one is wrong?",
+            "When would the opinion be adverse?",
+            "What if the error is not material?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.statements-are-wrong.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' MD&A says that it settled a lawsuit in December for $2 million. The statements show no such liability. The auditor asks for the settlement papers and finds that they were signed on December 18. The MD&A is right.\n\nSo liabilities and expenses are understated by $2 million, which is material to Panda. The auditor asks for an adjustment, and management refuses because it would break a loan covenant.\n\nThe auditor gives a **qualified opinion** and describes the missing liability in the basis section. It would be wrong to write this up in the Other Information section, since nothing there is misstated.",
+          "followups": [
+            "What if Panda records the liability after all?",
+            "Why had the audit not found the settlement earlier?",
+            "Would refusing raise doubts about other answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.statements-are-wrong.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The danger is a quiet fix in the wrong place. Management may offer to \"make them agree\" by changing the MD&A, which removes the clash and leaves the error in the audited numbers. A lender would then read two documents that match and are both wrong, with a clean opinion on top.\n\nAn inconsistency is evidence, so the auditor has to ask which side is right before accepting any correction. If it only cares that the pages agree, it can help hide a misstatement that it already had in its hands, and it answers for the opinion it signed.",
+          "followups": [
+            "What procedures show which document is right?",
+            "What if the inconsistency surfaces after the report date?",
+            "How are uncorrected misstatements evaluated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.statements-are-wrong.card-plain": 1,
+        "aud-other-information-in-audited-documents.statements-are-wrong.card-example": 1,
+        "aud-other-information-in-audited-documents.statements-are-wrong.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.uncorrected-other-information",
+      "hash": "aa8da61026af",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.uncorrected-other-information.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The audited statements are fine, but a page next to them is wrong, and management will not change it. The auditor cannot rewrite the page, because it belongs to management. What it can do is climb a ladder.\n\nFirst it goes over management's head, to the board or the audit committee, and asks them to have it corrected. If that fails, it uses the one thing that is its own: its report. There it tells readers what is wrong on the page. In a bad case it goes further and holds back the report, or walks away.\n\nThe opinion itself stays clean, because the statements are not the problem.",
+          "followups": [
+            "Why does the opinion stay unmodified?",
+            "When is withdrawing the right answer?",
+            "Does an issuer's auditor follow the same steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.uncorrected-other-information.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is private. The president's letter says that the company \"repaid all bank debt this year\". The balance sheet correctly shows a $5 million loan. The president likes the sentence and will not cut it.\n\nThe auditor writes to the board and asks for a correction. The board does nothing before the report is due. So the auditor's report includes, in the **Other Information** section, a statement that the letter is materially misstated because the balance sheet reports a $5 million bank loan that is still outstanding.\n\nThe opinion on the statements is **unmodified**. The auditor also rereads what the president told it elsewhere, since someone who insists on one false sentence may have given others.",
+          "followups": [
+            "What if the board had fixed the letter?",
+            "Which other representations might be doubtful now?",
+            "What if the letter came after the report date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.uncorrected-other-information.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor stayed silent, a supplier could read \"all bank debt repaid\", extend credit, and learn later that a bank stands ahead of it. The true figure was in the balance sheet all along, but few people read page 30 to check page 2.\n\nThere is a second reason to take it seriously. Management has just shown that it will publish something it knows to be false. Much of an audit rests on what the same people say in inquiries and in the representation letter. An auditor who shrugs at the letter is ignoring evidence about the honesty behind every other answer.",
+          "followups": [
+            "How does doubt about integrity affect the audit?",
+            "What if the misstatement is small?",
+            "Who are those charged with governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.uncorrected-other-information.card-plain": 1,
+        "aud-other-information-in-audited-documents.uncorrected-other-information.card-example": 1,
+        "aud-other-information-in-audited-documents.uncorrected-other-information.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.when-section-is-included",
+      "hash": "a4c803b88c3e",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.when-section-is-included.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The section tells readers what the auditor has read. If it has read something by the day it dates the report, there is something to tell. If nothing has arrived, there is not, and the section would describe work that has not been done.\n\nEven one piece is enough. When the CEO's letter is in and the charts are still at the printer, the section goes in and names the letter.\n\nLeaving it out does not end the auditor's duty. It still reads the rest when it arrives. It just cannot report on it in a report that is already dated.",
+          "followups": [
+            "What happens to information that arrives later?",
+            "Does the auditor need a promise from management?",
+            "Must issuers' reports include this section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.when-section-is-included.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is private, and its auditor dates the report March 10. On that day, the auditor has the president's letter in final form, but not the five-year table or the safety page, which are due in April.\n\nThe report **includes** an Other Information section, and it identifies the president's letter. Management has given a written representation that it will provide the rest when it is ready, before the annual report is issued.\n\nAt Polar Inc., another private company, nothing but the statements is ready on the report date. That report has **no** Other Information section.",
+          "followups": [
+            "What if the April pages contain an error?",
+            "Is a draft of the letter good enough?",
+            "Would the auditor reissue the report in April?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.when-section-is-included.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A section written too early misleads. If the report says the auditor read the annual report's other information and it had only seen an outline, readers will believe that someone compared the final CEO's letter with the numbers. Nobody did.\n\nA missing section misleads the other way. The auditor had the letter, found that it contradicts the statements, and the reader is never told. Tying the section to what was in hand on the report date keeps the report honest about the work done, which is all that a lender or an owner can judge it by.",
+          "followups": [
+            "How does the section identify what was obtained?",
+            "Why does the auditor try to get it early?",
+            "What if management never delivers the rest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.when-section-is-included.card-plain": 1,
+        "aud-other-information-in-audited-documents.when-section-is-included.card-example": 1,
+        "aud-other-information-in-audited-documents.when-section-is-included.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.other-information-section-contents",
+      "hash": "71e404ed8c99",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.other-information-section-contents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Read as a conversation with the reader, the section is easy to remember.\n\nWho wrote these pages? Management did. Which pages do you mean? The letter and the highlights we received. Did you audit them? No, and our opinion does not reach them. Then what did you do? We read them and considered whether they clash with the statements or look wrong. And did they? If something material was wrong and stayed wrong, we have to tell you, and here it is.\n\nThe last answer is the only part that changes much from one company to the next. The rest is there so that nobody mistakes reading for auditing.",
+          "followups": [
+            "Where does the section go in the report?",
+            "What does it say when nothing is wrong?",
+            "Does the section change the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.other-information-section-contents.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private. By the report date its auditor has the chair's letter and a page of operating statistics. The statistics say that Panda shipped 9 million units, but the auditor knows from its inventory work that the figure was about 7 million, and Panda will not change it.\n\nThe section would say, in short: management is responsible for the other information, which comprises the chair's letter and the operating statistics. Our opinion does not cover it, and we give no assurance on it. Our responsibility is to read it and consider it. We must describe any uncorrected material misstatement, and we have concluded that **units shipped are overstated**.",
+          "followups": [
+            "How would it read with no misstatement?",
+            "What if only part of the information had arrived?",
+            "Should the auditor have gone to the board first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.other-information-section-contents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of the five closes off a misunderstanding that somebody would otherwise pay for. Leave out who is responsible, and an investor blames the auditor for a CEO's forecast. Leave out which pages, and readers assume that the auditor saw the ones printed later. Leave out \"does not cover\", and an unaudited sales chart borrows the credit of the audited statements.\n\nThe last one has the most bite. Because the auditor must describe an uncorrected misstatement, management knows that an exaggeration will be named in print, next to the opinion. Most would rather fix the sentence.",
+          "followups": [
+            "What can the auditor do besides describing it?",
+            "What wording shows that no assurance is given?",
+            "What if management disputes the auditor's description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.other-information-section-contents.card-plain": 1,
+        "aud-other-information-in-audited-documents.other-information-section-contents.card-example": 1,
+        "aud-other-information-in-audited-documents.other-information-section-contents.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-other-information-in-audited-documents.issuer-report-section",
+      "hash": "959708b2aa76",
+      "answers": [
+        {
+          "id": "aud-other-information-in-audited-documents.issuer-report-section.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For a private company, the auditor's report has a set place to talk about the CEO's letter and the charts. For a public company, it does not. The PCAOB asks the auditor to read those pages just as carefully, but not to write about them in the ordinary case.\n\nSo silence in a public company's report does not mean that the auditor skipped them. It means that nothing had to be said.\n\nWhen there is a serious clash that management will not fix, the auditor has to choose a way to speak up: add a paragraph, hold back the report, or leave. The rule lists the options and leaves the choice to judgment.",
+          "followups": [
+            "Which documents does the PCAOB rule cover?",
+            "What about a material misstatement of fact?",
+            "Does the rule apply to a prospectus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.issuer-report-section.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. In its draft Form 10-K, the MD&A says that operating cash flow was $30 million. The audited cash flow statement shows $18 million.\n\nThe auditor asks for a correction, Polar changes the MD&A, and the auditor's report says **nothing** about it. A reader would never know.\n\nHad Polar refused, the auditor would consider an **explanatory paragraph** describing the inconsistency, withholding the report, or withdrawing. If Polar were private, the routine part would differ too: the report would have an Other Information section even with no problem at all.",
+          "followups": [
+            "What would the explanatory paragraph say?",
+            "Why would withholding the report hurt Polar?",
+            "Is the audit committee told about this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-other-information-in-audited-documents.issuer-report-section.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone comparing two reports may draw the wrong conclusion. A private company's report has a section on other information and a public company's has none, so the second auditor looks less careful. An investor who thinks so has misread the rules, not the work.\n\nFor the auditor, the risk is using the wrong template. An issuer's report that borrows the AICPA section refers to a requirement that its standards do not contain. A nonissuer's report without it leaves out something required. Neither error touches a number, but each tells readers something untrue about what the auditor was asked to do.",
+          "followups": [
+            "What if a misstatement of fact stays uncorrected?",
+            "What if the problem surfaces after the report date?",
+            "Do both standards define a misstatement the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-other-information-in-audited-documents.issuer-report-section.card-plain": 1,
+        "aud-other-information-in-audited-documents.issuer-report-section.card-example": 1,
+        "aud-other-information-in-audited-documents.issuer-report-section.card-matters": 1
+      }
+    }
+  ]
+}

@@ -153,7 +153,7 @@ Integrated audit: required for which companies?
 
 ???
 
-**Accelerated and large accelerated filers** must, under Section 404(b) of the Sarbanes-Oxley Act.
+**Accelerated and large accelerated filers** must, under Section 404(b) of the Sarbanes-Oxley Act, unless they are emerging growth companies.
 
 A nonissuer is not required to have one, but it can engage its auditor to perform one under the AICPA's standards.
 

@@ -1,0 +1,1415 @@
+{
+  "chapter": "aud-understanding-the-entity-and-its-environment",
+  "cards": [
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.external-or-internal-factor",
+      "hash": "328f5b7d4f77",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.external-or-internal-factor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who gets to decide. A company cannot choose what tax the government puts on imported steel or how many rivals open across the street. Those come from **outside**, and all it can do is react. It does choose who sits on its board and whether a computer program approves its loans. Those come from **inside**.\n\nTechnology shows up on both sides because two different things are going on. That everyone in the business is moving to robots is weather. That this company bought three of them in June is its own decision.",
+          "followups": [
+            "Is a new accounting standard external or internal?",
+            "Where do related party relationships belong?",
+            "Which internal factors does the auditor look at?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.external-or-internal-factor.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Grizzly Inc., which makes farm equipment, notes four things in September:\n\n- Crop prices fell 25%, so farmers are putting off purchases: **external**.\n- Competitors now sell self-driving tractors: **external**.\n- Grizzly borrowed $30 million to develop its own: **internal**, a financing and strategy decision.\n- The founder's daughter became chair of the audit committee: **internal**, governance.\n\nThe first two explain the pressure on Grizzly. The last two show how it responds and who keeps watch. Together they point the auditor to unsold inventory and to how the development costs are recorded.",
+          "followups": [
+            "Which of these facts suggests an impairment?",
+            "Is the daughter's role a governance concern?",
+            "How do these factors turn into assessed risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.external-or-internal-factor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two kinds send the auditor to different places for evidence. For outside factors, it can check management's story against trade data, rate tables, and what rivals report. For inside ones, it has to read the company's own minutes and contracts, and there management controls what it sees.\n\nAn auditor who studies only the company may accept \"sales were flat, as planned\" without knowing that the whole industry fell 20%. That mismatch is the first hint of invented revenue. One who studies only the industry misses the new computer model that sets the reserves.",
+          "followups": [
+            "Which external factors does the blueprint list?",
+            "How does the auditor use industry data later on?",
+            "What sources describe the entity's own strategy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.external-or-internal-factor.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.external-or-internal-factor.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.external-or-internal-factor.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.falling-demand",
+      "hash": "d16db555896d",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.falling-demand.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When fewer people want something, sellers are left with stock and start cutting prices to move it. Even at the lower price they sell less than before. So the company is hit twice: fewer units, and less money for each.\n\nNow look at what it still owns. The goods in the warehouse were bought or made when prices were higher, and some may not sell at all. The factory was built to make far more than anyone now wants. If those things will not bring in what the books say they are worth, the books have to come down.",
+          "followups": [
+            "What is net realizable value?",
+            "What happens when supply falls instead?",
+            "Which external sources show that demand fell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.falling-demand.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. makes film cameras. Demand drops, and a model that sold for $300 now sells for $180, less $10 of selling costs. It cost $200 to make, and 5,000 are in stock.\n\nNet realizable value is $180 - $10 = $170 a camera, which is $30 below cost. The auditor expects a write-down of about 5,000 × $30 = **$150,000**.\n\nIt also asks about the machines that only make this model. If the cash they will bring in no longer covers their carrying amount, they may be impaired too.",
+          "followups": [
+            "How does the auditor check the new selling price?",
+            "What if only some cameras can be sold?",
+            "Which assertion does the write-down address?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.falling-demand.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management feels falling demand first and often admits it last. Writing down stock or a plant cuts reported profit in the very year when sales are already poor, so there is a strong pull to call the slump temporary.\n\nIf the auditor does not connect the market news to the balance sheet, assets stay at prices nobody will pay. A bank that lends against $10 million of inventory may really hold security worth $6 million, and learns it only when the company fails and the goods are sold off.",
+          "followups": [
+            "How does falling demand raise going concern doubt?",
+            "Does an elastic product suffer more?",
+            "What evidence would support \"the slump is temporary\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.falling-demand.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.falling-demand.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.falling-demand.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.price-elasticity-formula",
+      "hash": "d5a0b86a1dca",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Elasticity asks how much buyers flinch when the price changes. If a brand of soda goes up a little, many people pick another brand: a big reaction. If the price of insulin goes up, patients keep buying nearly the same amount: hardly any reaction.\n\nThe formula puts a number on it by dividing the reaction by the price change that caused it. Above 1, buyers react by more than the price moved. Below 1, they react by less. The answer is normally negative, because higher prices mean fewer sales, so people drop the sign and compare the size alone.",
+          "followups": [
+            "What makes demand for a product elastic?",
+            "What happens to revenue when elasticity is exactly 1?",
+            "How does income elasticity differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. raises the price of two products by 5%.\n\n- Its bottled water has many rivals. Units sold fall 15%, so elasticity is 15% ÷ 5% = **3**, which is elastic.\n- Its replacement filters fit only Bear's own machines. Units fall 1%, so elasticity is 1% ÷ 5% = **0.2**, which is inelastic.\n\nNext year's budget assumes that both can go up another 5% with no loss of sales. The auditor finds that nearly believable for the filters and not at all for the water, so it asks management to support the water forecast before relying on it.",
+          "followups": [
+            "What happened to Bear's revenue on each product?",
+            "Where might the auditor get elasticity data?",
+            "Which estimates depend on sales forecasts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forecasts support some of the largest estimates in the statements: whether a plant is impaired, whether a deferred tax asset will be used, whether the company can keep going. A price increase is the easiest way to make a forecast look good, since one cell in a spreadsheet lifts every year that follows.\n\nElasticity is how the auditor pushes back. If buyers can easily go elsewhere, the higher price brings fewer sales and maybe less money. Miss that, and an overvalued plant stays on the balance sheet for shareholders to write off later.",
+          "followups": [
+            "How can a price cut raise revenue?",
+            "What else should the auditor ask about a forecast?",
+            "What does cross-price elasticity measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue",
+      "hash": "7687db08b18e",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Raising the price does two things at once. Each sale brings in more, and there are fewer sales. Which one wins depends on how strongly customers react.\n\nHere they react strongly: they cut back by twice as much as the price went up. The seller gains a little on every unit it still sells but loses one sale in five. The loss is bigger than the gain, so the till holds less money at the end of the day than it did before the increase.",
+          "followups": [
+            "What elasticity would leave revenue unchanged?",
+            "Could profit still rise when revenue falls?",
+            "What would a 10% price cut do here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the drop in units.** Elasticity of 2 means that buyers react twice as strongly as the price moves: 2 × 10% = 20% fewer units.\n2. **Turn both changes into multipliers.** The price is 1 + 0.10 = 1.10 of the old one. Units are 1 - 0.20 = 0.80 of the old number.\n3. **Multiply them,** because revenue is price times units: 1.10 × 0.80 = 0.88.\n4. **Read the result.** Revenue is 88% of what it was, so it falls 1 - 0.88 = **12%**.\n\nThe usual slip is to add the two percentages, 10% - 20% = -10%. The higher price is earned only on the units that are left, so the two changes have to be multiplied.",
+          "followups": [
+            "What if elasticity were 0.5 instead?",
+            "How does this look with actual dollar amounts?",
+            "Does the formula work for a price cut?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We will raise prices 10%, so revenue will grow 10%\" sounds reasonable in a meeting. For a product like this, it is off by 22 points: the real outcome is a 12% decline.\n\nThat gap can decide an accounting question. A forecast with 10% growth may show that a store's assets are recoverable, and one with a 12% drop may show that they are impaired. An auditor who accepts the first version lets a loss go unrecorded, and the people who bought the shares on that balance sheet pay for it.",
+          "followups": [
+            "What evidence could support a price increase?",
+            "How would the auditor test management's forecast?",
+            "Which products tend to have elastic demand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps": 1,
+        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.price-elasticity-computation",
+      "hash": "4f46b5a9ff90",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller raised its price a lot and lost only a few customers. Most people grumbled and kept buying, perhaps because they need the product or there is nothing similar nearby. That calm reaction is what inelastic means.\n\nWith buyers like that, a price increase pays off. The seller gives up the sales it lost, but it earns noticeably more on all the ones it kept, and there are plenty of those. So more money comes in overall, even though fewer units go out the door.",
+          "followups": [
+            "Would another 20% increase work as well?",
+            "What would make this demand become elastic?",
+            "Does higher revenue mean higher profit here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Divide the reaction by its cause.** Quantity goes on top and price on the bottom: 10% ÷ 20% = **0.5** in absolute value.\n2. **Compare it with 1.** Since 0.5 is less than 1, buyers reacted by less than the price moved, and demand is **inelastic**.\n3. **Find the effect on revenue.** The price is 1.20 of the old one and units are 0.90 of the old number: 1.20 × 0.90 = 1.08. Revenue **rises 8%**.\n\nThe common slip is to turn the fraction over: 20% ÷ 10% = 2, which would call the product elastic. The buyers' response always goes on top. As a check, an elastic product could not have brought in more money after a price increase.",
+          "followups": [
+            "What if units had fallen 25% instead?",
+            "Why not just subtract 10% from 20%?",
+            "What does a negative elasticity mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing that demand is inelastic tells the auditor what the year should look like. With a price increase of 20%, revenue up about 8% makes sense. Revenue up 20% would not, because it implies that no customer left.\n\nA client reporting the higher figure has to explain it, and one possible explanation is sales that never took place. Without the check, the auditor might wave through a 20% rise because \"prices went up 20%\", and the overstated sales would go to the lender as a success story.",
+          "followups": [
+            "What are analytical procedures?",
+            "What else could explain revenue above expectations?",
+            "How reliable are the elasticity figures used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-steps": 1,
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.profit-maximization",
+      "hash": "9300385b32dc",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.profit-maximization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine baking pies to sell at a fair. The first dozen are cheap to make. Later ones cost more: you pay for extra oven time, then for a tired helper's overtime. As long as the next pie sells for more than it costs to bake, bake it. Once the next one costs $9 and sells for $8, stop.\n\nThat is the whole rule. It looks at the **next** unit, not the average one. Total profit is at its highest at the moment when one more pie would add nothing.",
+          "followups": [
+            "Why does marginal cost rise with output?",
+            "Do fixed costs change the best output level?",
+            "Why look at the next unit, not the average?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.profit-maximization.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells its desks for $250 each, however many it makes. Adding overtime and rush shipping makes each extra desk cost more:\n\n| Desk number | Marginal revenue | Marginal cost |\n|---|---:|---:|\n| 400th | $250 | $210 |\n| 450th | $250 | $250 |\n| 500th | $250 | $300 |\n\nProfit is highest at about **450 desks**. The 500th loses $50. If the auditor sees that Panda made 600 desks anyway, the natural questions are why, and who is going to buy the rest.",
+          "followups": [
+            "What if Panda had to cut prices to sell more?",
+            "Which risk do the extra desks raise?",
+            "Would lower overtime pay change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.profit-maximization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that keeps producing past this point is losing money on each added unit, and an auditor should wonder what the reason is. Sometimes it is a bad forecast. Sometimes it is a way to flatter the income statement: spreading fixed factory costs over more units moves some of them into inventory and out of this year's expenses.\n\nEither way, the warehouse fills up with goods that may never sell at full price. If nobody asks, inventory is overstated, profit looks better than it was, and the write-down lands on next year's shareholders.",
+          "followups": [
+            "How is excess inventory written down?",
+            "What data would show overproduction?",
+            "How does falling demand change the best output?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.profit-maximization.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.profit-maximization.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.profit-maximization.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.business-cycle-phases",
+      "hash": "08d1a6da1c25",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-cycle-phases.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An economy breathes in and out. For a while, companies hire, people spend, and everything grows. Then growth tops out. Spending slows, some people lose their jobs, and businesses shrink. At some point things stop getting worse, and the climb starts over.\n\nThe four names mark that loop: going up, the top, going down, the bottom. The peak and the trough are turning points, and the other two are the stretches between them. Nobody rings a bell at a turning point, though. It is usually clear only months afterward.",
+          "followups": [
+            "How do leading indicators signal a turning point?",
+            "Which phase is riskiest for an auditor?",
+            "Do all industries follow the same cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-cycle-phases.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells kitchen cabinets, and its auditor's attention shifts with the cycle.\n\n- **Expansion:** orders pour in, and Kodiak hires quickly. The auditor asks whether controls have kept up.\n- **Peak:** Kodiak sets a record sales target and builds a second plant. Pressure to hit the target grows.\n- **Recession:** orders fall 30% and builders pay late. Receivables, inventory, and the new plant all need a hard look.\n- **Trough:** losses have piled up. The question is whether Kodiak can pay its debts for the next year.\n\nIt is the same company with the same accounts, and the riskiest one keeps moving.",
+          "followups": [
+            "Why do controls weaken in fast growth?",
+            "What risks does a recession raise together?",
+            "Which indicators could Kodiak's auditor watch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-cycle-phases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Estimates look ahead, so they go wrong at the turns. At a peak, the past three years show almost no bad debts, and a company that bases its allowance on them alone will reserve far too little just as customers start to fail. At a trough, the opposite can happen, and reserves may be larger than needed.\n\nAn auditor who knows where the economy stands will ask whether the past is still a guide. Without that question, a bank's balance sheet can look strongest in the very quarter before its losses begin, which is when investors most need a warning.",
+          "followups": [
+            "How long does each phase last?",
+            "Which estimates depend most on the economy?",
+            "What is the difference between recession and trough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.business-cycle-phases.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.business-cycle-phases.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.business-cycle-phases.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.recession-audit-risks",
+      "hash": "37c9df7cb40e",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.recession-audit-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A recession is like a line of dominoes. Customers run short of money, so they pay late or never. With fewer orders coming, the company's buildings and machines will not earn what everyone expected. Lower profits then break promises made to the bank, such as keeping income above a certain level. And when the bank can demand its money back, the question becomes whether the company survives.\n\nEach of the four sits in a different part of the statements, but they have one cause. An auditor who finds the first should go looking for the other three.",
+          "followups": [
+            "Which of the four tends to appear first?",
+            "What is a debt covenant?",
+            "Do recessions raise fraud risk too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.recession-audit-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. supplies restaurants. In a recession year its auditor finds:\n\n- Receivables take 70 days to collect, up from 40, yet the allowance is the same as last year.\n- Two of its six depots are nearly idle, and nobody has tested them for impairment.\n- Its loan requires income before interest of at least $1.5 million, and Cub reports $1.52 million.\n\nThe third fact changes how the first two look. A larger allowance or any impairment would push income below the covenant, so management has a reason to resist both. The auditor assesses higher risk on each and gives the loan terms a close reading.",
+          "followups": [
+            "What happens if the covenant is broken?",
+            "What evidence would test the allowance?",
+            "How does this bear on going concern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.recession-audit-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These risks arrive together and push the same way: every honest adjustment lowers income when the company can least afford it. That is when management is most tempted to wait and see.\n\nThe auditor who treats each one alone may accept four small bits of optimism that add up to a company that looks healthy and is not. Creditors keep shipping goods, and the bank does not call its loan. When the company collapses a few months later, they ask why the last audited statements gave no hint of it.",
+          "followups": [
+            "How does the auditor evaluate going concern doubt?",
+            "Which businesses are hit hardest in a recession?",
+            "How would a covenant breach change the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.recession-audit-risks.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.recession-audit-risks.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.recession-audit-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.classify-indicators",
+      "hash": "b29c7680b1fc",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.classify-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Dark clouds come before the rain, wet streets come with it, and puddles stay after it stops. Economic signals work the same way.\n\nA family gets a permit months before a house goes up, so permits hint at building still to come. Investors buy and sell on what they expect. Those **lead**. Total output is the economy's activity itself, so it moves **with** it. The unemployment rate **trails**: companies put off layoffs until they are sure that business is bad, and put off hiring until they are sure it is better.",
+          "followups": [
+            "Why do stock prices sometimes give false signals?",
+            "Where does personal income belong?",
+            "Which indicators does the blueprint name?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.classify-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. makes roof tiles. In December its management supports a cheerful forecast by pointing out that unemployment is at a five-year low.\n\nThe auditor looks at other figures. Building permits have fallen for five months in a row, down 18% in all. Permits lead, because roofs go on months after a permit is issued. Unemployment lags, so a low rate mostly describes the good months already past.\n\nFor a roof tile maker, the permits say more about next year. The auditor asks management to rework the forecast and takes a harder look at the stock of unsold tiles.",
+          "followups": [
+            "What would industrial production add to this picture?",
+            "Which accounts does the lower forecast affect?",
+            "Can one leading indicator be trusted alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.classify-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who wants to defend a weak estimate can almost always find a statistic that helps. Quoting last quarter's low unemployment to support next year's collections is like driving by the rear-view mirror.\n\nKnowing which signals look forward lets the auditor see through it. If the permits and orders behind a business are already falling, an allowance or an impairment test built on \"a strong economy\" is stale the day it is made. The loss then shows up a year late, after a lender has renewed the loan on the strength of the old numbers.",
+          "followups": [
+            "How do lagging indicators still help an auditor?",
+            "Which estimates rely on economic forecasts?",
+            "How do the four cycle phases relate to indicators?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.classify-indicators.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.classify-indicators.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.classify-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.classify-more-indicators",
+      "hash": "b59f0265640a",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.classify-more-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For each one, ask when it happens relative to the activity itself.\n\nA factory gets an **order** before it makes anything, so orders lead. The **gap between long and short rates** shrinks when investors expect slower times, so it leads too. **Payrolls** rise and fall as businesses do the work, so jobs move with the economy.\n\nBanks set the **prime rate** after conditions, and the Federal Reserve, have already moved. **Consumer prices** are slow as well: shops change their price tags some time after demand has shifted. Both of those trail.",
+          "followups": [
+            "Why does the unemployment rate lag if payrolls don't?",
+            "What does it mean when short rates exceed long?",
+            "Is the PPI also a lagging measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.classify-more-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. makes packaging machines. Its auditor gathers a few figures in January:\n\n- New orders for equipment across the industry are down 15% over four months.\n- Short-term interest rates are now above long-term ones.\n- Payroll employment is flat.\n- Consumer prices are still rising 4% a year.\n\nThe first two lead and both point to a slowdown. Jobs show that the economy has stalled about now. Rising prices are an echo of last year's strong demand, not a sign of strength to come. So the auditor questions a forecast in which Bear's sales grow 6%.",
+          "followups": [
+            "Which of these would matter most to a lender?",
+            "What would falling orders mean for Bear's inventory?",
+            "How might management defend its forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.classify-more-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The trap is treating every economic number as news about the future. Payrolls and the unemployment rate even come from the same subject, jobs, and still belong in different groups: one moves with the economy and the other follows it.\n\nAn auditor who mixes them up can be talked into an estimate. A client might say that rising prices prove demand is strong, when the orders that will become next year's sales are already drying up. The receivables and inventory then stay too high, and the owners learn of the loss after it is too late to cut spending.",
+          "followups": [
+            "What is personal income, and where does it go?",
+            "How do indicators feed into risk assessment?",
+            "Which indicator warns of a recession earliest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.classify-more-indicators.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.classify-more-indicators.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.classify-more-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi",
+      "hash": "767fbac2bf87",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow a loaf of bread. The mill and the bakery sell to other businesses, and what producers like them get for their goods is what the PPI tracks. You pay at the store, and what shoppers pay is what the CPI tracks.\n\nCosts usually show up near the start of the chain first. When flour goes up, the bakery feels it this month, and the price on the shelf may change a few months later, or by less, if the store absorbs part of it. That delay is why a jump in producer prices is an early hint about consumer prices.",
+          "followups": [
+            "Do imports count in the PPI?",
+            "Is the CPI a leading or lagging measure?",
+            "Which index fits a manufacturer's inventory costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs grocery stores. Over the year, producer prices for food rise 9%, while the prices shoppers pay rise 4%.\n\nKoala buys at prices close to the first and sells at prices close to the second, so its margin should shrink. Its draft statements show gross margin rising from 24% to 27%.\n\nThe auditor does not take that as proof of anything. It does ask how Koala beat a squeeze that hit every other grocer, and it looks closely at whether supplier invoices are missing and whether ending inventory is overstated.",
+          "followups": [
+            "How would unrecorded invoices raise the margin?",
+            "What honest reasons could explain Koala's margin?",
+            "Which other indicators matter for a retailer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pick the wrong index and the auditor's expectation is wrong before the testing begins. A manufacturer's steel and plastic follow producer prices. If the auditor expects costs to rise with a CPI of 3% when the PPI rose 10%, it may accuse a correct cost figure of being too high, or accept a low one that leaves out unpaid invoices.\n\nThe early signal matters as well. A company locked into fixed-price contracts while producer prices climb may be heading for losses on them, and a lender would want to know that before renewing its loan.",
+          "followups": [
+            "How does inflation affect accounting estimates?",
+            "What does wage inflation do to a company's margins?",
+            "How would an auditor use the CPI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.cpi-vs-ppi.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.federal-funds-rate",
+      "hash": "4f75f1e61c92",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Banks lend each other spare cash overnight, and the Federal Reserve sets a target for what that costs. No ordinary company borrows at this rate, yet nearly everyone feels it, much as a rise in the wholesale price of coffee ends up in your cup.\n\nWhen it goes up, banks charge businesses more. Investors want a better return as well, so money expected years from now is worth less today. For a client, that touches three things: interest on its loans, the rate used in its estimates, and the value of what it holds.",
+          "followups": [
+            "How does this rate affect the prime rate?",
+            "Is the federal funds rate a leading indicator?",
+            "Which estimates use a discount rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owes $20 million on a loan whose rate moves with the market. At the start of July, after the Federal Reserve raises its target, Polar's loan rate goes from 5% to 6.5%.\n\nThe auditor builds an expectation for the year: half a year at 5% is $500,000 and half a year at 6.5% is $650,000, for **$1,150,000**. Polar recorded $1,000,000.\n\nThe $150,000 gap suggests that someone kept using the old rate after June. The auditor also checks whether Polar updated the discount rate in its impairment tests, since the same increase affects those.",
+          "followups": [
+            "How was the half-year interest computed?",
+            "What if the loan had a fixed rate?",
+            "What does a higher rate do to impairment tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One announcement in Washington can make several of a client's numbers out of date on the same day. A company that still discounts its future cash at last year's rate will show assets worth more than any buyer would pay.\n\nHigher rates also hurt a borrower's ability to pay. A business that was comfortable at 4% may struggle to refinance at 8%, and that belongs in the auditor's thinking about going concern. If the auditor is not following rates, lenders and shareholders find out from a missed payment and not from the notes.",
+          "followups": [
+            "How do bond yields differ from this rate?",
+            "Which clients are most sensitive to rates?",
+            "How do rate changes affect fair values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.federal-funds-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.rising-bond-yields",
+      "hash": "df1d56bb6339",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.rising-bond-yields.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you hold a bond that pays $40 a year, and new bonds of the same kind start paying $60. Nobody will give you full price for yours anymore. You have to cut the price until a buyer does as well with your bond as with a new one. So when yields go up, the value of existing bonds goes down.\n\nThe same logic reaches anything valued by its future cash. If investors can now earn more elsewhere, a promise of money in five years is worth less to them today.",
+          "followups": [
+            "What happens when yields fall?",
+            "Do long-term bonds react more than short-term ones?",
+            "Which fair values come from models?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.rising-bond-yields.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. values a licensing business at the yearly cash it brings in, $2 million, treated as going on forever, divided by the return investors require.\n\nAt 8%, the value is $2,000,000 ÷ 0.08 = $25 million. Yields rise during the year, and investors now want 10%: $2,000,000 ÷ 0.10 = **$20 million**.\n\nThe business earns exactly what it did before, and it is worth $5 million less. If Bear's books carry it at $24 million and its impairment test still uses 8%, the auditor will challenge the rate, because the answer depends on it.",
+          "followups": [
+            "Where would the auditor find the right rate?",
+            "What happens to Bear's bond investments?",
+            "Why might management prefer the old rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.rising-bond-yields.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A small change in the rate can move an estimate by millions, and it hides in a single line of a model. Management can truthfully say that nothing about the business has changed. The market has, though, and the statements are supposed to reflect it.\n\nWhen an auditor misses this, investment portfolios and acquired businesses stay on the books at yesterday's values. Depositors and shareholders of a bank full of old low-yield bonds, for instance, may not see how much value has gone until the bank is forced to sell some of them.",
+          "followups": [
+            "Which yields should a discount rate reflect?",
+            "How does the auditor test a discount rate?",
+            "Does the federal funds rate move bond yields?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.rising-bond-yields.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.rising-bond-yields.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.rising-bond-yields.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation",
+      "hash": "c0f1485452e1",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some purchases are the first to go when money gets tight. People keep buying bread, but they put off the new sofa. A figure of 1.5 says that this product is more like the sofa: for every 1% that households lose, they cut back on it by one and a half percent.\n\nSo a modest squeeze on families turns into a larger one for the seller. A company in this position cannot reasonably expect the same sales next year if its customers will have less to spend.",
+          "followups": [
+            "What would an elasticity of 0.3 suggest?",
+            "Is this product a luxury?",
+            "What if incomes rose 6% instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Read the elasticity.** It is the percentage change in units for each 1% change in income, so 1.5 means that units move one and a half times as far as income does.\n2. **Multiply by the change in income.** Income is expected to fall 6%: 1.5 × 6% = **9%**.\n3. **Set the direction.** The figure is positive, so units move the same way as income. Income falls, and so do unit sales, by about 9%.\n\nThe slip to avoid is dividing, 6% ÷ 1.5 = 4%, which would make a sensitive product look steady. The result is also about units. If the company has to cut its price as well, revenue would fall by more than 9%.",
+          "followups": [
+            "What if the elasticity were negative?",
+            "How would a price cut change the estimate?",
+            "Why does the answer say \"about\" 9%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A forecast of flat sales sounds cautious, and that is why it slips through. For this product in this economy, flat is optimistic: it assumes that customers with less money will buy just as much.\n\nIf that forecast supports the value of a plant or the price at which stock will sell, both may be overstated. The auditor does not need to prove that sales will drop 9%. It needs management to explain why they would not. When nobody asks, investors read about the write-down a year after the facts were known.",
+          "followups": [
+            "What evidence might support flat sales?",
+            "How would the auditor document this challenge?",
+            "Which inventory questions does this raise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps": 1,
+        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods",
+      "hash": "5d528eb06cae",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a family that gets a raise. It buys a bit more fresh meat, starts taking weekend trips, and buys fewer packets of instant noodles.\n\nThe meat is a normal good: a little more money, a little more of it. The trips are a luxury: spending on them jumps. The noodles are what economists call inferior, which has nothing to do with quality. It means only that people move away from them as soon as they can afford something else. In hard times the whole pattern runs backward, and noodle sales go up.",
+          "followups": [
+            "Is every luxury also a normal good?",
+            "Can one product be normal for some buyers only?",
+            "How is income elasticity computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries owns three chains. A recession is expected to cut household income by 5%, and the auditor estimates what each should see:\n\n| Chain | Income elasticity | Change in units |\n|---|---:|---:|\n| Family shoes | 0.6 | 0.6 × 5% = 3% fall |\n| Discount groceries | -0.4 | 0.4 × 5% = 2% rise |\n| Designer handbags | 2.4 | 2.4 × 5% = 12% fall |\n\nA single forecast of \"sales down 3%\" for all three would be wrong for two of them. The handbags are where inventory may have to be marked down.",
+          "followups": [
+            "Why do discount groceries sell more?",
+            "Which chain's long-lived assets are most at risk?",
+            "What if incomes rose 5% instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"The economy is weak, so everyone's sales are down\" is too crude to audit with. A discount grocer that reports growth in a recession may be telling the truth, and a jeweler that reports the same thing needs to explain itself.\n\nWithout that distinction, the auditor spends time chasing the honest grocer and accepts the jeweler's number, because both rose by 4%. Knowing what the client sells, and to whom, turns the same figure into comfort in one case and a warning in the other. The warning is the one that protects the jeweler's lender.",
+          "followups": [
+            "How does the auditor learn who the customers are?",
+            "Which clients are most exposed in a recession?",
+            "How do price and income elasticity differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.normal-vs-inferior-goods.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements",
+      "hash": "df2824a2abfc",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tea and coffee compete for the same cup. If coffee gets expensive, some people switch to tea, so tea sales go up along with coffee's price. Both move the same way, which gives a **positive** number.\n\nCoffee and coffee filters go together. If coffee gets expensive, people brew less of it and need fewer filters. One goes up and the other goes down, which gives a **negative** number.\n\nSo the sign tells you the relationship: rivals are positive, partners are negative.",
+          "followups": [
+            "What does an elasticity near zero mean?",
+            "How is cross-price elasticity computed?",
+            "Can a client sell both kinds of product?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells memory cards for game consoles. Two things happen this year.\n\nA rival cuts the price of its own cards by 10%. The cross-price elasticity is 0.8, so Cub's sales should fall by about 0.8 × 10% = **8%**. The rival's cards are a substitute.\n\nA console maker raises its price by 20%. The elasticity is -0.3, so fewer consoles are bought, and Cub's sales should fall by about 0.3 × 20% = **6%**. Consoles are a complement.\n\nCub changed nothing, yet both events hurt it. If Cub reports that unit sales grew, the auditor will want to know why.",
+          "followups": [
+            "What if the rival had raised its price?",
+            "How could the auditor learn of these changes?",
+            "Does Cub's old stock need a write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client's sales can be damaged by a price that is not on any of its own documents. If a competitor slashes prices in October, nothing in the client's ledger says so. The first trace is a pile of unsold goods at year-end, still carried at full cost.\n\nAn auditor who knows what competes with the product, and what it is used with, can see that coming and ask the right question about inventory in January. One who does not will accept \"it's a slow month\" as the reason, and the bank that lends against the stock is relying on a value that has already gone.",
+          "followups": [
+            "Which outside sources show competitors' prices?",
+            "How does this affect net realizable value?",
+            "What are the other two elasticity measures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.sox-audit-committee",
+      "hash": "e70f61d9d2d7",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the restaurant owner picked and paid the health inspector, you would not put much faith in the grade on the window. Before this law, that was roughly how some companies worked: the managers whose numbers were being checked also chose the checker.\n\nSo the law hands that job to board members who do not work for management. They hire the auditor, agree on the fee, and hear about disagreements. They also keep a private channel open, so that an employee who sees something wrong can speak up without going through the boss.",
+          "followups": [
+            "What makes a director independent?",
+            "Must a member be a financial expert?",
+            "Do private companies have to follow this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. Its CFO wants to replace the audit firm, which is asking hard questions about revenue, and has already agreed on a fee with another firm.\n\nThat decision is not the CFO's to make. The audit committee, made up of independent directors, appoints the auditor and sets the fee. It meets with the firm in private, hears about the revenue questions, and keeps the firm.\n\nA month later an accounting clerk uses the committee's confidential hotline to report that sales were recorded early. The clerk never had to go through the CFO.",
+          "followups": [
+            "Can the CEO sit on the audit committee?",
+            "What must the auditor tell the committee?",
+            "Which SOX section sets these rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who can be fired by the CFO has a reason to go easy on the CFO. Moving the power to hire, pay, and dismiss to independent directors removes that threat, so the auditor can press a point without risking the client.\n\nFor the auditor's own risk assessment, the committee is a clue. One that exists on paper but approves whatever management brings is a weak check on a dishonest CEO. Treating it as a real one leads the auditor to assess risk too low, and shareholders lose the one body that was meant to be on their side.",
+          "followups": [
+            "How does the auditor judge a committee's effectiveness?",
+            "Is committee oversight an entity-level control?",
+            "Who else at the company monitors controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.sox-section-numbers",
+      "hash": "c489af883db7",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each of these answers a way that public companies had gone wrong.\n\nBoards were too friendly with management, so **301** puts independent directors in charge of the auditor. Executives treated the company as their bank, so **402** stops those loans. Senior finance people cut corners, so **406** asks whether they have written rules of conduct. And some committees could not read a balance sheet, so **407** asks whether anyone on them really knows accounting.\n\nThe first two tell companies what to do or not do. The last two make them say openly whether they have something.",
+          "followups": [
+            "What do Sections 302 and 404 cover?",
+            "What if a company has no financial expert?",
+            "Which section protects whistleblower reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Grizzly Inc., a public company, reads the year's board minutes and filings and finds:\n\n- A $400,000 loan to the chief operating officer to buy a house. Section **402** generally bars it.\n- One audit committee member who is also Grizzly's paid consultant. Section **301** requires independent members, and someone who is paid for consulting is not one.\n- A statement that the committee has no financial expert, with no reason given. Section **407** calls for the reason.\n\nGrizzly does have a code of ethics for its senior financial officers and says so, which is what **406** asks for.",
+          "followups": [
+            "What should the auditor do about the loan?",
+            "Who should replace the consultant on the committee?",
+            "Do these findings affect the assessed risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These four show the auditor what kind of place the client is. A company that lends its executives money, seats a friendly consultant on the audit committee, and shrugs off a missing code of ethics is telling you about its attitude to rules, and that attitude does not stop at the door of the accounting department.\n\nWeak governance raises risk across the statements, not in one account. If the auditor sees these as legal housekeeping and moves on, it plans a light audit of a company whose shareholders have nobody watching the people in charge.",
+          "followups": [
+            "How does governance affect the control environment?",
+            "Why were personal loans to executives banned?",
+            "Who enforces these provisions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.sox-302-contents",
+      "hash": "67d8ed0942d5",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-302-contents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two top people have to put their own names to the report. In effect, each one says: as far as I know, this is true and nothing important is missing; the systems that produced it are my job; and I have told the auditor and the audit committee about the weak spots and any fraud.\n\nAfter several scandals in which chief executives said that they had no idea what the accountants were doing, the law made that answer much harder to give. A signature under a clear statement is not something you can blame on a clerk.",
+          "followups": [
+            "What does \"to their knowledge\" protect them from?",
+            "What are disclosure controls?",
+            "How often do they sign?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-302-contents.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a public company, is about to file its second-quarter report. In June it learned that a payroll supervisor had stolen $18,000.\n\nThe amount is tiny next to Bear's $80 million of income, and the CFO is inclined to deal with it quietly. But the certification covers fraud by employees with a significant role in internal control, whatever the amount. So the CEO and CFO tell the auditor and the audit committee before they sign.\n\nThe auditor then asks how the theft got past the payroll controls, which matters more than the $18,000.",
+          "followups": [
+            "Does this apply to quarterly reports too?",
+            "What if the CEO signs without asking questions?",
+            "Is this theft a significant deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-302-contents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A personal signature changes what happens in the weeks before filing. Officers who will answer for the report themselves tend to ask their people harder questions, and bad news moves up the company sooner.\n\nFor the auditor, it opens a door: the officers must disclose significant deficiencies and fraud, so silence that turns out to be false is a serious finding about management's integrity. If the auditor treats the certification as routine paperwork, it can miss that a CFO signed while knowing of a problem. Everything else that CFO said during the audit would then be in doubt.",
+          "followups": [
+            "Does the certification reduce the auditor's testing?",
+            "How does Section 404 differ?",
+            "What does the auditor do about disclosed fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.sox-302-contents.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-302-contents.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-302-contents.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.sox-302-vs-404",
+      "hash": "9ff71266f3c4",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-302-vs-404.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 302 is a signature, and Section 404 is an exam.\n\nEvery quarter, the two top officers sign to say that the report is right as far as they know and that the control systems are their responsibility. Once a year, the company goes further: management actually tests whether its controls over financial reporting work and publishes the result. At larger public companies, an outside auditor checks as well and gives its own opinion.\n\nSo 302 is about **people** vouching for a report, and 404 is about the **system** that produces the numbers.",
+          "followups": [
+            "What does an integrated audit cover?",
+            "Do small public companies skip all of Section 404?",
+            "What if a control fails during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-302-vs-404.card-example.v1",
+          "preset": "card-example",
+          "text": "In one year, Polar Inc., a large public company, files three quarterly reports and one annual report.\n\nUnder Section 302, its CEO and CFO sign certifications **four times**, once with each report. Under Section 404, management reports on internal control over financial reporting **once**, with the annual report, and the auditor attests to those controls once.\n\nCub Co. is a small public company. Its officers sign four times too, and its management also reports on controls once. But Cub is too small for the auditor's attestation, so no outside opinion on its controls is published.",
+          "followups": [
+            "Does Cub's auditor still have to understand controls?",
+            "Where is management's report published?",
+            "What does the auditor's attestation involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-302-vs-404.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who confuses the two can think that a company's controls have been checked by an auditor when only two officers have signed a statement. For a small public company, that is exactly the position: the certifications are there and the auditor's opinion on controls is not.\n\nAn investor who does not notice may trust the numbers more than the work behind them allows. The auditor needs the line clear as well, because an integrated audit requires testing controls directly. Planning an ordinary audit for a client that needed both leaves the firm unable to issue one of its reports.",
+          "followups": [
+            "Which public companies need the auditor's attestation?",
+            "What happens if management finds a material weakness?",
+            "Does testing controls also help the statement audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.sox-302-vs-404.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-302-vs-404.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-302-vs-404.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain",
+      "hash": "ad2a8e0a23b0",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law does not say \"you must have an accounting expert on the committee.\" It says \"tell everyone whether you do, and if not, explain yourself.\" The same goes for a code of ethics for the top finance people.\n\nThat sounds soft, but few companies like to publish the sentence \"we have no written ethics rules for our CFO, because we did not think we needed them.\" Having to say it in public does most of the work. A small company with a good reason can still give the reason and carry on.",
+          "followups": [
+            "Who counts as a financial expert?",
+            "Which officers does the code of ethics cover?",
+            "Do other SOX sections work this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is a small public company. Its three audit committee members are an engineer, a lawyer, and a retired mayor, and none has an accounting background.\n\nKodiak has not broken Section 407 by that alone. It complies if it states that the committee has no financial expert and gives the reason, such as that it is still searching for a suitable director.\n\nSaying nothing would be the violation. The auditor also takes note of the fact for its own purposes: a committee with no one versed in accounting may not challenge management on a difficult estimate.",
+          "followups": [
+            "Must Kodiak hire an expert the next year?",
+            "How does this affect the control environment?",
+            "Must the committee members still be independent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice belongs to the company, and the information belongs to investors. A shareholder can see that nobody on the committee understands derivatives and decide whether to hold the shares of a company that trades them.\n\nGetting this wrong costs something both ways. An auditor who believes an expert is required may report a violation that does not exist. One who assumes that every committee has an expert may lean on its oversight, when the filing itself says that no member is qualified to question the CFO's numbers.",
+          "followups": [
+            "What does the auditor do if the disclosure is missing?",
+            "Why not simply require an expert?",
+            "What other governance facts should the auditor consider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm",
+      "hash": "9c584efa6a88",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business can go wrong in a hundred ways. A rival opens nearby, a star salesperson quits, the lease on the best shop runs out. Owners lose sleep over all of it. The auditor has a narrower worry: could this make the **financial statements** wrong?\n\nA weather forecaster knows about many kinds of weather but warns a pilot only about the kind that affects the flight. In the same way, the auditor learns about the company's troubles in general, then keeps the ones that could lead to a wrong number or a missing note.",
+          "followups": [
+            "Can a long-term business risk matter later?",
+            "Where do business risks come from?",
+            "Does the auditor tell management about business risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs hotels. Its managers list their three biggest worries for the year.\n\n1. A new hotel is opening across from the flagship. It may cut future bookings, but Koala's statements this year are not wrong because of it.\n2. The loyalty program was redesigned, and points now last for five years. The liability for unused points has to be estimated in a new way, which could easily be wrong.\n3. Good chefs are hard to find. That is a problem for the kitchen, not the ledger.\n\nThe auditor plans work on **the second**. It keeps the first in mind for the hotel's value if bookings start to fall.",
+          "followups": [
+            "When would the new rival become an audit risk?",
+            "How would the auditor test the points liability?",
+            "Should the other two risks be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who tried to chase every business risk would be doing the managers' job, at the client's expense, and would run out of time for the accounts. The client and its lender would pay for a study of strategy and get a thin audit.\n\nThe opposite mistake is worse. If the auditor says \"that's a business matter\" about a failing product line, it may never ask about the unsold stock or the receivables from the shops that carried it. The skill is in following each risk one step further to see whether it reaches a number.",
+          "followups": [
+            "How are misstatement risks then assessed?",
+            "What makes a business risk a significant risk?",
+            "How do strategies create business risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.business-risk-vs-rmm.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.business-risk-scenario",
+      "hash": "76cad430b8d3",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-risk-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two pieces of bad news, and only one changes this year's numbers.\n\nIf customers are closing or leaving, some of the money they already owe may never arrive. That debt is on the balance sheet today, so the balance sheet may be wrong **today**. If a skilled engineer plans to retire in three years, nothing the company has recorded is affected. No asset is worth less, and no bill is unpaid. It is a headache for whoever has to hire a replacement, and it stays outside the accounts.",
+          "followups": [
+            "Could the retirement ever affect the statements?",
+            "What is the allowance for credit losses based on?",
+            "When does customer loss raise going concern doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-risk-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Bear Co., a supplier to print shops, hears two things in November.\n\nThe owner's lease on its office ends in four years and may not be renewed. Nothing in the statements is wrong because of that.\n\nAlso, 6 of Bear's 40 customers have closed since summer. They owe $240,000 of the $1.6 million in receivables, and the allowance is still $30,000, as it was last year. The auditor assesses a higher risk that receivables are overstated, looks at cash received from the six after year-end, and asks management to support the $30,000.",
+          "followups": [
+            "What if some of the six paid in January?",
+            "Which assertion is at risk here?",
+            "What entry would raise the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.business-risk-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management often talks most about the problems furthest from the books. An auditor who fills the file with notes on staffing and leases can look thorough and still walk past the shrinking customer list, which is the one that changes a number.\n\nIf the link is missed, receivables stay at full value and profit is too high. A lender that sets its credit limit by those receivables ends up advancing cash against debts of companies that have already shut their doors.",
+          "followups": [
+            "Which sources would reveal the lost customers?",
+            "How might the same risk grow next year?",
+            "Does the auditor assess every business risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.business-risk-scenario.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.business-risk-scenario.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.business-risk-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.ai-risks",
+      "hash": "98f2b19435ac",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.ai-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a person makes an estimate, you can ask how they got there. A model just gives a number, quickly and with great confidence, and it can be wrong in three quiet ways.\n\nIt may have learned from the wrong examples. It may put things together in a way nobody intended. Or someone may have changed it, or fed it bad figures, with no one checking. A person who has one bad day makes one bad estimate. A model with a flaw makes the same mistake in every case, every month, until somebody notices.",
+          "followups": [
+            "Is the client's use of AI an internal factor?",
+            "What controls belong around a model?",
+            "Does the auditor need an IT specialist here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.ai-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells furniture on credit and uses an AI model to estimate which customers will not pay. The auditor finds one problem of each kind:\n\n- **Data:** it was trained on three good years, so it has never seen a downturn.\n- **Logic:** it counts a customer who paid $1 late in the month as \"current.\"\n- **Controls:** a developer changed the model in August, and nobody tested or approved the change.\n\nAll three make the estimated losses too low. The auditor assesses a higher risk for the allowance and plans to compare the model's past predictions with what customers actually paid.",
+          "followups": [
+            "What if management cannot explain the model's logic?",
+            "Which IT general controls apply to the August change?",
+            "Could the auditor rely on the model at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.ai-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A number that comes out of a computer looks objective, and people argue with it less. Management may say \"the model decided,\" as if that settled who is responsible. It does not: the estimate is still management's, and the auditor still has to evaluate it.\n\nAn auditor who accepts the output without looking behind it can miss an error that repeats across 50,000 accounts. Each one is small, the total is large, and it always leans the same way. Investors in a lender with a hopeful model find out about the losses only when borrowers stop paying.",
+          "followups": [
+            "How would the auditor test a model's data?",
+            "What risks come from using cloud systems?",
+            "How does AI use affect risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.ai-risks.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.ai-risks.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.ai-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.performance-measures",
+      "hash": "373455da8797",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.performance-measures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tell a student that anything below 90 means no summer trip, and you have learned something about that student: which test they will study hardest for, and where cheating would be most tempting.\n\nCompanies set numbers like that for their people. A bonus at a certain profit, a promise to a bank, a forecast that analysts have published. The auditor does not grade the results. It looks at each target and asks who badly needs to reach it, how close they are, and which accounts could be nudged to get there.",
+          "followups": [
+            "Which outside measures create pressure?",
+            "What does pressure have to do with fraud?",
+            "Is hitting the budget every quarter suspicious?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.performance-measures.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, division managers earn a $50,000 bonus if operating profit reaches $4 million. The south division reports $4,020,000.\n\nThe auditor does not ask whether $4 million was a wise target. It notes that profit cleared the bar by only $20,000, so a small error is enough to earn the bonus. It then looks at what the manager controls: December's repair bills, the return allowance, and the last week's shipments.\n\nIt finds a $45,000 repair invoice from December recorded in January. Without that shift, profit would have been $3,975,000, and there would have been no bonus.",
+          "followups": [
+            "Was the repair invoice an error or fraud?",
+            "What other divisions should the auditor check?",
+            "What would falling well short of target suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.performance-measures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who bend numbers rarely do it at random. They do it where a line has been drawn: just above the covenant, just past the forecast, just enough for the bonus. An auditor who knows where the lines are knows where to look.\n\nWithout that knowledge, a result that lands a hair above the target looks like good news. Misstatements here also tend to be small, so they can pass as unimportant, even though one of them decides whether a loan is in default or millions in bonuses are paid out of the shareholders' pocket.",
+          "followups": [
+            "How do small misstatements become material?",
+            "Where does the auditor find these measures?",
+            "How do covenants affect the planned procedures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.performance-measures.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.performance-measures.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.performance-measures.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.accounting-policies",
+      "hash": "ff17f330758d",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.accounting-policies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Accounting often allows more than one way to record the same thing, so the auditor looks at the ways this company has chosen.\n\nDoes the method suit what the business really does? Has it stuck with it, or does the method change when a change would help? Does it tell readers what it does? And where it has to guess, such as how long a truck will last, is there something behind the guess? A company can pass three of these and fail the fourth: a sensible, steady, well-explained method built on a number someone made up.",
+          "followups": [
+            "What if a company changes its inventory method?",
+            "What makes an assumption supportable?",
+            "How do industry practices affect the choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.accounting-policies.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. rents out construction cranes. The auditor reads its depreciation policy.\n\n- **Appropriate?** Straight-line over the useful life suits cranes that are used evenly.\n- **Consistent?** The method is the same as last year.\n- **Disclosed?** The notes give the method and the range of lives.\n- **Supportable?** Lives were raised this year from 10 years to 16. The auditor asks why. Grizzly sold its last eight cranes after 9 to 11 years.\n\nThe first three are fine. The fourth is not: Grizzly's own sales contradict the 16 years, so depreciation is probably too low.",
+          "followups": [
+            "Is a new useful life a change in policy?",
+            "What evidence might support 16 years?",
+            "Which financial statement amounts are affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.accounting-policies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can move its profit a long way without a single false document, simply through the methods and assumptions it picks. Nothing in the vouchers will show it, because every invoice is real.\n\nLooking at policies early tells the auditor where that room exists. If it checks only whether the arithmetic follows the policy, it can confirm perfectly calculated depreciation on lives that nobody believes. Investors comparing two similar companies would prefer the one with the longer lives, thinking that it is better run, when it has only been more hopeful.",
+          "followups": [
+            "Which policies are most open to judgment?",
+            "Does aggressive policy choice suggest management bias?",
+            "What must be disclosed about a policy change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.accounting-policies.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.accounting-policies.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.accounting-policies.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls",
+      "hash": "4e2624ba69ab",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Learning that a house has smoke alarms, seeing where they are, and checking that they are installed is one thing. Pressing the button on each one, month after month, to see that it works is another.\n\nIn every audit, the auditor does the first: it learns what the controls are, whether they make sense, and whether they are really in place. It does the second, the repeated checking, only when the result matters to the plan. If the auditor intends to inspect every room for fire damage itself, it may not need to know how well the alarms performed.",
+          "followups": [
+            "How does the auditor check that a control is implemented?",
+            "When can substantive work alone not be enough?",
+            "What is an integrated audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is private, with two revenue streams.\n\n**Custom boats** bring in 14 large sales a year. The auditor learns how the sales are approved and recorded, sees that the controls exist, and then simply examines all 14 contracts and deliveries. There is no need to test whether the controls worked all year.\n\n**Online parts** bring in 300,000 small orders that exist only as electronic records. No amount of checking individual orders afterward would be enough on its own, so the auditor also **tests the controls** that make sure every order is captured and priced correctly.",
+          "followups": [
+            "What would testing those controls involve?",
+            "What if the online controls failed the test?",
+            "Would a public company audit be different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skipping the first step because \"we don't plan to rely on controls\" is a real failure in practice. Without knowing how sales are recorded, the auditor cannot tell what could go wrong, so its substantive tests may be aimed at the wrong place.\n\nThe other error is stopping too soon: seeing that a control exists and then cutting back on detailed work as if it had been proven to work. A reconciliation form with a signature box shows a design, not a year of someone doing it. The lender relies on accounts that were neither checked closely nor protected by tested controls.",
+          "followups": [
+            "What are design and implementation?",
+            "Which controls must be identified in every audit?",
+            "How does a walkthrough help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.components-vs-control-activities",
+      "hash": "dd2fb9be3837",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.components-vs-control-activities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some parts of a company's control system are like its culture, and some are like a lock on a particular door.\n\nThe first group is about how the place is run: whether the bosses care about honesty, whether they look for trouble ahead, whether anyone checks that the rules are followed. You cannot test culture like a lock. You ask whether it suits a company of this kind and size. For a lock, the questions are sharper: is it the right lock for this door, and has anybody actually put it on?",
+          "followups": [
+            "What about the information system component?",
+            "Which control activities must the auditor identify?",
+            "Is implementation the same as working all year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.components-vs-control-activities.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is a private company with 25 employees.\n\nFor the **control environment**, the auditor sees no written code of conduct. But the owner works beside the staff, talks about honesty openly, and acts on problems. For a company this small, the auditor concludes that this is appropriate.\n\nFor **control activities**, it picks out one that matters: the owner must approve every manual journal entry. The design is sound. Then the auditor looks at three entries, and none shows any approval. The control was designed and never put in place, and the rules say to find that out before counting on it.",
+          "followups": [
+            "What does the auditor do about the missing approvals?",
+            "Would the same informality suit a large company?",
+            "What risk do manual journal entries create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.components-vs-control-activities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Asking the wrong question of each part gives a useless answer. Hold a ten-person firm to a large company's paperwork and you report failures that are not there, which annoys the client and hides the real ones. Judge an individual control only by whether it \"seems appropriate\" and you may never learn that nobody performs it.\n\nA weak control environment also spreads. If the owner overrides rules at will, good locks on single doors mean little, and the auditor who looked only at the locks tells a bank that the statements can be trusted.",
+          "followups": [
+            "How does a weak control environment affect the audit?",
+            "What did SAS 145 change about this work?",
+            "How are the five COSO components related?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.components-vs-control-activities.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.components-vs-control-activities.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.components-vs-control-activities.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.entity-level-controls",
+      "hash": "356cc9d5504f",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.entity-level-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A good school principal does not grade any homework. But when the principal insists on fairness and visits classrooms, teachers grade more carefully, and students are treated better in every room. When the principal does not care, standards slip everywhere, and no single gradebook shows why.\n\nMost company-wide controls work like that. An honest boss and an alert audit committee do not catch the wrong invoice. They make the people who should catch it take the job seriously. Now and then the principal does check one class's results line by line, and that can catch a specific error.",
+          "followups": [
+            "What are examples of entity-level controls?",
+            "What makes a review precise enough?",
+            "Are these controls part of the COSO components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.entity-level-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs 15 garden centers. Compare two of its company-wide controls.\n\n**Code of conduct:** every employee signs it each year. It helps, but it would not have stopped anyone from recording a wrong amount on a given day.\n\n**Monthly review:** the finance director compares each center's sales, margin, and payroll with budget and looks into any difference above $5,000. In May, that turned up $32,000 of sales that one center had recorded twice.\n\nBoth apply across the company. Only the second is sharp enough to catch a misstatement in a particular account, so only it could let the auditor do less testing there.",
+          "followups": [
+            "What if the review threshold were $500,000?",
+            "Would the auditor need to test the review?",
+            "What if the director often skips the review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.entity-level-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When one of these fails, the damage has no single address. If the CEO pressures staff to hit the numbers, the risk rises in revenue, in reserves, and in every entry someone was told to make. An auditor who writes it up as one small weakness and tests a few more sales has misjudged how far it reaches.\n\nThere is a trap on the good side as well. A fine code of ethics can make the auditor feel safe and cut detailed work, though the code never checked a number. Shareholders then get the comfort of a poster on the wall.",
+          "followups": [
+            "How does the auditor respond to a pervasive weakness?",
+            "How is management override controlled?",
+            "Can strong process controls offset a weak tone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.entity-level-controls.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.entity-level-controls.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.entity-level-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-understanding-the-entity-and-its-environment.prior-audit-information",
+      "hash": "020cc264afa8",
+      "answers": [
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.prior-audit-information.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Using last year's notes is like following a map drawn a year ago. It is probably mostly right, and it would be silly to throw it away. But if a bridge has closed since then, the map will lead you confidently to the water.\n\nSo the auditor asks whether last year's description still matches what people do. Asking the staff is a start, but they may forget to mention a change or not think it important. Following one real transaction through the process shows whether the old description still holds.",
+          "followups": [
+            "What is a walkthrough?",
+            "Does work on other engagements count too?",
+            "What if nothing at all has changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.prior-audit-information.card-example.v1",
+          "preset": "card-example",
+          "text": "Last year's file for Koala Co. says that the controller approves every purchase above $5,000. The purchasing manager tells the auditor, \"Same as last year.\"\n\nThe auditor follows one purchase of $11,000 from request to payment. There is no approval by the controller. In April a new system began approving purchases up to $20,000 automatically, and the manager had not thought of that as a change.\n\nLast year's description is no longer evidence about this year. The auditor rewrites it, looks at who can alter the $20,000 limit in the system, and reassesses the risk of improper purchases.",
+          "followups": [
+            "Why was asking the manager not enough?",
+            "What if the old control had still been there?",
+            "Which IT controls protect the $20,000 limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-understanding-the-entity-and-its-environment.prior-audit-information.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Copying last year's narrative is one of the easiest ways to audit a company that no longer exists. The file looks complete, a reviewer sees a clear description of an approval, and nobody notices that the approval is no longer done.\n\nControls tend to weaken when people leave or systems change, so the outdated page is most likely to be the one that matters. If money goes out through the gap, the owner suffers the loss first. Then the auditor has to explain why its Year 2 file describes Year 1.",
+          "followups": [
+            "Which changes should the auditor ask about?",
+            "Can last year's misstatements guide this year's work?",
+            "How do continuance procedures feed into this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-understanding-the-entity-and-its-environment.prior-audit-information.card-plain": 1,
+        "aud-understanding-the-entity-and-its-environment.prior-audit-information.card-example": 1,
+        "aud-understanding-the-entity-and-its-environment.prior-audit-information.card-matters": 1
+      }
+    }
+  ]
+}

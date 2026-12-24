@@ -1,0 +1,522 @@
+{
+  "chapter": "aud-auditing-property-plant-and-equipment",
+  "cards": [
+    {
+      "question": "aud-auditing-property-plant-and-equipment.ppe-audit-approach",
+      "hash": "074909c06114",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ppe-audit-approach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A factory's machines do not come and go every week the way cash and inventory do. If last year's auditor established that the company owned $10 million of them, most are still bolted to the same floor.\n\nChecking all of them again would be like rereading a book from page one each time you pick it up. The auditor opens at the bookmark, last year's audited total, and reads what is new: what was bought, what was sold or scrapped, and how much of the cost was used up in the year. If those three are right, the ending balance is too.",
+          "followups": [
+            "What changes in a first-year audit?",
+            "How is accumulated depreciation rolled forward?",
+            "Why isn't cash audited this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ppe-audit-approach.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. ended last year with $9,000,000 of audited equipment. This year's schedule shows $700,000 of additions and $400,000 of disposals, ending at $9,300,000.\n\nThe auditor agrees $9,000,000 to last year's working papers and $9,300,000 to the general ledger. Then the effort goes into the $1,100,000 that moved: invoices and inspection for the large purchases, sale papers for the disposals, and a recalculation of depreciation.\n\nNobody goes back to reexamine the invoice for a press bought six years ago. It was tested then, and the question today is only whether Grizzly still has it.",
+          "followups": [
+            "How would the auditor check that the press is still there?",
+            "Which additions get vouched?",
+            "What if the opening balance does not agree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ppe-audit-approach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "PP&E is often the largest number on the balance sheet, and spreading a fixed number of hours over all of it means looking at everything lightly. The errors are in the movement: a repair recorded as an asset, a scrapped line still on the books, a depreciation rate that changed without a reason.\n\nAn auditor who samples from the whole balance mostly picks old machines that were never in doubt, and may miss the one new item worth $700,000. A lender with a mortgage on the plant then relies on assets that are not there or were never assets at all.",
+          "followups": [
+            "What usually goes wrong with additions?",
+            "How are missing disposals found?",
+            "Which PP&E details belong in the notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.ppe-audit-approach.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.ppe-audit-approach.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.ppe-audit-approach.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals",
+      "hash": "5b6ba9bc622b",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start the year with 8 chairs, buy 2, and find 7 at the end. Three must have left, even if nobody told you.\n\nEquipment works the same way in dollars. The starting cost and the purchases show what the company could have had. Whatever is missing from the ending balance was sold, scrapped, or otherwise taken off the books. So the missing piece can be worked out from the other three, and compared with the client's own list of what it got rid of.",
+          "followups": [
+            "Is that figure cost or carrying amount?",
+            "What if the client's disposal list shows less?",
+            "Does depreciation affect this calculation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up what the company could have had.** Beginning cost plus additions: $800,000 + $150,000 = $950,000.\n2. **Compare it with what is left.** The ending balance is $870,000, so the difference went out during the year: $950,000 - $870,000 = $80,000.\n\nDisposals removed **$80,000 of cost**. That is original cost, not carrying amount or sale proceeds, which is the usual mix-up. If the disposed equipment had $60,000 of accumulated depreciation, its carrying amount was only $20,000, but this account still falls by the full $80,000, and accumulated depreciation falls by $60,000 in its own rollforward.",
+          "followups": [
+            "How would I find the gain on these disposals?",
+            "What supports the $150,000 of additions?",
+            "How does accumulated depreciation roll forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the client hands over a disposal schedule totaling $50,000. The rollforward says $80,000. Equipment that cost $30,000 left the books without appearing on the list, and the auditor needs to know why: a gain left out, a machine sold to an insider, or a plain posting mistake.\n\nWithout solving for the missing number, the auditor would test the $50,000, find it in order, and move on. The owner would never hear about equipment that disappeared, or about the cash someone may have received for it.",
+          "followups": [
+            "What if disposals happened but were never recorded?",
+            "Who should authorize a disposal?",
+            "How are the gains and losses recalculated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-steps": 1,
+        "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.vouching-an-addition",
+      "hash": "c90e83983c65",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.vouching-an-addition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company says it bought a $300,000 machine, three things could be wrong. Nobody approved it. It cost something else. Or there is no machine.\n\nOne type of evidence answers each. The approved request shows that the company meant to buy it. The bills and payment show what it paid, including getting the machine delivered and running, since a machine still on a truck is of no use. And walking up to the machine shows that it is real and at work. No single paper does all three jobs.",
+          "followups": [
+            "Which other costs belong in the asset's cost?",
+            "Does inspection show that the company owns it?",
+            "What if the machine is not yet in use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.vouching-an-addition.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. records a new packaging line at $520,000. The auditor collects:\n\n- The board minutes of March 4, approving up to $550,000.\n- The vendor invoice for $480,000, a $25,000 freight bill, and a $15,000 installation bill, all paid: $480,000 + $25,000 + $15,000 = $520,000.\n- A visit to the plant, where the line is running. Its serial number matches the invoice.\n\nEverything fits. Had Bear also added $30,000 of training for the operators, the auditor would have proposed taking it out, since training is not part of the cost of the asset.",
+          "followups": [
+            "How is the useful life of the line checked?",
+            "When should depreciation on it begin?",
+            "What if it had cost more than was approved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.vouching-an-addition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A purchase is an easy place to hide something. A manager's kitchen renovation can be recorded as a building improvement, with a genuine invoice from a genuine contractor. The bill alone looks fine. The missing approval, or a look at the building, exposes it.\n\nIf the auditor accepts one kind of evidence for all three questions, the company carries an asset it does not have and charges the owners for it slowly, through years of depreciation. Because PP&E is not recounted each year, an addition that slips through in Year 1 tends to stay in the opening balance for a long time.",
+          "followups": [
+            "What should a capital expenditure request contain?",
+            "How is an addition checked against policy?",
+            "Which assertion does each piece support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.vouching-an-addition.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.vouching-an-addition.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.vouching-an-addition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.capitalization-errors",
+      "hash": "fb31db936558",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.capitalization-errors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money spent can go to one of two places. If it bought something that will help for years, it becomes an asset and is charged to income a little at a time. If it was used up right away, it is an expense today.\n\nPut a machine in the expense pile and this year looks worse than it was, and the machine is missing from the balance sheet. Put a repair in the asset pile and this year looks better than it was, with an \"asset\" that is only last month's repair bill. Income and assets move together each time.",
+          "followups": [
+            "Which of the two errors is management more likely to make?",
+            "What happens to income in later years?",
+            "How does the auditor look for each error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.capitalization-errors.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes two mistakes on January 2.\n\nIt charges a $100,000 machine with a 10-year life to repairs expense. The first year should have carried only $10,000 of depreciation, so expense is $90,000 too high. Assets and income are both **understated by $90,000**.\n\nIt also capitalizes $60,000 of routine painting over 6 years. Year 1 shows $10,000 of depreciation in place of $60,000 of expense, so assets and income are both **overstated by $50,000**.\n\nTogether, income is only $40,000 too low, but neither account is right, and the auditor proposes correcting both.",
+          "followups": [
+            "What entries fix these at December 31?",
+            "How do the errors affect Year 2 income?",
+            "When does painting qualify as an improvement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.capitalization-errors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Turning ordinary costs into assets is one of the simplest ways to invent profit. No sales need to be faked. The bills are real, and only the account is wrong. Large companies have reported billions in earnings this way, by moving day-to-day operating costs to the balance sheet.\n\nShareholders pay for profit that will be charged against them later, as depreciation. The opposite error attracts less attention, but it hurts too: a private company that expenses its machines looks weaker to its bank than it is. The auditor checks each direction in a different account.",
+          "followups": [
+            "Why search the repairs account?",
+            "What tests catch expenses that were capitalized?",
+            "What does a capitalization policy cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.capitalization-errors.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.capitalization-errors.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.capitalization-errors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.register-items-not-found",
+      "hash": "24006fea47a1",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.register-items-not-found.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The register is a list of what the company says it owns. If the auditor carries the list through the plant and three machines are nowhere to be found, the list claims things that are not there. That is a question of existence, and the balance is probably too high.\n\nMost often there is no crime. Someone hauled an old lathe to the scrapyard and never told accounting. Walking the other way, from a machine to the list, would uncover the reverse problem: something the company has and forgot to write down.",
+          "followups": [
+            "What entry removes a machine that was scrapped?",
+            "What if the machine is at another location?",
+            "Which direction finds unrecorded purchases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.register-items-not-found.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor picks 25 machines from the register and looks for them on the floor. Twenty-three are there. A plant supervisor says that the other two were scrapped in August.\n\nThey cost $140,000, with accumulated depreciation of $125,000 at the time. Nothing was received for them. The auditor proposes:\n\n```journal\nDr. Accumulated depreciation[ca] 125,000\nDr. Loss on disposal of equipment[lo] 15,000\nCr. Equipment[a] 140,000\n```\n\nTwo missing out of 25 is a high rate, so the auditor extends the test and asks how Kodiak tells accounting about retirements.",
+          "followups": [
+            "Would depreciation after August need reversing?",
+            "What control would prevent this?",
+            "What if they had been sold rather than scrapped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.register-items-not-found.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A machine that is gone but still listed keeps being counted, insured, and depreciated. Assets are too high, and a loss that should have been recorded in the year it was scrapped goes unreported. If someone sold it privately and kept the money, the untouched register is what hides the theft.\n\nAn auditor who mixes up the directions may walk the floor, match every machine to the list, and report that existence is fine, though the test could never have found a missing one. The bank holding equipment as collateral then relies on machines that were melted down.",
+          "followups": [
+            "How do scrap proceeds help find these?",
+            "How often should a company count its equipment?",
+            "Which test addresses ownership instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.register-items-not-found.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.register-items-not-found.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.register-items-not-found.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.ownership-evidence",
+      "hash": "d4d9c435773a",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ownership-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Seeing a car in someone's driveway does not mean that they own it. It could be rented or borrowed. To know, you would ask for the title.\n\nProperty works the same way, and each kind has its own paper. Land and buildings have a deed, recorded with the county. Vehicles have a certificate from the state. A machine has neither, because no office registers who owns a drill press. The next best thing is proof that the company bought and paid for it: an invoice and a contract with its name on them.",
+          "followups": [
+            "How does the auditor check that a deed is genuine?",
+            "What shows that equipment is leased, not owned?",
+            "Which assertion is being tested here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ownership-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries lists a warehouse, two trucks, and a laser cutter. The auditor has seen all of them and now asks who owns them.\n\n- **Warehouse:** the deed names Panda, agrees with the county's records, and the property tax bill comes to Panda.\n- **Trucks:** the state's certificates of title name Panda.\n- **Laser cutter:** there is no invoice. A contract turns up showing that the maker lent it for a 90-day trial.\n\nThe cutter exists, and it works, but it is not Panda's. The auditor proposes taking its $85,000 out of equipment, along with whatever was credited when it was recorded.",
+          "followups": [
+            "What if the cutter had been leased for five years?",
+            "Would a title certificate show a lender's claim?",
+            "What if the deed named the owner personally?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.ownership-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who inspects a building and stops there has shown that it stands, which nobody doubted. The real risk is that it belongs to a shareholder, a landlord, or a bank.\n\nLenders suffer most. They accept property as collateral, and if the borrower never owned it, there is nothing to seize. Leased equipment reported as owned misleads readers in another way: it hides the obligation to keep paying for it. These documents take little time to read, and a tour of the plant, however thorough, cannot replace them.",
+          "followups": [
+            "Where do leased assets appear on the balance sheet?",
+            "How does lease expense help find leased items?",
+            "Is a pledge disclosed even when title is clear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.ownership-evidence.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.ownership-evidence.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.ownership-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.unrecorded-disposals",
+      "hash": "1006b1c83421",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company buys a machine, a bill arrives, so accounting finds out. When it throws one away, nothing arrives. Somebody on the shop floor has to remember to tell the office, and often nobody does.\n\nSo the auditor looks for footprints. The people who run the machines know which ones are gone. A scrap dealer's check has to be recorded somewhere, often as odd income. And when a new boiler goes in, there is usually an old boiler that went out. Any of these may point to an asset that is still on the books after it left the building.",
+          "followups": [
+            "What is wrong with the books if a disposal is missed?",
+            "How does this differ from testing recorded disposals?",
+            "Would inspecting the register's items also help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. reports no disposals this year. Its auditor is not convinced.\n\nMiscellaneous income includes a $4,000 check from a metal recycler, dated June 10. Among the additions is a new $210,000 oven, and the plant manager says that it replaced \"the old one, which we cut up in June\". The old oven is still on the register, at a cost of $160,000 with $150,000 of accumulated depreciation.\n\nIts carrying amount was $10,000 and it brought in $4,000, so Cub has an unrecorded **loss of $6,000**, and the $4,000 does not belong in miscellaneous income.",
+          "followups": [
+            "What entry corrects Cub's books?",
+            "Did depreciation continue after June?",
+            "What control would catch this next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client can hand over a perfectly accurate list of disposals and still be wrong, because the trouble is what is not on it. Testing the list tells the auditor nothing about the rest.\n\nPP&E then grows a layer of ghosts: machines that were scrapped years ago, still counted among the assets and perhaps still being depreciated. Buyers who price the company by its assets pay for them. Unreported sales are worse, since an employee who sells a truck and pockets the cash counts on nobody asking. A question to the plant manager costs almost nothing.",
+          "followups": [
+            "Who at the client should be asked?",
+            "What happens to the gain or loss when found?",
+            "Could missing disposals point to an impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.unrecorded-disposals.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.depreciation-expectation",
+      "hash": "3b0091053c39",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before looking at the client's number, the auditor works out what it ought to be. For a whole group of similar machines, that takes one division: cost over years of life.\n\nTwo details keep it honest. Some old machines have already been charged in full. They still work and still sit in the cost total, but there is nothing left to charge. And a machine that arrived in July has been used for half the year, so it should bear half a year's cost. Adjust for both, and any large gap from the client's figure needs an explanation.",
+          "followups": [
+            "How big a gap is worth investigating?",
+            "What if there were disposals during the year?",
+            "Why do fully depreciated assets stay on the books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out what no longer depreciates.** The fully depreciated assets have no cost left to charge: $1,000,000 - $200,000 = $800,000.\n2. **Depreciate the rest for a full year:** $800,000 ÷ 10 = $80,000.\n3. **Prorate the addition.** Bought July 1, it is in service for July through December: $120,000 ÷ 10 × 6/12 = $6,000.\n4. **Add them:** $80,000 + $6,000 = $86,000.\n\nThe auditor expects about **$86,000**. Two shortcuts give wrong expectations: dividing all $1,120,000 by 10 gives $112,000, and forgetting only to prorate gives $92,000. If the client recorded one of those, the auditor has a good idea of what it did wrong.",
+          "followups": [
+            "What if the client recorded $106,000?",
+            "How would a September 30 disposal change this?",
+            "What if the assets had salvage values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Checking a few assets one by one can miss an error that runs through the whole class. Suppose the client's system goes on depreciating the old $200,000 machines. That adds $20,000 of expense a year, and each asset's own calculation, cost over ten years, looks fine.\n\nAn expectation built on too large a base would come to about the same wrong total as the client's, and the auditor would agree with an error. Owners would see income too low this year, and carrying amounts below zero for assets that still run. The two adjustments are what make the test able to disagree.",
+          "followups": [
+            "What do many fully depreciated assets suggest?",
+            "How are individual assets recalculated?",
+            "What makes an expectation precise enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-steps": 1,
+        "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.recurring-disposal-gains",
+      "hash": "44def86aa3b5",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.recurring-disposal-gains.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Depreciation is a guess about how quickly something loses its usefulness. Selling it shows how good the guess was.\n\nIf you wrote a van down to $2,000 and someone happily pays $6,000, you wrote it down too fast. Once could be luck. If it happens with nearly every van, the company is assuming that they wear out sooner than they do, or that they will be worth less at the end than they are. The \"gains\" are not clever selling. They give back expense that was charged too early.",
+          "followups": [
+            "What does management do once the estimate is revised?",
+            "Are prior years restated for this?",
+            "What would steady losses mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.recurring-disposal-gains.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. depreciates delivery trucks over 4 years with no salvage value. A truck costs $48,000, so each year's charge is $48,000 ÷ 4 = $12,000.\n\nOver two years, Bear sold nine trucks, all at least 4 years old and carried at zero. Buyers paid about $10,000 for each, and Bear recorded nine gains. Another 15 fully depreciated trucks are still on the road.\n\nThe auditor asks management to reconsider. A 6-year life with a $6,000 salvage value would charge ($48,000 - $6,000) ÷ 6 = **$7,000** a year on a new truck. The change would apply from now on, with no restatement.",
+          "followups": [
+            "How is a half-used truck treated after the change?",
+            "What evidence supports the 6-year life?",
+            "Could the short lives be a sign of bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.recurring-disposal-gains.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lives that are too short make every year of use look more expensive than it was, then hand back a gain when the asset is sold. Management can time those sales, so a drawer full of undervalued trucks becomes a way to lift income in a weak year.\n\nInvestors reading the statements see lower profits from operations and a string of gains that look like one-off luck. An auditor who recalculates depreciation using the client's own lives will find that it agrees every time. The pattern in the disposals is what shows that the lives themselves are wrong.",
+          "followups": [
+            "How does an auditor evaluate useful lives?",
+            "Where are these gains reported?",
+            "Do fully depreciated assets need any adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.recurring-disposal-gains.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.recurring-disposal-gains.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.recurring-disposal-gains.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.searching-repairs-expense",
+      "hash": "70e56544fc7c",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If an asset was never recorded as an asset, you will not find it by looking at the assets. It was paid for, though, so it has to be in some account, and the likeliest one is repairs.\n\nFixing a leak keeps a roof as it was. Replacing the whole roof gives the building more years. Both may come from the same contractor, and a hurried clerk may put both in repairs. The auditor reads down that account for the large bills and asks of each one, did this keep things going, or make them better?",
+          "followups": [
+            "How does analytics speed up this search?",
+            "What entry corrects a capital item in repairs?",
+            "Which costs correctly stay in repairs expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s repairs account has 600 entries. The auditor lists those over $20,000 and finds three:\n\n- $24,000 for the yearly service of all elevators. It keeps them running as before, so it stays an expense.\n- $90,000 for a second motor that lets the main conveyor carry 40% more.\n- $35,000 to replace broken windows after a storm. Ordinary repair.\n\nThe motor increases **capacity**, so the auditor proposes moving $90,000 to equipment and starting depreciation from the date it went into service. Assets and income for the year were both understated.",
+          "followups": [
+            "How would depreciation on the motor be set?",
+            "What if new windows cut heating costs sharply?",
+            "Why choose $20,000 as the cutoff for review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A profitable private company may like expensing improvements, since it shrinks this year's income and perhaps its tax bill. Nothing in the PP&E schedule will look wrong, because the item is simply missing from it.\n\nAn auditor who tests only recorded additions would confirm them all and never notice. The owners then see profits that are too low this year and too high later, with no depreciation on equipment they plainly use. A partner bought out in that year is paid less than their share was worth. Looking in the expense account is the only way to find it.",
+          "followups": [
+            "Which assertion does this search support?",
+            "What about capital items hidden in other expenses?",
+            "What if costs were wrongly capitalized instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-example": 1,
+        "aud-auditing-property-plant-and-equipment.searching-repairs-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment",
+      "hash": "dedb20f40b43",
+      "answers": [
+        {
+          "id": "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two separate questions, and each has its own yardstick. First, will these assets earn back what they are carried at? Add up all the cash they are expected to bring in, with no discounting. Here it is less than the carrying amount, so no.\n\nSecond, how much value has gone? For that, ask what they would fetch today, which is fair value. Grizzly used the first yardstick for the second question. It compared the books with the cash expected over many years, when the loss should bring the assets down to what they are worth now.",
+          "followups": [
+            "What if undiscounted cash flows were $650,000?",
+            "Why is fair value lower than the undiscounted total?",
+            "How does the auditor test the cash flow forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test recoverability.** Compare the carrying amount with the undiscounted cash flows: $600,000 is more than $500,000, so the group is not recoverable.\n2. **Measure the loss with fair value:** $600,000 - $420,000 = $180,000.\n3. **Compare it with what was recorded.** Grizzly booked the gap to the undiscounted cash flows, $600,000 - $500,000 = $100,000.\n4. **Find the adjustment:** $180,000 - $100,000 = $80,000.\n\nThe auditor proposes **$80,000 more** impairment loss, which leaves the group at its fair value of $420,000. The undiscounted cash flows only decide whether there is a loss. They never set its size.",
+          "followups": [
+            "What entry records the additional loss?",
+            "What becomes the new basis for depreciation?",
+            "What evidence supports the $420,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the adjustment, Grizzly's balance sheet shows $500,000 for assets worth $420,000, and income is $80,000 too high. Management did record a loss, so the statements look candid, which makes the shortfall easier to miss.\n\nA bank weighing whether to extend a loan on this plant would overvalue its security. Shareholders would get the rest of the bad news in later years, through depreciation on value that is already gone. An auditor who checks only that an impairment was booked, and not which number it was measured against, leaves both in the dark.",
+          "followups": [
+            "What are common signs of impairment?",
+            "What is the error of discounting in the first step?",
+            "Can an impairment loss be reversed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-plain": 1,
+        "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-steps": 1,
+        "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-matters": 1
+      }
+    }
+  ]
+}

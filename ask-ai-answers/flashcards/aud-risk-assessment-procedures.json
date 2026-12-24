@@ -1,0 +1,1603 @@
+{
+  "chapter": "aud-risk-assessment-procedures",
+  "cards": [
+    {
+      "question": "aud-risk-assessment-procedures.types-of-risk-assessment-procedures",
+      "hash": "3869e1a2f38f",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.types-of-risk-assessment-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A detective new to a case does three things: talks to people, looks for anything in the records that seems odd, and goes to see the place. Auditors do the same in their first weeks.\n\nThey **ask** questions of the bosses, and also of people who do the daily work. They **compare** numbers, such as this year with last, to spot what does not fit. And they **look**: walk through the warehouse, read the board's minutes. Each covers for the others. People can leave things out, numbers cannot explain themselves, and a building says nothing about last March.",
+          "followups": [
+            "Is one of the three enough alone?",
+            "What does high-level data mean here?",
+            "How do data analytics fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.types-of-risk-assessment-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Bear Co. spends a week in September finding out where things could go wrong.\n\n- **Inquiry:** the CFO says that inventory is \"well under control.\"\n- **Analytical procedure:** inventory is up 40% while sales are up 3%.\n- **Observation:** in the warehouse, two aisles hold dusty boxes labeled with a product that Bear stopped selling in the spring.\n\nThe first answer sounded fine. The second raised a doubt, and the third explained it. The auditor now assesses a high risk that inventory is carried at more than it can be sold for, and plans its testing around that.",
+          "followups": [
+            "Which assertion is at risk in Bear's inventory?",
+            "Should the auditor go back to the CFO?",
+            "Does this week count as testing inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.types-of-risk-assessment-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who skips this step has to guess where the trouble is, and a guess usually means last year's list. Hours go into accounts that were never in danger, while the new product line with 200 returned units in the back room gets a glance.\n\nUsing only one of the three is nearly as bad. A team that just interviews management hears what management wants it to hear. The cost lands on the bank or the investor, who gets a clean report on statements whose weakest spot was never found.",
+          "followups": [
+            "Whom besides management should the auditor ask?",
+            "What does the team do with what it learns?",
+            "Are these required in a small company's audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.types-of-risk-assessment-procedures.card-plain": 1,
+        "aud-risk-assessment-procedures.types-of-risk-assessment-procedures.card-example": 1,
+        "aud-risk-assessment-procedures.types-of-risk-assessment-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.not-sufficient-alone",
+      "hash": "7c612c459327",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.not-sufficient-alone.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A metal detector on a beach beeps and shows you where to dig. The beep is not the coin. You still have to dig.\n\nAsking questions, comparing totals, and walking around are the detector. They tell the auditor that something may be wrong with, say, December's sales. They do not show whether it is wrong, or by how much. Even silence is not proof, since a detector can miss things. For an opinion that other people will rely on, the auditor has to do the digging: read the contracts, confirm the balances, count the goods.",
+          "followups": [
+            "What are further audit procedures?",
+            "Could a low-risk account skip detailed testing?",
+            "When does evidence become sufficient and appropriate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.not-sufficient-alone.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, the auditor charts sales by day and sees a spike of $900,000 on December 30 and 31. The sales manager explains that a big customer placed a rush order.\n\nSo far the auditor knows where to look and has heard a story. It could not sign an opinion on that. It goes on to inspect the order, the shipping documents, and the payment that came in January, and finds that $250,000 of goods left the dock on January 4.\n\nThe chart did its job by pointing at two days. Only the documents showed that Year 1 sales were overstated.",
+          "followups": [
+            "Which assertion did the January shipment break?",
+            "Can analytical procedures ever be substantive evidence?",
+            "What if the documents had supported every sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.not-sufficient-alone.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Risk assessment feels like auditing. There are interviews, charts, and pages of notes, and by the end the team has a sense that it knows the company. The danger is mistaking that sense for evidence.\n\nIf the team writes \"discussed with management, seems reasonable\" and moves on, nobody outside the company has checked anything. The opinion then rests on what the company said about itself, and an investor could have had that for free by reading the press release. When the numbers turn out to be false, the file has nothing in it that could have caught them.",
+          "followups": [
+            "What kinds of evidence are more persuasive?",
+            "How does assessed risk shape later testing?",
+            "Must every material account be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.not-sufficient-alone.card-plain": 1,
+        "aud-risk-assessment-procedures.not-sufficient-alone.card-example": 1,
+        "aud-risk-assessment-procedures.not-sufficient-alone.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.team-discussion-topics",
+      "hash": "79f6a6834c85",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.team-discussion-topics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before a road trip, the people sharing the driving talk about two things: which rules apply on this route, and where an accident is most likely.\n\nAn audit team does likewise. First, how do the accounting rules fit this particular company, given what it sells and how it is set up? Second, where could its statements go wrong, by mistake or on purpose? The value lies in talking it through together. The partner knows the owner, the tax person saw last year's mess, the junior noticed something at the front desk. None of them has the whole picture alone.",
+          "followups": [
+            "Who has to take part in the discussion?",
+            "When should it take place?",
+            "How is fraud handled in the discussion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.team-discussion-topics.card-example.v1",
+          "preset": "card-example",
+          "text": "The team auditing Koala Co. meets in October.\n\nOn the **framework**, the manager points out that Koala began selling three-year service plans with its appliances, so part of each sale has to be recognized over time. On **susceptibility**, the partner mentions that the owner plans to sell the company in the spring and will want earnings to look strong.\n\nThe senior testing revenue now sees that the two belong together: recording service plan income too early would be both an easy mistake and a tempting one. The senior adds a test of 40 service plans, which last year's audit did not include.",
+          "followups": [
+            "Is an outside specialist invited to the discussion?",
+            "What if new risks appear after the meeting?",
+            "Is this also required for public companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.team-discussion-topics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit work is divided up, and risks are not. The person testing receivables may see odd credits, and the person testing sales may see odd shipments, and neither knows that the other half exists. A scheme that would be plain to both together passes each of them separately.\n\nA real conversation at the start gives people the pieces to connect. When the discussion is a form signed by six people who never spoke, juniors go out without knowing that the owner is under pressure. They accept answers they would have doubted, and a buyer of the company pays for the result.",
+          "followups": [
+            "What makes a team discussion useful?",
+            "How is the discussion documented?",
+            "Does information sharing stop after planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.team-discussion-topics.card-plain": 1,
+        "aud-risk-assessment-procedures.team-discussion-topics.card-example": 1,
+        "aud-risk-assessment-procedures.team-discussion-topics.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.absent-team-members",
+      "hash": "6739f726caaa",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.absent-team-members.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a nurse misses the morning meeting, someone has to tell that nurse about the patient in room 12, but not everything that was said about every patient. The person in charge picks what each one needs.\n\nIn an audit, that person is the engagement partner. Large teams change, people join late, and some work in other cities, so the rules do not insist that everybody attend. They do insist that somebody with the full picture decides what the others must hear, so that a person testing payroll is not left unaware of the payroll problem.",
+          "followups": [
+            "Which team members must attend the discussion?",
+            "Can the manager do the actual briefing?",
+            "What if a missed matter turns out important?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.absent-team-members.card-example.v1",
+          "preset": "card-example",
+          "text": "The team for Grizzly Inc. discussed three risks in September: early revenue, a new warehouse system, and a finance director who bullies the accounting staff.\n\nTwo staff auditors join in January. One will test cash, and the other will test inventory. The partner decides that both should hear about the finance director, because pressure on staff can affect any account. Only the second needs the details of the warehouse system.\n\nNeither gets a full replay of the meeting. The manager passes on what the partner chose, and both start their first day knowing what to be careful about.",
+          "followups": [
+            "Should the partner's choice be documented?",
+            "What if the new staff notice something themselves?",
+            "Would a specialist also need a briefing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.absent-team-members.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people who miss the meeting are often the ones who do the most testing: new staff, seasonal help, a team at a distant branch. If nobody makes sure that they hear about the risks, they work from a checklist and treat a warning sign as an oddity.\n\nLeaving it to chance also means that each person assumes somebody else passed it on. Giving the decision to the partner settles who answers for it. Otherwise a staff member accepts a \"missing\" invoice from the very manager the team suspected in September, and a fraud goes on for another year.",
+          "followups": [
+            "Why the partner and not the senior?",
+            "How else does the partner direct the team?",
+            "Is one meeting enough for the whole audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.absent-team-members.card-plain": 1,
+        "aud-risk-assessment-procedures.absent-team-members.card-example": 1,
+        "aud-risk-assessment-procedures.absent-team-members.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.inquiries-of-others",
+      "hash": "4b4729ee979b",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.inquiries-of-others.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you want to know how a restaurant is doing, the owner will say \"great.\" The waiter knows which dishes come back. The cook knows that the freezer broke down in July.\n\nCompanies are the same. Top management prepares the statements the auditor is checking, so its word is not independent. Others see one piece each and have less reason to polish it. The trick is to ask each person about what that person deals with: sales staff about deals with customers, computer staff about breakdowns, lawyers about contract wording, and clerks about how odd transactions are really handled.",
+          "followups": [
+            "What can internal audit tell the auditor?",
+            "What if two people give different answers?",
+            "Why ask those charged with governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.inquiries-of-others.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s CFO tells the auditor that it was \"a quiet year.\" Three other conversations add to that.\n\nAn IT technician mentions that the order system was down for four days in August and that orders were keyed in later from paper. A company lawyer says that a big supply contract lets the customer cancel if delivery is late, and two were. The clerk who records leases admits to not being sure how a sale and leaseback should have been treated.\n\nThe auditor leaves with three risks to assess. None came from the CFO, who may not have known about them all.",
+          "followups": [
+            "Which assertion does the August failure threaten?",
+            "Does the auditor accept these answers as evidence?",
+            "Should the CFO be asked again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.inquiries-of-others.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who is hiding something will not bring it up, and one who is not may simply not know. Either way, an auditor who talks only to the finance office hears one version of the year.\n\nSide agreements are a good example. A salesperson promises customers that they can send goods back, and accounting records full sales. The paper in the finance office looks perfect. A ten-minute talk in the sales department could reveal it. If nobody has that talk, revenue is overstated, and investors learn of the promise when truckloads come back in February.",
+          "followups": [
+            "How do return rights affect revenue?",
+            "Can employees report concerns confidentially?",
+            "How does skepticism apply to these answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.inquiries-of-others.card-plain": 1,
+        "aud-risk-assessment-procedures.inquiries-of-others.card-example": 1,
+        "aud-risk-assessment-procedures.inquiries-of-others.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.audit-risk",
+      "hash": "3612722fd27b",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.audit-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A doctor can make two mistakes: tell a healthy person they are sick, or tell a sick person they are fine. Audit risk is about the second kind. The statements are seriously wrong, and the auditor says that they are all right.\n\nIt can never be zero, because nobody can check everything. The auditor's job is to get it down to a level that is low enough for others to rely on the report. All of the planning, testing, and reviewing serves that one purpose.",
+          "followups": [
+            "What two risks make up audit risk?",
+            "How low does audit risk have to be?",
+            "What about wrongly criticizing correct statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.audit-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. overstates its inventory by $3 million, which is material. Look at three endings.\n\n1. The auditor finds the error, and Kodiak corrects it. The clean opinion is right.\n2. The auditor finds it, Kodiak refuses to correct it, and the auditor's opinion says so. That is appropriate too.\n3. The auditor's sample misses it, and the report is clean.\n\nOnly the third is what audit risk describes. The error itself was Kodiak's. The wrong opinion belongs to the auditor, and a bank that lends $2 million on the strength of that report is the one that suffers.",
+          "followups": [
+            "What if the statements had been correct all along?",
+            "Which component failed in the third ending?",
+            "How could a larger sample have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.audit-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People act on a clean opinion. They lend, buy shares, or sell a business without checking for themselves, because somebody already has. If the opinion is wrong, it is worse than having none: it removed the caution they would otherwise have felt.\n\nFor the auditor, this is the failure that leads to lawsuits and the loss of a license. Naming the risk and setting it low at the start turns \"be careful\" into a plan, because it forces the team to do more work wherever an error is more likely.",
+          "followups": [
+            "What is the audit risk model?",
+            "Who decides what level is acceptable?",
+            "Does low materiality raise audit risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.audit-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.audit-risk.card-example": 1,
+        "aud-risk-assessment-procedures.audit-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.rmm-definition",
+      "hash": "c89bb648cd60",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.rmm-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before the inspector arrives at a restaurant, the kitchen is either clean or it is not. The inspector's visit does not change what happened last night.\n\nThis risk is about that moment, before the auditor walks in. How likely is it that the company's numbers are already badly wrong? Two things decide it. How easy is this kind of number to get wrong in the first place? And would the company's own checks have caught the mistake? If it is easy to get wrong **and** nobody checks, the chance is high.",
+          "followups": [
+            "What does the auditor do when it is high?",
+            "Can the auditor lower this risk?",
+            "Why multiply the two instead of adding them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.rmm-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Compare two accounts at Cub Co., a private builder.\n\n**Revenue on long contracts** depends on estimates of cost to finish, so mistakes are easy: inherent risk 90%. Cub's controls over the estimates are weak: control risk 100%. The risk of material misstatement is 90% × 100% = **90%**.\n\n**Rent expense** is the same amount each month: inherent risk 20%. A tested control compares each payment with the lease: control risk 50%. The risk is 20% × 50% = **10%**.\n\nBoth figures describe Cub's books before anyone audits them. What the auditor controls is how hard it now looks at each one.",
+          "followups": [
+            "Are these percentages precise measurements?",
+            "What would detection risk be for each account?",
+            "What if Cub improved its controls next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.rmm-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Keeping this risk apart from the auditor's own stops a costly confusion. An auditor cannot make a company's books more reliable by wishing it, and it cannot call the risk low because the budget is tight. The risk is a fact about the client, to be judged and then answered with work.\n\nWhen teams forget that, they talk the number down: \"the client is nice, let's say medium.\" Less testing follows, and an error that the honest assessment would have pointed to goes to the lender with an audit report attached.",
+          "followups": [
+            "How is inherent risk assessed?",
+            "When is control risk set at the maximum?",
+            "At which two levels is this risk assessed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.rmm-definition.card-plain": 1,
+        "aud-risk-assessment-procedures.rmm-definition.card-example": 1,
+        "aud-risk-assessment-procedures.rmm-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.detection-risk-definition",
+      "hash": "29eb1a490d30",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.detection-risk-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You read your own letter three times, send it, and then see the typo. The mistake was there, you looked for it, and you still missed it. That is detection risk.\n\nAn auditor can miss an error in several ways. It was not in the sample. The test used was the wrong kind to find it. Or someone looked straight at it and did not see what it meant. Careful work makes this less likely, and more work makes it less likely still, but only a check of everything by someone who never errs would make it impossible.",
+          "followups": [
+            "How does the auditor lower this risk?",
+            "Would testing every item make it zero?",
+            "Is it the same as sampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.detection-risk-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s receivables include $400,000 from customers that do not exist, and that amount is material. The auditor could miss it in three ways:\n\n- It samples 20 of 900 balances, and none is a false one.\n- It only compares this year's total with last year's, and the total looks normal.\n- It picks a false customer and gets a \"reply\" by email from Koala's own office, and nobody checks the address.\n\nConfirming 80 balances, sending the letters itself, and checking the addresses would lower the risk on all three counts. It would still not make it disappear.",
+          "followups": [
+            "Which of the three is about nature, not extent?",
+            "Why is mailing confirmations directly important?",
+            "What if Koala had strong controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.detection-risk-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Of all the risks in an audit, this is the one that the auditor can actually move. The company's business is as risky as it is, but the auditor chooses how many items to test, when, and how.\n\nThat choice is also where corners get cut. Fewer items and weaker tests save time, and nothing in the report shows it. Knowing that the risk is never zero keeps the auditor from promising certainty. Knowing that it can be lowered means that \"we just didn't find it\" is no excuse when the test had little chance of finding it.",
+          "followups": [
+            "What do nature, timing, and extent mean?",
+            "Why does higher client risk require lower detection risk?",
+            "What promise does the auditor's report make?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.detection-risk-definition.card-plain": 1,
+        "aud-risk-assessment-procedures.detection-risk-definition.card-example": 1,
+        "aud-risk-assessment-procedures.detection-risk-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.audit-risk-model",
+      "hash": "c9465851ee1a",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.audit-risk-model.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shop sells eggs by post. For a customer to end up with a broken one, three things must all happen. The egg cracks easily. The padding fails to protect it. And the person checking boxes at the door does not notice.\n\nInherent risk is how fragile the item is. Control risk is the padding failing. Detection risk is the last check missing it. Because all three have to go wrong at once, you multiply. And if the eggs are fragile and the padding is poor, the only way left to protect the customer is a much better check at the door.",
+          "followups": [
+            "Which of the three can the auditor change?",
+            "How do I solve for detection risk?",
+            "Are the percentages exact in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.audit-risk-model.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a private company. For the valuation of its inventory, the auditor judges inherent risk to be 60% and control risk 50%, and it wants audit risk no higher than 3%.\n\nFirst, the company's part: 60% × 50% = 30%. Then the auditor's part: 3% ÷ 30% = **10%**. The tests must be strong enough that they would miss a material error no more than one time in ten.\n\nIf Polar's controls turned out to be useless, control risk would be 100%, the company's part would be 60%, and detection risk would have to drop to 3% ÷ 60% = 5%.",
+          "followups": [
+            "What would lower detection risk look like here?",
+            "Who decides on the 3%?",
+            "Can auditors use high, medium, and low instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.audit-risk-model.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The model turns a vague feeling (\"this client worries me\") into a decision about work. If the first two risks are high, it says that the auditor must accept less chance of missing something, so it must test more, later, and better. It also works the other way: where risk is low, extra testing adds cost and little safety.\n\nAn auditor who ignores the link gives every client the same audit. The safe client overpays. The risky one gets the same 30 items as everybody else, and its lenders carry a risk that the model would have pointed out.",
+          "followups": [
+            "What happens if control risk is at the maximum?",
+            "Can a high inherent risk be offset by controls?",
+            "How does materiality relate to the model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.audit-risk-model.card-plain": 1,
+        "aud-risk-assessment-procedures.audit-risk-model.card-example": 1,
+        "aud-risk-assessment-procedures.audit-risk-model.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.which-risk-auditor-sets",
+      "hash": "80984391bd6b",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.which-risk-auditor-sets.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sailor can study the wind but cannot order it to change. What the sailor controls is the sails.\n\nThe company is the wind. Its products may be hard to value, and its controls may be weak, and nothing the auditor does today changes how last year's numbers were made. The auditor can only judge how rough it is. What it does decide is its own work: which tests, when, and how many. More and better work means less chance of missing something, and that chance is the one risk that is the auditor's to set.",
+          "followups": [
+            "Can the client lower its control risk?",
+            "What if the auditor misjudges inherent risk?",
+            "How does the auditor choose a detection risk level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.which-risk-auditor-sets.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells jewelry. The auditor assesses inherent risk for inventory as high, since rings are small, valuable, and easy to steal. It assesses control risk as high too, because one person buys, stores, and counts the stock.\n\nThose are two readings of Panda, not choices. The choices come next. To set detection risk low, the auditor attends the count on December 31 rather than in November, brings a jewelry appraiser, and checks 90 pieces instead of 40.\n\nThe auditor may also suggest that Panda split the one person's duties. If Panda does, control risk may fall next year, by Panda's action and not the auditor's.",
+          "followups": [
+            "Which of those choices changed the timing?",
+            "Would a different auditor assess the same risks?",
+            "What if Panda refuses to split the duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.which-risk-auditor-sets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing these up leads to wishful auditing. If a team believes that it can \"set\" control risk, it can set it low to save hours, without having tested a single control. The file then shows a comfortable number, and the company's clerk is still the only person who ever touches the cash.\n\nKeeping the line clear leaves the auditor with one honest lever. If the company is risky, the answer has to come from the auditor's own work, and if that is not done, it is the auditor who answers to the people who trusted the report.",
+          "followups": [
+            "When may control risk be assessed below the maximum?",
+            "What raises inherent risk?",
+            "What does low detection risk cost the client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.which-risk-auditor-sets.card-plain": 1,
+        "aud-risk-assessment-procedures.which-risk-auditor-sets.card-example": 1,
+        "aud-risk-assessment-procedures.which-risk-auditor-sets.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.sort-risk-components",
+      "hash": "8c886d8e4e41",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.sort-risk-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who or what is the source of the danger.\n\nIf the item itself is difficult, so that even honest, careful people could get it wrong, the danger is **inherent**. A derivative is like that. If the danger is that the company has nobody to catch a mistake, it is **control** risk, as when no one looks over the entries. If the danger comes from the auditor's side, from looking at too little or in the wrong way, it is **detection** risk.\n\nSo the three sources are the thing, the company's checks, and the auditor's checks.",
+          "followups": [
+            "Which of these can the auditor change directly?",
+            "Is a dishonest manager inherent or control risk?",
+            "What if a review exists but is careless?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.sort-risk-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Four facts from the audit of Bear Co.:\n\n- Bear must estimate the cost of cleaning up a polluted site: **inherent risk**.\n- The person who approves vendor payments also sets up new vendors: **control risk**.\n- The auditor relied on an analytical comparison where it should have read contracts: **detection risk**.\n- Bear adopted a new revenue system in July: **inherent risk**, because change makes errors more likely.\n\nThe last one tempts people to say \"control\", because a system is involved. But the point is that a changeover breeds mistakes. If the new system also lacked access limits, that would be a separate fact about control risk.",
+          "followups": [
+            "How would the auditor respond to each fact?",
+            "Which facts raise the risk of material misstatement?",
+            "Can one fact affect two components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.sort-risk-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each source has a different cure. A hard estimate calls for a specialist and a close look at assumptions. A missing review calls for more substantive work and a word with those in charge. A sample that is too small calls for a bigger one.\n\nIf the auditor puts the problem in the wrong place, it applies the wrong cure. Blaming the client's controls for an error that its own small sample missed, for example, leaves the sample just as small. The same kind of error slips through again next year, and the lender is no better protected.",
+          "followups": [
+            "What are the five inherent risk factors?",
+            "Is a control weakness reported to management?",
+            "What reduces detection risk besides sample size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.sort-risk-components.card-plain": 1,
+        "aud-risk-assessment-procedures.sort-risk-components.card-example": 1,
+        "aud-risk-assessment-procedures.sort-risk-components.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.inherent-risk-definition",
+      "hash": "141a4f37db97",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.inherent-risk-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some numbers are easy to get right and some are easy to get wrong, whoever is doing the work. Twelve months of the same rent is hard to mess up. What a lawsuit will cost in three years is hard to get right even for an honest expert.\n\nInherent risk is that natural difficulty, judged as if the company had no safeguards at all. You leave the safeguards out so that you can see the size of the danger first. Only then do you ask how much the company's own checks reduce it.",
+          "followups": [
+            "Why ignore controls at this stage?",
+            "What makes inherent risk higher?",
+            "Is inherent risk the same for every assertion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.inherent-risk-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a farm supply store. The auditor looks at two items of about $2 million each.\n\n**Land** was bought years ago, has not changed, and is not depreciated. There is little to get wrong. Inherent risk is low.\n\n**The warranty liability** covers a tractor that Koala started selling in May. Nobody knows how many will break down, and the owner would like the number to be small. Inherent risk is high.\n\nKoala has a careful controller who reviews both. The auditor leaves that out for now. It belongs in control risk, and it counts only if the auditor tests it.",
+          "followups": [
+            "Which risk factors apply to the warranty?",
+            "Could land ever have high inherent risk?",
+            "What happens once control risk is considered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.inherent-risk-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor lets good controls color this judgment, danger disappears from view before anybody has measured it. \"Derivatives, but they have a great treasurer, so: low.\" Then the treasurer leaves in August, or was never checked, and the hardest number in the statements has been given the lightest test.\n\nLooking at the raw difficulty first keeps the hard items on the list no matter how capable the people seem. It is also what decides whether something is a significant risk, so an assessment that is too low switches off the extra work that investors most need done.",
+          "followups": [
+            "How does inherent risk lead to a significant risk?",
+            "What is the spectrum of inherent risk?",
+            "What if inherent risk is low but controls are bad?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.inherent-risk-definition.card-plain": 1,
+        "aud-risk-assessment-procedures.inherent-risk-definition.card-example": 1,
+        "aud-risk-assessment-procedures.inherent-risk-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.inherent-risk-factors",
+      "hash": "bb1d26beae7b",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.inherent-risk-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here are five reasons why a number might come out wrong, in everyday terms. It is **hard to work out**. It is **a matter of opinion**. Something is **new or different** this year. It depends on **things nobody can know yet**. Or someone **wants it** to come out a certain way.\n\nThe first four can trip up perfectly honest people. The fifth is about motive and temptation. When several apply to one number, such as a brand-new, hard-to-value investment that decides the boss's bonus, the auditor should worry most.",
+          "followups": [
+            "What is an example of each factor?",
+            "Do all five need to be present?",
+            "Do issuer audits use the same list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.inherent-risk-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a private company, bought a small software business in October and must estimate how much of the price goes to its customer list. The auditor goes down the list of factors.\n\nThe purchase itself is a **change**. The calculation needs a model with many inputs, so there is **complexity**. The expected life of a customer is a **judgment**. How many will stay is **uncertain**. As for bias, a longer life means smaller yearly amortization, and the owner's bonus depends on profit.\n\nAll five point the same way, so the auditor assesses inherent risk for the valuation near the top of the range.",
+          "followups": [
+            "Would this be a significant risk?",
+            "How might the auditor test the customer list?",
+            "What if only one factor applied?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.inherent-risk-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Asked \"is this account risky?\", people tend to answer by habit: cash yes, prepaid expenses no. The factors make them say **why**, and the reason tells them what to do. Complexity suggests recalculating or hiring a specialist. Bias suggests comparing past estimates with what really happened.\n\nWithout the reasons, the file says \"high\" next to an account and the test does not fit the problem. The auditor carefully rechecks the arithmetic of a fair value whose growth rate was wishful, and shareholders get a perfectly computed wrong number.",
+          "followups": [
+            "Which factor relates most to fraud?",
+            "How do likelihood and magnitude come in?",
+            "How do complexity and subjectivity differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.inherent-risk-factors.card-plain": 1,
+        "aud-risk-assessment-procedures.inherent-risk-factors.card-example": 1,
+        "aud-risk-assessment-procedures.inherent-risk-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty",
+      "hash": "92a8bd98bb27",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three questions about next Saturday's wedding show the difference.\n\nHow should 180 guests be seated, with all their requests? There is a workable answer, but it is hard to work out: **complexity**. Is the hall beautiful enough? Sensible people disagree: **subjectivity**. Will it rain? Nobody can know until Saturday: **uncertainty**.\n\nIn accounting, the first is cured by careful calculation, the second needs sound judgment, and the third can only be estimated until events settle it. One number may have all three.",
+          "followups": [
+            "What are the other two inherent risk factors?",
+            "Can uncertainty exist without subjectivity?",
+            "How does the auditor respond to each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor looks at three numbers:\n\n- **Tax for operations in nine states.** The rules are clear, but the calculation has hundreds of steps. That is complexity.\n- **The useful life of a brand name.** Is it 10 years or 20? It turns on management's view of the brand. That is subjectivity.\n- **Damage from a warehouse fire on December 29.** The insurer has not finished looking, and the final amount will not be known until March. That is uncertainty.\n\nThe auditor recalculates the first, challenges the reasoning behind the second, and follows events after year-end for the third.",
+          "followups": [
+            "Which of the three is most open to bias?",
+            "What if the insurer pays before the report date?",
+            "Would a specialist help with any of these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat a judgment as if it were a calculation, and you will check the wrong thing. An auditor who agrees every figure in an impairment model to a spreadsheet has tested the arithmetic. The growth rate that management typed into the first cell decides the answer, and nobody questioned it.\n\nTreat an uncertainty as a judgment, and you may argue over an opinion when the useful evidence is what happens in January. Each mix-up leaves the reader of the statements with a number that looks audited and has only been handled.",
+          "followups": [
+            "How are uncertain amounts disclosed?",
+            "What evidence supports a subjective estimate?",
+            "Which factor do derivatives show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty.card-plain": 1,
+        "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty.card-example": 1,
+        "aud-risk-assessment-procedures.complexity-subjectivity-uncertainty.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.match-inherent-risk-factors",
+      "hash": "38a344fb2265",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.match-inherent-risk-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Match each fact with the reason it makes a wrong number more likely.\n\nA new system causes trouble because it is **new**: people are learning it, and old data had to be moved across. Bonuses cause trouble because somebody **gains** when the number is high. A lawsuit causes trouble because the answer **does not exist yet**; a judge will decide it next year.\n\nIt helps to ask, \"Why might this go wrong?\" and to listen to the first word of your answer. \"Because it changed.\" \"Because they want it to.\" \"Because nobody knows.\"",
+          "followups": [
+            "What facts would point to complexity?",
+            "Can the new system also raise control risk?",
+            "Is a bonus plan always a fraud risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.match-inherent-risk-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., the auditor notes four more facts and names the factor behind each:\n\n- Kodiak moved into home loans in June, a business it has never been in: **change**.\n- One contract includes equipment, training, and support, each to be recorded separately: **complexity**.\n- The allowance for bad debts rests on the credit manager's opinion of 12 large customers: **subjectivity**.\n- A plant manager will lose the job if the plant shows another loss: **susceptibility to bias**.\n\nThe last fact sends the auditor to that plant's year-end accruals, where a cost could be left out until January.",
+          "followups": [
+            "What would make the home loans uncertain as well?",
+            "Which assertion do missing accruals affect?",
+            "Do these facts raise statement-level risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.match-inherent-risk-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client's story contains dozens of facts, and most have no effect on the audit. Linking a fact to a factor is how the auditor picks out the ones that do. \"They changed the billing system\" is gossip until someone says that the first month's invoices are therefore more likely to be wrong.\n\nWhen the link is missed, the fact sits in the background section of the file and changes nothing. Invoices from the changeover are sampled at the normal rate, and customers billed twice, or not at all, find the error before the auditor does.",
+          "followups": [
+            "How would the auditor test the changeover month?",
+            "What does the auditor do about bonus pressure?",
+            "How are lawsuits audited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.match-inherent-risk-factors.card-plain": 1,
+        "aud-risk-assessment-procedures.match-inherent-risk-factors.card-example": 1,
+        "aud-risk-assessment-procedures.match-inherent-risk-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.spectrum-of-inherent-risk",
+      "hash": "5f4619055a8b",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.spectrum-of-inherent-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A house fire is unlikely, and you still buy insurance, because if it happens you lose everything. Dropping a glass is quite likely, and you do not insure your glasses.\n\nYou weigh two things at once: how probable, and how bad. A small chance of a disaster can deserve more attention than a near certainty of something minor. The auditor places each risk on a line from low to high using both, so an error that would probably not happen, but would be enormous if it did, can sit near the top.",
+          "followups": [
+            "What if both are moderate?",
+            "What happens to risks near the top?",
+            "Does the spectrum use numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.spectrum-of-inherent-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is private and has materiality of $1 million. The auditor compares two risks.\n\n**Petty expenses coded to the wrong account.** It happens every week, and the most it could add up to is about $20,000. That is very likely and very small, so inherent risk is low.\n\n**A legal guarantee of a partner's $50 million loan.** The partner is healthy, and Polar will probably never pay. But if the guarantee were recorded or disclosed wrongly, the error could be fifty times materiality. Inherent risk is assessed near the top.\n\nThe second gets the partner's time, though it is the less likely to go wrong.",
+          "followups": [
+            "What procedures would address the guarantee?",
+            "Is the guarantee now a significant risk?",
+            "What if the petty errors reached $1 million?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.spectrum-of-inherent-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People naturally worry about what happens often. A team that ranks risks by frequency alone will be busy with coding errors and will write \"remote\" beside the one item that could bankrupt the client.\n\nThe worst audit failures tend to be of that second kind: rare, large, and dismissed. Looking at size as well as likelihood keeps such an item on the list, where the extra requirements for significant risks apply to it. Otherwise shareholders discover it on the day the unlikely thing happens, in statements that never mentioned it.",
+          "followups": [
+            "How does the auditor judge magnitude?",
+            "Which risks must always be treated as significant?",
+            "Can a risk move along the spectrum later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.spectrum-of-inherent-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.spectrum-of-inherent-risk.card-example": 1,
+        "aud-risk-assessment-procedures.spectrum-of-inherent-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.control-risk-definition",
+      "hash": "0e57be503355",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.control-risk-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A school has a hall monitor to stop trouble or catch it quickly. Control risk is the chance that something serious happens and the monitor does not stop it, or notices it far too late.\n\nIn a company, the monitors are approvals, reconciliations, locked storerooms, and second looks. Good ones make a serious error less likely to survive. None is perfect. People get tired, two employees can work together to get around a rule, and a boss can order an exception. So some of this risk always remains, even in a well-run place.",
+          "followups": [
+            "What are the inherent limitations of controls?",
+            "How does the auditor assess control risk?",
+            "What does \"on a timely basis\" add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.control-risk-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. requires the controller to compare each month's bank statement with the books within ten days.\n\nIn March, a clerk records a $300,000 customer receipt twice. If the controller does the comparison in early April, the error is found and fixed long before the statements go out. The control worked.\n\nSuppose instead that the controller was busy and did all 12 comparisons the following February, after the statements were issued. The error was found in the end, but not in time, and the statements were wrong. That is the kind of failure control risk is about. The control looked the same on paper in both cases.",
+          "followups": [
+            "How would the auditor test this control?",
+            "What level of control risk fits the second case?",
+            "Who could review the controller's work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.control-risk-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This judgment decides how much the auditor can lean on the company's own checks. Take it too lightly, and the auditor cuts its testing on the strength of a control that people skip in busy months. An error then passes two gates: the company did not catch it, and the auditor did less to look.\n\nThe reminder that it never reaches zero has a practical use as well. However good the system, the auditor still does some substantive work on every material item, because a dishonest executive can walk around any control.",
+          "followups": [
+            "What is management override?",
+            "When can control risk be below the maximum?",
+            "Does low control risk mean smaller samples?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.control-risk-definition.card-plain": 1,
+        "aud-risk-assessment-procedures.control-risk-definition.card-example": 1,
+        "aud-risk-assessment-procedures.control-risk-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.separate-assessments",
+      "hash": "362270d48ac4",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.separate-assessments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A swimming coach asks two separate questions: how deep is the water, and is the lifeguard any good? Rolling them into one (\"it's probably fine\") hides which one you are counting on.\n\nUnder this rule the auditor looks at the danger first and the safeguards second. And safeguards get credit only if the auditor checks that they really work. If it is not going to check, it has to assume that they do not help. What is left is simply how dangerous the water is, so the overall risk equals inherent risk.",
+          "followups": [
+            "What changed with SAS 145?",
+            "Does control risk at the maximum mean controls are bad?",
+            "How is the combined risk then used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.separate-assessments.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is a private company. For its equipment, the auditor assesses inherent risk as **moderate**. The purchase approvals look sensible, but there were only nine purchases this year, so the auditor plans to examine all nine and not to test the approvals.\n\nControl risk is therefore at the **maximum**, and the risk of material misstatement is moderate, the same as inherent risk.\n\nFor its 60,000 payroll payments, the auditor does test the controls, finds that they work, and assesses control risk as low. There the risk of material misstatement ends up **below** inherent risk.",
+          "followups": [
+            "Must the auditor still understand the equipment controls?",
+            "What if the payroll tests had failed?",
+            "What does this mean for detection risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.separate-assessments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single combined grade lets untested comfort creep in. \"Medium\" might mean a dangerous account with controls that everyone assumes are fine. Nobody can tell from the file, and nobody was asked to check.\n\nWith two grades, a reviewer sees at once that control risk is low and can ask where the tests are. If there are none, the grade must go back to the maximum, and more substantive work follows. Without that discipline, the auditor relies on the client's good reputation, and the bank relies on the auditor for a check that nobody made.",
+          "followups": [
+            "Why might an auditor choose not to test controls?",
+            "Does the PCAOB also separate the two risks?",
+            "Can inherent risk be reduced by testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.separate-assessments.card-plain": 1,
+        "aud-risk-assessment-procedures.separate-assessments.card-example": 1,
+        "aud-risk-assessment-procedures.separate-assessments.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.two-levels-of-risk",
+      "hash": "64bd60bbacfd",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.two-levels-of-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If one tire on a car is low, you put air in that tire. If the driver is half asleep, checking the tires does not help. You need to change something about the whole trip.\n\nSome audit risks belong to one number, and a test aimed at that number deals with them. Others, such as a boss who cannot be trusted, could affect any number at all. For those, the auditor changes how it runs the entire audit: stronger people, closer supervision, and tests that the client cannot see coming.",
+          "followups": [
+            "What makes a risk pervasive?",
+            "How is unpredictability built into procedures?",
+            "Can a statement-level risk also affect one assertion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.two-levels-of-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Two things trouble the auditor of Panda Industries.\n\n**The new finance chief** was dismissed from the last job for backdating contracts. That could touch sales, expenses, or anything else. The response is general: the partner puts a more experienced senior in charge, meets with the team every week, and adds visits to stores that Panda has not been told about.\n\n**Silver in the storeroom** has dropped 20% in price since it was bought. That is about the valuation of one account. The response is specific: compare the cost of the silver with current selling prices, item by item.",
+          "followups": [
+            "Would the finance chief also affect specific accounts?",
+            "Which assertion does the silver test address?",
+            "Could the finance chief make Panda unauditable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.two-levels-of-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two kinds of answer are not interchangeable. If management is dishonest, testing 20 more invoices handed over by management adds little. If one estimate is hard, sending a stern senior partner to every meeting does not check the estimate.\n\nAuditors who write a pervasive risk down as a problem with one account end up with a neat extra test and an ordinary audit of everything else. The dishonest entry turns up somewhere the extra test never reached, and the investors who lose money will ask why the auditor saw the warning sign and kept to its normal routine.",
+          "followups": [
+            "What are examples of overall responses?",
+            "How does the control environment shape the response?",
+            "What if a statement-level risk is very severe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.two-levels-of-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.two-levels-of-risk.card-example": 1,
+        "aud-risk-assessment-procedures.two-levels-of-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.sort-risk-levels",
+      "hash": "c09d344ebe70",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.sort-risk-levels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask how many numbers the problem could spoil.\n\nIf you do not trust the people in charge, which numbers would you doubt? All of them. If stock is gathering dust, you doubt one: the value of inventory. If the company may not last the year, that again reaches nearly everything, since the values on the balance sheet assume that the business carries on.\n\nMany numbers means that it is a risk of the statements as a whole. One number, or one question about one number, means that it belongs to an assertion.",
+          "followups": [
+            "How does the auditor respond to each level?",
+            "Is a weak control environment pervasive?",
+            "Can several assertion risks add up to a pervasive one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.sort-risk-levels.card-example.v1",
+          "preset": "card-example",
+          "text": "Four facts about Cub Co., a restaurant chain:\n\n- The board has not met for 14 months, and no one reviews the owner's decisions: **statement level**. Oversight is missing everywhere.\n- Gift cards are sold in December and used all year: **assertion level**, whether the liability for unused cards is complete.\n- The only accountant left in October, and three temporary workers took over: **statement level**. Any account could be affected.\n- A kitchen was closed in June: **assertion level**, whether its equipment is still worth its carrying amount.\n\nThe first and third change the whole plan. The other two each add a test.",
+          "followups": [
+            "What would change in the plan for the first fact?",
+            "Which assertion fits the closed kitchen?",
+            "What if the temporary workers were very skilled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.sort-risk-levels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting a risk wrongly shrinks it or spreads it too thin. File \"we doubt the owner's honesty\" under inventory, and every other account goes on being tested as if the owner could be believed. File \"slow-moving stock\" under the whole audit, and everyone becomes a little more careful while nobody checks what the stock would sell for.\n\nEither way, the file shows that the auditor knew about the problem. That is a hard position to be in when a lender asks why the loan went bad on statements with a clean report.",
+          "followups": [
+            "How are statement-level risks documented?",
+            "What evidence bears on management's integrity?",
+            "What does going concern doubt do to the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.sort-risk-levels.card-plain": 1,
+        "aud-risk-assessment-procedures.sort-risk-levels.card-example": 1,
+        "aud-risk-assessment-procedures.sort-risk-levels.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.weak-control-environment",
+      "hash": "ae1d7f82afbb",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.weak-control-environment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you leave your house with a very careful friend. You can check on it once in the fall and trust that it will be fine in December. With a careless friend, you would want to see it on the last day, look at things yourself, and check every room and not just the kitchen.\n\nA company with a weak control environment is the careless friend. What was right in October may be wrong by December, so the auditor tests **later**, relies on its **own** work, and looks in **more places**.",
+          "followups": [
+            "What makes a control environment weak?",
+            "Why is interim testing less useful here?",
+            "Is this a statement-level or assertion-level risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.weak-control-environment.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor normally confirms receivables as of October 31, tests credit controls, and visits 3 of 12 warehouses.\n\nThis year it learns that the president openly mocks \"paperwork\" and that two managers skipped their reviews without any consequence. The plan changes:\n\n- receivables are confirmed as of **December 31**\n- the control tests give way to **more confirmations and checks of later cash receipts**\n- **7 warehouses** are visited, not 3\n\nWith honest and careful people at the top, the October work could be carried forward to year-end. Here nothing gives the auditor confidence in the two months between.",
+          "followups": [
+            "Could the auditor still rely on some controls?",
+            "What else might change in staffing?",
+            "How is this weakness reported to governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.weak-control-environment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Attitude at the top leaks into every process. When a boss laughs at the rules, reconciliations get signed without being done, and the forms still look perfect. An auditor who tests in October and relies on those forms for the rest of the year is trusting people it has just been told not to trust.\n\nThe change of plan costs the client more, and that is as it should be, since the risk is of its own making. Holding to the old plan to keep the fee down passes the cost to the bank, which cannot see that the last two months were never really checked.",
+          "followups": [
+            "What are the parts of a control environment?",
+            "How does the auditor learn about tone at the top?",
+            "What other overall responses are there?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.weak-control-environment.card-plain": 1,
+        "aud-risk-assessment-procedures.weak-control-environment.card-example": 1,
+        "aud-risk-assessment-procedures.weak-control-environment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.relevant-assertion",
+      "hash": "b931856a0965",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.relevant-assertion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For each number, there are several ways it could be wrong: it might be made up, incomplete, or the wrong amount. Some are realistic for this company, and some are not. The auditor picks the realistic ones that could also be large. Those are the relevant assertions.\n\nAn account becomes significant if it has even one. So \"significant\" does not mean \"big.\" It means that there is a real chance of a serious error in it. A big account with nothing much that could go wrong may not qualify, though the auditor will look at it again before finishing.",
+          "followups": [
+            "What does \"reasonable possibility\" mean?",
+            "What happens to big accounts that do not qualify?",
+            "Can a small account be significant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.relevant-assertion.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. holds $5 million of lumber. The auditor considers how that figure could go wrong.\n\n- **Existence:** the yard is open, and theft has happened before. A material shortage is reasonably possible. Relevant.\n- **Valuation:** lumber prices dropped 30% in the fall. Relevant.\n- **Rights:** Kodiak pays cash for its own lumber and stores nobody else's. A material error is not reasonably possible. Not relevant.\n\nWith two relevant assertions, inventory is a **significant account**; one would have been enough. The auditor plans a count for existence and price tests for valuation, and it does not plan a separate test of ownership.",
+          "followups": [
+            "What if Kodiak started holding goods for others?",
+            "Does inherent risk have to be high for relevance?",
+            "How are controls brought into this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.relevant-assertion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this filter, a team has two bad options: test every assertion of every account, which nobody can afford, or go by size, which misses the small account with a big problem. An unrecorded liability can be the worst number in the statements, and it shows a balance of zero.\n\nAsking \"what could realistically go wrong here, and would it be large?\" sends the work to the right question. If the auditor counts a warehouse three times and never asks about prices, the count is perfect, and the bank still lends against $5 million of stock that would sell for $3.5 million.",
+          "followups": [
+            "How does the stand-back step relate to this?",
+            "Which procedures follow for relevant assertions?",
+            "Do PCAOB standards use these terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.relevant-assertion.card-plain": 1,
+        "aud-risk-assessment-procedures.relevant-assertion.card-example": 1,
+        "aud-risk-assessment-procedures.relevant-assertion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.auditability",
+      "hash": "3362ed998514",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.auditability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a witness has lied to you repeatedly, asking ten more questions gives you ten more answers you cannot use. If the records burned, a longer look at the ashes will not bring them back.\n\nAn audit runs on two things: people who tell the truth, and records that show what happened. When one of them is missing, extra effort does not help, because it would draw on the same bad source. So the question changes from \"what should we test?\" to \"can we give an opinion at all?\" Sometimes the honest answer is no.",
+          "followups": [
+            "What is a disclaimer of opinion?",
+            "When would a qualified opinion be enough?",
+            "Can the auditor always withdraw?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.auditability.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is private. Its owner tells the auditor that a $700,000 loan came from a family friend. The auditor learns that the friend does not exist, and that the owner had an employee type the loan agreement last week.\n\nThe loan is one item. The larger problem is that the owner makes the key entries, signs the representation letter, and supplies most of the documents, and has just been caught inventing one. Every other paper is now in doubt.\n\nThe auditor does not simply test more loans. It considers whether to disclaim an opinion or, if the law and the circumstances allow, withdraw.",
+          "followups": [
+            "Would the auditor seek legal advice here?",
+            "What if the owner resigned and records were verified?",
+            "How does this differ from damaged records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.auditability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "There is strong pressure to carry on. The client has paid part of the fee, the bank is waiting, and adding procedures feels like doing something. But an opinion built on papers from a proven liar tells the bank that someone checked, when nothing could be checked.\n\nStopping, or saying plainly that no opinion is possible, is the only message that protects the reader. It also protects the auditor. A firm that knew that the records were hopeless and signed anyway has a far worse problem than a lost client.",
+          "followups": [
+            "How do acceptance procedures help avoid this?",
+            "What goes in a disclaimer report?",
+            "Who at the client must be told?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.auditability.card-plain": 1,
+        "aud-risk-assessment-procedures.auditability.card-example": 1,
+        "aud-risk-assessment-procedures.auditability.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.significant-risk-definition",
+      "hash": "1a40d04295d7",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hospital gives some patients extra care in two ways. Either the doctor examines them and finds them very ill, or they are on a list, such as newborns, that gets extra care no matter how well they look.\n\nSignificant risks work the same way. The auditor may judge that a number is very easy to get badly wrong. Or the rules put it on the list in advance, as they do with fraud, because experience shows that people talk themselves into thinking it is not a problem.",
+          "followups": [
+            "Which fraud risks are always on the list?",
+            "Do controls affect whether a risk is significant?",
+            "What extra work follows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is a private company. The auditor finds two significant risks, each by a different route.\n\n**By judgment:** Panda values a patent at $9 million, using sales forecasts for a product that is not yet on the market. The amount is very uncertain and could be far off, so inherent risk is close to the top of the spectrum.\n\n**By rule:** in December, Panda sold a building to its president's sister, which is not something it normally does. The sale was simple, and nothing about it looked wrong. But it was a significant related party transaction outside the normal course of business, and such a transaction must be treated as a significant risk.\n\nBoth now get the extra procedures.",
+          "followups": [
+            "What procedures would address the building sale?",
+            "Would a routine sale to a relative count?",
+            "How does the PCAOB define a significant risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label sets off real work: a look at the controls, tests designed for that risk, and no relying on last year's control tests. A risk that should have it and does not gets ordinary treatment, and nobody notices, because an ordinary file looks complete.\n\nThe list exists because judgment fails in predictable ways. Few auditors want to write that a client they have known for years might be cheating. Having the rule say it for them means that the work gets done, and that shareholders are not depending on whether the partner felt suspicious.",
+          "followups": [
+            "What are the three extra requirements?",
+            "How is the spectrum of inherent risk used?",
+            "Must significant risks be communicated to governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.significant-risk-definition.card-plain": 1,
+        "aud-risk-assessment-procedures.significant-risk-definition.card-example": 1,
+        "aud-risk-assessment-procedures.significant-risk-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.pcaob-significant-risk",
+      "hash": "086620105eb8",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.pcaob-significant-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some errands you can do on autopilot, and some make you stop and think. The PCAOB's definition picks out the second kind: a risk that the auditor cannot handle with its ordinary routine.\n\nThe wording is shorter than the AICPA's and does not mention a spectrum. In practice the two lead to much the same places: hard estimates, unusual deals, big changes. And any risk of fraud is always included, because someone who is trying to fool you will have thought about your ordinary routine.",
+          "followups": [
+            "How does the AICPA define a significant risk?",
+            "Which fraud risk is presumed in every audit?",
+            "What tests are required for issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.pcaob-significant-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. Its auditor considers three risks.\n\n- **Payroll** for 2,000 employees runs the same way each month through a stable system. Normal procedures are enough.\n- **An acquisition** in August for $80 million needs values for customer lists and technology. That calls for a valuation specialist and close work by senior people. Significant.\n- **Improper revenue** is a fraud risk, since the sales team earns bonuses in the last week of each quarter. Significant automatically, even if past audits found nothing.\n\nFor the last two, the auditor must perform tests of details, whether or not it also tests controls.",
+          "followups": [
+            "Would a nonissuer's auditor reach different answers?",
+            "What tests of details fit the revenue risk?",
+            "Could payroll ever become a significant risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.pcaob-significant-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Public companies have thousands of owners who will never see the books. Those owners need the auditor to slow down at the difficult places instead of moving at one speed through all of them.\n\nAn auditor who decides that a fraud risk is \"not that serious this year\" and treats it like any other has not used judgment; it has skipped a requirement. If revenue then proves to be invented, regulators will look first at whether the risk was marked and what was done about it, and shareholders will ask why the warning in the file led to no special work.",
+          "followups": [
+            "What does AS 2110 cover?",
+            "How is management override tested?",
+            "Does low control risk remove a significant risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.pcaob-significant-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.pcaob-significant-risk.card-example": 1,
+        "aud-risk-assessment-procedures.pcaob-significant-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.significant-risk-requirements",
+      "hash": "79b9242cf553",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.significant-risk-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For the most dangerous items, the auditor may not settle for its normal routine. Three things are added.\n\nIt looks at what the company itself does to prevent the problem: is there a sensible safeguard, and is it in place? It designs tests for this danger in particular, not a general look at the account. And if it wants to lean on the company's safeguard, it checks that the safeguard worked **this** year. The idea is simple: where a mistake would be worst, nothing is taken on faith and nothing old is reused.",
+          "followups": [
+            "Must the auditor always test the controls?",
+            "When are tests of details required?",
+            "What if no control addresses the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.significant-risk-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a private firm, estimates that a mine cleanup will cost $12 million. The auditor treats the estimate as a significant risk.\n\n1. It learns that an engineer prepares the estimate and the board reviews it, and it confirms that both steps really took place: **design and implementation**.\n2. It tests the thing that could be wrong, by comparing the cost per acre with contractors' bids and having its own specialist review the plan: a **specific response**. Checking that the total agrees with the ledger would not count.\n3. If it wants to rely on the board's review, it tests that review **this year**.",
+          "followups": [
+            "Is comparing bids a test of details?",
+            "What if the board never reviewed the estimate?",
+            "Would the steps differ for a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.significant-risk-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "General procedures have a way of missing particular dangers. An auditor who confirms that an estimate was \"approved by management and agrees to the ledger\" has done two tests, and neither would notice that the estimate is half of what it should be.\n\nThe requirements close the usual escape routes: \"we didn't look at the controls,\" \"we did our standard test,\" \"it worked fine last year.\" Each is a true story told after an audit failed. When one is allowed to stand, the item most likely to sink the company is the one its creditors were told was fine.",
+          "followups": [
+            "What makes a response specific to a risk?",
+            "Why can't last year's control test be used?",
+            "Who should perform the work on significant risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.significant-risk-requirements.card-plain": 1,
+        "aud-risk-assessment-procedures.significant-risk-requirements.card-example": 1,
+        "aud-risk-assessment-procedures.significant-risk-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.tests-of-details-significant-risk",
+      "hash": "86f984866131",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.tests-of-details-significant-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A test of details means looking at the actual items: this invoice, that contract, those boxes. The other kind of substantive test looks at patterns, such as whether the total makes sense.\n\nPatterns are too blunt for the most dangerous risks. For a **private** company, the auditor has to look at real items if it is not also testing the controls. If it does test them, that helps carry the load, and patterns may be enough for the rest. For a **public** company there is no such allowance: it always looks at the items.",
+          "followups": [
+            "What is a substantive analytical procedure?",
+            "Why is the rule stricter for issuers?",
+            "Does \"always\" apply to every account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.tests-of-details-significant-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Two auditors each treat revenue from bulk discounts as a significant risk.\n\n**Cub Co. is private.** Its auditor tests the control over discounts this year and finds that it works. It may then use a detailed analytical procedure for the rest, though it could still choose to examine contracts. Had it skipped the control tests, it would have to include tests of details, such as reading a sample of discount agreements.\n\n**Polar Inc. is public.** Its auditor tests the same kind of control with the same good result, and it still has to examine individual agreements and invoices.",
+          "followups": [
+            "Must Cub's controls be tested this year?",
+            "What if Cub's control test failed?",
+            "Which other rules differ for issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.tests-of-details-significant-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A pattern can be made to look right. Someone who invents sales will invent them in a smooth line, so that margins and growth come out just as expected, and an auditor who checks only the totals sees exactly what it was meant to see. Pulling one real order and finding no customer behind it breaks the illusion.\n\nGetting the two sets of rules confused has a cost too. An auditor who applies the private company rule to a public client can finish a whole audit with a required step missing, for the risk that its investors had most reason to worry about.",
+          "followups": [
+            "What examples of tests of details fit revenue?",
+            "Can analytical procedures address a fraud risk?",
+            "How large should a sample be for these tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.tests-of-details-significant-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.tests-of-details-significant-risk.card-example": 1,
+        "aud-risk-assessment-procedures.tests-of-details-significant-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.controls-over-significant-risk",
+      "hash": "e980513230f4",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.controls-over-significant-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would not skip checking your parachute because it opened fine last year. For everyday things, last year's check may be good enough for a while. For the one that would kill you if it failed, you check before this jump.\n\nA company's safeguard can stop working without anybody announcing it. The person who did the check changed jobs, or the system was updated. For ordinary risks the auditor may be allowed to use earlier results under certain conditions. For the most serious risks, it has to see that the control worked in the year it is reporting on.",
+          "followups": [
+            "What if the auditor doesn't rely on the control?",
+            "When may earlier control tests be used?",
+            "What does testing a control involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.controls-over-significant-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "At Bear Co., the credit committee reviews every loan above $1 million. The allowance for loan losses is a significant risk. In Year 1 the auditor tested the committee's reviews and found that they worked well.\n\nIn Year 2 the control looks the same on paper. If the auditor wants to rely on it, it must test the Year 2 reviews. It does, and finds that after two members retired in April, five loans were approved by email with no discussion.\n\nThe Year 1 result was true for Year 1. Relying on it would have hidden what had changed, so the auditor raises control risk and examines the five loans in detail.",
+          "followups": [
+            "Could the auditor skip the control test altogether?",
+            "What if nothing had changed in Year 2?",
+            "What happens to detection risk here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.controls-over-significant-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reusing last year's result saves perhaps 20 hours. It also means that for the most dangerous item in the statements, the auditor's reason for doing less work this year is something that was true before the reporting period began.\n\nControls over hard areas depend on a few skilled people, and such people leave. When they do, the gap opens just where the numbers are most open to error. If the auditor finds out only after the loss, its file will say that the control was effective, with last year's date on the test.",
+          "followups": [
+            "How does the auditor test a review control?",
+            "Are entity-level controls treated the same way?",
+            "What makes a control test fail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.controls-over-significant-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.controls-over-significant-risk.card-example": 1,
+        "aud-risk-assessment-procedures.controls-over-significant-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.stand-back",
+      "hash": "e279c836fed3",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.stand-back.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before leaving a hotel room, you pack what you know you brought. Then you stop at the door and look around once more, at the things you did not think about: the charger behind the bed, the coat in the closet.\n\nThe auditor has already chosen the accounts where trouble is likely. This step is the look around from the door. It goes back to the big items it set aside and asks of each, \"Are we sure that there is nothing here?\" Even if the answer is yes, a big item still gets some testing.",
+          "followups": [
+            "When in the audit does this happen?",
+            "What if the auditor changes its mind?",
+            "What testing does a set-aside item get?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.stand-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is private, with materiality of $400,000. The auditor has marked sales, receivables, and inventory as significant. At the end of risk assessment, it lists the material items that were left out:\n\n- **Prepaid advertising, $1.8 million.** Why so large? It turns out that Koala paid a new agency for a two-year campaign, and how much belongs to this year is far from clear. The auditor now identifies a risk and makes it significant.\n- **Land, $3 million.** Nothing was bought or sold. The first conclusion stands.\n\nThe auditor still performs some substantive work on the land, such as inspecting the deed, because the balance is material.",
+          "followups": [
+            "What assertion is at risk in the prepaid balance?",
+            "Would items below $400,000 be reviewed too?",
+            "How is the conclusion on land documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.stand-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People stop looking once they have an answer. After a team has agreed on its five risky areas, nobody goes back to ask what is missing, and the list tends to look a great deal like last year's.\n\nThe accounts left off are the comfortable ones, where a client who wants to hide something would put it. A large \"other assets\" balance with a dull name can hold costs that should have been expensed. Without this last look, it gets a light test, or a bored one, and investors carry a loss that was sitting in plain sight on the balance sheet.",
+          "followups": [
+            "Which accounts are easily overlooked?",
+            "How do relevant assertions define a significant account?",
+            "Is this step in the PCAOB standards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.stand-back.card-plain": 1,
+        "aud-risk-assessment-procedures.stand-back.card-example": 1,
+        "aud-risk-assessment-procedures.stand-back.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.detection-risk-inverse",
+      "hash": "4a6a79c5c689",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.detection-risk-inverse.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The slipperier the road, the slower you drive. You cannot do anything about the ice, so you change what you can, and the total danger stays about the same.\n\nFor the auditor, the ice is the chance that the company's numbers are wrong. When that goes up, the auditor cannot afford to miss much, so it allows itself less room for error. In practice, that means stronger kinds of evidence, collected closer to the date of the statements, and more of it. When the road is dry, a lighter touch is enough.",
+          "followups": [
+            "Why does the timing of a test matter?",
+            "What makes one procedure more reliable than another?",
+            "Does the auditor have to change all three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.detection-risk-inverse.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor tests receivables in two years.\n\n**Year 1:** controls are good and customers pay on time, so risk is low. The auditor confirms 25 balances as of October 31 and uses analytical procedures for the last two months.\n\n**Year 2:** the credit manager has left, and past-due balances have doubled. Risk is high. The auditor now confirms 70 balances (**extent**) as of December 31 (**timing**), and for customers who do not answer, it inspects shipping documents and later payments, relying less on analytical comparisons (**nature**).\n\nIt is the same account in the same company. The risk went up, so the room for a missed error went down.",
+          "followups": [
+            "What would Year 3 look like if controls recovered?",
+            "Is a confirmation better than inspecting invoices?",
+            "How does this show up in the model's math?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.detection-risk-inverse.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word \"lower\" misleads people. A lower detection risk sounds like good news, as if less work were needed, when it means that the auditor has to work harder. A team that reads it backward gives its lightest testing to its most troubled account.\n\nThis link is also what makes risk assessment worth doing. If a high rating does not change a single test, the rating was decoration. Somebody then relies on receivables of $8 million, and the auditor knew that they were shaky and tested them like everything else.",
+          "followups": [
+            "How does the auditor show that tests respond to risk?",
+            "What if the client objects to year-end testing?",
+            "When may analytical procedures be enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.detection-risk-inverse.card-plain": 1,
+        "aud-risk-assessment-procedures.detection-risk-inverse.card-example": 1,
+        "aud-risk-assessment-procedures.detection-risk-inverse.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.compute-audit-risk",
+      "hash": "b510bea6cb2f",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine 100 companies in just this position. In 80 of them, a serious error would arise if nobody were watching. The companies' own checks miss half of those, which leaves 40 with a serious error in the books. The auditor's tests miss one in ten of these, so **4** end up with a wrong clean opinion.\n\nEach step is a filter that lets some errors through, and that is why you multiply. The 40 describes the companies before the audit. The 4 is what is left after it.",
+          "followups": [
+            "Is a 4% audit risk acceptable?",
+            "What if controls caught nothing?",
+            "Are these percentages measured or judged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the company's part.** The risk of material misstatement combines how prone the item is to error with the chance that controls miss it: 80% × 50% = 0.80 × 0.50 = 0.40, or **40%**.\n2. **Bring in the auditor's part.** Of the misstatements that remain, the procedures are expected to miss 10%: 40% × 10% = 0.40 × 0.10 = 0.04, or **4%**.\n\nTwo slips are common. One is adding the percentages. The other is stopping at 40% and calling it audit risk, which leaves out the auditor's own work. A quick check is that audit risk can never be larger than any of the three risks that went into it.",
+          "followups": [
+            "What detection risk would bring audit risk to 2%?",
+            "What if control risk rose to 100%?",
+            "Which of these figures does the auditor choose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Working it out shows where the safety comes from. In this case the company's own checks and the auditor's tests bring a danger of 80% down to 4%, and if either gives way, the result moves at once. Had the auditor credited controls that did not work, control risk would really be 100%, and audit risk would be 8%: twice the chance of a wrong opinion.\n\nNobody measures these risks to the percent. But the arithmetic makes the cost of an untested assumption visible before the report goes to the people who will lend on it.",
+          "followups": [
+            "How was the 8% computed?",
+            "What should the auditor do if it is too high?",
+            "Can the model be used without percentages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.compute-audit-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.compute-audit-risk.card-steps": 1,
+        "aud-risk-assessment-procedures.compute-audit-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.compute-detection-risk",
+      "hash": "655f51cb9e8b",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor starts from the end: \"I can live with a 5% chance of being wrong.\" Then it looks at the company and sees a 50-50 chance that a serious error is already in the books.\n\nSo how good do the tests have to be? If half of all such companies have an error and the auditor misses one in ten of those, it ends up wrong in 5% of cases, which is just what it can accept. The worse the company's side looks, the fewer misses it can allow.",
+          "followups": [
+            "What does 10% mean for sample sizes?",
+            "What if control risk were 100%?",
+            "Why divide here instead of multiplying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the risk of material misstatement.** Inherent risk times control risk: 100% × 50% = **50%**.\n2. **Solve the model for detection risk.** Audit risk = RMM × detection risk, so detection risk = audit risk ÷ RMM: 5% ÷ 50% = 0.05 ÷ 0.50 = 0.10, or **10%**.\n3. **Check it.** 50% × 10% = 5%, the audit risk that the auditor set out to reach.\n\nThe slip here is to multiply again, 5% × 50% = 2.5%. That uses the model forward when it has to be run backward: audit risk is given, and detection risk is the unknown.",
+          "followups": [
+            "What if inherent risk were 50% instead?",
+            "How would the auditor carry out a 10% level?",
+            "What happens if a control test fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The answer becomes a work plan. At 10%, the auditor needs fairly strong evidence. If somebody inverts the arithmetic, or assumes that controls are better than they are, the figure comes out higher, the sample shrinks, and the audit is weaker than the partner believes.\n\nTake a team that writes control risk of 25% without testing anything. It gets 5% ÷ 25% = 20% and allows itself to miss twice as many errors. Nothing in the report tells the bank that. The first sign is a loan that goes bad on numbers the audit should have questioned.",
+          "followups": [
+            "When can control risk be below 100%?",
+            "Who sets the acceptable audit risk?",
+            "Can detection risk ever be set at 100%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.compute-detection-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.compute-detection-risk.card-steps": 1,
+        "aud-risk-assessment-procedures.compute-detection-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.when-to-revise-risk",
+      "hash": "2aaf26f51943",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.when-to-revise-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A weather forecast made on Monday is useful until Wednesday's sky says otherwise. You do not keep walking in sandals because the plan said sun.\n\nThe auditor's first view of risk is a forecast. Two things most often prove it wrong. A safeguard that was supposed to work turns out not to, or errors keep turning up in greater numbers or sizes than expected. Either one says, \"This is a worse place than we thought,\" and the rest of the work has to change to match.",
+          "followups": [
+            "Can the assessment also be lowered?",
+            "What happens to detection risk after a revision?",
+            "Must the change be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.when-to-revise-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor expected few errors in inventory pricing and planned to examine 30 items.\n\nIn the first 15 it finds four errors, all overstating cost, and the largest is $28,000. Carrying on to item 30 as if nothing had happened would miss the point. Four in fifteen says that the original assessment was too low, and that whoever reviews the prices is not catching much.\n\nSo the auditor raises the assessed risk, extends the sample to 80, asks why the review failed, and considers whether to report a control deficiency.",
+          "followups": [
+            "What if all four errors had one cause?",
+            "Would the errors change materiality?",
+            "Which risk went up, inherent or control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.when-to-revise-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "By the time these findings turn up, the audit is well under way and the budget is half spent. Everyone would rather call a failed control \"an isolated case\" and move on. That is how an audit ends up with evidence in its own file that contradicts its conclusion.\n\nA failed test is the most honest information the auditor gets. If it is explained away, the work that would have shown how far the problem goes is never done. The reader of the report gets an opinion that the auditor's own results had already put in doubt.",
+          "followups": [
+            "When must the auditor recheck its assessments?",
+            "What makes a control exception isolated?",
+            "What if there is no time for more testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.when-to-revise-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.when-to-revise-risk.card-example": 1,
+        "aud-risk-assessment-procedures.when-to-revise-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-assessment-procedures.revised-detection-risk",
+      "hash": "742fc6bf7ed8",
+      "answers": [
+        {
+          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor was counting on the company's own check to catch half of the serious errors. Then it found that the check does not work. Twice as many errors may now have reached the books.\n\nThe auditor still wants the same small chance of a wrong opinion at the end. If twice as many errors come its way, it must miss only half as large a share of them. That is why the figure drops from 10% to 5%, and why the auditor now has more to do, not less.",
+          "followups": [
+            "What procedures would the auditor add?",
+            "Could it look for another control instead?",
+            "Does the failed control get reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Before the test.** The company's part is 80% × 50% = 40%. Detection risk is 4% ÷ 40% = **10%**.\n2. **After the test.** The control failed, so control risk is 100%, and the company's part is 80% × 100% = 80%. Detection risk is 4% ÷ 80% = **5%**.\n3. **Read the change.** The auditor may now miss half as much as before. It needs more persuasive evidence: more reliable tests, closer to year-end, on more items.\n\nTwo things stay fixed: inherent risk, because a failed control does not change how hard the item is, and audit risk, because the auditor's goal is the same. The slip is to let audit risk rise and leave the testing alone.",
+          "followups": [
+            "What would audit risk be if nothing changed?",
+            "What if control risk rose only to 75%?",
+            "Why does a failed test raise it to 100%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the auditor notes the failure and keeps its original tests, built for 10%. Its real audit risk is then 80% × 100% × 10% = 8%, twice what it meant to accept, and nobody has said so out loud.\n\nThat is the temptation in February, when the samples are finished and the client wants its report. The numbers make the choice plain: either do more work or knowingly accept double the chance of being wrong. The lenders who rely on the opinion would certainly choose the first, and they are never asked.",
+          "followups": [
+            "How much larger might the sample be?",
+            "When is it too late to revise the plan?",
+            "What should the file show about the failure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-risk-assessment-procedures.revised-detection-risk.card-plain": 1,
+        "aud-risk-assessment-procedures.revised-detection-risk.card-steps": 1,
+        "aud-risk-assessment-procedures.revised-detection-risk.card-matters": 1
+      }
+    }
+  ]
+}

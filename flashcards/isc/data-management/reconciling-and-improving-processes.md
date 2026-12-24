@@ -210,7 +210,7 @@ Before eliminating a step, confirm that it is not a control. Eliminate before au
 title: Saving, payback, and net benefit
 section: comparing-costs-and-benefits
 
-Matching by hand costs \$40,000 a year. Bot: \$8,000 a year plus a \$7,000 fee, \$12,500 to build.
+Matching by hand costs \$40,000 a year. Bot: \$8,000 a year plus a \$7,000 yearly fee, \$12,500 to build.
 
 Annual saving, payback, and 3-year net benefit?
 

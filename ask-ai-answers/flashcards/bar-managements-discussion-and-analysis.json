@@ -1,0 +1,287 @@
+{
+  "chapter": "bar-managements-discussion-and-analysis",
+  "cards": [
+    {
+      "question": "bar-managements-discussion-and-analysis.mda-placement-and-status",
+      "hash": "7173019a9f05",
+      "answers": [
+        {
+          "id": "bar-managements-discussion-and-analysis.mda-placement-and-status.card-plain.v1",
+          "preset": "card-plain",
+          "text": "MD&A is the guide who meets you at the door of the museum. Before you face page after page of figures, someone who knows them well tells you in ordinary words what happened this year and why.\n\nThat is why it comes first. Other required extras help once you have read the statements, so they come after.\n\nBut the guide is not the exhibit. MD&A holds management's own explanations, which cannot be checked the way a bank balance can. So the auditor looks it over and asks questions, but does not say that it is right.",
+          "followups": [
+            "What if a government leaves MD&A out?",
+            "How is it different from the letter of transmittal?",
+            "What limited procedures does the auditor apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.mda-placement-and-status.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak County's MD&A says that property tax revenue rose \"because the new mall opened.\" The amount agrees with the audited statement of activities. The reason does not come from the statements at all: it is what management believes.\n\nThe auditor, Honeycomb & Hollow LLP, asks management about it and sees nothing that conflicts with the audit. The auditor's report then says that limited procedures were applied to MD&A and that no opinion is given on it.\n\nThe opinion on the basic statements covers the revenue figure where it appears in the statements. It does not vouch for the story about the mall.",
+          "followups": [
+            "What if the MD&A figure disagreed with the statements?",
+            "Which other items are RSI?",
+            "Who is responsible for writing MD&A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.mda-placement-and-status.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many residents read MD&A and nothing else, because it is the only part written for them. If they take it for audited fact, they may trust an explanation that nobody has tested. A finance director who blames a deficit on the weather may be right, or may be hoping that nobody asks about overtime pay.\n\nIts status also protects the government in one respect. If a small town runs out of time and leaves MD&A out, the auditor's report points that out, but the opinion on the statements stands. Lenders can still rely on the numbers, and residents lose only the explanation.",
+          "followups": [
+            "What are the five sections of MD&A?",
+            "Does a special-purpose government need MD&A?",
+            "What may MD&A not contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managements-discussion-and-analysis.mda-placement-and-status.card-plain": 1,
+        "bar-managements-discussion-and-analysis.mda-placement-and-status.card-example": 1,
+        "bar-managements-discussion-and-analysis.mda-placement-and-status.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managements-discussion-and-analysis.mda-scope",
+      "hash": "aeac1dc28f3a",
+      "answers": [
+        {
+          "id": "bar-managements-discussion-and-analysis.mda-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a friend asks how your year went, you compare it with last year and talk about yourself, not about your cousin who lives next door.\n\nMD&A does the same. It sets this year beside last year, and spends most of its words on this year. And it is about the city itself, the primary government.\n\nA separate organization connected to the city, such as a housing authority that has its own column, may be mentioned if it is important enough. But a reader must always be able to tell which facts are about the city and which are about the authority.",
+          "followups": [
+            "When should MD&A discuss a component unit?",
+            "Where do ten-year trends belong?",
+            "Does MD&A cover each major fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.mda-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly City is writing its MD&A for Year 2. Its draft contains these sentences:\n\n1. \"Sales tax rose $400,000 from Year 1, because two hotels opened.\" This belongs: current year against prior year, about the city.\n2. \"Our sales tax over the past ten years has grown steadily.\" This should go. A ten-year trend belongs in the statistical section.\n3. \"Net position rose $3,000,000, of which $2,500,000 was the airport authority's.\" This needs fixing. The airport authority is a discretely presented component unit, so the city must report its own $500,000 separately and must not let the two run together.",
+          "followups": [
+            "Could the city refer readers to the authority's report?",
+            "Must the city explain why sales tax rose?",
+            "Which statements supply the figures compared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.mda-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a prior year, a figure is only a figure. A $2 million surplus may be a triumph after years of deficits, or a warning if last year's was $9 million. One year of comparison lets a resident tell which.\n\nKeeping component units apart stops a government from borrowing someone else's good news. A city whose own finances are slipping could point to its thriving airport authority and claim that \"we\" had a strong year. Taxpayers cannot use the airport's money to pay for police, and they should not be led to think that they can.",
+          "followups": [
+            "What makes a component unit significant enough to discuss?",
+            "Do business-type activities get discussed too?",
+            "Is MD&A required for component units themselves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managements-discussion-and-analysis.mda-scope.card-plain": 1,
+        "bar-managements-discussion-and-analysis.mda-scope.card-example": 1,
+        "bar-managements-discussion-and-analysis.mda-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managements-discussion-and-analysis.acfr-sections",
+      "hash": "9ec648f19d80",
+      "answers": [
+        {
+          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A big city's annual report is a thick book in three parts.\n\nThe first introduces the city: a letter from its officials, who they are, and how it is organized. The middle holds the finances: the auditor's report, the statements and notes, and whatever helps explain them. The last is for looking back, with tables of taxes, debt, and population over many years.\n\nMD&A explains the financial statements, so it belongs in the middle part, right where the numbers are about to begin. The letter in the first part is a welcome, and it is easily mistaken for MD&A.",
+          "followups": [
+            "What else is in the financial section?",
+            "Is the statistical section audited?",
+            "What are the five categories in the statistical section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose you want to answer three questions from Bear City's ACFR.\n\n- **Who is the finance director, and what are the city's plans?** Look in the letter and organization chart: introductory section.\n- **Why did the General Fund's balance drop this year?** Read MD&A: financial section, just after the auditor's report.\n- **Has the city's debt per person grown since ten years ago?** Look at the debt tables: statistical section.\n\nThe auditor's opinion covers none of these three pages. The statements that it does cover, with their notes, come right after MD&A in the financial section.",
+          "followups": [
+            "What comes after the notes in the financial section?",
+            "Where do combining statements go?",
+            "How does the auditor treat the transmittal letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Where something sits tells you how far to trust it. The letter of transmittal is the city speaking for itself, and may sound proud. MD&A is held to a standard: it must be objective, cover certain topics, and pass limited checks by the auditor. Someone who confuses the two could quote a mayor's hopes as if they were financial analysis.\n\nThe order also saves readers from looking in the wrong place. A lender who wants a long record of tax collections will not find it in MD&A, which compares only two years, and might wrongly conclude that the city never reports it.",
+          "followups": [
+            "Which MD&A topics should the letter not repeat?",
+            "Who sets the rules for the statistical section?",
+            "Is MD&A the only RSI before the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managements-discussion-and-analysis.acfr-sections.card-plain": 1,
+        "bar-managements-discussion-and-analysis.acfr-sections.card-example": 1,
+        "bar-managements-discussion-and-analysis.acfr-sections.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managements-discussion-and-analysis.five-mda-sections",
+      "hash": "3c4599addd27",
+      "answers": [
+        {
+          "id": "bar-managements-discussion-and-analysis.five-mda-sections.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The five sections follow the questions that a curious resident would ask, in order.\n\nWhat am I looking at? How did we do, in a few numbers? Why did it turn out that way? What did we build, and what did we borrow? What do we already know that will make next year different?\n\nThe third is the heart of it. A government that only repeats its figures in words has not done the job, because readers can see that taxes rose 5%. They need to know why.\n\nAnything that answers none of the five questions belongs somewhere else in the report.",
+          "followups": [
+            "What moved out of MD&A under GASB 103?",
+            "What goes in the overview section?",
+            "Do nonmajor funds need an analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.five-mda-sections.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar City sorts its news for Year 2 into MD&A:\n\n- \"Government-wide statements use full accrual, and governmental funds do not\": **overview**\n- A condensed table of net position for Years 1 and 2: **financial summary**\n- \"General Fund balance fell because the state cut its aid\": **detailed analyses**\n- \"We sold $8,000,000 of bonds for a new library\": **capital asset and financing activity**\n- \"The council has raised the property tax rate for Year 3\": **currently known facts**\n\nOne item is left over: \"Police spending went $200,000 over budget.\" Budget variances used to be an MD&A topic. They now belong in the notes to RSI, beside the budgetary comparison.",
+          "followups": [
+            "Would a credit rating change go in the fourth section?",
+            "Where does the modified approach discussion go now?",
+            "How much detail may each section have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.five-mda-sections.card-matters.v1",
+          "preset": "card-matters",
+          "text": "MD&A had a habit of growing stale. Governments filled it with paragraphs copied from the year before, changed the numbers, and left out the reasons. A resident could read 20 pages and still not know why the city was short of money.\n\nLimiting it to five topics, and asking for the \"why\" in one of them, takes away the padding. It also leaves less room to hide. If a city's fund balance collapsed, the detailed analyses must say what caused it. A lender who finds only percentages there knows that management either cannot explain the change or would prefer not to.",
+          "followups": [
+            "What is boilerplate, and why is it discouraged?",
+            "What does the major fund analysis explain?",
+            "Which GASB statement set the older eight topics?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managements-discussion-and-analysis.five-mda-sections.card-plain": 1,
+        "bar-managements-discussion-and-analysis.five-mda-sections.card-example": 1,
+        "bar-managements-discussion-and-analysis.five-mda-sections.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managements-discussion-and-analysis.financial-summary-source",
+      "hash": "185fe74052d7",
+      "answers": [
+        {
+          "id": "bar-managements-discussion-and-analysis.financial-summary-source.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A city has two sets of books to show you. One is about the whole city over the long run, with its roads, debts, and pensions. The other follows separate pots of money through the year.\n\nA summary meant for someone with five minutes should use the first, because it answers the biggest question: is the city as a whole better off than last year? So the summary shrinks those statements to a page and puts last year beside this year.\n\nThe pots of money are not ignored. They come up later, when management explains what happened in each major fund.",
+          "followups": [
+            "Which elements must the summary include?",
+            "Where are the major funds discussed?",
+            "Are fiduciary funds in the summary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.financial-summary-source.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City has $40,000,000 of governmental net position, up from $38,500,000. It also has $15,000,000 of business-type net position, up from $14,800,000. Its General Fund balance fell from $6,000,000 to $5,200,000.\n\nThe financial summary shows the first two pairs of figures, along with condensed assets, liabilities, revenues, and expenses. Governmental activities improved by $1,500,000, and business-type by $200,000.\n\nThe $800,000 drop in the General Fund is not in this table. It belongs in the next section, where management must explain why that major fund lost ground in a year when the city as a whole gained.",
+          "followups": [
+            "How can net position rise while fund balance falls?",
+            "Is a total column for the whole city needed?",
+            "What does the detailed analysis add to this table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.financial-summary-source.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A summary built from the funds could give a rosy picture of a city that is sinking. Sell $20 million of bonds, and the fund that receives the cash looks $20 million better off. The government-wide figures show the debt as well, so the city has not gained a thing.\n\nFor most residents this table is the only financial statement they will ever read. If it left out roads that are wearing out and pensions that are not paid for, they could vote for new spending in the belief that the city was in fine shape. The two-year layout then shows which way things are moving.",
+          "followups": [
+            "Why show capital assets separately from other assets?",
+            "Do business-type activities have their own columns?",
+            "Is the summary audited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managements-discussion-and-analysis.financial-summary-source.card-plain": 1,
+        "bar-managements-discussion-and-analysis.financial-summary-source.card-example": 1,
+        "bar-managements-discussion-and-analysis.financial-summary-source.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast",
+      "hash": "2619f25561f1",
+      "answers": [
+        {
+          "id": "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"I signed a lease, so my rent goes up in March\" is something you know. \"I expect a raise in the spring\" is something you hope. Both are about the future, but only one rests on something that has already happened.\n\nMD&A may talk about the first kind. If the council has voted for a new tax rate, or a union has signed a contract, management can say what it will mean for next year.\n\nIt may not guess at things nobody knows yet, such as whether the local economy will boom. That would turn a report into a prediction.",
+          "followups": [
+            "Can MD&A mention next year's adopted budget?",
+            "Is a currently known fact always a subsequent event?",
+            "What demographic trends may be discussed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City is about to issue its Year 2 statements and considers two sentences for MD&A:\n\n1. \"The state has passed a law that cuts our aid by $700,000 in Year 3, which will reduce General Fund revenue.\" **Allowed.** The law is already passed, and the city describes its effect.\n2. \"We believe tourism will recover, and hotel taxes should rise by 12% in Year 3.\" **Not allowed.** It is a projection from an assumption about something nobody knows.\n\nThe city could say that hotel bookings fell in each of the past two years, because that trend has already happened. It may not go on to project next year's revenue from it.",
+          "followups": [
+            "What if the state law were only proposed?",
+            "Which MD&A section holds the first sentence?",
+            "Would a signed construction contract qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Officials have every reason to be hopeful in print, often in the year before an election. If MD&A allowed forecasts, \"we expect strong growth\" could cover up a budget that does not balance, and bond buyers would be lending on the strength of a guess.\n\nThe rule cuts the other way as well. A city that already knows about a large blow, such as the closing of its biggest employer, cannot stay silent by saying that the future is uncertain. The closing has been announced, so it is a fact, and lenders and residents are entitled to hear what it is expected to do to the tax base.",
+          "followups": [
+            "What other limits apply to MD&A content?",
+            "As of what date must management know the fact?",
+            "How do labor contracts fit in this section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-plain": 1,
+        "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-example": 1,
+        "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-matters": 1
+      }
+    }
+  ]
+}

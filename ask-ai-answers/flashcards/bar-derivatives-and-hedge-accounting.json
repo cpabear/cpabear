@@ -1,0 +1,1791 @@
+{
+  "chapter": "bar-derivatives-and-hedge-accounting",
+  "cards": [
+    {
+      "question": "bar-derivatives-and-hedge-accounting.derivative-characteristics",
+      "hash": "76192513e293",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.derivative-characteristics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A derivative is a side deal on how some number will move. There is a number to watch, such as a wheat price, and a quantity to multiply it by. You put down little or nothing to get in. And you can get out by paying or receiving the difference, without ever handling the wheat.\n\nBuying the thing itself is not like that. If you pay full price for 1,000 shares, your investment moves with the share price, but you have bought the shares, not made a deal on their price. That fails the second test, so it is an ordinary investment.",
+          "followups": [
+            "What is a payment provision?",
+            "What does readily convertible to cash mean?",
+            "Which contracts meet the definition but are still excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.derivative-characteristics.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. agrees today to buy 10,000 bushels of wheat in three months at $6.00 a bushel, to be settled in cash. It pays nothing up front.\n\n- The underlying is the price of wheat, and the notional amount is 10,000 bushels.\n- The initial investment is zero.\n- If wheat ends at $6.50, Grizzly simply collects $0.50 × 10,000 = $5,000, so it settles net.\n\nAll three are present, so this is a **derivative**. Had Grizzly bought the wheat today for $60,000 and stored it, its value would move with the same price, but the full investment up front would make it inventory instead.",
+          "followups": [
+            "How is this forward recorded on day one?",
+            "What if Grizzly planned to take delivery and use the wheat?",
+            "Would a wheat futures contract also qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.derivative-characteristics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many of these contracts cost nothing to sign. Under ordinary cost-based accounting there would be nothing to record, and a company could owe millions on a swap that appears nowhere on its balance sheet. The definition is the net that catches such contracts, because whatever meets it (and is not excluded) goes on the balance sheet at fair value.\n\nMiss one, and lenders and investors learn about the loss only when the cash goes out. Label an ordinary contract a derivative by mistake, and the opposite happens: market swings run through earnings for a deal that was never exposed to them.",
+          "followups": [
+            "Where do a derivative's fair value changes go?",
+            "Can a derivative be hidden inside another contract?",
+            "Why are normal purchases left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.derivative-characteristics.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.derivative-characteristics.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.derivative-characteristics.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.underlying-vs-notional",
+      "hash": "b063ca9ec25f",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.underlying-vs-notional.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are the two halves of a multiplication, much like the price and the quantity on a receipt. The underlying is the number that moves out in the market. The notional amount says how many units that movement counts for in this contract.\n\nNeither one tells you much alone. A jump of $0.25 in the price of fuel means little until you know whether the contract covers 100 gallons or 100,000. \"Notional\" is the right word, too: nobody has to hand over that quantity or principal. It is there to do the arithmetic.",
+          "followups": [
+            "Does the notional amount appear on the balance sheet?",
+            "What is the underlying in an interest rate swap?",
+            "Can a contract have a payment provision instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.underlying-vs-notional.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. enters a cash-settled forward to buy 40,000 gallons of fuel at $3.00.\n\n- **Underlying:** the market price of fuel.\n- **Notional amount:** 40,000 gallons.\n\nIf fuel is $3.25 at settlement, Koala receives ($3.25 - $3.00) × 40,000 = $10,000. If fuel is $2.90, Koala pays ($3.00 - $2.90) × 40,000 = $4,000. The notional amount stays the same in both cases. Only the underlying moved, and it decided both who pays and how much.",
+          "followups": [
+            "How would this look for an interest rate swap?",
+            "Is the $3.00 price part of the underlying?",
+            "What would Koala record before settlement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.underlying-vs-notional.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Notional amounts are huge, and people misread them in both directions. A company with a $50,000,000 swap does not owe $50,000,000, so a lender who adds that figure to its debt badly overstates what it owes.\n\nIgnoring the notional amount is as bad. It sets how hard a market move hits: on that swap, a 1% change in the rate shifts the yearly settlement by $500,000. A board that hears only \"we have a swap at SOFR\" and not the amount cannot tell whether a rate move is a rounding error or a cash problem.",
+          "followups": [
+            "How is a swap's net settlement computed?",
+            "What makes a swap an asset or a liability?",
+            "Why must notional and principal match in the shortcut method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.underlying-vs-notional.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.underlying-vs-notional.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.underlying-vs-notional.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion",
+      "hash": "8c4f0a97b5b1",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A factory that fixes the price of steel it is going to use is shopping ahead, not betting on steel. The contract does gain or lose value as steel prices move, and on paper it can look just like a derivative. But the company never intends to collect that difference. It wants the steel.\n\nSo the contract is treated like any other purchase order. Nothing is marked to market along the way, and the steel goes on the books at the contract price when it arrives.",
+          "followups": [
+            "Does the same exclusion cover sales contracts?",
+            "What other contracts are excluded from ASC 815?",
+            "What if the company usually settles such contracts in cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. builds trailers. It signs a contract to buy 500 tons of steel in six months at $800 a ton and will use all of it in its plant. At year-end, steel sells for $900.\n\nThe contract has become a good deal, by about $100 × 500 = $50,000, yet Cub records **no gain**. When the steel arrives, inventory goes up by $800 × 500 = $400,000.\n\nSuppose instead that Cub had no use for the steel and meant to settle in cash for the price difference. That is not a normal purchase, and the contract would be carried at fair value with changes in earnings.",
+          "followups": [
+            "When does the favorable price reach Cub's income?",
+            "Could Cub hedge its steel price with a forward?",
+            "What are the three characteristics of a derivative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Manufacturers, utilities, and food companies sign supply contracts constantly. If each one were marked to market, a plant paying exactly the price it agreed to would still report gains and losses every quarter, and investors would mistake movements in steel for changes in the business. Some managers would stop fixing prices just to avoid the noise.\n\nThe label can also be abused. A company that calls a trading position a \"normal purchase\" keeps its losses out of sight until settlement, and shareholders who thought it was only buying raw materials pay for the surprise.",
+          "followups": [
+            "What shows that delivery is in the normal course?",
+            "Are contracts on a company's own stock derivatives?",
+            "How are derivatives reported when no exclusion applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.operations-specific-underlying",
+      "hash": "e6e8130088ae",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some contracts pay out depending on how one party's own business turns out: whether it hits a profit target, wins an approval, or cuts its emissions. That is a term of the deal between two companies, not exposure to a market. From 2027, such contracts are left out of derivative accounting, as long as they are not traded on an exchange.\n\nA market index is a different animal. Neither party's operations set it, and it has a price that anyone can look up. A contract that pays on an index is the kind of exposure derivative accounting was built to show.",
+          "followups": [
+            "Does this exception affect embedded features too?",
+            "Are contracts on a company's own stock covered?",
+            "When does ASU 2025-07 become testable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. licenses a medical device from Panda Industries and signs two side contracts, neither traded on an exchange.\n\n- **Contract 1** pays Panda $2,000,000 if Panda's device wins regulatory approval. Approval is an event specific to one of the parties, so the exception applies and the contract is **not** treated as a derivative.\n- **Contract 2** pays Panda more as a copper price index rises. An index is a market variable, so the exception does not help. If the contract has the three characteristics of a derivative, it is carried at **fair value**.\n\nThe question each time is what drives the payment, not how the contract is labeled.",
+          "followups": [
+            "Would a payment tied to emissions targets be excluded?",
+            "What if Contract 1 were traded on an exchange?",
+            "How is Contract 2 reported at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the exception, a company could find itself estimating the fair value of its own chance of success, such as winning an approval or meeting an emissions goal, and running each change in that guess through earnings. That costs money to do, is hard to audit, and tells investors little.\n\nStretching it is the bigger danger. If a contract that really pays on a market price or index is waved through as \"operations-specific,\" its losses stay off the balance sheet, and lenders learn about the exposure only when the company has to pay.",
+          "followups": [
+            "What are other examples of operations-specific underlyings?",
+            "Are debt call and put options covered by the exception?",
+            "Is interest tied to the issuer's sales separated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.option-vs-forward",
+      "hash": "35b1bcf4f6a8",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.option-vs-forward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A forward is a promise. Both sides must go through with it, even if the price turns against one of them. An option is a choice, and you pay for having it: the premium buys the right to use the deal if it helps you and to walk away if it does not.\n\nThat explains the cost. A forward usually costs nothing to enter, because each side gives something up. With an option, only the buyer can walk away, so the seller wants money up front. The most the buyer can lose is that premium.",
+          "followups": [
+            "What is the difference between a call and a put?",
+            "How is the premium recorded?",
+            "Which one works better as a hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.option-vs-forward.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. needs 20,000 gallons of fuel in June. It can sign a forward at $3.00, or buy a call option with a $3.00 strike price for a $2,000 premium.\n\n| June price | Cost with the forward | Cost with the option |\n|---|---:|---:|\n| $3.50 | $60,000 | $62,000 |\n| $2.60 | $60,000 | $54,000 |\n\nWhen the price rises, both cap it at $3.00, and the option costs $2,000 more. When it falls, the forward still binds Bear to pay $60,000. The option lets Bear walk away and buy at the market: $2.60 × 20,000 = $52,000, plus the premium.",
+          "followups": [
+            "How would the option be reported before June?",
+            "Can either contract qualify for hedge accounting?",
+            "What would a put option protect against?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.option-vs-forward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A treasurer who picks a forward has given up any benefit from a price drop. If fuel then falls sharply, competitors that did not lock in pay less, and the company cannot match their prices. A treasurer who picks an option keeps that benefit but spends the premium for certain, even if the option is never used.\n\nMixing the two up is costly. Someone who believes a forward can be dropped when prices fall will budget for savings that never come, and will owe the other side the difference in cash.",
+          "followups": [
+            "What happens to an option's value as it expires?",
+            "How do futures compare with forwards?",
+            "Where do gains on undesignated forwards go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.option-vs-forward.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.option-vs-forward.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.option-vs-forward.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.forward-vs-futures",
+      "hash": "12c88aea10ca",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.forward-vs-futures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both fix today the price of something that changes hands later. A forward is made to measure: two parties agree on whatever quantity, date, and terms they like, and usually nothing is paid until the end. Futures come off the rack. The exchange sets the contract size and dates, and anyone can trade them.\n\nThe other difference is when the money moves. With futures, each day's gain or loss is settled that same day through a margin account, so neither side can build up a large unpaid debt.",
+          "followups": [
+            "Do both meet the definition of a derivative?",
+            "Can either be used for hedge accounting?",
+            "How does an option differ from both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.forward-vs-futures.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. needs 37,000 bushels of wheat on March 12.\n\nWith a **forward**, a grain dealer agrees to exactly 37,000 bushels, on March 12, at $6.00.\n\nWith **futures**, suppose each contract covers 5,000 bushels. Seven contracts cover 7 × 5,000 = 35,000 bushels, which leaves 2,000 unprotected. And if wheat drops $0.10 one day, Grizzly pays $0.10 × 35,000 = $3,500 into its margin account that day, long before it buys any wheat.\n\nThe forward fits better. The futures are easier to get out of, and there is less risk that the other side will not pay.",
+          "followups": [
+            "Does the margin payment mean the hedge is failing?",
+            "Would the futures hedge be highly effective?",
+            "How are undesignated futures reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.forward-vs-futures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "They leave a company with different risks. The danger in a forward is the other party: if it fails, it tends to fail just when the contract is worth the most to you, and the protection disappears.\n\nThe danger in futures is cash. Daily margin payments come due while the benefit, cheaper purchases or better sale prices, arrives months later. A company that did not plan for them may have to borrow in a hurry, or close a sound hedge at a loss because it could not fund the margin.",
+          "followups": [
+            "Which is more likely to match the hedged item exactly?",
+            "What is an underlying in a futures contract?",
+            "What happens if a hedge is closed early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.forward-vs-futures.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.forward-vs-futures.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.forward-vs-futures.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded",
+      "hash": "b0e34445aeb6",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A freestanding derivative is a contract of its own. You could point to the document, and it would make sense with nothing else around it. An embedded derivative is a clause inside some other contract, such as a bond that pays ordinary interest plus a bonus if the stock market rises.\n\nThe bond is the host, and the bonus clause is the passenger. You cannot sell the clause without the bond, but it still acts like a separate bet on stocks. That is why the accounting asks whether to lift it out and treat it as one.",
+          "followups": [
+            "When must an embedded derivative be separated?",
+            "What happens to the host after separation?",
+            "Is an ordinary variable interest rate an embedded derivative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. signs two contracts in the same week.\n\n1. A cash-settled forward to buy gold. It is a contract by itself, so it is **freestanding**, and Bear carries it at fair value.\n2. A $1,000,000 note whose interest rises with the S&P 500. The note is the host, and the index-linked interest is an **embedded** feature inside it.\n\nThe forward goes straight to fair value. The feature has to pass a further test first: Bear separates it only if it is not closely related to the note, the note is not already at fair value through earnings, and it would be a derivative standing alone.",
+          "followups": [
+            "Does the S&P 500 feature pass that test?",
+            "How would the note be recorded if split?",
+            "What if Bear elected fair value for the note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If only separate contracts counted, a company could avoid derivative accounting by writing the same bet into a loan agreement. Lenders would see a plain note at a modest interest rate and miss a clause that could cost far more as the market moves.\n\nFor the accountant, it means that a search for contracts titled \"swap\" or \"option\" is not enough. Embedded features sit in the terms of notes, leases, and supply agreements, so someone has to read them. The ones nobody reads tend to surface later, as an error to correct and a liability investors were never told about.",
+          "followups": [
+            "What kinds of contracts can be hosts?",
+            "What are the three conditions for separation?",
+            "Can the whole hybrid be carried at fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.freestanding-vs-embedded.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.bifurcation-criteria",
+      "hash": "84cceb3be870",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Splitting a contract in two is work, so the rules ask for it only when it would show something readers cannot already see. Each condition is a reason to stop:\n\n- If the feature belongs naturally in the contract, there is nothing foreign to pull out.\n- If the whole contract is already at fair value through earnings, the feature's ups and downs are already reported.\n- If the feature would not be a derivative standing alone, pulling it out would not make it one.\n\nOnly a feature that clears all three gets its own line at fair value. One \"no\" and it stays where it is.",
+          "followups": [
+            "Which features are not clearly and closely related?",
+            "How is the split measured at the start?",
+            "How do the scope exceptions affect the third condition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. issues a note with interest tied to the price of gold and carries it at amortized cost. Gold has nothing to do with lending, the note is not at fair value, and a gold contract alone would be a derivative. All three conditions are met, so Polar **separates** the feature.\n\nChange one fact. If Polar elects to carry the whole note at fair value, the second condition fails and nothing is split.\n\nChange another. If the interest rises with Polar's own sales instead of gold, the third condition fails: a contract based on one party's sales is excluded from derivative accounting, so again nothing is split.",
+          "followups": [
+            "Why can a company elect fair value for the note?",
+            "How are later changes in the gold feature reported?",
+            "Is a variable market rate feature separated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missed split hides a bet inside a loan. The note sits at amortized cost while the gold feature grows, so the liability and the borrowing cost are both too low until the extra payment comes due, and lenders have relied on those figures in the meantime.\n\nA split that was not needed does harm too. If the hybrid is already at fair value through earnings, recording the feature again counts the same gain or loss twice. And the company pays for a valuation every period to produce a number nobody needed.",
+          "followups": [
+            "Which condition is most often overlooked?",
+            "What happens to the discount created by the split?",
+            "What if the feature is not an option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.clearly-and-closely-related",
+      "hash": "6aff8509252f",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.clearly-and-closely-related.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask whether the feature moves for the same reasons a loan does. Loans are about the price of borrowing money, so interest that goes up and down with market rates fits right in. Stocks and gold move for reasons that have little to do with borrowing.\n\nA bond that pays extra when gold rises is really two products in one wrapper: a loan, and a bet on gold. The accounting looks through the wrapper. The feature still has to meet the other two conditions before it is separated, but a gold or stock index feature usually does.",
+          "followups": [
+            "What are the other two conditions?",
+            "Which interest rate features stay with the host?",
+            "How is a separated feature measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.clearly-and-closely-related.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. issues two notes and carries both at amortized cost.\n\n- **Note A** pays SOFR plus 2%. The payments follow interest rates, which is what debt does. The feature is closely related and **stays** in the note.\n- **Note B** pays 3% plus a bonus based on any rise in a stock index. Stock prices are foreign to a loan. The note is not at fair value through earnings, and an index contract alone would be a derivative, so Kodiak **separates** the bonus feature and carries it at fair value.\n\nBoth notes have uncertain payments. What matters is the source of the uncertainty.",
+          "followups": [
+            "What if Note B were carried at fair value?",
+            "Would interest tied to Kodiak's own sales be separated?",
+            "How would Kodiak record issuing Note B?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.clearly-and-closely-related.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It decides what readers see as the cost of borrowing. Leave a stock index feature inside a 3% note, and the issuer appears to borrow at a bargain rate while the amount it owes holders climbs with the market. Separating the feature puts that growing obligation on the balance sheet every period, where a lender can see it.\n\nThe test also keeps the burden sensible. If ordinary rate features counted as foreign, every company with a floating-rate loan would have to value a derivative each quarter for no benefit to anyone.",
+          "followups": [
+            "What does the host's interest expense include after separation?",
+            "Can the issuer avoid separating the feature?",
+            "Does this test apply to hosts other than debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.clearly-and-closely-related.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.clearly-and-closely-related.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.clearly-and-closely-related.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry",
+      "hash": "e2fdef46799a",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investors handed over $3,000,000 for two things at once: the promise of repayment, and a chance to collect more if gold goes up. The company now owes both, so it shows both.\n\nThe gold piece is valued first because it can be priced directly, at $120,000. Whatever is left is what investors really paid for the loan. So the loan starts $120,000 below the amount to be repaid, and that gap is part of the cost of borrowing: the company attracted lenders partly by giving them the gold feature.",
+          "followups": [
+            "Why is the feature a liability, not an asset?",
+            "Which accounts change if gold rises next year?",
+            "What if the feature were worth zero at issuance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash.** The note is issued at par, so cash received is $3,000,000.\n2. **The derivative, at fair value.** Holders are owed more if gold rises, so the feature is a liability of $120,000.\n3. **The host, as what is left.** $3,000,000 - $120,000 = **$2,880,000** for the note payable.\n4. **Check.** The credits, $2,880,000 + $120,000 = $3,000,000, equal the cash.\n5. **The discount.** $3,000,000 - $2,880,000 = $120,000, amortized to interest expense over the note's term.\n\nThe usual slip is to leave the note at its $3,000,000 face and debit a $120,000 loss to make the entry balance. There is no loss at issuance. The price is only split between two liabilities.",
+          "followups": [
+            "What entry follows if gold rises by year-end?",
+            "How is the discount amortized?",
+            "Would there be a split if fair value were elected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record the note at $3,000,000 and forget the feature, and two numbers go wrong. The balance sheet leaves out an obligation that grows with the price of gold. And interest expense is too low every year, because the $120,000 given to lenders in the form of the gold feature is part of what the borrowing costs.\n\nAnyone comparing the company's borrowing rate with that of a competitor that issued plain debt would think it got a better deal. If gold then climbs, the extra payment at maturity reaches shareholders as a shock instead of a loss reported along the way.",
+          "followups": [
+            "Where are later changes in the feature reported?",
+            "What makes a gold feature unrelated to debt?",
+            "Is the host remeasured at fair value too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.undesignated-derivative",
+      "hash": "d64dd3e7dec5",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-derivative.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The default is blunt: look up what the contract is worth today, put that on the balance sheet, and count the change since last time as income or loss right away. Nothing waits for the contract to be settled.\n\nThe reason the company signed it makes no difference. It may have bought the derivative to reduce a real risk, but unless it formally designates the contract as a hedge, the contract is treated exactly like a bet on the market.",
+          "followups": [
+            "What does a company need to do to designate a hedge?",
+            "Why would a company skip hedge accounting?",
+            "Where would the gains go in a cash flow hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-derivative.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. signs a swap at no cost to steady the interest on its variable-rate loan but never designates it as a hedge. The swap is worth $25,000 at the end of the first quarter and $10,000 at the end of the second.\n\nFirst quarter:\n\n```journal\nDr. Interest Rate Swap[a] 25,000\nCr. Gain on Interest Rate Swap[g] 25,000\n```\n\nSecond quarter, a drop of $25,000 - $10,000 = $15,000:\n\n```journal\nDr. Loss on Interest Rate Swap[lo] 15,000\nCr. Interest Rate Swap[a] 15,000\n```\n\nEarnings rise and then fall, although Koala's borrowing plan never changed.",
+          "followups": [
+            "What would change if Koala designated the swap?",
+            "Could Koala designate the swap in the third quarter?",
+            "What if the swap had fallen below zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-derivative.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can lower its risk and still look riskier. The swap's gains and losses reach earnings now, while the loan interest it protects arrives over the coming years, so quarterly profit jumps around. Investors may mark the shares down, or a loan covenant tied to earnings may be broken, because of a contract meant to add stability.\n\nThe default has a good side. A company that is really speculating cannot keep a losing position quiet until it settles. The loss shows in the period it happens, while shareholders can still ask about it.",
+          "followups": [
+            "How does hedge accounting fix the timing mismatch?",
+            "Is hedge accounting ever required?",
+            "What are the three kinds of hedges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.undesignated-derivative.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.undesignated-derivative.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.undesignated-derivative.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.undesignated-option-entry",
+      "hash": "667ca0f35fd6",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company owns something that was worth $3,000 and is now worth $7,500. Because the option is not part of a designated hedge, that increase counts as income now, even though nothing has been sold and no cash has come in.\n\nThere is also no need to ask why it went up. Part of the increase may come from the price of the underlying, and part from the market's view of what might happen next. For an undesignated option, all of it goes to the same place.",
+          "followups": [
+            "What are an option's two components of value?",
+            "What if the option expires worthless next year?",
+            "How was the $3,000 premium recorded at purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Starting balance.** The option was recorded at the premium paid, its fair value that day: $3,000.\n2. **Change.** $7,500 - $3,000 = **$4,500**. Only the change is recorded, since the first $3,000 is already on the books.\n3. **Direction.** An asset went up, so debit Call Option for $4,500.\n4. **Where the credit goes.** There is no hedge designation, so the $4,500 is a gain in earnings, not OCI.\n\nAfter the entry, the option is carried at $3,000 + $4,500 = $7,500, its fair value.\n\nTwo slips to avoid: recording the full $7,500 as a gain, and expensing the $3,000 premium when the option is bought.",
+          "followups": [
+            "What entry follows if it falls to $5,000?",
+            "Would a designated hedge change where the gain goes?",
+            "What part of the $7,500 is time value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $4,500 is reported as profit although no cash came in, and it can vanish next quarter. A reader should set it apart from what the company earns from customers. Bonuses or dividends based on it could be paid out of a gain that later reverses.\n\nLeaving the option at its $3,000 cost would be worse. The asset would be understated, and the whole gain would appear in whatever period management chose to sell. That would let a company save up a good result for a quarter that needed one.",
+          "followups": [
+            "Where on the balance sheet does the option appear?",
+            "How would a put option be treated?",
+            "What is the most this buyer can lose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements",
+      "hash": "994daa2a20f4",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Hedge accounting lets a company change when a derivative's gains and losses show up. That is a favor, and the company has to earn it by calling its shot in advance: write down which risk it is covering, what it is using to cover it, and how it will judge whether that works.\n\nThen the pair has to hold up. The item must be a real exposure, the tool must be an allowed one, and the two must move close to opposite each other. \"Highly effective\" does not mean perfect, but it does mean close.",
+          "followups": [
+            "What must the documentation include?",
+            "Which nonderivatives can be hedging instruments?",
+            "What happens when a hedge stops being effective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. will buy wheat in May, and the purchase is probable and specifically identified. On the day it buys corn futures as protection, it writes up the hedge in full.\n\nIt has the paperwork, an eligible hedged item, and a derivative. But suppose corn prices follow wheat only loosely, and the futures are expected to offset about 50% of the change in Grizzly's wheat cost. That is not **highly effective**, so hedge accounting is not available, and the futures' gains and losses go to earnings.\n\nWith wheat futures expected to offset about 95%, Grizzly would meet all four requirements.",
+          "followups": [
+            "What kind of hedge would the wheat futures be?",
+            "When would Grizzly retest effectiveness?",
+            "What if the paperwork came a month later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Hedge accounting can keep a loss out of net income for months. If there were no gate, a company could wait to see how its derivatives did, call the losers \"hedges,\" and park those losses in OCI while the winners went to earnings. Investors would see only good news.\n\nThe rules bite honest companies too. A treasurer may set up a sensible hedge and forget the paperwork, and the company must then run every swing through earnings. A mistake found later can mean correcting statements that lenders and shareholders have already used.",
+          "followups": [
+            "Do private companies face the same deadline?",
+            "Is hedge accounting optional?",
+            "What counts as an eligible hedged item?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.hedge-accounting-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.hedge-documentation-timing",
+      "hash": "83163a32823c",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hedge has to be declared before anyone knows how it turned out. By March, this company could already see whether the swap had gained or lost, so letting it choose the treatment then would be like placing a bet after the race.\n\nFrom January until the paperwork is done, the swap is an ordinary derivative, and its changes go to earnings. If the company documents the hedge in March and meets the other requirements, hedge accounting starts from that point. It does not reach back.",
+          "followups": [
+            "What relief do private companies get?",
+            "Can a late swap still use the shortcut method?",
+            "What has to be in the documentation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a public company, enters a pay-fixed swap on January 1 to fix the interest on its variable-rate loan. It completes the hedge documentation on March 1. The swap gains $30,000 in January and February and $12,000 in March.\n\n- The **$30,000** goes to earnings, because there was no hedge on paper yet.\n- The **$12,000** goes to OCI, if the hedge meets the other requirements from March 1.\n\nA private company that is not a financial institution, using the simplified approach for this kind of swap, could finish its documentation as late as the date its statements are available to be issued, and lose none of the hedge accounting.",
+          "followups": [
+            "What happens to the $12,000 later?",
+            "Why is a March 1 swap harder to test?",
+            "Which private company hedges get this relief?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two months of missing paperwork can put a swing in a public company's first-quarter profit that has nothing to do with its business, and nothing done later removes it. The swap protected the company the whole time. The reported results simply do not show it.\n\nIt is more serious when nobody notices. If the company used hedge accounting from January 1 and an auditor later finds that the file was completed in March, the gains and losses sent to OCI belonged in earnings. Investors who bought or sold on those results were working from the wrong number.",
+          "followups": [
+            "What accounting applies before designation?",
+            "Who counts as a public business entity here?",
+            "Can hedge accounting be applied retroactively?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.hedge-documentation-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.shortcut-method",
+      "hash": "0d5ed5eb699e",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.shortcut-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a swap is a mirror image of a debt, with the same amount, the same dates, and the same rate terms, whatever one gains the other loses. Testing whether they offset would be checking that a mirror reflects. The shortcut method lets the company skip the test.\n\nThe swap has to start at zero value, or the mirror is flawed. A swap that is already worth something carries gains or losses from before the hedge began, and nothing in the debt will offset them.",
+          "followups": [
+            "What are the other shortcut conditions?",
+            "Does the shortcut work for cash flow hedges?",
+            "Why must the debt generally not be prepayable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.shortcut-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. issues a $4,000,000, 5-year note at 5% fixed that cannot be prepaid. The same day it enters a 5-year, $4,000,000 swap that receives 5% and pays SOFR. The swap's fair value is zero, and Bear documents the hedge that day.\n\nThe terms match, so the shortcut method is available. If the swap gains $70,000 in Year 1, Bear adjusts the note by the same $70,000 without testing or valuing the note separately.\n\nNow suppose Bear had signed the swap four months earlier, and it was already worth $15,000 when designated. The zero-value condition fails, and Bear must assess effectiveness in the usual way.",
+          "followups": [
+            "What entry adjusts the note by $70,000?",
+            "What does the usual assessment involve?",
+            "Would a 4-year swap on this note qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.shortcut-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a company with one plain swap on one loan, the shortcut saves a valuation and a statistical test every quarter. That is a real cost for a small finance team.\n\nIt also tempts people to stretch it. If the terms do not truly match, perhaps because the loan can be prepaid or the swap had value on day one, the assumption of a perfect hedge was never allowed. Gains and losses may then have to be moved back into earnings for every period it was used, and a company that reported steady profits has to tell its lenders and investors otherwise.",
+          "followups": [
+            "How is effectiveness assessed without the shortcut?",
+            "Does the shortcut remove the need for documentation?",
+            "What makes a swap's starting value zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.shortcut-method.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.shortcut-method.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.shortcut-method.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.effectiveness-timing",
+      "hash": "aada7ec6019d",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.effectiveness-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things that moved together last year may not this year. The hedged purchase might be repriced, or part of the loan repaid, and the derivative would no longer offset much. So the company checks the match when the hedge begins and again each time it reports.\n\nThe first check usually needs numbers, to prove that the relationship exists. After that, if the facts still support it, the company can make a reasoned review instead: has anything important changed? If nothing has, it need not run the numbers again.",
+          "followups": [
+            "What offset counts as highly effective?",
+            "Which quantitative tests are common?",
+            "What happens if one assessment fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.effectiveness-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. hedges its jet fuel purchases with crude oil contracts. On day one, a regression analysis shows a highly effective hedge.\n\nAt March 31 and June 30, Polar's review finds that nothing important has changed, so a **qualitative** assessment is enough. In September, its supplier starts pricing fuel off a different index. Polar can no longer say that nothing has changed, so it runs the numbers and finds that the contracts now offset about 65% of the change in fuel cost.\n\nThat is below the usual 80% to 125% range. The hedge is no longer highly effective, so hedge accounting stops, prospectively.",
+          "followups": [
+            "What happens to the gains already in AOCI?",
+            "Where do later gains on the contracts go?",
+            "Could Polar designate a new hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.effectiveness-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A hedge that has quietly come apart is just an open bet. If no one checks, its gains and losses keep flowing to OCI, net income looks smooth, and investors do not learn that the company is exposed on both sides: the original risk and the derivative.\n\nChecking at least every three months limits how long that can last. It also protects management. A company that cannot show it made the assessment has no support for its hedge accounting in that period, even if the hedge was working perfectly.",
+          "followups": [
+            "When does the shortcut method avoid this testing?",
+            "When is a qualitative assessment not enough?",
+            "Do private companies have more time for the first assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.effectiveness-timing.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.effectiveness-timing.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.effectiveness-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.three-hedge-types",
+      "hash": "6a7c9fb7d170",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The derivative's gain goes wherever the thing it offsets shows up, and at the same time.\n\nIn a fair value hedge, the hedged item's loss is recorded now, in earnings, so the gain joins it there. In a cash flow hedge, the payment being protected has not happened yet, so the gain waits in OCI until it does. In a net investment hedge, the effect of exchange rates on the foreign operation already sits in OCI as a translation adjustment, so the hedge sits next to it.\n\nEach pair stays together. That is the whole idea.",
+          "followups": [
+            "What if the derivative is not designated at all?",
+            "When is a net investment hedge's gain released?",
+            "Is the hedged item ever adjusted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has three derivatives, and each gains $40,000 this year.\n\n1. A swap that hedges the fair value of its fixed-rate note. The $40,000 goes to **earnings**, against a loss on the note.\n2. A forward that hedges next year's fuel purchases. The $40,000 goes to **OCI** and moves to earnings as the fuel is used.\n3. A currency forward that hedges its investment in a French subsidiary. The $40,000 goes to **OCI**, in the cumulative translation adjustment, until Kodiak sells or liquidates the subsidiary.\n\nThe three gains are the same size, and only the first touches this year's net income.",
+          "followups": [
+            "What if the fuel is never bought?",
+            "Which line shows the first gain?",
+            "What does the note's entry look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put a gain in the wrong place, and two years are wrong instead of one. A company that takes a fuel hedge's gain into earnings today looks more profitable this year. Next year, when the expensive fuel is used, there is nothing left to soften the cost, and profit drops for no reason a manager could explain.\n\nBonuses, earnings per share, and loan covenants are built on net income, not OCI. So whether $40,000 lands above or below that line can decide whether an executive is paid or a lender calls.",
+          "followups": [
+            "Where does AOCI appear on the balance sheet?",
+            "What triggers a reclassification to earnings?",
+            "Which hedge adjusts the hedged item's carrying amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge",
+      "hash": "24d5b5437d67",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what is uncertain. If the price is already fixed, you know the cash you will pay, and what moves is whether that fixed deal is still a good one. That is a **fair value** exposure. If the price will be set later, the cash itself is unknown. That is a **cash flow** exposure.\n\nLoans show it well. With a fixed rate, the payments are certain, but the debt becomes a bargain or a burden as market rates move. With a variable rate, the debt keeps up with the market, and the payments are what change.",
+          "followups": [
+            "What makes a commitment firm?",
+            "How probable must a forecasted transaction be?",
+            "Which swap goes with each kind of debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. will need 100 tons of copper in June.\n\nFor the first 50 tons, it has signed a **firm commitment** at $9,000 a ton. Cub knows it will pay $450,000. Its worry is that copper falls and it is stuck with a high price, so a hedge of that commitment is a **fair value hedge**.\n\nFor the other 50 tons, it has no contract. It expects to pay whatever copper costs in June, and the purchase is probable. Its worry is that the price rises, so a hedge of that purchase is a **cash flow hedge**.\n\nThe metal and the month are the same. Only the uncertainty differs.",
+          "followups": [
+            "Where do gains on each hedge go?",
+            "When would the cash flow hedge's gain reach earnings?",
+            "What if the June purchase becomes unlikely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The name of the exposure drives everything that follows: which derivative helps, whether gains land in earnings or OCI, and whether the hedged item's carrying amount moves.\n\nA treasurer who misreads it can buy the wrong protection. Take a company already committed to a fixed copper price. A second contract that fixes the price of more copper does not cover its risk of overpaying. It doubles it. And if the paperwork names a cash flow risk where the real one is fair value, the hedge does not qualify, and the derivative's swings go straight to net income.",
+          "followups": [
+            "What happens to the hedged item in each hedge?",
+            "Can an AFS debt security be a hedged item?",
+            "What does a net investment hedge cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.hedged-item-adjustment",
+      "hash": "a3bd70522157",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-item-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A swap's gain needs a partner. Debt normally sits on the books at amortized cost and ignores market rates, so when rates move, the swap's gain would appear in earnings with nothing across from it. A fair value hedge solves that by letting the debt move too, but only for the risk being hedged.\n\nA cash flow hedge has no such problem. What is hedged there is a payment that has not been made, so there is no balance to adjust. The derivative's gain simply waits in OCI until the payment arrives.",
+          "followups": [
+            "What is the hedged risk in a swap on debt?",
+            "What happens to the adjustment when the hedge ends?",
+            "Which income statement line shows both changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-item-adjustment.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a $500,000 fixed-rate note and a fair value hedge of its benchmark interest rate risk. This year, a drop in the benchmark rate adds $8,000 to the note's fair value. Grizzly's credit rating also improves, which adds another $3,000.\n\nGrizzly adjusts the note only for the hedged risk, so it is carried at $500,000 + $8,000 = **$508,000**, with an $8,000 loss in earnings. The $3,000 is ignored, because credit risk was not hedged.\n\nIf the note had a variable rate and Grizzly used a cash flow hedge, it would stay at $500,000.",
+          "followups": [
+            "What offsets the $8,000 loss?",
+            "Will Grizzly repay $508,000 at maturity?",
+            "How would this work for AFS bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-item-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the adjustment, and a company that gained and lost equal amounts reports only one side. Its profit rises or falls with interest rates even though it is fully covered, and investors price in a risk that is not there.\n\nThe adjusted balance can mislead as well. Hedged debt no longer sits at what it will cost to repay. A credit analyst who sees $508,000 for a $500,000 note should know that the extra is a hedge adjustment that will wear off by maturity, not new borrowing, before concluding that leverage went up.",
+          "followups": [
+            "How do the adjustments leave the carrying amount?",
+            "Why not adjust for credit risk too?",
+            "Does the shortcut method change this entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.hedged-item-adjustment.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.hedged-item-adjustment.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.hedged-item-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries",
+      "hash": "520416c5ff44",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Market rates fell, and the company holds a contract that still pays it the old, higher fixed rate while it pays the new, lower one. That is a good contract to have, so it goes on the books as an asset at what it is worth, $12,000.\n\nWhy does the gain go to earnings now and not wait? Because the other half of the pair is happening now too: the same drop in rates makes the company's fixed-rate note a heavier burden, and that loss is also in earnings. The two belong together.",
+          "followups": [
+            "What entry records the loss on the note?",
+            "What if rates had risen instead?",
+            "Which line of the income statement shows the gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a receive-fixed swap in a fair value hedge of its fixed-rate note. At the end of Year 1, the swap is an asset of $9,000. Rates fall further in Year 2, and by year-end the swap is worth $16,000.\n\nThe entry is for the change, $16,000 - $9,000 = $7,000, not the new balance:\n\n```journal\nDr. Interest Rate Swap[a] 7,000\nCr. Gain on Interest Rate Swap[g] 7,000\n```\n\nPolar also records a loss on the note for the change in its fair value from the benchmark rate. If that is $7,000 too, the hedge leaves earnings unchanged apart from interest.",
+          "followups": [
+            "What is the note's entry for Year 2?",
+            "What if the note's loss were only $6,500?",
+            "What if rates rise in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Send this gain to OCI by mistake, and earnings are left with the note's $12,000 loss alone. The company would seem to be hurt by falling rates when in fact it was fully covered, and its net income would be $12,000 too low.\n\nLeaving the swap off the balance sheet is another way to get it wrong. The swap is a claim on the bank worth $12,000. A buyer or lender valuing the company would miss it, just as they would miss an equally large obligation if rates had gone the other way.",
+          "followups": [
+            "When do a swap's gains go to OCI?",
+            "How does the hedge affect total interest cost?",
+            "What happens to the swap's value by its last day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.hedged-note-entry",
+      "hash": "8f62e79a5c96",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-note-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When market rates fall, a note that pays the old, higher rate becomes more valuable to whoever holds it. For the company that owes it, that is bad news: buying the note back would now cost more. The liability is bigger, and a liability that grows is a loss.\n\nWithout a hedge, the company would ignore this and leave the note alone. In a fair value hedge it records the change, because the swap gained about the same amount from the same drop in rates, and the two cancel in earnings.",
+          "followups": [
+            "Why does falling rates make the swap gain?",
+            "Does the company have to repay the extra $12,000?",
+            "What if the note had a variable rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-note-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has an $800,000 fixed-rate note in a fair value hedge. In Year 1, a lower benchmark rate raises the note's fair value by $5,000:\n\n```journal\nDr. Loss on Hedged Note Payable[lo] 5,000\nCr. Note Payable[l] 5,000\n```\n\nIn Year 2, rates turn back up, and the note's fair value falls by $2,000:\n\n```journal\nDr. Note Payable[l] 2,000\nCr. Gain on Hedged Note Payable[g] 2,000\n```\n\nThe note is now carried at $800,000 + $5,000 - $2,000 = **$803,000**. The swap moves the opposite way each year, so its $5,000 gain and $2,000 loss offset these entries.",
+          "followups": [
+            "What are the swap's entries in both years?",
+            "What if Koala ends the hedge at $803,000?",
+            "Is the adjustment affected by Koala's credit rating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-note-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip this entry, and the swap's $12,000 gain stands alone. Net income is too high by $12,000, and the debt on the balance sheet is too low by the same amount. Shareholders would see a profit from a contract whose only purpose was to cancel something out.\n\nCopying the swap's entry is just as bad. If the note is given a gain too, because the swap had one, the two add up instead of offsetting, and a company with no net effect reports $24,000 of profit.",
+          "followups": [
+            "How does the note get back to face value?",
+            "Which line shows the loss and the swap's gain?",
+            "Why does unhedged debt ignore market rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.hedged-note-entry.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.hedged-note-entry.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.hedged-note-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost",
+      "hash": "2233453f0f39",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company owes its lender 6%, and the swap hands it 6%. Those two pass through and cancel. What is left is the other side of the swap, where it pays SOFR. So its real cost is whatever SOFR happens to be.\n\nThis year SOFR is lower than 6%, which works out well. The company has not beaten the market, though. It has chosen to live with market rates in place of a fixed one, and next year the same arrangement could cost more than 6%.",
+          "followups": [
+            "What if SOFR rises above 6%?",
+            "Why would a company want variable-rate debt?",
+            "What happens to the note's carrying amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest on the note.** The lender is paid the fixed rate no matter what: 6% × $2,000,000 = $120,000.\n2. **The swap's net rate.** The company receives 6% and pays 4.5%: 6% - 4.5% = 1.5% in its favor.\n3. **The swap's cash.** 1.5% × $2,000,000 = $30,000 received.\n4. **Total.** $120,000 - $30,000 = **$90,000**.\n5. **Check.** The fixed legs cancel, so the cost should equal SOFR on the principal: 4.5% × $2,000,000 = $90,000.\n\nThe usual slip is to add the $30,000, which gives $150,000. Work out who pays whom before you combine the two: here the company receives the higher rate, so the swap lowers its cost.",
+          "followups": [
+            "What is the cost if SOFR is 7%?",
+            "What entry records the net swap receipt?",
+            "How does a cash flow hedge change this result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender who reads \"6% fixed\" in the note's terms may think this borrower is safe from rising rates. It is not. If SOFR went to 8%, the same debt would cost $160,000 a year, not $120,000. The swap, not the note, tells you the exposure.\n\nInside the company, a budget set at 6% would be off in either direction: too cautious this year by $30,000, and short in a year when rates climb. A manager who understands the swap plans around SOFR and keeps room for a bad year.",
+          "followups": [
+            "Which swap protects against rising rates?",
+            "Where does the swap settlement appear in income?",
+            "How does the swap's value react to rising rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.swap-value-direction",
+      "hash": "44dfb65eadf4",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-value-direction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A swap is worth something when it gives you better terms than you could get today. If you locked in paying 4% and the market now charges 5%, you hold a deal nobody could sign anymore, and it is an asset. The party on the other side, stuck receiving 4%, has the matching liability.\n\nSo look at the leg that is fixed. Paying a fixed rate is good when rates rise, and receiving one is good when they fall. The variable leg just follows the market and is never the source of an advantage.",
+          "followups": [
+            "Why is a new swap usually worth zero?",
+            "Which swap does a variable-rate borrower use?",
+            "How is the swap's fair value estimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-value-direction.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. and Kodiak Co. are on opposite sides of a $1,000,000 swap with three annual settlements left. Grizzly pays 4% fixed and receives SOFR. Kodiak receives 4% and pays SOFR. SOFR rises from 4% to 5% and is expected to stay there.\n\nGrizzly now expects to collect (5% - 4%) × $1,000,000 = $10,000 a year, so its swap is an **asset**. Kodiak expects to pay the same $10,000 a year, so its swap is a **liability**.\n\nThe fair value is the present value of three $10,000 payments, a little under $30,000. One side's gain is the other side's loss.",
+          "followups": [
+            "What happens to the value as settlements are made?",
+            "What if SOFR falls to 3%?",
+            "Which company likely has fixed-rate debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-value-direction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A variable-rate borrower with a pay-fixed swap will show a liability after rates fall. A board that does not know why may see a \"loss\" and order the swap closed, paying cash to get out, and then have no protection when rates climb again. In fact the liability has a counterpart: the loan's interest got cheaper by about the same amount.\n\nKnowing the direction also catches errors. If rates rose this year and the pay-fixed swap went down in value, the valuation or the contract's terms were probably read backward, and that is better found before the statements go to lenders.",
+          "followups": [
+            "Where does the change in value go in each hedge?",
+            "What happens to AOCI if the swap is closed?",
+            "How do rates affect the hedged note's fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.swap-value-direction.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.swap-value-direction.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.swap-value-direction.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise",
+      "hash": "70e01495965e",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When rates rise, the company's old fixed-rate note looks like a bargain. It is borrowing below today's rate, so the note weighs less than before, which is a gain. But the company also signed a swap that makes it pay the market rate, and that contract just became more expensive by the same amount.\n\nOne piece of good news and one of bad news, $20,000 each. Both are recorded, and earnings end up where they started.",
+          "followups": [
+            "Why is the note's change a gain?",
+            "What does the company repay at maturity?",
+            "What will interest cost next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Which way does the swap go?** In a fair value hedge of fixed-rate debt, the swap receives fixed and pays variable. Rates rose, so the company will pay more than it receives. The swap goes from zero to a $20,000 liability: debit a loss, credit the swap.\n2. **Which way does the note go?** Higher market rates lower the fair value of fixed-rate debt, by $20,000 here. The liability shrinks: debit the note, credit a gain.\n3. **Note's carrying amount.** $1,000,000 - $20,000 = **$980,000**.\n4. **Effect on earnings.** $20,000 - $20,000 = $0.\n\nThe slip to avoid is moving both items the same way. A hedge works because they move in opposite directions.",
+          "followups": [
+            "What if the note's gain were only $19,000?",
+            "What are the entries if rates fall?",
+            "When does the $980,000 return to $1,000,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record only the swap, and the company reports a $20,000 loss when it is no worse off. Investors might conclude that management gambled on rates and lost.\n\nThe $980,000 can also be misread. It is not what the company owes: the holders are still due $1,000,000 at maturity. Someone planning a refinancing from the balance sheet alone would come up $20,000 short. The gap is a hedge adjustment that works its way back through earnings as the note nears its due date, so it is timing, not forgiveness.",
+          "followups": [
+            "What happens to the adjustment if the hedge ends?",
+            "How does the swap change next year's interest cost?",
+            "Would a cash flow hedge touch the note's balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.hedged-afs-bonds",
+      "hash": "9b27aeaf87cd",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-afs-bonds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bonds lost value for two separate reasons, and the company insured itself against only one of them.\n\nThe loss from the general rise in interest rates was insured: the swap gained when it happened. That gain is in earnings, so the matching loss goes there too. The loss from the market's growing doubts about this particular issuer was not insured. It has no partner in earnings, so it follows the normal rule for available-for-sale bonds and waits in OCI.",
+          "followups": [
+            "Which swap hedges bonds held as an investment?",
+            "What is a credit spread?",
+            "When does the OCI loss reach earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-afs-bonds.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. holds available-for-sale bonds and hedges their benchmark rate risk with a pay-fixed swap. Rates **fall** this year. The bonds gain $60,000 from the lower benchmark rate but lose $15,000 because the issuer's credit spread widens, for a net increase of $60,000 - $15,000 = $45,000. The swap loses $58,000.\n\n```journal\nDr. Available-for-Sale Debt Securities[a] 45,000\nDr. Other Comprehensive Income[oci] 15,000\nCr. Gain on Hedged Investment[g] 60,000\n```\n\nEarnings show the $60,000 gain and the $58,000 swap loss, a net $2,000. The $15,000 loss, which the swap never covered, is in OCI.",
+          "followups": [
+            "What entry records the swap's $58,000 loss?",
+            "Which income statement line shows the net $2,000?",
+            "What if Kodiak had no hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedged-afs-bonds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Banks and insurers hold large bond portfolios and hedge them this way. Leave the whole $70,000 loss in OCI, and the swap's gain sits alone in earnings: the company reports a profit from rising rates that it did not have. Put the whole loss in earnings, and net income takes a $20,000 hit that the rules keep in OCI.\n\nThe split also carries a message. The $20,000 is the part the swap did nothing about, a sign that the market trusts this issuer less. A depositor or analyst who sees only one total would miss that warning.",
+          "followups": [
+            "How are unhedged AFS bonds reported?",
+            "What if the swap gained only $48,000?",
+            "Why does credit risk stay outside this hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.hedged-afs-bonds.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.hedged-afs-bonds.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.hedged-afs-bonds.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry",
+      "hash": "7ae70cc6c9cf",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company agreed to pay a fixed rate, and then market rates dropped. Looking back, it would have done better without the swap, so the contract is now an obligation worth $15,000.\n\nIt has not really lost ground, though. Its loan has a variable rate, so the interest on the loan will be lower by about the same amount. That saving arrives over the coming years, so the swap's loss waits in OCI and comes out alongside it, payment by payment. Net income is not touched today.",
+          "followups": [
+            "When does the $15,000 reach interest expense?",
+            "What if rates go back up next year?",
+            "Which components are excluded from effectiveness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a pay-fixed swap in a cash flow hedge of its variable-rate loan. The swap was an asset of $6,000 at the start of the year. Rates fall, and it is a liability of $4,000 at year-end.\n\nThe change is a loss of $6,000 + $4,000 = $10,000, all of it in OCI:\n\n```journal\nDr. Other Comprehensive Income[oci] 10,000\nCr. Interest Rate Swap[a] 6,000\nCr. Interest Rate Swap[l] 4,000\n```\n\nThe first credit removes the asset, and the second sets up the liability. Net income is the same as if the swap's value had not moved.",
+          "followups": [
+            "What balance is left in AOCI?",
+            "How would an undesignated swap change this entry?",
+            "What happens at the next settlement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the $15,000 went to earnings. A company that did what it set out to do, lock in its interest cost, would report a loss for it, and shareholders might press management to stop hedging.\n\nKeeping it in OCI has a cost of its own: a reader who stops at net income never sees it. The $15,000 is still a liability on the balance sheet, and it lowers equity through AOCI. It says that the company will be paying more than the market rate for a while, which a lender or a buyer would want to know.",
+          "followups": [
+            "Is ineffectiveness still reported in earnings?",
+            "What does the same rate drop do in a fair value hedge?",
+            "How is AOCI reclassified over the loan's life?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost",
+      "hash": "0751ea6e794b",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lender charges whatever SOFR is, 7% this year. But the swap pays the company SOFR and takes 5% in return, so anything above 5% comes back to it. The loan got more expensive, and the swap covered the increase to the dollar.\n\nThe company still writes a $70,000 check to its lender. The $20,000 from the swap comes from someone else, a bank, and it is shown as a reduction of interest expense so that the income statement reports what the borrowing really cost.",
+          "followups": [
+            "What if SOFR falls to 3%?",
+            "Why does the gain pass through AOCI first?",
+            "What is the entry for the reclassification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest on the loan.** It floats with SOFR: 7% × $1,000,000 = $70,000.\n2. **The swap's net rate.** The company receives 7% and pays 5%: 7% - 5% = 2% in its favor.\n3. **The swap's cash.** 2% × $1,000,000 = $20,000 received.\n4. **Net interest expense.** The hedged interest has now affected earnings, so the $20,000 moves from AOCI to interest expense: $70,000 - $20,000 = **$50,000**.\n5. **Check.** The cost should equal the fixed rate on the principal: 5% × $1,000,000 = $50,000.\n\nThe slip here is to report $70,000 of expense and a separate $20,000 gain. The reclassified amount belongs in the same line as the interest it offsets.",
+          "followups": [
+            "What entries record this year's interest and settlement?",
+            "What balance stays in AOCI afterward?",
+            "How does this compare with a fair value hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company with thin margins may not survive a jump from 5% to 7% on its loans. Here the hedge did its job, and the $50,000 lets the budget, the owners, and the lender see that it did.\n\nShow the $20,000 as other income instead, and interest expense reads $70,000. A bank that tests how many times operating profit covers interest would see a weaker borrower than it has. The flip side deserves notice too: if SOFR dropped to 3%, the cost would still be $50,000. The company bought certainty, not a low rate.",
+          "followups": [
+            "Why is the swap receipt not a separate gain?",
+            "What does the swap look like if rates fall?",
+            "Does the loan's carrying amount change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.swap-net-settlement",
+      "hash": "051a12ca027a",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each side owes the other interest on the same imaginary $5,000,000. Sending two large payments back and forth would be silly, so whoever owes more pays the difference.\n\nThis company owes 4% and is owed 5.2%, so it collects the 1.2% gap. The $5,000,000 is only a measuring stick. Nobody lent it, nobody owes it, and it never moves. Any real loan the company has is a separate contract with its own lender.",
+          "followups": [
+            "What if SOFR had been 3%?",
+            "Is $5,000,000 shown anywhere as debt?",
+            "When is the variable rate set each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Direction.** The company receives SOFR, 5.2%, and pays 4%. It receives the higher rate, so it collects the net amount.\n2. **Rate difference.** 5.2% - 4% = 1.2%.\n3. **Settlement.** 1.2% × $5,000,000 = **$60,000 received**.\n4. **Check with the two legs.** Receive 5.2% × $5,000,000 = $260,000. Pay 4% × $5,000,000 = $200,000. The net is $260,000 - $200,000 = $60,000.\n\nSettle the direction before you do the arithmetic. The $60,000 is the same size whichever way it flows, so a reversed sign will not look wrong. Had SOFR been 2.8%, the company would have **paid** $60,000.",
+          "followups": [
+            "What entry records the $60,000?",
+            "How does it affect interest expense?",
+            "What would the swap be worth before settlement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It shows how much is really at stake. If the bank on the other side failed, this company would lose the net payments it expects, not $5,000,000, so treating the notional amount as money at risk would overstate the danger many times over.\n\nDirection matters for cash. A treasurer who reads this swap backward plans to pay $60,000 instead of receiving it, a $120,000 error in the forecast. The company might draw on a credit line it did not need or, with the mistake the other way around, be short on the settlement date.",
+          "followups": [
+            "What makes net settlement part of a derivative's definition?",
+            "Why must notional match principal in a hedge?",
+            "How do rate changes alter the swap's fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement",
+      "hash": "86f81f20e1b0",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate things happen on the same day. First, the bank pays what the swap says it owes. The company already had that on its books as an asset, so collecting it is like collecting a receivable: cash in, asset out, no income.\n\nSecond, the gain that has been waiting in OCI gets its turn. It was held back until the interest it protects was paid, and now it has been. So it moves into interest expense and brings the cost down to the rate the company locked in.",
+          "followups": [
+            "Why not credit interest expense directly for the cash?",
+            "What is left in AOCI after both entries?",
+            "What if the swap were a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. pays 4% fixed and receives SOFR on a $1,200,000 swap that hedges its variable-rate loan. SOFR for the year is 3%, so the loan costs 3% × $1,200,000 = $36,000, and Cub owes 1% × $1,200,000 = $12,000 on the swap, a liability already on its books.\n\n```journal\nDr. Interest Rate Swap[l] 12,000\nCr. Cash[a] 12,000\n```\n\n```journal\nDr. Interest Expense[x] 12,000\nCr. Other Comprehensive Income[oci] 12,000\n```\n\nInterest expense is $36,000 + $12,000 = **$48,000**, which is 4% of $1,200,000. The hedge raised the cost this time, to the same fixed rate.",
+          "followups": [
+            "How did the $12,000 get into OCI?",
+            "Did Cub lose money by hedging?",
+            "What if Cub had never designated the swap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the second entry, and the cash still balances, which is why the error survives. But interest expense stays $20,000 too high, net income is too low, and the gain sits in AOCI with nothing left to wait for. Management would look at the hedge and think it had done nothing.\n\nThe other mistake is to credit a gain when the cash arrives and also release the amount from AOCI. That counts the same $20,000 twice, and owners could draw a dividend or a bonus on profit that does not exist.",
+          "followups": [
+            "What line should the reclassified gain appear in?",
+            "How do these entries spread over a longer loan?",
+            "What is net interest expense after both entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-settlement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.swap-for-each-debt",
+      "hash": "5430264ee75f",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-for-each-debt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pick the swap that gives you the same kind of interest you owe your lender. That leg passes straight through to the lender, and you are left with the swap's other leg as your real cost.\n\nOwe a fixed rate and receive a fixed rate, and what remains is variable. Owe a variable rate and receive a variable rate, and what remains is fixed. The hedge type follows: fixed-rate debt has a value that moves, and variable-rate debt has payments that move.",
+          "followups": [
+            "Why would anyone swap out of a fixed rate?",
+            "Which hedge adjusts the debt's carrying amount?",
+            "Where do the swap's gains go in each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-for-each-debt.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has two $1,000,000 loans and one swap for each. SOFR this year is 6%.\n\n- **Loan 1** is 5% fixed, and Panda wants it to follow the market. Its swap receives 5% and pays SOFR (a fair value hedge). Cost: $50,000 of interest plus a $10,000 net payment on the swap = $60,000, or 6%.\n- **Loan 2** is at SOFR, and Panda wants certainty. Its swap pays 5% and receives SOFR (a cash flow hedge). Cost: $60,000 of interest less a $10,000 net receipt = $50,000, or 5%.\n\nEach loan now behaves like the other one did before the swap.",
+          "followups": [
+            "What are the two costs if SOFR is 3%?",
+            "Would the two swaps cancel each other out?",
+            "Which loan's carrying amount would change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.swap-for-each-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong swap does not just fail to help. It doubles the problem. Say a company with a $10,000,000 variable-rate loan signs a swap that pays SOFR and receives fixed. Now it owes SOFR twice. If rates climb 2 points, its yearly cost rises by $400,000, not $200,000, and a company that thought it was protected may struggle to make its payments.\n\nThe accounting would not hide it, either. That swap does not offset the changes in the loan's payments, so it cannot qualify as a hedge of them, and its losses would hit earnings right away.",
+          "followups": [
+            "How does each swap's value react to rising rates?",
+            "What must match for the shortcut method?",
+            "Can a company end the swap before the loan matures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.swap-for-each-debt.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.swap-for-each-debt.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.swap-for-each-debt.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification",
+      "hash": "0cc787dd7533",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The gain on the hedge belongs with the copper, so it follows the copper around. While the copper sits in the warehouse or in unsold products, its cost has not touched profit, and neither should the gain. When products are sold, the copper in them becomes an expense, and that share of the gain comes along to lower it.\n\nA quarter of the copper is gone, so a quarter of the gain is used. The rest waits for the rest.",
+          "followups": [
+            "When is the gain reclassified for a hedged machine?",
+            "How much would move if 60% were sold?",
+            "Does settling the forward release the gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **How much of the hedged cost has reached earnings?** Products with 25% of the copper have been sold.\n2. **Reclassify the same share.** 25% × $80,000 = **$20,000**.\n3. **Which line?** Copper reaches earnings through cost of goods sold, so the gain goes there and reduces it:\n\n```journal\nDr. Other Comprehensive Income[oci] 20,000\nCr. Cost of Goods Sold[x] 20,000\n```\n\n4. **What stays?** $80,000 - $20,000 = $60,000 remains in AOCI for the 75% not yet sold: 75% × $80,000 = $60,000.\n\nTwo slips are common: releasing the whole $80,000 when the copper is bought, and crediting the gain to inventory. Buying copper does not affect earnings, and the inventory stays at the price paid.",
+          "followups": [
+            "What if the hedge had an $80,000 loss?",
+            "At what cost is the copper in inventory?",
+            "What if the purchase were delayed a month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Release the full $80,000 on the day the copper arrives, and that quarter shows $80,000 of profit before a single product is sold. Later quarters then carry copper at the full market price, with nothing to soften it, so margins look strong and then weak for no real reason.\n\nPeople act on those margins. A sales manager who sees the later figures might raise prices on products that are still profitable at the cost the company locked in, and lose customers to a competitor. Matching the gain to the sales keeps the reported cost close to the locked-in price.",
+          "followups": [
+            "Why does the gain not reduce inventory?",
+            "What if the purchase is cancelled?",
+            "Where does the gain sit until then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.hedge-income-statement-line",
+      "hash": "953f22d4e38c",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-income-statement-line.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hedge exists to change what something costs, so its result is shown as part of that cost. If a swap changed the price of borrowing, it belongs in interest expense. If a contract changed the price of raw materials, it belongs in cost of goods sold.\n\nThat way one line gives the real answer. Readers do not have to find the interest in one place and a stray gain in another, and then guess that the two are related.",
+          "followups": [
+            "Where do undesignated derivative gains appear?",
+            "Which line fits a hedge of a machine purchase?",
+            "Do OCI amounts ever have a line in earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-income-statement-line.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. bakes bread and hedges its wheat purchases. This year, sales are $800,000, cost of goods sold is $500,000 before the hedge, and a $30,000 hedge gain is reclassified from AOCI.\n\nShown correctly, cost of goods sold is $500,000 - $30,000 = $470,000, and gross profit is $800,000 - $470,000 = **$330,000**.\n\nIf Grizzly put the gain in other income, net income would be the same, but gross profit would read $300,000. Anyone judging the bakery by its margin would think it paid $30,000 more for wheat than it effectively did.",
+          "followups": [
+            "What if the hedge had produced a loss?",
+            "When is the gain reclassified from AOCI?",
+            "Does the same rule apply to fair value hedges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.hedge-income-statement-line.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If companies could choose the line, they would choose the flattering one. Hedge gains would turn up in operating income and hedge losses in \"other,\" and two airlines with the same fuel cost could report different operating margins. Investors comparing them would favor the one with the better placement, not the better business.\n\nTying the hedge to its item removes that choice. It also makes the income statement answer the question managers ask: what did our fuel, our wheat, or our debt cost us, protection included?",
+          "followups": [
+            "Where does excluded time value go?",
+            "Which line shows a swap on AFS bonds?",
+            "Does the net investment hedge reach the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.hedge-income-statement-line.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.hedge-income-statement-line.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.hedge-income-statement-line.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value",
+      "hash": "a773f95fc8c8",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An option's price has a part you could use today and a part that is hope. Today, this option lets you buy at $50 something that sells for $53, a $3 saving on each of 1,000 units. That is worth $3,000 right now.\n\nBut the option sells for $4,200, because buyers will pay extra for the chance that the price climbs further before the option expires. That extra $1,200 is the time value. As the deadline nears there is less time for anything to happen, so it melts away to nothing.",
+          "followups": [
+            "What makes time value larger or smaller?",
+            "Can an option have only time value?",
+            "What is each part worth on the last day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Is it worth exercising now?** A call lets the holder buy at the strike price. The market price, $53, is above the $50 strike, so yes.\n2. **Intrinsic value.** ($53 - $50) × 1,000 = **$3,000**.\n3. **Time value.** Whatever is left of the fair value: $4,200 - $3,000 = **$1,200**.\n4. **Check.** $3,000 + $1,200 = $4,200, the option's fair value.\n\nWatch the units. The $4,200 is for the whole option, while $53 and $50 are per unit, so multiply by 1,000 before you subtract. And if the underlying were below $50, intrinsic value would be zero, never negative, and all of the fair value would be time value.",
+          "followups": [
+            "What if the underlying falls to $49?",
+            "How would this work for a put?",
+            "How much did the holder pay for the option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Time value is the part you will lose for certain. If the price is still $53 on the last day, this option is worth $3,000, not $4,200. A treasurer who counts on the full $4,200 to cover a purchase will be $1,200 short.\n\nThe split also decides the accounting in a hedge. The intrinsic part does the protecting, so its changes can go to OCI with the rest of a cash flow hedge. Time value, when excluded, goes to earnings as the cost of the protection. Lump them together, and either the hedge looks worse than it is or its cost disappears.",
+          "followups": [
+            "How is excluded time value amortized?",
+            "Where do both parts go without a hedge designation?",
+            "Why exclude time value from the effectiveness test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.put-intrinsic-value",
+      "hash": "603033c4cd3c",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.put-intrinsic-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A put lets you sell at $40. The market will pay you $43, so nobody would use the put today, and using it now is worth nothing. You also do not have to use it, which is why the value stops at zero and does not go to minus $3.\n\nStill, the option is not worthless. The price could drop below $40 before the option expires, and then it would pay. People will give $1,500 for that possibility, and all of it is time value.",
+          "followups": [
+            "When would this put gain intrinsic value?",
+            "How does a call's intrinsic value differ?",
+            "What happens to the $1,500 at expiration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.put-intrinsic-value.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. holds a put on 1,000 units with a strike price of $25, and the option's fair value is $3,600. The underlying has fallen to $22.\n\nKoala could sell for $25 what the market prices at $22, so intrinsic value is ($25 - $22) × 1,000 = **$3,000**, and time value is $3,600 - $3,000 = $600.\n\nNow suppose the underlying had risen to $27 instead. Selling at $25 would be a mistake, so Koala would leave the put alone. Intrinsic value would be **zero**, not -$2,000, and whatever the option sold for would be time value.",
+          "followups": [
+            "What would a call with the same strike be worth?",
+            "Which changes go to OCI in a hedge?",
+            "What is the most Koala can lose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.put-intrinsic-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A put works like insurance on something you own, and zero intrinsic value means only that the bad event has not happened. A manager who reads \"zero\" as \"worthless\" may let the protection go just before the price falls.\n\nThe books can go wrong the same way. Writing the option off because its intrinsic value is zero drops a $1,500 asset and reports a loss that did not occur. Showing it as negative would be worse: it would put an obligation on the balance sheet that the holder does not have, since the holder can always walk away.",
+          "followups": [
+            "What does the holder report at year-end?",
+            "How is a put used to hedge?",
+            "Does the seller of the put face an obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.put-intrinsic-value.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.put-intrinsic-value.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.put-intrinsic-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.excluded-time-value",
+      "hash": "bcaa262c56f8",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.excluded-time-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Time value is what a company pays to be protected for a while, much like an insurance premium. Spreading the premium evenly over the months of coverage makes sense, and that is the default: a steady cost in earnings.\n\nThe catch is that an option's market price does not fall evenly. It bumps up and down on the way to zero. Under the default, those bumps go to OCI so they do not disturb earnings. A company that would rather keep it simple can elect to let the bumps go straight to earnings.",
+          "followups": [
+            "What does excluding time value mean?",
+            "Where does the change in intrinsic value go?",
+            "Is the total cost the same either way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.excluded-time-value.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pays $12,000 for a 6-month option to hedge a forecasted purchase. All $12,000 is time value, and Polar excludes it from the effectiveness assessment. After 3 months, the time value is $7,500, an actual drop of $12,000 - $7,500 = $4,500.\n\n- **By default,** Polar amortizes $12,000 × 3/6 = $6,000 to earnings. The option fell by only $4,500, so the $1,500 difference is credited to OCI.\n- **By election,** Polar takes the actual $4,500 decrease to earnings and nothing goes to OCI.\n\nBy expiration, the time value is zero, and both ways have charged the same **$12,000** to earnings.",
+          "followups": [
+            "What happens to the $1,500 in OCI later?",
+            "What if time value rose in month one?",
+            "Which income statement line shows the amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.excluded-time-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company spends the same premium either way, so the choice changes only which quarter pays for it. Under the default, the cost is even. Under the election, a nervous market can push time value up one quarter and down the next, and reported profit bounces with it.\n\nSomeone comparing two airlines that hedge fuel with the same options needs to know which method each uses, or one will look better managed for no reason. And a company that forgets the amortization leaves the premium in AOCI, so its protection looks free until a large charge lands at the end.",
+          "followups": [
+            "Does an undesignated option have this choice?",
+            "Why does time value shrink to zero?",
+            "What other components can be excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.excluded-time-value.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.excluded-time-value.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.excluded-time-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops",
+      "hash": "7225907e9b6b",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Hedge accounting describes a pair: a risk, and the contract that offsets it. It lasts only as long as the pair does. The contract may be gone, it may no longer offset the risk, or the company may decide to stop calling them a pair.\n\nWhichever happens, the special treatment ends from that day. If the company still holds the derivative, it becomes an ordinary one, with every change in earnings. Earlier periods are left as they were, because the hedge was real while it lasted.",
+          "followups": [
+            "What happens to amounts already in AOCI?",
+            "What happens to basis adjustments already made?",
+            "What if the forecasted transaction is cancelled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has a pay-fixed swap in a cash flow hedge of its variable-rate loan. By June 30, the swap has gained $18,000, all of it in OCI. On July 1, Cub removes the designation but keeps the swap, and the swap gains another $5,000 by December 31.\n\n- The first **$18,000** stays in AOCI and moves to interest expense as the hedged interest payments affect earnings.\n- The later **$5,000** goes straight to earnings, because the swap is now an ordinary derivative.\n\nNothing reported through June 30 changes.",
+          "followups": [
+            "What if Cub had sold the swap instead?",
+            "What if the loan were repaid on July 1?",
+            "How would this differ for a fair value hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The day hedge accounting ends, the derivative's swings start hitting net income. A company that does not see it coming may break an earnings covenant in the next quarter, so the treasurer should warn the controller before closing or changing a hedge.\n\nMissing the end date is worse. If a hedge stopped working in March and the company kept sending losses to OCI through December, nine months of profit were overstated. And because the change is prospective, management cannot use the end of a hedge to go back and improve quarters that investors have already seen.",
+          "followups": [
+            "How often must effectiveness be checked?",
+            "What range is highly effective in practice?",
+            "Where do basis adjustments go after the hedge ends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge",
+      "hash": "94d8c47a7810",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While the hedge was on, the debt's book amount was moved up or down with market rates. When the hedge ends, the moving stops, but the debt is left sitting somewhere other than the amount to be repaid.\n\nThat gap has to close by maturity, since only the face amount will be paid. So the company works it off a little at a time through interest expense, the same way it treats an ordinary premium or discount. The past entries were right when they were made, so there is nothing to undo.",
+          "followups": [
+            "Does the amortization raise or lower interest expense?",
+            "What happens to the swap if it is kept?",
+            "How does a discontinued cash flow hedge differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a $1,000,000 fixed-rate note carried at $1,030,000 because of fair value hedge adjustments. It terminates the swap with 3 years left on the note.\n\nThe $30,000 stays in the note. Spread evenly, to keep the example simple, it is $30,000 ÷ 3 = $10,000 a year:\n\n```journal\nDr. Note Payable[l] 10,000\nCr. Interest Expense[x] 10,000\n```\n\nAfter three years, the note is back at $1,000,000, the amount Kodiak repays. Interest expense was $10,000 lower each year than the cash interest paid.",
+          "followups": [
+            "What if the note had been carried at $970,000?",
+            "How is the swap's termination recorded?",
+            "What if Kodiak repays the note early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the $30,000 could be taken to earnings as soon as a hedge ended. A manager short of a profit target could end a hedge in the last week of the quarter and book $30,000 on the spot. Spreading it over the debt's remaining life takes away that lever.\n\nIgnoring the adjustment is a slower mistake. The note would still be on the books at $1,030,000 on the day the company repays $1,000,000, and an odd gain would appear in that final year. Interest expense in every year before it would have been too high, so the borrowing looked costlier than it was.",
+          "followups": [
+            "Why are prior periods left unchanged?",
+            "When does the amortization start?",
+            "What ends a fair value hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.ending-fair-value-hedge.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge",
+      "hash": "2f13c74d708e",
+      "answers": [
+        {
+          "id": "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The amount in AOCI was set aside for one particular future event, such as a purchase of fuel. Ending the hedge does not cancel the purchase, so the amount keeps waiting for it.\n\nIf the purchase itself is called off, there is nothing left to wait for, and the gain or loss goes to earnings now. A purchase that is merely late is not called off. The rules allow two extra months past the planned period before a delay is treated as a transaction that will not happen.",
+          "followups": [
+            "What does probable of not occurring mean?",
+            "Where do the derivative's later changes go?",
+            "Is a gain treated the same way as a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. planned to buy grain in May and hedged the price with a forward. In March, it closes out the forward, with a $40,000 loss in AOCI.\n\n- **The purchase slips to June.** That is within two months after May, so the $40,000 stays in AOCI and reaches cost of goods sold when products made with the grain are sold.\n- **Bear decides to close the mill.** It is now probable that no grain will be bought by the end of July. The full $40,000 loss goes to earnings **immediately**.\n\nClosing the forward did not trigger anything. The fate of the purchase did.",
+          "followups": [
+            "What if the purchase slips to October?",
+            "What if only half the grain is bought?",
+            "Which line shows the immediate loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss held in AOCI for a purchase that will never happen is a loss no one has been told about. Net income is overstated, and management has a reason to keep saying \"we still expect to buy.\" The rule forces the question: is this purchase probable to fall through or not?\n\nIt guards the other side as well. If every short delay released the amount, a company with a gain waiting could push a purchase back a few weeks and pull profit into a weak quarter. Investors would be reading a scheduling decision as good results.",
+          "followups": [
+            "Who judges whether the transaction will occur?",
+            "What if the company only removes the designation?",
+            "How do fair value hedges end differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge.card-example": 1,
+        "bar-derivatives-and-hedge-accounting.ending-cash-flow-hedge.card-matters": 1
+      }
+    }
+  ]
+}

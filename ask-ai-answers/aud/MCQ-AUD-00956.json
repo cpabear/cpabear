@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00956",
-  "hash": "0e3bbdac210e",
+  "hash": "fda5f0bd0b7d",
   "answers": [
     {
-      "id": "MCQ-AUD-00956.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00956.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess whether the terms of the engagement need to be revised. On a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year, but the auditor must assess whether circumstances require the terms to be revised and whether management needs a reminder of the existing terms.\n\n**Send a new engagement letter for Bear's CEO to sign and return each year.** Not required. A firm may choose to send one, but GAAS does not demand it for a recurring nonissuer audit. A new letter becomes appropriate when something changes, such as the terms of the engagement or senior management, and the question says neither has changed.\n\n**Assess whether the terms of the engagement need to be revised.** This is the answer. Each year the auditor considers whether circumstances call for revised terms and whether management should be reminded of the existing ones. If the assessment turns up a need, a new letter follows; if not, the existing understanding carries on.\n\n**Provide the audit committee with the engagement letter each year.** This is the issuer rule. AS 1301 requires the auditor of an issuer to record the terms in an engagement letter and provide it to the audit committee annually. Bear is a nonissuer, so AU-C 210 governs, and it has no such requirement.\n\n**Nothing, because the original letter stays in force until either party ends it.** Too passive. The auditor cannot simply rely on the original letter without thinking about it. The required assessment is small, but it is a requirement.",
+      "text": "The answer is to assess whether the terms of the engagement need to be revised. On a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year, but the auditor must assess whether circumstances require the terms to be revised. When they do not, it reminds management of the existing terms and documents the reminder.\n\n**Send a new engagement letter for Bear's CEO to sign and return each year.** Not required. A firm may choose to send one, but GAAS does not demand it for a recurring nonissuer audit. A new letter becomes appropriate when something changes, such as the terms of the engagement or senior management, and the question says neither has changed.\n\n**Assess whether the terms of the engagement need to be revised.** This is the answer. Each year the auditor considers whether circumstances call for revised terms. If the assessment turns up a need, a new letter follows. If not, the existing terms carry on, and the auditor reminds management of them and documents the reminder.\n\n**Provide the audit committee with the engagement letter each year.** This is the issuer rule. AS 1301 requires the auditor of an issuer to record the terms in an engagement letter and provide it to the audit committee annually. Bear is a nonissuer, so AU-C 210 governs, and it has no such requirement.\n\n**Nothing, because the original letter stays in force until either party ends it.** Too passive. The auditor cannot simply rely on the original letter without thinking about it. The required assessment is small, but it is a requirement.",
       "followups": [
         "What changes would make a new engagement letter appropriate?",
         "Who must agree to the terms in an issuer audit?",
         "What must the engagement letter contain when one is sent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00956.mcq-concept.v1",
+      "id": "MCQ-AUD-00956.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor must do about the engagement letter on a recurring audit.\n\nThe terms of an audit have to be agreed before the work begins and documented in an engagement letter or another suitable written agreement. On a first audit, that means a letter. On a repeat engagement with nothing changed, writing the same letter again adds little, but the auditor still has to make sure the understanding is current.\n\nThe rules differ by type of entity:\n\n| Audit | Standard | What happens on a recurring audit |\n|---|---|---|\n| Nonissuer | AU-C 210 | No new letter required each year; the auditor assesses whether the terms need revising and whether management needs a reminder of them. A change in the terms or in senior management can make a new letter appropriate. |\n| Issuer | AS 1301 | The auditor establishes the terms with the audit committee, records them in an engagement letter, and provides the letter to the audit committee annually. |\n\nBear is a nonissuer, its management is the same, and the terms have not changed. So Honeycomb & Hollow need not send a new letter, but it cannot do nothing either: it must assess whether the terms need to be revised and whether management needs a reminder. Providing the letter to the audit committee every year is the issuer rule, not a GAAS requirement. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
+      "text": "This question tests what the auditor must do about the engagement letter on a recurring audit.\n\nThe terms of an audit have to be agreed before the work begins and documented in an engagement letter or another suitable written agreement. On a first audit, that means a letter. On a repeat engagement with nothing changed, writing the same letter again adds little, but the auditor still has to make sure the understanding is current.\n\nThe rules differ by type of entity:\n\n| Audit | Standard | What happens on a recurring audit |\n|---|---|---|\n| Nonissuer | AU-C 210 | No new letter required each year; the auditor assesses whether the terms need revising and, if not, reminds management of them and documents the reminder. A change in the terms or in senior management can make a new letter appropriate. |\n| Issuer | AS 1301 | The auditor establishes the terms with the audit committee, records them in an engagement letter, and provides the letter to the audit committee annually. |\n\nBear is a nonissuer, its management is the same, and the terms have not changed. So Honeycomb & Hollow need not send a new letter, but it cannot do nothing either: it must assess whether the terms need to be revised and, if they do not, remind management of them. Providing the letter to the audit committee every year is the issuer rule, not a GAAS requirement. See [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
       "followups": [
         "What if Bear hired a new CEO next year?",
         "Who signs an issuer's engagement letter for the company?",
         "When must the terms be agreed on a first audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00956.mcq-explain-choices": 1,
-    "MCQ-AUD-00956.mcq-concept": 1,
+    "MCQ-AUD-00956.mcq-explain-choices": 2,
+    "MCQ-AUD-00956.mcq-concept": 2,
     "MCQ-AUD-00956.mcq-remember": 1
   }
 }

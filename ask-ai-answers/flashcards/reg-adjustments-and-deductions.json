@@ -1,0 +1,2308 @@
+{
+  "chapter": "reg-adjustments-and-deductions",
+  "cards": [
+    {
+      "question": "reg-adjustments-and-deductions.for-or-from-agi",
+      "hash": "92dd749ceaab",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.for-or-from-agi.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An individual return has a line drawn across the middle, and that line is AGI. Subtractions above it come off income first. Subtractions below it come off afterward.\n\nThe position matters because later rules use AGI as their ruler. The medical floor, the charity limits, and many phase-outs are percentages of it or are measured from it. A deduction above the line shortens the ruler. One below the line cuts taxable income but leaves the ruler alone.\n\nQBI is the one to watch. It sounds like a business deduction, but it sits below the line.",
+          "followups": [
+            "What are the other adjustments to income?",
+            "Can I take adjustments without itemizing?",
+            "Can a lower AGI ever hurt me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.for-or-from-agi.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai has $90,000 of gross income, a $4,000 HSA contribution, $8,000 of medical bills, and a $5,000 cash gift to charity. Kai itemizes.\n\nThe HSA contribution comes off first, so AGI is $90,000 - $4,000 = $86,000. The medical floor is 7.5% × $86,000 = $6,450, and $8,000 - $6,450 = **$1,550** is deductible.\n\nWithout the HSA contribution, the floor would be $6,750, and only $1,250 would be. The adjustment saved tax twice: on its own $4,000, and on $300 more of medical bills. The charitable gift does nothing for the floor, because it comes after AGI.",
+          "followups": [
+            "What if Kai took the standard deduction?",
+            "How much of the charitable gift is deductible?",
+            "What if an employer made the HSA contribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.for-or-from-agi.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One item on the wrong side of the line spoils several others. Suppose a preparer subtracts a $20,000 QBI deduction in reaching AGI. AGI is now $20,000 too low, so the medical floor is $1,500 too low, and the client deducts $1,500 of bills that should have been cut. The IRS corrects all of it at once.\n\nFor the taxpayer, the line also decides who gets a benefit at all. Adjustments help everyone. Charitable gifts and other itemized deductions mostly help people whose total beats the standard deduction.",
+          "followups": [
+            "Which limits are based on AGI?",
+            "Where do the tips and overtime deductions go?",
+            "What do non-itemizers get for charitable gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.for-or-from-agi.card-plain": 1,
+        "reg-adjustments-and-deductions.for-or-from-agi.card-example": 1,
+        "reg-adjustments-and-deductions.for-or-from-agi.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.educator-expenses",
+      "hash": "cc45b2513c3e",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.educator-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Teachers buy markers, books, and tissues with their own money, and the tax law gives a little of it back in two layers.\n\nThe first layer is small, but most classroom teachers can use it, because it comes off income before AGI. It does not matter whether they itemize.\n\nThe second layer catches what is left over. It has no dollar limit, but it helps only a teacher who itemizes. Most people take the standard deduction, and for them the extra spending brings no tax benefit.",
+          "followups": [
+            "Who counts as an eligible educator?",
+            "Can two married teachers each use the cap?",
+            "Do coaches get either deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.educator-expenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana teaches seventh grade full time. In 2026, when the cap is $350, Dana spends $1,000 on lab supplies, and the school pays back $200.\n\nOnly what Dana really paid counts: $1,000 - $200 = $800.\n\n- **$350** is an adjustment to income.\n- **$450** is an itemized deduction, if Dana itemizes. With the standard deduction, it is lost.\n\nA classroom aide who worked 600 hours that school year would get no adjustment for the same purchases, because an eligible educator works at least 900.",
+          "followups": [
+            "What kinds of classroom costs count?",
+            "What if Dana's spouse also teaches?",
+            "Does the $450 face a 2% of AGI floor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.educator-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A deduction is not a refund of the purchase. In a 22% bracket, the full 2026 cap of $350 saves $77, so a teacher who spends $1,000 and takes the standard deduction still pays $923 of it. Asking the school to reimburse the supplies is worth far more than deducting them.\n\nFor the teacher who does itemize, the second layer is easy to overlook, because it did not exist before 2026. Someone who spent $1,500 and stopped at the cap would leave $1,150 off Schedule A.",
+          "followups": [
+            "How do I decide between itemizing and the standard deduction?",
+            "What other employee expenses can be itemized?",
+            "Does computer equipment count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.educator-expenses.card-plain": 1,
+        "reg-adjustments-and-deductions.educator-expenses.card-example": 1,
+        "reg-adjustments-and-deductions.educator-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.student-loan-interest-cap",
+      "hash": "ca1d5abcd1c3",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest on personal debt is normally your own problem. Student loans are one of the exceptions: up to $2,500 of interest a year comes off income, and you do not have to itemize to get it.\n\nThe $2,500 is a ceiling, not a flat amount. If you paid $900, you deduct $900.\n\nThe benefit fades as income rises. Two groups are shut out completely: married people who file separately, and anyone who can be claimed as a dependent. For the second group, someone else is treated as supporting them.",
+          "followups": [
+            "What makes a loan a qualified education loan?",
+            "What if I paid more than $2,500 of interest?",
+            "Does this deduction lower AGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan and Alex are married. Each paid interest on their own student loans this year: $1,300 for Jordan and $900 for Alex. Their income is below the phase-out range.\n\n- **Joint return:** $1,300 + $900 = $2,200, which is under $2,500, so all of it is an adjustment to income.\n- **Separate returns:** neither may deduct anything.\n\nNow suppose Jordan's younger brother can be claimed as a dependent by their parents. If he paid $400 of interest, he gets no deduction, whatever his income is.",
+          "followups": [
+            "What if their interest came to $3,000?",
+            "What happens inside the phase-out range?",
+            "What else do they lose by filing separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a borrower in a 22% bracket, the full $2,500 is worth $550 a year, and it repeats for as long as the loan runs. It is often missed by people who take the standard deduction and assume that interest is only for those who itemize.\n\nCouples who file separately, sometimes to keep a loan payment low, give it up entirely, so the $550 belongs in that comparison. A recent graduate should also check whether a parent can still claim them that year. If so, deducting the interest leads to a corrected return.",
+          "followups": [
+            "When can a graduate still be a dependent?",
+            "Which other interest can an individual deduct?",
+            "Which other benefits end when filing separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.student-loan-interest-cap.card-plain": 1,
+        "reg-adjustments-and-deductions.student-loan-interest-cap.card-example": 1,
+        "reg-adjustments-and-deductions.student-loan-interest-cap.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.hsa-nonqualified-distribution",
+      "hash": "8def526aa82a",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.hsa-nonqualified-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An HSA is a bargain with the government. You put money in without paying tax on it, and in return you use it for medical care. Keep your side, and the money is never taxed.\n\nA vacation breaks the bargain. The tax you skipped comes due, because the withdrawal is now income. On top of that, there is a 20% charge for breaking the deal.\n\nAt 65 the charge goes away. From then on, money spent on something else is simply taxed as income, much like a withdrawal from a traditional IRA.",
+          "followups": [
+            "What counts as a qualified medical expense?",
+            "Who can contribute to an HSA?",
+            "How much can I put in each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.hsa-nonqualified-distribution.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, 45 and in a 22% bracket, takes $3,000 from an HSA. Of that, $1,800 pays for a dental crown and $1,200 for a television.\n\n- The $1,800 is a qualified medical expense, so it is tax free.\n- The $1,200 is income: 22% × $1,200 = $264.\n- It also carries the additional tax: 20% × $1,200 = $240.\n\nSo the television costs an extra $264 + $240 = **$504**. At age 66, Ava would owe only the $264.",
+          "followups": [
+            "Do gym memberships qualify?",
+            "What if Ava pays the crown bill next year?",
+            "Can she still contribute to the HSA this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.hsa-nonqualified-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using an HSA as a spending account is expensive. In a 22% bracket, taking $5,000 for a trip costs $1,100 of income tax and $1,000 of additional tax, so $5,000 out of the account buys only $2,900 of vacation. The money is also no longer there for the next hospital bill.\n\nRecords decide the borderline cases. The account does not track what a withdrawal paid for, so the owner has to. Without receipts, a real medical expense can be treated like a vacation, tax and all.",
+          "followups": [
+            "What happens to the account after age 65?",
+            "Are employer contributions taxed when withdrawn?",
+            "Do over-the-counter medicines count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.hsa-nonqualified-distribution.card-plain": 1,
+        "reg-adjustments-and-deductions.hsa-nonqualified-distribution.card-example": 1,
+        "reg-adjustments-and-deductions.hsa-nonqualified-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.hsa-testing-period",
+      "hash": "cc4ae3ddcdc3",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.hsa-testing-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally you earn the HSA limit a month at a time. Covered for three months, you get three twelfths of it.\n\nThe last-month rule is an advance. If you are eligible on December 1, the law acts as if you were eligible all year and lets you put in the full amount. In return, you promise to stay eligible through the end of next year.\n\nIf you break the promise, the advance is taken back. The part you had not earned month by month becomes income, with a 10% charge added.",
+          "followups": [
+            "What makes someone eligible for an HSA?",
+            "What if I lose coverage because of a disability?",
+            "Which year is the extra amount taxed in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.hsa-testing-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the annual limit is $4,800. Kai, 38, starts self-only high-deductible coverage on September 1, Year 1, and so is eligible for four months. Month by month, the limit is 4/12 × $4,800 = $1,600. Because Kai is eligible on December 1, the last-month rule allows the full $4,800.\n\nKai contributes $4,800, then switches to a traditional plan in June of Year 2. That is inside the testing period.\n\nThe extra $4,800 - $1,600 = **$3,200** goes into Kai's Year 2 income, with an additional tax of 10% × $3,200 = **$320**.",
+          "followups": [
+            "What if Kai had contributed only $1,600?",
+            "When does Kai's testing period end?",
+            "How do employer contributions affect the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.hsa-testing-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cost shows up a year late, when nobody is thinking about it. A person takes the full contribution in December, changes jobs in the spring, and joins an ordinary health plan. If $3,000 of the contribution depended on the rule, then in a 22% bracket next year's return owes $660 of tax and $300 of additional tax.\n\nA better plan at a new employer is no excuse. Only death or disability is. Someone who expects to change coverage soon, or to enroll in Medicare, is safer with the month-by-month amount.",
+          "followups": [
+            "How does Medicare enrollment affect HSA eligibility?",
+            "How is the monthly limit worked out?",
+            "Is the catch-up contribution prorated too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.hsa-testing-period.card-plain": 1,
+        "reg-adjustments-and-deductions.hsa-testing-period.card-example": 1,
+        "reg-adjustments-and-deductions.hsa-testing-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.moving-expenses",
+      "hash": "7be2314b0538",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.moving-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Years ago, almost anyone who moved for a job could deduct the cost. That is over, and for good. A move for work is now a personal expense, like the furniture you buy when you arrive.\n\nWhat is left is for people who are told to move and cannot say no. Service members go where their orders send them, and some intelligence employees must relocate as part of the job. For them, a move is closer to a cost of serving than to a choice.",
+          "followups": [
+            "Which moving costs count for a service member?",
+            "What if my employer pays for my move?",
+            "Is this deduction above or below AGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.moving-expenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam is on active duty and moves under orders for a permanent change of station. Sam pays movers $4,000, spends $600 on lodging along the way, and $300 on meals, with no reimbursement. The deductible amount is $4,000 + $600 = **$4,600**, an adjustment to income. Meals are left out.\n\nBen moves the same distance to take a job at Polar Inc. and pays the same bills. Ben deducts **nothing**. If Polar pays Ben back, the reimbursement is taxable pay.",
+          "followups": [
+            "Must Sam itemize to deduct the move?",
+            "What if the military reimbursed Sam?",
+            "What if Ben worked for an intelligence agency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.moving-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person who feels this is the employee whose company \"covers the move.\" A $10,000 relocation payment is taxable pay. In a 22% bracket, that is $2,200 of income tax plus $765 of Social Security and Medicare tax, so only $7,035 reaches the moving company. Someone who knows this can ask the employer to pay enough to cover the tax too.\n\nFor a service member, the risk is the reverse: hearing that \"moving expenses are gone\" and leaving a real deduction off the return.",
+          "followups": [
+            "When did the deduction end for everyone else?",
+            "Do travel costs to the new home count?",
+            "What other job costs can employees not deduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.moving-expenses.card-plain": 1,
+        "reg-adjustments-and-deductions.moving-expenses.card-example": 1,
+        "reg-adjustments-and-deductions.moving-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.alimony-instrument-date",
+      "hash": "5758fccc24a7",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.alimony-instrument-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two systems exist side by side, and the date on the divorce papers says which one a couple is in.\n\nUnder the old one, alimony moved income from one person to the other. The payor subtracted it, and the payee paid the tax. Under the new one, the tax law ignores the payment. The payor uses money that has already been taxed, and the payee receives it free of tax, like a gift.\n\nWhen the checks are written makes no difference. A payment made this year under a 2015 decree still follows the old system.",
+          "followups": [
+            "What conditions must old-style alimony meet?",
+            "How is child support treated?",
+            "Does a modified decree switch systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.alimony-instrument-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex and Riley each pay a former spouse $24,000 a year.\n\n- **Alex's decree is from 2016.** Alex deducts $24,000 as an adjustment, and the former spouse reports $24,000 of income.\n- **Riley's decree is from 2021.** Riley deducts nothing, and the former spouse reports nothing.\n\nLater, a court changes Alex's payment to $20,000. If the order changes only the amount, the old rules continue, for $20,000. If it says that the new rules apply, Alex loses the deduction and the former spouse stops paying tax on the money.",
+          "followups": [
+            "What if part of Alex's payment is child support?",
+            "What if they still live in the same house?",
+            "Must the payment end when the payee dies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.alimony-instrument-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On $24,000 a year, a payor in a 32% bracket saves $7,680 under the old rules, while a payee in a 12% bracket pays $2,880. Get the date wrong and one of them files a return that is off by thousands.\n\nThe two returns also check each other. If the payor deducts the money and the payee leaves it out, one of them hears from the IRS.\n\nThe wording of a modification deserves care as well. A single sentence that adopts the new rules ends the deduction for good, and it may slip in while everyone is arguing about the amount.",
+          "followups": [
+            "Can the couple choose which rules apply?",
+            "What payments never count as alimony?",
+            "Does alimony lower AGI for the payor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.alimony-instrument-date.card-plain": 1,
+        "reg-adjustments-and-deductions.alimony-instrument-date.card-example": 1,
+        "reg-adjustments-and-deductions.alimony-instrument-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.child-support-in-alimony",
+      "hash": "f531ee2fe3e8",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Child support is money for raising a child, and a parent gets no deduction for that. Alimony under a 2015 decree is deductible. So the couple has a reason to call everything alimony.\n\nThe law looks past the label and watches what the payment does. This one falls by $800 when the child turns 18. Money that stops because a child grows up was for the child all along, so $800 of every payment is child support from the first month. Only the $1,700 that continues is really for the former spouse.",
+          "followups": [
+            "Why does the 2015 date matter?",
+            "What if the decree were from 2020?",
+            "What does the former spouse report as income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the date.** The decree is from 2015, before 2019, so true alimony is deductible by Boris.\n2. **Find the drop tied to the child.** The payment falls when the child turns 18: $2,500 - $1,700 = $800. That part is child support.\n3. **Take it out of every payment,** not only the later ones: $2,500 - $800 = **$1,700** a month of alimony.\n\nOver a year before the drop, Boris deducts 12 × $1,700 = $20,400, and the former spouse includes the same amount in income.\n\nThe usual slip is to deduct the full $2,500 until the birthday. The $800 was never alimony.",
+          "followups": [
+            "What changes after the child turns 18?",
+            "What if the payment never dropped?",
+            "Does Boris have to itemize to deduct this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A deduction of all $2,500 overstates alimony by 12 × $800 = $9,600 a year. In a 24% bracket, that is $2,304 of tax for Boris to pay back for each year, with interest.\n\nThe former spouse can be hurt as well. Told that the whole payment is alimony, that parent may report $9,600 a year too much and pay tax on money meant for the child. Reading the decree for a payment that steps down catches both errors, and nobody will see it from the amount of the check.",
+          "followups": [
+            "What makes a payment qualify as alimony?",
+            "Can the decree label a payment as not alimony?",
+            "Is child support ever income to anyone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.child-support-in-alimony.card-plain": 1,
+        "reg-adjustments-and-deductions.child-support-in-alimony.card-steps": 1,
+        "reg-adjustments-and-deductions.child-support-in-alimony.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.ira-types",
+      "hash": "534917d0b57b",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.ira-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow each dollar and ask when it gets taxed.\n\nWith a deductible contribution, you skip the tax going in, so everything is taxed coming out. With a nondeductible one, you already paid tax on what you put in. That part comes back free, and only the growth is taxed.\n\nA Roth works the other way around: tax first, and then, if the rules for a qualified distribution are met, neither your money nor its growth is taxed again. The choice is mostly about when you pay, now or in retirement.",
+          "followups": [
+            "When can I deduct a traditional contribution?",
+            "Do the two kinds share one annual limit?",
+            "Can high earners contribute to a Roth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Over the years, Mira puts $20,000 into an IRA, and it grows to $30,000. In retirement, Mira takes all of it out.\n\n| IRA | Taxed on the way out |\n|---|---:|\n| Traditional, deductible | $30,000 |\n| Traditional, nondeductible | $10,000 |\n| Roth, qualified distribution | $0 |\n\nIn the second case, the $20,000 is Mira's basis, because it was taxed before it went in. In the first, Mira deducted the $20,000 along the way, so there is no basis to recover.",
+          "followups": [
+            "What did Mira save in tax with the deductible IRA?",
+            "What if some contributions were deductible and some not?",
+            "Is the growth taxed as capital gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The danger is paying tax twice. Someone who makes nondeductible contributions for years and keeps no record of them has nothing to show at retirement, and every withdrawal looks fully taxable. With $20,000 of forgotten basis in a 22% bracket, that is $4,400 of tax on money that was already taxed.\n\nThe opposite mistake is deducting a Roth contribution. It never reduces this year's income, and the IRS takes the deduction back. The saver gave up the deduction in exchange for tax-free withdrawals and cannot have both.",
+          "followups": [
+            "How does a contribution create basis?",
+            "What happens to excess IRA contributions?",
+            "Can a nonworking spouse have an IRA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.ira-types.card-plain": 1,
+        "reg-adjustments-and-deductions.ira-types.card-example": 1,
+        "reg-adjustments-and-deductions.ira-types.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.ira-active-participant",
+      "hash": "81cd8858b404",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.ira-active-participant.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The deduction was designed for people whose job does not offer a retirement plan. If neither spouse has one at work, there is nothing to test: contribute, and deduct it all, even on a very high income.\n\nOnce a workplace plan covers either spouse, the household already has one tax break for retirement. The law then looks at income, and shrinks the second break as income rises.\n\nLosing the deduction does not mean losing the IRA. The contribution can still go in. It is just made with taxed money, which creates basis.",
+          "followups": [
+            "What happens inside the phase-out range?",
+            "What happens to a nondeductible contribution later?",
+            "Does MAGI limit Roth contributions too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-active-participant.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Dana are both single, and each earns $300,000 and puts $7,000 into a traditional IRA, which is within the annual limit.\n\n- **Ben** works for Cub Co., which has no retirement plan. Ben is not an active participant, so the full **$7,000** is deductible, and the $300,000 does not matter.\n- **Dana** takes part in the 401(k) at Panda Industries, and $300,000 is above the phase-out range. Dana deducts **nothing**. The $7,000 stays in the IRA as a nondeductible contribution and gives Dana basis.",
+          "followups": [
+            "What if Dana earned only $50,000?",
+            "What if Ben married an active participant?",
+            "Would a Roth IRA have been open to Dana?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-active-participant.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two people get this wrong. One has a 401(k) at work and a good salary, deducts $7,000 for an IRA anyway, and in a 24% bracket owes $1,680 back with interest. The other earns even more, has no plan at work, and skips the deduction because \"high earners can't take it.\"\n\nThe spouse is the detail that gets lost. A freelancer with no plan can still face the income test because of a husband's or wife's coverage at work, so the preparer has to ask about both.",
+          "followups": [
+            "Why keep a record of nondeductible contributions?",
+            "What retirement plans can a freelancer use?",
+            "Is there an income limit when neither has a plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.ira-active-participant.card-plain": 1,
+        "reg-adjustments-and-deductions.ira-active-participant.card-example": 1,
+        "reg-adjustments-and-deductions.ira-active-participant.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.ira-contribution-deadline",
+      "hash": "0654293bd074",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.ira-contribution-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You get a few extra months to fund last year's IRA. The window stays open into the new year and closes on the day the return is first due.\n\nAn extension gives you more time to finish the paperwork, and nothing else. It does not move the closing date for the contribution, just as it does not move the date the tax must be paid.\n\nMoney that goes in after that date still can be an IRA contribution. It just belongs to the new year.",
+          "followups": [
+            "How does the custodian know which year I mean?",
+            "What if I contribute more than the limit?",
+            "Is the deadline for removing an excess the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-contribution-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai extends the Year 1 return to October 15, Year 2, and is not covered by a plan at work. Kai makes two contributions to a traditional IRA in Year 2:\n\n- **March 20, $5,000,** marked for Year 1. It is before April 15, so Kai deducts it on the Year 1 return.\n- **June 1, $2,000,** also meant for Year 1. It is too late. The $2,000 counts for Year 2, even though the Year 1 return has not been filed yet.\n\nThe Year 1 return, filed in September, deducts **$5,000**.",
+          "followups": [
+            "What is Kai's remaining limit for Year 2?",
+            "What if Kai had been an active participant?",
+            "Could Kai have marked the March money for Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-contribution-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each year's IRA room disappears when the date passes. Someone who waits until summer because the return is on extension loses it for good, and in a 22% bracket a missed $7,000 deduction is $1,540 of tax.\n\nA late contribution can cause a second problem. It counts toward the new year, and if the saver then makes the usual full contribution for that year as well, the total goes over the limit and the 6% excise tax begins. Preparers with clients on extension should bring up the IRA before April 15, not when the return is finished.",
+          "followups": [
+            "How does the 6% excise tax work?",
+            "When must an excess be withdrawn?",
+            "Do Roth contributions follow the same deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.ira-contribution-deadline.card-plain": 1,
+        "reg-adjustments-and-deductions.ira-contribution-deadline.card-example": 1,
+        "reg-adjustments-and-deductions.ira-contribution-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.ira-excess-contribution",
+      "hash": "563936877253",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.ira-excess-contribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An IRA is a tax shelter with a size limit. Money above the limit is not supposed to be there, so the law charges 6% of it for every year it stays.\n\nSix percent sounds mild, but it is not a single fine. It comes back each December 31 until the extra money leaves.\n\nThere is a free way out. If you take out the excess and whatever it earned by the due date of your return, and here an extension does help, no charge applies. You just pay ordinary tax on the earnings.",
+          "followups": [
+            "What makes a contribution excessive?",
+            "Does the limit apply to each account?",
+            "Which IRA holds the excess if I use both kinds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-excess-contribution.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, 22, earns $4,000 from a part-time job and puts $6,000 into an IRA. The annual limit is higher than that, but a contribution cannot exceed the year's compensation, so $2,000 is excess.\n\n- **Left in:** Riley owes 6% × $2,000 = **$120** for this year, and $120 more for each later year in which it is still there.\n- **Taken out in time:** Riley withdraws the $2,000 and the $50 it earned before the return is due. There is no excise tax, and the $50 is taxable income.",
+          "followups": [
+            "Can Riley deduct the other $4,000?",
+            "What if Riley were married to someone with wages?",
+            "Does an extension give Riley more time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.ira-excess-contribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is a small leak that nobody hears. A saver who puts $1,500 too much into an IRA and does not notice for five years owes $90 a year, or $450, for money that earned no deduction either.\n\nIt happens to careful people. One contributes at two banks, not knowing that the limit is for the person and not the account. Another makes a Roth contribution in January and then has income too high to be allowed one. Checking the total before the return is due, while it can still be fixed for nothing, is what saves the money.",
+          "followups": [
+            "Can high income make a Roth contribution an excess?",
+            "Are the withdrawn earnings taxed?",
+            "How do traditional and Roth contributions share the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.ira-excess-contribution.card-plain": 1,
+        "reg-adjustments-and-deductions.ira-excess-contribution.card-example": 1,
+        "reg-adjustments-and-deductions.ira-excess-contribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.self-employed-adjustments",
+      "hash": "1a41087c369c",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.self-employed-adjustments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An employer pays for things that never show up as taxable pay: half of the Social Security and Medicare tax, part of the health insurance, and money put into a retirement plan. Someone who works for themselves has to pay for all of that alone.\n\nThese three adjustments put the two on roughly equal footing. Each one lets the self-employed person take off income what an employer would have covered tax free.\n\nThat is also why the insurance deduction stops in any month when a subsidized employer plan was available. That month, there was no gap to fill.",
+          "followups": [
+            "How is self-employment tax computed?",
+            "Do these deductions lower self-employment tax?",
+            "What limits the health insurance deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.self-employed-adjustments.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is a freelance designer with $60,000 of net income and self-employment tax of $8,478. Morgan pays $800 a month for health insurance and puts $5,000 into a SEP. From July on, Morgan could have joined a subsidized plan at a spouse's job but did not.\n\n- Half of the tax: $8,478 ÷ 2 = $4,239\n- Premiums for January through June only: 6 × $800 = $4,800\n- SEP contribution: $5,000\n\nThe adjustments total $4,239 + $4,800 + $5,000 = **$14,039**. The July to December premiums are left out, because Morgan was *eligible* for the other plan.",
+          "followups": [
+            "How much could Morgan have put into the SEP?",
+            "What if the business had earned only $3,000?",
+            "Can the other premiums be a medical expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.self-employed-adjustments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forgetting half of the self-employment tax is an easy way to overpay. On $8,000 of that tax, the missing $4,000 deduction costs $880 in a 22% bracket, every year.\n\nThe insurance tends to be put in the wrong place. Listed as a medical expense on Schedule A, it runs into the 7.5% floor and may save nothing. Subtracted as a business expense, it lowers self-employment tax too, which the law does not allow. As an adjustment, a $9,600 premium comes off income in full, whether or not the owner itemizes.",
+          "followups": [
+            "Does the deduction cover a spouse and dependents?",
+            "What retirement contributions can a self-employed person deduct?",
+            "Why must half the tax come off before the SEP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.self-employed-adjustments.card-plain": 1,
+        "reg-adjustments-and-deductions.self-employed-adjustments.card-example": 1,
+        "reg-adjustments-and-deductions.self-employed-adjustments.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.sep-self-employed-owner",
+      "hash": "683147166c64",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.sep-self-employed-owner.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture an employer who pays a worker $100 and adds 25% to the SEP. The total cost is $125: $100 of pay, and $25 on top.\n\nA self-employed owner has no one adding money on top. The pay and the contribution come out of the same $125 of profit. Put in $25, and $100 is left as pay, so the contribution is 25% of the pay but only 20% of the profit you started with, since $25 ÷ $125 = 20%.\n\nIt is the same limit, measured from a different starting point.",
+          "followups": [
+            "Why subtract half of self-employment tax first?",
+            "What rate applies to the owner's employees?",
+            "Is there a dollar limit too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.sep-self-employed-owner.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's business earns $100,000 of net profit, and the deduction for half of self-employment tax is $7,065.\n\n1. Net earnings: $100,000 - $7,065 = $92,935\n2. Maximum SEP contribution: 20% × $92,935 = **$18,587**\n\nTo see that this is really the 25% limit, take the contribution away from the base: $92,935 - $18,587 = $74,348 is left as Kai's compensation, and 25% × $74,348 = $18,587.",
+          "followups": [
+            "What if Kai used 25% of the full profit?",
+            "How was the $7,065 worked out?",
+            "Where on the return is the contribution deducted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.sep-self-employed-owner.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who applies 25% to $100,000 of profit puts in $25,000, when the most allowed is $18,587. The extra $6,413 is not deductible, so in a 24% bracket $1,539 of the expected tax saving disappears, and the plan now holds money that should not be in it.\n\nThe error is natural, because the SEP limit is nearly always quoted as 25%. A second one is quieter: using 20% but forgetting to take off half of the self-employment tax first. On the same profit, that gives $20,000, still $1,413 too much.",
+          "followups": [
+            "Can a self-employed person use a solo 401(k) instead?",
+            "What other adjustments can the owner take?",
+            "Does the contribution reduce self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.sep-self-employed-owner.card-plain": 1,
+        "reg-adjustments-and-deductions.sep-self-employed-owner.card-example": 1,
+        "reg-adjustments-and-deductions.sep-self-employed-owner.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.dependent-standard-deduction",
+      "hash": "f2e0c07262bc",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.dependent-standard-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dependent does not get the full standard deduction just for existing. If they did, parents could put investments in a child's name and let the income escape tax.\n\nSo the law asks where the money came from. Money the child worked for is protected, dollar for dollar, plus a little extra. Money that came from savings or stocks gets only the small floor.\n\nHere the $4,000 of wages earns $4,450 of protection. The $2,000 of interest earns none of its own.",
+          "followups": [
+            "What if the dependent had no wages at all?",
+            "What if the wages were $30,000?",
+            "Does self-employment income count as earned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.dependent-standard-deduction.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the earned income.** Only the $4,000 of wages counts, not the interest.\n2. **Add the extra amount:** $4,000 + $450 = $4,450.\n3. **Compare with the floor.** $4,450 is more than $1,350, so use $4,450.\n4. **Check the ceiling.** The result cannot exceed the regular standard deduction, which is far higher ($16,100 for a single filer in 2026). The answer is **$4,450**.\n\nIncome is $6,000 in all, so $6,000 - $4,450 = $1,550 is taxed. Adding the interest at step 1 is the mistake to avoid: it gives $6,450 and wrongly wipes out the tax.",
+          "followups": [
+            "What if the dependent earned only $500?",
+            "Who files the return, the child or the parent?",
+            "What if the dependent is blind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.dependent-standard-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take a dependent with $6,000 of dividends and no job. The deduction is only the $1,350 floor, so $4,650 is taxable, and a family that expected the full amount to cover it finds that a return and a payment are due.\n\nThe usual way this goes wrong is a checkbox. A student does their own return, skips \"someone can claim you as a dependent,\" and the software gives them the whole standard deduction. The refund comes, and months later so does a notice asking for part of it back.",
+          "followups": [
+            "When can a working student be claimed as a dependent?",
+            "What counts as earned income here?",
+            "Does it matter if the parent does not claim them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.dependent-standard-deduction.card-plain": 1,
+        "reg-adjustments-and-deductions.dependent-standard-deduction.card-steps": 1,
+        "reg-adjustments-and-deductions.dependent-standard-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.additional-standard-deduction",
+      "hash": "4c66c4883109",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.additional-standard-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of a tally sheet with two columns, one for being 65 or older and one for being blind, and a row for each spouse. Every box that applies adds one extra amount to the standard deduction.\n\nThis couple ticks three boxes: both are 65, and one is blind. Nobody has to choose between age and blindness, and one spouse's boxes do not use up the other's. A couple can tick up to four.\n\nChildren and other dependents have no row. Only the taxpayers themselves count.",
+          "followups": [
+            "How much is each additional amount?",
+            "Is the amount different for a single person?",
+            "Is this the same as the senior deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.additional-standard-deduction.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben is single, 70 years old, and blind. Both conditions apply, so Ben adds two amounts. Unmarried taxpayers use a larger amount than married ones: $2,050 each for 2026.\n\n$16,100 + (2 × $2,050) = **$20,200**\n\nIf Ben could see and did not turn 65 until next March, there would be no extra amount for 2026, because neither condition applies yet.\n\nIf Ben itemizes, the extra amounts are gone too. They are part of the standard deduction and cannot be added to Schedule A.",
+          "followups": [
+            "What if Ben were married?",
+            "Can Ben also claim the senior deduction?",
+            "How should Ben decide whether to itemize?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.additional-standard-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Older people on fixed incomes are the ones who lose when a box is missed. With the 2026 amount of $1,650 for each condition of a married person, three boxes are worth $4,950 of deduction. In a 12% bracket that is $594, enough to notice in a retired couple's budget.\n\nAge is seldom missed, since the birth date is on the return. Blindness has to be marked, and no one asks. The extra amounts also change the choice to itemize: a couple with $34,000 of itemized deductions would do better with $32,200 + $4,950 = $37,150.",
+          "followups": [
+            "Who cannot use the standard deduction at all?",
+            "What is the most a couple can add?",
+            "Do dependents get the additional amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.additional-standard-deduction.card-plain": 1,
+        "reg-adjustments-and-deductions.additional-standard-deduction.card-example": 1,
+        "reg-adjustments-and-deductions.additional-standard-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.no-standard-deduction",
+      "hash": "6d03ab46cd26",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.no-standard-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The standard deduction is a shortcut: a flat amount for a full year of ordinary life in the United States, so that people need not keep every receipt. In three cases, the shortcut would give too much.\n\nA separate filer whose spouse itemizes would let the couple have both methods. A nonresident alien is taxed here on only part of their income, so a full deduction does not fit. And someone filing for a few months, because they changed their tax year, has not lived a whole year to deduct for.\n\nEach of them can still itemize what the law allows them.",
+          "followups": [
+            "What if both separate filers want the standard deduction?",
+            "Does a dependent get a standard deduction?",
+            "What is a short-year return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.no-standard-deduction.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai is a citizen of another country and a nonresident alien all year. Kai spends four months working for Koala Co. in the United States and earns $20,000. Suppose the standard deduction is $16,000.\n\nKai cannot use it. Only the itemized deductions open to a nonresident come off the $20,000, and if there are $800 of those, $19,200 is taxable.\n\nA coworker with the same pay who is a U.S. resident takes the $16,000 and is taxed on $4,000. Same work and same wages, but the residence of the person changes what is taxed.",
+          "followups": [
+            "What if Kai is married to a U.S. citizen?",
+            "What kinds of deductions can be itemized?",
+            "Would the resident coworker be better off itemizing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.no-standard-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a standard deduction, tax starts near the first dollar. At the 2026 amount for a single or separate filer, another $16,100 is taxable, or $1,932 in a 12% bracket.\n\nThe people affected rarely expect it. A foreign worker uses ordinary tax software, which fills in the deduction. A separated spouse does not know that the other one itemized. In both cases the refund is too large, and part of it has to be paid back with interest. Two questions prevent it: \"Were you a U.S. resident?\" and \"Is your spouse itemizing?\"",
+          "followups": [
+            "How do the itemizing rules work for separate filers?",
+            "What if the spouses file jointly instead?",
+            "How large is the standard deduction for each status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.no-standard-deduction.card-plain": 1,
+        "reg-adjustments-and-deductions.no-standard-deduction.card-example": 1,
+        "reg-adjustments-and-deductions.no-standard-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.eliminated-itemized-deductions",
+      "hash": "d3c318cabc8b",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There used to be a drawer on Schedule A for small job and investing costs: a salesperson's own travel, union dues, an investor's adviser. Only the part above 2% of AGI ever counted. Congress has now closed the drawer for good.\n\nThe costs are still real, and they still help someone earn taxable income. The law simply gives an individual nothing back for them. An employee's remedy is to ask the employer to pay, since a business can deduct its travel. Teachers kept a narrow exception for classroom supplies.",
+          "followups": [
+            "What can an educator still deduct?",
+            "Can a self-employed person deduct the same travel?",
+            "Are advisory fees counted in net investment income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava works in sales for Polar Inc. and itemizes. Ava pays $1,500 of travel that Polar does not reimburse, and $800 to an investment adviser.\n\nItemized deduction for the two: **$0**. Neither is reduced by a floor first. They are simply not deductible.\n\nNow suppose Ava were an independent sales agent with the same trips. The $1,500 would be a business expense and would reduce business income in full. The $800 would still give nothing, because it belongs to Ava's personal investing.",
+          "followups": [
+            "Which itemized deductions are left?",
+            "What if Polar had reimbursed the travel?",
+            "What if Ava were a teacher buying supplies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The employee carries the whole cost. Someone in a 22% bracket who spends $1,500 on work travel and expects $330 back in April gets nothing, so the time to raise the subject is before the trip, with the employer.\n\nPeople who remember the old rule, or read an old article, still bring these receipts to their preparer. A preparer who lists them anyway creates a deduction that will be denied. The better service is to say so, and to suggest asking for a reimbursement policy at work.",
+          "followups": [
+            "Were these deductions ever fully allowed?",
+            "What job costs can active-duty military deduct?",
+            "Which itemized deductions still have an AGI floor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-plain": 1,
+        "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-example": 1,
+        "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.medical-expense-floor",
+      "hash": "a20ffbfc539c",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.medical-expense-floor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law expects everyone to handle ordinary medical costs alone and steps in only when they are heavy for that person's income. The dividing line is 7.5% of AGI. For someone with $60,000, the first $4,500 of the year is their own affair, and only what goes over it is deductible.\n\nWhich year a bill belongs to is a separate question, with a simple answer: the year you paid it. The Year 1 care was paid for in Year 2, so it joins the Year 2 pile and helps get over the line.",
+          "followups": [
+            "Which costs count as medical?",
+            "What if insurance pays part of the bill?",
+            "Whose medical bills may I include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.medical-expense-floor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Gather what was paid in Year 2.** All $7,000 was, including the $2,000 for care given in Year 1. The date of the care does not matter.\n2. **Find the floor:** $60,000 × 7.5% = $4,500.\n3. **Take the part above it:** $7,000 - $4,500 = **$2,500**.\n\nThe deduction goes on Schedule A, so it helps only because this taxpayer itemizes.\n\nThe usual slip is to leave out the Year 1 care. That gives $5,000 - $4,500 = $500, and because the Year 1 return cannot take a bill that was not paid that year, the $2,000 would never be deducted at all.",
+          "followups": [
+            "What if AGI had been $100,000?",
+            "What if the taxpayer had paid everything in Year 1?",
+            "Can a spouse's bills be added?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.medical-expense-floor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With a $4,500 floor, a family can pay $4,000 of bills in each of two years and deduct none of it, because each year is measured alone. So the year of payment decides whether a cost counts at all.\n\nGetting the year wrong loses the deduction from both returns. Here the $2,000 paid in Year 2 is worth $440 in a 22% bracket. Put it on the Year 1 return, where it does not belong, and it can be denied there while Year 2 goes by without it. Payment dates, not the dates on the doctor's statement, are what to look for.",
+          "followups": [
+            "How do adjustments to income change the floor?",
+            "Does filing separately lower the floor?",
+            "What records should I keep for medical costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.medical-expense-floor.card-plain": 1,
+        "reg-adjustments-and-deductions.medical-expense-floor.card-steps": 1,
+        "reg-adjustments-and-deductions.medical-expense-floor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.medical-expenses-sorted",
+      "hash": "82a051af2ce7",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.medical-expenses-sorted.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The line runs between treating a condition and looking after yourself in general. Insulin keeps a person with diabetes alive. A nursing home provides care. A gym is good for you, and a cosmetic procedure may make you happier, but neither treats an illness.\n\nMedicine you can buy without a prescription is shut out, with insulin as the one exception.\n\nSurgery on the face can fall on either side. Repairing damage from an accident, a disease, or a birth defect is medical. Changing a healthy nose is not.",
+          "followups": [
+            "Are long-term care insurance premiums medical?",
+            "Does travel to the doctor count?",
+            "Are premiums through my employer deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.medical-expenses-sorted.card-example.v1",
+          "preset": "card-example",
+          "text": "In one year, Riley pays $600 for prescription drugs, $3,000 in after-tax premiums for health insurance, $500 for a gym, $120 for cold medicine at a drugstore, and $900 for surgery to repair a scar from a car accident.\n\nMedical expenses are $600 + $3,000 + $900 = **$4,500**. The gym and the cold medicine are out. The scar surgery counts, because it corrects a deformity from an accident.\n\nIf Riley's AGI is $50,000, the floor is $3,750, so $4,500 - $3,750 = **$750** is deductible.",
+          "followups": [
+            "What if the premiums came out of pay before tax?",
+            "What if a doctor told Riley to join the gym?",
+            "Can Riley deduct a parent's medical bills?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.medical-expenses-sorted.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting well matters most for the large items. A couple with AGI of $80,000 who pay $60,000 for a spouse's medical care in a nursing home have a floor of $6,000, so $54,000 is deductible. Families often do not know that this counts, and they may be spending their savings to pay for it.\n\nThe small items work the other way. Gym dues, vitamins, and drugstore remedies add little, but they are the first thing an examiner strikes out, and they make the rest of the list look careless.",
+          "followups": [
+            "How is transportation to a hospital treated?",
+            "How is the 7.5% floor applied?",
+            "Can HSA money pay for these costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.medical-expenses-sorted.card-plain": 1,
+        "reg-adjustments-and-deductions.medical-expenses-sorted.card-example": 1,
+        "reg-adjustments-and-deductions.medical-expenses-sorted.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.medical-home-improvement",
+      "hash": "253751ac7d91",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money you spend on your house can be spent in two senses. Part of it may stay with you, because the house is now worth more. The rest is truly gone.\n\nThis elevator cost $12,000, but the home could now sell for $5,000 more. So $5,000 was not really spent on health. It was turned into house. The other $7,000 is the real price of the medical care.\n\nA grab bar or a ramp seldom raises what a buyer would pay, so all of its cost is gone, and all of it counts.",
+          "followups": [
+            "Do the running costs of the elevator count?",
+            "Who decides how much value was added?",
+            "What makes an improvement medical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Confirm the purpose.** The elevator was installed mainly for medical care, for a heart condition, so its cost can qualify.\n2. **Take out what the home gained:** $12,000 - $5,000 = **$7,000** of medical expense.\n3. **Apply the floor with the year's other medical costs.** If AGI were $60,000, the floor would be $60,000 × 7.5% = $4,500, and with no other bills, $7,000 - $4,500 = $2,500 would be deductible.\n\nThe usual slip is to treat the $5,000 increase as the expense, when it is the part that does not count. Another is to put $7,000 on Schedule A as the deduction and forget the floor.",
+          "followups": [
+            "What if the elevator added $12,000 of value?",
+            "Are electricity and repairs for it deductible?",
+            "Does an entrance ramp follow the same computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A homeowner who deducts the whole $12,000 claims $5,000 too much, and one who assumes that \"home improvements are not deductible\" gives up $7,000. Both answers are common.\n\nThe number that settles it is the increase in value, and it is hard to prove years later. An appraisal at the time of the work gives the owner something to show. Upkeep is worth remembering as well: even if the elevator had added its full cost to the home, the yearly service bill would still be a medical expense.",
+          "followups": [
+            "Which improvements usually add no value?",
+            "Do travel costs for treatment count?",
+            "What lodging costs count when I travel for care?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.medical-home-improvement.card-plain": 1,
+        "reg-adjustments-and-deductions.medical-home-improvement.card-steps": 1,
+        "reg-adjustments-and-deductions.medical-home-improvement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.deductible-taxes",
+      "hash": "5e308c45cc86",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.deductible-taxes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The federal government gives some relief for what you have already paid to your state, city, or county, whether they taxed your income, your purchases, or your property. It gives no relief for what you pay to the federal government itself, such as income tax or Social Security.\n\nIncome and sales tax come as a choice, because most people pay both and the law wants only one of them on the form.\n\nA fine is not a tax at all. It is a punishment, and a deduction would have other taxpayers share the cost.",
+          "followups": [
+            "How do I choose between income tax and sales tax?",
+            "Is there a limit on the total?",
+            "Is a property tax on my car deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.deductible-taxes.card-example.v1",
+          "preset": "card-example",
+          "text": "In one year, Kai pays $2,000 of state income tax, $2,600 of general sales tax (including the tax on a new car), $4,000 of property tax on a home, $5,000 of Social Security tax, and a $200 speeding fine.\n\nKai may use the income tax or the sales tax, and the sales tax is larger. The itemized deduction is $2,600 + $4,000 = **$6,600**, which is well under the SALT cap.\n\nThe Social Security tax and the fine are left out. Adding both income and sales tax would overstate the deduction by $2,000.",
+          "followups": [
+            "What if Kai lived in a state with no income tax?",
+            "What if the property were a rental house?",
+            "What happens if the total passes the cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.deductible-taxes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The sales tax choice matters most in states with no income tax. Residents who think \"SALT\" means income tax leave the line empty, although they paid sales tax all year, and a car or a boat can make it a large number.\n\nThe costly error in the other direction is payroll tax. On $80,000 of wages, an employee pays $6,120 of Social Security and Medicare tax, and it sits on the Form W-2 beside the state tax. Deducting it by mistake cuts tax by $1,346 in a 22% bracket, all of which has to go back.",
+          "followups": [
+            "Can foreign income taxes be deducted?",
+            "Are estate taxes ever deductible here?",
+            "Which year do I deduct a tax in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.deductible-taxes.card-plain": 1,
+        "reg-adjustments-and-deductions.deductible-taxes.card-example": 1,
+        "reg-adjustments-and-deductions.deductible-taxes.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.salt-cap-reach",
+      "hash": "7504deacd24a",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.salt-cap-reach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The cap is about personal life: the tax on your paycheck and on the home you live in. Congress decided to limit how much of that the federal return will absorb.\n\nTax paid to run a business is a different thing. It is a cost of earning income, like rent or wages, so it comes off that income directly and never touches the cap.\n\nThat is also why the entity-level election works. When a partnership pays the state tax itself, the tax is the partnership's expense, and the owner simply receives a smaller share of income.",
+          "followups": [
+            "How does the cap change at high income?",
+            "What happens to the cap after 2029?",
+            "Which taxes count toward the cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.salt-cap-reach.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2026, Jordan is single, with MAGI well below the point where the cap starts to fall. Jordan pays $30,000 of state income tax, $14,000 of property tax on a home, and $9,000 of property tax on a rental house.\n\n- **Personal taxes:** $30,000 + $14,000 = $44,000, limited to **$40,400** on Schedule A.\n- **Rental property tax:** all **$9,000** is deducted against the rent on Schedule E.\n\nOnly $3,600 is lost. Had all three been put on Schedule A, the total would be $53,000 and $12,600 would be lost.",
+          "followups": [
+            "What if Jordan filed as married filing separately?",
+            "Can the lost $3,600 be carried forward?",
+            "What if Jordan takes the standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.salt-cap-reach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Where a tax is written down decides whether it saves anything. A landlord already at the cap who lists $9,000 of rental property tax on Schedule A gets nothing for it. On Schedule E, in a 32% bracket, the same bill saves $2,880.\n\nFor the owner of an S corporation in a high-tax state, the stakes are larger. If the owner pays $60,000 of state tax on the company's income personally, no more than $40,400 counts. If the company elects to pay it, all $60,000 reduces income. An adviser who never mentions the election may cost the owner thousands every year.",
+          "followups": [
+            "What is a pass-through entity tax?",
+            "Does the cap apply to a sole proprietor's business taxes?",
+            "How might a state tax refund be taxed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.salt-cap-reach.card-plain": 1,
+        "reg-adjustments-and-deductions.salt-cap-reach.card-example": 1,
+        "reg-adjustments-and-deductions.salt-cap-reach.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.salt-cap-phase-down",
+      "hash": "965479698143",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.salt-cap-phase-down.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress raised the SALT cap but did not want the highest earners to get the whole increase. So above a certain income, the cap itself starts to shrink: every extra $100 of income takes $30 off it.\n\nThis couple is $30,000 past the line, so their cap is $9,000 smaller than everyone else's. They paid $48,000 of tax, but only as much as fits under the smaller cap can be deducted.\n\nThe shrinking stops at $10,000, the old cap. No one is worse off than under the earlier rule.",
+          "followups": [
+            "At what income does the cap reach $10,000?",
+            "Do single filers have the same threshold?",
+            "How do these amounts change after 2026?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.salt-cap-phase-down.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the income above the threshold:** $535,000 - $505,000 = $30,000.\n2. **Take 30% of it:** 30% × $30,000 = $9,000. That is how far the cap falls.\n3. **Find the couple's cap:** $40,400 - $9,000 = $31,400. It is above the $10,000 minimum, so it stands.\n4. **Compare with the taxes paid.** They paid $48,000, which is more than $31,400, so the deduction is **$31,400**.\n\nWatch what the $9,000 comes off: the cap, not the taxes paid. $48,000 - $9,000 = $39,000 looks reasonable because it is under $40,400, but it is $7,600 too much.",
+          "followups": [
+            "What if the couple had paid only $25,000?",
+            "What if their MAGI were $700,000?",
+            "How would this work on a separate return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.salt-cap-phase-down.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inside this range, income costs more than the tax bracket suggests. Suppose the couple is in a 32% bracket and earns another $1,000. They owe $320 on it, and their cap also falls by $300, which adds $96. The real cost is $416, or 41.6%.\n\nA couple who deduct the full $40,400 without checking their income claim $9,000 too much, and they owe $2,880 at that rate when it is corrected. The surprise usually comes in a year with a one-time gain, such as the sale of a business, that lifts MAGI past the line.",
+          "followups": [
+            "How does the cap change from year to year?",
+            "Does the pass-through entity tax avoid the phase-down?",
+            "Does the 37% bracket limit apply as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.salt-cap-phase-down.card-plain": 1,
+        "reg-adjustments-and-deductions.salt-cap-phase-down.card-steps": 1,
+        "reg-adjustments-and-deductions.salt-cap-phase-down.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.state-tax-year-paid",
+      "hash": "3bf755bb9512",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.state-tax-year-paid.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most people keep their taxes on a cash basis: a deduction belongs to the year the money leaves them. The label on the payment does not matter.\n\nMoney withheld from a paycheck in Year 1 is gone in Year 1, so all $4,000 counts then. The last $500 was meant for Year 1, but the check was written in January of Year 2, so it goes with Year 2's deductions.\n\nNothing is lost. The $500 simply lands on the next return.",
+          "followups": [
+            "What if the estimate had been paid on December 31?",
+            "Which year gets a balance due paid in April?",
+            "What if I get a state refund later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.state-tax-year-paid.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, who uses the cash method, makes these state income tax payments:\n\n- $5,000 withheld from Year 2 wages\n- $600 in January of Year 2, the last estimate for Year 1\n- $400 in April of Year 2, the balance due with the Year 1 return\n- $700 in January of Year 3, the last estimate for Year 2\n\nThe Year 2 deduction, before the cap, is $5,000 + $600 + $400 = **$6,000**. Two of those payments were for Year 1, but Dana paid them in Year 2. The $700 waits for the Year 3 return.",
+          "followups": [
+            "What if Dana is already at the SALT cap?",
+            "Does property tax follow the same rule?",
+            "Would sales tax be a better choice for Dana?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.state-tax-year-paid.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A January payment sits right at the edge of two returns, so it tends to be deducted twice or not at all. Counting it by the year it is for puts $500 on a Year 1 return where it does not belong. If the taxpayer then counts it again by payment date, both returns have it, and the first one has to be corrected.\n\nLeaving it off both is the quieter loss: $120 in a 24% bracket. A preparer avoids both by asking for the dates of the four estimates, not just the total for the year.",
+          "followups": [
+            "Which payments make up a year's state tax deduction?",
+            "Does paying early help if I am at the cap?",
+            "Could a state refund become taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.state-tax-year-paid.card-plain": 1,
+        "reg-adjustments-and-deductions.state-tax-year-paid.card-example": 1,
+        "reg-adjustments-and-deductions.state-tax-year-paid.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.property-tax-year-of-sale",
+      "hash": "a7668e997afa",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.property-tax-year-of-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Property tax is the price of owning a home for a year. When the home changes hands, two people each owned it for part of the year, so each is treated as paying for their own part, whoever wrote the check.\n\nIf the buyer pays the whole bill and is not paid back, the buyer has covered a cost that belonged to the seller. For tax, that is just more money paid for the house. So it goes into the buyer's basis, and the seller counts it as part of the price received.",
+          "followups": [
+            "What if the seller repays the buyer at closing?",
+            "Who is charged for the day of sale itself?",
+            "Does the SALT cap apply to each share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.property-tax-year-of-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam sells a home to Ava for $300,000. The date of sale is May 27, so Sam owned it for the first 146 days of the year. The property tax for the year is $3,650, or $10 a day. Ava pays all of it in November, and Sam does not pay back any part.\n\n- **Sam** deducts 146 × $10 = $1,460 and adds it to the amount realized: $301,460.\n- **Ava** deducts the other 219 × $10 = $2,190. The $1,460 goes into Ava's basis: $301,460.\n\nSam gets a deduction without ever having paid the bill.",
+          "followups": [
+            "What if Sam had paid the full bill in January?",
+            "How does the extra basis help Ava later?",
+            "Does the extra $1,460 increase Sam's gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.property-tax-year-of-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The buyer holds the receipt, so the buyer tends to deduct the whole bill. On a $3,650 bill where $1,460 belongs to the seller, that is $1,460 too much, and the buyer also forgets to add it to basis, where it would have reduced the gain on a later sale.\n\nThe seller, who never saw a bill, often claims nothing and gives up a deduction the law allows. Both mistakes come from looking at who paid. The closing statement shows the date of sale and any repayment, and that is all it takes to split the tax correctly.",
+          "followups": [
+            "How are the days counted?",
+            "What if neither of them itemizes?",
+            "What if the home had been a rental property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.property-tax-year-of-sale.card-plain": 1,
+        "reg-adjustments-and-deductions.property-tax-year-of-sale.card-example": 1,
+        "reg-adjustments-and-deductions.property-tax-year-of-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.charity-public-limits",
+      "hash": "49cd459cbd10",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.charity-public-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions apply to every gift: what is it worth as a deduction, and how much of that may be used this year?\n\nCash is simple. For property, the answer turns on the profit hidden inside it. If selling it would have produced ordinary income, as with inventory or stock held a year or less, the hidden profit is not counted, and the gift is limited to basis.\n\nIf selling it would have produced long-term gain, the donor gets the full value, a generous result. The price of that generosity is a lower yearly limit, 30% of AGI.",
+          "followups": [
+            "What if my property is worth less than I paid?",
+            "How are several gifts in one year combined?",
+            "Are gifts to a private foundation treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.charity-public-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex has AGI of $100,000 and gives shares of Grizzly Inc. to a university, a public charity. The shares cost $4,000 and are worth $7,000.\n\n- **Held 8 months:** they are ordinary income property, so the gift counts at the lesser of basis or value, **$4,000**, with a limit of $50,000.\n- **Held 3 years:** they are long-term capital gain property, so the gift counts at **$7,000**, with a limit of $30,000.\n\nNeither limit binds here. The holding period alone changed the deduction by $3,000. Then the 0.5% floor, $500, comes off either one.",
+          "followups": [
+            "What if the shares had fallen below cost?",
+            "What if Alex gave them to a private foundation?",
+            "What records does a $7,000 stock gift need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.charity-public-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Timing can be worth more than generosity. Someone who gives stock with a $5,000 basis and a $50,000 value after eleven months deducts $5,000. The same gift a few months later, once it has been held for more than a year, deducts $50,000. The charity receives the same shares either way.\n\nBusiness owners meet the other half of the rule. A shop that gives away goods priced at $14,000 that cost $10,000 has made a $10,000 gift for tax. Using the price tag overstates it by $4,000, and that part will be taken back.",
+          "followups": [
+            "How long does an unused gift carry forward?",
+            "When is an appraisal required?",
+            "Does the 60% limit apply to all gifts together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.charity-public-limits.card-plain": 1,
+        "reg-adjustments-and-deductions.charity-public-limits.card-example": 1,
+        "reg-adjustments-and-deductions.charity-public-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.stock-gift-computation",
+      "hash": "1d87115ee696",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.stock-gift-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The donor paid $10,000 for this stock and gives away something worth $30,000. Because it was held for more than a year, the law counts the whole $30,000, and the $20,000 of growth is never taxed to anyone.\n\nThat is a large favor, so there is a speed limit on it. Gifts of this kind can offset no more than 30% of a year's AGI. With $80,000 of AGI, that is $24,000. The rest is not lost. It waits in line for next year, and for up to five years in all.",
+          "followups": [
+            "Does the 30% limit apply again next year?",
+            "What would change if this were cash?",
+            "What if the stock had been held for ten months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.stock-gift-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide what the gift counts for.** The stock was held for 3 years, so it is long-term capital gain property, and it counts at its value, $30,000. The $10,000 basis is not used.\n2. **Find the limit:** 30% × $80,000 = $24,000.\n3. **Take the smaller number.** $24,000 is less than $30,000, so **$24,000** is deductible this year, before the floor.\n4. **Carry the rest forward:** $30,000 - $24,000 = $6,000, for up to 5 years.\n\nIt is tempting to apply the 60% limit, but that one is for cash. It gives $48,000, so the whole $30,000 would seem to be allowed at once.",
+          "followups": [
+            "How does the 0.5% floor change the result?",
+            "What if AGI were $120,000?",
+            "What if the stock went to a private foundation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.stock-gift-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Giving the stock beats selling it and giving the cash. If the donor sold first, the $20,000 gain would be taxed, $3,000 at a 15% rate. Handing over the shares themselves leaves that tax unpaid, and the deduction is still based on $30,000. A donor who does not know this pays $3,000 for nothing.\n\nThe carryforward is the part that slips away. If next year's preparer never learns about the $6,000, it is not claimed, and after five years it expires. In a 22% bracket, that is $1,320.",
+          "followups": [
+            "What if the stock had lost value instead?",
+            "What if the donor also gives cash this year?",
+            "What acknowledgment must the charity give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.stock-gift-computation.card-plain": 1,
+        "reg-adjustments-and-deductions.stock-gift-computation.card-steps": 1,
+        "reg-adjustments-and-deductions.stock-gift-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.charity-floor-and-non-itemizers",
+      "hash": "318dc9b5efed",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Starting in 2026, the law treats these two givers in opposite ways.\n\nSomeone who itemizes has a small hurdle to clear. The first 0.5% of income given away earns no deduction, and only what is above it counts. With $100,000 of AGI, the first $500 is ignored.\n\nSomeone who takes the standard deduction used to get nothing for giving. Now they get a little: up to $1,000, or $2,000 for a couple, with no hurdle. But it must be money, not clothes or stock, and it must go straight to a working public charity.",
+          "followups": [
+            "Which cash gifts do not qualify for a non-itemizer?",
+            "Does the non-itemizer deduction lower AGI?",
+            "What other limits apply to someone who itemizes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai is single, has AGI of $200,000, and gives $3,000 in cash to a local food bank, a public charity, in 2026.\n\n- **If Kai itemizes,** the floor is 0.5% × $200,000 = $1,000, and $3,000 - $1,000 = **$2,000** is deductible.\n- **If Kai takes the standard deduction,** the deduction is **$1,000**, the most a single person can take.\n\nHad Kai put the $3,000 into a donor-advised fund, the itemized result would be the same $2,000, but with the standard deduction Kai would get nothing.",
+          "followups": [
+            "What if Kai gave used furniture instead of cash?",
+            "What if Kai were married and filing jointly?",
+            "When is itemizing worth it for Kai?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most people take the standard deduction, and many of them do not track their gifts, because for years nothing came of it. Someone who gives $20 a week to a church now has a $1,000 deduction, worth $120 in a 12% bracket, if they kept the records.\n\nFor those who itemize, the floor means that small gifts can disappear entirely. A couple with $400,000 of AGI who give $2,000 have given exactly the floor, so they deduct nothing. A preparer who enters gifts without applying it overstates the deduction on every return with one.",
+          "followups": [
+            "What proof does a cash gift need?",
+            "Does the floor apply to gifts of property too?",
+            "Can gifts of property use the non-itemizer deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-plain": 1,
+        "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-example": 1,
+        "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.benefits-received-and-services",
+      "hash": "5747d36919cd",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A deduction is for what you gave up, not for what you handed over. For $300 you received a dinner worth $80, so you bought a meal and gave away $220.\n\nTime is treated differently from money. The ten hours were a real kindness, but the $1,000 they might have earned was never paid to you and never taxed. Deducting it would mean subtracting income you never reported.\n\nWhat you spend while helping is another matter. Paint for the poster or gas for the drive is money out of your pocket, so it counts.",
+          "followups": [
+            "What costs can a volunteer deduct?",
+            "How do I find out what the meal was worth?",
+            "What if I pay exactly what the meal is worth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the payment:** $300 went to the charity.\n2. **Take off what came back.** The meal is worth $80: $300 - $80 = $220.\n3. **Value the donated services:** $0. Time is not property, so the $1,000 is ignored.\n4. **Add them:** $220 + $0 = **$220**.\n\nTwo slips are common. One is to deduct the full $300, because that is what the credit card statement shows. The other is to add the $1,000 of design work, for a total of $1,220. If the volunteer had also paid $40 for printing the design and was not repaid, that $40 would count.",
+          "followups": [
+            "What if the ticket and the meal were both worth $300?",
+            "What is the mileage rate for charity driving?",
+            "Does the 0.5% floor apply to the $220?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Professionals get caught by this rule more than anyone. A designer, lawyer, or accountant who donates $1,000 of work and deducts it has claimed a deduction the law never gives, and the tax comes back with interest. An invoice marked \"donated\" does not help.\n\nThe dinner is easier to get right, because the charity has to help. When a payment of this kind is more than $75, it must tell the donor in writing how much is deductible. Someone who deducts from the credit card bill, and not from that letter, claims $80 too much here.",
+          "followups": [
+            "When does a gift need written acknowledgment?",
+            "Can I deduct supplies bought for a charity?",
+            "What must the charity tell me in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.benefits-received-and-services.card-plain": 1,
+        "reg-adjustments-and-deductions.benefits-received-and-services.card-steps": 1,
+        "reg-adjustments-and-deductions.benefits-received-and-services.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.interest-sorted",
+      "hash": "b0bba6c551d0",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.interest-sorted.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest takes its character from what the borrowed money bought. The law helps with two kinds of borrowing here: for a home, because it wants to encourage owning one, and for investments, because their income is taxed.\n\nBorrowing for everyday life is on you. A credit card balance and a loan for a used car paid for things you use up, so their interest gives no deduction.\n\nNew cars are a temporary exception. For a few years, the interest on a loan for one put together in the United States has a deduction of its own.",
+          "followups": [
+            "What limits apply to mortgage interest?",
+            "What else must a car loan meet to qualify?",
+            "How is investment interest limited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.interest-sorted.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, who itemizes, pays four kinds of interest this year: $8,000 on the mortgage used to buy a main home, $1,100 on a loan for a used truck, $900 on credit cards, and $600 on a loan used to buy bonds that paid $1,000 of taxable interest.\n\n- **Deductible on Schedule A:** $8,000 + $600 = **$8,600**. The $600 is within the $1,000 of investment income.\n- **Not deductible:** the truck and the credit cards, $2,000 in all.\n\nIf the truck were new, assembled in the United States, and bought with a loan in 2026, its interest could qualify for the separate car loan deduction.",
+          "followups": [
+            "Does the car loan deduction require itemizing?",
+            "What if the bonds had been tax-exempt?",
+            "What is the most car loan interest I can deduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.interest-sorted.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two loans with the same rate can cost different amounts. In a 22% bracket, $5,000 of mortgage interest costs $3,900 after tax for someone who itemizes. The same $5,000 on credit cards costs $5,000. People deciding which debt to pay down first often leave that out.\n\nOn the return, the lender's name proves nothing. A bank that made a home loan and a car loan may send statements for both, and only the use of the money tells which one counts. Asking \"What did you buy with it?\" keeps personal interest off Schedule A.",
+          "followups": [
+            "Is home equity loan interest deductible?",
+            "Is student loan interest treated as personal interest?",
+            "What happens to investment interest above the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.interest-sorted.card-plain": 1,
+        "reg-adjustments-and-deductions.interest-sorted.card-example": 1,
+        "reg-adjustments-and-deductions.interest-sorted.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.mortgage-interest-debt-limit",
+      "hash": "ee99105c0461",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law helps people buy a home, up to a point. It backs the interest on the first $750,000 of the loan and leaves the rest to the borrower.\n\nThis couple owes $1,000,000. Three quarters of that is inside the limit, so three quarters of the interest is deductible. The limit is on the debt, not on the interest, which is why you work with a share instead of a flat dollar amount.\n\nOlder loans were made under a higher limit, and the law lets them keep it. That is why the year of the loan is part of the question.",
+          "followups": [
+            "What if the loan dated from 2016?",
+            "Does the limit cover both of my homes together?",
+            "What counts as acquisition debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the limit.** The loan is from 2024, after December 15, 2017, and the return is joint, so the limit is $750,000.\n2. **Find the share of the debt inside it:** $750,000 ÷ $1,000,000 = 75%.\n3. **Apply the share to the interest:** $60,000 × 75% = **$45,000**.\n\nThe other $15,000 is not deductible.\n\nThe usual slip is to use the older $1,000,000 limit, which would allow all $60,000. That limit belongs to debt from December 15, 2017 or before. The opposite slip is to think that a loan over the limit loses all of its interest. It loses only the part above.",
+          "followups": [
+            "What if they filed separately?",
+            "What happens as the balance is paid down?",
+            "What if they took a home equity loan as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A couple who buys a home expecting to deduct all $60,000 plans on tax savings that will not come. In a 35% bracket, the missing $15,000 costs $5,250 a year, a sum that would have changed what they could afford.\n\nPreparers slip here because the lender's statement shows only the interest paid, not how much of it the law allows. Copying $60,000 onto Schedule A overstates the deduction every year until someone compares the balance with the limit. The error shrinks as the loan is paid down, but it does not go away for a long time.",
+          "followups": [
+            "How is the average balance used?",
+            "Is mortgage insurance deductible too?",
+            "Does the date of a refinance matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-plain": 1,
+        "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-steps": 1,
+        "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.home-equity-loan-interest",
+      "hash": "d7861c2437b5",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.home-equity-loan-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A home equity loan is secured by the house, but that alone does not make its interest deductible. The tax law also asks where the money went.\n\nMoney that went back into the house, for a new roof or an extra room, is treated like the original mortgage, and its interest is deductible. Money that left the house to pay for a trip is personal borrowing with a house as collateral, and personal interest is not deductible.\n\nIt has to be the same house. Borrowing against your home to fix up a cabin does not pass.",
+          "followups": [
+            "What counts as a substantial improvement?",
+            "Does this loan share the $750,000 limit?",
+            "What if I spend the money on both things?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.home-equity-loan-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana borrows $40,000 on a line of credit secured by the home. $30,000 pays for a new kitchen and $10,000 pays off credit cards. The interest for the year is $2,400, and Dana's total home debt is well under $750,000.\n\nThree quarters of the money improved the home that secures the loan, so three quarters of the interest is acquisition interest:\n\n$2,400 × 75% = **$1,800** is deductible if Dana itemizes.\n\nThe other $600 is personal interest, just as it was when the debt sat on the credit cards.",
+          "followups": [
+            "What if the kitchen were in Dana's rental house?",
+            "What if Dana already owed $750,000 on the mortgage?",
+            "Would a personal loan for the kitchen qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.home-equity-loan-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People trade credit card debt for home equity debt partly because they have heard that the interest is deductible. It is not, when the money pays off cards. They have put the house at risk for a tax benefit they will not get. The lower rate may still be worth it, but the deduction should not be part of the sum.\n\nFor someone who did improve the home, proof is everything. The lender reports the interest without saying what the loan paid for, so contractor invoices are what support the deduction.",
+          "followups": [
+            "What if only part of the loan improved the home?",
+            "What other personal interest is not deductible?",
+            "Does buying a new car this way qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.home-equity-loan-interest.card-plain": 1,
+        "reg-adjustments-and-deductions.home-equity-loan-interest.card-example": 1,
+        "reg-adjustments-and-deductions.home-equity-loan-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.mortgage-points",
+      "hash": "c77a8540ad18",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.mortgage-points.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Points are interest paid in advance: you hand the lender money today for a lower rate over the years to come. Interest normally belongs to the years it covers, so points on a 30-year loan would be deducted a little at a time for 30 years.\n\nCongress made an exception for people buying, building, or improving the home they live in. They can deduct it all at once, in the year when money is tightest.\n\nA refinance gets no such kindness. If the loan ends early, though, there are no years left to spread the points over, so the rest comes off then.",
+          "followups": [
+            "What does \"customary in the area\" require?",
+            "How are points on a vacation home treated?",
+            "What if I pay points on a loan to remodel?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.mortgage-points.card-example.v1",
+          "preset": "card-example",
+          "text": "On January 1, Year 1, Kai refinances the mortgage on a main home with a 15-year loan and pays $3,600 of points.\n\nBecause it is a refinance, the points are spread over the loan: $3,600 ÷ 15 = **$240** a year, if Kai itemizes.\n\nKai sells the home and pays off the loan at the end of Year 5. By then, 5 × $240 = $1,200 has been deducted. The other $3,600 - $1,200 = **$2,400** is deducted in Year 5 too.\n\nHad the $3,600 been paid on the loan to buy the home, all of it could have been deducted in the first year.",
+          "followups": [
+            "What if the new loan began in July?",
+            "What if Kai refinanced a second home?",
+            "Are points the same as other closing costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.mortgage-points.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two mistakes fall in different years. In the year of a refinance, a homeowner who remembers deducting points on the purchase deducts all $3,600 again, when only $240 is allowed. That is $3,360 too much, and it is corrected with interest.\n\nThen comes the forgetting. $240 a year is easy to drop after a change of preparer, and hardly anyone thinks of the points when the house is sold. With $2,400 left at the sale, a homeowner in a 22% bracket gives up $528. A note kept with the loan papers is enough to save it.",
+          "followups": [
+            "How much refinancing interest paid up front counts in year one?",
+            "What if the home is sold before the loan ends?",
+            "Why are points treated as interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.mortgage-points.card-plain": 1,
+        "reg-adjustments-and-deductions.mortgage-points.card-example": 1,
+        "reg-adjustments-and-deductions.mortgage-points.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.investment-interest-limit",
+      "hash": "0220815e6e3e",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.investment-interest-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you borrow to invest, the interest is a cost of earning investment income, so it can be deducted, but only against that income. It cannot shelter your salary.\n\nQualified dividends and long-term gains are left out because they already get a low tax rate. Letting the same income carry a low rate and support a full deduction would be two favors for one dollar. You may give up the low rate on some of it, and then it counts.\n\nWhat you cannot use this year waits, with no expiration, for a year with enough income.",
+          "followups": [
+            "What income counts as net investment income?",
+            "When is giving up the low rate worthwhile?",
+            "Can the deduction be taken without itemizing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.investment-interest-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava borrows to buy investments and pays $5,000 of interest. The investments produce $3,000 of taxable interest and $4,000 of qualified dividends.\n\n- **Normally,** only the $3,000 counts, so Ava deducts $3,000 and carries $2,000 forward.\n- **With the election,** Ava treats $2,000 of the dividends as ordinary income. Net investment income becomes $3,000 + $2,000 = $5,000, and all **$5,000** is deductible now. The price is that $2,000 of dividends is taxed at ordinary rates.\n\nThe other $2,000 of dividends keeps its low rate.",
+          "followups": [
+            "What if Ava had short-term gains instead?",
+            "How long does the carryforward last?",
+            "What if the money bought tax-exempt bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.investment-interest-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who borrows to buy stocks that pay only qualified dividends may find that none of the interest is deductible this year. If they counted on the deduction to make the borrowing pay, the investment earns less than they thought.\n\nA preparer who counts the dividends without making the election gives the client a deduction and a low rate on the same income, and part of the deduction is taken back later. The carryforward is the other thing to guard. It never expires, but it is lost in practice if it drops off the next year's return.",
+          "followups": [
+            "Where on the return is investment interest deducted?",
+            "Can the election cover only part of the dividends?",
+            "How is this different from mortgage interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.investment-interest-limit.card-plain": 1,
+        "reg-adjustments-and-deductions.investment-interest-limit.card-example": 1,
+        "reg-adjustments-and-deductions.investment-interest-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.casualty-loss-computation",
+      "hash": "a7aee4557e55",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.casualty-loss-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law helps with a disaster only after everything else has. First, count what was really lost: how much the car's value fell, but never more than it cost you. Then take off what the insurance paid.\n\nWhat is left still has two hurdles. The first $100 of each event is yours to bear, like a deductible. Then a tenth of your income comes off, because the law steps in only for a loss that is heavy for you.\n\nHere $14,000 was uninsured, and $7,900 of it gets through.",
+          "followups": [
+            "What if the car had cost only $20,000?",
+            "What if there were two disasters in one year?",
+            "Which disasters qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.casualty-loss-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the smaller measure of loss.** The value fell by $24,000, and the basis is $30,000, so use $24,000.\n2. **Subtract the insurance:** $24,000 - $10,000 = $14,000.\n3. **Subtract $100 for the event:** $14,000 - $100 = $13,900.\n4. **Subtract 10% of AGI:** 10% × $60,000 = $6,000, and $13,900 - $6,000 = **$7,900**.\n\nThe order matters. The $100 and the 10% apply to what insurance did not cover.\n\nMany people start with the $30,000 basis, which gives $13,900 at the end. The loss is never more than the drop in value, whatever the car once cost.",
+          "followups": [
+            "What if insurance had paid $24,000?",
+            "What changes for a qualified disaster loss?",
+            "Do these floors apply to a business truck?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.casualty-loss-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This family is out $14,000 after insurance, and the tax law gives back only a little. A deduction of $7,900 saves $948 in a 12% bracket, and only if they itemize. Someone who skips insurance because \"disasters are deductible\" has misunderstood the size of the help.\n\nEach step guards against a wrong number. Leaving out the insurance would claim $10,000 the family has already been paid. Leaving out the 10% floor would add $6,000. Either one brings a corrected return and a bill at a time when they are still replacing the car.",
+          "followups": [
+            "What if the family had no insurance?",
+            "Can the loss be deducted on last year's return?",
+            "Can they claim it with the standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.casualty-loss-computation.card-plain": 1,
+        "reg-adjustments-and-deductions.casualty-loss-computation.card-steps": 1,
+        "reg-adjustments-and-deductions.casualty-loss-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.casualty-loss-without-disaster",
+      "hash": "a30f2146b1ee",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A kitchen fire is a disaster to the family, but the tax law uses the word in a narrower way. It means an event the government has officially declared, such as a hurricane or a flood across a region. A fire in one house is treated as a private misfortune, for insurance to cover.\n\nThere is one opening. If the family also had a personal casualty *gain* that year, because insurance paid more for something than it had cost them, the fire loss can cancel that gain. It cannot go further and reduce their wages.",
+          "followups": [
+            "How can a casualty produce a gain?",
+            "Which state-declared disasters count?",
+            "Does this rule apply to business property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-example.v1",
+          "preset": "card-example",
+          "text": "A fire in Ben's kitchen causes a $15,000 loss after insurance. No disaster is declared, so by itself the loss gives **no deduction**.\n\nSuppose that in the same year an antique clock is stolen from Ben. It had a basis of $5,000, and the insurer pays $9,000, so Ben has a personal casualty gain of $4,000. The fire loss can then be used against it, but only up to that **$4,000**. The rest is not deductible.\n\nIf the fire had been part of a federally declared wildfire, the usual computation would apply, with its $100 and 10% of AGI floors.",
+          "followups": [
+            "How is the deductible amount computed in a declared disaster?",
+            "What if the insurance had paid for everything?",
+            "Would Ben have to itemize?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The homeowner carries the loss alone. Someone in a 22% bracket who expects a $15,000 fire loss to cut their tax by $3,300 will find that it cuts nothing, at the moment they are paying a contractor. That makes the insurance limit the number to check before a fire, not after.\n\nThe same fire in a shop or a rental building has a different result, because business losses need no declared disaster. For property used both ways, or for an owner who runs a business from the building, sorting which part burned decides what can be deducted.",
+          "followups": [
+            "Do the 10% and $100 floors apply to a business?",
+            "Are theft losses treated the same way?",
+            "What changed for state-declared disasters in 2026?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-plain": 1,
+        "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-example": 1,
+        "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.disaster-loss-prior-year",
+      "hash": "f5016451feb2",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.disaster-loss-prior-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After a flood, people need money now, but a loss would normally wait for the return filed the following spring. The law lets them reach back instead. They may treat the loss as if it had happened a year earlier, amend that return, and get a refund while they are still rebuilding.\n\nPretending that it happened earlier has a side effect. The 10% floor uses the earlier year's income. If they earned less that year, the floor is lower, and they deduct more as well as sooner.",
+          "followups": [
+            "What if my income was higher the year before?",
+            "What if the earlier return is not filed yet?",
+            "Does this work for a fire with no declared disaster?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.disaster-loss-prior-year.card-example.v1",
+          "preset": "card-example",
+          "text": "A federally declared flood in Year 2 costs Mira $25,100 after insurance. Mira's AGI is $50,000 for Year 1 and $100,000 for Year 2.\n\n- **Deducted for Year 2:** $25,100 - $100 - $10,000 = $15,000\n- **Elected for Year 1:** $25,100 - $100 - $5,000 = **$20,000**\n\nThe election gives a larger deduction and an earlier refund, from an amended Year 1 return. Mira must make it by October 15, Year 3, which is six months after April 15, Year 3, the original due date of the Year 2 return.",
+          "followups": [
+            "What if the two years' incomes were reversed?",
+            "Would extending the Year 2 return give more time?",
+            "Does Mira have to itemize for Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.disaster-loss-prior-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a family out of its home, the timing is worth as much as the amount. A $20,000 deduction in a 22% bracket is $4,400. Received months sooner, it can pay a deposit or a contractor.\n\nThe election has a deadline, and people in the middle of a disaster miss deadlines. After it passes, the loss can still be deducted for the disaster year, but the early refund is gone, and so is the larger deduction if the earlier income was lower. When the earlier year had the higher income, the election can shrink the deduction, so both years should be figured.",
+          "followups": [
+            "How is the loss itself computed?",
+            "What is the rule for a qualified disaster loss?",
+            "Can state-declared disasters use this election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.disaster-loss-prior-year.card-plain": 1,
+        "reg-adjustments-and-deductions.disaster-loss-prior-year.card-example": 1,
+        "reg-adjustments-and-deductions.disaster-loss-prior-year.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.gambling-loss-limit",
+      "hash": "ffb110b7d115",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax form never asks how the year went overall. It asks for winnings in one place and losses in another.\n\nAll $30,000 won is income. The $20,000 lost goes to itemized deductions, and since 2026 only 90 cents of each dollar lost counts there. So a gambler who is really $10,000 ahead is taxed as if they were $12,000 ahead.\n\nLosses can cancel winnings but never go past them, and they cannot be saved for a luckier or unluckier year. Someone who does not itemize gets nothing for them.",
+          "followups": [
+            "What happens if I break even for the year?",
+            "Does the 90% rule apply to professionals?",
+            "What if I lost more than I won?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Report the winnings.** All **$30,000** goes into gross income. Losses are not subtracted here.\n2. **Take 90% of the losses:** 90% × $20,000 = $18,000.\n3. **Compare with the winnings.** $18,000 is less than $30,000, so the cap does not bind, and the itemized deduction is **$18,000**.\n\nTaxable income rises by $30,000 - $18,000 = $12,000, although the gambler came out only $10,000 ahead.\n\nThe usual slip is to report the net $10,000 as income. It understates gross income and AGI, and it skips the 90% limit as well.",
+          "followups": [
+            "What if the losses were $40,000?",
+            "What if the gambler takes the standard deduction?",
+            "Does the $30,000 count in AGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gambler can come out exactly even and still owe tax. Someone who wins $50,000 and loses $50,000 has nothing left, yet $5,000 is taxable. If they take the standard deduction, all $50,000 is.\n\nThe full winnings also raise AGI, which lifts the floor on medical expenses and can push the taxpayer into phase-outs of other benefits. Losses have to be proved with a record of the year's play. A gambler who kept none may be taxed on every win and allowed no loss at all.",
+          "followups": [
+            "Can I report only my net result for the year?",
+            "Where do gambling losses go on the return?",
+            "Does the 90% limit cover a professional's expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.gambling-loss-limit.card-plain": 1,
+        "reg-adjustments-and-deductions.gambling-loss-limit.card-steps": 1,
+        "reg-adjustments-and-deductions.gambling-loss-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.top-bracket-itemized-limit",
+      "hash": "ca5ae1337550",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.top-bracket-itemized-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A $100 deduction is worth more to a rich taxpayer than to anyone else: $37 in the top bracket, but $12 in a low one. This rule trims the top.\n\nCutting the deduction by 2/37 leaves 35/37 of it, and 35/37 of a 37% saving is 35%. So each dollar of itemized deductions saves a top-bracket taxpayer about 35 cents instead of 37.\n\nThe second part of the test is for people only a little way into the bracket. For them, just the slice of deductions that would have saved 37 cents gets trimmed.",
+          "followups": [
+            "Does this apply to the standard deduction?",
+            "What happens to someone just below the bracket?",
+            "Does it reduce the QBI deduction too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.top-bracket-itemized-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the 37% bracket starts at $640,000. Kai has $74,000 of itemized deductions after every other limit.\n\n- **Taxable income of $700,000.** Adding back the deductions gives $774,000, which is $134,000 above the start. The lesser amount is $74,000, and 2/37 × $74,000 = **$4,000** is lost.\n- **Taxable income of $603,000.** Adding back gives $677,000, only $37,000 above. That is the lesser amount, so 2/37 × $37,000 = **$2,000** is lost.\n\nIn the second case, Kai is below the bracket after the deductions, but would have been in it without them.",
+          "followups": [
+            "What if Kai's taxable income were $500,000?",
+            "Is the SALT cap applied before this?",
+            "What do the deductions save Kai after the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.top-bracket-itemized-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a donor or homeowner in the top bracket, $74,000 of deductions no longer saves 37%, or $27,380. After the $4,000 cut, $70,000 × 37% = $25,900. The $1,480 difference is not large, but someone who has promised a gift based on the old figure will be short by it.\n\nThe more likely harm is an underpayment. This limit comes last, after the SALT cap and the charitable floor, so it is easy to finish Schedule A and forget it. The client then owes a balance on a return that was thought to be complete.",
+          "followups": [
+            "In what order are the limits applied?",
+            "Which deductions escape this limit?",
+            "What did this rule replace?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.top-bracket-itemized-limit.card-plain": 1,
+        "reg-adjustments-and-deductions.top-bracket-itemized-limit.card-example": 1,
+        "reg-adjustments-and-deductions.top-bracket-itemized-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qbi-exclusions",
+      "hash": "78f51f2e2041",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qbi-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The QBI deduction rewards the profit of running a business. The question for each item is whether it is really that, or something else that arrived through the same door.\n\nDividends and capital gains are a return on savings. Wages are pay for work, and they stay pay even when the owner of an S corporation writes the check to themselves. A guaranteed payment is much the same: what a partner gets for services, whatever the partnership earns.\n\nTips are left out because they already have a deduction of their own, and one dollar should not get two.",
+          "followups": [
+            "What does count as QBI?",
+            "Is a partner's share of ordinary income QBI?",
+            "What if the business has a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana owns all of Kodiak Co., an S corporation that runs a landscaping business. For the year, Dana receives a reasonable salary of $90,000, a $60,000 share of the company's ordinary income, and $5,000 of dividends from a personal stock portfolio.\n\nOnly the $60,000 is QBI. The salary is wages, and the dividends are investment income.\n\nWith taxable income below the threshold and no other limit in play, the deduction is 20% × $60,000 = **$12,000**, not 20% of everything Dana took home.",
+          "followups": [
+            "What if Dana ran the business as a sole proprietor?",
+            "Could Dana lower the salary to raise QBI?",
+            "What if Kodiak were an accounting firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner of an S corporation who treats a $90,000 salary as QBI along with a $60,000 profit claims $30,000, when $12,000 is right. In a 24% bracket, the $18,000 difference is $4,320 of tax to be paid back.\n\nThere is a temptation in the other direction. Since salary earns no deduction and profit does, an owner may pay themselves almost nothing. That is why the exclusion is written in terms of *reasonable* compensation. If the salary was too low for the work, the IRS can treat part of the profit as pay, and the deduction shrinks with it.",
+          "followups": [
+            "How are guaranteed payments to a partner taxed?",
+            "Do REIT dividends get a similar deduction?",
+            "Does interest earned by the business count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qbi-exclusions.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-exclusions.card-example": 1,
+        "reg-adjustments-and-deductions.qbi-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qbi-taxable-income-limit",
+      "hash": "8eb733eba62c",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The deduction starts with business profit: 20% of $100,000 is $20,000. But the law will not let it exceed 20% of the income actually being taxed at ordinary rates.\n\nThis person has $110,000 of taxable income, and $20,000 of that is capital gain, which already has a low rate of its own. That leaves $90,000 of ordinary income, so the ceiling is $18,000.\n\nThe ceiling usually matters when other deductions have pulled taxable income below the profit of the business, or when capital gains make up a good part of it.",
+          "followups": [
+            "What if there were no capital gain?",
+            "Does this limit apply at high incomes too?",
+            "Where is the threshold for the other limits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take 20% of QBI:** 20% × $100,000 = $20,000.\n2. **Remove net capital gain from taxable income:** $110,000 - $20,000 = $90,000.\n3. **Take 20% of what is left:** 20% × $90,000 = $18,000.\n4. **Use the smaller amount.** $18,000 is less than $20,000, so the deduction is **$18,000**.\n\nBecause income is below the threshold, the wage and property limit and the specified service rule do not apply.\n\nStep 2 is the one people skip. Without it, the limit would be 20% × $110,000 = $22,000, it would not bind, and the deduction would come out as $20,000.",
+          "followups": [
+            "What if QBI were only $80,000?",
+            "What if the business were a law practice?",
+            "Is there a minimum deduction for small businesses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The sale of some stock can cut a business owner's deduction, which few of them expect. Here, a $20,000 gain inside the same taxable income brings the deduction from $20,000 down to $18,000. Someone who claims the larger figure owes tax on $2,000, plus interest.\n\nThe limit also changes what other deductions are worth. When it binds, every extra $100 of itemized deductions lowers taxable income by $100 but takes $20 off the QBI deduction, so it saves tax on only $80. Estimates that ignore this come out too low.",
+          "followups": [
+            "When does the taxable income limit bind?",
+            "What happens to a net QBI loss?",
+            "Does the standard deduction affect this limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-steps": 1,
+        "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qbi-sstb-above-range",
+      "hash": "d1e144a28e85",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At high incomes, the law wants the deduction to go to businesses that employ people and own equipment, not to professionals selling their own knowledge. So it lists fields where the owner's skill is the product: health, law, accounting, consulting, and others. Once income is high enough, those businesses are cut off.\n\nArchitects also sell their skill, but Congress left them and engineers off the list. The line follows the list, not a principle, so the list has to be learned. Architects can still claim the deduction, as long as the firm pays enough wages or owns enough property.\n\nBelow the threshold, none of this matters, and the accountant gets the deduction like anyone else.",
+          "followups": [
+            "Which other fields are specified services?",
+            "What happens inside the phase-in range?",
+            "How is the wage and property limit computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex owns a law practice. Riley owns an engineering firm. Each files a joint return with taxable income of $900,000, above the phase-in range. Each business has QBI of $400,000 and pays $200,000 of W-2 wages.\n\n- **Alex:** law is a specified service, so the deduction is **$0**.\n- **Riley:** 20% × $400,000 = $80,000. The wage limit is 50% × $200,000 = $100,000, which is higher, so Riley deducts the full **$80,000**.\n\nIf Alex's taxable income were below the threshold, Alex could deduct 20% of QBI as well, subject only to the taxable income limit.",
+          "followups": [
+            "What if Riley's firm paid no wages?",
+            "What if Alex were halfway through the range?",
+            "Is a consulting firm treated like Alex's practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For the owner of an accounting firm with $400,000 of QBI, crossing the range means losing an $80,000 deduction. In a 37% bracket, that is $29,600 a year.\n\nThe label on the business decides it, so the label has to be right. An engineering firm called \"consultants\" on its letterhead may be denied a deduction it is entitled to, or skip it. A consulting firm that calls itself engineers may claim one it cannot have and owe the tax later. What the firm does for its clients is what counts, not its name.",
+          "followups": [
+            "Does the owner's skill make any business an SSTB?",
+            "Where does the phase-in range begin and end?",
+            "Do SSTB rules apply to REIT dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-example": 1,
+        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qbi-wage-property-limit",
+      "hash": "056431bfd2ed",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At high incomes, the law asks a business to show that it does more than earn money for its owner. It can show that in two ways: by paying employees, or by owning property used in the work.\n\nThe first formula looks only at payroll. The second gives less credit for payroll and adds some for buildings and equipment. The business gets whichever is larger, so a firm full of staff and a firm full of machines can both pass.\n\nThis business has a modest payroll and a lot of property, so the second formula wins, $70,000 to $60,000.",
+          "followups": [
+            "When does this limit start to apply?",
+            "Do contractors' fees count as W-2 wages?",
+            "What if the business has no property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Wages alone:** 50% × $120,000 = $60,000.\n2. **Wages plus property.** Wages: 25% × $120,000 = $30,000. Property: 2.5% × $1,600,000 = $40,000. Together: $30,000 + $40,000 = $70,000.\n3. **Take the greater one: $70,000.**\n\nThis is a ceiling, not the deduction. It still has to be compared with 20% of QBI.\n\nTwo slips are common. One is to take the lesser of the two, because so many other limits work that way. The other is to use the property's depreciated basis. The rule uses its *unadjusted* basis, what it cost before any depreciation.",
+          "followups": [
+            "What if wages were $200,000?",
+            "How is the final deduction worked out from here?",
+            "When does only part of this limit apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A profitable owner with no employees and no property has a limit of zero. Above the phase-in range, that means no deduction at all, however large the profit. An owner in that position is often surprised, because the same business gave a full 20% in a year when income was lower.\n\nThe property formula rescues others. A storage business with no payroll and $2,000,000 of buildings has a limit of 2.5% × $2,000,000 = $50,000. A preparer who stops at \"50% of wages\" writes zero, and in a 37% bracket the client overpays by as much as $18,500.",
+          "followups": [
+            "Does this limit apply below the threshold?",
+            "Does the limit apply to each business separately?",
+            "Is the limit used for a law firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps": 1,
+        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qbi-above-phase-in-range",
+      "hash": "83b8dc647cea",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner has done well: $500,000 of profit, and 20% of that is $100,000. But at this income, the law stops looking at profit alone. It asks how much the business pays in wages and owns in property, and here the answer supports only $70,000.\n\nBelow the threshold, that second number would not matter. Partway up, it would matter in part. This owner is past the end of the range, so it applies in full, and the smaller figure is the deduction.",
+          "followups": [
+            "How was the $70,000 limit computed?",
+            "What if this were a consulting firm?",
+            "Would hiring more employees raise the deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the business.** It is not a specified service, so it can still have a deduction above the range.\n2. **Take 20% of QBI:** 20% × $500,000 = $100,000.\n3. **Apply the wage and property limit in full.** It is $70,000, which is less than $100,000, so use $70,000.\n4. **Check the overall limit:** 20% × $900,000 = $180,000, assuming no net capital gain. It is higher, so it does not bind.\n\nThe deduction is **$70,000**.\n\nDo not phase the limit in and allow part of the $30,000 shortfall. That is only for an owner still inside the range.",
+          "followups": [
+            "What if the limit had been $120,000?",
+            "What if the owner were below the threshold?",
+            "What would an SSTB owner deduct here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The gap between $100,000 and $70,000 is worth $11,100 a year in a 37% bracket. An owner who plans estimated payments on \"20% of profit\" comes up short by about that much.\n\nIt also shows what the limit rewards. Two businesses with the same $500,000 of profit can have very different deductions, depending on payroll. One that pays $140,000 of wages supports $70,000, and one that pays $200,000 supports the full $100,000. An owner who uses contractors instead of employees may find that their fees support nothing.",
+          "followups": [
+            "What are the two formulas for the limit?",
+            "Does the owner's S corporation salary count as wages?",
+            "What if the owner were inside the phase-in range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-steps": 1,
+        "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qbi-inside-phase-in",
+      "hash": "ceae9408500c",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qbi-inside-phase-in.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Below the range, the wage and property limit is off. Above it, the limit is fully on. In between, it works like a dimmer switch, and this owner has turned it a quarter of the way.\n\nWith the limit off, the deduction would be $40,000. Fully on, it would be $24,000. The gap is $16,000, and a quarter of the way through the range, the owner loses a quarter of the gap: $4,000. That leaves $36,000.\n\nThe percentage applies to the gap, not to the deduction and not to the limit.",
+          "followups": [
+            "How do I find the percentage through the range?",
+            "What if the business were an SSTB?",
+            "How wide is the phase-in range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-inside-phase-in.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the shortfall,** the most the limit could take away: $40,000 - $24,000 = $16,000.\n2. **Take the owner's share of it.** The owner is 25% through the range: 25% × $16,000 = $4,000.\n3. **Subtract that from the full amount:** $40,000 - $4,000 = **$36,000**.\n\nA quick check: the answer has to fall between $24,000 and $40,000, and near the top when the owner is early in the range. (20% of taxable income is still a ceiling on the result.)\n\nThe usual slip is to multiply the wrong number by 25%. A quarter of the $24,000 limit gives $6,000, and a quarter of $40,000 gives $10,000. Only the $16,000 gap is phased in.",
+          "followups": [
+            "What if the owner were 80% through the range?",
+            "What if the limit were above $40,000?",
+            "How does taxable income turn into the 25%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qbi-inside-phase-in.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a gradual range, one more dollar of income could cost this owner a $16,000 deduction. The phase-in turns that cliff into a slope.\n\nThe slope still has a price. The joint range is $150,000 wide, so each extra $1,500 of taxable income moves a couple 1% further along and takes $160 off this deduction, on top of the tax on the $1,500. An owner deciding whether to take a bonus or sell an asset this year needs that figure. One who assumes all or nothing will be wrong by thousands, in one direction or the other.",
+          "followups": [
+            "Is the single range half as wide?",
+            "What lowers taxable income before the QBI deduction?",
+            "What happens at the top of the range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qbi-inside-phase-in.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-inside-phase-in.card-steps": 1,
+        "reg-adjustments-and-deductions.qbi-inside-phase-in.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.temporary-deductions",
+      "hash": "65ec0a8c21d7",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.temporary-deductions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For four years, Congress is letting certain people pay less income tax: those who live on tips, work overtime, finance a new car, or are 65 or older. Each has a maximum, and each fades away as income rises.\n\nTheir place on the return is unusual. You can take them on top of the standard deduction, so nobody has to itemize to use them. But they come off after AGI, so they do not help with anything measured by AGI.\n\nThe amounts are ceilings. A server with $9,000 of tips deducts $9,000, not $25,000.",
+          "followups": [
+            "Where does each deduction start to phase out?",
+            "Which form are they claimed on?",
+            "Do married couples have to file jointly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.temporary-deductions.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben, 67 and single, waits tables at a restaurant in 2026. Ben has $20,000 of qualified tips, MAGI of $70,000, and takes the standard deduction.\n\n- **Tips:** all $20,000 is under the $25,000 maximum.\n- **Senior:** $6,000. It starts to shrink only above $75,000 of MAGI.\n\nBen deducts $20,000 + $6,000 = **$26,000** in addition to the standard deduction. AGI stays exactly where it was, and Social Security and Medicare tax is still due on the tips.",
+          "followups": [
+            "What if Ben's MAGI were $95,000?",
+            "Does a mandatory service charge count as a tip?",
+            "Can Ben also use the extra standard deduction for age?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.temporary-deductions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A worker who has always taken the standard deduction may never look past it, and these deductions sit on a separate schedule. For a server in a 12% bracket with $18,000 of tips, missing it costs $2,160 a year.\n\nPeople also expect too much of them. \"No tax on tips\" is not quite what the law says: payroll tax still comes out of every tipped dollar. Because AGI does not move, a senior's deduction does nothing for the medical floor. And since all four end after 2028, a household that has come to rely on them will see its tax go up in 2029.",
+          "followups": [
+            "Which jobs count for the tips deduction?",
+            "What car loans qualify?",
+            "Does the senior deduction change how Social Security is taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.temporary-deductions.card-plain": 1,
+        "reg-adjustments-and-deductions.temporary-deductions.card-example": 1,
+        "reg-adjustments-and-deductions.temporary-deductions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.senior-deduction-phase-out",
+      "hash": "288779b005d1",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is a bonus deduction for people 65 and older, on top of the extra standard deduction they already get for age. It is aimed at retirees with modest incomes, so it melts away as income grows: 6 cents for each dollar above $75,000.\n\nA single person with $125,000 is $50,000 over the line and loses $3,000 of the $6,000. At $175,000, nothing is left.\n\nIt is not an adjustment to income. It lowers what is taxed, but AGI stays the same, along with everything measured by it.",
+          "followups": [
+            "How does it work when both spouses are 65?",
+            "When does it disappear on a joint return?",
+            "Is this the same as the additional standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the full amount.** At 68, the taxpayer qualifies for $6,000.\n2. **Measure the excess MAGI.** A single filer's line is $75,000: $125,000 - $75,000 = $50,000.\n3. **Take 6% of the excess:** 6% × $50,000 = $3,000.\n4. **Subtract:** $6,000 - $3,000 = **$3,000**.\n\nThe usual slip is to use the joint threshold of $150,000. At $125,000 there would seem to be no excess, and the full $6,000 would be claimed. Another is to take 6% off the $6,000 itself, which gives $5,640. The 6% applies to the excess income, not to the deduction.",
+          "followups": [
+            "What if the taxpayer's MAGI were $180,000?",
+            "What if the taxpayer were married, with both spouses 68?",
+            "Does pension income count in MAGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A retiree's income can jump in a single year, for instance with a large IRA withdrawal. In this range, each extra $1,000 also takes away $60 of the deduction, so the withdrawal costs more tax than the bracket alone suggests. At 22%, the full $6,000 is worth $1,320.\n\nMany also heard that Social Security is no longer taxed. It still can be: this deduction leaves AGI and the taxation of benefits alone. Someone who stops their withholding on that belief faces a bill in April. And a married person who files separately gets none of the $6,000.",
+          "followups": [
+            "Which years does the deduction cover?",
+            "Do I have to itemize to claim it?",
+            "What must be on the return to claim it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-plain": 1,
+        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps": 1,
+        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-adjustments-and-deductions.qualified-overtime-premium",
+      "hash": "1371e4760b37",
+      "answers": [
+        {
+          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Time-and-a-half has two parts: the \"time,\" which is the ordinary rate, and the \"half,\" which is the reward for working long hours. The new deduction is for the reward only.\n\nThis worker makes $36 for an overtime hour. Of that, $24 is what any hour pays, and $12 is extra. So $12 of each overtime hour can be deducted, and over 100 hours that comes to $1,200.\n\nThe rest of the overtime check is taxed like the rest of their pay.",
+          "followups": [
+            "What if the employer pays double time?",
+            "Is overtime required only by a union contract covered?",
+            "What is the most a worker can deduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the premium for each hour:** $36 - $24 = $12.\n2. **Multiply by the overtime hours:** 100 × $12 = **$1,200**.\n3. **Check the maximum.** $1,200 is well under $12,500 ($25,000 on a joint return).\n4. **Check the phase-out.** MAGI is below it, so nothing is taken away.\n\nThe full overtime pay is 100 × $36 = $3,600. It all goes into gross income, and $1,200 is then deducted, which leaves $2,400 taxed.\n\nDeducting the whole $3,600 is the common error. The $24 paid for the hour itself never counts, so with time-and-a-half the deduction is one third of the overtime pay.",
+          "followups": [
+            "Where does the phase-out begin?",
+            "What if the pay stub shows only total overtime?",
+            "Would the deduction reduce AGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A worker who has heard \"no tax on overtime\" may expect the whole $3,600 to be free of tax. In a 12% bracket, the deduction saves $144, not $432, and Social Security and Medicare still take $275 from the overtime. Someone who works extra shifts on that belief brings home less than planned.\n\nOn the return, the error is costly to undo. A deduction of $3,600 is three times what the law allows, and the difference is taxed later with interest. The record that settles it is the regular rate, since the overtime total alone does not show the premium.",
+          "followups": [
+            "Which workers get no overtime deduction?",
+            "Does overtime under state law qualify?",
+            "When do these rules end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-adjustments-and-deductions.qualified-overtime-premium.card-plain": 1,
+        "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps": 1,
+        "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters": 1
+      }
+    }
+  ]
+}

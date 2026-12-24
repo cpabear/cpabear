@@ -1,0 +1,1415 @@
+{
+  "chapter": "reg-book-tax-differences",
+  "cards": [
+    {
+      "question": "reg-book-tax-differences.m-1-vs-m-3-threshold",
+      "hash": "731825de3bda",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every corporation's books and tax return disagree a little, and the IRS wants to see why. A smaller corporation explains the gap on a short form, Schedule M-1, with a handful of lines. A bigger one has to go through its income and expenses line by line on Schedule M-3 and say, for each gap, whether it will reverse later or never will.\n\nSize here means what the corporation **owns**, not what it earns. The IRS takes one snapshot, total assets on the last day of the tax year. A corporation with modest profit but a lot of property can land on Schedule M-3.",
+          "followups": [
+            "What if assets drop below $10 million before year end?",
+            "Does filing Schedule M-3 once commit the corporation to it?",
+            "Can a very small corporation skip Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. held $11,200,000 of total assets for most of Year 1. In December it used cash to pay off a $1,500,000 loan, so its Schedule L shows $9,700,000 on December 31.\n\nKodiak may file **Schedule M-1**. Only the balance on the last day counts, so the higher balance during the year does not matter.\n\nPolar Inc. ends the same year with $10,000,000 exactly. It must file **Schedule M-3**, because the rule covers $10 million *or more*. That Polar earned only $90,000 that year makes no difference.",
+          "followups": [
+            "Which figure on Schedule L does the test use?",
+            "Could Kodiak choose Schedule M-3 anyway?",
+            "What extra detail does Schedule M-3 ask Polar for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Schedule M-3 is a map for the examiner. Because each line shows a temporary and a permanent part, the IRS can go straight to an odd number, such as a large permanent deduction, instead of digging through one lump-sum adjustment.\n\nFor the corporation, crossing $10 million means more work: differences have to be tracked account by account during the year, not pieced together in spring. A preparer who files only Schedule M-1 for a corporation with $12 million of assets has sent in an incomplete return, and the client gets the IRS letter and pays for the redo.",
+          "followups": [
+            "Which accounts usually produce the largest differences?",
+            "Why does the IRS care if a difference is permanent?",
+            "How do the four columns of Schedule M-3 work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-plain": 1,
+        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-example": 1,
+        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.permanent-vs-temporary",
+      "hash": "34babb62399c",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.permanent-vs-temporary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question about any gap between the books and the return: will the other side ever catch up?\n\nIf a cost is on the books this year and on the return next year, the two sides disagree only about *when*. Over the years they show the same total. That gap is **temporary**, and the company records its future tax effect as a deferred tax asset or liability.\n\nIf the cost is on the books and the tax law never allows it, the two sides disagree about *whether*. There is no later year in which it evens out, so there is nothing to defer. The gap is **permanent**, and the company's tax is simply higher or lower than its book income suggests.",
+          "followups": [
+            "Can one item have both kinds of difference?",
+            "Why does only a temporary difference create deferred tax?",
+            "Which common items are permanent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.permanent-vs-temporary.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has $100,000 of book income before tax, after a $4,000 city fine and a $6,000 warranty accrual that it has not paid yet. The tax rate is 21%.\n\nTaxable income is $100,000 + $4,000 + $6,000 = $110,000, and the tax due is $23,100.\n\n- **Warranty (temporary):** Grizzly will deduct the $6,000 when it pays, so it records a deferred tax asset of 21% × $6,000 = $1,260.\n- **Fine (permanent):** no later deduction, so no deferred tax.\n\nIncome tax expense is $23,100 - $1,260 = $21,840, an effective rate of **21.84%** instead of 21%. The fine alone caused the extra.",
+          "followups": [
+            "What happens when Grizzly pays the warranty costs?",
+            "What would tax-exempt interest do to the effective rate?",
+            "Would both amounts be added back on Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.permanent-vs-temporary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors use the effective tax rate to forecast profit, and the label decides what goes into it. Suppose a corporation treats a $1,000,000 fine as temporary. At 21% it books a $210,000 deferred tax asset for a deduction that will never come, so net income and assets are both overstated by $210,000 until someone writes it off.\n\nThe opposite mistake hides a real future benefit or bill. If a warranty accrual is labeled permanent, nobody tracks it, and the corporation can miss the deduction in the year it finally pays, which means paying tax on income it did not have.",
+          "followups": [
+            "How do permanent differences move the effective tax rate?",
+            "Where does Schedule M-3 show the two kinds?",
+            "Which differences can be either kind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.permanent-vs-temporary.card-plain": 1,
+        "reg-book-tax-differences.permanent-vs-temporary.card-example": 1,
+        "reg-book-tax-differences.permanent-vs-temporary.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.permanent-add-backs",
+      "hash": "f2a6c64f2016",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.permanent-add-backs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are costs the company really paid, and the books rightly show them. The tax law just refuses to share in them. Each one has its own reason: a deduction for a fine would soften the punishment, a deduction for lobbying would have other taxpayers fund politics, and a deduction for the cost of earning tax-free income would reward the same dollar twice.\n\nBecause the refusal is for good, the cost never turns up on a later return. So taxable income is higher than book income by the full amount this year, and no future year gives it back.",
+          "followups": [
+            "Why is only half of business meals on this list?",
+            "Is state income tax on this list?",
+            "Do any income items never reverse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.permanent-add-backs.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' books for Year 1 include a $3,000 fine from the state, $5,000 of premiums on a policy that insures its president and pays Panda, and a $7,000 accrual for warranty repairs it has not paid for.\n\nAll three reduce book income, and all three are added back on Schedule M-1, $15,000 in total. Only **$8,000** is permanent, the fine and the premiums. Panda will deduct the $7,000 when it pays for the repairs, so that part is temporary.\n\nBeing added back does not make an expense permanent. What counts is whether a later return will ever deduct it.",
+          "followups": [
+            "How would the $7,000 affect deferred tax?",
+            "What if the president's family were the beneficiary?",
+            "What happens on Schedule M-1 when the policy pays out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.permanent-add-backs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A nondeductible expense costs a corporation its full price. A $10,000 deductible repair costs $7,900 after a 21% tax saving, while a $10,000 fine costs $10,000. Managers who budget both the same way underestimate what the fine will take out of cash.\n\nFor the preparer, each of these is an easy item to leave in a deduction total, because it sits in an ordinary expense account such as \"miscellaneous\" or \"travel.\" Missing a $40,000 lobbying payment understates tax by $8,400, and the client owes that later with interest and perhaps a penalty.",
+          "followups": [
+            "Which trial balance accounts hide these expenses?",
+            "How do these expenses change the effective tax rate?",
+            "Why is there no deferred tax asset for them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.permanent-add-backs.card-plain": 1,
+        "reg-book-tax-differences.permanent-add-backs.card-example": 1,
+        "reg-book-tax-differences.permanent-add-backs.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.spot-the-permanent-difference",
+      "hash": "d86aa6b6f16d",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.spot-the-permanent-difference.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All four costs lower book income today without lowering taxable income by the same amount, so they look alike. The way to tell them apart is to ask what the company is waiting for.\n\nWith warranties it is waiting to pay for the repairs. With bad debts it is waiting for a customer's account to be written off. With excess interest it is waiting for a year with enough room under the limit. Each wait can end with a deduction.\n\nWith the fine, there is nothing to wait for. The tax law says no, not later, so that gap stays for good.",
+          "followups": [
+            "What limit makes interest \"excess\"?",
+            "How long can the excess interest carry forward?",
+            "Are damages paid to a customer treated like a fine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.spot-the-permanent-difference.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s books show four items that its return treats differently: $9,000 of political contributions, a $20,000 net capital loss, $12,000 of rent collected for next year, and $30,000 of tax depreciation over book depreciation.\n\nOnly the **political contributions** are permanent, because no return will ever deduct them.\n\nThe capital loss can be carried to other years and used against capital gains. The rent is taxed now and reaches the books next year. The depreciation evens out as the books catch up. Those three are temporary, whether they raise taxable income now (the loss and the rent) or lower it (the depreciation).",
+          "followups": [
+            "Which of these creates a deferred tax liability?",
+            "What if the capital loss expires unused?",
+            "How is each one entered on Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.spot-the-permanent-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label tells the company whether it has a future deduction worth recording. For $50,000 of accrued warranties at a 21% rate, the answer is yes, a $10,500 deferred tax asset. For a $50,000 fine, the answer is no.\n\nMix them up and the balance sheet shows a tax benefit that will never arrive, which misleads a lender who counts it as an asset. In the other direction, a write-off or an interest carryforward that nobody is tracking may never be claimed, and the company pays tax it did not owe.",
+          "followups": [
+            "How does a company track an interest carryforward?",
+            "What reverses the bad debt difference?",
+            "What does a permanent difference do to the effective rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.spot-the-permanent-difference.card-plain": 1,
+        "reg-book-tax-differences.spot-the-permanent-difference.card-example": 1,
+        "reg-book-tax-differences.spot-the-permanent-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.meals-and-entertainment-addback",
+      "hash": "11f98b60712c",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Taking a client to lunch is partly business and partly just lunch, so the tax law settles for half. Taking the same client to a ball game gets nothing, however much business was discussed.\n\nThe books do not care about any of this. They expensed all $24,000, because the money was spent. To get from book income to taxable income, you put back the part the return will not accept: half of the meals and every dollar of the entertainment. None of it is allowed later, so the gap is permanent.",
+          "followups": [
+            "Why is entertainment treated more harshly than meals?",
+            "Which employee meals are fully nondeductible from 2026?",
+            "Where do these accounts appear on a trial balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Meals.** The return allows 50%, so the part to put back is the other half: 50% × $18,000 = $9,000.\n2. **Entertainment.** None of it is deductible, so all $6,000 goes back.\n3. **Add the two.** $9,000 + $6,000 = **$15,000**.\n\nAs a check, the books deducted $18,000 + $6,000 = $24,000 and the return deducts only $9,000. The gap is $24,000 - $9,000 = $15,000.\n\nThe common slip is to apply 50% to the whole $24,000, which gives $12,000. The half rule belongs to meals alone. Another is to stop at the $9,000 the return *allows* and enter that. Schedule M-1 adds back what is **not** allowed.",
+          "followups": [
+            "What if $4,000 of the meals were at a company cafeteria?",
+            "How does the addback change the tax due?",
+            "Which columns would this use on Schedule M-3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often post both costs to one account called \"meals and entertainment,\" and a preparer who takes 50% of the balance gives the client a deduction the law does not. With $18,000 of meals and $6,000 of entertainment, that overstates deductions by $3,000. On a company that entertains a lot, the same shortcut can cost real money once an examiner finds it.\n\nIt also changes behavior. At 21%, $1,000 spent on a client dinner costs $895 after tax, and $1,000 on concert tickets costs the full $1,000. Splitting the account during the year is far cheaper than sorting receipts later.",
+          "followups": [
+            "What is the usual percentage for entertainment?",
+            "Are on-site employee meals still 50% deductible?",
+            "Why do these differences never create deferred tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.meals-and-entertainment-addback.card-plain": 1,
+        "reg-book-tax-differences.meals-and-entertainment-addback.card-steps": 1,
+        "reg-book-tax-differences.meals-and-entertainment-addback.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.corporate-owned-life-insurance",
+      "hash": "436e8486c802",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company insures the life of someone it could not easily replace, and names itself to collect if that person dies. The tax law leaves the whole arrangement outside the system: it does not tax the payout, and in return it does not let the company deduct what it paid for the coverage.\n\nThe books record both. Premiums are an expense and the payout is income. So the adjustments run in opposite directions: add back the expense the return ignores, and take out the income the return ignores. Neither one ever evens out later.",
+          "followups": [
+            "What if the employee's family gets the payout?",
+            "Why are premiums nondeductible when the payout is tax-free?",
+            "Which trial balance account should prompt this check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. pays $6,000 a year to insure its chief engineer, with Bear as the beneficiary. In Years 1 and 2 it adds back $6,000 each year on Schedule M-1.\n\nIn Year 3 the engineer dies early in January, before that year's premium is due, and Bear collects $500,000, all of it book income. Bear **subtracts $500,000** on its Year 3 Schedule M-1, because the payout is not taxed.\n\nThe Year 3 subtraction is not a reversal of the earlier addbacks. Each stands alone, and Bear never records deferred tax for any of them.",
+          "followups": [
+            "What is the total adjustment over the three years?",
+            "How does the payout affect Bear's effective tax rate?",
+            "Where on Schedule M-1 does each amount go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.corporate-owned-life-insurance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The large number is the payout. A preparer who works from book income and misses the subtraction reports $1,000,000 of insurance proceeds as taxable, and at 21% the corporation pays $210,000 it does not owe, usually in the same year it lost a key person and needs the cash.\n\nMissing the premium is smaller but happens every year. The expense hides in an \"insurance\" account beside property and liability coverage, which are deductible, so the return quietly overstates its deductions until someone asks who the beneficiary is.",
+          "followups": [
+            "How do I find the beneficiary when reviewing accounts?",
+            "What if the family is the beneficiary instead?",
+            "Why is there no deferred tax for either one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.corporate-owned-life-insurance.card-plain": 1,
+        "reg-book-tax-differences.corporate-owned-life-insurance.card-example": 1,
+        "reg-book-tax-differences.corporate-owned-life-insurance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.tax-exempt-bond-interest",
+      "hash": "9f911da778bf",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.tax-exempt-bond-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company borrowed money, bought bonds whose interest is tax-free, and kept the difference. If it could also deduct the interest on the loan, it would get a tax saving for earning income that is never taxed. The law closes that door: tax-free income goes out, and the cost of earning it goes out too.\n\nWhat is left is a $7,000 profit, $12,000 earned less $5,000 paid, that is on the books and nowhere on the return. So taxable income is $7,000 below book income, for good.",
+          "followups": [
+            "Which line of Schedule M-1 shows each amount?",
+            "Does either amount create deferred tax?",
+            "Would interest on a loan for equipment be deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.tax-exempt-bond-interest.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the tax-free income.** The books include $12,000 of municipal bond interest that the return excludes: subtract $12,000.\n2. **Put back the interest paid.** The books deducted $5,000 on the loan. Because the loan bought tax-exempt bonds, the return does not allow it: add $5,000.\n3. **Net the two.** -$12,000 + $5,000 = **-$7,000**, a net subtraction.\n\nThe slip is to stop after step 1 and subtract the whole $12,000. That leaves a $5,000 nondeductible expense inside taxable income, which understates it by $5,000. On the form these are two separate lines, one addition and one subtraction, even though the net effect is $7,000.",
+          "followups": [
+            "What if only half the loan bought the bonds?",
+            "Would this change the corporation's effective tax rate?",
+            "How do these two amounts appear on Schedule M-3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.tax-exempt-bond-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the second half of the rule, a corporation could borrow at 6%, buy municipal bonds that pay 5%, and still come out ahead. A 21% deduction would cut the loan's cost to 4.74%, and the Treasury would be paying for the trade. Disallowing the interest removes that profit, so the bonds have to be worth buying on their own.\n\nA company that misses the rule tends to miss it for years, since the loan interest is buried in ordinary interest expense. An examiner who sees tax-exempt income and debt on the same return will ask about it.",
+          "followups": [
+            "What other limit applies to interest expense?",
+            "Why are both parts permanent differences?",
+            "How do I spot this on a trial balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.tax-exempt-bond-interest.card-plain": 1,
+        "reg-book-tax-differences.tax-exempt-bond-interest.card-steps": 1,
+        "reg-book-tax-differences.tax-exempt-bond-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.dividends-deduction-and-m-1",
+      "hash": "9a22867e8678",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Schedule M-1 is a bridge from book income to one particular line of the tax return, and that line comes *before* two last deductions: the one for past losses and the one for dividends received from other corporations. Anything taken after the bridge ends cannot be on the bridge.\n\nThat does not make it unimportant. The deduction lowers the tax, the books never record it as an expense, and it never evens out later. So it is a permanent difference that you find further down the return rather than on Schedule M-1.",
+          "followups": [
+            "Which other deduction comes after Schedule M-1 ends?",
+            "Does the dividend itself appear on Schedule M-1?",
+            "How does the deduction change the effective tax rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries owns 5% of Kodiak Co. and receives a $20,000 cash dividend. The books and the return both count it as $20,000 of income, so Schedule M-1 shows **nothing** for it.\n\nSay Schedule M-1 ends at $300,000. Then, further down the return, Panda takes its dividends-received deduction, 50% × $20,000 = $10,000 at this level of ownership, and its taxable income falls to $290,000.\n\nHad Panda also subtracted the $10,000 on Schedule M-1, the deduction would have been counted twice and taxable income would be $10,000 too low.",
+          "followups": [
+            "What percentage applies if Panda owned 30%?",
+            "How would the equity method change Schedule M-1?",
+            "What limits the dividends-received deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Schedule M-1 has to tie to a specific line of Form 1120. If someone slips the dividends-received deduction into it, the reconciliation no longer matches the return, and the mismatch is just the kind of thing that draws a question. Worse, if the preparer then takes the deduction again in its proper place, a corporation with $100,000 of eligible dividends could deduct $50,000 twice and underpay by $10,500.\n\nThe other risk is forgetting it. Since Schedule M-1 never mentions the deduction, someone who stops there leaves the corporation paying full tax on income that was already taxed inside the payer.",
+          "followups": [
+            "Why does the deduction exist in the first place?",
+            "Where does the NOL deduction go?",
+            "Is it still permanent if it is not on Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.dividends-deduction-and-m-1.card-plain": 1,
+        "reg-book-tax-differences.dividends-deduction-and-m-1.card-example": 1,
+        "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.iso-vs-nqso",
+      "hash": "35f41cc1a54c",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.iso-vs-nqso.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The books treat every stock option as pay and spread its estimated value over the years the employee earns it. The tax law looks instead at what the employee reports.\n\nWith a nonqualified option, the employee has wages on the day of exercise, and the company deducts the same amount that day. So the company's deduction comes, just later than the book expense.\n\nWith an incentive option, the employee gets a tax break and reports no wages, so the company gets no deduction. Its book expense has nothing to match it on any return, unless the employee sells the shares too soon.",
+          "followups": [
+            "What happens if the employee sells ISO shares early?",
+            "Why does the spread rarely equal the book expense?",
+            "Is the ISO expense still a cost on the books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.iso-vs-nqso.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. grants two options that vest over two years. Its books expense $5,000 a year on the incentive option and $8,000 a year on the nonqualified one, so it adds back **$13,000** in each year.\n\nIn Year 3 both employees exercise and hold their shares. The nonqualified option's spread is $22,000, which Cub deducts and that employee reports as wages. Against $16,000 of book expense, $16,000 of the deduction is the reversal and the other $6,000 never appears as book expense.\n\nThe incentive option gives Cub nothing in Year 3, so its $10,000 stays permanent.",
+          "followups": [
+            "What would a disqualifying disposition give Cub?",
+            "Would the nonqualified option create a deferred tax asset?",
+            "What if the nonqualified option expires unexercised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.iso-vs-nqso.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the type of option splits a tax benefit between two parties. Incentive options favor the employee and cost the corporation its deduction. On a $500,000 spread at 21%, that is $105,000 of tax the corporation would have saved with nonqualified options. A board that sees the same book expense for both may not notice.\n\nIt also decides what to record. Booking a deferred tax asset for incentive options overstates assets, because the deduction may never come. Forgetting the one for nonqualified options understates them and makes the exercise-year deduction easy to miss.",
+          "followups": [
+            "What does an early sale of ISO shares change?",
+            "How does the employee's tax differ between the two?",
+            "When would the corporation deduct part of an ISO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.iso-vs-nqso.card-plain": 1,
+        "reg-book-tax-differences.iso-vs-nqso.card-example": 1,
+        "reg-book-tax-differences.iso-vs-nqso.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.deferred-tax-direction",
+      "hash": "8f37cb1de76e",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.deferred-tax-direction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is like paying a bill early. If the company pays tax now on income its books will show later, it has prepaid some of its tax, and a prepayment is something of value: an **asset**. Future tax bills will be smaller than the books suggest.\n\nIf the company's taxable income is low now because it took deductions early, it has put off part of its tax. It has to make that up in later years, so it owes something: a **liability**.\n\nSo look at who is ahead this year. The return ahead means an asset. The books ahead means a liability.",
+          "followups": [
+            "Which common items create a deferred tax asset?",
+            "Do permanent differences ever create either one?",
+            "How is the amount of deferred tax measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.deferred-tax-direction.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has two timing differences in Year 1, and its tax rate is 21%.\n\n- In December a tenant pays $30,000 of rent for Year 2. It is taxed now and reaches the books next year. Polar has prepaid 21% × $30,000 = $6,300 of tax, a **deferred tax asset**.\n- It sells land at a $50,000 gain, with all the payments due in Year 2, and uses the installment method. The books show the gain now, and the return shows it next year. Polar has put off 21% × $50,000 = $10,500 of tax, a **deferred tax liability**.",
+          "followups": [
+            "What happens to both balances in Year 2?",
+            "How would each appear on Schedule M-1?",
+            "What would bonus depreciation add to this picture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.deferred-tax-direction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Getting the direction backward doubles the error. Suppose $100,000 of advance payments was taxed early, at 21%. The company should show a $21,000 asset. Recording a $21,000 liability instead puts net income and equity $42,000 too low, and a lender who tests a debt ratio sees a weaker company than the real one.\n\nThe direction also tells management what is coming. A large deferred tax liability from bonus depreciation warns that tax payments will outrun book tax expense in later years, when the deductions are gone. A company that reads it as \"savings\" may not have the cash set aside.",
+          "followups": [
+            "When does a deferred tax liability actually get paid?",
+            "Why does equipment usually create a liability?",
+            "Does an expired carryforward destroy a deferred tax asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.deferred-tax-direction.card-plain": 1,
+        "reg-book-tax-differences.deferred-tax-direction.card-example": 1,
+        "reg-book-tax-differences.deferred-tax-direction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.depreciation-difference",
+      "hash": "d8bbfecf8516",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.depreciation-difference.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both sides agree that the equipment cost $80,000 and that all of it will be deducted. They disagree on speed. The tax law lets the company write off everything in the first year, to encourage buying equipment. The books spread the cost over the years the equipment is used.\n\nSo in Year 1 the return shows a much bigger deduction, and taxable income falls below book income by the gap. It is a head start, not a gift. In later years the books keep recording depreciation and the return has none left, so the tax the company put off comes due.",
+          "followups": [
+            "What does Schedule M-1 show in Year 2?",
+            "Would Section 179 give the same kind of difference?",
+            "How large is the deferred tax liability at 21%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.depreciation-difference.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax depreciation.** 100% bonus means the whole cost is deducted now: 100% × $80,000 = $80,000.\n2. **Compare it with the books.** The books already took $8,000, so the return's extra deduction is $80,000 - $8,000 = $72,000.\n3. **Pick the direction.** The extra deduction is on the return but not on the books, so Schedule M-1 **subtracts $72,000**.\n4. **Deferred tax.** Taxable income is lower now and higher later, which is a **deferred tax liability**. At a 21% rate it would be 21% × $72,000 = $15,120.\n\nThe usual slip is to subtract the full $80,000. Book income has already been reduced by $8,000, so that would deduct the same $8,000 twice.",
+          "followups": [
+            "How much reverses in each later year?",
+            "What if the equipment is sold in Year 3?",
+            "Where does this go on Schedule M-3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.depreciation-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cash is the point of bonus depreciation. At 21%, an extra $72,000 deduction keeps $15,120 in the company this year, money it can put into the business. The catch is that it is borrowed from later years, not saved.\n\nThat is why the books show a liability. Without it, Year 1 net income would look $15,120 better than it should, and the following years worse, for a purchase that did not change what the company earned. An owner who spends the first-year saving as if it were profit is surprised later, when tax bills come in higher than book income would suggest.",
+          "followups": [
+            "Can a corporation choose not to take bonus depreciation?",
+            "Does this difference change the effective tax rate?",
+            "What if the company stops buying equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.depreciation-difference.card-plain": 1,
+        "reg-book-tax-differences.depreciation-difference.card-steps": 1,
+        "reg-book-tax-differences.depreciation-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.depreciation-reversal",
+      "hash": "bebf51b900f7",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.depreciation-reversal.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In Year 1 the return used up the entire deduction. In Year 2 the equipment is still working, so the books keep recording a year's wear, $10,000. The return has nothing left to record.\n\nBook income is therefore $10,000 lower than taxable income, and Schedule M-1 has to put that amount back. It is the other half of the Year 1 adjustment coming home: the company took the deduction early, and each year after that it goes without one. The \"deferred\" tax is now being paid, so the liability gets smaller.",
+          "followups": [
+            "When does the deferred tax liability reach zero?",
+            "What did Schedule M-1 show in Year 1?",
+            "What happens if the equipment is sold early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.depreciation-reversal.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. buys a $50,000 machine at the start of Year 1 and takes 100% bonus depreciation. Its books use straight-line over 5 years, $10,000 a year.\n\n| Year | Tax | Book | Schedule M-1 |\n|---|---:|---:|---:|\n| 1 | $50,000 | $10,000 | Subtract $40,000 |\n| 2 to 5, each | $0 | $10,000 | Add $10,000 |\n\nThe four additions, 4 × $10,000 = $40,000, exactly undo the first subtraction. At 21%, the deferred tax liability starts at $8,400 and falls by $2,100 a year until it is gone.",
+          "followups": [
+            "What if Kodiak sold the machine in Year 3?",
+            "What if Kodiak buys another machine every year?",
+            "How would MACRS without bonus change the table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.depreciation-reversal.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is the year the bill arrives. A company that enjoyed a large deduction in Year 1 owes tax in Year 2 on more income than its books show, and a budget built from book income comes up short. On $1,000,000 of equipment depreciated over 10 years, that is $100,000 of extra taxable income and $21,000 of extra tax each year.\n\nThe adjustment is also easy to forget, because nothing new happened to the equipment. A preparer who leaves out the addback lets the corporation deduct the same cost twice, once as bonus depreciation and again through the books.",
+          "followups": [
+            "How does a company track old bonus depreciation?",
+            "Does the deferred tax liability affect cash?",
+            "Is the total deduction the same over the asset's life?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.depreciation-reversal.card-plain": 1,
+        "reg-book-tax-differences.depreciation-reversal.card-example": 1,
+        "reg-book-tax-differences.depreciation-reversal.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.warranty-adjustment",
+      "hash": "adfeb5e6f7f7",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.warranty-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the company sells a product with a warranty, its books estimate the repairs that sale will cause and record the cost right away. The tax law does not accept estimates here. It waits until the company actually pays for repairs.\n\nSo the books say $50,000 and the return says $32,000. The $18,000 between them is a cost the return has not accepted *yet*. Taxable income is higher this year, and it will be lower in the year those repairs are paid for. Since tax was paid early, the company has a deferred tax asset.",
+          "followups": [
+            "What if payments are larger than the accrual?",
+            "What balance sheet account tracks the difference?",
+            "Are other estimated liabilities treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.warranty-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What the books deducted.** The accrual, $50,000.\n2. **What the return allows.** Only the costs paid this year, $32,000.\n3. **The gap.** $50,000 - $32,000 = $18,000.\n4. **Direction.** The books deducted more than the return, so Schedule M-1 **adds back $18,000**.\n5. **Type.** The $18,000 will be deducted when it is paid, so the difference is temporary and creates a **deferred tax asset**. At a 21% rate it would be 21% × $18,000 = $3,780.\n\nThe common slip is to add back the whole $50,000. The return does allow a deduction this year, for the $32,000 paid, so only the unpaid part goes back.",
+          "followups": [
+            "What if $60,000 had been paid this year?",
+            "How does the warranty liability change here?",
+            "Which columns would this use on Schedule M-3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.warranty-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Estimates are easy to stretch. If accruals were deductible, a company could shave its tax bill every December by raising its guess about future repairs. Waiting for payment ties the deduction to money that actually left.\n\nFor a growing company, this has a cost: accruals keep running ahead of payments, so it pays tax each year on income its books do not show. A preparer who deducts the accrual understates tax, and here the error is $18,000 of income, or $3,780 at 21%. One who loses track of old accruals makes the client miss the deduction when the repairs are finally paid.",
+          "followups": [
+            "How do bad debts compare with this rule?",
+            "When would this difference fully reverse?",
+            "Does the warranty difference affect the effective tax rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.warranty-adjustment.card-plain": 1,
+        "reg-book-tax-differences.warranty-adjustment.card-steps": 1,
+        "reg-book-tax-differences.warranty-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.capital-loss-on-m-1",
+      "hash": "7a7a979c115f",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.capital-loss-on-m-1.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation may use losses on investments only against gains on investments. If it lost more than it gained this year, the return simply sets the extra loss aside, while the books have already counted it. So the $20,000 goes back into income.\n\nIt counts as temporary because the loss is not dead. The corporation can take it back to gains from the last three years or hold it for gains in the next five. It becomes worthless only if no such gains turn up in time.",
+          "followups": [
+            "Which year does the loss go to first?",
+            "Does this create a deferred tax asset?",
+            "What if no capital gains appear in five years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.capital-loss-on-m-1.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells stock in Year 4 at a $35,000 loss and other stock at a $10,000 gain. Its books include the $25,000 net loss. The return allows none of it, so Grizzly **adds back $25,000**.\n\nIn Year 1 Grizzly had a $15,000 net capital gain. It carries the loss back, uses $15,000 of it, and claims a refund of the tax paid on that gain. The remaining $10,000 goes forward for up to five years.\n\nIf Year 5 brings a $12,000 capital gain, the last $10,000 offsets it. Schedule M-1 then **subtracts $10,000** for a deduction that is not on that year's books.",
+          "followups": [
+            "Could the loss offset Grizzly's sales profit instead?",
+            "What if Year 2 also had a capital gain?",
+            "What deferred tax does the $10,000 create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.capital-loss-on-m-1.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A corporation that deducts a $20,000 net capital loss against its operating profit underpays its tax by $4,200 at 21%. The IRS sees it easily, because the loss is reported on its own schedule, and the corporation pays the tax back with interest.\n\nThe loss also has a clock on it. Three years back can mean a refund in hand now, but only if someone checks the old returns for gains. Five years forward is a deadline: a corporation holding stock with a gain may want to sell it before the loss expires, or the deduction is gone for good.",
+          "followups": [
+            "What happens if the loss expires unused?",
+            "What deferred tax does this loss create?",
+            "How does this differ from an NOL carryforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.capital-loss-on-m-1.card-plain": 1,
+        "reg-book-tax-differences.capital-loss-on-m-1.card-example": 1,
+        "reg-book-tax-differences.capital-loss-on-m-1.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.installment-sale-difference",
+      "hash": "d8c210e9dd08",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.installment-sale-difference.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a company sells land and lets the buyer pay over several years. The books say the sale is done, so the whole profit counts today. The tax law takes a more practical view: the seller has not collected the money yet, so it taxes the profit bit by bit as each payment comes in.\n\nIn the year of sale, then, the books are ahead and taxable income is lower. In later years the return keeps reporting gain while the books have none left to report. By the last payment the two totals match.",
+          "followups": [
+            "How is the taxable part of each payment figured?",
+            "Does this create a deferred tax asset or liability?",
+            "Is interest on the note treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.installment-sale-difference.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells land that cost $60,000 for $100,000. The buyer pays $25,000 now and $25,000 in each of the next three years, plus interest. Polar uses the installment method.\n\n- **Books, Year 1:** the full gain, $100,000 - $60,000 = $40,000.\n- **Return, Year 1:** the gain is 40% of the price, so 40% × $25,000 = $10,000.\n\nPolar **subtracts $30,000** on its Year 1 Schedule M-1. In each of Years 2, 3, and 4, it reports $10,000 of gain on the return and none on the books, so it **adds $10,000** a year until the $30,000 has reversed.",
+          "followups": [
+            "What if the buyer paid the balance early?",
+            "How is the interest reported in each year?",
+            "What deferred tax would Polar record in Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.installment-sale-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax due before the cash arrives can sink a sale. If Polar owed tax on a $400,000 gain after collecting only $50,000, at 21% the $84,000 bill would be more than it had received. Spreading the gain lets the buyer's payments cover the tax.\n\nThe danger comes later. In Year 3 nothing about the old sale shows on the income statement, so a preparer working from the books can miss the gain in that year's payment. The corporation then underreports income and hears from the IRS. The deferred tax liability on the balance sheet is the reminder that tax is still owed.",
+          "followups": [
+            "When has the difference fully reversed?",
+            "What does Schedule M-1 show in later years?",
+            "How does the deferred tax liability shrink over time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.installment-sale-difference.card-plain": 1,
+        "reg-book-tax-differences.installment-sale-difference.card-example": 1,
+        "reg-book-tax-differences.installment-sale-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.advance-payment-deferral-method",
+      "hash": "38a50d517043",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.advance-payment-deferral-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company was paid up front for three years of work. Its books count the money as it does the work. The tax law is less patient, because the cash is already in the bank, but it does allow a short delay.\n\nIn the first year the return copies the books. After that it stops waiting: everything not yet taxed is taxed in the second year, even the part for work the company will do in Years 3 and 4. So the tax bill comes well before some of the income shows on the books.",
+          "followups": [
+            "What if the company does not elect the deferral?",
+            "Does this method apply to rent?",
+            "What does Schedule M-1 show in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.advance-payment-deferral-method.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1.** The deferral method follows the books in the year of receipt: **$6,000**.\n2. **Year 2.** All the rest is taxed, whatever the books do: $36,000 - $6,000 = **$30,000**.\n3. **Later years.** Nothing is left to tax. The books still have $36,000 - $6,000 - $12,000 = $18,000 to recognize.\n\nOn Schedule M-1, Year 1 needs no adjustment, because books and tax agree. Year 2 adds $30,000 - $12,000 = $18,000, and the later years subtract that $18,000 as the books recognize it.\n\nThe usual slip is to tax $12,000 in Year 2 by following the books again. The match with the books lasts one year only.",
+          "followups": [
+            "What would be taxed without the deferral method?",
+            "What deferred tax arises in Year 2?",
+            "Would a two-year contract change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.advance-payment-deferral-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company pays tax on $30,000 in Year 2 while its books show $12,000 of revenue. At 21%, that is $3,780 more tax than the income statement suggests, on work it still has to perform and pay staff to do. A company that sells long service contracts and has already spent the cash can come up short.\n\nFor the preparer, the risk is in the \"deferred revenue\" account. Leaving the balance untaxed until it is earned understates Year 2 income by $18,000 on this one contract. The IRS can collect the tax and interest, and the same mistake repeats with every customer.",
+          "followups": [
+            "How do I spot this on a trial balance?",
+            "Why does the law allow only one year of delay?",
+            "Is this a deferred tax asset or liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.advance-payment-deferral-method.card-plain": 1,
+        "reg-book-tax-differences.advance-payment-deferral-method.card-steps": 1,
+        "reg-book-tax-differences.advance-payment-deferral-method.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.advance-rent",
+      "hash": "bcfe60c4fc39",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.advance-rent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tenant pays next year's rent early. The landlord's books wait, because the tenant has not used the space yet. The tax law does not wait: the money is in hand, so it is income today.\n\nCompanies paid in advance for services can push some of the tax to the next year. Rent is left out of that relief, so there is no choice to make. The landlord pays tax on all $24,000 this year, and next year the books show the rent with no tax on it. The total is the same, and only the timing differs.",
+          "followups": [
+            "Is this a deferred tax asset or a liability?",
+            "Does this apply to accrual-method landlords too?",
+            "What does Schedule M-1 show next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.advance-rent.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., an accrual-method corporation, owns a warehouse. On December 20, Year 1, its tenant pays $18,000 for January through March of Year 2.\n\n- **Year 1:** the return includes $18,000 and the books show a liability, so Schedule M-1 **adds $18,000**.\n- **Year 2:** the books recognize $18,000 and the return shows nothing, so Schedule M-1 **subtracts $18,000**.\n\nAt 21%, Koala records a deferred tax asset of $3,780 in Year 1 and uses it up in Year 2. Being on the accrual method does not help Koala here.",
+          "followups": [
+            "What if the $18,000 had been for cleaning services?",
+            "What if the tenant had paid on January 2?",
+            "How would a two-year prepayment be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.advance-rent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord who asks for a year's rent in December pulls a year of tax forward with it. On $240,000 at 21%, that is $50,400 due for Year 1 on income the books will not show until Year 2. Collecting the same check in January would move the tax a full year.\n\nAccrual-method landlords are the ones caught out. They are used to reporting income as they earn it, so the payment sits in \"unearned rent\" and is left off the return. The IRS adds it back, with interest from the earlier year.",
+          "followups": [
+            "How are advance payments for services different?",
+            "Which trial balance account should prompt this check?",
+            "Why does advance rent get no deferral?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.advance-rent.card-plain": 1,
+        "reg-book-tax-differences.advance-rent.card-example": 1,
+        "reg-book-tax-differences.advance-rent.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.contributions-below-the-floor",
+      "hash": "eb9863abbdaf",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.contributions-below-the-floor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Starting in 2026, the first slice of a corporation's giving, 1% of its taxable income, earns no deduction this year. Whether that slice is gone for good depends on how generous the corporation was overall.\n\nIf its gifts stayed at or under the 10% ceiling, the slice is lost. No other year will ever use it, so it is a **permanent** difference. If its gifts went over the ceiling, the slice joins the excess and carries forward up to five years, so it is **temporary**. It is an odd result: only the biggest givers get the first slice back.",
+          "followups": [
+            "What income figure is the 1% based on?",
+            "In what order are carried-forward gifts used?",
+            "What is the most a corporation can deduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.contributions-below-the-floor.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s taxable income for these limits is $1,000,000 in 2026, so its floor is $10,000 and its cap is $100,000.\n\n- **Gives $40,000.** It deducts $40,000 - $10,000 = $30,000. The gifts are under the cap, so the $10,000 is lost: a **permanent** difference.\n- **Gives $120,000 instead.** It deducts only the part between the floor and the cap, $100,000 - $10,000 = $90,000. The other $30,000 carries forward: the $20,000 over the cap and, because the cap was exceeded, the $10,000 below the floor too. All of it is **temporary**.",
+          "followups": [
+            "How long can the $30,000 carry forward?",
+            "Does the floor apply again next year?",
+            "How would each case look on Schedule M-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.contributions-below-the-floor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company with $5,000,000 of taxable income that gives $50,000 a year now deducts nothing, because the gifts only reach the floor. At 21% it loses $10,500 of tax savings it used to count on, every year. Some companies respond by giving several years' gifts in one year, so the floor applies once.\n\nThe books have to match. Recording a deferred tax asset for an amount that will never be deducted overstates assets, and a preparer who carries it forward by habit claims a deduction the corporation is not entitled to.",
+          "followups": [
+            "What if gifts are exactly at the 10% cap?",
+            "Why is the excess over 10% treated differently?",
+            "What does the floor do to the effective tax rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.contributions-below-the-floor.card-plain": 1,
+        "reg-book-tax-differences.contributions-below-the-floor.card-example": 1,
+        "reg-book-tax-differences.contributions-below-the-floor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.unrealized-gain-reversal",
+      "hash": "338cdea08029",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The books watch the stock's price every year end and count the change as income. The tax law ignores the price until the stock is sold, then looks at the whole trip from purchase to sale.\n\nAt the end of Year 1 the books are $15,000 ahead, so Schedule M-1 takes that out. In Year 2 the books see only the last leg, a drop from $95,000 to $90,000, which is a loss. The return sees $80,000 become $90,000, which is a gain. Putting the $15,000 back closes the gap. Across both years, each side shows $10,000.",
+          "followups": [
+            "What if the stock had fallen in Year 1?",
+            "What deferred tax exists at the end of Year 1?",
+            "Does this apply to stock with significant influence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1, books.** The stock rises from cost to fair value: $95,000 - $80,000 = $15,000 of book income.\n2. **Year 1, return.** Nothing was sold, so nothing is taxed. Schedule M-1 **subtracts $15,000**.\n3. **Year 2, books.** The sale is measured from the last carrying amount: $90,000 - $95,000 = -$5,000, a loss.\n4. **Year 2, return.** The sale is measured from cost: $90,000 - $80,000 = $10,000 gain.\n5. **Year 2 adjustment.** To go from -$5,000 to $10,000, Schedule M-1 **adds $15,000**.\n\nThe slip is to add only $10,000 in Year 2, the taxable gain. That forgets that the $5,000 book loss also has to come out.",
+          "followups": [
+            "What if it had sold for $100,000?",
+            "What if the stock is held through Year 3?",
+            "Is the $10,000 gain ordinary or capital?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taxing price changes would make a company sell stock to pay tax on gains it has not collected, and give the money back if prices fell. Waiting for the sale avoids that.\n\nThe trap is Year 2. The income statement shows a $5,000 *loss*, so a preparer working from the books may report a loss, or nothing, when the corporation has a $10,000 taxable gain. The broker reports the sale to the IRS, so the mismatch surfaces, and the corporation owes tax and interest. Keeping a record of each stock's original cost, beside its book value, is what prevents it.",
+          "followups": [
+            "Where is the original cost usually tracked?",
+            "How would an unrealized loss be adjusted?",
+            "Do available-for-sale debt securities work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.unrealized-gain-reversal.card-plain": 1,
+        "reg-book-tax-differences.unrealized-gain-reversal.card-steps": 1,
+        "reg-book-tax-differences.unrealized-gain-reversal.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.equity-method-adjustment",
+      "hash": "2bbb8caa41a1",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.equity-method-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Grizzly owns enough of Polar to have a say in it, so its books treat 25% of Polar's profit as Grizzly's own, whether or not Polar pays it out. When a dividend arrives, the books treat it as taking some of the investment back, not as new income.\n\nThe tax law sees it the other way around. Polar is a separate taxpayer, so its profit is not Grizzly's. What Grizzly has is the cash it was paid. So Schedule M-1 removes the share of profit and puts in the dividend.",
+          "followups": [
+            "How much stock usually calls for the equity method?",
+            "When does this temporary difference reverse?",
+            "How much is Grizzly's dividends-received deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.equity-method-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Share of earnings.** The books include 25% × $400,000 = $100,000. The return does not, so **subtract $100,000**.\n2. **Share of dividends.** Grizzly received 25% × $80,000 = $20,000. It is taxable but reduced the investment account on the books, so **add $20,000**.\n3. **Net effect.** -$100,000 + $20,000 = -$80,000, which is Grizzly's share of the earnings Polar kept.\n\nIf the dividends qualify, Grizzly then deducts 65% × $20,000 = $13,000 as a dividends-received deduction, but after Schedule M-1 ends.\n\nThe slip is to subtract the $100,000 and stop. The dividend never reached book income, so it has to be added or it goes untaxed.",
+          "followups": [
+            "What if Polar had paid no dividends?",
+            "What deferred tax would the $80,000 create?",
+            "What if Grizzly owned only 10% of Polar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.equity-method-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Left unadjusted, Grizzly would pay tax on $100,000 it never received. At 21% that is $21,000 of tax against $20,000 of cash, more than the investment paid out. The subtraction keeps tax tied to money Grizzly can actually use.\n\nMissing the other half is just as easy, because the dividend shows up only in the investment account, not in revenue. An IRS match against Polar's dividend reporting catches it, and Grizzly owes tax and interest. The undistributed share keeps building a deferred tax liability, which tells investors that a sale of the stock will bring a tax bill.",
+          "followups": [
+            "What happens to the difference when the stock is sold?",
+            "Why do dividends reduce the investment on the books?",
+            "Is this difference temporary or permanent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.equity-method-adjustment.card-plain": 1,
+        "reg-book-tax-differences.equity-method-adjustment.card-steps": 1,
+        "reg-book-tax-differences.equity-method-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.goodwill-difference",
+      "hash": "abae77ed0bd7",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.goodwill-difference.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is the extra a buyer pays for a business beyond its identifiable assets. Both the books and the return let the buyer write that cost off, on schedules that have nothing to do with each other.\n\nThe return uses a calendar: an equal slice every month for 15 years, however the business does. A public company's books use judgment: no write-off until the goodwill has actually lost value, then a loss all at once. So each year the return's slice is subtracted, and in a bad year the book loss is added back. In the end both write off the same cost.",
+          "followups": [
+            "What if a private company amortizes goodwill on its books?",
+            "What if the buyer bought stock instead of assets?",
+            "What happens to the difference when the business is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.goodwill-difference.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax amortization.** Goodwill is spread over 15 years, and a January purchase gives a full first year: $450,000 ÷ 15 = $30,000.\n2. **Compare with the books.** A public company amortizes nothing, so the return has a deduction the books lack: **subtract $30,000**.\n3. **Impairment.** The books deducted $50,000. The return ignores a drop in value: **add back $50,000**.\n4. **Net effect.** $50,000 - $30,000 = $20,000, so taxable income is $20,000 above book income this year.\n\nA common slip is to treat the impairment as the tax deduction and forget the addback. The return deducts only the $30,000. Another is to take a full year when the purchase comes later in the year, since amortization starts in the month of purchase.",
+          "followups": [
+            "What if the purchase had been in July?",
+            "What does Schedule M-1 show in Year 2?",
+            "Does the impairment shorten the tax amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.goodwill-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goodwill can be the largest thing a buyer pays for, and the tax deduction is a real part of its worth. On $450,000, 15 years of $30,000 deductions save $6,300 a year at 21%. Because no book entry prompts it, a preparer who works from the general ledger can miss the deduction entirely, and the client overpays year after year.\n\nThe opposite error is deducting the impairment. It is a real loss in value, but the return does not allow it, so a $50,000 deduction would understate tax by $10,500 and draw an adjustment on examination.",
+          "followups": [
+            "Which other purchased intangibles use 15 years?",
+            "Is goodwill a company builds itself amortized for tax?",
+            "What deferred tax does each part create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.goodwill-difference.card-plain": 1,
+        "reg-book-tax-differences.goodwill-difference.card-steps": 1,
+        "reg-book-tax-differences.goodwill-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.m-1-directions",
+      "hash": "f14bfce049a5",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.m-1-directions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Schedule M-1 starts with the profit on the books and corrects it until it matches the return. Every correction answers one question: are the books too low or too high, compared with the return?\n\nThe books are **too low** if they took a deduction the return refuses, or left out income the return counts. Add the amount. They are **too high** if they counted income the return ignores, or missed a deduction the return allows. Subtract it.\n\nIf you lose your way, forget the category names and ask what taxable income should do. Up means add, and down means subtract.",
+          "followups": [
+            "Where does federal income tax expense go?",
+            "Do permanent and temporary items follow the same directions?",
+            "What line of the return does Schedule M-1 reach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-1-directions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s net income per books is $150,000. Four items differ, one of each kind:\n\n- $3,000 of life insurance premiums, with Kodiak as beneficiary: an expense the return refuses, **add**.\n- $12,000 of rent collected for next year: income only on the return, **add**.\n- $5,000 of municipal bond interest: income only on the books, **subtract**.\n- $20,000 of tax depreciation above the books: a deduction only on the return, **subtract**.\n\nFederal income tax expense was $38,000, also added.\n\n$150,000 + $38,000 + $3,000 + $12,000 - $5,000 - $20,000 = **$178,000**",
+          "followups": [
+            "Which of these four are temporary?",
+            "What if book depreciation were the larger one?",
+            "How would a net capital loss be entered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-1-directions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One wrong sign costs twice the item. If a preparer adds $25,000 of excess tax depreciation instead of subtracting it, taxable income is $50,000 too high, and at 21% the corporation overpays by $10,500. Subtracting a $25,000 item that should be added underpays by the same amount, and that one comes back with interest.\n\nA wrong sign is also hard to see, because the amount and the description both look right. That is why reviewers check each line against what the return actually shows, rather than whether the schedule seems complete.",
+          "followups": [
+            "How can I check a finished Schedule M-1?",
+            "Which items change direction in later years?",
+            "What comes after Schedule M-1 on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.m-1-directions.card-plain": 1,
+        "reg-book-tax-differences.m-1-directions.card-example": 1,
+        "reg-book-tax-differences.m-1-directions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.schedule-m-1-computation",
+      "hash": "1c4443f13e5f",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.schedule-m-1-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company's books say it made $300,000. The return would give a different number, because four things on the books are counted differently for tax.\n\nTwo of them, the federal tax and the fines, lowered book income but are not allowed as deductions, so they go back in. The bond interest raised book income but is not taxed, so it comes out. And the return lets the company write off equipment faster than its books do, so that extra deduction comes out too. What is left, $340,000, is the income the tax is figured on.",
+          "followups": [
+            "Which of these differences will reverse later?",
+            "Why is the tax expense added back first?",
+            "What would the tax be at 21%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.schedule-m-1-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with net income per books:** $300,000, which is after federal tax.\n2. **Add the federal income tax.** It is never deductible: $300,000 + $80,000 = $380,000.\n3. **Add the fines.** Also never deductible: $380,000 + $5,000 = $385,000.\n4. **Subtract the exempt interest.** The books counted it, and the return does not: $385,000 - $10,000 = $375,000.\n5. **Subtract the excess depreciation.** The return deducts $35,000 more than the books did: $375,000 - $35,000 = **$340,000**.\n\nThe most expensive slip is to skip the tax expense, which leaves $260,000. The most common is a wrong sign on depreciation: adding it gives $410,000.",
+          "followups": [
+            "What if the $300,000 were before federal tax?",
+            "Which items here create deferred tax?",
+            "What if $4,000 of state tax were also listed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.schedule-m-1-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taxable income is the number the tax is charged on, and here it is $40,000 above what the books show. At 21%, a corporation that simply filed using its $300,000 of net income would underpay by $8,400 and owe it later with interest.\n\nThe schedule is also how the IRS checks the story. It ties the return to the financial statements that lenders and shareholders see, so a company cannot quietly show one profit to its bank and another to the government without explaining each piece of the gap.",
+          "followups": [
+            "Who has to file this schedule?",
+            "How would these items look on Schedule M-3?",
+            "What deductions come after this figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.schedule-m-1-computation.card-plain": 1,
+        "reg-book-tax-differences.schedule-m-1-computation.card-steps": 1,
+        "reg-book-tax-differences.schedule-m-1-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.taxable-to-book-income",
+      "hash": "4b7ac2685f1b",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.taxable-to-book-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally you walk from the books to the return. Here you know where the walk ended, $400,000, and have to retrace it to where it began. Retracing means undoing each step, so every addition becomes a subtraction and every subtraction becomes an addition.\n\nThe federal tax was added on the way over, so take it off. The tax-free interest was removed on the way over, so put it back. That makes sense from the books' point of view, too: tax is a real expense, and bond interest is real income, whatever the return says about them.",
+          "followups": [
+            "Would a dividends-received deduction affect this?",
+            "How would excess depreciation be handled in reverse?",
+            "How can I check the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.taxable-to-book-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with taxable income:** $400,000.\n2. **Take off the federal income tax.** The books recorded it as an expense, and the return did not: $400,000 - $70,000 = $330,000.\n3. **Put in the tax-exempt interest.** The books counted it as income, and the return did not: $330,000 + $10,000 = **$340,000**.\n4. **Check it forward.** $340,000 + $70,000 - $10,000 = $400,000, the figure given.\n\nThe slip is to use the usual Schedule M-1 signs and get $400,000 + $70,000 - $10,000 = $460,000. A quick test catches it: after-tax book income is normally below taxable income when the tax expense is the largest difference.",
+          "followups": [
+            "What if there were also $5,000 of fines?",
+            "What if tax depreciation exceeded book by $30,000?",
+            "What is book income before tax here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.taxable-to-book-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sometimes the return is what you have and the books are what you need. A banker lending to a small company may see only its tax return, and a buyer may want to compare it with companies that publish financial statements. Reading $400,000 of taxable income as profit overstates what the owners really earned by $60,000.\n\nIt is also a good check on your own work. If a finished Schedule M-1 does not run backward to the net income in the ledger, something is missing, and it is far cheaper to find it before the return is filed.",
+          "followups": [
+            "Which differences are easiest to miss in reverse?",
+            "Does an NOL deduction need to be undone too?",
+            "What is the company's effective tax rate here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.taxable-to-book-income.card-plain": 1,
+        "reg-book-tax-differences.taxable-to-book-income.card-steps": 1,
+        "reg-book-tax-differences.taxable-to-book-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.m-1-starting-point",
+      "hash": "f1fe9cc42831",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.m-1-starting-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You add back federal income tax only if it was taken out in the first place.\n\nNet income is the bottom line, after every expense including the tax itself. The return does not allow that expense, so it has to go back in. \"Income before tax\" is one line higher up, where the tax has not been subtracted yet. Adding it there would put in money that never came out.\n\nSo before doing any arithmetic, read the label on the first number: *net income* or *after tax* means add it back, and *before tax* or *pretax* means leave it alone.",
+          "followups": [
+            "Does the same check apply to state income tax?",
+            "Is deferred federal tax expense added back too?",
+            "What other words signal an after-tax figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-1-starting-point.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s income statement shows income before federal income tax of $250,000, federal income tax of $50,000, and net income of $200,000. Its only difference is a $4,000 fine.\n\n- **From net income:** $200,000 + $50,000 + $4,000 = **$254,000**.\n- **From income before tax:** $250,000 + $4,000 = **$254,000**.\n\nBoth roads reach the same taxable income. Mixing them does not: $250,000 + $50,000 + $4,000 = $304,000, which is too high by the whole $50,000 of tax.",
+          "followups": [
+            "What if Cub also paid state income tax?",
+            "Which starting point does the actual form use?",
+            "What if the $50,000 included deferred tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-1-starting-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tax expense is often the largest single adjustment, so this mistake is rarely small. A corporation with $1,000,000 of pretax income and $210,000 of tax expense that adds the tax back by habit reports $1,210,000 and overpays by $44,100. The IRS is unlikely to point out that it was paid too much.\n\nThe reverse, starting from net income and forgetting the addback, understates income by the same $210,000. That one does get noticed, with interest and possibly a penalty, and the preparer has to explain how the biggest line was missed.",
+          "followups": [
+            "How can I tell which figure a trial balance gives?",
+            "Why is federal income tax never deductible?",
+            "How much would each error change the tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.m-1-starting-point.card-plain": 1,
+        "reg-book-tax-differences.m-1-starting-point.card-example": 1,
+        "reg-book-tax-differences.m-1-starting-point.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.m-3-columns",
+      "hash": "1c45b4f5fc17",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.m-3-columns.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Schedule M-3 tells the story of each expense from left to right: what the books recorded, how much of it is a matter of timing, how much is a matter of never, and what the return ends up with.\n\nFor the fine, the books recorded $10,000. None of it will come back in a later year, so the timing column is zero. All of it is refused for good, so the permanent column takes the whole amount away. The return shows nothing.\n\nThe minus sign means only that the deduction shrank. It does not mean that income went down. A smaller deduction makes taxable income **higher**.",
+          "followups": [
+            "Would a fine be negative on Schedule M-1 too?",
+            "How would warranty expense fill these columns?",
+            "How are income items signed on Schedule M-3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-3-columns.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., which files Schedule M-3, has $16,000 of 50% deductible business meals. It also accrued $30,000 of warranty expense and paid $22,000 of warranty costs.\n\n| Line | (a) Books | (b) Temporary | (c) Permanent | (d) Return |\n|---|---:|---:|---:|---:|\n| Meals | $16,000 | $0 | ($8,000) | $8,000 |\n| Warranty | $30,000 | ($8,000) | $0 | $22,000 |\n\nBoth lines lose $8,000 of deduction. The meals lose it for good, and the warranty costs lose it only until they are paid. Showing which is which is the reason for having two middle columns.",
+          "followups": [
+            "What would extra tax depreciation look like here?",
+            "What is the total added to taxable income?",
+            "Can one line use both (b) and (c)?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.m-3-columns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The sign is where people go wrong. Enter the fine as a positive $10,000 in column (c) and the row adds to $20,000, so the return would deduct the fine twice instead of not at all. At 21% that is $4,200 of tax too little on a $10,000 item, and a large corporation has hundreds of these rows.\n\nThe column matters as well. A fine placed under \"temporary\" tells the IRS, and the company's own tax department, to expect a deduction later. Someone may then claim it, or keep a deferred tax asset that is worth nothing.",
+          "followups": [
+            "How do I check that a row is right?",
+            "Which corporations must fill out these columns?",
+            "Why does the IRS want temporary and permanent split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.m-3-columns.card-plain": 1,
+        "reg-book-tax-differences.m-3-columns.card-example": 1,
+        "reg-book-tax-differences.m-3-columns.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.temporary-difference-accounts",
+      "hash": "b416a17101a2",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.temporary-difference-accounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody labels book-tax differences in the ledger, so you look for the kinds of accounts that cause them. Timing gaps come from two habits of the books that the tax law does not share.\n\nOne is **estimating**: bad debts and warranties are expensed on a guess, and the return waits for the real event. The other is **spreading**: depreciation and deferred revenue are spread over the years they relate to, while the return often counts them at once. When you see an account built on an estimate or a schedule, stop and ask what the return did.",
+          "followups": [
+            "Which of these raise taxable income this year?",
+            "What accounts signal permanent differences?",
+            "Why can charitable contributions signal either kind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.temporary-difference-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "You are reviewing Panda Industries' trial balance and see these balances:\n\n- Deferred revenue, $40,000, for service contracts paid in advance\n- Warranty liability, up from $10,000 to $16,000\n- Rent expense, $60,000, all paid and used this year\n\nThe first two deserve a look. If some of the deferred revenue was already taxable, it is added on Schedule M-1. The warranty liability grew by $6,000, which means accruals outran payments by that much, so **$6,000 is added back**.\n\nThe rent expense raises no question: the books and the return deduct the same amount in the same year.",
+          "followups": [
+            "When is the deferred revenue taxed?",
+            "What if the warranty liability had gone down?",
+            "What would accumulated depreciation tell me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.temporary-difference-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missed timing difference is usually found the hard way. If the preparer overlooks a $60,000 increase in the bad debt allowance, the return deducts money the company has not lost, tax is $12,600 too low at 21%, and the correction comes with interest.\n\nMissing one in the client's favor is quieter. Nobody writes to say that an old warranty accrual was finally paid, or that a deduction carried from last year can now be used. Checking the same accounts every year is what brings those deductions back to the client.",
+          "followups": [
+            "How do I compare an account with last year's?",
+            "What records support the tax amounts?",
+            "Where do these differences go on Schedule M-3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.temporary-difference-accounts.card-plain": 1,
+        "reg-book-tax-differences.temporary-difference-accounts.card-example": 1,
+        "reg-book-tax-differences.temporary-difference-accounts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.interest-expense-review",
+      "hash": "4ba37a43bc52",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.interest-expense-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest looks like the simplest expense in the ledger, but the tax law asks two separate questions about it.\n\n*How much?* A business can deduct only so much interest a year, measured against its income. Any extra waits, with no deadline, for a year with room. That is a delay, so it is temporary.\n\n*What for?* If the borrowed money went into tax-free bonds, the interest is not deductible at all, in any year. That is a refusal, so it is permanent.\n\nOne account can hold both, so you need to know what each loan paid for, not just the total.",
+          "followups": [
+            "What does the business interest limit depend on?",
+            "Are small businesses exempt from the limit?",
+            "How is the carried-forward interest used later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.interest-expense-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s books show $90,000 of interest expense. Of that, $10,000 is on a loan that bought municipal bonds, and $80,000 is on business debt. Suppose its §163(j) limit this year is $65,000.\n\n- **Bond loan:** $10,000 is never deductible, a **permanent** difference.\n- **Business debt:** $80,000 - $65,000 = $15,000 is over the limit and carries forward, a **temporary** difference.\n\nBear adds back $25,000 and deducts $65,000. Only the $15,000 creates a deferred tax asset, 21% × $15,000 = $3,150, because only that part can be deducted later.",
+          "followups": [
+            "What if next year's limit is $100,000?",
+            "How is the bond interest income treated?",
+            "Which M-3 columns would each amount use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.interest-expense-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat both parts alike and one of two things goes wrong. If everything is called permanent, the company forgets that it holds a carryforward. On $500,000 of disallowed interest, that throws away $105,000 of future tax savings at 21%. If everything is called temporary, it carries forward interest on its bond loan and later deducts what the law forbids.\n\nHeavily indebted companies feel it most. They can owe tax in a year when, after paying the bank, they made little or nothing, and a lender who models cash flow without the limit will overestimate what is left for loan payments.",
+          "followups": [
+            "Does the carryforward ever expire?",
+            "How do I find which loan bought the bonds?",
+            "Which of the two parts creates deferred tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.interest-expense-review.card-plain": 1,
+        "reg-book-tax-differences.interest-expense-review.card-example": 1,
+        "reg-book-tax-differences.interest-expense-review.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.bad-debt-adjustment",
+      "hash": "a4787610cf09",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.bad-debt-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The books guess in advance how many customers will not pay, and expense the guess. The return waits until a particular customer's account is given up as worthless.\n\nThe allowance is where unused guesses pile up. It grows when the company guesses more than it writes off, and shrinks when the reverse happens. So its growth for the year, $12,000, is exactly the amount the books deducted and the return has not accepted yet. That goes back into income now and comes out in a later year, when those accounts are really written off.",
+          "followups": [
+            "What if the allowance had gone down instead?",
+            "Do collections of old write-offs change this?",
+            "What deferred tax does this create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.bad-debt-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Growth in the allowance.** $42,000 - $30,000 = $12,000.\n2. **Book expense.** The allowance rose by $12,000 *after* write-offs used up $9,000, so the books must have added both: $12,000 + $9,000 = $21,000.\n3. **Tax deduction.** Only the accounts written off: $9,000.\n4. **Adjustment.** $21,000 - $9,000 = **$12,000**, added back.\n\nStep 4 always equals step 1 when there are no recoveries, so the growth in the allowance is a quick answer.\n\nThe common slip is to treat the $12,000 increase as the book expense and add back $12,000 - $9,000 = $3,000. That forgets the write-offs, which were expensed too.",
+          "followups": [
+            "What if the allowance had fallen to $25,000?",
+            "What if $2,000 of old write-offs were collected?",
+            "Which M-3 column would show this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.bad-debt-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An allowance is management's opinion, and an opinion can be nudged. If it were deductible, a corporation could cut its tax by turning gloomier each December. The write-off rule asks for a customer who actually failed to pay.\n\nA growing company feels the cost. Its receivables and allowance rise every year, so it keeps paying tax on income its books say it will not collect. Here that is $12,000, or $2,520 at 21%. If the preparer deducts the book expense instead, the return is wrong by the same amount, and repeating it every year lets a small error build up.",
+          "followups": [
+            "How do I find the write-offs in the ledger?",
+            "When will this $12,000 reverse?",
+            "How do warranty accruals compare with this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.bad-debt-adjustment.card-plain": 1,
+        "reg-book-tax-differences.bad-debt-adjustment.card-steps": 1,
+        "reg-book-tax-differences.bad-debt-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-book-tax-differences.state-income-tax",
+      "hash": "242ef2526547",
+      "answers": [
+        {
+          "id": "reg-book-tax-differences.state-income-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation pays income tax to its state and to the federal government, and the federal return treats the two bills very differently. State income tax is just another cost of doing business in that state, like property tax, so it is deducted. The books deduct it too. Both sides agree, and there is nothing to adjust.\n\nFederal income tax is what the return is trying to compute. It cannot also be a deduction on the way to computing it. The books still record it as an expense, so it goes back in.",
+          "followups": [
+            "Does deducting state tax change the effective tax rate?",
+            "What if the ledger combines both taxes?",
+            "Is deferred federal tax expense added back too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.state-income-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s books show $160,000 of net income after $42,000 of federal income tax and $10,000 of state income tax. There are no other differences.\n\nSchedule M-1 adds back only the federal tax: $160,000 + $42,000 = **$202,000**.\n\nThe $10,000 of state tax stays deducted. It lowered book income, and it lowers taxable income by the same amount. Had Grizzly added back the whole \"income tax expense\" of $52,000, it would have reported $212,000 and paid 21% × $10,000 = $2,100 too much.",
+          "followups": [
+            "What if the question gave income before all taxes?",
+            "Would state tax appear anywhere on Schedule M-1?",
+            "What would Grizzly's federal tax be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-book-tax-differences.state-income-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many ledgers have one account called \"income tax expense.\" Adding back the whole balance is an easy habit, and it makes the corporation pay federal tax on money it already sent to the state. With $200,000 of state tax, the overpayment is $42,000 at 21%, and no one will volunteer to refund it.\n\nThe deduction matters in decisions too. A state rate of 8% really costs a profitable corporation about 6.32%, because the federal return absorbs the rest: 8% × 79% = 6.32%. A company comparing two states should use the after-federal figure.",
+          "followups": [
+            "How do I split a combined tax account?",
+            "What other expenses are the same on both sides?",
+            "Why is federal income tax a permanent difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-book-tax-differences.state-income-tax.card-plain": 1,
+        "reg-book-tax-differences.state-income-tax.card-example": 1,
+        "reg-book-tax-differences.state-income-tax.card-matters": 1
+      }
+    }
+  ]
+}

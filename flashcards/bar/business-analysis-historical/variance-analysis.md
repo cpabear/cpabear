@@ -71,7 +71,7 @@ The fixed overhead production volume variance is different: it arises only when 
 title: Step costs in a flexible budget
 section: step-costs-in-the-flexible-budget
 
-Budget: \$5 a unit, plus \$10,000 up to 4,000 units or \$16,000 above. Made 5,000 units for \$42,000.
+Budget: \$5 a unit, plus supervision of \$10,000 up to 4,000 units or \$16,000 above. Made 5,000 units for \$42,000.
 
 Flexible budget variance?
 

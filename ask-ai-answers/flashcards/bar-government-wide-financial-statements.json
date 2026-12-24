@@ -1,0 +1,475 @@
+{
+  "chapter": "bar-government-wide-financial-statements",
+  "cards": [
+    {
+      "question": "bar-government-wide-financial-statements.government-wide-columns",
+      "hash": "94f0ebe6a835",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.government-wide-columns.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government-wide statements sort everything a city does by who pays for it.\n\nIf customers pay through fees, as with water or parking, it goes in the business-type column. If taxpayers pay, as with police and parks, it goes in the governmental column.\n\nAn internal service fund, such as a motor pool, sells only to other departments, so it goes wherever its customers are. Those are usually tax-supported departments.\n\nFiduciary money, such as the employees' pension fund, is only in the city's care. Including it would be like counting a friend's savings, which you are holding for them, as your own.",
+          "followups": [
+            "Where do legally separate component units go?",
+            "Which columns must add up to a total?",
+            "What if the city owes money to its pension fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.government-wide-columns.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub City has four funds to place in its government-wide statements:\n\n- Its **parking garage fund** charges drivers: business-type activities.\n- Its **print shop fund**, an internal service fund, works mostly for City Hall and the police: governmental activities.\n- Its **pump repair fund**, also an internal service fund, works mostly for the water and sewer utilities: business-type activities.\n- Its **pension trust fund** holds $80 million for employees: nowhere. Readers will find it only in the fiduciary fund statements.\n\nTwo funds of the same type land in different columns, because what counts is whom each one mainly serves.",
+          "followups": [
+            "Where do the general and debt service funds go?",
+            "Why are internal service funds folded in at all?",
+            "Are balances with fiduciary funds eliminated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.government-wide-columns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The fiduciary rule protects readers from a dangerous illusion. A city with $20 million of its own net position and $300 million in its pension trust could look enormously rich if the two were added. A lender might think the city had $300 million behind its bonds, when not a dollar of it could legally be used to pay them.\n\nKeeping fee-supported services apart from tax-supported ones matters as well. A profitable water utility could hide the fact that the tax-supported side is shrinking every year. With separate columns, taxpayers and ratepayers can each see how their part of the government is doing.",
+          "followups": [
+            "How are the government's internal balances shown?",
+            "Which fiduciary funds are left out?",
+            "What finances governmental activities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.government-wide-columns.card-plain": 1,
+        "bar-government-wide-financial-statements.government-wide-columns.card-example": 1,
+        "bar-government-wide-financial-statements.government-wide-columns.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.focus-and-basis-by-statement",
+      "hash": "d447216edd5e",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.focus-and-basis-by-statement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Governmental funds are run like a household budget: what money came in, what went out, and what is left to spend soon. A new roof is simply money spent, and the mortgage is not part of this month's budget.\n\nEverything else is reported the way a business is: what do you own, what do you owe, and are you better or worse off than last year? There the roof is an asset that wears out, and the mortgage is a debt.\n\nSo buildings, roads, and long-term bonds are missing from only one set of statements, the governmental funds. Everywhere else they appear.",
+          "followups": [
+            "When do governmental funds recognize revenue?",
+            "Why do the two views exist side by side?",
+            "How is accrued interest treated in each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.focus-and-basis-by-statement.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City buys a $300,000 fire truck on the first day of the year, for cash, and expects to use it for ten years.\n\nIf the **General Fund** buys it, that fund reports a $300,000 expenditure, and no truck appears on its balance sheet.\n\nOn the **government-wide** statements, the same truck is a capital asset. This year's expense is only its depreciation, $300,000 ÷ 10 = $30,000, and $270,000 is still an asset at year-end.\n\nIf the city's airport, an **enterprise fund**, had bought the truck instead, the fund's own statements would show the asset and the $30,000 of depreciation too.",
+          "followups": [
+            "What if the truck had been financed with bonds?",
+            "How would selling bonds look in the General Fund?",
+            "What converts the fund figures to government-wide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.focus-and-basis-by-statement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Read a General Fund balance sheet as if it were a company's, and you will miss the city's largest obligations. A fund can show a healthy balance while the city owes $200 million on bonds and has roads that are falling apart, because neither is on that statement.\n\nThe opposite mistake hurts too. A council that looked only at the accrual figures might think that it could spend its net position, most of which may be sewers and bridges. Knowing which statement answers which question keeps residents from being told that the city is rich or broke on the wrong evidence.",
+          "followups": [
+            "What does the net pension liability look like in each?",
+            "Which statement shows whether this year's budget balanced?",
+            "Why do fiduciary funds use accrual accounting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.focus-and-basis-by-statement.card-plain": 1,
+        "bar-government-wide-financial-statements.focus-and-basis-by-statement.card-example": 1,
+        "bar-government-wide-financial-statements.focus-and-basis-by-statement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.net-position-format",
+      "hash": "951681236948",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.net-position-format.card-plain.v1",
+          "preset": "card-plain",
+          "text": "List what the city has, take off what it owes, and see what is left. That remainder is net position, the government's version of net worth.\n\nThe two \"deferred\" items are the unfamiliar part. A deferred outflow is something already used up that belongs to a later year, so it counts on the plus side with assets. A deferred inflow is something already received that belongs to a later year, so it counts on the minus side with liabilities.\n\nThe other permitted layout has the same numbers, set out so that two sides balance as they do for a company.",
+          "followups": [
+            "What are the three components of net position?",
+            "Must assets be listed as current and noncurrent?",
+            "Why does GASB prefer this format?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.net-position-format.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak County's governmental activities have assets of $60,000,000, deferred outflows of $2,000,000, liabilities of $25,000,000, and deferred inflows of $3,000,000.\n\nIn the net position format, the statement works down to the answer:\n\n$60,000,000 + $2,000,000 - $25,000,000 - $3,000,000 = **$34,000,000**\n\nIn the balance sheet format, the same county shows two equal totals:\n\n- $60,000,000 + $2,000,000 = $62,000,000\n- $25,000,000 + $3,000,000 + $34,000,000 = $62,000,000\n\nNet position is $34,000,000 either way. Only the layout differs.",
+          "followups": [
+            "How would the $34,000,000 be divided into components?",
+            "What might the $3,000,000 of deferred inflows be?",
+            "How are long-term liabilities split on this statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.net-position-format.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A city has no owners, so \"equity\" would suggest something that is not there: shares, or someone with a claim to what is left. A layout that ends in net position answers the question residents do have. After everything the city owes, is there more left than last year?\n\nKeeping the deferred items on lines of their own matters too. Grouped with liabilities, a deferred inflow would look like a debt that must be paid. A bond buyer adding up what the city owes would count money that it never has to give back, and could charge more interest than the city deserves.",
+          "followups": [
+            "What is an example of a deferred outflow?",
+            "How does this statement tie to the statement of activities?",
+            "Does a large net position mean money to spend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.net-position-format.card-plain": 1,
+        "bar-government-wide-financial-statements.net-position-format.card-example": 1,
+        "bar-government-wide-financial-statements.net-position-format.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.internal-balances",
+      "hash": "452afa70ac42",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.internal-balances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you owe your brother $90 and he owes your sister $40, and you and your sister keep one shared purse. Between his pocket and the shared purse, the honest figure is that he is owed $50.\n\nHere the general fund and the special revenue fund share one side, governmental activities, and the water utility is the other. The debts go both ways across the line, so only the difference is shown.\n\nFor the city as a whole nothing is owed to anyone, since both sides are the city. That is why the total is zero.",
+          "followups": [
+            "What if the general fund owed the special revenue fund?",
+            "Where on the statement do internal balances appear?",
+            "How is a balance with the pension trust fund shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.internal-balances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the funds.** The general and special revenue funds are governmental activities. The water fund is business-type.\n2. **Find what governmental activities owe the other side:** $90,000.\n3. **Find what they are owed by it:** $40,000.\n4. **Net the two:** $90,000 - $40,000 = $50,000 owed by governmental activities.\n5. **Show it in both columns:** (**$50,000**) for governmental activities and **$50,000** for business-type activities.\n6. **Add across:** -$50,000 + $50,000 = **$0**.\n\nThe usual slips are to report $90,000 and $40,000 as separate balances, or to get the signs backward. The side that owes gets the negative.",
+          "followups": [
+            "What if both funds were enterprise funds?",
+            "Would the fund statements show the full $90,000?",
+            "What if the general fund owed a custodial fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.internal-balances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A city cannot get richer by owing itself money. If these balances ran through to the total column, the city would report receivables that no outsider will ever pay and debts that it owes to nobody, and someone comparing it with another city would see a larger operation than there is.\n\nYet the balance has to show in the two columns. Taxpayers support one side, and ratepayers support the other. When governmental activities owe the water utility $50,000, water customers have in effect lent money to the tax-supported side, and they have a right to see it.",
+          "followups": [
+            "How are transfers between the two sides shown?",
+            "Which interfund balances disappear completely?",
+            "Are interfund services eliminated too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.internal-balances.card-plain": 1,
+        "bar-government-wide-financial-statements.internal-balances.card-steps": 1,
+        "bar-government-wide-financial-statements.internal-balances.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.program-revenue-categories",
+      "hash": "335fb980dee9",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.program-revenue-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before asking taxpayers to pay for a service, see what the service brings in by itself. There are three ways it can.\n\nPeople who use it pay something: a pool ticket or a building permit. Or an outsider gives money to help run it, such as a state grant for library staff. Or an outsider gives money to build something for it, such as a grant for a new bridge.\n\nWhatever those three do not cover has to come from everybody, through taxes. So the categories sort money by where it came from and what it may be used for.",
+          "followups": [
+            "Why are taxes never program revenue?",
+            "Where do unrestricted grants go?",
+            "Which function gets credit for a charge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.program-revenue-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City's culture and recreation function brings in:\n\n- $250,000 of swimming pool and museum tickets: **charges for services**\n- $80,000 from the state to pay summer camp counselors: an **operating grant**\n- $600,000 from a foundation that may be used only to build a skate park: a **capital contribution**\n\nIts program revenues are $250,000 + $80,000 + $600,000 = $930,000.\n\nThe city also received $400,000 of state aid that it may spend on anything, and it chose to spend it all on parks. That is not program revenue. What counts is the giver's restriction, not the city's choice.",
+          "followups": [
+            "Where does the $400,000 appear?",
+            "How is the function's net expense found?",
+            "What if the skate park money is still unspent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.program-revenue-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each kind of program revenue tells a council something different about the future. Fees are likely to come in again next year. An operating grant lasts as long as the grantor keeps giving. A capital grant builds the bridge once and does not pay to maintain it.\n\nIf they were lumped together, a function with a large one-time building grant would seem to support itself. The council might cut its share of tax money, and next year find that there was nothing to pay the staff. The columns let residents see which services truly pay their way.",
+          "followups": [
+            "Are fines and permits charges for services?",
+            "How is a grant for several programs classified?",
+            "What happens to investment earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.program-revenue-categories.card-plain": 1,
+        "bar-government-wide-financial-statements.program-revenue-categories.card-example": 1,
+        "bar-government-wide-financial-statements.program-revenue-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.net-expense-computation",
+      "hash": "26e15fcc029d",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.net-expense-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is how much of public works everybody has to pay for through taxes. The service costs $3,000,000. Its own fees and the grants given specifically for it cover $1,600,000. The rest, $1,400,000, falls on the general public.\n\nThe gas tax feels like public works money, since the city must spend it on roads. But it is still a tax. Drivers pay it because the law says so, not in exchange for a service from the department. It is part of how the public covers the $1,400,000, so it is shown further down, with other taxes.",
+          "followups": [
+            "Where does the gas tax appear on the statement?",
+            "Why is a one-time capital grant included?",
+            "What does a positive net revenue mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.net-expense-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick out the program revenues.** Charges, the operating grant, and the capital grant all come from the program or are restricted to it: $400,000 + $700,000 + $500,000 = $1,600,000.\n2. **Set the gas tax aside.** All taxes are general revenues, so the $600,000 goes below, whatever it is dedicated to.\n3. **Subtract the expenses:** $1,600,000 - $3,000,000 = **($1,400,000)**, a net expense.\n\nThe usual slip is to count the gas tax, which gives ($800,000). Another is to leave out the capital grant because it paid for a building and not for this year's operations. It is still program revenue, in its own column.",
+          "followups": [
+            "How would a $900,000 capital grant change the answer?",
+            "What if some of the operating grant were unrestricted?",
+            "How do I get from here to the change in net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.net-expense-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Count the gas tax, and public works seems to cost taxpayers $800,000 when it really costs them $1,400,000. The drivers paying that tax would have their $600,000 shown as if the department had earned it.\n\nThe net expense column is also how residents compare choices. They can see that public works takes $1,400,000 of general money and set it beside what the library or the police take. If each department could count its favorite tax as its own revenue, the comparison would depend on which taxes happened to be dedicated, not on what the services cost.",
+          "followups": [
+            "Which other items are general revenues?",
+            "How is interest on long-term debt shown?",
+            "Do business-type activities usually show net revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.net-expense-computation.card-plain": 1,
+        "bar-government-wide-financial-statements.net-expense-computation.card-steps": 1,
+        "bar-government-wide-financial-statements.net-expense-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.items-below-general-revenues",
+      "hash": "9cc0f4051726",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.items-below-general-revenues.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The top of the statement shows what services cost, and general revenues show how the public pays for them. A few items are neither, so they wait at the bottom.\n\nOne is money given to be kept forever, or for a long time, with only its earnings to spend. Another is money moved between the tax side and the utility side, which changes each column and not the city's total. The last is the odd event that few years bring, such as a flood.\n\nSetting them apart leaves the ordinary year easy to read above them.",
+          "followups": [
+            "What makes an event unusual or infrequent?",
+            "Do transfers show up in the total column?",
+            "What happened to special and extraordinary items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.items-below-general-revenues.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 2, Grizzly City's governmental activities have a net expense of $9,000,000 and general revenues of $9,400,000. Three other things happen:\n\n- A resident gives $200,000 to the cemetery's permanent fund, to be invested for good.\n- The parking fund transfers $150,000 to the General Fund.\n- A tornado, the first in 80 years, costs $700,000 to clean up.\n\nThe bottom of the governmental column adds the gift and the transfer, then takes off the tornado:\n\n-$9,000,000 + $9,400,000 + $200,000 + $150,000 - $700,000 = **$50,000**\n\nIn a normal year the city would have done $700,000 better, and the layout makes that easy to see.",
+          "followups": [
+            "How would state cleanup grants for the tornado appear?",
+            "What does the parking fund's column show?",
+            "Is the $200,000 restricted net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.items-below-general-revenues.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix a one-time event into the ordinary lines, and people draw the wrong lesson from the year. If the cost of a flood sat inside public works, the service would seem to have doubled in price, and residents might blame the department. If a one-time gain from selling a park sat in general revenues, the council could build a budget on money that will never come again.\n\nThe endowment gift has its own trap. That money can never be spent, or not for a long time, so it does not help pay for services. Shown with taxes, it would make the city look better able to cover its costs than it is.",
+          "followups": [
+            "Are an event's inflows and outflows netted?",
+            "In what order do these items appear?",
+            "What comes after the change in net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.items-below-general-revenues.card-plain": 1,
+        "bar-government-wide-financial-statements.items-below-general-revenues.card-example": 1,
+        "bar-government-wide-financial-statements.items-below-general-revenues.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.charges-for-services-scope",
+      "hash": "5e23a38c72b5",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.charges-for-services-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Charges for services\" sounds like tickets and fees, but it covers more: money a program brings in from the people and places it deals with directly.\n\nA driver who pays a speeding ticket did not ask for a service. Still, that money exists only because the police were at work, so the police function gets the credit. The same goes for a building permit, a yearly assessment on shop owners for keeping a district clean, or a neighboring county that pays to house its prisoners.\n\nA tax is different. Everyone pays it, whether or not they have anything to do with the program.",
+          "followups": [
+            "Which function gets credit for fines?",
+            "How are capital special assessments treated?",
+            "Why is a dedicated tax not included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.charges-for-services-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's public safety function costs $5,000,000 this year. It brings in $300,000 of traffic fines, $50,000 of alarm permits, and $150,000 from a nearby town whose prisoners it holds.\n\nAll three are charges for services: $300,000 + $50,000 + $150,000 = $500,000.\n\nPublic safety's net expense is $5,000,000 - $500,000 = **$4,500,000**.\n\nThe city also collects a sales tax that voters approved for the police. It brings in $900,000, but it is a tax, so it goes with general revenues and does not lower the $4,500,000.",
+          "followups": [
+            "What if the state gave a grant for police training?",
+            "Would the town show its payment as a grant?",
+            "How are fines different from forfeitures here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.charges-for-services-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave fines and permits out of a program's revenue, and the program seems to cost taxpayers more than it does. A building department that covers most of its cost with permit fees would look like a burden on the budget, and it could be cut when cutting it saves almost nothing.\n\nShowing fines beside the function that collects them also brings something uncomfortable into view. If public safety draws a large share of its money from tickets, residents can see that and ask whether the police are being used to raise money. Buried among general revenues, that question might never come up.",
+          "followups": [
+            "What are the other two program revenue categories?",
+            "Where do investment earnings go?",
+            "How is a program's net expense computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.charges-for-services-scope.card-plain": 1,
+        "bar-government-wide-financial-statements.charges-for-services-scope.card-example": 1,
+        "bar-government-wide-financial-statements.charges-for-services-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.multipurpose-grant",
+      "hash": "7f022fb991ca",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.multipurpose-grant.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose an aunt sends $500 \"for books and bus fare.\" If her note says $300 for books and $200 for the bus, you know exactly how much each one received. If it does not, any split is your own invention.\n\nA grant works the same way. If the award letter or the city's application gives an amount for each program, each program is credited with its share. If not, there is no fact to divide it by, so the city reports the whole grant as general revenue and does not make up a split.",
+          "followups": [
+            "What if the city later decides how to divide it?",
+            "Is a grant for a single program always program revenue?",
+            "How are operating and capital grants told apart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.multipurpose-grant.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar County receives two state grants.\n\nThe first, for $600,000, is \"for public health and parks.\" Neither the award nor the county's application says how much goes to each. The county spends $400,000 on health and $200,000 on parks. The full $600,000 is a **general revenue**, even though the spending is easy to trace.\n\nThe second is also $600,000. This time the county's application listed $350,000 for health and $250,000 for parks, and the state approved it. Those amounts are **program revenue** of each function, although the award letter itself gives only the total.",
+          "followups": [
+            "Does it matter how the county actually spent the money?",
+            "What if the grant could be used for anything?",
+            "Where does the first grant appear on the statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.multipurpose-grant.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a city could divide such a grant as it liked, it could make any program look cheap. A department under attack for its cost could be handed the whole amount, and its net expense would drop, with nothing about the service having changed. Residents would be comparing figures that someone had arranged.\n\nInsisting on the award or the application ties the split to a document written with the grantor, before anyone knew which program would need to look good. The price is that some programs seem to cost taxpayers a little more than they do, because their share of a vague grant is shown lower down.",
+          "followups": [
+            "What makes a grant an operating grant?",
+            "Which other revenues are always general?",
+            "How does this change a function's net expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.multipurpose-grant.card-plain": 1,
+        "bar-government-wide-financial-statements.multipurpose-grant.card-example": 1,
+        "bar-government-wide-financial-statements.multipurpose-grant.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-government-wide-financial-statements.interest-on-long-term-debt",
+      "hash": "79fab5acdad1",
+      "answers": [
+        {
+          "id": "bar-government-wide-financial-statements.interest-on-long-term-debt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A city usually borrows for many things at once: a school, some roads, a fire station. The interest is the cost of borrowing, not the cost of teaching children or putting out fires. So it gets a line of its own among the expenses.\n\nNow and then, borrowing is the program. Think of a loan program that exists only because the city sells bonds and lends the money on. Leave out the interest there, and the program would look almost free. Only in a case like that does the interest join the program's direct expenses.",
+          "followups": [
+            "What makes an expense direct?",
+            "Does the interest line have program revenues beside it?",
+            "How is interest reported in governmental funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.interest-on-long-term-debt.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub City pays $400,000 of interest on general bonds that built a library and a police station. The statement of activities shows $400,000 on a line called \"Interest on long-term debt.\" Neither culture nor public safety is charged.\n\nThe city also runs a program that helps residents buy first homes. It has no money of its own: the city sells bonds, lends the proceeds to buyers, and pays $250,000 of interest a year. The program could not exist without the borrowing, and leaving out the interest would mislead readers about its cost. That $250,000 goes into the program's direct expenses.",
+          "followups": [
+            "Would accrued but unpaid interest be included?",
+            "Can a city allocate interest in an indirect column?",
+            "Where does depreciation on the library go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-government-wide-financial-statements.interest-on-long-term-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two cities may run identical police departments, one in a building paid for with cash and the other in one built with bonds. If interest went into public safety, the second department would look less efficient, though the officers do the same work for the same pay. A separate line keeps the cost of a service apart from the way it was paid for.\n\nIt also puts a price on past borrowing where voters can see it. Interest of $4 million on one line, year after year, is something to weigh before approving another bond issue. Spread over a dozen functions, nobody would notice it.",
+          "followups": [
+            "How do functions show indirect costs like administration?",
+            "Is principal repayment an expense on this statement?",
+            "How is depreciation on shared buildings handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-government-wide-financial-statements.interest-on-long-term-debt.card-plain": 1,
+        "bar-government-wide-financial-statements.interest-on-long-term-debt.card-example": 1,
+        "bar-government-wide-financial-statements.interest-on-long-term-debt.card-matters": 1
+      }
+    }
+  ]
+}

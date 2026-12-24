@@ -1,0 +1,616 @@
+{
+  "chapter": "bar-governmental-funds-financial-statements",
+  "cards": [
+    {
+      "question": "bar-governmental-funds-financial-statements.five-governmental-fund-types",
+      "hash": "58ece9767eb9",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.five-governmental-fund-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a household that keeps its money in envelopes. Most of it is in one marked \"everyday.\" Others are for money that came with strings attached, for the mortgage payment, and for the kitchen remodel. One holds a gift from Grandma, who said to spend only the interest.\n\nA city does the same with its tax and grant money. The general fund is the everyday envelope, and every government has exactly one. The other four exist so that money meant for one thing cannot quietly be spent on another.",
+          "followups": [
+            "Which of the five must every government have?",
+            "Is an endowment always held in a permanent fund?",
+            "Which funds are not governmental funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.five-governmental-fund-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City receives five amounts in Year 2:\n\n- Property taxes for any use: **general fund**\n- A state gasoline tax share that may be spent only on street repairs: **special revenue fund**\n- $900,000 set aside to pay bond principal and interest: **debt service fund**\n- $5,000,000 from bonds sold to build a library: **capital projects fund**\n- $250,000 from a donor, to be invested for good, with the earnings used to care for city trees: **permanent fund**\n\nThe two about bonds are easy to swap. Money that comes from selling bonds goes where the building is. Money that will pay bonds back goes to debt service.",
+          "followups": [
+            "What if the donor allowed the principal to be spent?",
+            "Where would the city's water utility go?",
+            "When must a debt service fund be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.five-governmental-fund-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a city put a street repair grant into one big account with its taxes. By spring the money might be paying police overtime, and nobody would notice until the state asked for proof that it went into streets. Then the city could have to pay it back out of money it no longer has.\n\nSeparate funds keep the evidence straight. Bondholders can see that cash for their payments is there, and a donor can see that the gift itself was never touched. The general fund stays honest too: what it shows is truly free for ordinary services.",
+          "followups": [
+            "How does fund balance show restrictions within a fund?",
+            "Which of these funds get their own column?",
+            "What measurement focus do all five use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.five-governmental-fund-types.card-plain": 1,
+        "bar-governmental-funds-financial-statements.five-governmental-fund-types.card-example": 1,
+        "bar-governmental-funds-financial-statements.five-governmental-fund-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust",
+      "hash": "fedb57d75647",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both hold money under rules, so ask one question: whose money is it?\n\nIf a donor gave the city money to invest forever and use the earnings for the city's parks, it is the city's money, with a rule about how to use it. That is a permanent fund.\n\nIf the city is holding money that belongs to other people, such as a forgotten bank account waiting for its owner to turn up, the city is only the keeper. That is a private-purpose trust fund, and the city's own statements must not suggest that it can use a cent of it.",
+          "followups": [
+            "What is escheat property?",
+            "Is a scholarship gift to a city ever fiduciary?",
+            "Which basis of accounting does each fund use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County receives $500,000 from a resident who wants the principal kept forever and the earnings used to maintain hiking trails. The gift is the county's, so it goes into a **permanent fund**. In a year when it earns $20,000, the county may spend the $20,000 on trails, and the $500,000 stays put.\n\nThe county also takes in $75,000 left in accounts whose owners cannot be found. It holds the money until they or their heirs claim it. That is not the county's, so it goes into a **private-purpose trust fund**, which is a fiduciary fund and does not appear in the government-wide statements.",
+          "followups": [
+            "How is the $500,000 classified in fund balance?",
+            "What if the earnings paid scholarships for local students?",
+            "Which statements report the $75,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choose the wrong fund, and the wrong people see the money as theirs. If unclaimed property sat in a permanent fund, it would raise the county's reported wealth, and an official short of cash might look at it. When the owner came to claim it, the money could be gone.\n\nThe opposite mistake hides something. A gift to the city recorded as if it belonged to outsiders disappears from the city's own totals. Residents would not know that there is an endowment earning money for their parks, and nobody would ask what the earnings were spent on.",
+          "followups": [
+            "What part of a permanent fund can be spent?",
+            "Why are fiduciary funds left out of government-wide statements?",
+            "What other fiduciary funds are there?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust.card-plain": 1,
+        "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust.card-example": 1,
+        "bar-governmental-funds-financial-statements.permanent-vs-private-purpose-trust.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.measurable-and-available",
+      "hash": "bac370db2d81",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A governmental fund answers one question: did this year's money cover this year's bills? Money that will not arrive until next autumn cannot pay last June's bills, however certain it is to come.\n\nSo the fund counts revenue only when two things are true. You can put a reasonable figure on it, and it comes in soon enough to pay the year's bills. For property taxes, \"soon enough\" stretches to 60 days after year-end.\n\nIf the money is owed but will come too late, the fund still lists the amount as owed to it. It just waits, as a deferred inflow, instead of counting as revenue.",
+          "followups": [
+            "How does the government-wide statement treat the same taxes?",
+            "What about taxes paid early, before their year begins?",
+            "When is a grant recognized under modified accrual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar City levies $1,000,000 of property taxes for Year 2 and expects to collect all of it. Its year ends December 31.\n\n- Collected during Year 2: $880,000\n- Collected in January and February of Year 3, within 60 days: $70,000\n- Expected in June, Year 3: $50,000\n\nThe General Fund's Year 2 revenue is $880,000 + $70,000 = **$950,000**. The last $50,000 is a receivable matched by a deferred inflow, and it becomes revenue in Year 3.\n\nOn the government-wide statements, the city reports the full $1,000,000 for Year 2, because \"available\" is not a test there.",
+          "followups": [
+            "What would change if $20,000 were uncollectible?",
+            "What entry records the $50,000 at year-end?",
+            "Does the 60-day limit apply to sales taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the \"available\" test, a city could balance its budget on paper with taxes that will not arrive for many months. The council would vote to spend the money, and the treasurer would find that there was no cash to pay the staff.\n\nThe test also makes the fund's surplus mean something. When the General Fund shows revenue above expenditures, that money really has come in, or will within weeks. And the late taxes are not hidden: anyone reading the balance sheet sees them under deferred inflows, and can ask why so many people are paying late.",
+          "followups": [
+            "What happens to a deferred inflow next year?",
+            "How is unavailable revenue treated in the reconciliation?",
+            "Are expenditures also tied to when cash is paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.measurable-and-available.card-plain": 1,
+        "bar-governmental-funds-financial-statements.measurable-and-available.card-example": 1,
+        "bar-governmental-funds-financial-statements.measurable-and-available.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.tax-anticipation-note-entry",
+      "hash": "bdf598555dc8",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A city's bills come every month, but its property taxes arrive once or twice a year. To get through the lean months, it borrows a little and pays it back when the taxes come in. It is like borrowing from a friend until payday.\n\nYou would not call that loan extra income. You have the cash now, and you owe it back out of the next paycheck. The fund treats it the same way, as cash with a debt beside it, so it is no better off than before.\n\nLong-term bonds are different, because the fund will not be paying them back out of this year's money.",
+          "followups": [
+            "What entry repays the notes with interest?",
+            "How are bond anticipation notes treated?",
+            "Why is long-term borrowing an other financing source?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "In September, Kodiak City's General Fund borrows $600,000 on tax anticipation notes at 4%. It repays them three months later, once the taxes are in.\n\nInterest is $600,000 × 4% × 3/12 = $6,000, so repayment looks like this:\n\n```journal\nDr. Tax Anticipation Notes Payable[l] 600,000\nDr. Expenditures: Interest[xp] 6,000\nCr. Cash[a] 606,000\n```\n\nOver the year, the operating statement shows only the $6,000. The $600,000 came and went without touching revenues, expenditures, or other financing sources.",
+          "followups": [
+            "What if the notes were still unpaid at year-end?",
+            "How would a five-year note be recorded instead?",
+            "Does the borrowing change fund balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Call the $1,000,000 an other financing source, and fund balance rises by $1,000,000 on the day the city borrows. If year-end came before the notes were repaid, the General Fund would seem to have a comfortable reserve that is really a debt due within months. A council could cut taxes on the strength of it.\n\nShowing the liability keeps the warning in sight. A city that needs a little more short-term borrowing every year, and repays it a little later, is running out of money. Lenders look for exactly that pattern before they agree to buy the city's bonds.",
+          "followups": [
+            "Which borrowings count as fund liabilities?",
+            "What is an example of an other financing source?",
+            "When can short-term notes be treated as long-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-plain": 1,
+        "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-example": 1,
+        "bar-governmental-funds-financial-statements.tax-anticipation-note-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.governmental-fund-statements",
+      "hash": "fa32f1b0bb1a",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.governmental-fund-statements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two pages tell the story of a city's tax-supported money. One is a snapshot at year-end: what each fund has, what it must pay soon, and what is left. The other is the year's movie: what came in, what was spent, and how that changed what was left.\n\nA big city may have 40 such funds, and 40 columns would be unreadable. So the important ones each get their own column, and the small ones are added together in one. Readers can follow the money that matters most without losing sight of the rest.",
+          "followups": [
+            "What decides whether a fund is major?",
+            "Where can I find detail on the nonmajor funds?",
+            "Why is there no statement of cash flows here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.governmental-fund-statements.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear County has a general fund, a large highway grant fund, a courthouse construction fund, and nine small special revenue funds. The highway and courthouse funds pass the major fund test, and none of the nine does.\n\nEach of the two statements then has four columns, plus a total:\n\n- General Fund\n- Highway Grant Fund\n- Courthouse Construction Fund\n- Nonmajor Governmental Funds, all nine together\n\nA reader curious about one of the nine, such as the library fund, looks in the combining statements. Those are supplementary information, not part of the basic statements.",
+          "followups": [
+            "Could the county choose to show the library fund separately?",
+            "Do both statements use the same columns?",
+            "How do these totals connect to the government-wide figures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.governmental-fund-statements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a city reported only one total for all of its governmental funds, a healthy total could hide a fund in trouble. The General Fund might be nearly empty while a construction fund held millions in bond money that cannot pay a single police officer. With a column for each major fund, residents can see it.\n\nThe aggregated column has a cost, though. A shortfall in a small fund can disappear among the others. Someone who cares about one program, or about whether a grant was spent on time, has to go on to the combining statements to find out.",
+          "followups": [
+            "Which fund always has its own column?",
+            "How is a deficit in a nonmajor fund disclosed?",
+            "What are the five classes of fund balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.governmental-fund-statements.card-plain": 1,
+        "bar-governmental-funds-financial-statements.governmental-fund-statements.card-example": 1,
+        "bar-governmental-funds-financial-statements.governmental-fund-statements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet",
+      "hash": "2de10f438b9b",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This balance sheet is about the next few weeks and months, not about the city's whole life. It asks what money is on hand or coming soon, and which bills will be paid from it.\n\nCity Hall cannot pay a bill, so it is not listed. Bonds due over the next 20 years will be paid from future taxes, so they are not listed either. The same goes for pensions owed to workers who will retire decades from now, and for interest that has built up but is not due yet.\n\nThey are all real. They are reported on the government-wide statement of net position.",
+          "followups": [
+            "When does interest on bonds reach the fund?",
+            "Is any pension amount reported in the funds?",
+            "What appears as a liability on this balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City's governmental funds have $4,000,000 of cash and taxes receivable, and they owe suppliers $600,000. The city also has $70,000,000 of roads and buildings, $30,000,000 of bonds due in later years, and $200,000 of bond interest that has built up but is not due until March.\n\nThe fund balance sheet reports only the $4,000,000 and the $600,000, for a fund balance of $3,400,000.\n\nThe rest is on the government-wide statement. Interest works like a switch here: on the day in March when it falls due, the fund reports all of it as an expenditure.",
+          "followups": [
+            "How do I get from $3,400,000 to net position?",
+            "What if a bond payment were due on year-end day?",
+            "Where does buying a new road show in the funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fund balance sheet can look calm while the city is in deep trouble. Unpaid pension promises have pushed real cities toward bankruptcy, and a reader who looked only at the funds would have seen no sign of them.\n\nLeaving these items out is still right for what the statement does. If $70 million of roads were on it, a council might think that there was $70 million to spend. The danger is in reading it as the whole picture. The required reconciliation to net position lists the missing items one by one, so a lender or a voter can see what was left out and how large it is.",
+          "followups": [
+            "What does the reconciliation add and subtract?",
+            "Why are unmatured bonds not a fund liability?",
+            "Do enterprise funds leave these items out too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-plain": 1,
+        "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-example": 1,
+        "bar-governmental-funds-financial-statements.omitted-from-fund-balance-sheet.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.operating-statement-order",
+      "hash": "27125e634940",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.operating-statement-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first line asks whether the city lived within its ordinary income: did taxes, fees, and grants cover what it spent?\n\nIf not, how did it manage? The second line shows the money that came or went in other ways, such as borrowing or shifting cash between funds. That helps pay the bills, but nobody would call it income.\n\nThe third is for odd events that few years bring. They come last so that you can see how the year would have looked without them. After that come the change in fund balance and the ending balance.",
+          "followups": [
+            "What counts as an unusual or infrequent item?",
+            "Where do capital outlay and debt service go?",
+            "What follows these three lines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.operating-statement-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub City's General Fund has Year 2 revenues of $7,000,000 and expenditures of $7,300,000. It receives a $500,000 transfer from the parking fund. A flood, the first in decades, costs another $150,000.\n\n- Deficiency of revenues under expenditures: $7,000,000 - $7,300,000 = -$300,000\n- Other financing sources: +$500,000\n- Unusual or infrequent item: -$150,000\n\nNet change in fund balance: -$300,000 + $500,000 - $150,000 = **$50,000**\n\nFund balance grew, but the first line shows that the city spent more than it raised. It got by on the parking fund's money.",
+          "followups": [
+            "Would a state grant for the flood be netted?",
+            "What if Cub City had sold bonds this year?",
+            "How does fund balance end the statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.operating-statement-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A city can make its fund balance grow by borrowing or by draining another fund. If all inflows were mixed, a $5 million bond sale would look like a wonderful year for taxes.\n\nThe order exposes that. Someone who finds a deficiency on the first line year after year, always covered by transfers or debt on the second, knows that the city is not raising what it spends. For taxpayers, that is a warning of higher taxes or fewer services to come. For a lender, it is a reason to ask what happens when there is nothing left to transfer.",
+          "followups": [
+            "Which items are other financing sources?",
+            "Are refundings ever unusual or infrequent items?",
+            "How are expenditures grouped on this statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.operating-statement-order.card-plain": 1,
+        "bar-governmental-funds-financial-statements.operating-statement-order.card-example": 1,
+        "bar-governmental-funds-financial-statements.operating-statement-order.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.other-financing-sources-uses",
+      "hash": "99cac2d1dd26",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.other-financing-sources-uses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money can reach a fund without being earned, and leave without being spent on anything.\n\nWhen you take out a mortgage, cash comes in, but it is not income. When you move money from checking to savings, it leaves checking, but you did not buy anything. A fund has the same two situations, and this section is where they go.\n\nSelling bonds, whether at face value or for a bit extra, brings in borrowed money: a source. Handing money to another fund, or to an escrow agent who will pay off old bonds with new-bond money, sends it out: a use.",
+          "followups": [
+            "Where does a bond discount go?",
+            "Is a loan between funds also a source and a use?",
+            "What if the escrow payment came from cash on hand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.other-financing-sources-uses.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 2, Grizzly City's debt service fund issues $3,000,000 of refunding bonds at a premium of $60,000 and sends the whole $3,060,000 to an escrow agent to pay off old bonds.\n\n- Sources: $3,000,000 face + $60,000 premium = $3,060,000\n- Use: $3,060,000 to the escrow agent\n\nThe net effect on fund balance is zero, and no revenue or expenditure is reported.\n\nIf the city had also sent $200,000 of tax money that was already in the fund, that part would be a **debt service expenditure**. No new borrowing came in to match it, so the fund really spent it on old debt.",
+          "followups": [
+            "How does the government-wide statement report this refunding?",
+            "Where would the bond issuance costs go?",
+            "How would a transfer in be classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.other-financing-sources-uses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put bond proceeds in revenue, and a city that borrowed $20 million would seem to have collected $20 million more from its residents and grantors. The debt would look like prosperity in the very year it was taken on.\n\nPut a transfer in expenditures, and the city's spending would be counted twice: once when the General Fund sends the money, and again when the other fund spends it. Anyone comparing cost per resident with the city next door would draw the wrong conclusion. Keeping both in their own section lets readers see spending, income, and borrowing as three separate facts.",
+          "followups": [
+            "How do sales of capital assets appear?",
+            "Do transfers cancel out in the total column?",
+            "Why are tax anticipation notes not a source?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.other-financing-sources-uses.card-plain": 1,
+        "bar-governmental-funds-financial-statements.other-financing-sources-uses.card-example": 1,
+        "bar-governmental-funds-financial-statements.other-financing-sources-uses.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld",
+      "hash": "b0c6634a296b",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine selling your car for $2,040, with the website keeping a $30 fee and sending you $2,010. You sold it for $2,040, and selling it cost you $30. The fee was simply taken before you saw the money.\n\nThe fund reports both facts. It borrowed $2,000,000 and got $40,000 more than that because buyers liked the interest rate, so $2,040,000 came from financing. It also paid $30,000 to have the bonds issued. That the underwriter kept the fee and did not send a bill changes nothing.",
+          "followups": [
+            "Why did investors pay more than face value?",
+            "How would a discount be reported?",
+            "How are issuance costs reported government-wide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the borrowing raised.** Face amount and premium are both other financing sources: $2,000,000 + $40,000 = **$2,040,000**.\n2. **Report the issuance costs.** They are debt service expenditures of **$30,000**, whether the city writes a check or the underwriter keeps the money.\n3. **Check against the cash:** $2,040,000 - $30,000 = $2,010,000, the amount received.\n\n```journal\nDr. Cash[a] 2,010,000\nDr. Expenditures: Debt Service, Issuance Costs[xp] 30,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 2,000,000\nCr. Other Financing Sources: Bond Premium[ofs] 40,000\n```\n\nThe tempting slip is to report only the $2,010,000 that arrived. That hides both the full borrowing and its cost.",
+          "followups": [
+            "What if the bonds had sold at a $40,000 discount?",
+            "Which fund usually records these bonds?",
+            "Where is the bond liability reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting the net $2,010,000 would make $30,000 of fees vanish. Fund balance would be the same, so nothing would look wrong, but residents could not see what the city paid its bankers and lawyers to borrow.\n\nThose costs are worth watching. A city that issues bonds often, or accepts whatever fee the underwriter names, spends money that could have gone into the project. Only a city that shows the fee as an expenditure lets a council member ask whether $30,000 was a fair price. Showing the full source also lets readers check what was borrowed against what voters approved.",
+          "followups": [
+            "Are issuance costs part of the project's capital outlay?",
+            "What are the other debt service expenditures?",
+            "Does the premium lower the city's interest cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-plain": 1,
+        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-steps": 1,
+        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.ending-fund-balance-computation",
+      "hash": "08e891ad0218",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with what the fund had: $900,000. It took in $400,000 more than it spent on services, so it did well on its own.\n\nThen money moved between funds. Another fund sent it $50,000, and it sent $300,000 away, perhaps to pay on bonds or to start a building. Those moves cost it $250,000 on balance.\n\nSo it finished $150,000 ahead of where it began, with $1,050,000. The two parts of the story are kept apart: how the fund did, and what was passed along.",
+          "followups": [
+            "How might the $1,050,000 be classified?",
+            "What if the fund had also issued bonds?",
+            "What would make this fund balance fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare revenues and expenditures:** $5,000,000 - $4,600,000 = $400,000, the excess.\n2. **Add the other financing source and subtract the use:** $50,000 - $300,000 = -$250,000.\n3. **Find the net change in fund balance:** $400,000 - $250,000 = $150,000.\n4. **Add the beginning balance:** $900,000 + $150,000 = **$1,050,000**.\n\nThe total comes out the same if you count transfers as revenues and expenditures, so the slip does not show in step 4. It shows in step 1, where the excess would be $150,000 and not $400,000, and anyone asking for that line would get the wrong answer.",
+          "followups": [
+            "What is the net amount of other financing sources and uses?",
+            "Where would an unusual item go in this computation?",
+            "Do outstanding purchase orders reduce fund balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $400,000 and the $150,000 answer different questions, and people get into trouble by mixing them up. The first says that the fund's taxes and fees more than cover its services. The second says how much was left after helping other funds.\n\nA resident who saw only the $150,000 might think the services barely pay their way. One who saw only the $400,000 might ask for a tax cut, not knowing that $300,000 was already promised elsewhere. The ending balance matters too, since it is what the council starts next year's budget with.",
+          "followups": [
+            "How does this statement tie to the balance sheet?",
+            "What part of fund balance can be spent freely?",
+            "Why are transfers not revenues?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-plain": 1,
+        "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-steps": 1,
+        "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.major-fund-test",
+      "hash": "8e278f54edfc",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.major-fund-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fund earns its own column by being big in two ways: big among its own kind, and big enough to matter to the government as a whole.\n\nThe first test compares it with similar funds. The second makes sure it is not just the tallest child in a very small class. If a city's governmental funds are tiny next to its electric utility, a fund could be 10% of them and still be a speck.\n\nBoth tests must be passed on the same measure, such as assets with assets. Passing one on revenues and the other on liabilities does not count.",
+          "followups": [
+            "Which fund skips the test?",
+            "Do internal service funds take this test?",
+            "Why are deferred outflows counted with assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.major-fund-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala County tests its library fund on assets, with deferred outflows included:\n\n- Library fund: $1,800,000\n- All governmental funds: $15,000,000\n- Governmental and enterprise funds together: $30,000,000\n\n$1,800,000 ÷ $15,000,000 = 12%, which passes 10%.\n$1,800,000 ÷ $30,000,000 = 6%, which passes 5%.\n\nAssets passed both, so the fund is **major**, and there is no need to look at its revenues, expenditures, or liabilities.\n\nAn enterprise fund would take the same two tests, but its 10% would be measured against all enterprise funds.",
+          "followups": [
+            "What if the combined total were $40,000,000?",
+            "Is the test repeated every year?",
+            "What if only the general fund passes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.major-fund-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a size rule, a government could choose which funds got attention. An embarrassing fund, one that overspent or lost a grant, could be tucked into the nonmajor column, where its numbers disappear into a total.\n\nThe two tests take that choice away for any fund that is large enough, and residents and lenders are sure to see it. The second test keeps the statements readable from the other side. Without it, a city with one huge utility would have to give a column to every modest fund, and the ones that matter would be harder to find.",
+          "followups": [
+            "What if a government wants to show a small fund?",
+            "Where do nonmajor funds appear in detail?",
+            "What are the elements used in the test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.major-fund-test.card-plain": 1,
+        "bar-governmental-funds-financial-statements.major-fund-test.card-example": 1,
+        "bar-governmental-funds-financial-statements.major-fund-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.major-without-size-test",
+      "hash": "01f19a4643c4",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.major-without-size-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two kinds of fund get a column without anyone doing the math.\n\nThe general fund always has one, because it pays for the services everybody uses: police, parks, and City Hall. No resident could judge a city without seeing it.\n\nThe other is any fund that officials decide people need to see. A small fund may be in the news, or it may hold money that voters argued over for years. The size test sets the least a government must show. It may always show more, but it may not use judgment to hide a fund that passes.",
+          "followups": [
+            "What are the two size tests?",
+            "Can management treat a large fund as nonmajor?",
+            "Do enterprise funds have the same option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.major-without-size-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City runs a small opioid recovery fund with $400,000 of assets. All governmental funds together have $20,000,000, so it is only 2% of the total, and no other measure comes near 10%.\n\nBy size it belongs in the nonmajor column. But the money comes from a legal settlement, and residents ask at every council meeting how it is being spent. Management decides that the fund is particularly important to users and reports it as **major**, with its own column.\n\nThe General Fund has its column as always, and would even in a year when a construction fund was larger.",
+          "followups": [
+            "What would the size test have to show instead?",
+            "Must the city explain why it chose this?",
+            "Where would the fund's detail appear if nonmajor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.major-without-size-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Size is not the same as importance. A fund with 2% of the money may hold the only cash meant for lead pipe repairs in one neighborhood, and the people there will care about it more than about any large fund. The choice to report it lets a government answer the questions its residents are asking.\n\nFor the general fund there is no choice at all. If it could be combined with others in a lean year, a city could hide the fund that shows whether its everyday services are paid for, at the moment when taxpayers and lenders most need to know.",
+          "followups": [
+            "Why is there only one general fund?",
+            "What do combining statements show?",
+            "Does being major change how a fund is measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.major-without-size-test.card-plain": 1,
+        "bar-governmental-funds-financial-statements.major-without-size-test.card-example": 1,
+        "bar-governmental-funds-financial-statements.major-without-size-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-governmental-funds-financial-statements.major-fund-scenario",
+      "hash": "d32d87427293",
+      "answers": [
+        {
+          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This fund is a big fish in a small pond. Among the governmental funds it stands out, with more than a tenth of the spending. But this government also runs large enterprise funds, and next to everything together, the fund's share drops below one-twentieth.\n\nTo need its own column, a fund has to matter at both levels. This one matters only at the first, so it can share the nonmajor column.\n\n\"Can\" is the right word. If officials think that readers care about this fund, they are free to show it separately anyway.",
+          "followups": [
+            "What if the fund's expenditures were $1,000,000?",
+            "Why does the second test include enterprise funds?",
+            "Would combining statements still show this fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test it against its own category.** $900,000 ÷ $8,000,000 = 11.25%. That is at least 10%, so it passes.\n2. **Test the same element against the combined total.** $900,000 ÷ $20,000,000 = 4.5%. That is less than 5%, so it fails.\n3. **Look for another element that might pass both.** None of the others reaches 10%, so none can.\n4. **Conclude: not major**, unless management chooses to report it so.\n\nA shortcut is to turn the percentages into dollars. The fund would need at least 10% × $8,000,000 = $800,000 and 5% × $20,000,000 = $1,000,000. It has $900,000, so it clears the first bar and misses the second.\n\nThe slip is to stop after step 1.",
+          "followups": [
+            "What if its revenues were 10% and 5% as well?",
+            "Can assets pass one test and expenditures the other?",
+            "How would the test work for an enterprise fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stop at the first test, and the city gives this fund a column it does not need. One extra column does little harm. But a city with many mid-sized funds could end up with a page of columns so crowded that nobody can find the general fund.\n\nThe more serious error runs the other way: calling a fund nonmajor when some element passes both tests. Then its figures are buried in a combined column, and a basic statement leaves out something the standards require. The auditor gives an opinion on each major fund separately, so a missing one means that a required opinion is missing too.",
+          "followups": [
+            "What goes in the nonmajor column?",
+            "Are deferred inflows included in the liabilities test?",
+            "Which funds are major regardless of size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-governmental-funds-financial-statements.major-fund-scenario.card-plain": 1,
+        "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps": 1,
+        "bar-governmental-funds-financial-statements.major-fund-scenario.card-matters": 1
+      }
+    }
+  ]
+}

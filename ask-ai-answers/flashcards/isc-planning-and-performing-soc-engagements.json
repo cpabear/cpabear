@@ -1,0 +1,2167 @@
+{
+  "chapter": "isc-planning-and-performing-soc-engagements",
+  "cards": [
+    {
+      "question": "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor",
+      "hash": "7344c3666b0e",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two firms look at the same payroll from opposite ends. Firm A goes inside the processor and checks how it works. Firm B audits the small business that sends its payroll there, and it reads Firm A's report to learn how far the processor can be trusted.\n\nThe names tell you whose auditor each one is. The service auditor examines the company that provides the service. The user auditor audits someone who uses it. Firm B does not have to visit the processor's data center, and Firm A does not look at the small business's books.",
+          "followups": [
+            "Could one firm hold both roles?",
+            "Who engages the service auditor?",
+            "Where does a subservice organization fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. processes insurance claims for 80 insurers. It engages Honeycomb & Hollow LLP to examine its claims system, so that firm is the **service auditor**.\n\nKoala Co., a small insurer, is one of the 80: a **user entity**. The firm that audits Koala's financial statements is a **user auditor**. It reads the SOC 1 report on Kodiak to decide how much it can rely on Kodiak's controls over the claims in Koala's income statement. The other 79 insurers' auditors can use the same report.",
+          "followups": [
+            "Must Honeycomb & Hollow be independent of Koala?",
+            "Which type of report does Koala's auditor need?",
+            "What must Koala itself do for the controls to work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every customer's auditor had to inspect the processor, the processor would do little but host auditors, and each small client would pay for a full inspection. One examination serves them all.\n\nThe duties stay separate, though. Firm A gives no opinion on the small business's payroll expense. Firm B cannot simply file the report and stop. It has to judge whether the report covers the right period and whether its own client does its part. If each firm assumes that the other has it covered, a payroll error reaches the client's lender unnoticed.",
+          "followups": [
+            "What does a user auditor check in the report?",
+            "Does the service auditor owe anything to user entities?",
+            "What if the report shows deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.service-auditor-vs-user-auditor.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users",
+      "hash": "a56363833a12",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company hands its payroll to a processor, the processor's mistakes end up in the company's own financial statements. A SOC 1 report is about the controls that keep such mistakes out. Whether the processor's website is ever down does not come into it, unless that changes somebody's numbers.\n\nThat also explains the short list of readers. The report is meant for the processor, the companies whose books are involved, and those companies' auditors, because they are the ones who need it and can put it to use.",
+          "followups": [
+            "Who writes the control objectives?",
+            "Can a prospective customer receive a SOC 1 report?",
+            "What kinds of services need a SOC 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. calculates and pays wages for 200 employers. Its SOC 1 report covers controls over pay rates, tax withholding, and posting, because errors there would misstate the employers' payroll expense.\n\nA software company that is thinking of signing up asks for a copy. It is not a user entity yet, so it is not among the readers a SOC 1 report is meant for. Bear can offer its SOC 2 report instead, which may go to prospective customers who know enough to understand it.",
+          "followups": [
+            "Would Bear need both reports?",
+            "What would a control objective for withholding say?",
+            "Could Bear give the report to its bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a processor withholds the wrong tax for six months. Every one of its customers now has a misstated liability, and nothing in the customers' own offices looks wrong. A SOC 1 report gives their auditors a reason to trust, or to stop trusting, numbers that were worked out somewhere else.\n\nPassing the report to outsiders does harm in its own way. An investor who takes it as a seal of approval on the processor is relying on things that nobody examined, such as the processor's own finances or its plans.",
+          "followups": [
+            "What if a processor has no SOC 1 report?",
+            "How does a user auditor use the report?",
+            "Which period should the report cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users",
+      "hash": "6c87868ee551",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users.card-plain.v1",
+          "preset": "card-plain",
+          "text": "SOC 2 answers what a careful customer asks before handing over its data: can I trust your system? Will it keep intruders out, stay up, process things correctly, and look after what I give you? It is not about anybody's accounting.\n\nA Type 2 report shows the system in detail, down to the tests and what they found, so it is meant for people who can make sense of that. A prospective customer who understands such things may have one, because it needs the report to decide. The general public could easily misread it.",
+          "followups": [
+            "Which of the five categories is always included?",
+            "What can the public read instead?",
+            "How does a SOC 2 differ from a SOC 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. runs accounting software in the cloud. Three people ask for its SOC 2 report:\n\n- A customer's security manager: **yes**. The customer is a user entity.\n- The IT director of a retailer that is deciding whether to sign up: **yes**. It is a prospective customer with the knowledge to understand the report.\n- A blogger who wants to post it online: **no**.\n\nFor readers like the blogger, Polar could have a SOC 3 report prepared, which is meant for anyone.",
+          "followups": [
+            "How should Polar send the report to the retailer?",
+            "Could a regulator receive it?",
+            "What if the retailer has no IT staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that stores its customers' records with a provider cannot walk through the provider's data center. Without a SOC 2 report, all it has is the provider's word. If that word is wrong, its customers' data is exposed, and the company is the one that has to face them.\n\nKeeping the readership narrow protects people as well. The report is full of limits, such as which services it covers and what customers must do themselves. Someone who skips those and sees only a clean opinion will believe that far more was checked than really was.",
+          "followups": [
+            "What should a customer read first in the report?",
+            "What are complementary user entity controls?",
+            "Does a clean opinion mean no deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-2-purpose-and-users.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria",
+      "hash": "d276f67ddb8e",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every examination needs a yardstick. In a SOC 1, management makes the marks on it: it writes control objectives that fit its own service, such as \"payroll is calculated accurately.\" A payroll processor and a loan servicer affect their customers' books in different ways, so one standard list would not suit both.\n\nSOC 2 uses a ready-made yardstick. Keeping intruders out or staying up means much the same at any provider, so the AICPA's criteria are the same for all of them.",
+          "followups": [
+            "Can management choose poor control objectives?",
+            "What criteria judge the system description?",
+            "What are the Trust Services Criteria built on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. processes insurance claims and hosts a portal for its clients. For its SOC 1 report, management writes objectives such as \"Claims are paid only to eligible people, in the correct amount.\" They were written for Kodiak's service, and another provider's list would look different.\n\nFor its SOC 2 report on the portal, Kodiak is measured against the Trust Services Criteria, including CC6 on access. Grizzly Inc., which hosts something quite unlike Kodiak's portal, is measured against the very same CC6.",
+          "followups": [
+            "Which of Kodiak's clients would read each report?",
+            "What makes a control objective a good one?",
+            "Do both reports need a system description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because management writes the SOC 1 objectives, somebody has to ask what is missing. The service auditor should, and a careful reader does too. If a payroll processor's list has nothing about tax withholding, even a clean opinion is silent on the number that worries a client's auditor most.\n\nIn a SOC 2, management does not write the criteria, but it does choose which categories to add. A customer who needs the system to stay up, and does not notice that availability was left out, has bought assurance on something else. It finds that out during the first long outage.",
+          "followups": [
+            "Can an auditor reject a list of objectives?",
+            "How are categories chosen for a SOC 2?",
+            "What does the auditor do about a missing objective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-1-vs-soc-2-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3",
+      "hash": "b321b08c93a7",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SOC 3 is the public version. It gives the conclusion, that the controls were effective, without showing the work: no detailed tour of the system and no list of tests and what they found.\n\nThat is what makes it fit for anyone. Most people would not know what to make of \"1 of 25 items tested had no evidence of review.\" Somebody deciding whether to trust the provider with sensitive data does know, and wants that detail, so that reader needs the SOC 2.",
+          "followups": [
+            "What does management assert in a SOC 3?",
+            "Can a company have both reports?",
+            "Does a SOC 3 cover a period or one date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. stores photos for consumers and documents for businesses. It posts a SOC 3 report on its website, where anybody choosing a photo service can see that an independent CPA found its controls effective.\n\nA hospital considering Koala for patient documents asks which backup controls were tested and whether any test failed. The SOC 3 cannot tell it. Koala sends its SOC 2 Type 2 report, with the system description, the tests, and the results, including one deviation that the hospital's security team wants to discuss.",
+          "followups": [
+            "Why is the hospital allowed to have the SOC 2?",
+            "Should the deviation worry the hospital?",
+            "Would a SOC 2 Type 1 have been enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer who settles for a SOC 3 gives up the parts that could change its mind: which tests showed deviations, which suppliers were left out, and which jobs fall to the customer. It may believe for a year that the provider removes departed employees' accounts, when the full report says that this is the customer's own task.\n\nThe provider has a line to respect too. Posting its SOC 2 online, to look open, puts a restricted report in front of readers it was never written for.",
+          "followups": [
+            "What is a carved-out supplier?",
+            "Why would a provider pay for a SOC 3?",
+            "Who may receive a restricted report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-2-vs-soc-3.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use",
+      "hash": "6922f61c13b5",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort them by how much a reader must already know. SOC 1 and SOC 2 reports are full of detail about controls and who is responsible for what, so they go only to certain kinds of readers who can follow it. SOC 3 and SOC for Cybersecurity reports are written for people with no special knowledge of the system, such as investors, a board, or the public.\n\nType 1 or Type 2 makes no difference. That tells you what was tested and over what time, not who may read the result.",
+          "followups": [
+            "Who exactly may use a SOC 2 report?",
+            "Can a company post a SOC 1 online?",
+            "What makes SOC for Cybersecurity general use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' marketing manager wants to put \"our SOC reports\" on the website. There are three:\n\n- SOC 1 Type 2 on its billing service: **no**. It is for Panda, its customers, and their auditors.\n- SOC 2 Type 1 on its new portal: **no**. A Type 1 is restricted just as a Type 2 is.\n- SOC 3 on its hosting service: **yes**. It was made for this.\n\nA prospective customer who understands such reports may still have the SOC 2. Panda sends it directly instead of posting it.",
+          "followups": [
+            "What could Panda give to its investors?",
+            "Would a summary of the SOC 2 be allowed online?",
+            "How does the report itself state its restriction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A restricted report in the wrong hands misleads without anybody lying. An investor who comes across a payroll processor's SOC 1 may take it as approval of the processor's own finances, and buy shares on the strength of a report about controls over its customers' payroll.\n\nChoosing the right report at the start avoids that. A company that wants to reassure the public and pays for a SOC 2 ends up with something it cannot show them, and has to spend again on a report that it can.",
+          "followups": [
+            "Which report suits a company with no user entities?",
+            "Do SOC 2 and SOC 3 cover the same subject?",
+            "Why are user auditors listed for SOC 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.type-1-vs-type-2",
+      "hash": "1dea5219a98b",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.type-1-vs-type-2.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Type 1 report is a photograph, and a Type 2 is a film. The photograph shows that on one day the controls were in place and looked as though they should work. It cannot show whether anyone was still performing them a month later.\n\nThe film covers months. The auditor tests the controls across the whole period, usually on samples, to see that reviews were done, old accounts were removed, and backups ran. Something can look right in the photograph and fail in the film.",
+          "followups": [
+            "Why would anyone want a Type 1?",
+            "Can a SOC 3 be a Type 1?",
+            "How are samples spread over the period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.type-1-vs-type-2.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. requires managers to review user access every month. For a Type 1 report as of June 30, the auditor reads the procedure, sees June's completed review, and judges the control to be well designed.\n\nThe next report is a Type 2 for the year that follows. The auditor tests months from across the year and finds no review for October or November. Nothing in the Type 1 report was wrong. It simply never asked whether the reviews would keep happening.",
+          "followups": [
+            "How would the missed months be reported?",
+            "Could the opinion still be unmodified?",
+            "What if the reviewer was on leave both months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.type-1-vs-type-2.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer who files a Type 1 report as proof that the controls \"work\" has misread it. Nobody tested that. If the access reviews stopped a week after the report date, the customer's data may be open to people who left long ago, and the report is still perfectly true.\n\nUser auditors feel it most. One who cuts back testing on the strength of a Type 1 has no evidence behind that decision, and an error made at the service organization can pass straight into the client's financial statements.",
+          "followups": [
+            "What period should a Type 2 report cover?",
+            "What does management assert for each type?",
+            "When should a company move on to a Type 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.type-1-vs-type-2.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.type-1-vs-type-2.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.type-1-vs-type-2.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.report-needed-for-reliance",
+      "hash": "5e44714de9a4",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.report-needed-for-reliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To rely on a control means to do less of your own checking, because you trust that the control did its job. For that, you need to know two things: that it worked, and that it worked during the year you are auditing.\n\nOnly a Type 2 report answers the first, because only a Type 2 tests operation. The dates on the cover answer the second. A report on a different year says as little about this one as last year's weather records.",
+          "followups": [
+            "What if the report covers only part of the year?",
+            "What can the auditor do with only a Type 1?",
+            "Does a SOC 2 Type 2 help a financial statement audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.report-needed-for-reliance.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s fiscal year is calendar Year 2, and its auditor wants to rely on the payroll processor's controls. Three SOC 1 reports are on offer:\n\n- Type 1 as of June 30, Year 2: the right year, but nobody tested whether the controls worked.\n- Type 2 for calendar Year 1: tested, but the wrong year.\n- Type 2 for October 1, Year 1, to September 30, Year 2: tested, and it overlaps nine months of Cub's year.\n\nThe third is the one to use. The auditor still has to think about October through December, which it does not reach.",
+          "followups": [
+            "What might the auditor do about those three months?",
+            "What if the report shows deviations in payroll controls?",
+            "Which of Cub's own controls matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.report-needed-for-reliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor relies on the wrong report, the testing that was cut back is never made up. A payroll error repeated in every pay run goes into the client's expenses, the opinion says that all is well, and a lender decides on a loan with a wrong number in hand.\n\nIt is also costly to find out late. If only a Type 1 exists when the audit starts, the auditor has to get its evidence some other way, and the client pays for the extra work. Asking the processor early which report it will issue, and for what period, prevents that.",
+          "followups": [
+            "How do providers avoid gaps between reports?",
+            "Who chooses the period a report covers?",
+            "What else must a user auditor consider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.report-needed-for-reliance.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.report-needed-for-reliance.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.report-needed-for-reliance.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use",
+      "hash": "6c8216571e79",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody sends its data to a furniture maker for processing. The investors only want to know whether the company looks after its own cyber risk. So there is no service to customers for a SOC 2 to examine.\n\nSOC for Cybersecurity asks the wider question: across the whole company, does it understand its risks, and do its controls deal with them? Any kind of entity can ask for one, and anyone may read the result, which is what a company needs when it is speaking to investors.",
+          "followups": [
+            "What are the three parts of this report?",
+            "Which control criteria may management use?",
+            "Could a cloud provider get one too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes toys. After a competitor is hacked, its board wants to reassure the bank and the shareholders. Cub engages a CPA for a **SOC for Cybersecurity** examination. Management describes its whole cybersecurity program and asserts that the controls were effective, and the CPA gives an opinion on both. Cub may hand the report to anyone.\n\nKodiak Co. hosts the ordering system that Cub and 60 other toy makers use. Its customers want to know about that system in particular, so a **SOC 2** is the right fit there.",
+          "followups": [
+            "What would Cub's program description include?",
+            "Could Kodiak's customers use a SOC 3 instead?",
+            "Can Cub use the NIST framework as its yardstick?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing wrong wastes a large fee and leaves the question open. A manufacturer that asks for a SOC 2 has no service to user entities to examine, and it could not hand such a report to investors in general anyway.\n\nThe investors' interest is real. A factory shut down by ransomware for two weeks loses sales it may never get back, and the shareholders bear that. Without a report on the whole program, they have only the company's own word, and one company's reassurances sound much like another's until something happens.",
+          "followups": [
+            "Who else might want this report?",
+            "Is this report required by law?",
+            "How does the CPA judge the description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-for-cybersecurity-use.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.first-report-on-new-system",
+      "hash": "7f00d7dbcac5",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.first-report-on-new-system.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot grade a year of attendance after one month of school. A Type 2 report says that controls worked through a stretch of time, and Koala's have barely begun.\n\nA Type 1 can be written now, because it asks only how things stand on one day: is the system described properly, and are the controls the kind that should work? That gives customers something to read while the track record builds up. It is a first step, not a replacement for the Type 2.",
+          "followups": [
+            "How soon can a Type 1 be issued?",
+            "Does a rebuilt system start over too?",
+            "What is the shortest useful Type 2 period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.first-report-on-new-system.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries opens a new storage service on March 1. A hospital will sign only if it sees a SOC 2 report by summer. Panda's service auditor issues a **Type 1** as of May 31, and the hospital signs, on condition that a Type 2 follows.\n\nThe controls run through the summer and fall, and Panda gets a **Type 2** for June 1 through November 30, six months that start the day after the Type 1 date. From then on, each report begins where the last one ended, so no month goes uncovered.",
+          "followups": [
+            "What does the hospital not know in June?",
+            "What if a control fails in August?",
+            "Could Panda have started with a Type 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.first-report-on-new-system.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A provider that promises a Type 2 too early breaks its word to its first customers, because no auditor can supply the missing history. One that offers nothing for a year may lose those customers to a rival with a report in hand.\n\nCustomers have to watch for the second step. If a provider is still showing a Type 1 three years later, it has given them no evidence that its controls work from month to month. Anyone who trusts that provider with sensitive records is trusting a plan.",
+          "followups": [
+            "What should a customer ask when shown a Type 1?",
+            "Can user auditors use a Type 1 at all?",
+            "What belongs in a contract about future reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.first-report-on-new-system.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.first-report-on-new-system.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.first-report-on-new-system.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.trust-services-categories",
+      "hash": "6814b47ccf94",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.trust-services-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are five promises a provider might make: we keep intruders out, we stay up, we process things correctly, we keep your secrets, and we treat people's personal details properly.\n\nThe first is never optional, because the others rest on it. An outsider who gets into the system can take it down, change its results, or copy what is in it. The rest depend on what the provider has told its customers. So a report on two categories is not worse than a report on five. It may simply fit the service.",
+          "followups": [
+            "Who decides which categories to include?",
+            "What criteria apply to security?",
+            "How do confidentiality and privacy differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.trust-services-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. stores building plans for architects. Its contracts promise 99.9% uptime and promise that the plans are kept confidential. So its SOC 2 report covers **security**, **availability**, and **confidentiality**.\n\nIt leaves out processing integrity, because it stores files and makes no commitments about calculating anything with them. It leaves out privacy, because it holds little personal information. When a customer asks \"Why only three?\", Grizzly can point to its contracts: those are the promises it made, and security is always there.",
+          "followups": [
+            "What if Grizzly starts converting files for customers?",
+            "Would employee data bring in privacy?",
+            "Can a category be added the next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.trust-services-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers tend to see \"SOC 2\" and assume that everything was checked. A shop that depends on a payment service through the holidays should look for availability in the scope. If only security is there, nobody examined whether the service stays up, and a three-day outage would contradict nothing in the report.\n\nThe provider can get it wrong as well. Leave out a category it has made promises about, and customers ask why. Add one that nobody needs, and it pays for testing with no reader.",
+          "followups": [
+            "Where does the report state its categories?",
+            "Does each category have its own criteria?",
+            "Can a SOC 3 cover several categories?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.trust-services-categories.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.trust-services-categories.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.trust-services-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.matching-trust-services-categories",
+      "hash": "1d6231582abd",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.matching-trust-services-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Turn each promise into the complaint a customer would make if it were broken. \"I could not get in\" is availability. \"It got my payment wrong\" is processing integrity. \"Someone saw my plans\" is confidentiality.\n\nThe last one has a near twin. Confidentiality is for any information that was meant to be kept quiet, such as a company's plans. Privacy is only for information about people, and it asks for more than secrecy: were they told, did they agree, and can they see their own records?",
+          "followups": [
+            "Which category does \"keep hackers out\" match?",
+            "Can one promise match two categories?",
+            "What if a provider promises nothing in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.matching-trust-services-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a booking service for dental offices. Its contract says:\n\n- \"The booking page will be up 99.5% of each month\": **availability**\n- \"Every appointment will be recorded once, at the right time\": **processing integrity**\n- \"Your price list will not be shown to other offices\": **confidentiality**\n- \"Patients can see and correct their details\": **privacy**\n\nSecurity needs no line of its own, because it is in every SOC 2 report. Leave one of the others out of scope, and the report is silent about a promise that customers are paying for.",
+          "followups": [
+            "Which criteria would apply to the uptime promise?",
+            "What if appointments were recorded an hour late?",
+            "Must Koala include all four in its report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.matching-trust-services-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mismatched categories produce a report that is true and useless. Take a payment company whose customers worry about double charges and whose report adds only availability. It has paid for proof that the system was up while it was charging people twice.\n\nA customer can test its own worry against the scope in a minute. If what it fears most is its unreleased designs leaking, and confidentiality is not listed, the time to ask why is before it uploads them.",
+          "followups": [
+            "How do service commitments shape the scope?",
+            "Where are a provider's commitments found?",
+            "What happens if a commitment is not met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.matching-trust-services-categories.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.matching-trust-services-categories.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.matching-trust-services-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5",
+      "hash": "2637a8f6e33a",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first five groups are not really about computers. They ask whether the company is well run. Do its leaders act with integrity? Does information reach the people who need it? Does anyone think about what could go wrong? Does anyone check that the controls work? Were sensible controls chosen in the first place?\n\nThe AICPA did not invent this list. It took COSO's framework, which accountants already used to judge internal control, and made each of the 17 principles a criterion.",
+          "followups": [
+            "Why were CC6 through CC9 added?",
+            "Which group covers fraud risk?",
+            "Do these apply when only security is in scope?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5.card-example.v1",
+          "preset": "card-example",
+          "text": "A service auditor looks at Polar Inc. and notes:\n\n- The board receives a security report every quarter: **CC1**\n- Staff are told where to report a problem: **CC2**\n- Nobody assessed the risks of opening an office abroad: a gap under **CC3**\n- Internal audit rechecks access controls twice a year: **CC4**\n- Written policies put the controls into practice: **CC5**\n\nNone of these is a firewall or a password. Still, the gap under CC3 could undo Polar's technical controls, since they were set up without the new office in mind.",
+          "followups": [
+            "How should Polar close the CC3 gap?",
+            "What evidence would support the CC1 point?",
+            "Could one weak area cause a modified opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Strong technology does not stay strong in a careless company. If leaders shrug at shortcuts, or nobody tells the security team that a new service is launching, a control that worked in the spring is being bypassed by the fall. These groups look for causes before they turn into leaks of customers' data.\n\nThey also spare effort. A company that already uses COSO for its financial reporting has done much of the thinking. And customers learn how the place is managed, not only which locks it bought.",
+          "followups": [
+            "How would an auditor test integrity and ethics?",
+            "What are COSO's five components?",
+            "Which group covers how customers report problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.common-criteria-cc1-cc5.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9",
+      "hash": "0680cdd526d3",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After five groups on how the company is run come four on the system itself. Who can get in, through the network or through the front door? What happens when something odd shows up? How are changes made without breaking things? And what about a disaster, or a supplier that fails?\n\nCOSO was written for organizations of every kind, so it does not spell these out. The AICPA added them because the safety of customers' data depends on them.",
+          "followups": [
+            "Which of these covers incident response?",
+            "Does CC9 replace the availability criteria?",
+            "What controls usually satisfy CC8?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9.card-example.v1",
+          "preset": "card-example",
+          "text": "Four things happen at Kodiak Co., and each belongs to a different group:\n\n- A visitor walks into the server room without a badge: **CC6**, which covers doors as well as passwords\n- An alert about strange traffic is looked into within the hour: **CC7**\n- A programmer puts new code live with no testing or approval: **CC8**\n- Kodiak checks a new vendor's security before signing the contract: **CC9**\n\nThe second and fourth are controls doing their job. The first and third are failures that the service auditor would follow up.",
+          "followups": [
+            "Is the untested code a design or operating problem?",
+            "What other evidence would the auditor want on vendors?",
+            "Where would a missing backup generator belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The group tells the reader what kind of danger a finding points to. A weakness under CC6 means that the wrong people may be in the system. Under CC8, it means that an untested change could corrupt customers' records even if nobody ever broke in.\n\nA customer can then protect itself in the right place: review its own users in one case, keep its own copy of the data in the other. \"They had a security finding\" gives it nothing to act on.",
+          "followups": [
+            "Which group would a stolen badge fall under?",
+            "How are findings linked to criteria in the report?",
+            "What do CC1 through CC5 cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.supplemental-criteria-cc6-cc9.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria",
+      "hash": "3a77ee0937b9",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everyone takes the core course, and the electives depend on what you promised. The core is CC1 to CC9, and it applies in every SOC 2 engagement. It covers security completely, so security has no elective of its own.\n\nAvailability, processing integrity, confidentiality, and privacy each add a list of their own on top. They do not replace the core. A provider examined on availability is measured against the common criteria and the availability criteria together.",
+          "followups": [
+            "How many additional criteria does availability have?",
+            "Why does security have no extra criteria?",
+            "Do the common criteria apply in a SOC 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s first SOC 2 covers security alone. The service auditor uses CC1 through CC9 and nothing more.\n\nThe next year, customers ask about uptime, and Bear adds availability. The auditor uses the same nine groups **plus A1.1 to A1.3**. Bear had expected a short extra exercise about backups and capacity. But weak control over who can sign in to the servers, a CC6 matter, now bears on availability too, because an intruder could shut them down.",
+          "followups": [
+            "What do A1.1 to A1.3 cover?",
+            "What if Bear also added confidentiality?",
+            "Can availability be in scope without security?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A provider that prepares only for the extra criteria gets a surprise. It polishes its backup tests, neglects its access reviews, and ends up with findings under criteria that apply to everybody. Customers then see a weakness in the foundation, which is harder to explain than one in a corner.\n\nReaders can stumble as well. Someone who looks for a separate security section after CC9, and finds none, may think that security was skipped, when most of the report is about it.",
+          "followups": [
+            "How does COSO relate to the common criteria?",
+            "Which category has the longest list of additions?",
+            "Can one control satisfy several criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.common-vs-additional-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.points-of-focus",
+      "hash": "72e4821df05a",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.points-of-focus.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A criterion says what has to be achieved. Points of focus describe what achieving it often involves, like the route a map suggests. A driver who takes another road and gets there has still arrived.\n\nCompanies differ. A point that matters at a bank's data center may mean nothing at a firm of ten people. So the auditor asks whether the criterion is met and uses the points to think it through. They are not boxes that each need a tick.",
+          "followups": [
+            "When were the points of focus last revised?",
+            "What does an auditor do with a skipped point?",
+            "Do SOC 1 engagements have points of focus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.points-of-focus.card-example.v1",
+          "preset": "card-example",
+          "text": "Criterion CC2.2 is about communicating with the company's own people. One of its points of focus is a separate line for reporting concerns, such as a hotline.\n\nCub Co. has eight employees and no hotline. Everyone is told in writing what to report and to whom, and the records show that they do it. The service auditor considers the missing line and judges that CC2.2 is met without it. At a company of 5,000 people in six offices, the auditor might well conclude that something important was missing.",
+          "followups": [
+            "What evidence would the auditor collect at Cub?",
+            "Why might a hotline matter more in large companies?",
+            "Should Cub explain why it has no hotline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.points-of-focus.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Read as a checklist, the points do damage in two ways. A small company buys controls it has no use for, just to fill every line. Or a company whose control works well is marked down because its method is not on the list, and its customers read about a weakness that does not exist.\n\nThe other danger is to tick every point and stop. A company can have something to show for each one and still miss the criterion, because its own largest risk was not among the examples. Then its customers' data is exposed behind a page full of ticks.",
+          "followups": [
+            "How does an auditor judge that a criterion is met?",
+            "Are the description criteria treated the same way?",
+            "What changes to the points has the AICPA proposed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.points-of-focus.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.points-of-focus.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.points-of-focus.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.trust-services-subject-matters",
+      "hash": "c535024bf0c9",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.trust-services-subject-matters.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The criteria are a measuring tape, and a tape does not care what it measures. They ask whether controls protect information and systems, and that makes sense for a payroll processor, a factory's production system, or one department of a hospital.\n\nPeople know them from SOC 2 reports on service organizations, so they assume that the criteria belong only there. What changes from one case to the next is what is being measured and who wants to know. The tape stays the same.",
+          "followups": [
+            "Which report covers a whole cybersecurity program?",
+            "Is there a SOC report for manufacturers?",
+            "Can other frameworks be used instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.trust-services-subject-matters.card-example.v1",
+          "preset": "card-example",
+          "text": "Three companies each engage a CPA, and each time the yardstick is the Trust Services Criteria:\n\n- Kodiak Co. hosts software for customers: an examination of that **service system**.\n- Grizzly Inc. makes medical devices, and its buyers want assurance about the system that makes and ships them: an examination of that **production system**.\n- Panda Industries has one lab that handles patients' samples, and its board wants a report on that lab's confidentiality controls: an examination of **one unit** and one type of information.\n\nOnly the first involves a service organization.",
+          "followups": [
+            "What would each of these reports be called?",
+            "Who would be allowed to read Grizzly's report?",
+            "Could Panda later widen the scope?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.trust-services-subject-matters.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manufacturer's customers suffer if its production system is tampered with, even though it sells no \"service.\" If it believes that these criteria are not for it, it goes without an independent report, or it invents its own yardstick, which its customers have no way to judge.\n\nSmall scopes are useful too. A hospital group that cannot afford to examine everything can start with the one department that holds the most sensitive records. That beats doing nothing and leaving those patients' data unexamined.",
+          "followups": [
+            "Who issues the Trust Services Criteria?",
+            "What makes criteria suitable for an examination?",
+            "Why does a SOC 1 use something else?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.trust-services-subject-matters.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.trust-services-subject-matters.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.trust-services-subject-matters.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity",
+      "hash": "26371a4741f0",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two separate questions: is the shop open, and does the cashier give the right change? This shop was open all day and charged everybody twice.\n\nCustomers could sign in and make payments, so availability was fine. What came out was wrong, because each payment should have been posted once. Either one can fail without the other. A system that is up and giving wrong answers can even do more harm than one that is down, because people go on using it.",
+          "followups": [
+            "What if the system was so slow that payments were late?",
+            "Which controls catch duplicate payments?",
+            "Would a payment by an unauthorized person count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' order system has two bad days.\n\nOn Monday it is down from noon to 3 p.m., longer than Panda's commitment allows. Every order entered before and after is correct. **Availability** failed, and processing integrity held.\n\nOn Thursday it is up all day, but a faulty update drops the last item from each order. Nobody notices until the boxes arrive. **Processing integrity** failed, because the orders were incomplete, and availability held. A report that added only availability would have had something to say about Monday and nothing about Thursday.",
+          "followups": [
+            "Which common criterion would cover the faulty update?",
+            "What control would have caught Thursday's problem?",
+            "How does the auditor measure Monday's outage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An outage announces itself. Wrong processing does not. Customers go on paying, the errors pile up, and someone later has to find and reverse every one. Meanwhile, people's accounts are overdrawn, and suppliers have been paid twice.\n\nSo a customer who is told \"99.9% uptime\" has learned nothing about whether its payments are right. If accuracy is what it needs, it should look for processing integrity in the report's scope before it moves its payments over, not after the first double posting.",
+          "followups": [
+            "What are the processing integrity criteria?",
+            "How do service commitments cover accuracy?",
+            "Which category would a data leak fall under?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.availability-vs-processing-integrity.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-assertion-matters",
+      "hash": "67e3fb75807b",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-assertion-matters.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Management has to put its own claims in writing, and the auditor's opinion covers the same claims. For a Type 1, there are two, both as of one date: this is what our system looks like, and these controls are the right ones for the job. For a Type 2, they stretch over a period, and a third joins them: the controls really worked.\n\nThat extra claim is the demanding one. Management cannot say that controls worked for nine months unless it has been watching them for nine months.",
+          "followups": [
+            "What does management base its assertion on?",
+            "What if management knows of a deviation?",
+            "Who signs the assertion under the inclusive method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-assertion-matters.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. asserts, for a Type 1 report as of March 31, that its description is right and its controls are suitably designed on that date. One access control was switched on only on March 25, and that is no obstacle.\n\nFor a Type 2 report covering April through December, the draft assertion says that the controls \"operated effectively throughout the period.\" The CEO asks how anyone knows. It turns out that nobody reviewed the backup logs in August. Kodiak has to deal with that before it signs, because the claim covers every month.",
+          "followups": [
+            "How should Kodiak word its assertion now?",
+            "Would the auditor have found the August gap anyway?",
+            "Does one missed month defeat the whole claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-assertion-matters.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The assertion puts responsibility where it belongs. The controls are management's, and a signed, specific claim makes it hard to say later that finding problems was the auditor's job.\n\nFor a reader, the list of claims is a quick way to see what a report can support. If the assertion says nothing about controls having worked, the opinion does not either. A customer or a user auditor who counts on them anyway is relying on something that nobody has claimed or tested.",
+          "followups": [
+            "What happens if management refuses to assert?",
+            "How does a SOC 3 assertion differ?",
+            "Is an assertion the same as a representation letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-assertion-matters.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-assertion-matters.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-assertion-matters.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-3-assertion",
+      "hash": "4d8b28465663",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-3-assertion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SOC 3 report is short, so there is less to vouch for. Management does not say \"our description is right,\" because the reader is not given a detailed one. It says a single thing: over this period, our controls did their job, judged by the Trust Services Criteria.\n\n\"Did their job\" has a particular meaning. The controls gave reasonable assurance, which is less than a guarantee, that the company kept the commitments it made to customers and met the requirements it set for its system.",
+          "followups": [
+            "What does \"reasonable assurance\" mean here?",
+            "Which Trust Services categories can a SOC 3 cover?",
+            "Can a SOC 3 speak as of one date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-3-assertion.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has two reports prepared for the same year. For the SOC 2 Type 2, management asserts three things: the description meets the description criteria, the controls were suitably designed, and they operated effectively.\n\nFor the SOC 3, it makes one statement: the controls were effective throughout the year to provide reasonable assurance that Polar achieved its service commitments, such as 99.9% uptime, and its system requirements. The public report leaves out what a general reader could not use, and the claim shrinks to match.",
+          "followups": [
+            "Would Polar sign two separate assertions?",
+            "What would the auditor's opinion in the SOC 3 say?",
+            "Who would ask Polar for the longer report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-3-assertion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because a SOC 3 is public, people with little background read it, and it is easy to hear more than it says. It does not claim that nothing went wrong during the year. It does not list the tests or their exceptions.\n\nA buyer who takes it for the whole story may sign up without learning that a key service sits with another company, or that some tasks fall to the customer. The single claim is honest and useful, but it is a summary. For sensitive data, the buyer should ask for the SOC 2.",
+          "followups": [
+            "Why does a SOC 3 have no detailed description?",
+            "Who is a SOC 3 written for?",
+            "What commitments does the claim refer to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-3-assertion.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-3-assertion.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-3-assertion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2",
+      "hash": "17b1072ba421",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both sentences mean \"this is an honest picture of our system.\" The difference lies in how each names its yardstick. For SOC 2, the AICPA has published a set of description criteria, so management says that it followed them.\n\nSOC 1 uses the phrase \"fairly presents.\" That is not a looser standard. The description is still judged against criteria, which must include the elements that the SOC 1 standard lists. Only the wording differs, and the auditor's opinion follows whichever one the report calls for.",
+          "followups": [
+            "What do the description criteria ask for?",
+            "Who prepares the description?",
+            "What if the description leaves out a supplier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. gets both reports from Honeycomb & Hollow LLP. In the SOC 1 assertion, management writes that the description \"fairly presents\" the payroll system. In the SOC 2 assertion, it writes that the description presents the system \"in accordance with the description criteria.\"\n\nA junior staff member copies the SOC 1 sentence into the SOC 2 draft. The reviewer sends it back, because a SOC 2 reader needs to know which yardstick was used. The draft opinion had the same slip, and it has to match the assertion.",
+          "followups": [
+            "Can Bear use one description for both reports?",
+            "What else changes between the two assertions?",
+            "Which criteria are named for controls in each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A description that leaves something out can mislead as badly as a failed control. If a provider says nothing about a serious breach that year, or about a supplier that holds the data, customers misjudge the risk they are taking with their own customers' records.\n\nNaming a published yardstick lets anyone look for such gaps, item by item. And when the opinion uses the same words as the assertion, the reader can see that the auditor judged the very claim management made, not something narrower.",
+          "followups": [
+            "How does an auditor test a description?",
+            "What makes a description misleading?",
+            "Must system incidents be described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.description-wording-soc-1-vs-soc-2.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.assertion-refused",
+      "hash": "8730263b1801",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.assertion-refused.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The examination tests management's claims about its own system. If management will not make the claims, there is nothing for the opinion to stand on. The refusal also raises a question that no test can answer: what do they know that they do not want to sign?\n\nSo the auditor does not carry on and mention it somewhere in the report. It leaves the engagement, unless a law or regulation keeps it there. The assertion was a condition of taking the job in the first place.",
+          "followups": [
+            "How does this differ from refusing written representations?",
+            "When might a law stop the auditor from withdrawing?",
+            "What else must management accept at the start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.assertion-refused.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. engages Honeycomb & Hollow LLP for a SOC 2 Type 2 report. In the sixth week, with the testing half done, Cub's CEO declines to sign an assertion that the controls operated effectively. \"That is what we are paying you to find out,\" the CEO says.\n\nThe firm explains that the controls are Cub's and that management needs its own basis for the claim. The CEO still refuses. No law requires the work to go on, so the firm **withdraws**. It does not issue a qualified opinion instead, however good the test results looked so far.",
+          "followups": [
+            "What basis could Cub have for its assertion?",
+            "What if a law required the firm to stay?",
+            "What should the firm and Cub have agreed beforehand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.assertion-refused.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If auditors carried on without an assertion, management could leave the CPA to answer for controls that only management runs. Customers would read an opinion and never learn that the people in charge had declined to stand behind their own system.\n\nFor the service organization, the price is steep. The effort is spent, there is no report, and customers who were promised one are waiting. Going over what the assertion says before the engagement starts, and whether management has a basis for it, avoids all of that.",
+          "followups": [
+            "What does a Type 2 assertion have to say?",
+            "How does an auditor check management's basis?",
+            "Whose assertion is needed under the inclusive method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.assertion-refused.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.assertion-refused.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.assertion-refused.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.scope-too-narrow",
+      "hash": "e80335690c03",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.scope-too-narrow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kodiak's customers care about claims: were the right amounts paid to the right people? The letters that go out afterward hardly touch anyone's books. A report on the letters alone would look like any other SOC 1 and answer a question that nobody asked.\n\nSome readers would not notice. They would see \"SOC 1\" and file it as assurance about Kodiak. So the auditor does not accept a job whose result is unlikely to be useful to its readers, however correct the report might be on its own terms.",
+          "followups": [
+            "What other conditions must be met before accepting?",
+            "Who sets the scope of a SOC engagement?",
+            "How could Kodiak broaden the scope enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.scope-too-narrow.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries services loans for 30 banks. It collects payments, calculates interest, and mails yearly statements. It asks for a SOC 1 report on the statements only, because last year's problems were in the interest calculation.\n\nThe service auditor points out that the part being left out feeds the banks' interest income. Panda agrees to include payment collection and interest, and the firm **accepts**. Nobody asks Panda to add its hiring system. The scope has to be useful to the banks and their auditors, not cover everything Panda does.",
+          "followups": [
+            "What if Panda had refused to add interest?",
+            "What control objectives would the wider scope need?",
+            "Should last year's problems affect the planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.scope-too-narrow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A narrow report can work as camouflage. A processor with trouble in its main service gets a clean opinion on a side task, sends it to everyone who asks, and counts on nobody reading the scope. Its customers' auditors then rely on nothing at all, and wrong claim amounts flow into insurers' financial statements.\n\nDeclining protects the CPA firm as well. When a customer loses money and discovers what the report really covered, the firm's name is on it.",
+          "followups": [
+            "Where can a reader find a report's scope?",
+            "Can a scope be narrowed after work begins?",
+            "Does the same condition apply to SOC 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.scope-too-narrow.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.scope-too-narrow.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.scope-too-narrow.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.independence-from-whom",
+      "hash": "808a656262cb",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.independence-from-whom.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Independence is owed toward whoever is being examined. The service auditor judges the service organization, so it must be free of compromising ties there. It does not judge the customers who read the report. A large processor may have thousands, and nobody expects the firm to check its ties to each one.\n\nA subservice organization falls on one side or the other. If its controls are part of what the auditor reports on, it is being examined too. If they are carved out, it is not.",
+          "followups": [
+            "What threatens independence in a SOC engagement?",
+            "Can the firm audit one of the user entities?",
+            "Why does the inclusive method change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.independence-from-whom.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP is asked to examine Bear Co. Its check for conflicts turns up three ties:\n\n- The firm audits two of Bear's 400 customers: **no problem**.\n- A partner owns shares in Kingfisher Industries, whose data center Bear uses. Bear **carves it out**, so independence from Kingfisher is not required.\n- The firm ran part of Bear's help desk this year: **a problem**, because Bear itself is being examined.\n\nIf Bear chose the inclusive method for Kingfisher instead, the partner's shares would become a problem as well.",
+          "followups": [
+            "Which threat does running the help desk create?",
+            "Could the firm fix the help desk problem?",
+            "What if the partner sold the shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.independence-from-whom.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The report is worth only as much as its readers' trust in whoever wrote it. If the firm had a stake in the provider, an awkward finding might stay out, and thousands of customers would rely on the silence. If the tie comes to light later, all of them have to find assurance somewhere else.\n\nDrawing the line in the right place matters too. A firm that thought it had to be independent of every customer could never examine a large processor. One that forgets the inclusive method may learn halfway through that it should not have accepted.",
+          "followups": [
+            "Which rules define independence here?",
+            "Can the firm give the client advice?",
+            "When should a firm check its independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.independence-from-whom.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.independence-from-whom.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.independence-from-whom.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.readiness-then-examination",
+      "hash": "015af6786671",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.readiness-then-examination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The line runs between advising and doing. Pointing at a gap and suggesting a repair leaves the company in charge. Choosing the repair, building it, or running it makes the firm part of the company's own controls.\n\nAfter that, an examination by the same firm is no longer an outside view. The firm would be grading its own homework, and few people are hard on themselves. So the firm may say, \"You need a way to approve new accounts,\" and the company has to decide what that will be and set it up.",
+          "followups": [
+            "Is a readiness assessment an attest engagement?",
+            "Who must oversee the readiness work at the client?",
+            "What should the firm document?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.readiness-then-examination.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. hires a CPA firm to prepare for its first SOC 2. The firm finds that old accounts are never removed and suggests a monthly review. Grizzly's IT director decides on a weekly report instead, and Grizzly's staff build it and run it. The firm **can** perform the examination.\n\nSuppose the firm had instead written the procedure, set up the tool, and run the first two reviews \"to help out.\" It would then be testing a control that it had designed and operated, so it **cannot** perform the examination.",
+          "followups": [
+            "What if a different firm did the readiness work?",
+            "Which threat to independence is this?",
+            "May the firm recommend a specific tool?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.readiness-then-examination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A small company is tempted to let the adviser \"just set it up,\" because that is quicker. The price comes later. The firm that knows it best can no longer examine it, or it does so anyway, and the report collapses when a large customer asks who built the controls.\n\nThe customers are the ones being protected. A firm that designed a control has every reason to find that it works, and nobody reading the report would know to doubt it. So it pays to write down, from the first day, who decided and who did the work.",
+          "followups": [
+            "What counts as a management responsibility?",
+            "What does a readiness assessment produce?",
+            "Do customers ever see the readiness findings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.readiness-then-examination.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.readiness-then-examination.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.readiness-then-examination.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.soc-materiality",
+      "hash": "c29c74abaf77",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a financial statement audit, materiality usually starts from an amount of money. Here there is often no money to count. The question is whether something would change the minds of the people who read the report.\n\nOne forgotten administrator account has no price tag and could open the whole system, so it may matter a great deal. Fifty help desk tickets closed a day late may matter to nobody. The auditor weighs what kind of problem it is, how sensitive the data is, whom it affects, and whether it was done on purpose.",
+          "followups": [
+            "Do numbers play any part at all?",
+            "Whose decisions does the auditor have in mind?",
+            "How does this differ between SOC 1 and SOC 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "The service auditor finds two things at Koala Co., which stores medical files:\n\n- 6 of 40 visitor badges were returned a day late. All the visitors had been escorted.\n- 1 former engineer could still open patient files four months after leaving.\n\nBy count, the first looks worse. The auditor judges the second far more likely to be **material**, because it concerns sensitive data and a control that customers rely on. No dollar amount enters into it, and neither does any customer's net income.",
+          "followups": [
+            "What if the engineer never used the account?",
+            "Would the late badges still be reported?",
+            "What if the account was left open on purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.soc-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With a dollar threshold, nearly everything in a SOC engagement would look small. An omitted breach or an open account does not appear in the accounts at all, so it would be waved through, and customers would go on trusting a system that the auditor knew had a hole.\n\nThe opposite costs something too. Treat every small slip as grave, and the important finding is buried among trivial ones. A customer needs to see the finding that would make it move its data somewhere else.",
+          "followups": [
+            "Can one deviation lead to a modified opinion?",
+            "How does an omission in the description become material?",
+            "What is a tolerable rate of deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.soc-materiality.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.soc-materiality.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.soc-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment",
+      "hash": "71dfe0588e3c",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Controls are answers. The risk assessment is where the company works out the questions: what could stop us from doing what we said we would? Without it, controls pile up by habit, and nobody can say what each one is for or what is missing.\n\nSo management starts from its objectives, asks what could go wrong with each, and sets a control against each serious risk. This is management's own job. The service auditor makes a risk assessment too, but for a different purpose: to decide what to test.",
+          "followups": [
+            "What does CC3 ask for?",
+            "How often should the assessment be updated?",
+            "Does fraud belong in it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. hosts appointment software and promises that it will be up 99.9% of the time. Management lists what could break that promise: a power failure, a bad update, a flooded server room. It sets a control against each: a generator, testing before release, and a second site.\n\nIt never considers that one employee is the only person who can restart the database. That person goes on vacation, the database stops, and the software is down for two days. The auditor would raise this under **CC3**, because the risk was never identified, as well as under availability.",
+          "followups": [
+            "What control would answer the one-person risk?",
+            "Is this a design deficiency?",
+            "What evidence shows that Cub assessed its risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can run every control it has without a slip and still break its promises, because the thing that went wrong was on nobody's list. In a SOC 1, such a gap goes to the design itself, since identifying the risks is part of judging whether the controls are suitable.\n\nCustomers are told that \"nobody could have foreseen it,\" when in fact nobody looked. New services, new offices, and the departure of key people are good moments for a fresh look, and they are also when everyone is too busy to take one.",
+          "followups": [
+            "What happens to the opinion if a risk was missed?",
+            "How do service commitments shape the risks?",
+            "Who at the company should own the assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.service-organization-risk-assessment.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment",
+      "hash": "28de797339ea",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor cannot test everything, so it decides where to look hardest. It asks where the report is most likely to be wrong. Could the description leave something out? Could a control have been a poor idea from the start? Could a sound one have been neglected?\n\nThe answers set the work: what kind of test, when, and how much. A quiet corner of the system gets a light look. A part that was rebuilt in May, or that had trouble last year, gets a close one.",
+          "followups": [
+            "How does this differ from management's risk assessment?",
+            "Can internal audit's work reduce the testing?",
+            "What fraud risks does the auditor consider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment.card-example.v1",
+          "preset": "card-example",
+          "text": "While planning Panda Industries' Type 2 examination, the service auditor learns that the team that removes departed users' access lost half its staff in August, and that last year's report had a deviation there. It plans a larger sample of departures than last year, most of them from after August.\n\nPhysical access to the building has not changed in years and has had no deviations, so that test stays small. The auditor also asks who could alter the access logs without leaving a trace, because a manager hiding a problem is a risk too.",
+          "followups": [
+            "Should the auditor skip the building test altogether?",
+            "What could reveal altered access logs?",
+            "What if Panda hired replacements in September?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Spread the effort evenly, and the risky parts get too little. The auditor confirms once more that the badge readers work, and barely looks at a system that was rebuilt in a hurry halfway through the year. Customers then receive a clean report on the very part that failed.\n\nFraud has to be in view for a plain reason: some of the people being examined may want a good report more than a true one. An auditor who never asks how a log could be edited, or an exception left off a list, may be handed exactly the evidence that someone wants it to see.",
+          "followups": [
+            "Can the risk assessment change during the engagement?",
+            "Why do system changes raise risk?",
+            "What does \"extent\" of testing mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.service-auditor-risk-assessment.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.subservice-organization-test",
+      "hash": "6a1ad04a604d",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.subservice-organization-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company may have dozens of suppliers. Two questions find the ones that matter to this report. Does the supplier do part of the job that customers are paying for? And if the supplier's own controls failed, could the service organization's promises fail with them?\n\nAn office cleaning company gets a no to the first question. A supplier whose work is checked completely gets a no to the second, because any mistake would be caught. Only a yes to both makes a subservice organization.",
+          "followups": [
+            "What happens once a vendor meets both conditions?",
+            "How should a company keep watch over such a vendor?",
+            "Who decides whether a vendor qualifies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.subservice-organization-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. provides payroll software over the internet. It considers three suppliers:\n\n- A cloud host runs Koala's servers. Only the host can keep strangers away from the machines that hold customers' data: **yes to both**.\n- A print shop makes marketing brochures. That is no part of the payroll system: **no to the first**.\n- A contractor types in new employers' addresses, and Koala's staff compare every entry with the signed form. The work is part of the system, but Koala's check is enough by itself: **no to the second**.\n\nOnly the cloud host is a subservice organization.",
+          "followups": [
+            "What if Koala's staff checked only some entries?",
+            "How must Koala describe the cloud host?",
+            "Should Koala still monitor the contractor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.subservice-organization-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss one, and the report is silent about a company that holds customers' data. A customer believes that it has assurance over the whole chain, while nobody has mentioned the data center where its records sit.\n\nLabel too many, and the description fills up with caterers and copy shops. The real dependencies get lost, and customers chase reports from firms that never touch their data. The two questions keep the list to suppliers whose failure would become the customers' problem.",
+          "followups": [
+            "What are complementary subservice organization controls?",
+            "How can customers get assurance about the data center?",
+            "What if the vendor changes during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.subservice-organization-test.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.subservice-organization-test.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.subservice-organization-test.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed",
+      "hash": "713ba5b88a1e",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The label is not about how important the vendor is. It is about whether anyone has to rely on the vendor's controls. If Bear checks all of the vendor's output before it counts, the vendor could have no controls at all, and Bear would still catch the mistakes.\n\nBear's own check carries the weight, so that is what the auditor tests. If Bear checked only a sample, or stopped checking, the vendor's care would start to matter, and the answer could change.",
+          "followups": [
+            "Must the description mention this vendor at all?",
+            "What evidence shows that Bear reviews everything?",
+            "What if Bear's review misses errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs retirement plans for employers. A vendor types paper enrollment forms into Grizzly's system, and Grizzly's clerks compare each entry with the form before it takes effect. The vendor is **not** a subservice organization, and the service auditor tests the clerks' comparison.\n\nIn July, to save money, Grizzly starts checking one form in ten. The other nine now rest on the vendor's own controls over accuracy. If those controls have become necessary to Grizzly's objectives, the vendor **is** a subservice organization from then on, and the description has to say so.",
+          "followups": [
+            "How would the auditor learn about the July change?",
+            "Which method might Grizzly use for the vendor?",
+            "Would checking half the forms be enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Call the vendor a subservice organization when it is not one, and customers go looking for a report that they do not need, while attention drifts from the control that counts, Bear's own review.\n\nThe danger on the other side is quieter. The answer rests on Bear's review being complete and really done. If busy staff begin waving things through, errors reach customers' accounts, and nobody thinks to look at the vendor, because the description says that Bear has it covered. So the auditor tests that review with care.",
+          "followups": [
+            "What if the review was skipped for a month?",
+            "How does this compare with monitoring a carved-out vendor?",
+            "Could software do the full comparison instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.vendor-work-fully-reviewed.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out",
+      "hash": "57a340caaa68",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a builder hires an electrician. One way to inspect the house is to inspect the wiring along with everything else. The other is to say, \"Someone else did the wiring. We did not look at it, but we did check how the builder supervises the electrician.\"\n\nBoth are honest, as long as the reader is told which was done. Under the inclusive method, the supplier opens its doors and signs its own assertion. Under the carve-out method, a reader who cares about the wiring has to get a report from the electrician.",
+          "followups": [
+            "What does the description list under a carve-out?",
+            "Which method needs independence from the supplier?",
+            "Can one report use both methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. relies on two suppliers: a sister company that runs its help desk, and a large cloud host.\n\nThe sister company agrees to be tested, so Polar uses the **inclusive** method for it. The service auditor tests how the help desk resets passwords, and the sister company's management signs an assertion. The cloud host declines, so it is **carved out**. The description lists the controls that Polar assumes the host performs, such as guarding the data center. The auditor tests only how Polar keeps an eye on the host, for instance by reading the host's own SOC report every year.",
+          "followups": [
+            "What should Polar look for in the host's report?",
+            "What if the help desk tests show deviations?",
+            "Which assumed controls would customers ask about?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who misses the words \"carve-out\" thinks that the data center was examined when nobody went near it. If its doors stand open, customers' records are exposed, and the report they relied on never said otherwise.\n\nSo the method tells the customer what to do next. Under the inclusive method, one report covers the chain. Under the carve-out method, somebody has to get the supplier's own report and check that it covers the same services and the same months. Skip that, and there is a hole in the middle of the assurance.",
+          "followups": [
+            "Where does a report state which method was used?",
+            "What if the supplier has no SOC report?",
+            "What are CSOCs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.inclusive-vs-carve-out.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.when-carve-out-fits",
+      "hash": "9172111ce378",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.when-carve-out-fits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The inclusive method asks a favor of a company that is not the auditor's client: let a stranger test your controls, and sign a statement about them. A huge cloud host would have to say yes to every customer that asked. It has its own SOC report to hand out instead.\n\nA sister company is different. It answers to the same parent, has a reason to help, and may have no report of its own. So the choice often comes down to whether the other side will cooperate.",
+          "followups": [
+            "What must the supplier agree to do?",
+            "Is the inclusive method better for users?",
+            "Who makes the choice, management or the auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.when-carve-out-fits.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. asks two suppliers to take part in its SOC 2 examination. A global cloud provider sends a polite refusal and offers its own SOC 2 report. Kodiak **carves it out**.\n\nKodiak Print, owned by the same parent, mails notices to Kodiak's customers. It agrees to the testing, and its manager will sign an assertion. It has never had a SOC report, so carving it out would leave customers with nothing to turn to. Kodiak uses the **inclusive** method for it.",
+          "followups": [
+            "Must the auditor be independent of Kodiak Print?",
+            "What does Kodiak do with the cloud provider's report?",
+            "What if Kodiak Print later backs out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.when-carve-out-fits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The method has to be settled early, because it changes who gets tested, who signs, and from whom the auditor must be independent. A service organization that promises customers one report on the whole chain, before asking its cloud host, will probably have to take that back.\n\nFor customers, the usual method means homework. Many of the reports they receive will leave out the cloud provider, and somebody has to collect that second report. A company that does not know this believes that it has checked its supplier, when it has checked only part of the chain.",
+          "followups": [
+            "How does a user auditor deal with a carve-out?",
+            "Does a carve-out weaken the opinion?",
+            "What does the auditor still test under a carve-out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.when-carve-out-fits.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.when-carve-out-fits.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.when-carve-out-fits.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.changing-the-method",
+      "hash": "2346de346dc6",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.changing-the-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The switch would not change what happened. It would only change what readers hear about it. Deviations were found, and moving the supplier out of scope would make them vanish from the report.\n\nA change can be fine when something real has changed, such as the service organization no longer using that supplier. The test is the reason. \"We do not like the result\" is never a good one, just as a student may not drop a question after seeing that the answer was wrong.",
+          "followups": [
+            "What counts as a reasonable justification?",
+            "Can management drop a control objective midway?",
+            "What does the auditor do after withdrawing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.changing-the-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Two requests reach service auditors in the same month.\n\nPanda Industries sells the affiliate that ran its help desk. The new owner will not take part, and Panda asks to carve it out. Something real has changed, so the auditor can consider the request and what it means for users.\n\nKoala Co. asks for the same switch a week after its auditor found that 5 of 25 access requests at an affiliate had no approval. Nothing about the arrangement has changed, so the auditor **refuses**. Koala will not let the original engagement continue, and the auditor withdraws, since no law requires it to stay.",
+          "followups": [
+            "What if Koala had asked before any testing?",
+            "How would the 5 deviations have been reported?",
+            "What must the description say about Panda's help desk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.changing-the-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the scope could be redrawn after the results came in, awkward findings would keep disappearing, and no SOC report would mean much. Customers would be told that the supplier was \"carved out\" and never learn that the auditor had already found its access controls failing.\n\nThey would go on sending it their data. The service organization might save face for a year, but the weakness is still there for someone to use. An auditor who had agreed to look away would share the blame.",
+          "followups": [
+            "Could the affiliate fix the deviations instead?",
+            "Would the deviations necessarily change the opinion?",
+            "Whom might the auditor have to tell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.changing-the-method.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.changing-the-method.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.changing-the-method.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.commitment-vs-requirement",
+      "hash": "a70c0799c59c",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.commitment-vs-requirement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is a promise, and the other is how you plan to keep it. \"Support within four hours\" is said to customers. \"Two agents on every shift\" is said inside the company, because one agent could not keep the promise on a busy day.\n\nA customer can complain about the first and may never hear of the second. The auditor looks at both, because SOC 2 asks whether the controls give reasonable assurance that the company does what it promised and what it set for itself in order to get there.",
+          "followups": [
+            "Can a law create a system requirement?",
+            "Where are service commitments usually found?",
+            "Do these exist in a SOC 1 engagement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.commitment-vs-requirement.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. stores design files. Its contract says, \"We can restore any file deleted within the past 30 days.\" That is a **service commitment**. Its internal standard says that backups run every night and are kept for 35 days. That is a **system requirement**.\n\nIn May, an engineer shortens the 35 days to 14 to save space. No customer has asked for an old file yet, so no promise has visibly been broken. The requirement has already been missed, though, and the first customer who needs a file from three weeks ago will be turned away.",
+          "followups": [
+            "Which control should have caught the change?",
+            "Which Trust Services category does this affect?",
+            "Would the auditor report this as a deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.commitment-vs-requirement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The criteria keep referring to \"the entity's objectives,\" and this is what fills in the blank. Two providers measured against the same criteria may need very different controls, because one promised support in four hours and the other the next day.\n\nSo a customer should read the commitments before the opinion. A clean report on a provider that promised little is worth little. And a company that makes a bold promise in its contracts, with no requirement behind it, has left keeping that promise to luck.",
+          "followups": [
+            "How do commitments decide which categories are in scope?",
+            "What if a provider's policy conflicts with its promise?",
+            "Who approves service commitments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.commitment-vs-requirement.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.commitment-vs-requirement.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.commitment-vs-requirement.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.cuec-definition",
+      "hash": "dd251919b776",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.cuec-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bank can have guards, cameras, and a strong vault, and none of it helps a customer who writes the PIN on the back of the bank card. Some of the protection was always going to be the customer's job.\n\nA CUEC is the provider saying so in writing: our system is safe if you also do this. It is not an excuse added afterward. The provider designed its controls on that assumption, and without the customer's part they do not reach the goal.",
+          "followups": [
+            "Does the service auditor test these controls?",
+            "What are other typical CUECs?",
+            "Who decides which controls are CUECs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.cuec-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. pays its customers' employees from the hours that each customer sends in. Its report lists a CUEC: the customer approves the hours before sending them.\n\nCub Co. never read that far. A supervisor there adds 20 hours a week for a friend, and nobody at Cub looks. Bear multiplies the hours by the pay rate correctly every time, and the wrong amount goes out. Bear's controls all worked, and Bear had no way of knowing. The missing control was Cub's.",
+          "followups": [
+            "Would this appear as a deviation in Bear's report?",
+            "What should Cub's auditor have checked?",
+            "How could Cub find its CUECs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.cuec-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a long report, these are the lines addressed to the customer. A company that skips them believes that the provider handles everything, leaves former employees' logins working for months, and learns after a theft that the report had said in plain words whose job that was.\n\nFor the customer's auditor, the list is work to do. Relying on the provider's controls makes sense only if the client performed its share. If it did not, payroll or revenue may be wrong even though the provider's report is clean.",
+          "followups": [
+            "Where in the report are CUECs listed?",
+            "Who tests whether a customer performs them?",
+            "How do CUECs affect the auditor's opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.cuec-definition.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.cuec-definition.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.cuec-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.cuec-vs-csoc",
+      "hash": "c0776ba556ec",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.cuec-vs-csoc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The provider stands in the middle and leans on both sides. On one side are its customers, who must do their part, such as closing old accounts. On the other is a supplier that was left out of the examination and is assumed to do its part, such as guarding the data center.\n\nBoth lists say, \"We are counting on someone else for this.\" Neither says that anybody checked. The letters help: U is for the users, and S is for the subservice organization.",
+          "followups": [
+            "Do CSOCs exist under the inclusive method?",
+            "How does a customer check the CSOCs?",
+            "What must a user auditor do about each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.cuec-vs-csoc.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s SOC 2 description lists four assumptions:\n\n- Customers turn on multi-factor sign-in for their own staff: **CUEC**\n- The cloud host keeps strangers out of its data center: **CSOC**\n- Customers tell Koala at once when a login is stolen: **CUEC**\n- The cloud host destroys failed drives: **CSOC**\n\nKoala's service auditor tested none of the four. A customer who wants comfort looks at its own records for the first and third, and at the cloud host's SOC report for the second and fourth.",
+          "followups": [
+            "What does the auditor test about the cloud host?",
+            "What if the host's report shows drives not destroyed?",
+            "Why list the assumptions if nobody tests them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.cuec-vs-csoc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each list sends the reader on a different errand. For CUECs, look inside your own company. For CSOCs, get the supplier's report. Mix them up, and a customer asks the cloud host about a task that was its own all along, while its old accounts stay open.\n\nOverlooking both is worse. The reader sees a clean opinion and assumes that the whole chain was tested, when its two ends were only assumed. A failure there can go on for a long time, because the people at that end may not know that anyone was counting on them.",
+          "followups": [
+            "How should a company track the CUECs it owes?",
+            "Does the opinion mention these assumed controls?",
+            "What if a CSOC is missing from the description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.cuec-vs-csoc.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.cuec-vs-csoc.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.cuec-vs-csoc.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.separate-communication-lines",
+      "hash": "31e664f1e94a",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.separate-communication-lines.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most problems can go to your boss. This line is for when your boss is the problem, or when you told someone and nothing happened. Like an emergency exit, it is seldom used, and it has to open when the normal door is blocked.\n\nThat is also why it must lead somewhere else. If the hotline rings on the desk of the person being reported, it is not a second exit. It is another door into the same room.",
+          "followups": [
+            "Who should receive the reports?",
+            "Do customers need such a line too?",
+            "Is a hotline required for a SOC 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.separate-communication-lines.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, an analyst notices that the operations manager signs off on backup checks that nobody did. Problems normally go to the operations manager.\n\nPanda also has an outside hotline that accepts reports without names and sends them to its chief compliance officer. The analyst uses it, and the officer looks into the backups. At Cub Co., the \"anonymous\" form goes to the operations manager's own inbox. Cub has a second line on paper only, and nobody there has ever used it.",
+          "followups": [
+            "How would an auditor discover Cub's problem?",
+            "What should Panda record about the report?",
+            "How can Panda protect the analyst from retaliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.separate-communication-lines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who see wrongdoing and have nowhere safe to take it often stay silent. Suppose a manager signs off on backups that were never made. It goes on until the day a server fails and customers' files cannot be restored, and somebody knew for a year.\n\nThe line has to be known and trusted, too. If staff have never heard of it, or believe that callers get punished, they stay just as silent. So an auditor who sees no reports in a whole year has to ask which it is: a company with no problems, or one where nobody is willing to speak.",
+          "followups": [
+            "What evidence shows that staff know about the line?",
+            "Which common criteria cover this?",
+            "What if the audit committee chair is involved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.separate-communication-lines.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.separate-communication-lines.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.separate-communication-lines.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.testing-reporting-channels",
+      "hash": "8a3001fbeaae",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.testing-reporting-channels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor follows a complaint from beginning to end. Do people know where to send one? That is in the handbook and the contracts. What happens when it arrives? Ask the staff, and watch them handle some. Does anything come of it? Pick a few real ones and see how each ended.\n\nEvery step catches what the one before it cannot. A clear page in the handbook proves nothing if nobody ever opens the mailbox.",
+          "followups": [
+            "Which criteria cover these channels?",
+            "What channels do companies usually offer?",
+            "What if the log shows no reports at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.testing-reporting-channels.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. takes customers' reports by web form and employees' reports through a security mailbox. The service auditor **inspects** the contract and the training slides, which explain both channels clearly. It **asks** support staff how they handle a report and **observes** three being logged.\n\nThen it **traces** 15 older reports to their resolution. Fourteen were routed and settled. One, from a customer who suspected a stolen password, was logged and never assigned to anyone. The documents and the interviews had given no hint of it.",
+          "followups": [
+            "What should the auditor do about the lost report?",
+            "How might Kodiak prevent unassigned reports?",
+            "Why choose older reports for the sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.testing-reporting-channels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers can be the first to see that something is wrong: a strange login, a missing payment. If their reports land in a queue that nobody reads, the provider goes on for weeks with an intruder inside, and the customer who gave the warning loses money anyway.\n\nOther controls depend on these channels as well. An incident response cannot begin until someone learns of the incident. If reports get lost on the way, the best response plan sits unused.",
+          "followups": [
+            "What is a separate communication line?",
+            "Should these channels appear in the system description?",
+            "What should the log of reports show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.testing-reporting-channels.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.testing-reporting-channels.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.testing-reporting-channels.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.inquiry-alone",
+      "hash": "285d3db949ca",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.inquiry-alone.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask people whether they do their job, and nearly all will say yes, and most will mean it. That tells you what they believe. They may have forgotten the week they were ill, or they may think that a colleague covers it.\n\nSo asking is only the start. Then look at the signed review, watch it being done, or do it again yourself and see whether you get the same result. Each of those shows something that words cannot: that it happened, how it was done, and by whom.",
+          "followups": [
+            "What is reperformance?",
+            "Which procedure gives the strongest evidence?",
+            "Is inquiry useful at all, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.inquiry-alone.card-example.v1",
+          "preset": "card-example",
+          "text": "The service auditor asks Grizzly Inc.'s security lead whether firewall rules are reviewed each quarter. \"Always,\" says the lead, who believes it.\n\nThe auditor **inspects** the records and finds reviews for three quarters. The fourth had been assigned to someone who left. It also **reperforms** one review, comparing the rules with the approved list, and finds two rules that nobody had approved, although the review was marked complete. Inquiry had turned up no problem. The other two procedures turned up one each.",
+          "followups": [
+            "How would these two problems be reported?",
+            "Could observation have found either one?",
+            "What should Grizzly do about the two rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.inquiry-alone.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An opinion that rests on conversations is management's word with the auditor's name on it. Customers rely on it for more than that. Suppose the firewall reviews stopped in the spring and everybody cheerfully says otherwise. The customers' data has been sitting behind a firewall that nobody was checking, and the report calls the control effective.\n\nLooking at the records helps honest people too. A security lead who is simply mistaken learns about a missed review from the auditor instead of from an attacker.",
+          "followups": [
+            "How much evidence is enough for one control?",
+            "Does this rule apply to a Type 1 as well?",
+            "How are automated controls tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.inquiry-alone.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.inquiry-alone.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.inquiry-alone.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.superseded-control",
+      "hash": "6d028b6e0f65",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.superseded-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The opinion says that controls worked from January through December. For the first seven months, the old control was the one protecting customers. If nobody tests it, the auditor has an opinion about twelve months and evidence for five.\n\n\"We do not do it that way anymore\" is true and beside the point. What people did in March is part of the period. The exception is an old control that did not matter to the objectives, because then there is nothing for it to support.",
+          "followups": [
+            "What if records of the old control are gone?",
+            "Does the description have to mention both controls?",
+            "Can evidence from last year's examination help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.superseded-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Until May 31, a clerk at Bear Co. compares each payroll file with the bank's list by hand. On June 1, software takes over. The report covers the calendar year.\n\nThe service auditor tests both. For the software, it tests the comparison and the controls over changes to it. For the clerk, it samples files from January through May and finds that 3 of 20 were never compared. Bear is proud of the new system, and rightly. But a customer whose payroll ran in February needs to know about the old way of doing it.",
+          "followups": [
+            "How do the 3 missed files affect the opinion?",
+            "Why is the software sample likely smaller?",
+            "What if the change had come on December 30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.superseded-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies replace controls for a reason, and sometimes the reason is that the old one was failing. Leaving it out skips the very months when trouble was most likely. A customer's auditor who relies on the report for the whole year would then accept seven months of transactions on the strength of a control that did not exist yet.\n\nIf something did go wrong in those months, it is still in the customers' records. The new control does not go back and correct it.",
+          "followups": [
+            "How does the auditor learn that a control changed?",
+            "How are results for both controls presented?",
+            "Would a report covering only the new control help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.superseded-control.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.superseded-control.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.superseded-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.written-representations-required",
+      "hash": "8b2951b11417",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.written-representations-required.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At the end, management puts in writing what it has said along the way: we stand by our assertion, we gave you everything, and we told you about every problem we know of. Spoken assurances get forgotten or disputed. A signed letter does not.\n\nIt carries the report's date because the auditor's questions run right up to that day. A letter signed two weeks earlier would leave two weeks in which management might learn something and say nothing.",
+          "followups": [
+            "What does the letter usually confirm?",
+            "Can the letter replace testing?",
+            "Who should sign for management?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.written-representations-required.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' Type 2 period ends September 30, and the service auditor's report is dated November 20. Panda's CEO signs a draft letter on November 1. On November 10, Panda learns of a break-in that dates back to August.\n\nThe auditor needs a letter dated **November 20**, and by then it has to deal with the break-in. An affiliate runs Panda's help desk and is presented by the inclusive method, so the affiliate's management provides a letter **as well**. If the affiliate had been carved out, no letter from it would be needed.",
+          "followups": [
+            "How does the August break-in affect the report?",
+            "What if the CEO is replaced before November 20?",
+            "What if the affiliate refuses its letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.written-representations-required.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Some facts no test will turn up. Only management may know about a breach that was hushed up, or an employee who was caught changing records. The letter makes someone answer for saying that there is nothing more to tell. A person who would let a silence pass may still balk at signing a false statement.\n\nIt has limits, though. If customers are harmed because a control failed, \"management told us it was fine\" will not excuse an auditor who never tested it.",
+          "followups": [
+            "What happens if management refuses to sign?",
+            "How does this letter differ from the assertion?",
+            "What if a representation turns out to be false?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.written-representations-required.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.written-representations-required.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.written-representations-required.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.representations-refused",
+      "hash": "23b3bbb8ca0d",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.representations-refused.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor asked for a piece of evidence and was told no. It is the same kind of problem as a locked room that nobody will open: there is now a limit on what the auditor could examine. And the refusal is worrying in itself. What is so hard to sign?\n\nHow bad it is depends on what is missing. Silence on one narrow matter may lead to a qualified opinion. A refusal to confirm that the auditor was told everything casts doubt on all the rest, so the auditor may give no opinion or leave.",
+          "followups": [
+            "What does the auditor do first after a refusal?",
+            "What is a disclaimer of opinion?",
+            "How is refusing the assertion different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.representations-refused.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s management signs every line of the letter except one: that it has disclosed all known security incidents. Asked why, the CEO changes the subject.\n\nThe service auditor discusses it again, then reconsiders what else it was told. If Cub is holding back an incident, its other answers may be no better. The missing line touches the whole report, so a **disclaimer** or **withdrawal** is more likely than a qualified opinion. What Cub should not expect is a clean opinion with a note at the bottom.",
+          "followups": [
+            "What if Cub then discloses the incident?",
+            "What kind of refusal might lead only to a qualification?",
+            "Which test results should the auditor revisit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.representations-refused.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If auditors let a refusal pass quietly, customers would read a clean report while the one person who knew of a problem had declined to put it in writing. They would trust the system with more data on the strength of it.\n\nManagement pays for refusing as well, since a year's examination may end with a report that nobody can use. A frank talk about why the sentence is hard to sign can bring out the real issue. An incident that has been disclosed is easier to explain to customers than a missing opinion.",
+          "followups": [
+            "Why does the refusal raise doubts about integrity?",
+            "What representations are usually requested?",
+            "Are representations needed for a Type 1 too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.representations-refused.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.representations-refused.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.representations-refused.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact",
+      "hash": "ed9df6c2226d",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Dating the report draws a line. Before it, the auditor is still at work, so anything that comes up after the period ends can be dealt with in the report. After it, the report is out, and new information means going back to something already delivered.\n\nFor a discovered fact, what counts is when the auditor learned of it, not when it happened. A failure from last spring that surfaces a month after the report date is a discovered fact, however old it is.",
+          "followups": [
+            "Must the auditor search for either kind?",
+            "What does the auditor do about a discovered fact?",
+            "Where does the window start for a Type 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s period ends June 30, and its report is dated August 25.\n\n- On July 12, Koala's main supplier goes bankrupt. That falls between the two dates: **subsequent event**.\n- On October 3, the auditor learns that the access logs for April had been altered. That comes after the report date: **subsequently discovered fact**, although the tampering dates from April.\n\nHad the altered logs come to light on August 10, the auditor could have dealt with them before the report went out, as a **subsequent event**.",
+          "followups": [
+            "Does the bankruptcy affect the opinion?",
+            "What should the auditor do in October?",
+            "What if something happens on August 25 itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides how hard the problem is to put right. Before the report date, the auditor changes the description or the opinion, and customers never see the wrong version. Afterward, they have already read it and acted on it, so they have to be found and told.\n\nIt also fixes what could be expected of the auditor. One who dates the report without asking what has happened since the period ended did not do the job. One who hears months later about hidden tampering had no duty to go looking for it, but now has a duty to act.",
+          "followups": [
+            "How do customers find out about a revised report?",
+            "What procedures uncover subsequent events?",
+            "What if management already knew before the report date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.subsequent-event-vs-discovered-fact.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.duty-to-look-for-events",
+      "hash": "2e3064ef8003",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.duty-to-look-for-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Until the report is dated, the job is not finished. The auditor is still responsible for what the report will say, so it asks what has happened since the period ended and reads whatever might mention it, such as the minutes of meetings.\n\nOnce the report is out, nobody can expect the auditor to watch the company forever. But not having to look is no permission to look away. If someone brings news that the report was wrong, the auditor has to deal with it.",
+          "followups": [
+            "What else does the auditor read in this window?",
+            "What facts would have changed the report?",
+            "Who might bring the auditor such news?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.duty-to-look-for-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s period ends December 31, and the report is to be dated March 1. In February, the service auditor asks management about recent events and hears \"nothing much.\" It reads the January board minutes anyway, and they mention a data leak in December. The auditor follows that up before it finishes the report.\n\nIn June, the auditor does no such reading, and it does not have to. Then a former Grizzly engineer calls to say that the December access reviews were faked. The auditor did not go looking for this, but it cannot ignore the call.",
+          "followups": [
+            "Why did management not mention the leak?",
+            "How should the auditor check the engineer's claim?",
+            "Would the leak affect the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.duty-to-look-for-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Things come to light between the end of the period and the report date that no test of the period would show. Management may not think to mention a leak, or may hope that nobody asks. If the auditor does not ask, customers receive a report that was already wrong on the day it was dated.\n\nThe limit afterward matters too. Without one, no report would ever be final. Customers should keep in mind that a report tells them nothing about what the controls did after its period ended.",
+          "followups": [
+            "How do customers cover the time after the period?",
+            "Is an annual report enough for most customers?",
+            "Do these duties apply to a SOC 1 as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.duty-to-look-for-events.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.duty-to-look-for-events.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.duty-to-look-for-events.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event",
+      "hash": "cc32786db899",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask when the trouble started, not when it was found. The hackers were in the system in October, inside the year that the report covers. Finding them in January only reveals what was already true, so it can change what the auditor says about that year.\n\nThe new platform did not exist until January, and nothing about last year's controls is different because of it. Customers might still want to know, since the system in the report is no longer quite the one they are using.",
+          "followups": [
+            "Who should disclose the new platform?",
+            "Must the hack appear in the description?",
+            "Does finding the hack always modify the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s period ends June 30, and the service auditor is still at work in August. Two things come up:\n\n- A review in July shows that departed employees' accounts had not been removed since February. That condition **existed during the period**, so it bears on the opinion about access controls.\n- On August 4, Kodiak moves its customer support to another company. That is **new** and leaves the opinion alone. Users could be misled without knowing it, so Kodiak adds it to the description. If Kodiak refused, the auditor would disclose it in the report.",
+          "followups": [
+            "How would the auditor evaluate the open accounts?",
+            "What if the accounts were removed in July?",
+            "What kinds of new events need no disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Wave (a) off as \"after the period,\" and customers read that access controls worked all year when an intruder was inside in October. They have no reason to check whether their own records were copied.\n\nTreat (b) as a flaw in the year, and the company is marked down for a change it made later, perhaps a good one. Leaving (b) out altogether can be a mistake as well. A customer who studies a careful description of a database that was retired in January may base its own checks on a system that no longer exists.",
+          "followups": [
+            "How does the auditor learn when a hack began?",
+            "What if the start date cannot be determined?",
+            "Is a new supplier a condition arising afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.two-kinds-of-subsequent-event.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-planning-and-performing-soc-engagements.response-to-discovered-facts",
+      "hash": "a4aac1d1d397",
+      "answers": [
+        {
+          "id": "isc-planning-and-performing-soc-engagements.response-to-discovered-facts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The report is already in people's hands, and now it looks wrong. First, find out what happened, together with management. Then the people relying on it have to hear. Management is the natural one to tell them, because it knows who has the report.\n\nIf management would rather keep quiet, the auditor cannot simply go along. Its name is on the report. So it takes its own steps to stop people from relying on it, usually with a lawyer's help to do that properly.",
+          "followups": [
+            "Which facts are serious enough for this?",
+            "What does a revised report look like?",
+            "Does the auditor have to look for such facts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.response-to-discovered-facts.card-example.v1",
+          "preset": "card-example",
+          "text": "In May, Panda Industries' service auditor learns that an administrator had switched off the security alerts for two months of the period covered by the report it issued in February.\n\n1. It talks with Panda's management that week and concludes that the facts would have changed the report.\n2. It asks Panda to tell every customer that received the report, and it considers issuing a revised one.\n3. Panda wants to wait until a big contract is renewed in the fall. The auditor does not wait. It takes legal advice and then acts itself to keep users from relying on the report.",
+          "followups": [
+            "What steps can the auditor take on its own?",
+            "What if the alerts had been off for one day?",
+            "Why did the examination not catch this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-planning-and-performing-soc-engagements.response-to-discovered-facts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For as long as the old report circulates, people make decisions on it. A hospital moves its records over. A user auditor cuts back its testing. They believe that the controls worked as described, and the longer the silence lasts, the more of those decisions have to be undone.\n\nThe order is there for fairness, too. Going to management first gives it a chance to explain, and the fact may turn out to change nothing. But the last step cannot be left out, or a company could keep a wrong report alive simply by not answering.",
+          "followups": [
+            "How does this differ from a subsequent event?",
+            "Why does the auditor usually take legal advice?",
+            "What should a customer do on hearing the news?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-planning-and-performing-soc-engagements.response-to-discovered-facts.card-plain": 1,
+        "isc-planning-and-performing-soc-engagements.response-to-discovered-facts.card-example": 1,
+        "isc-planning-and-performing-soc-engagements.response-to-discovered-facts.card-matters": 1
+      }
+    }
+  ]
+}

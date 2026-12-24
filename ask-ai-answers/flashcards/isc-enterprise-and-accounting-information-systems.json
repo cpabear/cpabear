@@ -1,0 +1,1462 @@
+{
+  "chapter": "isc-enterprise-and-accounting-information-systems",
+  "cards": [
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.erp-integration",
+      "hash": "76fb8cf3dbf6",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.erp-integration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine an office where sales, the warehouse, and accounting each keep their own notebook and copy from one another at the end of the day. Copies go missing, numbers get swapped, and by Friday the three notebooks disagree. An ERP system replaces them with one notebook that everybody writes in.\n\nWhen sales records an order, the warehouse and accounting see it at once, because it is the same record. The price of that convenience is that a mistake is also shared at once. Nobody downstream is keeping a separate copy that might show it up.",
+          "followups": [
+            "Which modules does an ERP system usually have?",
+            "What controls stop an unapproved price override?",
+            "How do separate systems share data without an ERP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.erp-integration.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. receives 100 pumps at $50 each. A warehouse clerk records the receipt once, and three things happen: inventory rises by $5,000, the purchase order shows as filled, and accounting sees the amount owed to the supplier. Nobody types it again.\n\nSuppose the clerk enters 1,000 by mistake. Inventory now shows $50,000, accounting expects a bill ten times too large, and the sales team promises customers 900 pumps that do not exist. One extra zero in the warehouse has reached four departments, and all of them agree with each other.",
+          "followups": [
+            "What input check could have caught the extra zero?",
+            "Who should be able to correct the receipt?",
+            "Would batch processing have limited the damage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.erp-integration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With separate systems, a wrong figure in sales would disagree with accounting's records, and someone would ask why. In an ERP system every module agrees, because they all read the same wrong record. The old accidental check is gone.\n\nSo a small gap in one corner can distort figures far away from it. A sales clerk who can cut prices without approval lowers revenue, receivables, and the margins that managers use to set next year's prices. Anyone judging a weakness has to follow it forward to every report it feeds, not just look at the module where it sits.",
+          "followups": [
+            "How would you trace a weakness through the modules?",
+            "Why does master data need its own controls?",
+            "What are the drawbacks of best-of-breed systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.erp-integration.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.erp-integration.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.erp-integration.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.erp-vs-ais",
+      "hash": "49e583116ab9",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.erp-vs-ais.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The difference is scope. An accounting information system answers money questions: what did we sell, who owes us, what do we owe, what did it cost? An ERP system runs the whole business: it schedules the factory, tracks vacation days, and reorders stock, and it answers the money questions too.\n\nSo one can sit inside the other. In a company with an ERP system, the finance modules **are** the accounting information system. In a small company, the accounting system may be a separate program with no ERP around it. Ask whether the system handles the work or only the financial record of the work.",
+          "followups": [
+            "Which business processes does an AIS support?",
+            "Can a company have an AIS without an ERP?",
+            "What is a best-of-breed approach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.erp-vs-ais.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a stand-alone accounting program, a warehouse program from another supplier, and HR records in spreadsheets. It has an accounting information system but no ERP system, and the warehouse figures have to be carried over to accounting.\n\nKodiak Co. runs everything on one suite. Its ledger, payables, and receivables modules make up its accounting information system. The module that schedules machine time on the factory floor belongs to the ERP system but not to the accounting part, because machine schedules are not financial data. The labor cost that comes out of production is.",
+          "followups": [
+            "How should Koala control the carried-over warehouse figures?",
+            "Which ERP modules feed the general ledger?",
+            "What would Kodiak gain from a specialized payroll system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.erp-vs-ais.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing which one you are looking at tells you where the accounting numbers begin, and so where they can go wrong. With a stand-alone accounting program, much of the data arrives from other systems, and the weak spot is the handover: records lost, repeated, or changed along the way.\n\nWith an ERP system, the ledger is fed directly by the sales desk and the warehouse. An accountant who reviews only the finance modules may find them spotless while wrong prices and quantities pour in from elsewhere. The financial statements are then wrong for a reason that the review never came near.",
+          "followups": [
+            "What controls protect the handover between systems?",
+            "What does integration mean in an ERP system?",
+            "Where does payroll fit in an AIS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.erp-vs-ais.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.erp-vs-ais.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.erp-vs-ais.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.master-data",
+      "hash": "519b7c02e017",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.master-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your phone's contact list works like master data. You save a number once, and every call you make to that person uses it. The calls are the transactions: there are hundreds, and each one is soon forgotten. The saved number stays.\n\nNow suppose someone quietly changes that saved number. You would go on calling as usual, and every call would reach the wrong person. Nothing about any single call would look odd. A company's records of its customers, suppliers, employees, and prices work the same way: set once, used thousands of times, and trusted each time without another look.",
+          "followups": [
+            "Who should be allowed to change master data?",
+            "Is the chart of accounts master data?",
+            "How are changes to master data reviewed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.master-data.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. updates the price of a tent in its product file, and someone types $30 instead of $300. Over the next week, 200 tents are sold. Every order is entered correctly, every invoice is calculated correctly, and every one is wrong:\n\n200 × $270 = $54,000 not billed\n\nHad a clerk mistyped the price on one order, the loss would have been $270. The same slip in the **master record** was repeated by the system 200 times, because each sale looked up the price and trusted it. A second person comparing each day's price changes with the approved list would have caught it on day one.",
+          "followups": [
+            "What input check could catch a $30 tent?",
+            "How would Cub find the affected invoices?",
+            "Who should approve price changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.master-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Checking transactions will not reveal bad master data. If an employee's pay rate is wrong in the file, each paycheck matches the file perfectly, so a reviewer comparing the two finds nothing. The error can run for years, and it costs the company or the employee a little every pay period.\n\nThe good news is that there are far fewer changes than transactions. A company may process 50,000 invoices a year and change 300 vendor records. Reviewing those 300 changes carefully protects all 50,000 payments, which makes it some of the best-spent time in the accounting department.",
+          "followups": [
+            "What fraud can follow from changing a vendor record?",
+            "What does a master data change report show?",
+            "Why keep master data changes separate from processing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.master-data.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.master-data.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.master-data.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.master-data-segregation",
+      "hash": "5cd774dda710",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Stealing through accounts payable takes two things: somewhere to send the money, and a reason to send it. Adding a vendor gives the first. Entering an invoice gives the second. A clerk who can do both needs nobody else.\n\nSplit the two jobs, and neither person can manage it alone. The one who adds vendors cannot bill the company, and the one who enters invoices can only use vendors somebody else has approved. The independent review of the change report is there for the day when two people work together, or when someone's access was set up wrongly.",
+          "followups": [
+            "What does \"independent\" mean for the reviewer?",
+            "What support should a new vendor request include?",
+            "Does the same rule apply to adding employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Panda Industries sets up a vendor called PI Office Supply, with their own bank account. Each month they enter an invoice for $1,900, just under the $2,000 that needs a manager's approval. After ten months they have $19,000, and every payment matches an active vendor and a recorded invoice.\n\nNow suppose only a master data team could add vendors. The clerk would have to ask for the new vendor, and the team would want a contract and an address. Even if the vendor slipped through, the weekly change report would show an addition with no approval behind it.",
+          "followups": [
+            "Would matching invoices to receiving reports have helped?",
+            "Who should read the change report at Panda?",
+            "Is this a design deficiency or an operating deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A made-up vendor is hard to spot after the fact because the paperwork is perfect. The vendor is on the approved list, the invoice is in the system, and the payment matches. No customer complains and no supplier goes unpaid. The company simply spends a little more on supplies each year, and the money comes out of profit.\n\nThefts like this tend to be small and steady, so they can run for years. Separating the two jobs stops them at the start, and it protects honest clerks too: when money does go missing, nobody has to wonder about a person who never had the means.",
+          "followups": [
+            "How else can master data changes be abused?",
+            "What should the reviewer trace each change to?",
+            "What does the audit trail add here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.master-data-segregation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change",
+      "hash": "616eab9cc2ab",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An email can say it comes from anyone. The person writing may have copied the vendor's logo, or may have broken into the vendor's real mailbox. So the email cannot vouch for itself, and neither can anything written in it, including the phone number.\n\nIf you call the number in the message, you are calling the person who sent it, and they will happily confirm. The number in your own records came from an earlier time, before anyone had a reason to deceive you. Calling it is the one step that a stranger with a convincing email does not control.",
+          "followups": [
+            "Who should be allowed to enter the new account?",
+            "What if the vendor's phone number changed too?",
+            "Does the change still need approval after the call?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. receives an email from a lumber supplier: \"We have changed banks. Please send all payments to this account. Questions? Call the number below.\" The next payment is $75,000.\n\nThe accounts payable clerk ignores the number below and calls the one in the vendor file, which has been there for three years. The supplier's controller answers and says that nothing has changed. The email came from someone else.\n\nThe call took four minutes. Had the clerk made the change instead, the $75,000 and every payment after it would have gone to a stranger, each one properly approved by Kodiak.",
+          "followups": [
+            "How would a change report have shown this?",
+            "Would a check digit have caught the false account?",
+            "What should Kodiak do with the email?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company sends this money itself, willingly, from its own bank, so there may be nothing to reverse once it has moved on. And the real vendor has still not been paid. The company ends up paying the same bill twice, once to a thief and once to the supplier.\n\nIt can also go unnoticed for weeks. The records show the invoices as paid, and the first sign is a polite call from the vendor asking about an overdue balance. By then several payments may have gone out, because one changed record steers all of them.",
+          "followups": [
+            "What makes master data changes so powerful?",
+            "Which other requests should be verified by phone?",
+            "How would an independent reviewer catch the changed account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.vendor-bank-account-change.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.documents-by-process",
+      "hash": "5f35423a991f",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.documents-by-process.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each document is a note from one group of people to another, and the note tells you which process you are in.\n\n- A **remittance advice** comes from a customer with a payment: \"this money is for invoice 512.\"\n- A **receiving report** comes from the warehouse: \"this is what actually arrived.\"\n- A **payment voucher** is the package that says a bill has been checked and may be paid.\n- A **material requisition** comes from the factory floor: \"please release this much steel from the storeroom.\"\n\nLook for who wrote it and what they needed. Money in, goods in, money out, materials used.",
+          "followups": [
+            "Which documents belong to the sales process?",
+            "How is a purchase requisition different from a material requisition?",
+            "What documents does payroll use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.documents-by-process.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow some steel through Grizzly Inc. A truck delivers it, and the warehouse counts 500 sheets and writes a **receiving report**. Accounts payable compares the supplier's invoice with the order and that report, then prepares a **payment voucher**. The next week the factory needs 80 sheets for a batch of heaters and sends the storeroom a **material requisition**.\n\nA month later, a customer pays for the finished heaters and encloses a slip naming the invoice: the **remittance advice**. Four documents, four processes, and one load of steel.",
+          "followups": [
+            "What if the receiving report shows only 480 sheets?",
+            "Which document records shipping the heaters?",
+            "Which process records the heaters' cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.documents-by-process.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each document is proof that one step happened, so a missing one points to a particular loss. Without a receiving report, the company can pay for goods that never came. Without a remittance advice, a customer's payment may be applied to someone else's account, and a customer who paid gets a collection letter. Without a requisition, material leaves the storeroom with no record of who took it or for which job.\n\nIt also tells an auditor what to ask for. To test whether a payment was for real goods, the useful document is the one written by the people who counted them, not the vendor's own invoice.",
+          "followups": [
+            "What is a three-way match?",
+            "How do electronic documents replace these papers?",
+            "What links these documents in an audit trail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.documents-by-process.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.documents-by-process.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.documents-by-process.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.batch-vs-real-time",
+      "hash": "629790199c6e",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.batch-vs-real-time.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some people let the laundry pile up and wash it all on Sunday. The same people wash a coffee cup the moment they need it again. Neither habit is wrong: it depends on whether waiting causes a problem.\n\nPayroll is laundry. Everyone is paid on the same day, so there is no harm in letting time cards collect and running them together, and it is efficient. Orders are the coffee cup. If the last unit was sold a minute ago, the next salesperson needs to know now. The question to ask is always whether somebody will act on the figures before the next run.",
+          "followups": [
+            "Can one system use both methods?",
+            "What controls does batch processing make possible?",
+            "Why does real-time processing need edit checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.batch-vs-real-time.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer of Cub Co. has a credit limit of $10,000 and owes $9,000. This morning it paid $4,000, and at 2 p.m. it orders $3,000 of goods.\n\nIf Cub posts customer payments in a **nightly batch**, the system still shows $9,000 owed. Adding the order would make $12,000, so the order is refused, although the customer really owes $5,000. If payments post in **real time**, the balance is already $5,000, the order brings it to $8,000, and the sale goes through.\n\nCub's payroll runs as a batch every two weeks, and nobody is worse off for the wait.",
+          "followups": [
+            "What would Cub need to add for real-time posting?",
+            "How would batch totals protect the nightly run?",
+            "Which is better for month-end depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.batch-vs-real-time.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Trouble comes from reading batch figures as if they were current. A salesperson promises stock that was sold this morning, or a good customer is refused credit because yesterday's payment is still waiting in a file. The number on the screen is not wrong, just old, and nothing on the screen says so.\n\nReal-time processing has its own cost. An error takes effect the moment it is entered, and there is no stack of documents to count and total before anything happens. A company that switches to real time and keeps relying on its old batch totals has lost its main check without replacing it.",
+          "followups": [
+            "What replaces batch totals in real-time processing?",
+            "How are real-time files rebuilt after a failure?",
+            "Does posting to the ledger have to be immediate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.batch-vs-real-time.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.batch-vs-real-time.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.batch-vs-real-time.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.real-time-controls",
+      "hash": "372055c0a08f",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.real-time-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With a batch, you can count the stack before you start and again when you finish. In real time there is never a stack. Each transaction walks in alone and takes effect at once, so you have to guard the door instead.\n\nGuarding the door means three things: decide who may come in (access), look each one over as it enters (edit checks), and write down who came, when, and with what (logs). The written record has a second use. If the system crashes, last night's backup plus today's log lets you replay the day and arrive back where you were.",
+          "followups": [
+            "What are examples of edit checks?",
+            "Why isn't a backup enough on its own?",
+            "Can access controls stop honest mistakes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.real-time-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc., orders update stock the moment they are entered. In one afternoon:\n\n- A temporary worker tries to enter an order and is refused, since the job was never given that right.\n- A clerk types 5,000 units instead of 50. The system will not accept more than 1,000 without a supervisor, so the clerk sees the slip and corrects it.\n- At 3 p.m. a disk fails. Polar restores last night's backup, then replays the 640 orders logged since midnight.\n\nWith the backup alone, those 640 customers would have placed orders that Polar no longer knew about.",
+          "followups": [
+            "Which kind of input check stopped the 5,000 units?",
+            "What should the log record for each order?",
+            "What if the log was on the failed disk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.real-time-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Speed removes the time in which someone might notice. In real time, a wrong order reserves stock, uses up a customer's credit, and may be on a truck before anyone reads a report. Stopping it at entry costs seconds. Afterward it means a return, a credit, and an annoyed customer.\n\nThe logs decide how bad a crash is. A company that keeps only nightly backups loses everything since midnight: orders vanish, payments received look unpaid, and staff must ask customers what they bought. The log also names the user behind each entry, without which nobody can be held to account for one.",
+          "followups": [
+            "How do backups and logs work together in recovery?",
+            "When is batch processing the safer choice?",
+            "What makes a log trustworthy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.real-time-controls.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.real-time-controls.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.real-time-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.audit-trail-elements",
+      "hash": "89c5d2a62682",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A package you order has a tracking number, a list of who scanned it and when, and a record of each place it passed through. If it goes missing, you can see where the story stops.\n\nAn audit trail does that for a transaction. The number tells you which sale you are looking at. The names and times tell you who touched it. The links lead from the order to the shipment to the invoice to the books. And the change log answers the question people most like to avoid: was it altered later, and by whom? Unlike paper, none of it exists unless the system was built to keep it.",
+          "followups": [
+            "How do you trace backward from the financial statements?",
+            "What breaks an audit trail most often?",
+            "How long should logs be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "An auditor at Koala Co. picks one sale of $14,200 from the ledger. The entry carries invoice number 88213. From that number the system opens the sales order and the shipping document, and the auditor sees that the goods went out and to whom. It shows that one user entered the sale and another approved it.\n\nThen the change log shows something else: two days later, a sales manager lowered the price from $15,000 to $14,200. The auditor asks for the approval behind the $800 reduction. Without that log, the sale would have looked as if it had always been $14,200.",
+          "followups": [
+            "What if the change had no approval?",
+            "Should the price have been editable after posting?",
+            "Could the sales manager have altered the log?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a trail, an amount in the financial statements is only a claim. The auditor cannot work back from total sales to real shipments, or forward from a shipment to see whether it was ever recorded. The company cannot either, so a simple question from a customer or a tax inspector turns into days of searching.\n\nIt matters most when something is wrong. If money is missing and every entry was made under a shared user name, nobody can show who did it, and suspicion falls on everyone who had the password. The person responsible benefits from every gap in the record.",
+          "followups": [
+            "How should an error in a posted entry be fixed?",
+            "Why must logs be protected from alteration?",
+            "What does real-time processing need from its logs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.correcting-posted-entries",
+      "hash": "f3a059604707",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Careful bookkeepers used to write in ink. When they made a mistake, they did not scrape it off the page. They wrote a second line that cancelled the first, then a third line with the right figure, so anyone could see what had happened.\n\nAn accounting system should behave the same way. The reversing entry cancels the error, the new entry records the truth, and the balance ends up right. Three entries may look untidy, but each one is honest. A single edited entry looks tidy and hides the fact that anything was ever different.",
+          "followups": [
+            "What is a reversing entry?",
+            "Can an unposted entry be edited?",
+            "Who should approve a correcting entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. records a $6,000 repair bill as if it had bought equipment. The system will not let anyone edit the posted entry. So the accountant reverses it, which takes the $6,000 back out of equipment, and then posts the bill to repairs expense.\n\nEquipment is up $6,000, then down $6,000, so it is back where it belongs, and repairs expense shows $6,000. Six months later an auditor asks about the repair. All three entries are there, each with a user name and a time, and the story explains itself in a minute.",
+          "followups": [
+            "What if the mistake were found after year-end?",
+            "Which element of the audit trail shows who corrected it?",
+            "Would an input check have prevented this error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If posted entries can be changed, the past is no longer settled. Someone could move a January sale into December after the year's results looked weak, or remove the entry that recorded their own theft. The books would balance, and they would show no sign that they had ever said anything else.\n\nEven honest edits cause harm. The report the bank was given in March no longer agrees with the system in June, and nobody can explain why. After that, a lender or an auditor has no reason to trust any figure, including the ones that were right all along.",
+          "followups": [
+            "What are the four elements of an audit trail?",
+            "Who could still change entries behind the application?",
+            "How do logs help if someone does edit an entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.interface-controls",
+      "hash": "bf250e8542b2",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.interface-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When two systems pass data, it is like two runners passing a baton: the danger is in the handover, not in the running. Each system may work perfectly by itself while orders are dropped between them.\n\nSo both sides count. The web store says how many orders it sent, and the ERP says how many it received. Each order is checked on arrival, and any that makes no sense is set aside in an **error queue**, a waiting pile for a person to sort out. Every so often someone compares the two systems in full, to catch whatever slipped past the daily counts.",
+          "followups": [
+            "What happens if nobody reviews the error queue?",
+            "Which other systems connect to an ERP?",
+            "How do record counts differ from dollar totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.interface-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' web store sends the day's orders to its ERP system overnight:\n\n| | Orders | Amount |\n|---|---:|---:|\n| Web store sent | 1,250 | $310,000 |\n| ERP received | 1,247 | $309,100 |\n\nThree orders worth $900 are missing. The clerk opens the error queue and finds them there: the edit check rejected them because a new product had not been added to the ERP. The clerk has the product added and sends the three orders through again. By noon both sides show 1,250 orders and $310,000, and three customers get their goods without ever knowing.",
+          "followups": [
+            "What if both counts agreed but the amounts differed?",
+            "What would a duplicate transmission have looked like?",
+            "Who should be responsible for the error queue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.interface-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The painful thing about a failed handover is that neither system knows. The web store shows a completed sale, and the ERP shows nothing at all, so no alarm sounds. The customer has been charged, no goods are shipped, and recorded sales are too low. If the orders arrive twice instead, goods go out twice and sales are too high.\n\nAn error queue that nobody reads is nearly as bad. The rejected orders sit there safely, week after week, while customers write angry emails. Counting on both sides turns a silent loss into a number that does not match, and someone has a reason to look.",
+          "followups": [
+            "Does an integrated suite need fewer interface controls?",
+            "How are EDI transmissions confirmed?",
+            "What finding is a feed with no reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.interface-controls.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.interface-controls.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.interface-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.edi-definition",
+      "hash": "acfc4da3cd5b",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.edi-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two companies agree on one form, laid out exactly the same way every time, and their computers send it back and forth. Because each field is always in the same place, the receiving computer knows which number is the quantity and which is the price. Nobody has to open it, read it, and type it in.\n\nThat last part is what makes it EDI. An invoice emailed as a PDF is electronic, but a person still reads it and enters it into the system. With EDI, one company's purchase order becomes the other company's sales order without passing through anyone's hands.",
+          "followups": [
+            "Which documents can be sent by EDI?",
+            "Do partners need a network provider for EDI?",
+            "What risks come with removing people from the process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.edi-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "When Kodiak Co.'s stock of lanterns runs low, its system sends a purchase order straight to Grizzly Inc.'s system. Grizzly's computer reads it, creates a sales order, and sends back an acknowledgment. When the lanterns ship, the invoice returns to Kodiak the same way. That is EDI.\n\nKoala Co. also buys lanterns from Grizzly, but it emails a purchase order as a PDF. A Grizzly clerk opens it and types the 60 units into the system, and sometimes types 600. The order arrived electronically, but it is not EDI, because the computers did not exchange it in a form they could process.",
+          "followups": [
+            "What does an acknowledgment prove?",
+            "What checks should Grizzly run on incoming orders?",
+            "How does Kodiak know its order was authorized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.edi-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Removing the typing removes the typing errors, and orders that took days now take minutes. A supplier ships sooner and is paid sooner.\n\nIt also removes the person who might have said, \"That can't be right.\" A clerk would question an order for ten times the usual quantity. A computer that finds the form filled in correctly will send it to the warehouse. So the judgment has to be built in ahead of time, as checks against customer records, price lists, and usual quantities. And with no signed paper to look at, a dispute between the companies is settled by the logs, if they were kept.",
+          "followups": [
+            "What does a trading partner agreement cover?",
+            "How does EDI affect the audit trail?",
+            "What controls prevent duplicate EDI orders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.edi-definition.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.edi-definition.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.edi-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.value-added-network",
+      "hash": "e0f37b17786b",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.value-added-network.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A value-added network is a post office for business documents. Each company has a mailbox there. You drop off your purchase orders in one trip, and the post office sorts them, holds them, and passes each one to the right partner, even if that partner is closed when you arrive.\n\nYou could also deliver every letter yourself. Companies do the same when they connect directly over the internet, which saves the fee but means arranging and protecting each connection on their own. Both ways are EDI. The network is a convenience you pay for, not part of the definition.",
+          "followups": [
+            "When does a direct connection make more sense?",
+            "What controls does a direct internet connection need?",
+            "Is the network provider a service organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.value-added-network.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. buys from 60 suppliers by EDI. Connecting to each one directly would mean setting up, testing, and protecting 60 links. Instead it sends all its orders to a value-added network over one link, and the network delivers them. One evening a supplier's system is down. The network holds Bear's order and delivers it the next morning.\n\nCub Co. trades by EDI with a single large customer. A network's monthly fee would buy it little, so it connects to that customer directly over the internet, with encryption and a way for each side to prove who it is.",
+          "followups": [
+            "What if the network lost one of Bear's orders?",
+            "How would Bear know its order was delivered?",
+            "Does the network check whether an order is authorized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.value-added-network.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using a network puts an outside company in the middle of the buying process. It holds the company's orders, prices, and customer names. If it goes down, orders stop moving, and if it is broken into, that information is exposed. The company needs to ask about its controls as it would with any provider, and many forget because the network is so quiet.\n\nGoing without one moves the job in-house. A company that connects directly and does not encrypt the link, or check who is at the other end, may accept orders from a stranger. Whichever way it chooses, someone has to own the risk.",
+          "followups": [
+            "What are the main risks of EDI?",
+            "How do acknowledgments help find a lost document?",
+            "What would a provider's SOC report show here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.value-added-network.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.value-added-network.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.value-added-network.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.edi-risks",
+      "hash": "90cbfe7613e2",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.edi-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Computers trade orders without a person watching, so three things can go wrong unnoticed: someone pretends to be a customer, a message is garbled or lost on the way, or the same message is acted on twice.\n\nEach control answers one of them. Proving who the sender is (**authentication**) deals with the impostor. Encryption and acknowledgments, which work like a delivery receipt, deal with the journey. Checking whether that order number has been seen before deals with the repeat. The trading partner agreement is the contract behind it all: it settles in advance who is responsible when one of these fails.",
+          "followups": [
+            "What is a duplicate check?",
+            "What should the logs of transactions contain?",
+            "How do daily counts between partners help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.edi-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. orders 400 heaters from Grizzly Inc. by EDI. Polar's system gets no reply within a minute, assumes that the message was lost, and sends it again. Both copies arrive. With no control, Grizzly ships 800 heaters and bills for 800.\n\nGrizzly's system checks the purchase order number, sees that it already has this one, and rejects the second copy. A prompt acknowledgment would have prevented the problem altogether, because Polar would have known that the first message had arrived.\n\nThat same morning a message comes from a sender Grizzly cannot verify, and it is refused at the door.",
+          "followups": [
+            "What if Polar really wanted two identical orders?",
+            "Who pays for a duplicate shipment under the agreement?",
+            "How does encryption protect the order in transit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.edi-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a paper system, a strange order sits on someone's desk before anything happens. With EDI it can be picked, packed, and on a truck within the hour. A false order means goods delivered to a thief. A repeated one means goods shipped and sales recorded twice, then returned and reversed. A lost one means a customer with empty shelves who blames the supplier.\n\nAll three also put the books out: receivables from a customer who never ordered, or sales that never took place. By the time a person looks at the month's figures, the goods have been gone for weeks.",
+          "followups": [
+            "Which of these risks do input controls address?",
+            "What makes up a trading partner agreement?",
+            "How are EDI and blockchain different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.edi-risks.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.edi-risks.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.edi-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence",
+      "hash": "62213cf9ef08",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a notebook in which every page begins with a fingerprint of the page before it. If someone alters page 10, its fingerprint changes and no longer matches the one written at the top of page 11. To hide the change they would have to rewrite page 11, then page 12, and so on to the end.\n\nNow give a copy of the notebook to every member of a group. The forger would have to do all that rewriting in the others' copies too. The record can still be altered in one place. It just cannot be altered quietly.",
+          "followups": [
+            "What is a cryptographic hash?",
+            "What is a node?",
+            "How does the group agree on new pages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. and four suppliers share a blockchain that records shipments. A manager at Cub wants an old shipment of 100 units to read 150 and changes it in Cub's copy. The fingerprint of that block changes at once and no longer agrees with the one stored in the next block. The other four copies still say 100. The change fools nobody.\n\nSuppose instead that the manager had typed 150 on the day of the shipment. The blockchain would have stored the false number faithfully, and all five copies would agree on it. It protects what was recorded, not whether it was true.",
+          "followups": [
+            "What control would catch a false entry at the start?",
+            "Would a normal database have hidden the change?",
+            "Would a private blockchain prevent false entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies that trade with one another often keep separate records and argue when they differ. A shared record that no single member can quietly rewrite gives them one version to rely on, without having to trust whichever member keeps it.\n\nThe danger is trusting it too far. \"It's on the blockchain\" sounds like proof, but all it proves is that the entry has not changed since it was made. A supplier can record goods it never shipped, and the chain will preserve the lie. An accountant who skips the questions about where the data came from may report inventory that does not exist.",
+          "followups": [
+            "What interface questions apply to blockchain data?",
+            "Does a blockchain replace the company's ledger?",
+            "Who can add records to a private blockchain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.blockchain-tamper-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain",
+      "hash": "27caf0bab907",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is who gets in. A public blockchain is like a town square: anyone can walk in and take part, and no one needs to know their name. A permissioned one is a members' club with a list at the door, and someone keeps the list.\n\nBoth keep a shared record that is hard to change unnoticed. They differ in who takes part in it. Businesses that want to share shipment or payment records with a few known partners usually want the club. Systems meant to be open to the whole world, with nobody in charge, use the square.",
+          "followups": [
+            "What do both kinds have in common?",
+            "Who decides which members are approved?",
+            "How do participants agree on new blocks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. ships vaccines through eight distributors and wants one shared record of where each box is. It uses a **permissioned** blockchain. The nine companies are the only participants, and a new distributor must be approved before it can join. A competitor cannot simply sign up and take part.\n\nPolar also accepts payment from a few customers in a digital currency. That payment is recorded on a **public** blockchain, which anyone in the world can join and which Polar does not run. Same technology, two very different groups of participants, and Polar controls the membership of only one of them.",
+          "followups": [
+            "How do these records reach Polar's general ledger?",
+            "Who should hold the keys to Polar's digital currency?",
+            "What happens when a distributor leaves the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice decides who sits at the table with your business records. Put shipment details on a network that anyone may join, and you cannot choose who takes part or ask someone to leave. There may be no one to call when something goes wrong.\n\nA permissioned network has the opposite burden: the member list is now a control, and somebody must look after it. If a distributor that lost its contract last year is still on the list, it is still taking part in records it has no business in. An accountant reviewing such a network asks who approves members, and who removes them.",
+          "followups": [
+            "What is a consensus mechanism?",
+            "Which kind suits a supply chain, and why?",
+            "What are the private keys used for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.public-vs-permissioned-blockchain.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract",
+      "hash": "6353d83bab16",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is about agreeing, the other about acting.\n\nA **consensus mechanism** is how a group with no boss decides what goes into the shared record. Everyone follows the same rules, so everyone ends up with the same pages.\n\nA **smart contract** is closer to a vending machine. Put in the right coins, press the button, and the snack drops, with no shopkeeper deciding whether you deserve it. The program watches for its condition, such as \"shipment recorded,\" and then does what it was written to do. It has no judgment, and it is only as good as its instructions.",
+          "followups": [
+            "What happens if a smart contract contains a mistake?",
+            "Do all blockchains run smart contracts?",
+            "What does a block contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries buys parts from Kodiak Co., and both belong to a shared blockchain. A delivery is recorded. The members' computers apply the network's rules, agree that the new block is valid, and add it. That is the **consensus mechanism**.\n\nA program on the same blockchain says: when delivery is recorded, release $20,000 to Kodiak. It sees the new record and pays, with no invoice and no clerk. That is the **smart contract**.\n\nIf the delivery was recorded by mistake, the group may still have agreed on it, and the program still pays. Neither step checks whether the parts are really in Panda's warehouse.",
+          "followups": [
+            "What control would confirm the parts arrived?",
+            "How would Panda record this payment in its ledger?",
+            "Who should approve changes to the program?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-matters.v1",
+          "preset": "card-matters",
+          "text": "They fail in different ways, so they need different questions. If the rules for agreement are weak, false records can be accepted, and every member then holds the same false copy. If a smart contract is badly written, the records may be perfect and the money still goes to the wrong place, automatically, every time its condition is met.\n\nWith an ordinary payment, a clerk might notice something odd and hold the check. Here nobody stands between the condition and the cash. So the time to review the program is before it runs, and the company that skipped that review pays for each mistake until someone finds it.",
+          "followups": [
+            "How is a smart contract like an RPA bot?",
+            "What makes a record on a blockchain hard to alter?",
+            "Does consensus prove a transaction really happened?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger",
+      "hash": "9356ff765ac0",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shared blockchain shows what passed between the members: these boxes moved, that payment was sent. Kodiak's own ledger shows what all of it means for Kodiak, including things the other members never see, such as wages, depreciation, and rent.\n\nSo the blockchain is a source of information, like a bank statement. You would not throw away your books because the bank keeps a record. You would compare the two. The **private keys** are the secret codes that let someone act in Kodiak's name on the blockchain, which is why it matters so much who holds them.",
+          "followups": [
+            "What other systems exchange data with an ERP?",
+            "What controls belong on this interface?",
+            "Can blockchain data still be wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-example.v1",
+          "preset": "card-example",
+          "text": "A shared blockchain shows that Kodiak Co. passed 1,000 units to distributors in December. Kodiak's ledger shows sales of 960. Neither record is wrong about what it holds, but they do not agree.\n\nKodiak's accountant looks into the 40 units and finds that a transfer from the blockchain to the ERP system failed on December 30, so those sales were never posted. They post them, and the two records match.\n\nHad Kodiak treated the blockchain as its books, no one would have made the comparison, and December's sales would have been short by 40 units.",
+          "followups": [
+            "How often should the two records be reconciled?",
+            "What would have flagged the failed transfer sooner?",
+            "Is this a design deficiency or an operating deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Believing that the blockchain \"is the accounting\" leads a company to stop asking whether anything was missed on the way to the ledger. Sales that never crossed over are left out of the financial statements, and lenders and owners see figures that are too low without any warning.\n\nThe keys carry a different risk. Whoever has them can move the company's digital assets, and there may be no bank to call to reverse it. If one employee holds the only key, that person could take the assets, or lose the key and leave the company unable to reach them. Both are ordinary questions of custody in a new setting.",
+          "followups": [
+            "How does access control apply to private keys?",
+            "What does reconciliation prove, and not prove?",
+            "Which interface controls catch missing records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.processing-integrity-definition",
+      "hash": "af8239c4bd42",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It asks one simple thing: did the system do the job right?\n\nSay you hand a service a stack of work. Did it do all of it? Was every item real? Are the numbers right? Was it finished when you needed it? And did it do only what someone had approved? Those five questions are the five qualities, and a \"no\" to any one of them is a failure, however good the other four look.\n\nIt is separate from whether the system was running, or was safe from intruders. A system can be up all year, never be hacked, and still calculate every invoice wrong.",
+          "followups": [
+            "What are the other Trust Services categories?",
+            "Which controls support complete processing?",
+            "Can processing integrity be part of a SOC 2 engagement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses a payroll service to pay 100 employees every other Friday.\n\nIn the first pay period, everyone is paid the right amount for approved hours, but the money arrives on Monday. The processing was complete, valid, accurate, and authorized. It was not **timely**, and people whose rent was due on Saturday noticed.\n\nIn the second, the money arrives on Friday, but one payment goes to someone who left in the spring. The run was on time, and the arithmetic was perfect. It was not **valid**, because no real wages lay behind that payment. The two runs failed in different ways, and neither had processing integrity.",
+          "followups": [
+            "What control would catch the payment to a former employee?",
+            "Which input controls keep hours accurate?",
+            "Whose job is it to remove former employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers of a billing, payroll, or payment service rarely redo the work. They take the results and put them straight into their own books. If the service drops 1 invoice in 200, each customer's sales are a little too low, and none of them can see why.\n\nThat is why a promise about security or uptime is not enough. A company choosing a processor should ask whether anyone has examined that the processing itself comes out right. If nobody has, the company is relying on a calculation that no independent person ever checked, for figures that will end up in its financial statements.",
+          "followups": [
+            "What do the PI1 criteria cover?",
+            "How do input, processing, and output controls fit in?",
+            "What is a run-to-run total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-definition.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-definition.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.input-processing-output-controls",
+      "hash": "19da0b5ed45c",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.input-processing-output-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A good restaurant checks three times. The cook looks at the ingredients when they arrive, tastes the dish while it is cooking, and makes sure each plate goes to the table that ordered it. Bad ingredients, a burnt sauce, and the wrong table are three separate failures.\n\nData goes through the same three moments. A **validity check** looks at what comes in. A **run-to-run total** makes sure nothing was lost between one step and the next. A **distribution list** makes sure the finished report reaches the right people. To classify a control, ask when it acts: before, during, or after.",
+          "followups": [
+            "Where do batch totals belong?",
+            "What is an output log?",
+            "Can a limit check also be a processing control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.input-processing-output-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs its monthly billing. When orders are entered, the system rejects any customer number that is not on file: an **input** control. During the run, 500 priced orders must turn into 500 invoices before the next step starts: a **processing** control. Both work perfectly this month.\n\nThen someone attaches the wrong file to an email, and Grizzly's full customer price list goes to one of its competitors. Every number in it is right. What failed is an **output** control, and nothing earlier in the chain could have prevented it, because the data was never the problem.",
+          "followups": [
+            "How could Grizzly have controlled that email?",
+            "What if only 498 invoices came out?",
+            "Which control confirms the invoices were accurate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.input-processing-output-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each group catches what the others cannot see. A company with excellent input checks can still lose 30 invoices between two steps, and those customers are never billed. One that processes flawlessly can still leave a payroll report where anyone may read it.\n\nSorting a control correctly also shows where the hole is. If all of a company's effort goes into checking what is typed, someone reviewing the list by stage will see at a glance that nothing protects the results. Errors are cheapest to stop at entry, but a company that guards only the entrance learns about the rest from its customers.",
+          "followups": [
+            "Why are errors cheapest to stop at entry?",
+            "How do these map to the SOC 2 criteria?",
+            "Which stage does a sequence check belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.input-processing-output-controls.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.input-processing-output-controls.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.input-processing-output-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.which-input-check",
+      "hash": "9da2d8218677",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.which-input-check.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each check asks one narrow question about what was typed.\n\n- **Validity:** is this on our list at all?\n- **Range:** is this a sensible size?\n- **Completeness:** is anything blank?\n- **Check digit:** does this long number hang together?\n\nThe last is the least familiar. An extra digit is built into the number by a formula. When someone mistypes a digit, the formula gives a different result from the one in the number, and the system knows that something is off, even without a list to compare with. To choose a check, name what is wrong with the entry: unknown, too big, missing, or misspelled.",
+          "followups": [
+            "What does a duplicate check do?",
+            "How is a batch total different from these checks?",
+            "Can one field have several checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.which-input-check.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Koala Co. enters a supplier's bill. They type vendor 4471, and no such vendor exists: the **validity check** stops them. They fix it and leave the invoice date blank: the **completeness check** stops them. They type a quantity of 9,000 when the system allows 1,000: the **range check** stops them.\n\nThen they pick a different supplier by mistake, one that really exists. The vendor is on the list, nothing is blank, and the quantity is reasonable, so every check passes. Koala catches it later by comparing the bill with the purchase order. Input checks stop entries that look wrong, not every entry that is.",
+          "followups": [
+            "What other control compares a bill with the order?",
+            "Would a hash total catch the wrong supplier?",
+            "When would a check digit have helped here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.which-input-check.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A check protects only against its own kind of mistake. A company may proudly confirm that every employee number exists and still pay someone for 400 hours. At $30 an hour, that is $12,000 instead of $1,200, for an employee who is perfectly real.\n\nA mistyped bank number is worse, because the pay may land in a stranger's account while the employee waits. Each of these takes a second to stop on the screen. Found afterward, it takes a canceled payment, a correction, and an apology. So when an error gets through, the useful question is which check was missing, not who typed it.",
+          "followups": [
+            "How is the range for a range check chosen?",
+            "Which checks matter most in real-time processing?",
+            "Which checks apply to orders arriving by EDI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.which-input-check.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.which-input-check.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.which-input-check.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.batch-control-totals",
+      "hash": "2e54127b205b",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.batch-control-totals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you hand over a stack of invoices to be processed, you write down a few facts about the stack. Afterward you see whether they still hold.\n\nYou could count the sheets: that is the **record count**, and it tells you if one went missing. You could add up the money: that is the **dollar total**, and it tells you if an amount was changed. Or you could add up the vendor numbers, which is a silly thing to know, but the sum changes if any vendor number does: that is the **hash total**. Three facts, because each is blind to something the others see.",
+          "followups": [
+            "When are batch totals calculated and compared?",
+            "What happens when the totals do not agree?",
+            "Do batch totals work in real-time processing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.batch-control-totals.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. enters three payments, for $500, $200, and $800:\n\n| Total | Before | After |\n|---|---:|---:|\n| Record count | 3 | 3 |\n| Dollar total | $1,500 | $1,500 |\n| Hash total of vendor numbers | 87 | 92 |\n\nThe vendors were 12, 30, and 45, which add up to 87. The hash total is now 5 too high, because the clerk typed vendor 35 instead of 30. The count agrees and the money agrees, so only the **hash total** shows that $200 is about to go to the wrong vendor.",
+          "followups": [
+            "Which total would catch $500 typed as $50?",
+            "Would a validity check have stopped vendor 35?",
+            "What if one payment had been dropped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.batch-control-totals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A batch that \"balances\" sounds safe, but it depends on what was compared. If a company checks only the dollar total, a payment sent to the wrong vendor passes, because the money still adds up. One supplier gets a surprise, and another goes unpaid.\n\nUsing all three narrows the gap, though it does not close it. If a clerk swaps the amounts of two vendors, the count, the dollars, and the vendor numbers all still agree, and both vendors are paid wrongly. Knowing what the totals cannot see tells you why a company also matches invoices to orders and receiving reports.",
+          "followups": [
+            "What does a run-to-run total add?",
+            "How do duplicate checks help with payments?",
+            "Who should compare the totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.batch-control-totals.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.batch-control-totals.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.batch-control-totals.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.hash-total",
+      "hash": "da5e34ce8897",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A coach adds up the jersey numbers of the players on the team bus: 7, 12, and 31 make 50. The number 50 means nothing. But if the jerseys add up to 38 on the way home, someone was left behind, and since 50 - 38 = 12, the coach even has a good idea who.\n\nVendor numbers can be used the same way. Nobody will ever need the sum of three vendor numbers for anything else. Its whole job is to be the same before and after, and when it is not, the difference is a clue to what changed.",
+          "followups": [
+            "What other fields can be used for a hash total?",
+            "How is it different from a record count?",
+            "Is this related to a cryptographic hash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the vendor numbers before processing.** There is one invoice for each vendor, so each number counts once: 110 + 225 + 340 = 675. This is the hash total to expect.\n2. **Compare it with the total after processing.** 675 - 450 = 225, so the total is 225 short.\n3. **Look for what would explain the gap.** A record that drops out takes its vendor number with it, and 225 is exactly one of the three numbers. What is left adds up to the new total: 110 + 340 = 450.\n\nSo **vendor 225's record was most likely dropped**. The difference is a clue rather than proof, so someone should still find the invoice and process it.",
+          "followups": [
+            "What if the total had come out too high?",
+            "What if vendor 340 were typed as 304?",
+            "Would the record count show this error too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Some errors leave the money total untouched. Suppose someone changes the employee number on a time card, so that 40 hours of pay go to a different person. The number of cards is the same, and so are the hours and the dollars. Only the sum of the employee numbers moves.\n\nWithout that odd little sum, the wrong person is paid and the payroll balances. The employee who worked finds out on payday. With it, the difference shows before any money leaves, and its size often points to the record, so the correction takes minutes instead of a search through the whole batch.",
+          "followups": [
+            "What errors would a hash total miss?",
+            "Can a hash total be carried between processing runs?",
+            "Which other batch totals should be used with it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-steps": 1,
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria",
+      "hash": "75314937a8b5",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ordering a suit from a tailor takes five things. You agree on the measurements, the right cloth comes in, the sewing is done properly, the finished suit arrives when promised, and the pieces are kept safe while they wait. If any one goes wrong, the suit does not fit, is not there, or is lost.\n\nThe five criteria follow that order for data: say what you process, control what comes in, control the work, control what goes out, and look after everything in storage. The first is easy to pass over, but without agreed specifications nobody can say whether a result is wrong.",
+          "followups": [
+            "What are the common criteria?",
+            "When does a SOC 2 report include these criteria?",
+            "Which controls map to PI1.3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. relies on an outside claims processor whose SOC 2 report covers processing integrity. The service auditor finds good checks on incoming claims, correct calculations, and complete, on-time output.\n\nBut claims that fail a check wait for correction in a folder that is emptied every Sunday. Any claim still waiting then disappears. The input, processing, and output controls all work. The failure is in **storage**, PI1.5, which covers items in the middle of processing as well as finished ones.\n\nFor the people whose claims vanished, a fifth criterion that looked like an afterthought turned out to be the one that counted.",
+          "followups": [
+            "Is this a design deficiency or an operating deviation?",
+            "What control would fix the Sunday problem?",
+            "How would Polar notice that claims were missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A SOC 2 report always covers the common criteria. Processing integrity is included only if the engagement was set up to cover it. A company that receives a clean report on security alone and concludes that its processor's calculations are right has read something that is not there.\n\nThe people who bear the cost are the processor's customers, who load its results into their own records. When these five criteria are in scope, a service auditor has looked at whether data is described, received, processed, delivered, and stored properly. When they are not, the customer has to find that comfort some other way.",
+          "followups": [
+            "What are the five qualities of processing integrity?",
+            "How are findings under these criteria classified?",
+            "What if a provider's report leaves out processing integrity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.processing-integrity-findings",
+      "hash": "b6cd60581549",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-findings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A kitchen with no smoke alarm has a design problem. However careful the family is, nothing will warn them of a fire. A kitchen with a good alarm whose battery someone took out last Tuesday has an operating problem: the plan was sound, and it was not followed that day.\n\nThe test is to imagine everybody doing exactly what they were told. Would the error still get through? If yes, the control is missing or badly built: **design deficiency**. If no, the control was fine and somebody did not perform it: **operating deviation**.",
+          "followups": [
+            "Can one control have both problems?",
+            "How does a finding reach the SOC 2 report?",
+            "Which PI1 criterion would the missing reconciliation fail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-findings.card-example.v1",
+          "preset": "card-example",
+          "text": "A service auditor looks at two controls at Grizzly Inc., which runs a billing service for other companies.\n\nFirst, the system rejects an incoming file only if it is completely empty. A file that arrives with half its records missing is accepted every time, even though the check runs perfectly. That is a **design deficiency**: the check could never do the job.\n\nSecond, a supervisor is to compare each day's invoices with the orders received. It is a good control. For 2 of the 25 days tested, nobody did it. Those are **operating deviations**, two misses of a control that would have worked.",
+          "followups": [
+            "How could the file check be redesigned?",
+            "Does it matter why the two days were missed?",
+            "What if the supervisor compared but did not sign?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.processing-integrity-findings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two call for different repairs, and mixing them up wastes the effort. Training staff to follow a control that cannot work changes nothing. Writing a new procedure when the old one was good and simply ignored changes nothing either.\n\nThey also tell customers different things. If a data feed never had a reconciliation, every day of the year is in doubt, because nothing would have caught a missing record. If one batch skipped its review, the doubt starts with that batch. A customer deciding which months of its own books to recheck needs to know which it was.",
+          "followups": [
+            "What happens to testing when the design fails?",
+            "How is this different from out-of-date documentation?",
+            "What does a walkthrough show about a control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-findings.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-findings.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.processing-integrity-findings.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.run-to-run-total",
+      "hash": "ef7e4d51c43c",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.run-to-run-total.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Movers count the boxes when they load the truck and again when they unload it. If 84 went on and 81 came off, something happened on the road, and it does not matter how neatly the boxes were packed.\n\nPayroll travels in stages too: hours are entered, pay is calculated, and the results are posted. A run-to-run total is the count at each stop. Here $2,500 went missing between calculating and posting. The batch total could not help, because it was the check on the packing. It compared the time cards with what was typed, found them right, and its job was over.",
+          "followups": [
+            "What figures can be carried between payroll runs?",
+            "What should happen when the totals differ?",
+            "Is this an input, processing, or output control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.run-to-run-total.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s billing has two steps. The pricing run closes with 640 orders worth $96,000. The posting run opens with 652 orders worth $97,800.\n\nThe totals should be identical, so the system stops. The difference is 652 - 640 = 12 orders and $97,800 - $96,000 = $1,800. Twelve orders were picked up twice on the way from one step to the other. Koala removes the copies and starts the posting run again.\n\nEach step did its own work correctly. Pricing priced 640 orders, and posting was ready to post what it was given. Only the comparison between them showed the problem.",
+          "followups": [
+            "What would the 12 customers have received?",
+            "How could a duplicate check have helped?",
+            "What if the order counts agreed but the dollars differed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.run-to-run-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Computers report that a run \"completed successfully\" even when it was handed the wrong file. In this payroll, the calculation finished, the posting finished, and the books are $2,500 away from what employees earned. Either wages expense is too low, or some people will not be paid, and no error message says so.\n\nWithout the comparison, the company learns about it from an employee on payday or from a reconciliation weeks later, when the files that would explain it may be gone. Comparing the closing and opening totals takes a moment, and the run can stop before anything wrong is posted.",
+          "followups": [
+            "How does this fit with PI1.3 in SOC 2?",
+            "What does a sequence check add?",
+            "Who should investigate a difference between runs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.run-to-run-total.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.run-to-run-total.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.run-to-run-total.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.sequence-check",
+      "hash": "481b3f2cb2c3",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.sequence-check.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If documents are numbered in order, a missing number is a question waiting to be asked. You have shipping documents 201, 202, and 204. Where is 203?\n\nPerhaps it was voided. But perhaps goods left the building and the paperwork never reached billing. The customer has the goods, and nobody has asked them to pay. The numbers cannot tell you which it was. They only tell you exactly where to look.\n\nA repeated number is a question too: was something recorded twice? The value comes from the person who goes and finds out, not from the list of gaps.",
+          "followups": [
+            "What could a gap in check numbers mean?",
+            "Who should assign the document numbers?",
+            "Does a sequence check find wrong amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.sequence-check.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. used shipping documents 7001 to 7040 last week. Billing has invoices for all of them except 7018 and 7023.\n\nA clerk looks into both. Number 7018 was voided because of a torn label, and the voided copy is in the file, so nothing is wrong. Number 7023 went out on Thursday with $3,400 of goods, and its invoice was never created. Kodiak bills the customer that afternoon.\n\nThe same report showed two gaps that looked identical. One was harmless and the other was $3,400, and only following up both could tell them apart.",
+          "followups": [
+            "What if the voided copy could not be found?",
+            "Which total might also have caught the missing invoice?",
+            "How would this affect revenue at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.sequence-check.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers call at once when they are charged too much. They seldom call to say that they were never charged. So an unbilled shipment tends to stay unbilled: the goods are gone, the sale is missing from revenue, no one is asked to pay, and the shortage may first show up as unexplained missing inventory.\n\nThe same check on a company's own checks can point to one that was stolen from the back of the book. Both depend on follow-up. A gap report that is printed, initialed, and filed gives the feeling of control while the loss goes on.",
+          "followups": [
+            "What records link a shipment to its invoice?",
+            "Is a gap report an output that needs review?",
+            "How do run-to-run totals differ from sequence checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.sequence-check.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.sequence-check.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.sequence-check.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.sensitive-output",
+      "hash": "c50766c2c8a9",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.sensitive-output.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nothing is wrong with the payroll itself. The hours were right, and the pay was calculated correctly. The trouble starts when the finished report comes out of a machine in the hallway, where whoever is waiting for their own pages can read what everyone earns.\n\nOutput controls cover that last step: the right results still have to reach the right people and nobody else. A folder that only two people can open does this better than a promise to run to the printer quickly. The log adds a memory, so that if something leaks, the company can see who opened the report.",
+          "followups": [
+            "What else do output controls cover?",
+            "How should old payroll registers be destroyed?",
+            "Who should be on the distribution list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.sensitive-output.card-example.v1",
+          "preset": "card-example",
+          "text": "Every month, Grizzly Inc. emails a report to a group address with 40 people on it. The report lists customers' bank account numbers for automatic payments. The figures are complete and correct. But only two people in treasury use it, and nine of the 40 have moved to other jobs since the group was set up.\n\nGrizzly puts the report in a folder that only the two treasury staff can open, and the system records each time it is read. It also reviews the list whenever someone changes jobs. The report itself did not change by a single digit. What changed is who can see it.",
+          "followups": [
+            "How would Grizzly know if the old emails were misused?",
+            "Is this an example of least privilege?",
+            "Which control confirms that the report is accurate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.sensitive-output.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A payroll register holds names, pay, and often bank accounts. Once a coworker has read it, it cannot be unread. The harm falls on the employees: embarrassment, resentment over pay, or a stranger with enough details to try to redirect their wages.\n\nThe company is in a poor position too. With a shared printer there is no record of who saw the pages, so it cannot say how far the information went and must assume the worst. Accurate processing is no defense to the people whose details were lying in the tray. A restricted folder with a log would have answered every question.",
+          "followups": [
+            "What does an output log record?",
+            "How long should sensitive reports be kept?",
+            "Which other reports need this protection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.sensitive-output.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.sensitive-output.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.sensitive-output.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks",
+      "hash": "ec8f8efdd8a9",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bot is a program that does what a person would do at the keyboard: open this screen, copy that number, compare it with this one, move on to the next. It never gets tired or bored, which suits it to work that makes people tired and bored.\n\nWhat it cannot do is think. It will not notice that a rule makes no sense, and if a screen is redesigned overnight it will go on reading from the old spot. So the best tasks are the ones you could write down as a complete set of instructions, on systems that stay put.",
+          "followups": [
+            "What controls does a bot need?",
+            "What happens to items the bot cannot match?",
+            "When is changing the ERP better than adding a bot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. considers a bot for two jobs.\n\nThe first is comparing 3,000 bank transactions a month with the ledger. The rule is fixed: same amount, same reference number. The bot matches 2,850 and leaves 150 for a clerk. This job **suits** a bot.\n\nThe second is deciding which overdue customers will never pay. That depends on phone calls, news, and experience, and no fixed rule covers it. This one **does not**.\n\nSix months later the bank changes the layout of its file, and the bot starts reading dates as amounts. Even a well-chosen bot needs someone watching what it depends on.",
+          "followups": [
+            "How would Koala notice the misread dates?",
+            "Who should fix the bot's logic?",
+            "How much time could the bot save?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person doing a job badly makes a few mistakes and may stop to ask. A bot doing the same job badly makes the same mistake 3,000 times before breakfast.\n\nSo the state of the process matters more than the speed of the bot. If a company pays invoices without checking that the goods arrived, automating the payments only sends the money out faster. Companies that buy a bot to fix a broken process get a quicker version of the broken process, plus the cost of the bot. Mending the steps first, or simply removing one that adds nothing, often brings more benefit for less money.",
+          "followups": [
+            "What are cheaper ways to improve an AIS?",
+            "Can a bot remove the need for segregation of duties?",
+            "How does outsourcing compare with using a bot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.rpa-controls",
+      "hash": "0548f05649c2",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Treat the bot like a new assistant who does exactly what they are told. You would decide who may give the assistant instructions, look over the work now and then, and hand over only the keys the job needs.\n\nThose are the three controls. **Change management** means that nobody rewrites the bot's instructions without approval and testing. **Monitoring** means that someone checks what it produces, because it will never say, \"This looks strange.\" **Least privilege** means that its login opens only the screens it needs, so that a mistake, or a thief using that login, can do limited harm.",
+          "followups": [
+            "What should trigger a review of the bot?",
+            "Who should own the bot's login?",
+            "How often should its output be checked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a bot that posts routine monthly entries. A developer updates it and types $4,500 for the warehouse rent instead of $45,000. Nobody approves or tests the change, so **change management** failed. The bot posts the wrong figure for three months before anyone reads its output, so **monitoring** failed too.\n\nRent expense is understated by $40,500 × 3 = $121,500.\n\nOne control held. The bot's login can post those routine entries and do nothing else, so the damage stayed in one account and no cash moved. **Least privilege** did not prevent the mistake, but it kept it small.",
+          "followups": [
+            "What monitoring would have caught this in month one?",
+            "How should Polar correct the three entries?",
+            "Is the missing approval a design or operating problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People are divided into roles so that no one person can both record a bill and pay it. A bot can quietly undo that. If its login can match invoices **and** approve payments, then whoever can edit the bot, or knows its password, can do both, and the records will show only the bot's name.\n\nThe other danger is silence. When the bank or a supplier changes a file, the bot carries on with wrong results, and everyone assumes that it is working because it always has. Nobody may look until quarter-end, when there are thousands of entries to fix instead of one.",
+          "followups": [
+            "Which tasks suit a bot in the first place?",
+            "How do bots leave an audit trail?",
+            "What should happen when the bot finds an exception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.rpa-controls.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.rpa-controls.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.rpa-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility",
+      "hash": "d1b0c8c3cff8",
+      "answers": [
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bear's employees work for Bear. If a paycheck is short, they do not care whose computer calculated it: Bear owes them the difference. Outsourcing changes who does the arithmetic, not who owes the wages.\n\nThe two duties follow from that. Since Bear cannot watch the provider work, it reads an independent examiner's account of how the provider operates: the SOC report. And that report comes with conditions. It says, in effect, \"our controls work if you do your part,\" such as sending correct hours and checking the results. Those parts, the **complementary user entity controls**, are Bear's homework.",
+          "followups": [
+            "What kind of SOC report fits a payroll provider?",
+            "What are typical user entity controls for payroll?",
+            "What are the benefits of outsourcing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. outsources payroll and files away the provider's clean SOC report without reading it. On one page the report lists a control it assumes each customer performs: review the list of employees before every pay run.\n\nNobody at Grizzly does. A worker who quit in April stays on the list Grizzly sends, and the provider pays them $5,000 a month for three months, $15,000 in all.\n\nThe provider processed exactly what it was given, and its controls worked. The one that was missing belonged to Grizzly, and so does the loss.",
+          "followups": [
+            "Could the provider have caught this error?",
+            "How should Grizzly keep track of its assigned controls?",
+            "What input control would help at Grizzly's end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies outsource to save effort, and it is tempting to save the effort of checking as well. But the provider's controls and the customer's controls were designed as two halves. When one half is missing, the report's comfort does not hold, even though its opinion is clean.\n\nIf something then goes wrong, employees, tax authorities, and auditors all come to the employer. A payroll error is in Bear's wages expense, not the provider's. An auditor who finds that Bear never performed the listed controls cannot simply rely on the provider's report and will have to do more work, at Bear's expense.",
+          "followups": [
+            "How does Bear keep an eye on the provider over time?",
+            "Which controls does the SOC report leave to Bear?",
+            "How does this compare with using cloud software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility.card-example": 1,
+        "isc-enterprise-and-accounting-information-systems.outsourcing-responsibility.card-matters": 1
+      }
+    }
+  ]
+}

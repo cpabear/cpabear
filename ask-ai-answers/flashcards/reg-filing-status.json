@@ -1,0 +1,1556 @@
+{
+  "chapter": "reg-filing-status",
+  "cards": [
+    {
+      "question": "reg-filing-status.divorce-not-final",
+      "hash": "f71e3c4f5d8b",
+      "answers": [
+        {
+          "id": "reg-filing-status.divorce-not-final.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax law takes one photograph a year, on December 31, and asks a legal question: is this person married? How the couple feels about each other, or where they sleep, is not in the picture.\n\nAn interlocutory decree is a court saying \"almost.\" The judge has agreed to the divorce, but the marriage ends only when the decree becomes final. Until then the couple is married for the whole year, and each files jointly or separately. A decree of separate maintenance is different: the court has already separated them legally, so the photograph shows two unmarried people.",
+          "followups": [
+            "What if the divorce becomes final on December 31?",
+            "What happens if a marriage is annulled?",
+            "Can a separated spouse ever file as head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.divorce-not-final.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Kai have no children and have lived apart since May of Year 1. On October 10, a judge signs an interlocutory decree that becomes final on February 1, Year 2.\n\n- **Year 1:** they are still married on December 31, so they file one joint return or two separate ones. Neither may file as single.\n- **Year 2:** the divorce is final before year-end, so each is unmarried for the whole year, January included.\n\nHad the decree become final on December 30, Year 1, both would have been unmarried for all of Year 1.",
+          "followups": [
+            "Must both of them agree to file jointly?",
+            "Would a legal separation decree change Year 1?",
+            "Who is liable if they file jointly for Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.divorce-not-final.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who files as single while still married has filed a wrong return, and it usually errs in their favor. As a married person filing separately, they lose the student loan interest deduction and education credits, get half the SALT cap, and must itemize if their spouse does. The IRS puts those limits back and bills for the difference.\n\nThe couple can also miss a cheaper choice. They could still have filed jointly for that year, often for less tax than two separate returns, but only if they realize that the law still sees them as married.",
+          "followups": [
+            "What benefits does filing separately give up?",
+            "Can they switch to a joint return later?",
+            "How does annulment affect returns already filed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.divorce-not-final.card-plain": 1,
+        "reg-filing-status.divorce-not-final.card-example": 1,
+        "reg-filing-status.divorce-not-final.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.status-ranking",
+      "hash": "22db57a23799",
+      "answers": [
+        {
+          "id": "reg-filing-status.status-ranking.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Filing status decides how much income is taxed at the low rates before the higher ones begin, and how much is not taxed at all.\n\nA joint return has to hold two people's income, so it gets the most room. A surviving spouse raising a child keeps that room for a while. Head of household is in between: one adult, but a home with someone else in it. Single is the ordinary case for one person. Married filing separately is a joint return cut in half, with several benefits taken away as well, which is why it comes last.",
+          "followups": [
+            "Which benefits does a separate filer lose?",
+            "How do I test which status applies first?",
+            "Why is a surviving spouse tied with joint filers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.status-ranking.card-example.v1",
+          "preset": "card-example",
+          "text": "Take the same $70,000 of income under each status. Suppose the standard deduction is $32,000 on a joint return, $24,000 for a head of household, and $16,000 for single and separate filers.\n\n| Status | Taxable income |\n|---|---:|\n| Joint or surviving spouse | $38,000 |\n| Head of household | $46,000 |\n| Single | $54,000 |\n| Separate | $54,000 |\n\nThe brackets then widen the gap, since they follow the same order. Single and separate filers tie on this line, but the separate filer ranks lower: no student loan interest deduction, no education credits, and a smaller SALT cap.",
+          "followups": [
+            "Do capital loss limits differ by status too?",
+            "What if the separate filer's spouse itemizes?",
+            "Which statuses require a qualifying person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.status-ranking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing a status one step too low costs money every year, and nobody writes to tell you. With the 2026 amounts, an unmarried parent who files as single instead of head of household gives up $24,150 - $16,100 = $8,050 of standard deduction. In a 12% bracket that is $966, before counting the wider brackets.\n\nChoosing one step too high has the opposite result: a bill for the difference later, with interest. That is why a preparer tests the statuses from the top down and stops at the first one the facts support.",
+          "followups": [
+            "What are the head of household requirements?",
+            "When is filing separately worth it?",
+            "Is the standard deduction the same for surviving spouses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.status-ranking.card-plain": 1,
+        "reg-filing-status.status-ranking.card-example": 1,
+        "reg-filing-status.status-ranking.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.joint-return-liability",
+      "hash": "a78cbf3cb5e6",
+      "answers": [
+        {
+          "id": "reg-filing-status.joint-return-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Signing a joint return is like co-signing a loan. The lender does not care who spent the money; it can ask either signer for all of it.\n\nThe IRS stands in the lender's place. If one spouse left out income, the extra tax is not split in half or according to who earned what. Each spouse owes the whole amount, and the IRS collects from whichever one it can reach. Innocent spouse relief is the way out for a signer who truly did not know, but it has to be requested and shown. It is never automatic.",
+          "followups": [
+            "Does filing separately avoid this liability?",
+            "Can we change a joint return to separate returns?",
+            "Who signs the joint return if a spouse has died?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.joint-return-liability.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava teaches school. Ben runs a repair shop and leaves $40,000 of cash sales off their joint return. Two years later the IRS finds it and assesses $10,000 of additional tax. Ben has moved away and has nothing to collect.\n\nThe IRS may collect the full **$10,000** from Ava, not just $5,000. If Ava did not know about the missing sales, innocent spouse relief may remove some or all of it.\n\nHad they filed separate returns that year, the $10,000 would have been Ben's alone.",
+          "followups": [
+            "What would filing separately have cost them?",
+            "Would a later divorce protect Ava?",
+            "Can Ava switch to a separate return now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.joint-return-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The honest spouse often ends up paying, because a steady paycheck and a house are easier to collect from than a hidden cash business. Divorce does not help: a decree that makes one former spouse responsible for the couple's taxes binds the two of them, not the IRS. The one who pays is left to chase the other for the money.\n\nThat risk is the main reason some couples accept the higher tax of separate returns. Someone who has doubts about a spouse's books should raise them before signing, because a joint return generally cannot be undone after its due date.",
+          "followups": [
+            "How long can separate filers wait to go joint?",
+            "What does filing separately cost in lost credits?",
+            "Is there an exception for a deceased spouse's return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.joint-return-liability.card-plain": 1,
+        "reg-filing-status.joint-return-liability.card-example": 1,
+        "reg-filing-status.joint-return-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.nonresident-alien-spouse",
+      "hash": "b567de3993d2",
+      "answers": [
+        {
+          "id": "reg-filing-status.nonresident-alien-spouse.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A joint return puts both spouses fully inside the U.S. tax system. A nonresident alien is mostly outside it, so by default the couple cannot file one.\n\nThey can choose to bring the spouse inside. If they elect to treat that spouse as a U.S. resident, a joint return opens up, but the spouse's income from around the world comes onto it.\n\nWithout the election, the citizen files alone. For head of household, the law acts as if the foreign spouse were not there, so a citizen who keeps up a home for a child can use that better status.",
+          "followups": [
+            "Can the foreign spouse be the qualifying person?",
+            "What if the spouse was nonresident for only part of the year?",
+            "Who counts as a qualifying person here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.nonresident-alien-spouse.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira is a U.S. citizen in Chicago. Mira's spouse, Kai, lives in Spain and is a nonresident alien all year. Their daughter lives with Mira, who pays all the costs of the home. They make no election.\n\n- Mira files as **head of household**, because the daughter is a qualifying person and Kai is disregarded.\n- With no daughter or other qualifying person, Mira would file as **married filing separately**.\n- If they elected to treat Kai as a resident, they could file jointly, and Kai's Spanish salary would go on the return.",
+          "followups": [
+            "Is Mira still liable for Kai's tax if they file jointly?",
+            "What costs count as keeping up the home?",
+            "Does the daughter have to live with Mira all year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.nonresident-alien-spouse.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes are common, and they go in opposite directions. Some couples file jointly without making the election. That return is not valid, and the citizen's tax is refigured at the separate rates, with a standard deduction half as large.\n\nOthers see \"married\" and settle for filing separately when there is a child at home. They pay for the worst status when the middle one was theirs to use.\n\nThe election has a price of its own. If the foreign spouse earns well abroad, taxing that income here can cost more than the joint brackets save, so the couple should figure the tax both ways first.",
+          "followups": [
+            "How much better is head of household than separate?",
+            "Can a parent be the qualifying person instead?",
+            "Is a married citizen normally barred from head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.nonresident-alien-spouse.card-plain": 1,
+        "reg-filing-status.nonresident-alien-spouse.card-example": 1,
+        "reg-filing-status.nonresident-alien-spouse.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.remarriage-in-year-of-death",
+      "hash": "86d22be7c4eb",
+      "answers": [
+        {
+          "id": "reg-filing-status.remarriage-in-year-of-death.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A person can share a joint return with only one spouse for any year, and that spouse is the one they are married to on December 31. Hazel ended the year married to Rusty, so her place on a joint return is beside him.\n\nHer late husband still needs a final return for the months he was alive. He was married when he died, so he cannot be single, and he now has nobody to file with. The only status left is married filing separately.",
+          "followups": [
+            "Who files the late husband's final return?",
+            "What income goes on his final return?",
+            "May Hazel and Rusty file separately instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.remarriage-in-year-of-death.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley's spouse, Sam, dies on May 3, Year 1. Riley marries Morgan on October 12 of the same year.\n\n- Riley and Morgan may file jointly for Year 1, each reporting the full year.\n- Sam's final return covers January 1 through May 3 and is **married filing separately**.\n\nMove the wedding to January 5, Year 2, and the answer changes. Riley is unmarried on December 31, Year 1, so Riley may file a Year 1 joint return with Sam, and then a Year 2 joint return with Morgan.",
+          "followups": [
+            "Could Riley use qualifying surviving spouse for Year 2?",
+            "What if no executor has been appointed for Sam?",
+            "What if Riley and Morgan prefer separate returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.remarriage-in-year-of-death.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The late spouse's estate pays for the change. His income now goes on a return with the narrowest brackets and half of a joint standard deduction, so less passes to his heirs. The family often does not see it coming, because everyone has heard that the year of death is a joint return year.\n\nIt is also easy to file the wrong return. A survivor who joins with the late spouse after remarrying has filed a joint return the law does not allow, and three people's returns have to be redone: the survivor's, the new spouse's, and the final one.",
+          "followups": [
+            "When is a joint return with a deceased spouse allowed?",
+            "Who decides whether the decedent joins a joint return?",
+            "What income does a joint return include after a death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.remarriage-in-year-of-death.card-plain": 1,
+        "reg-filing-status.remarriage-in-year-of-death.card-example": 1,
+        "reg-filing-status.remarriage-in-year-of-death.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.surviving-spouse-years",
+      "hash": "abe5f56a9428",
+      "answers": [
+        {
+          "id": "reg-filing-status.surviving-spouse-years.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Losing a spouse should not mean losing the couple's tax rates overnight, so the law steps them down.\n\nFor the year of death, the couple is still treated as married, and one last joint return covers it. For the next two years, a survivor raising a dependent child files alone but keeps the joint brackets and standard deduction. After that, the survivor is an unmarried parent like any other, and head of household is the best status left.\n\nThe year of death is not one of the two years. They start on the following January 1.",
+          "followups": [
+            "What if the survivor remarries in Year 2?",
+            "Does the child have to live at home all year?",
+            "What if no joint return was filed in Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.surviving-spouse-years.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex's spouse dies on December 28, Year 1. Their dependent daughter, 10, lives with Alex, who pays all the household costs. Alex remarries in November of Year 3.\n\n- **Year 1:** a joint return with the late spouse, for the whole year.\n- **Year 2:** qualifying surviving spouse.\n- **Year 3:** Alex files with the new spouse, jointly or separately. The second year of surviving spouse status is lost, because Alex is married on December 31.\n\nWithout the wedding, Alex would have used surviving spouse status for Year 3 and head of household for Year 4.",
+          "followups": [
+            "What if the death had been on January 2, Year 2?",
+            "Does a stepchild count as the dependent child?",
+            "What if the daughter moved out in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.surviving-spouse-years.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A grieving parent who simply checks \"single\" in Year 2 gives up half the standard deduction. With the 2026 amounts, that is $16,100 in place of $32,200, so another $16,100 is taxed. In a 22% bracket it costs $3,542, and the narrower brackets add to that.\n\nThe mistake at the other end costs money too. Using the status in Year 4 understates the tax, and a bill for the gap follows. A survivor who knows the schedule can also raise their withholding before the joint rates run out.",
+          "followups": [
+            "What are all the requirements for surviving spouse status?",
+            "How much of the home's cost must the survivor pay?",
+            "What happens in Year 4 with no qualifying person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.surviving-spouse-years.card-plain": 1,
+        "reg-filing-status.surviving-spouse-years.card-example": 1,
+        "reg-filing-status.surviving-spouse-years.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.widowed-no-children",
+      "hash": "b337d191331e",
+      "answers": [
+        {
+          "id": "reg-filing-status.widowed-no-children.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Qualifying surviving spouse\" sounds like a status for anyone whose spouse has died. It is not. It exists to help a survivor who is raising a child, and the word \"qualifying\" carries that condition.\n\nWith no child at home, the law goes straight from one step to the next: a joint return for the year of death, then single. The survivor might still be a head of household, but only by keeping up a home for another qualifying person, such as a dependent parent.",
+          "followups": [
+            "Would a dependent parent help here?",
+            "Does a grandchild count for surviving spouse status?",
+            "How long must a child live at home to qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.widowed-no-children.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan's spouse died in Year 1, and Morgan has no children and has not remarried. All through Year 2, a dependent niece, 9, lives with Morgan, who pays all the costs of the home.\n\nA niece is not a child or stepchild, so Morgan is **not** a qualifying surviving spouse. But a niece can be a qualifying person for head of household, so Morgan files as **head of household** for Year 2.\n\nIf the niece lived elsewhere, Morgan would have no qualifying person and would file as **single**.",
+          "followups": [
+            "Why is a niece a qualifying child for Morgan?",
+            "What if the niece had lived there seven months?",
+            "What was Morgan's status for Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.widowed-no-children.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taxes go up in the first full year alone, and it catches people out. The survivor's pension and investment income may barely change, but they now go through brackets half as wide, with half the standard deduction. Withholding that was right for a couple is too low for one person, and April brings a balance due.\n\nA survivor who claims the better status because the name seems to fit only puts that bill off. Knowing that single applies from the start lets them adjust their withholding in time.",
+          "followups": [
+            "Which year is the last for a joint return?",
+            "How does head of household compare with single?",
+            "What must a home include for surviving spouse status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.widowed-no-children.card-plain": 1,
+        "reg-filing-status.widowed-no-children.card-example": 1,
+        "reg-filing-status.widowed-no-children.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.qss-vs-hoh-person",
+      "hash": "105096b3c759",
+      "answers": [
+        {
+          "id": "reg-filing-status.qss-vs-hoh-person.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two statuses answer different needs. Surviving spouse status continues the benefits of a marriage for the sake of the family's child, so only a child or stepchild will do, and that child must live in the home the whole year.\n\nHead of household helps anyone carrying a home for a relative. The list is longer (children, grandchildren, nieces, parents, and other dependent relatives), and half a year is enough. A dependent parent does not even have to live there.\n\nIn short, the better benefit has the narrower door. Someone who does not fit through it may still fit through the other.",
+          "followups": [
+            "Does a foster child count for surviving spouse status?",
+            "Do months away at college break the full-year rule?",
+            "Must a qualifying child be my dependent for head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qss-vs-hoh-person.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava's spouse died in Year 1. In Year 2, a dependent grandson, 6, lives with Ava all year, and Ava pays every household cost.\n\nA grandson is neither a child nor a stepchild, so Ava cannot be a qualifying surviving spouse, even though he lived there all year. He does meet the tests for a qualifying child, though, so Ava files as **head of household**.\n\nNow suppose it were Ava's own dependent son. Living at home all year, he would make Ava a **qualifying surviving spouse**. If he moved out for good on September 1, eight months would be enough only for head of household.",
+          "followups": [
+            "Why is a grandson a qualifying child?",
+            "What if a dependent parent lived with Ava?",
+            "How many years could surviving spouse status last?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qss-vs-hoh-person.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A widowed person caring for a mother or a niece may claim surviving spouse status because someone depends on them. The claim fails, and the tax is refigured at the higher head of household rates.\n\nThe quieter loss runs the other way. A survivor learns that a grandchild does not count, gives up, and files as single, never noticing that the same grandchild opens head of household. With the 2026 amounts, that gives up $8,050 of standard deduction each year. Failing one test should send you to the next status, not to the bottom of the list.",
+          "followups": [
+            "Which dependents never support head of household?",
+            "What share of home costs must I pay?",
+            "What order should I test the statuses in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.qss-vs-hoh-person.card-plain": 1,
+        "reg-filing-status.qss-vs-hoh-person.card-example": 1,
+        "reg-filing-status.qss-vs-hoh-person.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.hoh-requirements",
+      "hash": "3ee1679b860a",
+      "answers": [
+        {
+          "id": "reg-filing-status.hoh-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Head of household is for one adult who carries a home that someone else depends on. The three requirements check exactly that. Are you on your own? Are you the one mainly paying for the home? Is there a family member you are doing it for?\n\nSuch a person has one income stretched over a household, so the law gives more room than a single person gets, though less than a couple. The exception for parents recognizes that many adult children pay for a mother's or father's apartment, not a spare bedroom.",
+          "followups": [
+            "Who counts as a qualifying person?",
+            "When is a married person considered unmarried?",
+            "Which costs count as keeping up a home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.hoh-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana is unmarried and has a 10-year-old son who lives at home all year. Keeping up the home costs $30,000. Dana pays $14,000, and the boy's grandparents, who live in another city, pay the other $16,000.\n\nTwo requirements are met: Dana is unmarried, and a qualifying person lives there. The middle one fails. Half of the cost is $15,000, and $14,000 is less, so Dana files as **single**, although the boy can still be Dana's dependent.\n\nWith $15,500 of the cost, Dana would be a head of household.",
+          "followups": [
+            "Does buying the son's clothes count toward the cost?",
+            "Could the grandparents claim the boy instead?",
+            "What if Dana were married but separated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.hoh-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An unmarried parent who files as single pays more than the law asks, every year. One who claims the status without meeting all three requirements pays later: the IRS refigures the tax as single and adds interest.\n\nPreparers answer for it as well. A paid preparer has to ask about marital status, home costs, and who lived where, and keep a record of the answers, or owe a penalty for each failure. \"My client said so\" is not enough when the answers do not fit together.",
+          "followups": [
+            "What proves that a child lived with me?",
+            "Does a dependent friend count as a qualifying person?",
+            "Is a qualifying child always my dependent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.hoh-requirements.card-plain": 1,
+        "reg-filing-status.hoh-requirements.card-example": 1,
+        "reg-filing-status.hoh-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.hoh-parent-elsewhere",
+      "hash": "4756d95207f1",
+      "answers": [
+        {
+          "id": "reg-filing-status.hoh-parent-elsewhere.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually the law wants to see the taxpayer and the qualifying person under one roof, because the status is about sharing a home. Parents are the exception. An older parent often stays in their own apartment or moves to a care home while a son or daughter pays the bills, and the child is carrying a household either way.\n\nSo the question moves to the parent's home: do you pay more than half of what it costs to run? The parent must also be your dependent. Paying for the apartment of someone who does not need your support is not enough.",
+          "followups": [
+            "What makes my father a dependent?",
+            "Which costs of the apartment count?",
+            "What if my siblings share the rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.hoh-parent-elsewhere.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley is unmarried and lives alone. Riley's mother rents an apartment across town that costs $20,000 a year for rent, utilities, and food. Riley pays $12,000 of it, and the mother is Riley's dependent.\n\n$12,000 is more than half of $20,000, so Riley files as **head of household**, though they never share a home.\n\nNow put Riley's dependent aunt in the same apartment, with the same bills. She may still be a dependent, but any relative other than a parent has to live with the taxpayer. Riley would file as **single**.",
+          "followups": [
+            "Why can the aunt be a dependent but not qualify?",
+            "What if Riley paid only $9,000?",
+            "Does the mother's Social Security affect this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.hoh-parent-elsewhere.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adult children who support a parent from a distance tend to file as single, because \"household\" sounds like the place where they live. With the 2026 amounts, that gives up $8,050 of standard deduction, worth $1,771 a year in a 22% bracket, to someone already paying two sets of bills.\n\nThere is a trap on the other side too. If the parent has a taxable pension above the gross income limit, the parent is not a dependent and the status fails, however much of the rent was paid. The parent's income has to be checked before the bills are added up.",
+          "followups": [
+            "How much income can a dependent parent have?",
+            "Does nontaxable Social Security count against my father?",
+            "What records show that I paid more than half?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.hoh-parent-elsewhere.card-plain": 1,
+        "reg-filing-status.hoh-parent-elsewhere.card-example": 1,
+        "reg-filing-status.hoh-parent-elsewhere.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.hoh-unrelated-dependent",
+      "hash": "1155de840d5a",
+      "answers": [
+        {
+          "id": "reg-filing-status.hoh-unrelated-dependent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate questions are being asked, and they have different answers.\n\n\"Whom may I claim as a dependent?\" is generous. Anyone who lives with you all year as a member of your household can qualify, related or not, if you support them and they have little income.\n\n\"Whom does head of household count?\" is strict. It wants a family member. A partner can pass the first question and fail the second, and then the taxpayer has a dependent, and the credit that goes with one, but still files as single.",
+          "followups": [
+            "What credit does an unrelated dependent bring?",
+            "Would marrying my partner change the answer?",
+            "Which relatives count for head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.hoh-unrelated-dependent.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben is unmarried. An old friend, Kai, has no income and lived in Ben's home all year, and Ben paid for everything.\n\nKai lived there the whole year as a member of the household, has no gross income, and gets all support from Ben, so Kai is Ben's dependent. Ben may claim the $500 credit for other dependents. Ben still files as **single**, because they are not related.\n\nHad it been Ben's sister in the same position, Ben could have filed as **head of household**.",
+          "followups": [
+            "What if Kai had moved in on March 1?",
+            "How much could Kai earn and still qualify?",
+            "What if Ben's sister lived in her own apartment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.hoh-unrelated-dependent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is natural to think that a dependent at home makes you the head of a household, and couples who live together make this mistake often. The return then has a standard deduction and brackets meant for someone else. When the IRS asks how the dependent is related, the taxpayer has to pay back the difference.\n\nGiving up too much is a mistake as well. The partner may still be a dependent, which is worth a $500 credit. The right return takes the credit and files as single.",
+          "followups": [
+            "What tests must my partner pass as a dependent?",
+            "Does my partner's child count as my qualifying child?",
+            "What other statuses need a related person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.hoh-unrelated-dependent.card-plain": 1,
+        "reg-filing-status.hoh-unrelated-dependent.card-example": 1,
+        "reg-filing-status.hoh-unrelated-dependent.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.cost-of-keeping-up-home",
+      "hash": "6668439ba313",
+      "answers": [
+        {
+          "id": "reg-filing-status.cost-of-keeping-up-home.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is what it costs to keep the house running: the roof, the lights, the repairs, and what goes on the kitchen table. Those costs exist because there is a home.\n\nClothes, tuition, doctor visits, and vacations follow a person wherever they live, so they say nothing about who is carrying the home.\n\nDo not confuse this list with the one for the support test, which decides whether somebody is a dependent. That test asks what it took to look after the person, so clothing, education, and medical care do count there.",
+          "followups": [
+            "What counts toward the support test?",
+            "Do property taxes and insurance count?",
+            "How do I work out my share of the cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.cost-of-keeping-up-home.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira is unmarried and lives with her young daughter. The year's costs are $15,000 of rent, $3,000 of utilities, and $6,000 of food at home. Mira pays the rent. A grandparent who lives elsewhere pays the utilities and food, and another $8,000 for the girl's clothing and medical care.\n\nThe cost of keeping up the home is $15,000 + $3,000 + $6,000 = $24,000. Mira's $15,000 is more than half, so she passes.\n\nIf the $8,000 were wrongly added, the total would be $32,000, and Mira would seem to fall short of half.",
+          "followups": [
+            "Does the $8,000 count toward the girl's support?",
+            "What if Mira paid a mortgage instead of rent?",
+            "Which other head of household tests must Mira meet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.cost-of-keeping-up-home.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The status turns on one fraction, so a wrong item on either side can flip it.\n\nSuppose a parent pays $12,000 of a home's $25,000 of costs, which is 48%, and also pays $6,000 of private school tuition. Counting the tuition makes it look like $18,000 of $31,000, or 58%, and the parent files as head of household. The correct share is below half, so the status is denied.\n\nRent receipts and utility bills are what prove the fraction, so they are worth keeping.",
+          "followups": [
+            "What happens if two people each pay exactly half?",
+            "Does food from restaurants count?",
+            "Does this test also apply to surviving spouses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.cost-of-keeping-up-home.card-plain": 1,
+        "reg-filing-status.cost-of-keeping-up-home.card-example": 1,
+        "reg-filing-status.cost-of-keeping-up-home.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.considered-unmarried",
+      "hash": "86878388fc2e",
+      "answers": [
+        {
+          "id": "reg-filing-status.considered-unmarried.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some married people are raising a child entirely on their own, and the law lets them file as if they were unmarried. But it wants proof that the couple really lives apart, and the proof is simple: the spouse must be out of the home for the whole second half of the year.\n\nThis spouse left on July 20, so they lived there for part of July. That breaks the six months, and no amount of time apart afterward repairs it for this year. If the spouse stays away, next year can qualify.",
+          "followups": [
+            "What are the other conditions for considered unmarried?",
+            "What if the spouse had left on June 30?",
+            "Does the other spouse also get head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.considered-unmarried.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex and Sam are married. Sam moves out on June 15. Alex files a separate return and pays all the costs of the home, where their dependent son lives all year. Sam was gone from July through December, so Alex is considered unmarried and files as **head of household**.\n\nNow suppose Sam moved back in for two weeks in November to try again, then left. Sam lived in the home during the last six months, so Alex loses the status for the year. Alex must file as **married filing separately**, or jointly if Sam agrees.",
+          "followups": [
+            "Can Sam file as head of household too?",
+            "What if Alex released the claim to the son?",
+            "What does Alex lose by filing separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.considered-unmarried.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nineteen days in July decide which rates a parent pays for the whole year. Failing the test leaves the parent on a separate return: narrower brackets, a smaller standard deduction, half of the SALT cap, and no student loan interest deduction. The same last six months also decide whether a separate filer may claim the earned income credit, so a low-paid parent can lose a refund as well.\n\nA parent who claims the status anyway will be asked for evidence of when the spouse left. A lease or utility bill at the spouse's new address, dated before July, goes a long way.",
+          "followups": [
+            "Which credits return after six months apart?",
+            "Would a legal separation in August help?",
+            "Can the couple still choose a joint return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.considered-unmarried.card-plain": 1,
+        "reg-filing-status.considered-unmarried.card-example": 1,
+        "reg-filing-status.considered-unmarried.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.reasons-to-file-separately",
+      "hash": "18635a05112e",
+      "answers": [
+        {
+          "id": "reg-filing-status.reasons-to-file-separately.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A joint return is usually cheaper, so a couple needs a reason to give it up. There are two good ones.\n\nThe first is about risk. On a joint return, each spouse answers for all of the tax, including tax on income the other one hid. Separate returns keep each person's problems on their own return.\n\nThe second is arithmetic. Medical costs help only above 7.5% of AGI. Measured against one spouse's smaller income, that hurdle is lower, so more of the bills get over it.",
+          "followups": [
+            "What do couples give up by filing separately?",
+            "Can they switch to joint later?",
+            "Must both spouses itemize on separate returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.reasons-to-file-separately.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava has AGI of $40,000 and $9,000 of medical bills. Kai has AGI of $100,000 and no medical bills.\n\n- **Jointly**, the floor is 7.5% × $140,000 = $10,500. None of the $9,000 is deductible.\n- **Separately**, Ava's floor is 7.5% × $40,000 = $3,000, so $6,000 is deductible.\n\nThat does not settle the matter. If Ava itemizes, Kai must itemize too and loses the standard deduction, and both face narrower brackets. They should figure the total tax both ways before choosing.",
+          "followups": [
+            "How does itemizing by one spouse affect the other?",
+            "Which credits would Ava and Kai lose?",
+            "What if both spouses had large medical bills?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.reasons-to-file-separately.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A spouse who suspects that the other is hiding income has a real choice to make. Signing jointly can leave them owing tax on money they never saw. Filing separately costs more in most years, and that extra cost buys protection.\n\nWith medical bills, the danger is stopping halfway. The deduction gained is easy to see. The lost credits, the second spouse's lost standard deduction, and the narrower brackets are not, and together they can cost more. A preparer who compares only one line can talk a couple into paying more tax.",
+          "followups": [
+            "What is innocent spouse relief?",
+            "How does filing separately change the SALT cap?",
+            "How long do we have to change our minds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.reasons-to-file-separately.card-plain": 1,
+        "reg-filing-status.reasons-to-file-separately.card-example": 1,
+        "reg-filing-status.reasons-to-file-separately.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.mfs-lost-credits",
+      "hash": "599d47209421",
+      "answers": [
+        {
+          "id": "reg-filing-status.mfs-lost-credits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A married person who files separately normally loses these three credits. Otherwise, a couple living together could split their returns so that one of them looked like a low earner with a child to support.\n\nWhen spouses really have parted, that worry goes away. So a spouse who is legally separated, or who has lived apart from the other for the last six months of the year, may still claim them.\n\n\"Allowed\" means only that filing separately no longer blocks the credit. The person still has to meet each credit's own rules. Education credits stay closed to separate filers either way.",
+          "followups": [
+            "What else does a separate filer give up?",
+            "Could a separated parent be head of household instead?",
+            "Do the six months have to be July through December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.mfs-lost-credits.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan is married, files separately, and has lived apart from their spouse since March. Jordan and a 5-year-old daughter live with Jordan's parents, who pay most of the costs of the home, so Jordan cannot be a head of household. Jordan's wages are low.\n\nLiving apart for the last six months means the separate return does **not** block the earned income credit, so Jordan may claim it if its other rules are met. Jordan also paid college tuition that year, but the education credits remain unavailable.\n\nHad the spouse moved out in September, the earned income credit would be gone too.",
+          "followups": [
+            "What if Jordan paid most of the home's costs?",
+            "What if they were legally separated in October?",
+            "Would a joint return bring back every credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.mfs-lost-credits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A separated parent on low wages may have no way to get the other spouse's signature on a joint return. Told that \"separate filers get no earned income credit,\" that parent can walk away from a refund that may be worth more than a month's pay. The exception was written for exactly this person.\n\nA couple who still share a home and file separately cannot use it. If one of them claims the credit anyway, it has to be repaid, often after it has been spent. So the first question for any separate filer with a child is when the two last lived together.",
+          "followups": [
+            "What proves that spouses lived apart?",
+            "Is the child tax credit lost as well?",
+            "What test makes a married parent considered unmarried?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.mfs-lost-credits.card-plain": 1,
+        "reg-filing-status.mfs-lost-credits.card-example": 1,
+        "reg-filing-status.mfs-lost-credits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.mfs-itemizing",
+      "hash": "be2c757117ca",
+      "answers": [
+        {
+          "id": "reg-filing-status.mfs-itemizing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every taxpayer gets a choice: list actual deductions, or take the flat standard amount. A couple filing separately could try to have both, by loading all the big deductions onto one return and taking the flat amount on the other.\n\nThe law closes that door by making them choose the same method. Once one spouse itemizes, the other must itemize too, even if their list is almost empty. The second spouse here really spent only $2,000 on deductible things, so $2,000 is all they get.",
+          "followups": [
+            "What if neither spouse itemizes?",
+            "Can the couple switch to a joint return instead?",
+            "Who else cannot take the standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.mfs-itemizing.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Dana file separate returns. Suppose the standard deduction for a separate filer is $16,000. Ben has $20,000 of itemized deductions and Dana has $5,000.\n\n- **Ben itemizes:** Dana must too. Together they deduct $20,000 + $5,000 = $25,000.\n- **Neither itemizes:** they deduct 2 × $16,000 = $32,000.\n\nItemizing gains Ben $4,000 and costs Dana $11,000. Looking at Ben's return alone, itemizing seems right. Looking at both, they are better off by $7,000 if Ben takes the standard deduction.",
+          "followups": [
+            "What if Dana had $15,000 of itemized deductions?",
+            "What would they deduct on a joint return?",
+            "What if they do not agree on the method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.mfs-itemizing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Separated couples often use two preparers who never talk to each other. One spouse itemizes, the other takes the standard deduction, and both returns look fine alone. When the IRS compares them, the second spouse's standard deduction is taken away.\n\nWith the 2026 amount, a spouse with $2,000 of real deductions goes from $16,100 to $2,000. Another $14,100 is taxed, which costs $3,102 in a 22% bracket, and the spouse who pays is not the one whose choice caused it. \"Is your spouse itemizing?\" is the question to ask first.",
+          "followups": [
+            "Does this rule apply if I am head of household?",
+            "When does filing separately still make sense?",
+            "What other limits are cut in half for separate filers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.mfs-itemizing.card-plain": 1,
+        "reg-filing-status.mfs-itemizing.card-example": 1,
+        "reg-filing-status.mfs-itemizing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.separate-to-joint-switch",
+      "hash": "21c02d770d99",
+      "answers": [
+        {
+          "id": "reg-filing-status.separate-to-joint-switch.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It helps to see which way the promise runs. By signing a joint return, each spouse agrees to answer for all of the tax. The IRS is glad to accept that promise late, so a couple who filed separately has three years to join.\n\nGoing back would let a spouse withdraw the promise after seeing how things turned out. So that door shuts on the due date. Someone acting for a spouse who has died gets a little longer, because the survivor may have filed jointly before anyone was in charge of the estate.",
+          "followups": [
+            "What closes the three-year window early?",
+            "How long does a decedent's representative have?",
+            "Do extensions lengthen either deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.separate-to-joint-switch.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley and Sam extend their Year 1 returns and file separately in October of Year 2. The original due date was April 15, Year 2. They have until **April 15, Year 5** to replace the separate returns with a joint one. The extension to October does not add six months.\n\nSuppose instead they had filed jointly on March 1, Year 2, and Sam had second thoughts. They could change to separate returns only through **April 15, Year 2**. On April 16, the joint return, and each spouse's liability for all of its tax, stays.",
+          "followups": [
+            "Why might Riley and Sam want to switch to joint?",
+            "What if Sam petitions the Tax Court for Year 1?",
+            "Could Sam ask for innocent spouse relief instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.separate-to-joint-switch.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a couple who filed separately without running the numbers, the window is money on the table. Credits and deductions lost to separate filing can come back as a refund, but once three years pass, or one of them petitions the Tax Court for that year, it is gone.\n\nThe other direction has no such rescue. A spouse who learns in June that the other left income off a joint return cannot undo the signature. They owe the tax along with the other spouse, and their only hope is innocent spouse relief. The choice to be careful about is the joint one.",
+          "followups": [
+            "Which benefits come back on a joint return?",
+            "What does joint and several liability mean?",
+            "Who has to agree to the switch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.separate-to-joint-switch.card-plain": 1,
+        "reg-filing-status.separate-to-joint-switch.card-example": 1,
+        "reg-filing-status.separate-to-joint-switch.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.rules-for-every-dependent",
+      "hash": "cfc6b852417a",
+      "answers": [
+        {
+          "id": "reg-filing-status.rules-for-every-dependent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before asking whether someone is your child or relative, or how much you paid for them, there are three doors to get through.\n\nSomeone who files a joint return is part of a couple of their own, so they are normally not your dependent. If the couple filed only to get back tax withheld from their pay, that is harmless and does not count.\n\nThe person needs a tie to the United States, Canada, or Mexico. And there are no chains: if someone else can claim you, you cannot claim anyone yourself.",
+          "followups": [
+            "What tests come after these three rules?",
+            "Can my dependent file their own return?",
+            "What does claiming a dependent actually get me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.rules-for-every-dependent.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira's daughter, 18, married in June and lives with her husband in Mira's home. Mira pays most of the daughter's support. The young couple earned small wages and owe no tax, and they file a joint return only to get their withholding back.\n\nThat joint return does not stand in the way, so the daughter can still be Mira's dependent.\n\nNow suppose the husband earned $60,000 and the couple filed jointly to use the wider brackets. The return does more than claim a refund, so Mira **cannot** claim the daughter, even if nothing else changed.",
+          "followups": [
+            "Could the daughter make Mira a head of household?",
+            "What if the young couple filed separate returns?",
+            "Which age test applies to the daughter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.rules-for-every-dependent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Failing any one of the three undoes everything built on the dependent at once: head of household status, the child tax credit, and the $500 credit for other dependents.\n\nIt surprises two groups. Parents of a newly married student may lose thousands because the couple filed jointly to save a few hundred dollars, when nobody compared the two. And people who send money every month to parents abroad often assume that support is enough. A parent who is not a U.S. citizen or national, and not a resident of the United States, Canada, or Mexico, is not a dependent, however large the checks.",
+          "followups": [
+            "Can a couple file separately so parents can claim one?",
+            "What support test applies to a parent?",
+            "Is there still a deduction for each dependent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.rules-for-every-dependent.card-plain": 1,
+        "reg-filing-status.rules-for-every-dependent.card-example": 1,
+        "reg-filing-status.rules-for-every-dependent.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.cares-tests",
+      "hash": "1600b1e64287",
+      "answers": [
+        {
+          "id": "reg-filing-status.cares-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A qualifying child is a young member of your family who shares your home and does not pay their own way. Each letter checks one part of that sentence.\n\nThe surprise is the E. How much the child earns does not matter. What matters is the S: how much of their own support they paid for. A teenager who makes $15,000 and saves it has not supported themselves at all.\n\nNotice too that the S looks at the child's share, not yours. You do not have to prove that you paid more than half.",
+          "followups": [
+            "What counts as the child's own support?",
+            "Does time away at college break the residency test?",
+            "What if the child fails one of the tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.cares-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben's younger sister, 16, has lived with Ben all year. She earned $12,000 acting in commercials and put every dollar in the bank.\n\n- **Close relative:** a sibling counts.\n- **Age:** she is under 19 and younger than Ben.\n- **Residency:** she lived there all year.\n- **Exempt:** the $12,000 is ignored.\n- **Support:** she spent none of it on herself, so she did not provide more than half.\n\nShe is Ben's **qualifying child**. If she were 20 and not a student, she would fail the age test. As a qualifying relative, her $12,000 of income would then be too high.",
+          "followups": [
+            "What if she had spent the $12,000 on her support?",
+            "Can Ben file as head of household?",
+            "What if their parents also wanted to claim her?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.cares-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Parents often drop a teenager from their return the year the child gets a good job, thinking there is an income limit. There is none for a qualifying child, and giving up the claim can cost the child tax credit, the earned income credit, and head of household status together.\n\nThe opposite mistake is to keep claiming a 20-year-old who has left school because they still live at home. Age ends that claim, whatever the parent still pays for. Each test closes the door by itself, so all five need checking every year.",
+          "followups": [
+            "What is the age limit for a student?",
+            "Can a grown child still be a dependent another way?",
+            "What happens when two people claim the same child?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.cares-tests.card-plain": 1,
+        "reg-filing-status.cares-tests.card-example": 1,
+        "reg-filing-status.cares-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.qualifying-child-age",
+      "hash": "cfe04b5736a6",
+      "answers": [
+        {
+          "id": "reg-filing-status.qualifying-child-age.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law has to pick a birthday when childhood ends for tax purposes. It picked the 19th, and moved it to the 24th for full-time students, since they usually still lean on their parents.\n\nThe child's age is read once, on December 31. Someone who turns 19 that day is 19 for the whole year.\n\n\"Younger than the taxpayer\" stops a younger brother or sister from claiming an older one as a child. A person who is permanently and totally disabled may never be able to support themselves, so for them age stops mattering.",
+          "followups": [
+            "What if my child is 24 and still in school?",
+            "Can a grown child qualify another way?",
+            "Must a disabled child live with me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qualifying-child-age.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava's daughter turns 19 on December 30, Year 1. She lives at home and works part time.\n\nIf she is not a student, she fails the age test for Year 1. She was 18 for almost the whole year, but only her age at year-end counts.\n\nIf she is a full-time student, she passes, because she is under 24. She can keep passing while she stays in school full time, through the year she turns 23. In the year she turns 24, she fails, even if her birthday is December 31.",
+          "followups": [
+            "Could she be a qualifying relative after failing?",
+            "Does her part-time pay matter?",
+            "What if she drops out of college in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qualifying-child-age.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a child ages out, several benefits can end in the same year. An unmarried parent may lose head of household status along with the credits, and withholding set up when the child was 18 is suddenly too low. The first sign is often a balance due in April.\n\nParents of students lose in the other direction by stopping too soon. A 21-year-old away at college full time is still inside the limit, and time away at school counts as time at home. Dropping the claim at 19 can give up several years of benefits.",
+          "followups": [
+            "Which benefits depend on a qualifying child?",
+            "What if the student has a large scholarship?",
+            "Does a gap year change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.qualifying-child-age.card-plain": 1,
+        "reg-filing-status.qualifying-child-age.card-example": 1,
+        "reg-filing-status.qualifying-child-age.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.qualifying-child-relationship",
+      "hash": "7780b2310c54",
+      "answers": [
+        {
+          "id": "reg-filing-status.qualifying-child-relationship.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Child\" is wider here than a son or daughter. Many children are raised by a grandparent, an aunt, or an older brother, and the law gives those caregivers the same tax treatment as parents.\n\nPicture your family tree. Your own children, your brothers and sisters, and everyone who descends from any of them are in. That brings in grandchildren, nieces, and nephews. Cousins are out, because they descend from an aunt or uncle. So is anyone above you, such as a parent. A partner's child is out too, unless you marry and the child becomes your stepchild.",
+          "followups": [
+            "Could a cousin be a dependent some other way?",
+            "What are the other tests for a qualifying child?",
+            "Can an older sibling be my qualifying child?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qualifying-child-relationship.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, 30, takes in two children for the whole year and pays for everything. One is a niece, 10, the daughter of Sam's sister. The other is a cousin's son, 12.\n\nThe niece descends from Sam's sibling, so she passes the relationship test and is Sam's **qualifying child**.\n\nThe cousin's son does not descend from a child or sibling of Sam's, so he is not. He can be a dependent only as a **qualifying relative**, as someone who lived in the household all year. Then Sam has to meet two more tests: the boy's gross income must be low, and Sam must provide more than half of his support.",
+          "followups": [
+            "Can the niece make Sam a head of household?",
+            "What if the niece's mother also claims her?",
+            "What if the cousin's son moved in during March?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qualifying-child-relationship.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A grandmother raising a grandchild on a small income may be owed the earned income credit, the child tax credit, and head of household rates. If she thinks those belong only to parents, she gives up all three, in a household that can least afford it.\n\nThe wrong claims tend to involve people who live together without marrying. A partner's child may call the taxpayer Dad, but without a marriage or an adoption the child is not on the list. The credits come back out of the return, however much of the child's support the taxpayer paid.",
+          "followups": [
+            "What if the child's parents live there too?",
+            "Does a foster child count?",
+            "Can my partner's child be a qualifying relative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.qualifying-child-relationship.card-plain": 1,
+        "reg-filing-status.qualifying-child-relationship.card-example": 1,
+        "reg-filing-status.qualifying-child-relationship.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.tiebreaker-rules",
+      "hash": "a917cf18c183",
+      "answers": [
+        {
+          "id": "reg-filing-status.tiebreaker-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A child can be used on only one return, so when two people qualify, the law needs an order.\n\nParents come first. The mother here has less income than the grandmother, but income is never compared, because one is a parent and the other is not. Between two parents, time with the child decides, and income only breaks an exact tie.\n\nThe mother may still step aside. Then the grandmother can claim the child, but only because her AGI is higher. That condition keeps a family from passing the child to whichever relative would collect the largest credit.",
+          "followups": [
+            "Which benefits go to the person who wins?",
+            "What if the grandmother's AGI were lower?",
+            "How does this work for divorced parents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.tiebreaker-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan and Alex are not married. They and their son live together from January through August. Then Alex moves out, and the boy stays with Jordan. Jordan's AGI is $35,000 and Alex's is $90,000.\n\nThe boy lived with each of them for more than half the year, so either could claim him. Both are parents, so time decides: twelve months with Jordan against eight with Alex. **Jordan wins**, despite the lower income.\n\nHad the three lived together all year, the time would be equal, and **Alex** would win with the higher AGI.",
+          "followups": [
+            "Can Jordan release the claim to Alex?",
+            "What if a grandparent lived there too?",
+            "Would Jordan qualify as head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.tiebreaker-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When two returns list the same child, one of them is going to be corrected. The grandmother would lose the child tax credit and head of household status, owe the difference with interest, and find herself in a dispute with the child's mother that one conversation would have prevented.\n\nThe rules also leave the family a choice. If the mother does not claim the child, the grandmother may, since $70,000 is more than $30,000. Families who know this can settle who claims the child before anyone files, and not after two notices arrive.",
+          "followups": [
+            "Can both of them split the benefits?",
+            "What tests must the grandmother meet first?",
+            "What if both parents live in the home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.tiebreaker-rules.card-plain": 1,
+        "reg-filing-status.tiebreaker-rules.card-example": 1,
+        "reg-filing-status.tiebreaker-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.form-8332-release",
+      "hash": "34372689ab5a",
+      "answers": [
+        {
+          "id": "reg-filing-status.form-8332-release.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After parents part, the tax benefits of a child do not all travel together. Some follow the child's bed, and one can be signed away.\n\nHead of household status, the earned income credit, and the credit for child care exist because someone is running a home with the child in it and paying for care in order to work. That is the custodial parent, whatever the two of them agree.\n\nThe child tax credit is tied to the claim for the child as a dependent, and Form 8332 hands that claim over. One signature moves one benefit, not the whole set.",
+          "followups": [
+            "How is the custodial parent decided?",
+            "Can the noncustodial parent ever be head of household?",
+            "Does the release change the child's status for me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.form-8332-release.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Ben are divorced. Their daughter spent 230 nights of Year 1 with Dana and 135 with Ben, so Dana is the custodial parent. Dana pays all the costs of the home and signs Form 8332 for Year 1.\n\n- **Ben** claims the child tax credit. The form does not make Ben a head of household.\n- **Dana** files as head of household, and may claim the earned income credit and the child care credit if the other rules for them are met.\n\nWithout the form, the child tax credit would be Dana's too, even if Ben paid support every month.",
+          "followups": [
+            "What if each parent had almost equal nights?",
+            "Does paying child support change who claims her?",
+            "Could Dana sign the form in some years only?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.form-8332-release.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both parents can get this wrong, in opposite directions.\n\nThe one who receives the form may read it as \"the child is mine for tax\" and claim head of household and the earned income credit as well. Those claims fail, and a refund that was already spent has to be repaid.\n\nThe one who signs may think that everything was given away and file as single. That parent overpays each year the form is in force. It matters when a settlement is negotiated, too: what changes hands is one credit, and it should be priced as one credit.",
+          "followups": [
+            "Which benefits can never be released?",
+            "What does head of household require of Dana?",
+            "Who claims the child if no form is signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.form-8332-release.card-plain": 1,
+        "reg-filing-status.form-8332-release.card-example": 1,
+        "reg-filing-status.form-8332-release.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.child-born-during-year",
+      "hash": "8cedc2fca0ee",
+      "answers": [
+        {
+          "id": "reg-filing-status.child-born-during-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A baby born in December cannot live with anyone for half of that year, so reading the residency test literally would punish parents for a due date. The law measures against the child's own life instead. How many days was the child alive this year, and was your home the child's home for more than half of them?\n\nFor this baby, home means about four weeks, all of them with the parents. Days in the hospital after birth count as days at home, so even a long stay does no harm. The parents pass, and they get the full year's benefits.",
+          "followups": [
+            "Does the same rule apply if a child dies?",
+            "Can a newborn make a parent head of household?",
+            "What other tests must the newborn meet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.child-born-during-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira's son is born on October 1, so he is alive for 92 days of the year. He spends the first 20 in the hospital and then comes home. All 92 count as days in Mira's home, so he meets the residency test.\n\nNow suppose he moved to his father's separate home on November 1 and stayed there. He lived with Mira for the 31 days of October and with his father for 61. Mira's share is less than half of 92, so he fails the test for Mira and meets it for his father.",
+          "followups": [
+            "Can Mira file as head of household?",
+            "What if the parents lived together?",
+            "Does a stillborn child count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.child-born-during-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New parents sometimes assume that a December baby starts counting next year. They then skip a child tax credit that was theirs in full, since a birth late in the year does not shrink it. An unmarried parent can miss head of household status for the year as well.\n\nThe rule matters most to a family that has lost a baby. A child who was born alive and lived only briefly still counts for that year. Few grieving parents think to ask, so it falls to the preparer to raise it gently.",
+          "followups": [
+            "How are hospital days counted?",
+            "What costs of the home must the parent pay?",
+            "What if the baby lived in two homes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.child-born-during-year.card-plain": 1,
+        "reg-filing-status.child-born-during-year.card-example": 1,
+        "reg-filing-status.child-born-during-year.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.qualifying-relative-tests",
+      "hash": "172211638454",
+      "answers": [
+        {
+          "id": "reg-filing-status.qualifying-relative-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the second way to have a dependent, for people who are not your young child: a parent, a grown son, an aunt, a friend who lives with you.\n\nSince these are mostly adults, the law wants to see real dependence. The person has little income of their own, and you pay for more than half of their needs. They must also be close family or share your home all year.\n\nThe first test is there to avoid counting someone twice. If a person already fits as someone's qualifying child, they belong on that return and not on this one.",
+          "followups": [
+            "How low must the gross income be?",
+            "Which relatives may live elsewhere?",
+            "What if several people share the support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qualifying-relative-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam helps a grandfather who lives in his own apartment. The grandfather receives a taxable pension of $3,000 and $12,000 of nontaxable Social Security. His support costs $24,000: he pays $10,000 from his own money, and Sam pays the other $14,000.\n\nHe is nobody's qualifying child. A grandfather is a listed relative, so he may live elsewhere. His gross income is $3,000, below the 2026 limit of $5,300. Sam pays $14,000 of $24,000, more than half. He is Sam's **dependent**.\n\nIf his pension were $6,000, he would fail, though Sam pays exactly as much.",
+          "followups": [
+            "Why is the Social Security left out of income?",
+            "Is Sam a head of household because of him?",
+            "What if Sam paid only $9,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.qualifying-relative-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person supporting a parent or a grown child has only this route to a dependent. Meeting it brings the $500 credit for other dependents, and for an unmarried taxpayer supporting a relative it can open head of household, which is usually worth more.\n\nAll four tests must be met every year, and one of them is out of the taxpayer's control. A small raise or a pension payment can take the relative over the income limit, and the claim is lost while the bills stay the same. Asking about the relative's income first saves an unpleasant correction later.",
+          "followups": [
+            "Which income is ignored in the test?",
+            "Can an unrelated dependent support head of household?",
+            "How is support measured when they live with me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.qualifying-relative-tests.card-plain": 1,
+        "reg-filing-status.qualifying-relative-tests.card-example": 1,
+        "reg-filing-status.qualifying-relative-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.relatives-outside-the-home",
+      "hash": "1b3ed933e1f1",
+      "answers": [
+        {
+          "id": "reg-filing-status.relatives-outside-the-home.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Close family is close family, whatever the address. The law assumes that people help their parents, aunts, uncles, and in-laws even when they live apart, so for them it does not ask where they sleep.\n\nFor everyone else, it needs some other sign of a real household, and that sign is living together for the whole year.\n\nCousins are the surprise. They feel like family, but they are not on the list, so for this test a cousin is treated just like a friend.",
+          "followups": [
+            "Can a relative living elsewhere make me head of household?",
+            "What if my cousin moved in halfway through the year?",
+            "Are stepparents on the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.relatives-outside-the-home.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley pays all the bills for two adults who have no income. Each lives in a separate apartment. One is Riley's uncle, and the other is Riley's cousin.\n\n- **The uncle** is a listed relative, so he is Riley's dependent.\n- **The cousin** is not on the list, so the cousin is not a dependent.\n\nSuppose the cousin moves into Riley's home on February 1. That still fails for this year, because the cousin was not there all year. If the arrangement lasts through all of next year, the cousin can be a dependent then.",
+          "followups": [
+            "What if the uncle had $7,000 of rent?",
+            "Would the uncle make Riley a head of household?",
+            "What if the uncle also lived with Riley?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.relatives-outside-the-home.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two people can pay the same rent for a relative and get different results. For an aunt, the payer has a dependent and a $500 credit. For a cousin in the next apartment, nothing. Someone who claims the cousin anyway pays the credit back.\n\nClaims are missed here as well. A mother-in-law in a care home may never have lived with the couple who support her, yet she can be their dependent.\n\nOne limit to remember: among relatives who live elsewhere, only a parent can support head of household. The aunt can be a dependent without improving the filing status.",
+          "followups": [
+            "What else must the aunt meet to be a dependent?",
+            "How do I show that I paid over half?",
+            "Why is a parent treated differently for head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.relatives-outside-the-home.card-plain": 1,
+        "reg-filing-status.relatives-outside-the-home.card-example": 1,
+        "reg-filing-status.relatives-outside-the-home.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.multiple-support-agreement",
+      "hash": "cc5d5685215c",
+      "answers": [
+        {
+          "id": "reg-filing-status.multiple-support-agreement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Brothers and sisters often share the cost of a parent, and then no one of them pays more than half. Read strictly, the support test would let nobody claim her.\n\nThis agreement fixes that. If the group together covers more than half, its members may pick one person to make the claim, and the others sign that they will not.\n\nThe 10% rule keeps the choice among people who carry a real share. The mother's own 5% is hers, not the group's. Next year they can pick someone else.",
+          "followups": [
+            "What if one person already pays more than half?",
+            "Which other dependent tests must the mother still meet?",
+            "What form records the agreement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.multiple-support-agreement.card-example.v1",
+          "preset": "card-example",
+          "text": "A father's support costs $20,000 for the year. Kai pays $7,000 (35%), Dana pays $4,000 (20%), and the father pays $9,000 (45%) from savings. He has no taxable income.\n\nNeither Kai nor Dana pays more than half, but together they pay 55%, and each is above 10%. Either may claim him. If they choose Kai, Dana signs a statement giving up the claim for the year.\n\nSuppose the father had paid $10,500 himself, leaving $9,500 for the two of them. The group's share would be 47.5%, and **no one** could claim him.",
+          "followups": [
+            "Could Dana claim him the following year?",
+            "What if Dana had paid only $1,500?",
+            "Does the father's Social Security count as his support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.multiple-support-agreement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A family that supports a parent together would get nothing without this rule, and some still get nothing because they have never heard of it. The claim brings the $500 credit for other dependents to one of them each year.\n\nThe other mistake is to skip the paperwork. A brother who pays 45% and simply lists his mother does not meet the support test, and without the others' signed statements he loses the credit. He should not file as head of household on her account either: a parent claimed only through this agreement does not support that status.",
+          "followups": [
+            "What does head of household normally require for a parent?",
+            "How is each person's share of support measured?",
+            "Can the member who pays 12% be chosen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.multiple-support-agreement.card-plain": 1,
+        "reg-filing-status.multiple-support-agreement.card-example": 1,
+        "reg-filing-status.multiple-support-agreement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.relative-gross-income-test",
+      "hash": "d5adffbc8f6c",
+      "answers": [
+        {
+          "id": "reg-filing-status.relative-gross-income-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This test looks at money coming in, not at what is left. After repairs and taxes the uncle kept only $3,000, but \"gross\" means before any of that. His tenants paid $7,000, so his gross income is $7,000.\n\nIt is a blunt rule, and it can feel unfair to someone whose costs eat up most of the rent. It has the advantage of being simple: one number, compared with one limit. The number must be less than the limit, so even $5,300 exactly would fail.",
+          "followups": [
+            "How does income from a small business count?",
+            "Which kinds of income are ignored?",
+            "Does a qualifying child face this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.relative-gross-income-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's sister, 40, has one source of income. She sells handmade bags for $9,000, and the materials and other costs of the goods sold are $4,000. She also pays $1,000 in booth fees. Suppose the exemption amount is $5,300.\n\nBusiness income counts at sales less the cost of goods sold: $9,000 - $4,000 = **$5,000**. That is below $5,300, so she passes, and the booth fees are ignored.\n\nIf the $9,000 were rent, nothing could be subtracted. Her gross income would be $9,000, and she would fail.",
+          "followups": [
+            "What other tests must Kai's sister meet?",
+            "What if she also had $400 of bank interest?",
+            "How is a partner's share of income counted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.relative-gross-income-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The uncle's own tax return shows $3,000 of net rental income, and a nephew who looks at that line will think that he qualifies. The nephew claims the $500 credit, and perhaps head of household if the uncle lives with him. Both are lost when the $7,000 of gross rent comes to light, and the nephew owes the tax they saved.\n\nThe number to ask for is what the tenants paid, not what the uncle kept. Here he is $1,700 over the limit, although he has less to live on than someone with $5,000 of wages.",
+          "followups": [
+            "What if the uncle rented for only part of the year?",
+            "Does Social Security add to his gross income?",
+            "Would the uncle's support still matter if he passed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.relative-gross-income-test.card-plain": 1,
+        "reg-filing-status.relative-gross-income-test.card-example": 1,
+        "reg-filing-status.relative-gross-income-test.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.adult-child-with-income",
+      "hash": "38ca0ea486d6",
+      "answers": [
+        {
+          "id": "reg-filing-status.adult-child-with-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways into dependency, and this son has outgrown one and out-earned the other.\n\nThe way for children closes at 19, or at 24 for a full-time student. He is 26. The way for other relatives has no age limit, but it is meant for people with very little income, and $50,000 is about ten times too much.\n\nLiving at home does not matter here, and neither does how much his parent pays for. An adult with a full salary is on their own for tax, even if they still eat dinner with the family.",
+          "followups": [
+            "What if he were permanently disabled?",
+            "What if he were 23 and in school full time?",
+            "Can the parent still file as head of household?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.adult-child-with-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana's daughter, 25, is not a student. She lives with Dana all year and earns $4,000 from part-time work. Dana pays for most of her support. Suppose the exemption amount is $5,300.\n\nShe is too old to be a qualifying child. But she is a listed relative, her $4,000 is below $5,300, and Dana provides more than half of her support, so she is Dana's **qualifying relative**.\n\nIf she earned $6,000, she would fail and be nobody's dependent. If she were 22, a full-time student, and earned the same $6,000, she would be a **qualifying child**, since no income limit applies.",
+          "followups": [
+            "Could Dana be a head of household in each case?",
+            "How much of her pay counts as support?",
+            "What if the daughter lived in her own apartment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.adult-child-with-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A parent who has claimed a child since birth tends to go on doing it. For an unmarried parent, the claim carries head of household status with it, so when it fails, two things go: the $500 credit and, at the 2026 amounts, $8,050 of standard deduction. The parent owes the tax on both, with interest.\n\nThe son can be drawn in too, because his own return says that nobody can claim him. The two returns contradict each other, and one is wrong. The year a child starts a full-time job is the year to look again.",
+          "followups": [
+            "Which test fails first as children grow up?",
+            "What if he started the job in December?",
+            "Does paying his rent make him my dependent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.adult-child-with-income.card-plain": 1,
+        "reg-filing-status.adult-child-with-income.card-example": 1,
+        "reg-filing-status.adult-child-with-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.income-ignored-for-relative",
+      "hash": "29eeebc93300",
+      "answers": [
+        {
+          "id": "reg-filing-status.income-ignored-for-relative.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The test counts income that the tax law could tax. Money that the law exempts is invisible to it, no matter how much there is.\n\nThat is why an older parent can receive a good deal of money and still have almost no gross income for this purpose. A mother living on nontaxable Social Security, some municipal bond interest, and gifts from her children may show zero.\n\nThe money is not invisible everywhere, though. If she spends it on her own food and clothes, it counts as support that she provides for herself, and that is a separate test.",
+          "followups": [
+            "When are Social Security benefits taxable?",
+            "Does a taxable pension count in full?",
+            "What if she saves her benefits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.income-ignored-for-relative.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan's father receives $16,000 of Social Security, none of it taxable, $1,500 of municipal bond interest, and a taxable pension of $2,500. The 2026 limit is $5,300.\n\nHis gross income for the test is only the **$2,500** pension, so he passes.\n\nSupport is the next question. He spends $14,000 of his own money on himself, and Morgan spends $15,000 on him. The total is $29,000, and Morgan's $15,000 is just over half. He is Morgan's dependent, but another $1,000 of his own spending would have made it a tie, and a tie is not more than half.",
+          "followups": [
+            "What if the pension were $6,000?",
+            "Does Morgan have to live with him?",
+            "What if part of his Social Security became taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.income-ignored-for-relative.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A son or daughter sees $18,000 of benefits a year reaching a parent's bank account, compares it with a limit of about $5,000, and gives up. The claim that was lost can be worth the $500 credit and, for an unmarried taxpayer, head of household status every year.\n\nThe reverse slip is to treat the benefits as if they did not exist. If the parent spends them on rent and food, they count as the parent's own support and can push the taxpayer's share below half. The same dollars are ignored in one test and counted in the next.",
+          "followups": [
+            "How do I work out total support?",
+            "Are benefits put in savings counted as support?",
+            "Which income does count toward the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.income-ignored-for-relative.card-plain": 1,
+        "reg-filing-status.income-ignored-for-relative.card-example": 1,
+        "reg-filing-status.income-ignored-for-relative.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.total-support-computation",
+      "hash": "268b41ad6bcf",
+      "answers": [
+        {
+          "id": "reg-filing-status.total-support-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine everything it took to look after the father this year as one pie, and ask who paid for each slice. Mira needs more than half.\n\nFood and clothing are easy, because money changed hands. The room is harder, since nobody paid for it. But Mira gave up something real: she could have rented it to a stranger for $8,000. So the law counts the room at that rent and puts it in her slice.\n\nWhat the room costs her in mortgage or repairs is not the question. What it would cost him to rent is.",
+          "followups": [
+            "What if the father paid Mira some rent?",
+            "Which payments do not count as support at all?",
+            "What other tests must the father pass?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.total-support-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value the lodging.** The room counts at its fair rental value, $8,000.\n2. **Add what Mira pays for.** Room and food: $8,000 + $4,000 = $12,000.\n3. **Add what the father spends on himself.** His $5,000 of clothing and care is support he provides.\n4. **Find total support:** $12,000 + $5,000 = $17,000.\n5. **Compare.** Half of the total is $17,000 ÷ 2 = $8,500. Mira's $12,000 is more, at about 71%, so she meets the support test.\n\nThe usual slip is to leave out the room because no money was paid for it. Mira would then show $4,000 against his $5,000 and seem to fail.",
+          "followups": [
+            "What if he spent $13,000 on himself?",
+            "Would money he put in savings change the total?",
+            "How would a brother's contribution fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.total-support-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A family that adds up only checks and receipts would find that the father supports himself: $5,000 of his money against $4,000 of Mira's. She would give up a dependent she is entitled to, and with him the $500 credit and, if she is unmarried, a claim to head of household.\n\nFew people have ever put a price on a spare bedroom, so the figure needs some backing. Listings for similar rooms nearby are good evidence. The father's own spending needs a record as well, because it is the other side of the comparison.",
+          "followups": [
+            "Does his health insurance count as support?",
+            "What if he lived in his own apartment?",
+            "How much can he earn and still qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.total-support-computation.card-plain": 1,
+        "reg-filing-status.total-support-computation.card-steps": 1,
+        "reg-filing-status.total-support-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.student-scholarship-support",
+      "hash": "7c82e43ebf6c",
+      "answers": [
+        {
+          "id": "reg-filing-status.student-scholarship-support.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The support test asks whether a child pays their own way. A big scholarship looks like exactly that: tens of thousands of dollars that did not come from the parents.\n\nThe law chooses not to see it. For the taxpayer's own child who is a full-time student, the scholarship is taken off the page, not credited to anyone. What remains is ordinary spending on rent, food, clothes, and the like, and the question is who paid for that.\n\nWages are different. If the student earns money and spends it on living costs, it counts as the student's own support.",
+          "followups": [
+            "What if my child studies only part time?",
+            "What if the scholarship covers room and board?",
+            "What age must the student be under?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.student-scholarship-support.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava's son, 20, is a full-time student with a $30,000 scholarship. Ava pays $9,000 for his room and food, and he spends $5,000 of his summer wages on himself.\n\nLeave out the scholarship. Total support is $9,000 + $5,000 = $14,000, and his $5,000 is less than half, so he passes the support test.\n\nIf the scholarship counted as his, he would seem to have paid $35,000 of $44,000 and would fail. What could really cost Ava the claim is his wages: had he spent $10,000 of them, he would have provided $10,000 of $19,000, more than half.",
+          "followups": [
+            "What if he had saved the $10,000 of wages?",
+            "Does he still count as living with Ava at college?",
+            "Does any part of a scholarship count as income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.student-scholarship-support.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this exclusion, the parents of the strongest students would lose a dependent because their child did well. Many assume that is how it works and drop a student with a full scholarship. An unmarried parent can lose head of household status that way, and any parent loses the $500 credit for other dependents.\n\nThe exclusion has an edge. It covers the taxpayer's own child who is a full-time student. A niece on scholarship who lives with an uncle does not get it, so for her the scholarship can tip the test, and the uncle's claim has to be figured with it included.",
+          "followups": [
+            "What counts toward a student's own support?",
+            "Does the student's job matter for the claim?",
+            "When does a student become too old to claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.student-scholarship-support.card-plain": 1,
+        "reg-filing-status.student-scholarship-support.card-example": 1,
+        "reg-filing-status.student-scholarship-support.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-filing-status.items-that-are-not-support",
+      "hash": "6f32dbae7991",
+      "answers": [
+        {
+          "id": "reg-filing-status.items-that-are-not-support.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Support is what it took to look after someone this year: a roof, meals, clothes, a doctor. Ask of each payment whether it met one of those needs.\n\nA life insurance premium does not. It buys money for somebody else, later. Social Security that goes into a savings account does not either, because it fed and clothed nobody this year.\n\nSo the test follows spending, not income. A parent may receive $20,000, and if only $5,000 of it goes to their own needs, they provided $5,000 of support.",
+          "followups": [
+            "Do health insurance premiums count?",
+            "How is a room in my home counted?",
+            "Are funeral expenses support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.items-that-are-not-support.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan's mother receives $14,000 of Social Security. She spends $6,000 on food and clothing and saves $8,000. Jordan pays $7,000 toward her rent and a $1,000 premium on a life insurance policy.\n\n- **Counted:** the mother's $6,000 and Jordan's $7,000, for a total of $13,000.\n- **Left out:** the $8,000 saved and the $1,000 premium.\n\nJordan's $7,000 is more than half of $13,000, so the support test is met. If the savings had counted, the total would be $21,000, and Jordan would seem to provide only a third.",
+          "followups": [
+            "What if she spent the savings the next year?",
+            "Does her Social Security count as gross income?",
+            "Who else could share the support with Jordan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-filing-status.items-that-are-not-support.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The right list can turn a refused claim into a good one, or the other way around. A daughter who compares what she pays with everything her father receives may conclude that he supports himself, though half of his money never left the bank. She gives up the claim, and with it the $500 credit and perhaps head of household.\n\nA son who counts a $3,000 life insurance premium toward his share may claim a parent he does not really support by more than half, and repay the benefit with interest. The question to ask a client is what was spent, not what was received.",
+          "followups": [
+            "What records help prove who paid for what?",
+            "Do taxes the parent pays count as support?",
+            "What if three children share the costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-filing-status.items-that-are-not-support.card-plain": 1,
+        "reg-filing-status.items-that-are-not-support.card-example": 1,
+        "reg-filing-status.items-that-are-not-support.card-matters": 1
+      }
+    }
+  ]
+}

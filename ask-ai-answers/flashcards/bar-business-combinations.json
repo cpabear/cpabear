@@ -1,0 +1,1650 @@
+{
+  "chapter": "bar-business-combinations",
+  "cards": [
+    {
+      "question": "bar-business-combinations.acquisition-method-steps",
+      "hash": "0a07ea58aa75",
+      "answers": [
+        {
+          "id": "bar-business-combinations.acquisition-method-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying a company is like buying a storage unit full of things for one price. Before you can write anything down, you need to know who the buyer is and which day counts. Then you list everything inside, along with the debts that came with it, at what each is worth on that day. Last, you compare the price with the total.\n\nThe order is not arbitrary. The date depends on when the buyer took control, the values depend on the date, and goodwill is whatever the list cannot explain, so it can only come at the end.",
+          "followups": [
+            "How do I tell which company is the acquirer?",
+            "Is the acquisition date the signing date or the closing date?",
+            "Which items are not measured at fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquisition-method-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. signs an agreement on March 10 to buy all of Polar Inc. for $600,000 in cash. The deal closes on April 1, when Polar's identifiable assets are worth $700,000 and its liabilities $180,000.\n\n1. **Acquirer:** Bear Co., which pays the cash and gains control.\n2. **Acquisition date:** April 1, when control passes, not March 10.\n3. **Measure:** net assets of $700,000 - $180,000 = $520,000, at April 1 fair values.\n4. **Goodwill:** $600,000 - $520,000 = **$80,000**.\n\nIf Polar's assets gain or lose value in May, none of these figures changes.",
+          "followups": [
+            "What if Bear Co. had bought only 80% of Polar?",
+            "What if the price had been below $520,000?",
+            "Where do Bear Co.'s legal fees go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquisition-method-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each step feeds the next, so an early mistake travels. Pick the signing date instead of the closing date and every fair value is taken on the wrong day. Overlook a customer list in step 3 and its value slides into goodwill, which most companies never amortize. Expense then comes out too low, and income too high, for years.\n\nA single required method also protects investors who compare companies that grow by buying others. Under the old pooling method, a buyer could simply combine the two sets of book values, and nobody could see from the balance sheet what the deal had really cost.",
+          "followups": [
+            "Why was pooling of interests banned?",
+            "What happens to goodwill after the acquisition date?",
+            "Can the first set of fair values be corrected later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.acquisition-method-steps.card-plain": 1,
+        "bar-business-combinations.acquisition-method-steps.card-example": 1,
+        "bar-business-combinations.acquisition-method-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.screen-test",
+      "hash": "74d9befcae15",
+      "answers": [
+        {
+          "id": "bar-business-combinations.screen-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is what the buyer really paid for. If nearly all of the value sits in one thing, such as a building, then the buyer bought that building, even if some furniture and a few supplies came along. There is no need to dig further.\n\nThe screen works in one direction only. Value piled up in one asset settles the matter: not a business. Value spread over different assets settles nothing. It just means that you go on to look for the signs of a running operation.",
+          "followups": [
+            "What makes a group of assets similar enough to combine?",
+            "What do I check once the screen is not met?",
+            "What changes in the entry for an asset acquisition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.screen-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. buys an office building worth $9,700,000 together with furniture worth $300,000. The building is $9,700,000 ÷ $10,000,000 = 97% of the fair value of the gross assets. Nearly everything is in one asset, so the set is **not a business**, and Kodiak records an asset acquisition.\n\nNow suppose the set were a building worth $4,000,000, a brand worth $3,500,000, and equipment worth $2,500,000. No single asset or similar group holds substantially all of the value. The screen is not met, and Kodiak goes on to ask whether it also acquired an input and a substantive process.",
+          "followups": [
+            "Would ten similar rental houses count as one group?",
+            "Does the second set automatically count as a business?",
+            "How would Kodiak record its legal fees on the building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.screen-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label changes the numbers for years. A company that buys one building and calls it a business would expense the legal fees at once, and it could park any overpayment in goodwill, where most companies never amortize it. Treated properly, all of that cost belongs to the building and is depreciated. So the wrong label lowers income now and overstates it later.\n\nThe screen also saves money. A real estate company may buy dozens of properties a year. A quick look at where the value sits spares it a long and costly analysis of each one.",
+          "followups": [
+            "Why are transaction costs capitalized in an asset acquisition?",
+            "Why does an asset acquisition have no goodwill?",
+            "How is in-process research treated in each kind of deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.screen-test.card-plain": 1,
+        "bar-business-combinations.screen-test.card-example": 1,
+        "bar-business-combinations.screen-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.business-minimum-elements",
+      "hash": "68609a698ea3",
+      "answers": [
+        {
+          "id": "bar-business-combinations.business-minimum-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An input is something you have. A process is something you do with it. A bakery's ovens and recipes are inputs; the bakers and the routine that turns flour into bread every morning are a process.\n\nA business is something that runs, or could run, so it needs at least one of each, and the pair must contribute significantly to making a product or service. A pile of equipment with nobody to work it and no system behind it is just equipment, whatever the buyer hopes to do with it.",
+          "followups": [
+            "Does the screen test come before this question?",
+            "Is an assembled workforce recorded as its own asset?",
+            "What happens to the price paid above fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.business-minimum-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries makes two purchases. In both, the value is spread over different assets, so the screen test does not settle the matter.\n\n- **A closed factory:** machinery, a warehouse, and trucks, with no workers and no operating systems. These are inputs with no substantive process, so this is an **asset acquisition**.\n- **A small laboratory:** two unrelated research projects, equipment, and the team of scientists that carries out the research. The projects are inputs, and the team brings a process that could turn them into products. This is a **business combination**, even though the laboratory has not sold anything yet.",
+          "followups": [
+            "How would Panda record the closed factory?",
+            "What happens to the laboratory's in-process research?",
+            "Would Panda record the scientists as an asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.business-minimum-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goodwill is meant to capture what a running operation is worth beyond its parts. Idle machines have no such value. If a buyer could call them a business, an overpayment for used equipment would sit in goodwill, where most companies never amortize it, instead of being depreciated with the machines.\n\nReported income would be too high every year, and a lender looking at the balance sheet would see an asset called goodwill with no operation behind it. Asking for a real process keeps goodwill for deals in which a real business changed hands.",
+          "followups": [
+            "What does goodwill represent, exactly?",
+            "How is an overpayment spread in an asset acquisition?",
+            "Can an asset acquisition ever produce a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.business-minimum-elements.card-plain": 1,
+        "bar-business-combinations.business-minimum-elements.card-example": 1,
+        "bar-business-combinations.business-minimum-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.asset-acquisition-differences",
+      "hash": "636f07905e0f",
+      "answers": [
+        {
+          "id": "bar-business-combinations.asset-acquisition-differences.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two methods answer different questions. Buying assets asks, \"What did these cost us?\" Everything spent, lawyers included, is the cost, and it is shared out until none is left. With nothing left over, there is no goodwill and no gain.\n\nBuying a business asks, \"What are these things worth?\" Each item goes on the books at its own fair value, whatever was paid. The price rarely matches that total, so the gap needs a name: goodwill if the buyer paid more, a gain if it paid less. And lawyers' fees did not go to the sellers, so they are not part of the price.",
+          "followups": [
+            "How do I decide which of the two it is?",
+            "What does relative fair value mean here?",
+            "How is contingent consideration treated in each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.asset-acquisition-differences.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. pays $520,000, plus $30,000 of legal fees, for a patent worth $300,000 and equipment worth $200,000.\n\n| | Business | Assets only |\n| --- | ---: | ---: |\n| Patent | $300,000 | $330,000 |\n| Equipment | $200,000 | $220,000 |\n| Goodwill | $20,000 | none |\n| Expense now | $30,000 | none |\n\nIn the second column, the full $550,000 is spread over $500,000 of fair value, so each asset is recorded at 110% of what it is worth. Both columns add up to the same $550,000 of cash. Only its place in the statements differs.",
+          "followups": [
+            "What if Grizzly had paid less than $500,000?",
+            "What makes this set a business or not?",
+            "Which version gives higher income next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.asset-acquisition-differences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same cash leads to different income for years. In an asset purchase, every dollar goes into assets that are mostly depreciated or amortized. In a business combination, the fees hit income at once, and any premium sits in goodwill, which most companies do not amortize.\n\nThat gives managers a reason to argue. One who wants to protect this year's income would rather capitalize the fees. One who bought cheaply would rather have a business, because only a business produces a gain. Investors depend on the screen test and the search for a substantive process to settle the question, rather than on the result that management would like.",
+          "followups": [
+            "What does the screen test look at?",
+            "Why must a buyer reassess before recording a bargain gain?",
+            "When is contingent consideration recorded in an asset purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.asset-acquisition-differences.card-plain": 1,
+        "bar-business-combinations.asset-acquisition-differences.card-example": 1,
+        "bar-business-combinations.asset-acquisition-differences.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.asset-acquisition-allocation",
+      "hash": "5f1266cf87fb",
+      "answers": [
+        {
+          "id": "bar-business-combinations.asset-acquisition-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer spent $900,000 in all and got two things worth $1,000,000 together. An asset purchase is recorded at what it cost, so the job is to share out the bill. It is like a bundle sold at 10% off: each item in the bundle carries the same discount.\n\nThere is no profit for having bought well. The good price shows up later instead, because the equipment goes on the books below its fair value and each year's depreciation is smaller.",
+          "followups": [
+            "Why is there no gain when the price is low?",
+            "How would the entry look if this were a business?",
+            "What if the cost were above the combined fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.asset-acquisition-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total cost.** Legal fees are part of the cost of an asset purchase: $880,000 + $20,000 = $900,000.\n2. **Combined fair value.** $400,000 + $600,000 = $1,000,000.\n3. **Cost as a share of value.** $900,000 ÷ $1,000,000 = 90%.\n4. **Apply it to each asset.** Land: 90% × $400,000 = **$360,000**. Equipment: 90% × $600,000 = **$540,000**.\n5. **Check.** $360,000 + $540,000 = $900,000, the whole cost.\n\nTwo slips are common. One is to expense the fees and spread only $880,000. The other is to record both assets at fair value and book a gain, which is the treatment for a business.",
+          "followups": [
+            "What would the journal entry look like?",
+            "What if one of the assets were a building?",
+            "How would this change with a substantive process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.asset-acquisition-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Land is never depreciated and equipment is, so the split decides how much expense follows. Push $50,000 too much onto the land and that $50,000 never reaches depreciation: income is overstated a little every year of the equipment's life.\n\nRecording both assets at fair value would be worse. The company would report a $120,000 gain and expense the $20,000 of fees, all on the day it went shopping, before it had earned anything from customers. A lender reading that income statement would take a good purchase price for good operations.",
+          "followups": [
+            "Why does a business combination allow a gain but not this?",
+            "How do I know there is no substantive process?",
+            "Would in-process research share in this allocation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.asset-acquisition-allocation.card-plain": 1,
+        "bar-business-combinations.asset-acquisition-allocation.card-steps": 1,
+        "bar-business-combinations.asset-acquisition-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.acquirer-in-share-exchange",
+      "hash": "26c8dc97e683",
+      "answers": [
+        {
+          "id": "bar-business-combinations.acquirer-in-share-exchange.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When one side pays cash, it is plain who bought whom. When two companies trade shares, both groups of owners end up holding pieces of the same combined company, and the paperwork alone does not say who took over.\n\nSo you look at who came out in charge. Who has most of the votes? Who picks the board and the managers? Who was much bigger to begin with? Who paid extra to make the deal happen? You weigh the answers together, since no single one decides it.",
+          "followups": [
+            "When is the issuer of the shares not the acquirer?",
+            "Who is the acquirer in a cash deal?",
+            "What changes if the acquiree is a VIE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquirer-in-share-exchange.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has 900,000 shares outstanding and issues 600,000 more for all of Cub Co. Polar's old owners now hold 900,000 ÷ 1,500,000 = 60% of the votes. Polar names five of the eight directors, keeps its chief executive, has twice Cub's assets, and paid more than Cub's market price.\n\nAll four factors point to **Polar**, which is also the issuer.\n\nHad Polar issued 2,100,000 shares, Cub's owners would hold 2,100,000 ÷ 3,000,000 = 70% of the votes. If they also took over the board and management, Cub would probably be the acquirer, although Polar issued the shares.",
+          "followups": [
+            "What is that second case called?",
+            "Whose assets are marked to fair value in each case?",
+            "What if the four factors point in different directions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquirer-in-share-exchange.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Only one side's assets are revalued. The acquirer keeps its own at book value and marks the other company's to fair value, with goodwill on top. Choose the wrong acquirer and the wrong company is revalued.\n\nSuppose a large, established business is wrongly treated as the target of a small one. All of its plants and brands jump to fair value, a large amount of goodwill appears, and depreciation and amortization climb, though no outsider bought it. Shareholders would then see lower income for years because of a labeling mistake.",
+          "followups": [
+            "What happens in a reverse acquisition?",
+            "Is the acquirer's own goodwill ever recorded?",
+            "How is the acquisition date chosen in a share exchange?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.acquirer-in-share-exchange.card-plain": 1,
+        "bar-business-combinations.acquirer-in-share-exchange.card-example": 1,
+        "bar-business-combinations.acquirer-in-share-exchange.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.reverse-acquisition",
+      "hash": "5d36d0d3912a",
+      "answers": [
+        {
+          "id": "bar-business-combinations.reverse-acquisition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On paper, company A buys company B by issuing shares to B's owners. But A issues so many that B's owners end up holding most of A, and B's people run the place. The one that signed as the buyer has really been taken over.\n\nAccounting follows control rather than the contract. B is treated as the buyer and keeps its own assets at book value, while A, the one that issued the shares, has its assets and liabilities marked to fair value.",
+          "followups": [
+            "Which factors show who really obtained control?",
+            "Can a cash deal be a reverse acquisition?",
+            "Can a VIE be the accounting acquirer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.reverse-acquisition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is a small listed toy maker with 100,000 shares outstanding. It issues 400,000 new shares for all of Panda Industries, a much larger private company. Panda's former owners now hold 400,000 ÷ 500,000 = 80% of the votes, and Panda's managers take over.\n\nKoala issued the shares, so it is the legal acquirer. For accounting, **Panda is the acquirer**. Panda's assets stay at their book values. Koala's identifiable assets and liabilities are measured at fair value, and any goodwill in the deal comes from Koala.",
+          "followups": [
+            "What if Panda's owners had received only 60,000 shares?",
+            "How is the consideration transferred usually measured with shares?",
+            "Does Koala's size matter to the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.reverse-acquisition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A private company can become a listed one by merging into a small public company this way. If the accounts followed the paperwork, the large business would be restated to fair value and loaded with goodwill as though a stranger had bought it, when its own owners were in control before and after.\n\nInvestors would then see swollen assets and heavier depreciation in a business that had not changed. Following control keeps the operating company's figures in line with its own past, and revalues only the company that was in fact taken over.",
+          "followups": [
+            "How do I spot a reverse acquisition quickly?",
+            "What did the 2027 rule on VIEs change here?",
+            "Does the acquisition date change in a reverse acquisition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.reverse-acquisition.card-plain": 1,
+        "bar-business-combinations.reverse-acquisition.card-example": 1,
+        "bar-business-combinations.reverse-acquisition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.vie-acquiree-acquirer",
+      "hash": "76dfe6b25bd6",
+      "answers": [
+        {
+          "id": "bar-business-combinations.vie-acquiree-acquirer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some entities are controlled through contracts and funding rather than votes. These are variable interest entities, and the party in control is called the primary beneficiary.\n\nThe old rule took a shortcut. If the company being bought was a VIE, its primary beneficiary was the acquirer, no questions asked. The new rule drops the shortcut when the deal is paid for mainly with shares and the VIE is a business. You now ask the ordinary questions about who ended up in charge. Sometimes the answer will be the VIE itself.",
+          "followups": [
+            "Does this change apply to cash deals?",
+            "When does the new rule take effect?",
+            "What are the usual factors for finding the acquirer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.vie-acquiree-acquirer.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. issues shares for all of the equity of Cub Co., a VIE that is a business. Grizzly becomes Cub's primary beneficiary. After the deal, Cub's former owners hold 70% of Grizzly's votes and choose most of its board, and Cub is by far the larger company.\n\n- **Before the change:** Grizzly is the acquirer automatically, and Cub's assets are marked to fair value.\n- **After it:** votes, board, and size all point to **Cub**. This is a reverse acquisition, so Grizzly's assets and liabilities are the ones measured at fair value.",
+          "followups": [
+            "What if Cub did not meet the definition of a business?",
+            "Does Grizzly have to redo deals from earlier years?",
+            "What if Grizzly had paid cash instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.vie-acquiree-acquirer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two share deals that were alike in every way that counts could get opposite accounting, only because one target happened to be a VIE. In one, the target was revalued; in the other, the issuer was. An investor comparing the two companies would have been misled by a technicality.\n\nPreparers who keep the old habit after adoption will revalue the wrong company, with the wrong goodwill and the wrong amortization to follow. The change is prospective, so deals completed before adoption stay as they were, and a reader may find both treatments in one set of statements.",
+          "followups": [
+            "What makes an entity a VIE's primary beneficiary?",
+            "Why will there be more reverse acquisitions now?",
+            "Which deals does the change leave out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.vie-acquiree-acquirer.card-plain": 1,
+        "bar-business-combinations.vie-acquiree-acquirer.card-example": 1,
+        "bar-business-combinations.vie-acquiree-acquirer.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.separate-intangible-criteria",
+      "hash": "95345e99b3d4",
+      "answers": [
+        {
+          "id": "bar-business-combinations.separate-intangible-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is the drawer for whatever you cannot name. Before anything goes in, take out every item you can name.\n\nThere are two ways to earn a name. Either a contract or a law gives you the right, or you could lift the thing out of the business and sell or rent it to someone else. One is enough. A noncompete agreement could hardly be sold on its own, but it is a contract. A customer list may have no legal protection, but another company would pay for it.",
+          "followups": [
+            "Why does an assembled workforce fail both tests?",
+            "Are these intangibles amortized?",
+            "Do private companies have a simpler option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.separate-intangible-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. buys Koala Co., a restaurant chain, and finds three things that Koala never recorded:\n\n- A **franchise agreement** that cannot be transferred on its own. It is a contract, so it is recognized separately.\n- A **secret recipe** with no patent. Koala could license it to another chain, so it is separable and is recognized too.\n- A **reputation for friendly service**. No contract creates it, and nobody could buy it without the restaurants. It meets neither test, so its value stays in goodwill.",
+          "followups": [
+            "How would Bear Co. value the franchise agreement?",
+            "What if Bear Co. does not plan to use the recipe?",
+            "What if Bear Co. itself had granted the franchise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.separate-intangible-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What stays in goodwill is not amortized by most companies, while an intangible with a limited life is. Suppose a buyer overlooks a customer list worth $400,000 with an eight-year life. It leaves out $400,000 ÷ 8 = $50,000 of amortization a year, and income is overstated by that much, before tax, every year.\n\nShareholders lose information too. A balance sheet that shows patents, brands, and customer relationships tells them what the money bought. One large goodwill figure tells them only that management paid a lot.",
+          "followups": [
+            "How is acquired in-process research treated?",
+            "Which intangibles may a private company leave in goodwill?",
+            "What is a defensive intangible asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.separate-intangible-criteria.card-plain": 1,
+        "bar-business-combinations.separate-intangible-criteria.card-example": 1,
+        "bar-business-combinations.separate-intangible-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.assembled-workforce",
+      "hash": "830d077b3580",
+      "answers": [
+        {
+          "id": "bar-business-combinations.assembled-workforce.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A trained staff is worth something: the buyer does not have to spend months hiring and teaching. So the price goes up. But the company does not own its people. They can resign tomorrow, and nobody can lift the team out and sell it without the business.\n\nAn item with no legal right behind it and no way to be sold on its own does not get its own line. The $90,000 is not ignored, though. The buyer paid for it, so it ends up in the leftover, which is goodwill.",
+          "followups": [
+            "What are the two criteria for a separate intangible?",
+            "What else ends up inside goodwill?",
+            "Is a noncompete agreement treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.assembled-workforce.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pays $1,000,000 for all of Cub Co. Cub's identifiable net assets, including a customer list it had never recorded, have a fair value of $820,000. An appraiser also puts the trained staff at $60,000.\n\nGoodwill is $1,000,000 - $820,000 = **$180,000**. The $60,000 for the staff is already inside it, because Polar paid for the staff and found no other asset to charge.\n\nThe mistake would be to record a $60,000 workforce asset and goodwill of only $120,000.",
+          "followups": [
+            "Why does the customer list get its own line?",
+            "What happens to goodwill if the staff leave later?",
+            "What if the staff had signed noncompete agreements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.assembled-workforce.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling the staff a separate asset would put a value on the balance sheet that the company does not control, and then amortize it. Goodwill would be $90,000 too low, and income would carry a yearly charge that U.S. GAAP does not allow.\n\nIt also tells investors how to read goodwill. When an advertising agency or a consulting firm is bought, much of the price is for people. A large goodwill figure in such a deal rests on staff who can walk out, which is one reason to watch it for impairment.",
+          "followups": [
+            "How often is goodwill tested for impairment?",
+            "Is goodwill ever amortized?",
+            "What other benefits does goodwill reflect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.assembled-workforce.card-plain": 1,
+        "bar-business-combinations.assembled-workforce.card-example": 1,
+        "bar-business-combinations.assembled-workforce.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.acquired-contract-liabilities",
+      "hash": "2fae5342ff4a",
+      "answers": [
+        {
+          "id": "bar-business-combinations.acquired-contract-liabilities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The acquired company took customers' money in advance and still owes them the service. The buyer takes over that promise.\n\nAlmost everything else in the deal is marked to fair value. Here the buyer simply steps into the seller's shoes and measures the obligation as if it had signed those customers itself on the original terms. When the seller applied the revenue standard correctly, that usually gives the same figure the seller already had on its books, and the revenue carries on without a break.",
+          "followups": [
+            "Do contract assets get the same treatment?",
+            "What other items are exceptions to fair value?",
+            "How does this liability affect goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquired-contract-liabilities.card-example.v1",
+          "preset": "card-example",
+          "text": "On January 1, Koala Co. sells a two-year software subscription and collects $24,000 up front. Kodiak Co. acquires Koala on July 1, when 18 of the 24 months remain.\n\nUnder the revenue standard, the unearned part is $24,000 × 18/24 = **$18,000**. Kodiak records an $18,000 liability and earns $1,000 a month from then on, just as Koala did.\n\nSuppose the fair value of the remaining obligation were only $11,000. Kodiak would still record $18,000, because this is one of the exceptions to fair value.",
+          "followups": [
+            "How would goodwill differ at $11,000 instead of $18,000?",
+            "What if the customer still owed the money at closing?",
+            "Which standard sets this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquired-contract-liabilities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers used to measure this liability at fair value, which was often well below the amount customers had paid. The difference was never reported as anyone's revenue. If $700,000 of a target's deferred revenue was cut to $400,000, then $300,000 of paid subscriptions vanished from the income statement.\n\nInvestors in software companies saw sales sag after every acquisition and then recover, with no change in customers or prices. Carrying the contracts over under the revenue standard takes out that false dip, so a year-to-year comparison reflects the business and not the deal.",
+          "followups": [
+            "What did the older approach do to goodwill?",
+            "Are the acquiree's leases measured at fair value?",
+            "Does this rule cover contract assets too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.acquired-contract-liabilities.card-plain": 1,
+        "bar-business-combinations.acquired-contract-liabilities.card-example": 1,
+        "bar-business-combinations.acquired-contract-liabilities.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.reacquired-right",
+      "hash": "32eb008fa0ff",
+      "answers": [
+        {
+          "id": "bar-business-combinations.reacquired-right.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer once licensed something of its own to the company it is now buying. By buying the company, it gets the license back.\n\nHow long is that worth something? Only as long as the contract says: three years. A renewal may have been likely between two separate companies, but from now on the buyer would be renewing with itself, whenever it liked. Counting those renewals could stretch the asset's life for as long as the buyer cared to claim. The written term is a firm place to stop.",
+          "followups": [
+            "What if the license terms are better than market?",
+            "Where does the value of the renewals end up?",
+            "Why is this right kept apart from goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.reacquired-right.card-example.v1",
+          "preset": "card-example",
+          "text": "Years ago, Panda Industries granted Cub Co. a license to use its technology. Panda now acquires Cub with five years left on the license, at market terms. The right is worth $250,000 for those five years, or $420,000 if you count the renewals that both sides had expected.\n\nPanda records a reacquired right of **$250,000**, separately from goodwill, and amortizes $250,000 ÷ 5 = $50,000 a year. The extra $170,000 is not recorded as part of the right. If Panda's price covered it, it falls into goodwill.",
+          "followups": [
+            "What if the license terms were below market?",
+            "What happens at the end of the five years?",
+            "How would a license from another company be measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.reacquired-right.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expected renewals would let the buyer choose its own expense. A $300,000 right spread over its three contractual years costs $100,000 a year. Stretch it over ten and the charge drops to $30,000, so reported income rises by $70,000 a year on nothing but an assumption about renewing with yourself.\n\nThe amount recorded would be inflated as well, with less left in goodwill. No outside party could confirm either figure, since the other side of the contract no longer exists. The contract's own end date can be checked by anyone.",
+          "followups": [
+            "Which other items are exceptions to fair value?",
+            "How is a gain on settling a preexisting relationship recorded?",
+            "Is a reacquired right ever indefinite-lived?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.reacquired-right.card-plain": 1,
+        "bar-business-combinations.reacquired-right.card-example": 1,
+        "bar-business-combinations.reacquired-right.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.acquiree-contingencies",
+      "hash": "7c8e54810fd6",
+      "answers": [
+        {
+          "id": "bar-business-combinations.acquiree-contingencies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer inherits the lawsuit along with the company, and a careful buyer paid less because of it. So the lawsuit has a price today, built from the chance of losing and the amounts at stake.\n\nIf that price can be worked out, it goes on the books, even when a loss is far from certain. The usual rule, which waits until a loss is probable, is only the fallback for a claim whose fair value nobody can determine.",
+          "followups": [
+            "What happens to the liability after the acquisition date?",
+            "What if the seller agrees to cover the loss?",
+            "How does recording the lawsuit change goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquiree-contingencies.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. acquires Polar Inc., which is defending a lawsuit. Losing would cost $500,000, and the lawyers put the chance at 30%.\n\n- **Fair value can be determined.** Leaving discounting and risk aside, it is about 30% × $500,000 = $150,000. Bear Co. records a $150,000 liability, which raises goodwill by $150,000, before any tax effect.\n- **Fair value cannot be determined.** The loss is not probable, so Bear Co. records nothing at the acquisition date and follows the claim afterward under the ordinary contingency rules.",
+          "followups": [
+            "What if the chance of losing were 80%?",
+            "How long does Bear Co. have to determine fair value?",
+            "What if Bear Co. wins the case later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquiree-contingencies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer that says \"it isn't probable, so we recorded nothing\" makes the deal look cleaner than it was. Liabilities and goodwill are both too low, and shareholders do not learn that the company took on a claim with a known price.\n\nThe error comes back later. If the case is lost, the whole loss lands in earnings as though it were fresh bad news, when the buyer knew of the risk and bargained for it. Lenders who relied on the first balance sheet were counting on net assets that were partly spoken for.",
+          "followups": [
+            "Why is the ordinary contingency rule stricter?",
+            "Do acquired gain contingencies follow the same approach?",
+            "When does an indemnification asset offset the liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.acquiree-contingencies.card-plain": 1,
+        "bar-business-combinations.acquiree-contingencies.card-example": 1,
+        "bar-business-combinations.acquiree-contingencies.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.indemnification-asset",
+      "hash": "9cb71948e49c",
+      "answers": [
+        {
+          "id": "bar-business-combinations.indemnification-asset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller says, \"If that old problem costs you anything, I'll pay you back.\" For the buyer, the promise works like insurance on one particular risk, so it is an asset.\n\nIt should mirror the problem it covers. When the liability appears, the asset appears, measured the same way. Otherwise the books would show a loss the buyer will never bear, or a claim for a loss that is not there yet. Two things can make the asset smaller than the liability: a cap in the contract, and a seller who may not be able to pay.",
+          "followups": [
+            "What effect does the asset have on goodwill?",
+            "What if the seller runs out of money?",
+            "When is the underlying liability recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.indemnification-asset.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. buys Grizzly Inc., which must clean up a polluted site. The liability's fair value cannot be determined, but the cost is probable and estimated at $300,000, so Kodiak records $300,000. The seller, who is able to pay, agreed to cover the first $200,000.\n\nKodiak also records a **$200,000 indemnification asset**, on the same basis and stopped at the cap. The remaining $100,000 lowers identifiable net assets, so it raises goodwill by $100,000.\n\nIf the cleanup had not qualified to be recorded, there would be no asset either, signed promise or not.",
+          "followups": [
+            "What if the seller could pay only $120,000?",
+            "What if there were no cap in the agreement?",
+            "What if the liability were measured at fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.indemnification-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record the liability and forget the promise, and a $120,000 claim that the seller will pay looks like the buyer's own burden. Net assets are too low and goodwill is $120,000 too high. When the seller pays, the buyer seems to have made a gain, although it only got what it had bargained for.\n\nRecording the promise alone would be just as wrong in the other direction. The limits matter as well: if the seller goes under, the buyer's shareholders are left with the bill, so an asset nobody will pay should not sit at its full amount.",
+          "followups": [
+            "Which contingencies get recorded at fair value?",
+            "Is the indemnification asset part of identifiable net assets?",
+            "What happens when the lawsuit is settled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.indemnification-asset.card-plain": 1,
+        "bar-business-combinations.indemnification-asset.card-example": 1,
+        "bar-business-combinations.indemnification-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.deferred-tax-and-goodwill",
+      "hash": "21a14b7904eb",
+      "answers": [
+        {
+          "id": "bar-business-combinations.deferred-tax-and-goodwill.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer's books say the net assets are worth $1,500,000. The tax authority still sees $1,100,000, because buying the shares left the old tax bases in place. The $400,000 in between will never be deducted, so at 25% the buyer faces $100,000 of extra tax in later years.\n\nThat future bill came with the company, so it counts as one more liability taken over. A larger liability means smaller net assets, and since goodwill is whatever is left, it grows by the same $100,000.",
+          "followups": [
+            "Why do the tax bases carry over?",
+            "What if the tax bases were above fair value?",
+            "Why is there no deferred tax on goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.deferred-tax-and-goodwill.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the difference between book and tax.** $1,500,000 - $1,100,000 = $400,000. The books carry more than the tax return can deduct.\n2. **Tax it.** 25% × $400,000 = $100,000, a deferred tax liability.\n3. **Put it with the net assets.** It is a liability assumed in the deal: $1,500,000 - $100,000 = $1,400,000.\n4. **Find goodwill.** $2,000,000 - $1,400,000 = **$600,000**.\n\nThe usual slip is to stop at $2,000,000 - $1,500,000 = $500,000, which forgets the tax. The opposite slip is to add a deferred tax liability on the goodwill itself. That would raise goodwill, which would raise the liability again, without end.",
+          "followups": [
+            "What is the entry for this acquisition?",
+            "How does the liability unwind in later years?",
+            "What if goodwill were deductible for tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.deferred-tax-and-goodwill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer of shares gives up future tax deductions that a buyer of the assets might have had, and that has a cost. Leave it out here and liabilities are $100,000 too low. In later years, the tax bill keeps coming out higher than book income suggests, with nothing on the balance sheet to explain it.\n\nIt also helps an analyst read goodwill. Of the $600,000, $100,000 is only the mirror image of the deferred tax liability. Someone who took the whole figure as a premium for synergies would think that management overpaid by more than it did.",
+          "followups": [
+            "What does the rest of goodwill represent?",
+            "Which other items follow their own standards?",
+            "Which tax rate is used at the acquisition date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.deferred-tax-and-goodwill.card-plain": 1,
+        "bar-business-combinations.deferred-tax-and-goodwill.card-steps": 1,
+        "bar-business-combinations.deferred-tax-and-goodwill.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.consideration-transferred",
+      "hash": "feddc4a76266",
+      "answers": [
+        {
+          "id": "bar-business-combinations.consideration-transferred.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Add up everything the buyer hands to the sellers, at what it is worth on closing day. Cash is easy. Shares count at the price they would fetch, not at the $1 printed on them. The promise of more money later counts too, at $60,000 rather than $100,000, because it may never be paid in full, or at all.\n\nThe $25,000 went to lawyers. The sellers never saw it, so it is not part of what the business cost.",
+          "followups": [
+            "What happens if the earn-out is paid in full?",
+            "How are the shares split in the entry?",
+            "What if the buyer had handed over land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.consideration-transferred.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash.** $200,000, as paid.\n2. **Shares at fair value.** 10,000 × $45 = $450,000. Par value matters later, when the entry splits this between common stock and paid-in capital, but not here.\n3. **Earn-out at fair value.** $60,000. The $100,000 maximum ignores the chance of paying less.\n4. **Add them up.** $200,000 + $450,000 + $60,000 = **$710,000**.\n5. **Leave out the legal fees.** The $25,000 is an expense of the period.\n\nEach trap gives its own wrong answer: $750,000 with the maximum earn-out, $735,000 with the fees added, and $270,000 with the shares at par.",
+          "followups": [
+            "How do I turn this into goodwill?",
+            "What entry records the shares issued?",
+            "Where would the costs of issuing the shares go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.consideration-transferred.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goodwill is a leftover, so every dollar of error here lands there. Add the $25,000 of fees and goodwill is $25,000 too high, while this year's income is overstated because the expense disappeared.\n\nCounting the shares at par is worse. The price would look $440,000 lower than it was, perhaps low enough to report a bargain gain that never happened. The buyer's own shareholders would be the ones misled. Their stake was diluted by 10,000 shares worth $45 each, and the statements should show what they gave up for the business.",
+          "followups": [
+            "When does a real bargain purchase occur?",
+            "Why are the deal's legal fees expensed?",
+            "Does the earn-out's later change affect this total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.consideration-transferred.card-plain": 1,
+        "bar-business-combinations.consideration-transferred.card-steps": 1,
+        "bar-business-combinations.consideration-transferred.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.deal-cost-treatment",
+      "hash": "f4c6a4d8c242",
+      "answers": [
+        {
+          "id": "bar-business-combinations.deal-cost-treatment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each payment bought.\n\nThe advisers' fee bought advice, which is used up once the deal is done, so it is an expense. The cost of issuing shares means that the company raised a little less from its new owners, so it comes out of equity. The cost of issuing debt means that it borrowed a little less in effect, so it comes off the debt.\n\nNone of the three went to the sellers, so none of them is part of the price of the business.",
+          "followups": [
+            "What does count as consideration transferred?",
+            "Are these costs treated differently in an asset acquisition?",
+            "Is the buyer's own staff time expensed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.deal-cost-treatment.card-example.v1",
+          "preset": "card-example",
+          "text": "To buy Cub Co., Bear Co. pays an investment bank $40,000 for advice, $15,000 to issue the new shares it gives the sellers, and $9,000 to issue the bonds that raise the cash:\n\n```journal\nDr. Acquisition Expense[x] 40,000\nDr. Additional Paid-In Capital[e] 15,000\nDr. Debt Issue Costs[cl] 9,000\nCr. Cash[a] 64,000\n```\n\nOnly $40,000 reaches income right away. The $9,000 lowers the carrying amount of the bonds, and it becomes interest expense over their life. Goodwill is the same as it would have been with no costs at all.",
+          "followups": [
+            "How do the shares themselves enter the deal's price?",
+            "What if this were an asset acquisition instead?",
+            "What would goodwill look like if fees were added?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.deal-cost-treatment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Advisers on a large deal can cost millions. Added to goodwill, that money would sit on the balance sheet as if it were an asset, and shareholders would never see in income what the deal cost to arrange. Expensing it puts the cost in front of them in the year it was spent.\n\nOverdoing it is an error too. Expense the cost of issuing shares and income is too low, although raising money from owners is not a loss. Expense the bond costs at once and interest in later years understates what the borrowing really cost.",
+          "followups": [
+            "Why are the same fees capitalized in an asset purchase?",
+            "What goes into goodwill instead?",
+            "Which period do advisory fees belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.deal-cost-treatment.card-plain": 1,
+        "bar-business-combinations.deal-cost-treatment.card-example": 1,
+        "bar-business-combinations.deal-cost-treatment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.payments-tied-to-employment",
+      "hash": "74d85529aa38",
+      "answers": [
+        {
+          "id": "bar-business-combinations.payments-tied-to-employment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller gets the extra money only by staying on the job. Quit early, and it is gone. That is how a bonus for staying works, whatever the contract calls it. The company is paying for work still to be done, not for the business it already has.\n\nSo the cost belongs with salaries, spread over the time the seller has to stay. It is not part of the price, and it never reaches goodwill.",
+          "followups": [
+            "What if the seller gets paid even after leaving?",
+            "How is a true earn-out measured?",
+            "What other payments are kept apart from the deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.payments-tied-to-employment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys Koala Co. from its founder for $2,000,000 in cash. It promises another $300,000 if the founder still works there three years later. A founder who leaves sooner gets nothing.\n\nThe consideration transferred is **$2,000,000**. The $300,000 is pay, so Polar records $300,000 ÷ 3 = $100,000 of compensation expense in each of the three years.\n\nSuppose instead the $300,000 depended on Koala's sales and was owed whether or not the founder stayed. That points toward contingent consideration, included in the price at its fair value, though other factors, such as whether the founder's salary is reasonable, still count.",
+          "followups": [
+            "How would the second version change goodwill?",
+            "What if the founder's salary were unusually low?",
+            "What happens if the founder leaves in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.payments-tied-to-employment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer would much rather call this price than pay. Goodwill usually sits on the balance sheet without amortization, while wages come out of income. Put $300,000 of stay bonuses into goodwill and income is overstated by $300,000 over the years the seller works.\n\nInvestors would also misjudge the business. They would believe it earns those profits without paying its key person, and they might value the company on margins that it cannot keep. Looking at what happens when the seller quits cuts through whatever name the contract uses.",
+          "followups": [
+            "Which factors matter when employment is not required?",
+            "How are replacement share awards split?",
+            "Does goodwill change if the seller earns the bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.payments-tied-to-employment.card-plain": 1,
+        "bar-business-combinations.payments-tied-to-employment.card-example": 1,
+        "bar-business-combinations.payments-tied-to-employment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.replacement-awards",
+      "hash": "70900ece0393",
+      "answers": [
+        {
+          "id": "bar-business-combinations.replacement-awards.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees of the acquired company had worked two of the three years needed to earn their award. The buyer now has to make good on it with an award of its own.\n\nThe two years already worked benefited the old owners, so honoring that part is like taking over one of the company's debts: it belongs in the price. The third year will be worked for the buyer. That part is ordinary pay for future work, and it becomes an expense as the year goes by.",
+          "followups": [
+            "What if the award had been fully vested?",
+            "What if the new award is worth more?",
+            "What if the buyer replaces the award voluntarily?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.replacement-awards.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total service.** 2 years before the deal + 1 year after = 3 years. The award's original period is also 3 years, so the greater of the two is 3.\n2. **Share earned before the deal.** 2 ÷ 3.\n3. **The part of the price.** $120,000 × 2/3 = **$80,000**, based on the value of the acquiree's award.\n4. **The rest.** $120,000 - $80,000 = $40,000, recorded as compensation cost over the year still to be worked.\n\nThe usual slip is to put the whole $120,000 into the price because the buyer was obligated to replace the award. The obligation is what lets any of it count; the service already done decides how much.",
+          "followups": [
+            "What if the replacement award were worth $150,000?",
+            "What if no further service were required?",
+            "When is the $40,000 expensed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.replacement-awards.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting the full $120,000 into the price would make goodwill $40,000 too high and hide $40,000 of next year's pay. Income would look better than it is just when investors are judging whether the deal worked.\n\nDividing by the greater of the two service periods closes a loophole. If the buyer waived the last year of service, total service would be only two years, and a careless calculation would count the whole award as price. The original three-year period keeps the share at two thirds, so the buyer cannot turn pay into goodwill by being generous.",
+          "followups": [
+            "How is an excess in the new award's value treated?",
+            "Why are payments to sellers who stay also compensation?",
+            "What if the award were already fully vested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.replacement-awards.card-plain": 1,
+        "bar-business-combinations.replacement-awards.card-steps": 1,
+        "bar-business-combinations.replacement-awards.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.goodwill-formula",
+      "hash": "2658c0c53e26",
+      "answers": [
+        {
+          "id": "bar-business-combinations.goodwill-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "First work out what the whole company is worth, going by the deal. That takes every owner's stake: the part the buyer just paid for, the part that outsiders kept, and any part the buyer already had.\n\nThen subtract the things you can point to, at what they are worth today, less the debts. Whatever remains is goodwill, the extra value of the business as a going operation. You need all the stakes because the net assets you subtract are the whole company's, not just the buyer's share.",
+          "followups": [
+            "What if the answer comes out negative?",
+            "What if the buyer acquires 100% in one step?",
+            "Why use fair value for a stake already held?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.goodwill-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. already holds 10% of Panda Industries, worth $60,000. It pays $420,000 for another 60% and gains control. The 30% that outsiders keep is worth $170,000. Panda's identifiable net assets are on its books at $450,000 but have a fair value of $580,000.\n\nGoodwill = $420,000 + $170,000 + $60,000 - $580,000 = **$70,000**\n\nSubtracting the $450,000 book value instead would give $200,000, which mixes in $130,000 of value that belongs to assets Kodiak can name.",
+          "followups": [
+            "What gain might Kodiak record on its old 10%?",
+            "How is the outsiders' 30% valued?",
+            "What if Panda had an unrecorded patent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.goodwill-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Drop a term and the answer can change its sign. A buyer pays $420,000 for 70% of a company with $500,000 of identifiable net assets. That looks like an $80,000 bargain, which would go straight into income. Add the outsiders' stake, worth $170,000, and it turns out to be $90,000 of goodwill. The gain was never real, and investors would have paid for a share of it.\n\nUsing book value errs the other way. Goodwill is inflated, buildings and patents stay at old costs, and the depreciation charged against income is too low for years.",
+          "followups": [
+            "What must a buyer do before recording a bargain gain?",
+            "Is goodwill amortized or tested for impairment?",
+            "Can a company record goodwill it built itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.goodwill-formula.card-plain": 1,
+        "bar-business-combinations.goodwill-formula.card-example": 1,
+        "bar-business-combinations.goodwill-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.goodwill-from-fair-values",
+      "hash": "2e285dc48b29",
+      "answers": [
+        {
+          "id": "bar-business-combinations.goodwill-from-fair-values.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer is not buying the seller's ledger. It is buying the things themselves, at today's prices. The ledger shows what the seller paid years ago, and it leaves out the customer list altogether, because the seller built it rather than bought it.\n\nSo make a new list: $700,000 for what was recorded, at current values, and $75,000 for the customers. That explains $775,000 of the $900,000. The last $125,000 is what the buyer paid for the business as a whole.",
+          "followups": [
+            "Why wasn't the customer list on the seller's books?",
+            "What else might a buyer find unrecorded?",
+            "Would a trained workforce be added to the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.goodwill-from-fair-values.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value what is on the books.** Use the $700,000 fair value and ignore the $560,000 book value.\n2. **Add what is not on the books.** The customer list could be sold separately, so it is an identifiable intangible: $700,000 + $75,000 = $775,000.\n3. **Subtract from the price.** $900,000 - $775,000 = **$125,000** of goodwill.\n\nTwo shortcuts go wrong. Using book value gives $900,000 - $560,000 = $340,000. Using fair value but forgetting the customer list gives $900,000 - $700,000 = $200,000.",
+          "followups": [
+            "What would the full acquisition entry look like?",
+            "How would deferred taxes change this answer?",
+            "What if the buyer had bought only 80%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.goodwill-from-fair-values.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Book values would report $340,000 of goodwill, nearly three times the right figure. Shareholders would conclude that management paid a huge premium for hopes, when $215,000 of it bought real assets and customers.\n\nFuture income would be wrong as well. A building marked up to fair value brings more depreciation, and a customer list is amortized over the years it helps. Leave both amounts in goodwill, which most companies do not amortize, and expenses are understated year after year, until an impairment test perhaps brings the loss out all at once.",
+          "followups": [
+            "When is goodwill tested for impairment?",
+            "May a private company leave customer lists in goodwill?",
+            "Which criteria make an intangible identifiable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.goodwill-from-fair-values.card-plain": 1,
+        "bar-business-combinations.goodwill-from-fair-values.card-steps": 1,
+        "bar-business-combinations.goodwill-from-fair-values.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.acquisition-entry-with-shares",
+      "hash": "8c888f6c463a",
+      "answers": [
+        {
+          "id": "bar-business-combinations.acquisition-entry-with-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The debit side shows what the buyer got: the assets, plus goodwill for the premium. The credit side shows what it gave or took on: the target's debts, its own cash, its new shares, and a promise to pay more later.\n\nThe shares are worth $300,000 in total, but the law attaches a $1 par value to each, so they are split between common stock and additional paid-in capital. Goodwill is found last. It is the amount that explains why the buyer gave more than the net assets are worth.",
+          "followups": [
+            "Why is the earn-out a liability and not equity?",
+            "Where would advisory fees appear?",
+            "What if only 80% had been acquired?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquisition-entry-with-shares.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value the shares.** 10,000 × $30 = $300,000. Common stock takes the par, 10,000 × $1 = $10,000, and additional paid-in capital the other $290,000.\n2. **Total the consideration.** $500,000 + $300,000 + $50,000 = $850,000.\n3. **Find the net assets.** $1,000,000 - $200,000 = $800,000.\n4. **Find goodwill.** $850,000 - $800,000 = **$50,000**.\n5. **Check the entry.** The debits are $1,000,000 + $50,000 = $1,050,000. The credits are $200,000 + $500,000 + $10,000 + $290,000 + $50,000 = $1,050,000.\n\nThe slip to avoid is leaving out the earn-out because nothing has been paid yet. Goodwill would come out at zero, and a real liability would be missing.",
+          "followups": [
+            "What happens if the earn-out's value rises?",
+            "How would share issue costs change this entry?",
+            "What if the net assets were worth $900,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquisition-entry-with-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On the day of the deal, the buyer's balance sheet takes on $250,000 of new obligations: the target's $200,000 of debts and the $50,000 earn-out. A bank watching the ratio of debt to equity needs to see both. Leave out the earn-out and debt looks lighter than it is, and goodwill disappears with it.\n\nThe credit to equity matters to the buyer's own shareholders. It shows that $300,000 of the price was paid by giving new owners a part of the company, which would be invisible if the shares were recorded at $10,000 of par alone.",
+          "followups": [
+            "Is the earn-out remeasured after closing?",
+            "How is goodwill treated in later years?",
+            "Are the target's old equity accounts carried over?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.acquisition-entry-with-shares.card-plain": 1,
+        "bar-business-combinations.acquisition-entry-with-shares.card-steps": 1,
+        "bar-business-combinations.acquisition-entry-with-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.pushdown-accounting",
+      "hash": "e7c133f72361",
+      "answers": [
+        {
+          "id": "bar-business-combinations.pushdown-accounting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A new owner has just put fresh values on everything the subsidiary holds. The subsidiary still sends its own statements to its bank, based on its old costs. Pushdown accounting lets it adopt the new owner's values, goodwill included, in its own books. It is a choice, made each time control changes hands.\n\nA bargain gain is the one thing it does not copy into income. The owner got the good deal, not the subsidiary, so the difference goes into the subsidiary's equity instead.",
+          "followups": [
+            "Does the buyer's acquisition debt appear in these statements?",
+            "Can the subsidiary elect it later?",
+            "Does an earn-out appear in the subsidiary's books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.pushdown-accounting.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. pays $700,000 for all of Cub Co. Cub's books show net assets of $450,000. Grizzly measures them at $620,000 and recognizes $80,000 of goodwill.\n\n- **Cub elects pushdown accounting:** its own balance sheet shows net assets of $620,000 plus goodwill of $80,000, so its equity becomes **$700,000**, the price Grizzly paid.\n- **Cub does not elect it:** its own statements stay at $450,000, and the new values appear only in Grizzly's consolidated statements.\n\nOnce Cub applies it to this deal, it cannot go back.",
+          "followups": [
+            "What if Grizzly had made a bargain purchase?",
+            "How would Cub's future depreciation change?",
+            "What if Cub jointly borrowed the purchase money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.pushdown-accounting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The subsidiary's lender can see its borrower's figures change overnight without a dollar coming in. Assets and equity usually jump, so the company looks less indebted. But the higher values bring more depreciation and amortization, so reported income falls.\n\nA loan covenant tied to equity may suddenly look safe, and one tied to income may be broken. Because the choice cannot be undone for that change in control, managers should work out both effects before electing, and a lender should know which basis it is reading.",
+          "followups": [
+            "When may an acquiree make the election?",
+            "Why does the bargain gain skip the income statement?",
+            "Do consolidated statements change if the subsidiary elects it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.pushdown-accounting.card-plain": 1,
+        "bar-business-combinations.pushdown-accounting.card-example": 1,
+        "bar-business-combinations.pushdown-accounting.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.bargain-purchase-entry",
+      "hash": "86f8b0a53a2b",
+      "answers": [
+        {
+          "id": "bar-business-combinations.bargain-purchase-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kodiak paid $340,000 for a company whose assets, less its debts, are worth $410,000. Sellers seldom give away $70,000, so the first suspicion should be a mistake: a debt nobody noticed, or an asset valued too high.\n\nSo Kodiak goes over its work again. If the numbers hold up, the bargain is real, perhaps because the seller had to sell in a hurry. Kodiak is better off by $70,000, and that is a gain in earnings.",
+          "followups": [
+            "Why can't Kodiak just lower the asset values?",
+            "What if the reassessment finds another liability?",
+            "Who gets the gain when there is a noncontrolling interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.bargain-purchase-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net assets.** $500,000 - $90,000 = $410,000.\n2. **Compare with the price.** $410,000 - $340,000 = $70,000. The buyer paid less than fair value, so there is no goodwill.\n3. **Reassess.** Before booking anything, Kodiak checks that it found every asset and liability and reviews how it measured them.\n4. **Record what is left.** The $70,000 is a **gain on bargain purchase**. Credits of $90,000 + $340,000 + $70,000 equal the $500,000 debit.\n\nThe usual slip is to scale the assets down until the gain disappears. That is how an asset acquisition works. In a business combination, the assets stay at fair value.",
+          "followups": [
+            "What if Kodiak had bought only 80%?",
+            "Would this gain appear in an asset acquisition?",
+            "How would Kodiak's legal fees be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.bargain-purchase-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bargain gain is income from buying, not from selling anything, which makes it tempting. Overlook a $50,000 lawsuit in the target and the gain swells from $20,000 to $70,000. The profit arrives on day one, and the loss arrives later, in someone else's year.\n\nThat is why the reassessment comes first. Investors should treat the gain with care as well. It brings in no cash and will not happen again next year, so an analyst takes it out before judging how the company earns its living.",
+          "followups": [
+            "In what situations do real bargain purchases happen?",
+            "How are an acquiree's lawsuits measured?",
+            "Can the gain change during the measurement period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.bargain-purchase-entry.card-plain": 1,
+        "bar-business-combinations.bargain-purchase-entry.card-steps": 1,
+        "bar-business-combinations.bargain-purchase-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.nci-measurement",
+      "hash": "9632f3553a75",
+      "answers": [
+        {
+          "id": "bar-business-combinations.nci-measurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer runs the company but does not own all of it. Outsiders still hold some shares, and their piece needs a value.\n\nU.S. GAAP asks what that stake is worth today, usually going by the share price. That worth includes the outsiders' slice of the company's goodwill, not only their share of the listed assets. So the goodwill recorded covers the whole company. And because the outsiders are part owners, not lenders, their stake sits in equity, on its own line.",
+          "followups": [
+            "Why might NCI shares be worth less per share?",
+            "What does \"full goodwill\" mean?",
+            "What if the outsiders' shares are not traded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.nci-measurement.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pays $690,000 for 75% of Koala Co., which has 10,000 shares. The 2,500 shares that Polar did not buy trade at $84, so the NCI is 2,500 × $84 = **$210,000**. Koala's identifiable net assets are worth $800,000.\n\nGoodwill = $690,000 + $210,000 - $800,000 = $100,000\n\nA company using the alternative that IFRS allows could measure the NCI at 25% × $800,000 = $200,000, which gives goodwill of only $90,000. U.S. GAAP does not permit that shortcut.",
+          "followups": [
+            "How much of the $100,000 belongs to the NCI?",
+            "Where does the $210,000 appear on the balance sheet?",
+            "Why is Polar's price per share higher than $84?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.nci-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The measurement sets both goodwill and equity. Value the outsiders at their share of net assets alone and both come out too low, which makes the group look more indebted to a lender than it is.\n\nThe separate line matters to the parent's shareholders. Part of the group's equity is not theirs, and they need to see how much. It also explains why two companies can report different goodwill for the same kind of deal. If one follows IFRS and chose the proportionate method, an analyst has to adjust before comparing them.",
+          "followups": [
+            "Is all of the subsidiary's income the parent's?",
+            "Is NCI ever shown as a liability?",
+            "How is goodwill split between parent and NCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.nci-measurement.card-plain": 1,
+        "bar-business-combinations.nci-measurement.card-example": 1,
+        "bar-business-combinations.nci-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.acquisition-entry-with-nci",
+      "hash": "d8fbd11b7d8a",
+      "answers": [
+        {
+          "id": "bar-business-combinations.acquisition-entry-with-nci.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kodiak owns 70% of Koala but controls all of it. It decides how every building is used and which bills are paid. So all of Koala's assets and debts go on the books, not 70% of them.\n\nThe outsiders' 30% is not forgotten. It appears on the credit side, in equity, at what it is worth: $250,000. Kodiak's payment and the outsiders' stake together say the whole company is worth $880,000, against $750,000 of net assets. The $130,000 gap is goodwill.",
+          "followups": [
+            "Why isn't the NCI simply 30% of net assets?",
+            "How much goodwill belongs to Kodiak?",
+            "What if Kodiak already owned some shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquisition-entry-with-nci.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net assets, all of them.** $900,000 - $150,000 = $750,000.\n2. **Value of the whole company.** What Kodiak paid plus what the outsiders kept: $630,000 + $250,000 = $880,000.\n3. **Goodwill.** $880,000 - $750,000 = **$130,000**.\n4. **Check the entry.** The debits are $900,000 + $130,000 = $1,030,000. The credits are $150,000 + $630,000 + $250,000 = $1,030,000.\n\nTwo slips are common. One is to record 70% of the assets and liabilities. The other is to measure the NCI at 30% × $750,000 = $225,000, which U.S. GAAP does not allow. Goodwill would then come out $25,000 too low.",
+          "followups": [
+            "How does the $130,000 split between the two owners?",
+            "What if the NCI's fair value were $200,000?",
+            "Does this entry appear on Kodiak's own books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.acquisition-entry-with-nci.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording only 70% would leave $270,000 of assets and $45,000 of debts off the consolidated balance sheet, though Kodiak's managers control them all. Koala's creditors would find part of what they are owed missing, and Kodiak's lenders would see a smaller group with fewer debts than it really has.\n\nRecording all of it without the NCI would mislead in another way, by suggesting that Kodiak's shareholders own everything. The $250,000 line in equity tells them that outsiders have a claim on Koala's net assets, and a share of its profits.",
+          "followups": [
+            "How is the subsidiary's income shared afterward?",
+            "Why does U.S. GAAP require fair value for the NCI?",
+            "What happens to Koala's old equity accounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.acquisition-entry-with-nci.card-plain": 1,
+        "bar-business-combinations.acquisition-entry-with-nci.card-steps": 1,
+        "bar-business-combinations.acquisition-entry-with-nci.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.goodwill-parent-and-nci",
+      "hash": "ec62e1fa6f26",
+      "answers": [
+        {
+          "id": "bar-business-combinations.goodwill-parent-and-nci.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each group of owners has its own goodwill: what its stake is worth beyond its share of the net assets.\n\nThe two do not match up by percentage, because the parent paid extra to be in charge. It gave $360,000 for 80%, or $4,500 for each 1%. The outsiders' shares are worth $85,000 for 20%, or $4,250 for each 1%. A small stake cannot choose the managers or set the dividends, so buyers pay less for it. That is why most of the $45,000 belongs to the parent.",
+          "followups": [
+            "What is a control premium?",
+            "When could the split match the ownership percentages?",
+            "Would IFRS show the NCI's goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.goodwill-parent-and-nci.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The parent's portion.** Its share of net assets is 80% × $400,000 = $320,000. It paid $360,000, so $360,000 - $320,000 = **$40,000**.\n2. **The NCI's portion.** Its share is 20% × $400,000 = $80,000. Its stake is worth $85,000, so $85,000 - $80,000 = **$5,000**.\n3. **Check against total goodwill.** $360,000 + $85,000 - $400,000 = $45,000, and $40,000 + $5,000 = $45,000.\n\nThe usual slip is to find the $45,000 and split it 80/20, which gives $36,000 and $9,000. That spreads the parent's control premium over owners who did not pay it.",
+          "followups": [
+            "What if the NCI's fair value were $90,000?",
+            "What is the full acquisition entry here?",
+            "Could the NCI's portion of goodwill be negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.goodwill-parent-and-nci.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A tempting shortcut values the outsiders from the parent's own price: $360,000 ÷ 80% = $450,000 for the whole company, so $90,000 for the other 20%. Here that would overstate both the NCI and goodwill by $5,000, because it treats the premium for control as something every share is worth.\n\nIn a large deal, the same shortcut could add millions to goodwill that nobody paid for and that may have to be written off later. The outsiders would also be shown with a larger claim than their shares would bring in the market.",
+          "followups": [
+            "How is the NCI's fair value usually found?",
+            "Why does the IFRS option leave out the NCI's goodwill?",
+            "Where is the NCI shown on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.goodwill-parent-and-nci.card-plain": 1,
+        "bar-business-combinations.goodwill-parent-and-nci.card-steps": 1,
+        "bar-business-combinations.goodwill-parent-and-nci.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.step-acquisition",
+      "hash": "9eb398b2b546",
+      "answers": [
+        {
+          "id": "bar-business-combinations.step-acquisition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Holding 25% of a company and running it are different things. On the day control arrives, the accounting treats the old stake as if the buyer had sold it at today's price and bought it back. It cost $150,000 on the books and is worth $200,000, so the $50,000 rise is a gain.\n\nThen the whole company is valued from its three stakes: the new purchase, the old stake at today's price, and what outsiders kept. Whatever the net assets do not explain is goodwill.",
+          "followups": [
+            "What if the old stake had fallen in value?",
+            "What happens to amounts held in OCI?",
+            "Does buying more shares after control create a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.step-acquisition.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Bring the old stake to fair value.** $200,000 - $150,000 = **$50,000 gain**, in earnings.\n2. **Add up the three stakes.** New 45%: $400,000. Outsiders' 30%: $240,000. Old 25% at fair value: $200,000. Together, $400,000 + $240,000 + $200,000 = $840,000.\n3. **Subtract the net assets.** $840,000 - $750,000 = **$90,000 of goodwill**.\n\nThe trap is to use the old stake's $150,000 carrying amount in step 2. Goodwill would come out at $40,000, which is $50,000 too low, and the gain would be missed altogether.",
+          "followups": [
+            "What are the journal entries for both steps?",
+            "What if the equity method stake had unrealized OCI?",
+            "How is the outsiders' 30% measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.step-acquisition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer reports a $50,000 profit here in the very act of spending $400,000. No cash came in, and the old shares were not sold to anyone. An investor who takes that gain for operating success will expect it again next year and be disappointed, so analysts set it aside.\n\nMissing the remeasurement does harm too. Goodwill is $50,000 too low, and the gain that built up while the buyer held the old stake never appears at all. The balance sheet would mix one part of the company at an old amount with the rest at today's.",
+          "followups": [
+            "Why is gaining control treated like a sale?",
+            "Where does the gain appear on the income statement?",
+            "How would a loss on the old stake be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.step-acquisition.card-plain": 1,
+        "bar-business-combinations.step-acquisition.card-steps": 1,
+        "bar-business-combinations.step-acquisition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.contingent-consideration-classification",
+      "hash": "7d0a950f047f",
+      "answers": [
+        {
+          "id": "bar-business-combinations.contingent-consideration-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the buyer has promised cash, what it owes grows or shrinks as the target becomes more or less likely. That is a debt with a moving balance, so it is updated each period, and the change goes to income.\n\nIf it has promised a set number of its own shares, no cash will leave the company. The sellers will simply join the other owners. That is a matter between owners, and companies do not report gains or losses on dealings in their own shares. So it stays at its first value.",
+          "followups": [
+            "Do later changes ever adjust goodwill?",
+            "What is recorded when the earn-out is paid?",
+            "How is the first fair value worked out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.contingent-consideration-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Two buyers promise the sellers more if sales reach a target.\n\n- **Bear Co.** promises $100,000 in cash. The promise is worth $45,000 at closing and $60,000 at year-end. Bear Co. raises its liability and records a **$15,000 loss**.\n- **Panda Industries** promises 5,000 of its shares, worth $70,000 at closing and $95,000 at year-end. Panda records **nothing**. If the target is met, it issues the shares and moves the amount within equity.\n\nThe news was good in both cases. Only the buyer that owes cash shows its effect in earnings.",
+          "followups": [
+            "What would Bear Co. record if the target were missed?",
+            "Does either change affect goodwill?",
+            "What is Bear Co.'s entry when it pays $100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.contingent-consideration-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How the promise is worded decides whether the buyer's income swings. With a cash earn-out, an acquired business that does well produces a loss for its new owner, and one that disappoints produces a gain. Investors who do not know this can read the result backward.\n\nLeaving a cash promise at its old value would hide a debt that is growing, which a lender would want to know. Remeasuring a promise of shares would be the opposite mistake: the company would report losses only because its own share price went up.",
+          "followups": [
+            "Why does good news about the target create a loss?",
+            "Is contingent consideration treated this way in an asset purchase?",
+            "What if the payment depends on the seller staying employed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.contingent-consideration-classification.card-plain": 1,
+        "bar-business-combinations.contingent-consideration-classification.card-example": 1,
+        "bar-business-combinations.contingent-consideration-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.earn-out-remeasurement",
+      "hash": "ca6766f64d46",
+      "answers": [
+        {
+          "id": "bar-business-combinations.earn-out-remeasurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Polar promised the sellers more cash if the business hit a target. Now the target looks out of reach, so the promise is worth less. Owing less makes Polar better off, and that is a gain.\n\nGoodwill stays put because the price was settled on closing day, using what could be known then. The outlook changed afterward. That is part of owning the business, not of buying it.",
+          "followups": [
+            "When could an earn-out change adjust goodwill?",
+            "What if the target is missed completely?",
+            "What if the earn-out were payable in shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.earn-out-remeasurement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the change.** $40,000 - $28,000 = $12,000. The liability has become smaller.\n2. **Decide the direction.** To reduce a liability, debit it for $12,000. Owing less is good for Polar, so the credit is a **$12,000 gain** in earnings.\n3. **Leave goodwill alone.** The target became less likely because of events after the acquisition date, so this is not a measurement period adjustment.\n\nThe usual slip is to credit goodwill, on the reasoning that the business turned out to cost less. Goodwill was fixed by values on the acquisition date, and this is news from later.",
+          "followups": [
+            "What if the value had risen to $55,000?",
+            "What entry follows if the target is finally missed?",
+            "What if new facts about closing day caused the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.earn-out-remeasurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Polar reports a $12,000 profit because the business it bought is doing worse than hoped. A reader who sees only the gain might think that things are going well. The better question is what the weaker outlook says about the goodwill still on the books, which may need an impairment test.\n\nCrediting goodwill instead would hide the whole story. The asset would shrink quietly, nothing would appear in earnings, and shareholders would not learn that the forecast behind the deal had slipped.",
+          "followups": [
+            "When does goodwill have to be tested for impairment?",
+            "How often is the earn-out remeasured?",
+            "Where is this gain shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.earn-out-remeasurement.card-plain": 1,
+        "bar-business-combinations.earn-out-remeasurement.card-steps": 1,
+        "bar-business-combinations.earn-out-remeasurement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.earn-out-settlement-entry",
+      "hash": "255ae04364a9",
+      "answers": [
+        {
+          "id": "bar-business-combinations.earn-out-settlement-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer had been carrying its promise at $60,000. That was its value while nobody knew whether the target would be met. Now it has been met, and the buyer has to pay $75,000.\n\nThe first $60,000 pays off a debt that was already on the books. The extra $15,000 is new: it comes from how well things went after the deal, so it is a loss of this period. The price of the business was fixed long ago and does not move.",
+          "followups": [
+            "What if the target had been missed?",
+            "Why wasn't the liability carried at $75,000 all along?",
+            "What if the sellers were owed shares instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.earn-out-settlement-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Clear the liability.** Debit it for its carrying amount, $60,000, so nothing is owed any more.\n2. **Record the payment.** Credit cash for the $75,000 paid.\n3. **Explain the difference.** $75,000 - $60,000 = **$15,000**, a loss in earnings. The debits, $60,000 + $15,000, equal the $75,000 credit.\n\nThe tempting slip is to debit goodwill for the $15,000, because the business ended up costing more. But the target was met through events after the acquisition date, and those never change goodwill.",
+          "followups": [
+            "What if the liability had been $75,000 at year-end?",
+            "What is the total loss over the earn-out's life?",
+            "What entry would follow a missed target?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.earn-out-settlement-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adding the $15,000 to goodwill would keep it out of income, probably for good, since most companies do not amortize goodwill. The managers who agreed to the earn-out would look better, and shareholders would not see that the promise cost more than its carrying amount.\n\nThere is a cash side too. The balance sheet said $60,000, but $75,000 went out the door. A treasurer who planned around the recorded liability would be short, so anyone lending to the buyer should ask about the most it could have to pay.",
+          "followups": [
+            "How is the earn-out valued at the acquisition date?",
+            "Why is a loss recorded when the business did well?",
+            "Does the payment change the consideration transferred?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.earn-out-settlement-entry.card-plain": 1,
+        "bar-business-combinations.earn-out-settlement-entry.card-steps": 1,
+        "bar-business-combinations.earn-out-settlement-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.measurement-period-limits",
+      "hash": "d9c28b4c92f3",
+      "answers": [
+        {
+          "id": "bar-business-combinations.measurement-period-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Appraising a whole company takes months, and the buyer may have to report results before the work is done. So it starts with its best estimates and corrects them as the reports come in.\n\nThe correcting has two limits. It ends when the buyer has its answers, and in any case after a year. And it is only about closing day: what was there then, and what it was worth then. Anything that happens later is a new event, not a correction.",
+          "followups": [
+            "Which account changes when an estimate is corrected?",
+            "Are earlier financial statements restated?",
+            "What if an error turns up after the year ends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.measurement-period-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. acquires Polar Inc. on March 1, Year 1, and records provisional values.\n\n- **July, Year 1:** an appraiser reports that a building was worth $80,000 less on March 1 than recorded. This corrects the picture of closing day, so goodwill rises by $80,000.\n- **August, Year 1:** a flood ruins a warehouse. It was sound on March 1, so the loss goes to earnings.\n- **April, Year 2:** a late report puts a different March 1 value on a patent. More than a year has passed, so the acquisition accounting stays as it is, unless the first figure was an error.",
+          "followups": [
+            "What if Kodiak had all its answers by October?",
+            "What entry records the July adjustment?",
+            "How does the July adjustment change depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.measurement-period-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With no deadline, a buyer could keep \"refining\" the deal for years, sending each piece of bad news to goodwill instead of income. A $200,000 loss from a poor second year could be passed off as a better estimate, and shareholders would never see it in earnings.\n\nWith no allowance at all, buyers would have to guess, or hold up their reports until every appraisal was finished. One year, and only for facts that existed at closing, gives them time to do the work without giving them a place to hide later losses.",
+          "followups": [
+            "What are provisional amounts?",
+            "What must be disclosed about an adjustment?",
+            "Can an earn-out change be a measurement period adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.measurement-period-limits.card-plain": 1,
+        "bar-business-combinations.measurement-period-limits.card-example": 1,
+        "bar-business-combinations.measurement-period-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.adjustment-to-goodwill-or-earnings",
+      "hash": "a7337c427e35",
+      "answers": [
+        {
+          "id": "bar-business-combinations.adjustment-to-goodwill-or-earnings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One question settles it: was this already true on closing day?\n\nIf it was, and the buyer has only now found out, the first picture was incomplete. Correct the item, and let goodwill take up the difference. If it became true afterward, the first picture was fine and the world changed. That is part of owning the business, so it goes to earnings.\n\nWhat counts is not when you learned it, but when it happened. And the correction is open for one year at most.",
+          "followups": [
+            "What if the news arrives after one year?",
+            "Which period records the goodwill adjustment?",
+            "Which side is a change in a cash earn-out on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.adjustment-to-goodwill-or-earnings.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. acquired Grizzly Inc. on January 1. In May, it learns two things.\n\n- **Tests show that Grizzly's land was polluted before the deal**, and the cleanup liability at January 1 was $50,000. The problem existed at closing, so Bear Co. records the liability and raises **goodwill** by $50,000, before any tax effect.\n- **A customer's shop burned down in April**, and the customer cannot pay the $20,000 it owed on January 1. The customer could pay at closing, so the loss goes to **earnings**.\n\nBoth came to light in May. They differ because of when each thing happened.",
+          "followups": [
+            "What if the customer had been bankrupt in December?",
+            "What if the pollution were found 14 months later?",
+            "Does Bear Co. restate its first-quarter report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.adjustment-to-goodwill-or-earnings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers have a reason to blur this line. Send bad news to goodwill and it stays out of income, perhaps for good. Send good news to earnings and profit rises. A $50,000 loss relabeled as a \"measurement period adjustment\" leaves both income and assets too high.\n\nSo the CPA asks for the date behind each adjustment: the appraisal, the claim, or the storm report. If the event came after closing, shareholders should see it as a cost of running the business, not as part of what the business was worth when it was bought.",
+          "followups": [
+            "What if the acquirer finds a plain error after one year?",
+            "Can goodwill go down as well as up?",
+            "How are related depreciation changes handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.adjustment-to-goodwill-or-earnings.card-plain": 1,
+        "bar-business-combinations.adjustment-to-goodwill-or-earnings.card-example": 1,
+        "bar-business-combinations.adjustment-to-goodwill-or-earnings.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.measurement-period-entry",
+      "hash": "138de71d75b2",
+      "answers": [
+        {
+          "id": "bar-business-combinations.measurement-period-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At closing, the buyer wrote down its best guess for the equipment. The guess was $30,000 too high. The buyer paid the same price either way, so if $30,000 less of it went for equipment, $30,000 more of it went for the business as a whole. Equipment goes down and goodwill goes up.\n\nThe fix is made now, without reopening reports already issued. The depreciation charged so far was based on too high a value, so it is put right in the current period as well.",
+          "followups": [
+            "What if the appraisal had come in higher?",
+            "What if it arrived two years later?",
+            "Does the buyer disclose the earlier periods' share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.measurement-period-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. acquires Cub Co. on January 1 and records a machine at a provisional $200,000, with a 10-year life, no salvage value, and straight-line depreciation. On September 30, an appraisal shows that it was worth $240,000 on January 1:\n\n```journal\nDr. Equipment[a] 40,000\nCr. Goodwill[a] 40,000\n```\n\nThe extra depreciation is $40,000 ÷ 10 = $4,000 a year, or $3,000 for the nine months so far. Polar records all $3,000 in the current period. The first two quarters' reports stay as issued, and Polar discloses the part that belongs to them.",
+          "followups": [
+            "What if the machine had been worth $170,000 instead?",
+            "What if the machine had been damaged in August?",
+            "How would a tax effect change the goodwill entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.measurement-period-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the equipment $30,000 too high and every year's depreciation is too high with it, while goodwill understates what was paid for the business. A manager judging the acquired division would see weaker profits than it really earned.\n\nMaking the whole correction now has a side effect for readers: depreciation in this period looks oddly low, because it also makes up for the earlier months. That is why the buyer discloses how much relates to earlier periods. Investors can then separate the catch-up from the normal charge, and nobody has to reissue old reports.",
+          "followups": [
+            "When does the measurement period end?",
+            "Why aren't prior periods restated?",
+            "Which later events would go to earnings instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.measurement-period-entry.card-plain": 1,
+        "bar-business-combinations.measurement-period-entry.card-example": 1,
+        "bar-business-combinations.measurement-period-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-business-combinations.joint-venture-formation",
+      "hash": "158a1bd24c4f",
+      "answers": [
+        {
+          "id": "bar-business-combinations.joint-venture-formation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two companies set up a new one together and share control. Neither has bought the other, so there is no acquirer, and this is not a business combination. But the new company needs an opening balance sheet.\n\nIt starts fresh, listing what the partners put in at today's worth rather than at the partners' old book amounts. If the company as a whole is worth more than the list, the extra is goodwill. If it is worth less, the difference goes to equity, because a company does not earn a profit from what its own owners contribute.",
+          "followups": [
+            "Why isn't this a business combination?",
+            "Which joint ventures does the rule cover?",
+            "Are there exceptions to fair value here too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.joint-venture-formation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. and Panda Industries form Cub Ventures and share control. Bear Co. contributes a plant with a book value of $300,000 and a fair value of $500,000. Panda contributes technology worth $400,000. The fair value of 100% of Cub's equity is $960,000.\n\nCub records the plant at $500,000, the technology at $400,000, and goodwill of $960,000 - $900,000 = **$60,000**. Bear Co.'s $300,000 plays no part in Cub's statements.\n\nIf Cub's equity were worth only $870,000, the $30,000 shortfall would adjust additional paid-in capital. Cub would report no gain.",
+          "followups": [
+            "What happens to Cub's goodwill in later years?",
+            "What if Bear Co. alone controlled Cub?",
+            "Would the shortfall be a gain in a business combination?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-business-combinations.joint-venture-formation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bank lending to a new venture wants to know what stands behind the loan. If a plant worth $500,000 came in at its former owner's $300,000 book value, the venture would look poorer than it is, and its depreciation would be too low, so its profits would look too high.\n\nOne rule for all new ventures also makes them comparable; practice used to vary. And keeping a shortfall out of income matters to outside investors, because the venture would otherwise report a profit on its first day, before it had sold anything.",
+          "followups": [
+            "How does this differ from a bargain purchase?",
+            "What sets the venture's total net assets?",
+            "How do the partners account for their own shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-business-combinations.joint-venture-formation.card-plain": 1,
+        "bar-business-combinations.joint-venture-formation.card-example": 1,
+        "bar-business-combinations.joint-venture-formation.card-matters": 1
+      }
+    }
+  ]
+}

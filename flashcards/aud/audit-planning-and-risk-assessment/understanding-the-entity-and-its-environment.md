@@ -225,7 +225,7 @@ SOX Sections 301, 402, 406, 407: topics
 ???
 
 - **301:** audit committee independence and duties
-- **402:** ban on personal loans to directors and executive officers
+- **402:** general ban on personal loans to directors and executive officers
 - **406:** code of ethics for senior financial officers
 - **407:** audit committee financial expert
 

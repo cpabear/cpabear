@@ -1,0 +1,945 @@
+{
+  "chapter": "aud-audit-data-analytics",
+  "cards": [
+    {
+      "question": "aud-audit-data-analytics.record-vs-field",
+      "hash": "0ed677ac3ed9",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.record-vs-field.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a paper address book with ruled lines. Each line is one person, and that is a **record**. Down the page run the same columns for everybody: name, street, phone. Each column is a **field**.\n\nSo a record tells you many things about one customer, and a field tells you one thing about all of them. If you read across, you learn who Ms. Ito is. If you read down, you learn everyone's phone number. \"Attribute\" is only another name for a field: something that every record in the table is described by.",
+          "followups": [
+            "How does a table relate to a record?",
+            "Which field makes each record unique?",
+            "What are the records in a payroll table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.record-vs-field.card-example.v1",
+          "preset": "card-example",
+          "text": "Here is part of Bear Co.'s vendor table:\n\n| Vendor ID | Name | State | Bank account |\n|---|---|---|---|\n| 301 | Snowline Supply | ME | 88120 |\n| 302 | Pine Freight | NH | 45077 |\n| 303 | Ridge Services | ME | 45077 |\n\nThe line for Pine Freight is a **record**. \"Bank account\" is a **field**.\n\nThe auditor wants two different things from it. To look at one vendor, it reads a record. To look for trouble, it reads down a field and sees that 302 and 303 are paid into the **same account**. Two vendors sharing one may be a single person billing twice.",
+          "followups": [
+            "What should the auditor do about vendors 302 and 303?",
+            "Which field is the primary key here?",
+            "How would software find shared accounts among thousands?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.record-vs-field.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A data request goes wrong at this level. Ask the client for \"all customers\" and you may get every record with only two fields, name and balance. The credit limits that the test needed are missing, and another week goes by.\n\nThe controls are different too. A dropped record means that a customer has vanished from the test, and a count finds that. A dropped field means that every customer is there and one fact about each is not, and no count will show it. An auditor who mixes them up looks for the wrong kind of loss.",
+          "followups": [
+            "How does the auditor check that no records are missing?",
+            "What is a data dictionary for?",
+            "What else belongs in a data request?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.record-vs-field.card-plain": 1,
+        "aud-audit-data-analytics.record-vs-field.card-example": 1,
+        "aud-audit-data-analytics.record-vs-field.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.primary-vs-foreign-key",
+      "hash": "fb456960a89a",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.primary-vs-foreign-key.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every invoice needs a name that no other invoice has. That is its number, the **primary key**: say it, and there is only one it can be.\n\nThe invoice also has to say whose it is. Rather than copy out the customer's whole file, it carries the customer's number. In the customer table, that number is the unique name. Here on the invoice it is a pointer, like a note saying \"see folder 214\". That is a **foreign key**: at home in another table, visiting this one. Many invoices can carry the same customer number, since one customer buys many times.",
+          "followups": [
+            "Can a foreign key repeat within a table?",
+            "What if a foreign key points to nothing?",
+            "How are the keys used to join tables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.primary-vs-foreign-key.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has two tables.\n\n**Employees:** 118 is Ana Reyes, 119 is Lee Park.\n\n**Paychecks:** check 5001 to employee 118, check 5002 to employee 119, check 5003 to employee **140**.\n\nIn the paycheck table, the check number is the primary key, and the employee number is a foreign key to the employee table. The auditor joins the two and finds that check 5003 points to nobody: there is no employee 140.\n\nIt may be someone deleted by mistake after leaving. It may be a ghost employee. The key turned a hunt through thousands of paychecks into a list of one.",
+          "followups": [
+            "What evidence would show whether employee 140 exists?",
+            "Should the system have allowed that paycheck?",
+            "Which assertion about payroll is in doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.primary-vs-foreign-key.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nearly every full-population test joins one table to another: sales to shipments, payments to vendors. Join them on the wrong field and the result is nonsense that looks like evidence. Matching on customer name, for example, treats \"Koala Co.\" and \"Koala Company\" as two customers and reports sales with no customer at all.\n\nThe team then spends days chasing false exceptions, or worse, a sale to a customer that does not exist is lost among hundreds of them. Matching on the key gives a short list in which each item deserves a look.",
+          "followups": [
+            "How does normalization depend on keys?",
+            "What does a duplicate primary key suggest?",
+            "What other tests rely on joining tables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.primary-vs-foreign-key.card-plain": 1,
+        "aud-audit-data-analytics.primary-vs-foreign-key.card-example": 1,
+        "aud-audit-data-analytics.primary-vs-foreign-key.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.normalization",
+      "hash": "6cd4ce74566a",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.normalization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that you write a friend's address on every letter, every list, and every calendar entry. When the friend moves, you have to change them all, and you will miss one. If you keep the address in one place and look it up when needed, there is one thing to change and nothing to disagree with.\n\nNormalization arranges a database that way. The price of tidiness is that no single table tells the whole story. The invoice knows the customer's number but not the address, so anyone who wants both has to bring two tables together.",
+          "followups": [
+            "What is redundancy in a database?",
+            "How are normalized tables joined?",
+            "What problems does an unnormalized file cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.normalization.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. keeps its sales in one big spreadsheet, with the customer's credit limit typed on every line. Kodiak Co. appears on 40 lines. When its limit was cut from $80,000 to $30,000 in June, the clerk changed 33 of them.\n\nNow the auditor asks, \"What is Kodiak's limit?\" The file gives two answers, and seven later sales were approved on the old one.\n\nIn a normalized design, the limit sits once in the customer table. June's change would have applied to every sale after it. To test credit approvals, the auditor would join the sales table to the customer table by customer number.",
+          "followups": [
+            "How would the auditor find the seven sales?",
+            "What join would list sales over the limit?",
+            "Should old credit limits be kept somewhere?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.normalization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who opens one table from a normalized system and expects everything in it will reach wrong conclusions. The sales table shows no customer names or addresses, so it can look as though the data is incomplete, and the client gets an angry email about a system that is working properly.\n\nThe opposite case is the real warning. When the same fact is stored in many places, two reports from the same company can disagree, and someone can change one copy and leave the rest. If the copy with the higher credit limit is the one that approves orders, the company bears the bad debts.",
+          "followups": [
+            "What should an auditor ask about table structure?",
+            "How does redundancy affect data reliability?",
+            "Which tables answer a question about late shipments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.normalization.card-plain": 1,
+        "aud-audit-data-analytics.normalization.card-example": 1,
+        "aud-audit-data-analytics.normalization.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.unmatched-shipments-query",
+      "hash": "5232b2b8b735",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.unmatched-shipments-query.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goods left the building, and no bill went out. The customer has them, the company has earned the money, and the books say nothing. The danger is that a real sale is **missing**, and that is what completeness means.\n\nNotice where the search began: with the shipments, the things that really happened. It then asked whether each had reached the books. Run it the other way, from invoices to shipments, and you would be asking whether recorded sales are real. Same two lists, different question.",
+          "followups": [
+            "What does the reverse query test?",
+            "What innocent reasons could explain a match failure?",
+            "Could a cutoff problem show up here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.unmatched-shipments-query.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. shipped 14,000 orders this year. The auditor joins shipments to invoices by order number and gets 23 shipments with no invoice. Looking at each:\n\n- 15 were free samples, approved in writing.\n- 5 were moves to Koala's own second warehouse.\n- **3 were ordinary sales, worth $64,000, that were never billed.**\n\nA query produces questions and not errors: 20 of the 23 had good answers. The other three mean that revenue and receivables are understated by $64,000, and that something in billing let them through. The auditor asks what they had in common, and all three were rush orders entered by hand.",
+          "followups": [
+            "What entry corrects the three sales?",
+            "Should the auditor search for other rush orders?",
+            "What happened to cost of goods sold on these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.unmatched-shipments-query.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company gave away goods and did not notice. Each unbilled shipment is cash that the owners will never collect unless someone sends the invoice, and after a year many customers will argue. So this query often pays for itself.\n\nIt also reaches where a sample of invoices cannot. An auditor who picks 50 invoices from the ledger, however carefully, has no chance of picking one that was never written. Someone who ships goods to a friend and \"forgets\" the bill is safe from that test. Starting from the warehouse takes the safety away.",
+          "followups": [
+            "What if shipping records are incomplete too?",
+            "Which key links the two tables?",
+            "Why is revenue completeness usually a lower risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.unmatched-shipments-query.card-plain": 1,
+        "aud-audit-data-analytics.unmatched-shipments-query.card-example": 1,
+        "aud-audit-data-analytics.unmatched-shipments-query.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.measurement-scales",
+      "hash": "bb8f7a7ffcd7",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.measurement-scales.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take a marathon. The bib number is only a label (nominal). First, second, third puts runners in order, but second may be a minute behind first and third an hour behind that (ordinal). The start time, 8:00, sits on a clock with even steps, but 8:00 is not \"twice\" 4:00 (interval). The time taken, 4 hours, starts from a true zero, and it really is twice 2 hours (ratio).\n\nEach step up gives you something more that you may do with the number: tell apart, put in order, subtract, divide. The digits may look the same. What they mean does not.",
+          "followups": [
+            "What does a true zero mean?",
+            "Can ratio data be turned into ordinal data?",
+            "Which calculations fit ordinal data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.measurement-scales.card-example.v1",
+          "preset": "card-example",
+          "text": "One line from Grizzly Inc.'s loan file, and what may be done with each field:\n\n- **Branch 14:** nominal. Count the loans at each branch. Branch 14 is not twice branch 7.\n- **Risk grade 4 (of 5):** ordinal. It is worse than a 2, but not twice as bad.\n- **Loan date, March 3:** interval. It is 28 days before March 31, and that difference means something.\n- **Balance, $60,000:** ratio. It is three times a $20,000 loan.\n\nThe auditor sums and averages the balances, counts days between dates, ranks the grades, and does no arithmetic at all with the branch number.",
+          "followups": [
+            "What scale is \"days past due\"?",
+            "Is averaging the risk grades acceptable?",
+            "How would a system store these data types?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.measurement-scales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Software does not object. Ask it for an average risk grade or a sum of department codes and it returns a figure with two decimals. The auditor may then report that \"average customer risk improved from 2.8 to 2.5\", when all that happened is that many tiny safe customers were added and the large risky ones are the same.\n\nA loss allowance based on such a figure can come out too low, and the lender discovers that. Knowing the scale tells you which results have a meaning before you put them in front of someone who will act on them.",
+          "followups": [
+            "What would be a better measure than average grade?",
+            "Which scale do most accounting amounts have?",
+            "How does the scale affect the choice of chart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.measurement-scales.card-plain": 1,
+        "aud-audit-data-analytics.measurement-scales.card-example": 1,
+        "aud-audit-data-analytics.measurement-scales.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.classify-by-scale",
+      "hash": "dac91c61e058",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.classify-by-scale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask three questions of each field, in order. Does the order mean anything? Are the steps equal? Does zero mean \"none\"?\n\nA **vendor ID** fails the first. Vendor 900 is not more than vendor 100, only different. A **credit rating** passes the first and fails the second: A beats B beats C, but nobody can say by how much. A **date** passes two. One day is one day, but there is no date that means \"no time\". An **amount** passes all three, since $0 is nothing and $200 is twice $100.\n\nWhere the field first says no tells you its scale.",
+          "followups": [
+            "Why is a date interval and not ratio?",
+            "What about a ZIP code or phone number?",
+            "Can the days between two dates be ratio data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.classify-by-scale.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries gives its auditor a customer file with these fields:\n\n- **Account number**, 40017: **nominal**. A number in looks only.\n- **Satisfaction score**, \"poor, fair, good\": **ordinal**.\n- **Contract signing date**: **interval**.\n- **Units bought**, 350: **ratio**. A customer with 700 bought twice as many.\n\nOne field causes an argument: **days past due**, 45. It comes from two dates, so a colleague calls it interval. But zero days past due means not late at all, and 90 is twice as late as 45. It is **ratio**. Taking the difference between two interval values gave it a true zero.",
+          "followups": [
+            "What analysis suits the satisfaction score?",
+            "Would customer age group be ordinal?",
+            "How does temperature fit into these scales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.classify-by-scale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many fields in accounting data are numbers that are really names: vendor IDs, account codes, cost centers. A tool that sees digits will add and average them, and put them on an axis as though 7,000 were near 7,001. The chart shows a \"trend\" that is only the order in which vendors were set up.\n\nThe auditor who follows it tests the wrong vendors, while the one with fictitious invoices gets no attention. Setting the type of each field at the start, label or amount, takes a minute and stops the software from inventing patterns.",
+          "followups": [
+            "What are data types in an extraction request?",
+            "When is adding up IDs actually useful?",
+            "Which scale allows a median but not a mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.classify-by-scale.card-plain": 1,
+        "aud-audit-data-analytics.classify-by-scale.card-example": 1,
+        "aud-audit-data-analytics.classify-by-scale.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.discrete-vs-continuous",
+      "hash": "d9dff05fd8a8",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.discrete-vs-continuous.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Can you count it, or do you have to measure it?\n\nYou count people in a room: 12 or 13, never 12.4. That is **discrete**. You measure how tall they are, and between any two heights there is always another one, limited only by your ruler. That is **continuous**.\n\nWatch for averages. \"2.3 invoices a day\" does not make invoices continuous. The average is a calculation, but the thing itself still comes one at a time. Ask what a single item can be, not what the average looks like.",
+          "followups": [
+            "Are dollar amounts discrete or continuous?",
+            "How does this differ from measurement scales?",
+            "Which chart suits continuous data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.discrete-vs-continuous.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Kodiak Co., a coffee roaster, looks at one delivery:\n\n- **Bags received:** 240. Discrete. There is no 240.6th bag.\n- **Weight of the load:** 14,412.7 kg. Continuous. A finer scale would show more digits.\n- **Hours in transit:** 61.25. Continuous.\n- **Damaged bags:** 3. Discrete.\n\nIt matters when the auditor compares records with the scale. For bags, the count should agree **exactly**, and 239 means that one is missing. For weight, no two readings agree to the last gram, so it sets an allowance, say 0.5%, and follows up on anything beyond it.",
+          "followups": [
+            "What allowance would be reasonable for weight?",
+            "What would a weight shortage with a full count mean?",
+            "Which measurement scale is bag count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.discrete-vs-continuous.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The type tells the auditor what a difference means. If the records show 500 machines and the floor has 499, something is wrong: count again, or one is gone. If the records show 500.0 tons of grain and the scale shows 499.2, that may be nothing more than moisture and measurement.\n\nTreat the grain like machines and the client chases a \"shortage\" that is not there. Treat the machines like grain, \"within 1%\", and one of them, worth $80,000, stays on the balance sheet after it was sold or stolen. The owner pays for that mistake.",
+          "followups": [
+            "How are tolerances set for continuous data?",
+            "Do grouped values, such as age ranges, change the type?",
+            "What charts show each type best?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.discrete-vs-continuous.card-plain": 1,
+        "aud-audit-data-analytics.discrete-vs-continuous.card-example": 1,
+        "aud-audit-data-analytics.discrete-vs-continuous.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.data-request-contents",
+      "hash": "433532911479",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.data-request-contents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask someone to \"bring something from the store\", and you get something. Ask for two liters of whole milk from the corner shop, with the receipt, and you get what you need and can check it.\n\nA data request needs the same care. Which system, since the company may have three? Which columns? Which dates? In what form, so that your software can open it? And please send the receipt: how many records there are and what they add up to. The client's IT staff will deliver exactly what the words say. If the words are loose, the file will be too.",
+          "followups": [
+            "What does a data dictionary add?",
+            "Who at the client should prepare the file?",
+            "Why name the data types?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.data-request-contents.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor first writes, \"Please send the sales data.\" It receives a PDF of monthly totals.\n\nThe second request says:\n\n- **Source:** the order system, tables INVOICE and INVOICE_LINE.\n- **Fields:** invoice number (text), date (date), customer number (text), amount (number), user who posted it (text).\n- **Period:** January 1 through December 31, Year 2, by invoice date.\n- **Format:** comma-separated text file.\n- **Control totals:** number of invoices and total dollars, from the system's own report.\n\nThe file arrives with 18,220 invoices for $46.1 million, and the auditor can agree both figures before it does anything else.",
+          "followups": [
+            "What if the control totals do not agree?",
+            "Why ask for the user who posted each invoice?",
+            "Would \"by posting date\" give a different file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.data-request-contents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A vague request leaves the client to fill in the blanks, and each choice may bend the test. \"This year's payments\" might come without voided ones, or only from the main bank account. Nobody meant to hide anything, but the auditor now concludes on a part and believes that it is the whole.\n\nLeaving out the control totals is the costliest gap. Without them there is nothing to compare the file with, and missing records are found only by luck. The client's staff also have to repeat the extraction, and the fee goes up while everyone waits.",
+          "followups": [
+            "How does the auditor test the extract after it arrives?",
+            "Can the auditor extract the data itself?",
+            "What if the data comes from two systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.data-request-contents.card-plain": 1,
+        "aud-audit-data-analytics.data-request-contents.card-example": 1,
+        "aud-audit-data-analytics.data-request-contents.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.etl-stages",
+      "hash": "329241a57cdd",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.etl-stages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are cooking from a garden. First you pick the vegetables. Then you wash and cut them and throw out the bad ones. Then they go into the pot. Pick, prepare, put in: extract, transform, load.\n\nEach stage can lose something in its own way. You may leave a row unpicked. You may cut away good parts with the bad. You may spill some on the way to the pot. The middle takes the most time, because raw data is messy: dates written three ways, blanks, the same name spelled twice. And it is the stage where you change things, so it needs the most care.",
+          "followups": [
+            "What is the main risk at each stage?",
+            "How does the auditor check the result?",
+            "What do dates have to do with transforming?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.etl-stages.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment sells tickets in the United States and Canada. The auditor prepares its sales data:\n\n- **Extract:** it gets two files, one from each country's system, 90,000 and 25,000 records.\n- **Transform:** the U.S. file writes March 4 as 03/04 and the Canadian one as 04/03. It puts both in one format, converts Canadian dollars to U.S. dollars, and joins the files.\n- **Load:** it imports 115,000 records into the analysis tool, which reports 115,000.\n\nHad it skipped the dates, a sale on March 4 would have been read as April 3, and a cutoff test on such data would flag honest sales and pass bad ones.",
+          "followups": [
+            "Which fields usually need standardizing?",
+            "What if the tool had loaded 114,200 records?",
+            "How are true duplicates told apart from repeats?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.etl-stages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "By the time a chart appears, the data has been touched three times, and any error made on the way is invisible in the picture. A field that was cut off at ten characters during loading turns \"$1,250,000.00\" into \"$1,250,000\", or into something far smaller, and nobody looking at a tidy graph would suspect it.\n\nKnowing the three stages tells the auditor where to check: totals after the extract, a log during the transformation, a record count after loading. Skip one, and the client may be asked to explain \"misstatements\" that the audit team made itself.",
+          "followups": [
+            "Who should perform the transformation?",
+            "Why must each change be documented?",
+            "Is ETL needed for unstructured data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.etl-stages.card-plain": 1,
+        "aud-audit-data-analytics.etl-stages.card-example": 1,
+        "aud-audit-data-analytics.etl-stages.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.reconciling-prepared-data",
+      "hash": "f8c7ad35d8df",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.reconciling-prepared-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You sort a big box of receipts before doing your taxes. You throw out duplicates, fix a few that got wet, and put them in order. Two habits save you. Write down what you threw out and why. And add up the pile at the end to see whether it still comes to what you started with, less what you removed on purpose.\n\nCleaning data is the same. The computer does what the rule says to every record at once, and a rule that is slightly wrong removes good ones along with the bad. It will not mention it. Only the total will.",
+          "followups": [
+            "What if the totals differ after cleaning?",
+            "Which cleaning steps most often drop records?",
+            "Who should review the log of changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.reconciling-prepared-data.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor receives 52,000 of Bear Co.'s payments, totaling $38,000,000. Its first cleaning rule deletes any two records with the same vendor, date, and amount.\n\nAfterward there are 51,300 records and **$36,900,000**. It is $1,100,000 short, so the auditor looks at the 700 deleted records. Most are real: a freight company is paid $1,500 per truck, and several trucks arrive on the same day.\n\nIt restores them, changes the rule to compare invoice numbers too, and writes down both versions. This time 6 true duplicate records come out, for $9,000, and $38,000,000 - $9,000 = $37,991,000 agrees to the prepared file.",
+          "followups": [
+            "Are the 6 duplicates errors in Bear's books?",
+            "What should the documentation say?",
+            "Why was invoice number a better test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.reconciling-prepared-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The items that cleaning rules throw out are often the ones worth looking at: blanks in a required field, odd dates, repeated amounts. A payment with no vendor number may be a data problem, and it may also be the fraud. If it is dropped to \"tidy the file\", the test runs perfectly on everything except the one record that counted.\n\nWithout a log, nobody can later say what was removed or why. The reviewer signs off on an analysis of $36.9 million, the statements show $38 million, and the owners were told that every payment had been checked.",
+          "followups": [
+            "How should blank fields be handled?",
+            "Does the prepared file have to match the ledger exactly?",
+            "What does a reviewer check in the ADA file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.reconciling-prepared-data.card-plain": 1,
+        "aud-audit-data-analytics.reconciling-prepared-data.card-example": 1,
+        "aud-audit-data-analytics.reconciling-prepared-data.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.structured-vs-unstructured",
+      "hash": "3eb8c7e151e3",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.structured-vs-unstructured.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A form with boxes and a letter can hold the same facts. On the form, the hire date is always in box 4, so a computer can read ten thousand forms and pull out box 4 each time. In a letter, the date might be anywhere, or be put as \"the Monday after Easter\".\n\n**Structured** means that the boxes are already there. **Unstructured** means that someone or something has to read the text and fill in the boxes first. That reading can skip a page or get a word wrong, so there is one more place for error before any analysis begins.",
+          "followups": [
+            "How do AI tools handle unstructured data?",
+            "Is a spreadsheet always structured?",
+            "How does the auditor check an extraction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.structured-vs-unstructured.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s auditor wants to test rent expense on 60 stores.\n\nThe **payment file** is structured: store, date, amount. It sorts and totals it in minutes.\n\nThe **leases** are scanned. A tool reads them and lists the monthly rent for each. The auditor compares 15 of them with the documents. One is wrong: the tool read $8,500, but a handwritten change on page 11 says $9,500. It also got only 58 results, because two scans could not be read.\n\nSo it reads those two leases itself, checks every lease that has handwriting on it, and only then compares the list with the payments.",
+          "followups": [
+            "What does the count of 58 tell the auditor?",
+            "Would testing 15 leases be enough?",
+            "Which attribute does the $8,500 error affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.structured-vs-unstructured.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A good deal of what matters in a company is written in sentences: side letters, emails about returns, guarantee clauses. An auditor who analyzes only tables may study the sales file for days and never see the email saying that the customer can send everything back.\n\nPutting text through a tool and treating the output as if it had come from the ledger is the opposite mistake. A clause that the tool missed never becomes a row, and a missing row looks like nothing at all. The debt it described stays off the books, where the lender cannot see it.",
+          "followups": [
+            "What kinds of unstructured data help find fraud?",
+            "How is completeness tested for scanned contracts?",
+            "Can the auditor rely on an AI summary alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.structured-vs-unstructured.card-plain": 1,
+        "aud-audit-data-analytics.structured-vs-unstructured.card-example": 1,
+        "aud-audit-data-analytics.structured-vs-unstructured.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.four-categories-of-analytics",
+      "hash": "1e3f3d0ce361",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.four-categories-of-analytics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You step on the scale and it says that you have gained four pounds. **What happened?** Four pounds. **Why?** You look back and see a month of travel and restaurant meals. **What next?** At this rate, eight more by summer. **What should you do?** Cook at home on weekdays.\n\nThose are the four kinds, and they come in a natural order, since it is hard to explain what you have not measured or to plan for what you cannot foresee. Most audit work stops at the second question, because an audit looks mostly at a year that is already over.",
+          "followups": [
+            "When does an audit need predictive analytics?",
+            "Can one project use all four kinds?",
+            "Which kind does a regression belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.four-categories-of-analytics.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells bicycles, and its auditor looks at product returns.\n\n- **Descriptive:** returns by month. They were 2% of sales until August and 7% after that.\n- **Diagnostic:** split by model. Nearly all of the increase comes from one child's bike with a weak brake.\n- **Predictive:** a model based on past returns suggests about 900 more bikes will come back.\n- **Prescriptive:** scores for each store show where unsold stock of that bike is highest, so the team tests inventory at those stores.\n\nEach answer made the next question possible. The third also gives the auditor something to compare with Cub's own estimate of returns.",
+          "followups": [
+            "Which accounts do these returns affect?",
+            "How would the auditor test the prediction?",
+            "Is the weak brake also a warranty issue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.four-categories-of-analytics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stopping one step early is the usual failure. A colorful chart showing that December sales doubled (what happened) is put in the file as though it settled something. Nobody asked why, and the invented orders behind the jump go straight to the investors.\n\nSkipping ahead is the other failure. A model that predicts bad debts, built by someone who never looked at how past debts behaved, gives a figure with a false air of science, and the allowance is set by it. Naming the kind of question you are answering shows which question comes next.",
+          "followups": [
+            "Which category suits risk assessment?",
+            "What does a diagnostic analysis look like in practice?",
+            "Can prescriptive analytics replace the auditor's judgment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.four-categories-of-analytics.card-plain": 1,
+        "aud-audit-data-analytics.four-categories-of-analytics.card-example": 1,
+        "aud-audit-data-analytics.four-categories-of-analytics.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.classify-analytics",
+      "hash": "f797dc413817",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.classify-analytics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look at what comes out at the end, not at how complicated the work was.\n\nOut comes a **summary** of who posted what: it describes. Out comes a **guess about the future**, such as how many customers will not pay: it predicts. Out comes a **cause**, such as one faulty product behind the warranty jump: it diagnoses. Out comes an **instruction**, such as \"test these three branches first\": it prescribes.\n\nThe tool can be the same each time. A spreadsheet can do any of the four, and so can expensive software. The question being answered gives the analysis its name.",
+          "followups": [
+            "Is an outlier list descriptive or diagnostic?",
+            "Where does a trend chart belong?",
+            "Why is a bad debt model predictive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.classify-analytics.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor does four things with the same file of sales commissions:\n\n- Totals commissions by salesperson and quarter: **descriptive**.\n- Finds that one region's 50% rise comes from a bonus paid twice in May: **diagnostic**.\n- Estimates commissions that will be paid next year on contracts signed this year: **predictive**.\n- Ranks salespeople by a risk score built from late entries, round amounts, and overrides, and picks the top ten for testing: **prescriptive**.\n\nA close call is a list of \"commissions over 20% of the sale\". It only reports which items meet a rule, so it is descriptive. Asking why each is over 20% would make it diagnostic.",
+          "followups": [
+            "What accrual does the third analysis support?",
+            "What goes into a risk score?",
+            "Which of these gives evidence about a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.classify-analytics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each kind supports a different conclusion, and using one for another's job leaves a hole. A summary by user can show that the CFO posted 40 entries. It does not say that anything is wrong with them, and an auditor who reports it as a finding will be asked \"so what?\" by the client, fairly.\n\nA prediction has the opposite trouble. If the estimate of bad debts is treated as a fact like last year's write-offs, no one asks about its assumptions, and an allowance that is $500,000 too small gets through on the strength of a model.",
+          "followups": [
+            "What follows a descriptive result that looks odd?",
+            "How does the auditor test a predictive model?",
+            "Which kinds are most common in audits today?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.classify-analytics.card-plain": 1,
+        "aud-audit-data-analytics.classify-analytics.card-example": 1,
+        "aud-audit-data-analytics.classify-analytics.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.spike-below-approval-limit",
+      "hash": "f80abca8eef8",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.spike-below-approval-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In many kinds of natural amounts, more numbers begin with 1 than with 2, more with 2 than with 3, and so on down. It is a pattern that people do not know they should imitate.\n\nSo when far too many payments begin with 4, something other than ordinary business is choosing the amounts. Then you look at the rules. Anything from $5,000 up has to be seen by a manager. Someone who does not want to be seen would bill $4,800, again and again. The digit is not the crime. It shows that the amounts were picked with the limit in mind.",
+          "followups": [
+            "What innocent reasons could cause the cluster?",
+            "What should the auditor look at first?",
+            "What does Benford's Law say about natural amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.spike-below-approval-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, any purchase of **$10,000** or more needs two approvals. The auditor runs the leading digits of 2,000 payments. The digit 9 should lead about 5% of them, or 100, and leads 200.\n\nIt pulls the payments between $9,000 and $9,999. One vendor, \"Northway Consulting\", has 38 of them, all between $9,600 and $9,950, all requested by the same plant manager. There are no reports or contracts, and the address is a mailbox.\n\nA second cluster has a dull answer: a yearly software license costs $9,000, and 60 departments each bought one. The test pointed at both. Only the follow-up told them apart.",
+          "followups": [
+            "What should the auditor do about Northway?",
+            "Which controls failed or were avoided?",
+            "Would splitting one invoice in two cause this pattern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.spike-below-approval-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who steals in amounts that need no approval never has to fool a manager, so the usual control never even has a chance. Each payment is small enough to look ordinary, and a random sample of 40 invoices will probably miss it. Over three years, $4,800 a week is close to $750,000 of the owner's money.\n\nWhat gives it away is the shape of the whole. An auditor who looks at payments one at a time sees nothing. One who sees the spike and accepts \"that is just what things cost\" has let the pattern go by.",
+          "followups": [
+            "Should the company change its approval limit?",
+            "What data is unsuitable for this test?",
+            "How would the auditor test for split purchases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.spike-below-approval-limit.card-plain": 1,
+        "aud-audit-data-analytics.spike-below-approval-limit.card-example": 1,
+        "aud-audit-data-analytics.spike-below-approval-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.benford-misfits",
+      "hash": "d5a1d1ae9cc9",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.benford-misfits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Benford's Law describes numbers that grow out of many different causes, such as quantities times prices, from very small to very large. It says nothing about numbers that somebody **chose**.\n\nCheck numbers are handed out one after another. Meal claims stop at the cap. A gym's fees are $29 or $49 because the owner said so. And with only 60 records, the counts jump around by chance, as six coin tosses rarely come out three and three. In all four cases, the digits look \"wrong\" for a reason you already know. So nothing has been discovered, and the alarm means only that the test did not belong there.",
+          "followups": [
+            "What kind of data does fit the law?",
+            "How many records are usually needed?",
+            "Could a capped population still hide fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.benford-misfits.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor considers four files:\n\n- **26,000 supplier invoices**, from $12 to $310,000: **fits**.\n- **Employee ID numbers**, 1,400 of them: assigned. No.\n- **Travel per diems**, limited to $75 a day: a pile at 7 because of the cap. No.\n- **Forty equipment purchases:** too few. No.\n\nA new team member runs the per diems anyway and writes, \"Digit 7 appears six times as often as expected. Possible fraud.\" The senior looks at the travel policy and closes it. For the per diems, a better test is to compare claimed days with the days on the employees' travel bookings.",
+          "followups": [
+            "What would suit the forty equipment purchases?",
+            "Does a wide range of amounts matter?",
+            "What if the invoice file departs from the law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.benford-misfits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A false alarm is not free. Staff at the client get asked about \"suspicious\" fees that come straight off a price list, days go into proving that nothing happened, and the next real warning is taken less seriously. The client pays for the hours.\n\nThere is a more serious side. The auditor may count the exercise as its fraud test and move on. If fees are always $250, a fee charged to a customer who does not exist is $250 too, and the digits look the same as they would if everyone were honest. The test could never have seen it, and the file suggests that somebody looked.",
+          "followups": [
+            "How would the auditor test fixed fees instead?",
+            "When is a departure from the law meaningful?",
+            "Does fitting the law show the data is correct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.benford-misfits.card-plain": 1,
+        "aud-audit-data-analytics.benford-misfits.card-example": 1,
+        "aud-audit-data-analytics.benford-misfits.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.choosing-a-visualization",
+      "hash": "dba9165a6128",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.choosing-a-visualization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with the question you would ask out loud.\n\n\"Is it going up?\" You want a **line**, because your eye follows it through time. \"Which one does not belong?\" You want **dots**, since a lone dot jumps out of a cloud. \"Where is it all happening?\" You want **shading**, like a weather map, that is dark where things crowd together. \"How are the sizes spread?\" You want a **histogram**, with bars for small, medium, and large. \"Which is bigger?\" You want **bars** side by side.\n\nA chart is good when the answer is visible before you have read the labels.",
+          "followups": [
+            "What is the difference between a histogram and a bar chart?",
+            "Which chart suits monthly returns?",
+            "When is a plain table better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.choosing-a-visualization.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. posted 30,000 journal entries. The auditor asks different things of them:\n\n- Entries **per month**: a line chart, with a jump in December.\n- Entries by **user and hour**: a heat map, with one dark square, the controller at 2 a.m. on Sundays.\n- **Amount against days to approval**: a scatter plot. Most dots sit low on the left. One, $900,000 and approved in the same minute, sits alone in a corner.\n- Entries **by department**: bars.\n\nA pie chart of entries by user would have shown the controller with a modest slice. The hour, which was the odd part, would not have appeared at all.",
+          "followups": [
+            "Why would 2 a.m. entries worry the auditor?",
+            "What would a histogram of the amounts show?",
+            "What follow-up does the $900,000 dot need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.choosing-a-visualization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong chart hides what the right one shows. Put a year of payments into twelve monthly bars, and one payment of $200,000 to a new vendor vanishes into April. On a scatter plot it stands alone. The data was the same, and one auditor asks about it while the other does not.\n\nIt affects people outside the team too. An audit committee has ten minutes. If the picture answers a question they were not asking, they will nod, and the unusual concentration of late-night entries stays between the auditor and the slide.",
+          "followups": [
+            "How can a chart's scale mislead the reader?",
+            "Does an outlier on a chart count as evidence?",
+            "Which chart helps with segregation of duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.choosing-a-visualization.card-plain": 1,
+        "aud-audit-data-analytics.choosing-a-visualization.card-example": 1,
+        "aud-audit-data-analytics.choosing-a-visualization.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.r-squared",
+      "hash": "cef340cd1b3e",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.r-squared.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Revenue goes up and down from month to month. You think that you know why: more customers, a holiday, bad weather. R-squared asks how much of the up and down your reasons really account for.\n\nAt 0.90, they account for nearly all of it, with 10% left to things that you did not include. At 0.20, most of the movement comes from something you have not found, so your prediction for March could be far off without anything being wrong.\n\nIt measures how well the story fits the past numbers. It does not say whether the numbers you fed it were true.",
+          "followups": [
+            "What counts as a low value?",
+            "Can a fit be high for a bad reason?",
+            "What else should the auditor ask about a model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.r-squared.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s auditor tries two models of monthly heating cost.\n\n- **Based on the number of employees:** R-squared of 0.15. For January it predicts $40,000, give or take so much that anything from $15,000 to $65,000 would look normal.\n- **Based on outside temperature:** R-squared of 0.92. For January it predicts $58,000, with a small margin.\n\nRecorded January cost is $31,000. The first model sees no problem. The second says that about $27,000 may be missing, and the auditor finds that a January gas bill was never recorded.\n\nThe second model's temperatures came from the national weather service, so the data behind it was sound too.",
+          "followups": [
+            "Why did employees explain so little?",
+            "What if temperatures had come from the client?",
+            "How would the missing bill be corrected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.r-squared.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A model with a poor fit gives permission to everything. If its prediction can miss by $500,000 either way, then a $400,000 overstatement is \"within expectations\", and the test is recorded as passed. The investor was given a check that could not have failed.\n\nA high figure is dangerous in another way, because it looks like proof. If sales are modeled on receivables, and someone has invented both, the fit can be 0.98. The better the fit, the more convinced everyone is, and the invented customers are part of what makes it fit.",
+          "followups": [
+            "Which drivers avoid that trap?",
+            "How does a good fit affect precision?",
+            "Can regression be the only evidence for an account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.r-squared.card-plain": 1,
+        "aud-audit-data-analytics.r-squared.card-example": 1,
+        "aud-audit-data-analytics.r-squared.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.independent-drivers",
+      "hash": "67f28d80bc01",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.independent-drivers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You ask a suspect where he was, and his alibi is his brother, who got the story from him. The two agree perfectly, and you have learned nothing.\n\nReceivables are that brother. Every credit sale, true or false, is written into both sales and receivables by the same entry. If you predict one from the other, the invented part is in your prediction already, so nothing looks out of place.\n\nYou need a witness who was not in on it: the turnstile that counts visitors, the scale that weighs trucks. Nobody in accounting writes those numbers, so a false sale leaves them unchanged and the gap shows.",
+          "followups": [
+            "What are good drivers for payroll or freight?",
+            "Can financial data ever be a driver?",
+            "How does the auditor test turnstile data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.independent-drivers.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment records $300,000 of invented ticket sales in June.\n\n**Model A** predicts sales from receivables. The same entries raised receivables by $300,000, so the model expects a big June. Predicted $2.3 million, recorded $2.3 million. No question asked.\n\n**Model B** predicts sales from attendance, counted at the gate. The false tickets brought no visitors. Predicted $2.0 million, recorded $2.3 million, and there is the **$300,000**.\n\nBoth models may have fitted earlier months equally well. The difference shows only when something is wrong, and that is the one time the auditor needs it.",
+          "followups": [
+            "What if gate counts were also inflated?",
+            "What should the auditor test after Model B?",
+            "Would days' sales in receivables catch this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.independent-drivers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A regression looks scientific, and people outside the audit team rarely ask what went into it. If the driver came from the same ledger, the auditor has built an elaborate way of comparing the books with themselves. Fraudulent revenue passes, and with a strong statistic beside it, reviewers are less likely to question it.\n\nThe shareholders would have been better protected by a rough estimate from units shipped. So the choice of driver counts for more than the choice of software: it settles whether a false entry is able to show at all.",
+          "followups": [
+            "What three questions test a regression model?",
+            "Does a high R-squared fix a poor driver?",
+            "Where does the auditor find operating data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.independent-drivers.card-plain": 1,
+        "aud-audit-data-analytics.independent-drivers.card-example": 1,
+        "aud-audit-data-analytics.independent-drivers.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.regression-expectation",
+      "hash": "203332957a21",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.regression-expectation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The model says two things about this business. Some $200,000 comes in each month whatever happens, perhaps from subscriptions or service contracts. On top of that, every unit shipped brings in about $30.\n\nMarch shipped 10,000 units, so you can work out what March ought to have earned. The books say $60,000 more. The model could be a little off, since no formula follows real life exactly. But if the gap is larger than what the auditor decided to let pass, someone has to explain what March had that ordinary months do not.",
+          "followups": [
+            "What do the $200,000 and the $30 represent?",
+            "What could explain an extra $60,000 in March?",
+            "How good does the model's fit have to be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.regression-expectation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the part that depends on units.** $30 × 10,000 = $300,000.\n2. **Add the fixed part.** $200,000 + $300,000 = $500,000, the **expectation** for March.\n3. **Compare with the books.** $560,000 - $500,000 = **$60,000 above** the expectation.\n4. **Judge the gap.** If the threshold is $50,000, the auditor investigates. If it is $75,000, the difference is accepted without more work.\n\nThe common slip is to leave out the fixed $200,000. That gives an expectation of $300,000 and a gap of $260,000, and the auditor would be chasing revenue that the model fully expects. Adding first is another: ($200,000 + $30) × 10,000 is not what the formula says.",
+          "followups": [
+            "What would the expectation be for 12,000 units?",
+            "Where should the units shipped come from?",
+            "What if recorded revenue were $450,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.regression-expectation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without an expected figure, $560,000 is just a number. It may even look disappointing next to February. The model says what March should have brought in for the goods that really left the building, and that makes $60,000 of extra revenue visible.\n\nIf the arithmetic is wrong, both kinds of harm follow. Set the expectation too low, and the client spends a week defending honest sales. Set it too high, say $560,000 by a slip, and invented invoices for $60,000 fall neatly into place. The people relying on the income statement would never hear about it.",
+          "followups": [
+            "How is the threshold for the gap decided?",
+            "What evidence would support a price increase in March?",
+            "What makes units shipped a good driver?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.regression-expectation.card-plain": 1,
+        "aud-audit-data-analytics.regression-expectation.card-steps": 1,
+        "aud-audit-data-analytics.regression-expectation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-data-analytics.flagged-items-steps",
+      "hash": "40be5174ba70",
+      "answers": [
+        {
+          "id": "aud-audit-data-analytics.flagged-items-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A smoke alarm goes off. You do not call it a fire yet. You find out what set it off: a fire, burnt toast, or a bad battery. If it is a fire, you ask how big it is, what is burning, and whether it could be in the walls as well. Then you decide whether you can handle it or need help.\n\nA flag from an analysis is the alarm. It says \"look here\", not \"this is wrong\". The step that people skip is the fourth. When one flagged item was wrong for a reason, the same reason may have spoiled others that were never flagged.",
+          "followups": [
+            "What if there are too many flags to check?",
+            "What does an analysis with no flags mean?",
+            "How is a systematic error measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.flagged-items-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor matches all 20,000 sales to shipping records and gets 90 flags.\n\n1. **Cause:** 60 are a data problem (order numbers typed with a space). 12 are bill-and-hold sales with proper contracts. **18 were recorded in December and shipped in January.**\n2. **Amount:** the 18 total $420,000, against tolerable misstatement of $300,000.\n3. **Assertion:** cutoff of revenue.\n4. **Population:** all 18 come from one warehouse that records sales when goods are packed. The auditor looks at the same practice for cost of sales and at the previous year-end.\n5. **Decide:** Polar corrects the 18, and the auditor extends its cutoff testing at that warehouse.",
+          "followups": [
+            "Why look at the previous year-end too?",
+            "What happens to inventory for those 18 sales?",
+            "Is the warehouse practice a control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-data-analytics.flagged-items-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Analytics can turn up hundreds of odd items in an afternoon, and the list itself starts to feel like a result. If the team clears it by asking the client to explain them all, a real misstatement goes out with the typing errors, since \"timing\" sounds as good for one as for the other.\n\nIf the team stops at the flagged amount, it corrects $420,000 and leaves the cause running. Next December the warehouse will do it again, and the bank will get another set of figures with January's sales in them. The flags are where the audit work begins.",
+          "followups": [
+            "How should cleared items be documented?",
+            "When does the analysis itself give enough evidence?",
+            "Does PCAOB guidance address items not flagged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-data-analytics.flagged-items-steps.card-plain": 1,
+        "aud-audit-data-analytics.flagged-items-steps.card-example": 1,
+        "aud-audit-data-analytics.flagged-items-steps.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "chapter": "tcp-reviewing-asset-disposition-schedules",
+  "cards": [
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery",
+      "hash": "8561dbae7e7b",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner forgot to write off part of the building for some years. When the building is sold, the tax law acts as if those write-offs had been taken, so the gain is larger. The owner has paid for deductions never received.\n\nThere is a way to collect them. Failing to depreciate counts as a wrong accounting method, and a wrong method can be corrected with a form. Filing it with the return for the year of the sale lets the owner deduct everything missed in one lump, on that same return. Skip the form, and the higher gain stays while the deductions are gone.",
+          "followups": [
+            "How many years must have been missed?",
+            "How is the missed depreciation taxed at the sale?",
+            "Does a vacant building still get depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley bought a rental house 6 years ago. The building cost $275,000, so depreciation is $10,000 a year (ignoring partial years). Riley claimed it for only 3 years and now sells the building for $300,000.\n\nBasis falls by all 6 years: $275,000 - $60,000 = $215,000. The gain is $85,000 whether or not Riley does anything more.\n\n- **With Form 3115:** Riley also deducts the missed $30,000 on the year-of-sale return.\n- **Without it:** Riley is taxed on the same $85,000 and never gets the $30,000.\n\nAt a 24% rate, the form is worth 24% × $30,000 = **$7,200**.",
+          "followups": [
+            "How much of Riley's gain is taxed at up to 25%?",
+            "What if Riley had missed only one year?",
+            "What if the house had stood vacant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord who did their own returns for ten years may have missed $100,000 or more of depreciation. At the sale, all of it is added to the gain and taxed at up to 25%, on deductions that never saved a cent. Form 3115 brings the matching deduction into the same year, against ordinary income.\n\nThe preparer of the sale-year return is the person who can catch it, by comparing the depreciation claimed with what should have been allowed for each year. Fixing the basis and stopping there is half a job: the client pays the full tax and never learns that money was left behind.",
+          "followups": [
+            "Which years should the preparer compare?",
+            "What is a Section 481(a) adjustment?",
+            "Where is the recovered deduction reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery.card-example": 1,
+        "tcp-reviewing-asset-disposition-schedules.missed-depreciation-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis",
+      "hash": "7ef486e41a57",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Trading in a machine is two deals on one invoice. The owner sells the old machine to the dealer for $25,000 and buys a new one for $90,000, using that $25,000 as part of the payment.\n\nThe old machine was fully written off, so its tax cost was zero and the whole $25,000 is a gain. Since that gain only undoes past deductions, it is ordinary income. The new machine cost $90,000, not $65,000. The trade-in was real money spent on it, even though it never passed through anyone's hands.",
+          "followups": [
+            "Did trade-ins ever qualify as like-kind exchanges?",
+            "What if the old machine still had some basis?",
+            "Can the new machine be expensed at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the old machine's basis:** $50,000 cost - $50,000 depreciation = $0.\n2. **Find the amount realized,** which is the allowance: $25,000.\n3. **Find the gain:** $25,000 - $0 = $25,000.\n4. **Characterize it.** The gain is less than the $50,000 of depreciation, so all **$25,000** is Section 1245 ordinary income.\n5. **Find the new basis,** everything paid for the new machine: $65,000 cash + $25,000 allowance = **$90,000**.\n\nThe usual slip is to record the new machine at the $65,000 check. That carries over the old rule for swaps, which has covered only real property since 2018.",
+          "followups": [
+            "What if the allowance were $55,000?",
+            "What if the old machine's basis were $30,000?",
+            "Which document shows the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The draft leaves out $25,000 of ordinary income and shorts the new machine's basis by $25,000. If the new machine is fully expensed with bonus depreciation, the two may cancel in this year's taxable income, which is why the error is easy to shrug off.\n\nIt still counts. For a sole proprietor, the extra depreciation lowers self-employment income, and the gain on the old machine does not raise it, so fixing the return can save self-employment tax. If the new machine is written off over several years instead, the draft understates this year's income by nearly the whole $25,000.",
+          "followups": [
+            "How would software flag this trade-in?",
+            "Where is the gain reported on Form 4797?",
+            "What if the machine was used partly for personal work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-steps": 1,
+        "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture",
+      "hash": "3a00a527271e",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner deducted the full $60,000 cost, so for tax purposes nothing was left in the equipment. Selling it for $36,000 means $36,000 of those deductions was not needed after all, and it has to be given back.\n\nSpreading a gain over the payments is allowed only for true profit, the part above past depreciation. There is none here, because the equipment sold for less than it cost. So the whole $36,000 is taxed this year, though only $12,000 has been collected. The next two payments are simply money already taxed.",
+          "followups": [
+            "At what price would there be profit to spread?",
+            "Is the interest on the note taxed each year?",
+            "Which forms report this sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the adjusted basis:** $60,000 - $60,000 = $0.\n2. **Find the gain:** $36,000 - $0 = $36,000.\n3. **Find the recapture,** the lesser of the gain ($36,000) and the depreciation ($60,000): **$36,000**, all taxed in the year of sale.\n4. **Find what is left for the installment method:** $36,000 - $36,000 = $0.\n5. **Later years:** two payments of $12,000 bring no gain, only interest income.\n\nThe usual slip is to use a 100% gross profit percentage and report $12,000 a year. The total is right over three years, but $24,000 of it lands in the wrong ones.",
+          "followups": [
+            "What if the equipment had sold for $72,000?",
+            "How should Form 6252 look here?",
+            "What if only $40,000 had been depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The draft that spreads the gain understates this year's income by $24,000. At a 32% rate, that is $7,680 of tax that is late from the first day, with interest running until it is paid.\n\nThe seller feels it as a cash problem: tax on $36,000 with $12,000 in hand. At that rate, the tax is $11,520, which leaves $480 of the first payment. A seller who learns this before signing can ask for more at closing or charge a higher rate of interest. Learning it in April leaves only the bill.",
+          "followups": [
+            "What message would the software raise?",
+            "Does electing out change anything here?",
+            "What kinds of property have no recapture problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-steps": 1,
+        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis",
+      "hash": "02f95ee680f4",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Companies keep two sets of figures for the same machine. The accounting books spread its cost over its useful life, so after a couple of years most of the cost is still there. The tax records may write the whole cost off in the first year.\n\nThe draft measured the sale against the accounting books and saw a small loss. For tax, there was nothing left to lose. The company had already deducted all $250,000, and getting $190,000 back for the machine means that much of the deduction was too generous. The tax records decide the tax gain.",
+          "followups": [
+            "What if the bonus rate had been 40%?",
+            "Which software message would catch this?",
+            "Why is there no Section 1231 gain here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take cost and depreciation from the tax ledger:** $250,000 and $250,000.\n2. **Find the tax basis:** $250,000 - $250,000 = $0.\n3. **Find the gain:** $190,000 - $0 = **$190,000**.\n4. **Characterize it.** It is less than the $250,000 of tax depreciation, so all of it is Section 1245 ordinary income.\n5. **See where the draft went wrong.** It used book depreciation: $190,000 - ($250,000 - $50,000) = a $10,000 loss.\n\nThe correction swings income by $190,000 + $10,000 = $200,000, the same as the gap between tax and book depreciation ($250,000 - $50,000). That match is a good way to confirm the cause.",
+          "followups": [
+            "What if the machine had sold for $260,000?",
+            "Which part of Form 4797 does this go in?",
+            "What if the machine was never depreciated for tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a corporation taxed at 21%, a $200,000 swing is $42,000 of tax, and the draft had the company claiming a loss. Because bonus depreciation makes tax basis zero for so much equipment, any disposal list exported from the accounting system is likely to be wrong in this way, and always in the same direction: too little gain.\n\nThe software may catch it by comparing the entry with the tax ledger, but only if both are in the system. A reviewer can catch it alone. A nearly new machine that shows a small loss, when the company takes bonus depreciation, should raise the question at once.",
+          "followups": [
+            "What other errors come from the book disposal report?",
+            "How do I verify which bonus rate applied?",
+            "Does the same problem arise with buildings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-steps": 1,
+        "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.price-above-cash-message",
+      "hash": "b84fee8647e3",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.price-above-cash-message.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The software noticed that the seller reported a bigger price than the cash that changed hands. That can mean a mistake. Here it does not.\n\nThe buyer paid in two ways: $450,000 in cash, and by taking over a $350,000 loan the seller used to owe. Being freed from a debt is worth as much as the cash to pay it, so the seller really received $800,000. The software cannot read the contract. The preparer can, and the right response is to leave the number alone and write down where it comes from.",
+          "followups": [
+            "What if the mortgage had been paid off at closing?",
+            "What should the workpaper note say?",
+            "How does an installment sale treat an assumed mortgage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.price-above-cash-message.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells land (basis $400,000) for $600,000. The buyer pays $350,000 in cash and assumes Kodiak's $250,000 mortgage. The software asks why the price is higher than the cash.\n\nThe closing statement shows both parts: $350,000 + $250,000 = $600,000. The gain is $600,000 - $400,000 = **$200,000**, as reported, so Kodiak's preparer adds a note and moves on.\n\nSuppose the preparer had \"corrected\" the price to $350,000 instead. The return would show a $50,000 **loss** on a sale that made $200,000, an error of $250,000, exactly the mortgage.",
+          "followups": [
+            "What if Kodiak had also paid selling costs?",
+            "What if the buyer had taken the land subject to the mortgage?",
+            "Would Form 1099-S show $600,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.price-above-cash-message.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Here, the danger is in obeying the message. Cutting the price to $450,000 would drop $350,000 of amount realized, and for a corporation taxed at 21%, that could mean $73,500 of tax left off a return that was correct before anyone touched it.\n\nPreparers under deadline pressure like a clean diagnostics page, which is how this happens. The note protects everyone. The next reviewer sees that the question was asked and answered, and if the IRS asks why the price is higher than the cash, the answer and the closing statement are already in the file.",
+          "followups": [
+            "Which other messages may need no correction?",
+            "Can a message be cleared without a note?",
+            "What else counts in the amount realized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.price-above-cash-message.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.price-above-cash-message.card-example": 1,
+        "tcp-reviewing-asset-disposition-schedules.price-above-cash-message.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder",
+      "hash": "6aa97e0b0b30",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Grizzly sold to someone who controls it, which is close to selling to itself. The law is suspicious of that, in two ways.\n\nA loss between such close parties may exist only on paper, so Grizzly cannot deduct the $50,000 on the land. And a gain on a building could be a trade of low-taxed gain now for fresh depreciation deductions in the owner's hands, so the whole $80,000 is taxed as ordinary. Each asset is judged alone. The loss that does not count cannot be used to shrink the gain that does.",
+          "followups": [
+            "Why is the land treated differently from the building?",
+            "What if the shareholder owned 40%?",
+            "What happens to the disallowed loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Read the buyer's name.** The shareholder owns 90%, which is more than 50%, so the related party rules apply.\n2. **Take the building.** The shareholder will rent it out, so it is depreciable in the buyer's hands. Section 1239 makes the whole gain ordinary: **$80,000**.\n3. **Take the land.** It is not depreciable, so Section 1239 does not touch it. Section 267 disallows the $50,000 loss: **$0** deducted.\n4. **Do not net.** Reported income is $80,000.\n\nThe draft's slip is a single line: $80,000 - $50,000 = $30,000. That lets a disallowed loss hide $50,000 of income, and it may treat the rest as Section 1231 gain.",
+          "followups": [
+            "What if the land had been sold at a gain?",
+            "Can the shareholder pay in installments?",
+            "What gain would the shareholder report on later selling the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A one-line entry reports $30,000 instead of $80,000. At 21%, Grizzly's tax is $10,500 too low. If Grizzly has a capital loss carryover, calling the gain Section 1231 makes things worse, because the carryover would absorb income it is not allowed to touch.\n\nNo software message warns of any of this, since the program cannot know that the buyer is an owner. The purchase agreement names the buyer, and the reviewer has to compare it with the list of shareholders. It is worth raising before the sale as well: sold to an outsider at the same price, the land would have produced a loss that counts.",
+          "followups": [
+            "Which family members' shares count toward the 50%?",
+            "Where is the $80,000 reported on Form 4797?",
+            "What if a brother or sister of the owner bought it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-steps": 1,
+        "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover",
+      "hash": "883d62c0266e",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation pays the same rate on every kind of income, so you might think labels do not matter. They do when it has old capital losses. Those losses can be used only against capital gains, like a gift card that works in one store.\n\nThe draft called all $200,000 capital gain, so the $200,000 of old losses covered it, and nothing was taxed. Once $60,000 turns out to be ordinary income, the old losses cannot reach it. That $60,000 is taxed, and $60,000 of losses goes unused for now.",
+          "followups": [
+            "How long can the unused $60,000 be carried forward?",
+            "What kinds of recapture could this be?",
+            "What if the corporation had no carryover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the draft.** A $200,000 net Section 1231 gain, less a $200,000 carryover, adds $0 to taxable income.\n2. **Move the recapture.** Net Section 1231 gain becomes $200,000 - $60,000 = $140,000, and ordinary income is $60,000.\n3. **Apply the carryover to the gain only:** $140,000 - $140,000 = $0.\n4. **Find what carries forward:** $200,000 - $140,000 = $60,000.\n5. **Compare.** Taxable income goes from $0 to **$60,000**. At 21%, that is $12,600 of tax.\n\nIt is tempting to say that the change does not matter, because the total gain is still $200,000 and a corporation has one rate.",
+          "followups": [
+            "When would the carryover expire?",
+            "What if ordinary recapture had been $200,000?",
+            "How does this work for an individual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The corporation owes $12,600 it did not expect, and the draft would have understated its tax by that much. On the other side, $60,000 of its carryover survives, but only for a limited time, since a corporation's capital losses last 5 years. If no capital gain comes along before then, the deduction is lost.\n\nThat gives the client something to plan. Selling an appreciated investment or land before the carryover expires could use the $60,000. A reviewer who fixes the character and stops there corrects the return but leaves the client unaware that the clock is running.",
+          "followups": [
+            "What kinds of gains can absorb the carryover?",
+            "Why can electing out of installments help here?",
+            "Where do the forms show the carryover used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-steps": 1,
+        "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i",
+      "hash": "29af7540f1a7",
+      "answers": [
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Part I of the form is for property with no depreciation story to tell, such as land. A building has one: the owner has deducted part of its cost over the years, and the tax law wants something for that when it sells at a gain.\n\nWhat it wants depends on the owner. A person pays a special rate, up to 25%, on the part of the gain that comes from depreciation. A C corporation has no special rates, so a fifth of that part is simply called ordinary income. Placed in Part I, the building skips both questions.",
+          "followups": [
+            "What if the building was sold at a loss?",
+            "What about a building sold by an S corporation?",
+            "Does regular Section 1250 recapture also apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan and Grizzly Inc., a C corporation, each sell a building at a $90,000 gain after $70,000 of straight-line depreciation. Both drafts put it in Part I and show a plain $90,000 Section 1231 gain.\n\n- **Morgan's correction:** the lesser of $90,000 and $70,000, so **$70,000** is unrecaptured Section 1250 gain, taxed at up to 25%. The other $20,000 is taxed at 0%, 15%, or 20%.\n- **Grizzly's correction:** 20% × $70,000 = **$14,000** is ordinary income, and $76,000 is Section 1231 gain.\n\nBoth sales move to Part III. The gain does not change for either owner, only the way it is taxed.",
+          "followups": [
+            "What if Morgan had prior Section 1231 losses?",
+            "What if the gain were only $50,000?",
+            "When does Grizzly's $14,000 change its tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For an individual, the missing 25% layer can be a large sum. On $200,000 of depreciation, the gap between 25% and 15% is $20,000 of tax, which the IRS can find because the depreciation was claimed on earlier returns.\n\nFor a C corporation, the missing Section 291 amount matters most when there are capital losses to use, since the ordinary part cannot be offset by them. In either case the reviewer needs no computation to spot the problem. A number in the depreciation column, beside a gain, in Part I is enough to send the building to Part III.",
+          "followups": [
+            "Which worksheet computes the 25% portion?",
+            "How does the lookback change that portion?",
+            "Which software message points to this error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i.card-plain": 1,
+        "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i.card-example": 1,
+        "tcp-reviewing-asset-disposition-schedules.depreciated-building-in-part-i.card-matters": 1
+      }
+    }
+  ]
+}

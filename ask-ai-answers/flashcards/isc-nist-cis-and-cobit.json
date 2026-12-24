@@ -1,0 +1,2261 @@
+{
+  "chapter": "isc-nist-cis-and-cobit",
+  "cards": [
+    {
+      "question": "isc-nist-cis-and-cobit.csf-three-parts",
+      "hash": "62cb126dd128",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-three-parts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company thinking about security has three plain questions to settle. What should we be able to do? How carefully and consistently do we run all this? Where are we today, and where do we want to be? The framework has one part for each.\n\nThe Core is a long menu of results, such as knowing what hardware you own. The Tiers say how disciplined the company is about cyber risk, from improvised to always learning. A Profile is the company's own marked-up copy of the menu, showing which results it has now or which it wants.",
+          "followups": [
+            "What are the six Functions in the Core?",
+            "How do Categories and Subcategories differ from Functions?",
+            "Is a company required to use the CSF?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-three-parts.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs a chain of repair shops. From the Core it takes one outcome: inventories of its hardware are maintained.\n\nIts Current Profile records that only the head office keeps a list of its computers. Its Target Profile says every shop will keep one. Meanwhile, Kodiak's managers have approved its security practices but never made them policy for the whole company, which points to **Tier 2, Risk Informed**.\n\nSo the Core supplied the outcome, the Profiles recorded where Kodiak stands on it and where it is headed, and the Tier described how Kodiak manages cyber risk in general.",
+          "followups": [
+            "What would move Kodiak up to Tier 3?",
+            "What does Kodiak do with the gap between its Profiles?",
+            "Which Function does a hardware inventory belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-three-parts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board that hears \"we are at Tier 3\" learns that the company manages cyber risk through formal policy. It does not learn whether the backups can be restored or the laptops are encrypted. Only a Profile shows that. And the Core alone is a menu with no hint of which items the company is missing.\n\nWhen the parts are confused, money goes toward a better-sounding Tier while the gap an attacker would use stays open. Used together, they let the head of security show directors what is missing and what it would take to fix it, in terms that customers and auditors know too.",
+          "followups": [
+            "Can a high Tier go with a weak Profile?",
+            "Who usually prepares an Organizational Profile?",
+            "Does the Core say which controls to use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-three-parts.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-three-parts.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-three-parts.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-six-functions",
+      "hash": "2f62d05ef7b7",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-six-functions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Five of these are the work itself: know what you have, guard it, notice trouble, deal with it, and get back to normal. The sixth, Govern, is deciding who is in charge, how much risk is acceptable, and what the rules are.\n\nThe names sound like a timeline, but a company does all six all the time. A store locks its doors, watches its cameras, and trains its staff on the same day, and it does not stop locking the doors because last week's theft is still being investigated. Govern sits in the middle because the other five take their priorities from it.",
+          "followups": [
+            "Where did risk management strategy sit before CSF 2.0?",
+            "Which Function covers lessons learned after an incident?",
+            "What are some Categories under Protect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-six-functions.card-example.v1",
+          "preset": "card-example",
+          "text": "Take one Tuesday at Polar Inc. The risk committee decides that the order system may be down for four hours at most. IT adds 20 new laptops to its asset list. Staff sit through security training. Monitoring software flags an odd sign-in, and the security team locks that account. In another room, a server damaged last week is being restored.\n\nIn order, that is Govern, Identify, Protect, Detect, Respond, and Recover, all in one day. The committee's four-hour limit also shows why Govern is at the center: it tells the recovery team how fast it has to work.",
+          "followups": [
+            "Which Categories do these activities fall under?",
+            "What did CSF 2.0 change besides adding Govern?",
+            "What does continuous monitoring involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-six-functions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that reads the list as a sequence starts thinking about recovery only once it has been attacked, and finds out during the outage that nobody planned for it.\n\nOne that skips Govern buys good tools with no one having decided which systems matter most or who answers for them, so the money follows the loudest request. Leadership also gets a way out: a breach can be written off as an IT problem the directors never heard about. Putting strategy, roles, and oversight in a Function of their own makes those decisions theirs, before customers' data is lost.",
+          "followups": [
+            "What does the oversight Category in Govern involve?",
+            "How does COBIT connect to the Govern Function?",
+            "Which audience was CSF 1.1 written for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-six-functions.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-six-functions.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-six-functions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-supplier-requirements-function",
+      "hash": "8f1575ce6167",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company's suppliers can let its attackers in. A payroll service holds the employees' files, and a software vendor's updates run on every computer. Deciding what those suppliers must do about security is a choice for leadership, much like deciding how much risk to take, so it sits with strategy, roles, and policy.\n\nIdentify is tempting because it is about understanding risks, and the older version did put suppliers there. Version 2.0 moved the topic in with the other decisions that leaders make and enforce.",
+          "followups": [
+            "What else moved from Identify to Govern?",
+            "How do supplier practices differ across the Tiers?",
+            "Does Govern cover checking suppliers after signing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. plans to hire a cloud firm to store its customer records. Before signing, its managers check how the firm protects data. They write into the contract that the firm must encrypt the records and report any breach within two days, and they plan to review the firm every year.\n\nAll of that is **Govern**: assessing a supplier before the relationship begins, setting its requirements, and monitoring it while the relationship lasts. When Cub's IT staff add the cloud service to their inventory of systems, that is Identify (asset management). The supplier is the same, but only the inventory is about knowing what Cub uses.",
+          "followups": [
+            "Which CIS Control covers vetting a service provider?",
+            "What Tier do written supplier requirements suggest?",
+            "What if the cloud firm refuses Cub's terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Much of a company's data sits with outside firms it does not run. If supplier security belongs to nobody at the top, purchasing signs the cheapest contract, and the security team hears about it when it is too late to ask for anything.\n\nA breach at the supplier then exposes the company's own customers, who blame the name they know. If the contract never mentioned breach reporting, the company may learn of the loss from the news. Placing the topic in Govern makes leadership answer for those terms before anyone signs.",
+          "followups": [
+            "What should a company check before hiring a supplier?",
+            "How does SP 800-53 deal with supply chain risk?",
+            "Who monitors suppliers once the contract is signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-identify-vs-protect",
+      "hash": "c5242f4e87f3",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-identify-vs-protect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Identify is finding out. Protect is doing something about it. A homeowner who walks around checking which windows do not lock is identifying. Fitting the locks, and teaching the children to use them, is protecting.\n\nA risk assessment changes nothing by itself: at the end you know more, but you are exactly as exposed as before. Training changes what an employee does when a fake invoice arrives. That makes it a safeguard, even though no technology is involved.",
+          "followups": [
+            "Is keeping an asset inventory Identify or Protect?",
+            "What other Categories belong to Protect?",
+            "Where does the Improvement Category sit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-identify-vs-protect.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. studies what would happen if someone stole its customer database and rates the theft as likely and costly. That is **Identify**: Koala now understands a risk it had not measured.\n\nIt then encrypts the database and requires a second sign-in step. That is **Protect**. It also runs a course that teaches sales staff not to email customer lists. The course is Protect too, although it talks about risks, because its purpose is to change how employees handle data. Koala's own understanding of its risks is the same before and after the course.",
+          "followups": [
+            "Which Protect Category does encryption fall under?",
+            "Which CIS Control covers security training?",
+            "What if Koala repeats the study every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-identify-vs-protect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that stops at Identify has a thick risk report and the same open doors. In one way it is worse off, since it can no longer say it did not know.\n\nA company that jumps straight to Protect has the opposite trouble: it buys safeguards for systems that hold little, while the one with the customer records goes unguarded. Sorting the activities shows which half is missing. A CFO asked for more security money can then put a useful question: which risk that we have found does this answer?",
+          "followups": [
+            "How does Govern guide both of these Functions?",
+            "What would an auditor ask for under Identify?",
+            "Can one activity belong to two Functions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-identify-vs-protect.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-identify-vs-protect.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-identify-vs-protect.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-respond-vs-recover",
+      "hash": "2effd601e9c0",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-respond-vs-recover.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Respond is fighting the fire: stopping its spread, finding out how it started, and telling the people who need to know. Recover is repairing the building and opening the doors again.\n\nBoth come after trouble has been found, and in practice they overlap. One team may still be tracing the attacker while another restores the first server. To tell them apart, ask what the activity is aimed at. If it is the incident itself, that is Respond. If it is getting the business working again, that is Recover.",
+          "followups": [
+            "Which Function finds the incident in the first place?",
+            "Is telling customers about a breach Respond or Recover?",
+            "Where do lessons learned go in CSF 2.0?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-respond-vs-recover.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. finds an intruder in its order system on Monday. The team disconnects the server, studies the logs to learn what was taken, changes the stolen passwords, and reports the crime. Everything so far is **Respond**, because each step deals with the intruder or the damage being done.\n\nOn Thursday, with the intruder shut out, the team reloads the order data from a clean backup, tests it, and turns the system back on. That is **Recover**. Changing the passwords made nothing work again, and reloading the data did nothing to the intruder.",
+          "followups": [
+            "What if the backup was infected too?",
+            "Which CSF Category covers studying the logs?",
+            "Which CIS Controls match these two Functions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-respond-vs-recover.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Restoring too early is the expensive mistake. If a company reloads its systems before the intruder is shut out, the restored systems can be taken over again, and this time the clean backups may be gone too.\n\nThe opposite gap hurts as well. A team that is good at stopping attacks but has never practiced a restore leaves the company safe and closed: customers cannot order, payroll cannot run, and every day costs sales. Planning the two separately means each has an owner, a budget, and a rehearsal.",
+          "followups": [
+            "Who should decide when it is safe to restore?",
+            "What does recovery plan execution include?",
+            "Can Respond and Recover run at the same time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-respond-vs-recover.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-respond-vs-recover.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-respond-vs-recover.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-four-tiers",
+      "hash": "a5f3c406aa5c",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-four-tiers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The four steps describe habits, from improvising to learning. At the bottom, people deal with security when something goes wrong, each in their own way. Next, managers have agreed on how things should be done, but the whole company is not bound by it. Then it is written policy that everyone follows and someone keeps current. At the top, the company keeps changing what it does, using its own experience and early signs of what is coming.\n\nNone of the four says how many security tools the company owns.",
+          "followups": [
+            "Should every company aim for Tier 4?",
+            "How does supplier risk look at each Tier?",
+            "How is a Tier different from a Profile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-four-tiers.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, managers approved a set of security practices, including encryption for laptops. The head office follows them. The two factories have never heard of them. That is **Tier 2, Risk Informed**: management has approved the practices, but they are not policy for the whole company.\n\nPanda then adopts formal policies that cover every site and reviews them each year. That moves it to **Tier 3, Repeatable**. To reach Tier 4, it would also have to keep adapting, for example by tightening its rules when a near miss at one factory shows where the next problem is likely to come from.",
+          "followups": [
+            "What would Tier 1 have looked like at Panda?",
+            "How would Panda share threat news at Tier 3?",
+            "What are predictive indicators?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-four-tiers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many surprises live between Tier 2 and Tier 3. Headquarters tells the board that a practice is in place when it holds only where a careful manager enforces it. The attacker comes in through the branch that was never told.\n\nAt Tier 1 the cost is different: the company pays for each lesson with an incident. An honest placement tells leadership whether good results depend on a few conscientious people, who may leave, or on the way the whole company works. That is worth knowing before customers' data depends on it.",
+          "followups": [
+            "Who decides which Tier a company is at?",
+            "Can one division be at a higher Tier?",
+            "What evidence would show practices are formal policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-four-tiers.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-four-tiers.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-four-tiers.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-choosing-a-tier",
+      "hash": "d82ff69f2b39",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-choosing-a-tier.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corner bakery does not need a bank's vault. Working at Tier 4 takes people, tools, and constant attention, and the money for them could go elsewhere. The sensible level depends on what the organization could lose and what it can afford.\n\nThe numbers 1 to 4 look like grades, so it is natural to assume that higher is always better. They only describe how an organization goes about managing cyber risk. A lower Tier, chosen on purpose by people who understand what they could lose, can be the right answer.",
+          "followups": [
+            "When would Tier 4 be worth the cost?",
+            "Is Tier 1 ever a good choice?",
+            "Do CIS Implementation Groups work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-choosing-a-tier.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs three garden shops. It holds little beyond a mailing list, and an outside firm handles its card payments. It aims for Tier 3: a few written policies that every shop can follow and that someone reviews.\n\nPolar Inc. runs billing systems for hundreds of hospitals, and an attack on Polar could stop them all. It aims for Tier 4 and pays for real-time information about its suppliers.\n\nBoth choices are sound. A consultant who pushed Cub to Tier 4 would have it paying for a stream of threat information that three garden shops could not act on.",
+          "followups": [
+            "What if Cub started storing card numbers itself?",
+            "How would Cub record the outcomes it wants?",
+            "What separates Tier 3 from Tier 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-choosing-a-tier.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Security money runs out, and chasing the top Tier spends it in the wrong place. A small manufacturer that buys live threat reports while its backups have never been tested has a better label and the same exposure.\n\nAiming too low has victims as well. When a company with millions of medical records settles for improvised habits, the patients pay for it once the records leak. Treating the Tier as a choice puts it on leadership's desk: they have to say which risks justify the spending and which they are willing to carry.",
+          "followups": [
+            "Which CSF Function covers deciding on risk tolerance?",
+            "How often should a company revisit its Tier?",
+            "Would a lender care which Tier a company chose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-choosing-a-tier.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-choosing-a-tier.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-choosing-a-tier.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-tier-scenario",
+      "hash": "184ba93736a6",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-tier-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two habits give a company away: how news of threats travels inside it, and how it handles its suppliers. Here, the news goes around as a matter of course, like a weekly bulletin, and the suppliers have rules in writing. That is an organized company with formal habits, which is Tier 3.\n\nWhat it lacks is speed and reach. At the top Tier, the company learns of a supplier's trouble almost as it happens, and it trades information constantly with trusted outsiders too. Without that, it stops one step short.",
+          "followups": [
+            "What does Tier 1 look like on these two lines?",
+            "What is a risk council?",
+            "Which outsiders would a Tier 4 company share with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-tier-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s security lead tells colleagues about new scams over lunch, when there is one worth mentioning. Kodiak knows that its shipping software vendor could expose it to attack, yet only two of its nine supplier contracts say anything about security. Sharing is informal and action on suppliers is uneven, so Kodiak is at **Tier 2**.\n\nSuppose it then puts security terms in all nine contracts, checks that they are kept, and sends every department a threat report each month. Both habits are now routine and formal: **Tier 3**. Live information about its suppliers, shared with authorized partners, would be the mark of Tier 4.",
+          "followups": [
+            "What if Kodiak did not know its vendors posed risks?",
+            "Would monthly reports ever be enough for Tier 4?",
+            "Which Function covers supplier contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-tier-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies tend to overrate themselves here. A manager holding signed security terms from every supplier may claim the top Tier, but a contract shows only what a supplier promised on the day it signed. If the supplier is breached in March and the company hears in May, its customers' data has been exposed for two months.\n\nAn honest Tier 3 tells the board what the company still cannot see. The directors can then decide whether its suppliers hold enough of its data to justify paying for faster news.",
+          "followups": [
+            "How can a company monitor suppliers between contract dates?",
+            "Is Tier 3 good enough for most companies?",
+            "Does sharing information outside the company create new risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-tier-scenario.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-tier-scenario.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-tier-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-current-vs-target-profile",
+      "hash": "750079584368",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-current-vs-target-profile.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a house renovation. You have photographs of the rooms as they are and drawings of the rooms you want, and the work list comes from laying one beside the other. Those are the Current Profile, the Target Profile, and the action plan.\n\nA Community Profile is more like a pattern book for houses of your kind. A group with similar needs has already worked out a sensible baseline, so nobody has to start from a blank page. You can copy from it and change whatever does not suit you.",
+          "followups": [
+            "Can a company keep more than one Profile?",
+            "What goes into an action plan?",
+            "When should the Current Profile be updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-current-vs-target-profile.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs a regional power company. A group of utilities has developed a Community Profile that calls for multifactor sign-in for everyone who can reach the control systems. Grizzly uses it as the starting point for its **Target Profile**.\n\nIts **Current Profile** records that only managers sign in that way, and 60 engineers and contractors do not. That difference goes into the action plan, with a name, a budget, and a June deadline. When the last of the 60 is enrolled, Grizzly updates its Current Profile, and this gap is closed.",
+          "followups": [
+            "Must Grizzly adopt everything in the Community Profile?",
+            "Which Function does multifactor sign-in belong to?",
+            "What comes first, scoping or the Current Profile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-current-vs-target-profile.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wish list with no starting point cannot be budgeted. With only a Target Profile, the board sees ambitions but not the distance or the cost. With only a Current Profile, nothing says what was expected, so nothing looks missing.\n\nThe worst case is a flattering Current Profile, one that lists results the company hopes it achieves. On paper the gap disappears, nobody pays for a fix, and the first person to find it is an attacker. The customers whose records sat behind that gap bear the loss.",
+          "followups": [
+            "What evidence should support a Current Profile?",
+            "How are the gaps put in order of priority?",
+            "Do Profiles say anything about Tiers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-current-vs-target-profile.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-current-vs-target-profile.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-current-vs-target-profile.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-tier-vs-profile",
+      "hash": "84610f322ac6",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-tier-vs-profile.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to describe a restaurant. You could say the kitchen has written procedures, trains every cook, and reviews its methods each month. Or you could say the food arrives hot, the fridge is cold, and there is no dessert. The first is about how the place is run, and the second about what it delivers.\n\nA Tier is the first kind of description, and a Profile is the second. The question asks what is being delivered, and \"today\" makes it the Current Profile.",
+          "followups": [
+            "Can a well-run program still have weak outcomes?",
+            "What does a Target Profile add?",
+            "Does the Privacy Framework have Tiers and Profiles too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-tier-vs-profile.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has formal security policies for the whole company and updates them every year, which points to Tier 3. Its Current Profile, though, shows that it achieves most of the Protect outcomes and few of the Recover ones: it has no tested plan for restoring its systems.\n\nBoth statements are true at once. The Tier says Koala manages cyber risk in an orderly way. The Profile says what that has produced so far. If the CFO asks, \"Could we be running again a day after an attack?\", only the **Profile** has the answer.",
+          "followups": [
+            "What should Koala's Target Profile say?",
+            "Could a Tier 2 company have strong Recover outcomes?",
+            "Which part of the CSF lists the outcomes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-tier-vs-profile.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone about to buy a company, or lend to it, may be told \"we are a Tier 3 company\" and hear a promise that the data is safe. The statement is about management habits. It leaves open whether the result they care about has been reached.\n\nThe mistake runs the other way too. One gifted administrator can produce a strong Profile, and those results can vanish the month that person resigns. A low Tier would have been the warning. A decision that rests on one description and ignores the other rests on half the facts.",
+          "followups": [
+            "How would a buyer check a company's Profile?",
+            "Which one drives the action plan?",
+            "Can a company raise its Tier without better outcomes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-tier-vs-profile.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-tier-vs-profile.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-tier-vs-profile.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-profile-steps",
+      "hash": "253110723682",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-profile-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Decide what you are looking at, collect the facts, write down where you are and where you want to be, compare the two, and do the work.\n\nThe boundary has to come first because it settles everything after it: whose systems to describe, which policies to collect, whom to ask. Start gathering without it, and you will collect far too much or miss what counts. The last step also leads back to the start, since the Profile is updated as the work gets done and the next comparison begins from there.",
+          "followups": [
+            "What information is gathered in the second step?",
+            "Why would one company have several Profiles?",
+            "What is a plan of action and milestones?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-profile-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries wants a Profile for its payroll system alone. It writes that boundary down, then collects the payroll policies, the payroll provider's contract, and its analysis of what an outage would cost.\n\nIt records that people who leave keep their access for up to a month, and that it wants access ended the same day. The gap goes into a plan: from March, HR will tell IT on the day anyone leaves. Once that is working, Panda updates the Profile. The order system and the website were never part of this one, and nobody reading it will think they were.",
+          "followups": [
+            "Which CIS Control covers accounts of people who left?",
+            "Should Panda scope its next Profile to everything?",
+            "What if the plan stalls halfway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-profile-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip a step and the money gets spent while the gap stays open. A team that starts with a list of tools to buy cannot say which gap each tool closes.\n\nSkipping the scope misleads people. The board may read a Profile of the head office as covering the whole company, when nobody ever looked at the subsidiary bought last year. And a Profile that is never updated goes stale: two years on, management is relying on a document about systems it no longer runs and fixes that were never finished.",
+          "followups": [
+            "Who should approve the scope of a Profile?",
+            "How does a risk register help with the gaps?",
+            "How often should the five steps be repeated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-profile-steps.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-profile-steps.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-profile-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-functions-before-an-incident",
+      "hash": "f54b302c61e1",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-functions-before-an-incident.card-plain.v1",
+          "preset": "card-plain",
+          "text": "None of these three waits for an attack. The first is leadership deciding how the company will deal with cyber risk. The second is knowing what you own, because nobody can guard a server they have forgotten. The third is a stronger lock on the door: with multifactor authentication (MFA), a password alone is not enough, and the employee also gives a second proof, such as a code from a phone.\n\nTo sort them, ask what is different afterward. New rules mean Govern, new knowledge means Identify, and a stronger defense means Protect.",
+          "followups": [
+            "Is writing a security policy Govern or Protect?",
+            "Which CIS Controls match the second and third activities?",
+            "Why is an inventory not a safeguard?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-functions-before-an-incident.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is opening a warehouse, and three things happen in the same week. The executives name one person as responsible for the site's security. IT works out what a week-long outage there would cost and how likely it is. Technicians encrypt the tablets that the pickers will carry.\n\nThe first is **Govern** (roles and responsibilities), the second is **Identify** (risk assessment), and the third is **Protect** (data security). The tablets are the only thing harder to attack at the end of the week, but the other two decided who would see to it and why it was worth doing.",
+          "followups": [
+            "Where would training the warehouse staff fit?",
+            "Which Function covers choosing the warehouse's alarm supplier?",
+            "What would Detect look like at the warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-functions-before-an-incident.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These three lean on one another, so a gap in one spoils the next. If the inventory misses ten servers, nobody turns on the extra sign-in step for them, and one stolen password opens all ten. If the board never approved a strategy, the security team cannot say no to the sales director who finds the extra step annoying.\n\nThe bill arrives later. Customers are told that their records left through a machine the company had forgotten it owned, and no one can say whose job it was to know.",
+          "followups": [
+            "How can a company find systems missing from its inventory?",
+            "Who carries out the strategy the board approves?",
+            "What happens in Detect once these are in place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-functions-before-an-incident.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-functions-before-an-incident.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-functions-before-an-incident.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.csf-functions-around-an-incident",
+      "hash": "5c3c63430554",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.csf-functions-around-an-incident.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Watching for odd activity is how you learn that something is wrong. Going to the police is dealing with what went wrong. Telling customers that service is back is returning to normal.\n\nThe last two are easy to confuse because both are messages to someone outside the company. Look at what the message is about. News of the attack itself belongs to Respond. News that things work again belongs to Recover.",
+          "followups": [
+            "Is reviewing audit logs part of Detect?",
+            "Where does containing the ransomware belong?",
+            "Which Function covers planning for an incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-functions-around-an-incident.card-example.v1",
+          "preset": "card-example",
+          "text": "Overnight, a tool at Cub Co. flags a sign-in from a country where Cub has no staff, and an analyst decides it is a real break-in: **Detect**. The analyst disables the account and works out which files the intruder opened: **Respond**. Three shared folders were deleted, so IT restores them and tells the sales team they are back: **Recover**.\n\nNotice that the analyst studied evidence twice. Deciding whether the alert was an attack at all is Detect. Working out what the attacker did is Respond.",
+          "followups": [
+            "What if the alert had been a false alarm?",
+            "What is the difference between monitoring and event analysis?",
+            "Who needs to hear about a break-in like this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.csf-functions-around-an-incident.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If Detect fails, the other two never start. The best ransomware plan is no use against an intruder nobody has noticed, and the data keeps leaving.\n\nIf Respond has no owner, hours are lost arguing over who may call the police or shut down a server. If nobody handles the recovery messages, customers assume the worst and take their orders elsewhere, although service came back yesterday. Each job falls to different people, so a company that lumps them together as \"incident handling\" tends to staff one and forget the rest.",
+          "followups": [
+            "How does CIS Control 17 relate to these Functions?",
+            "What should a recovery message tell customers?",
+            "Which Function would an auditor test with log reviews?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.csf-functions-around-an-incident.card-plain": 1,
+        "isc-nist-cis-and-cobit.csf-functions-around-an-incident.card-example": 1,
+        "isc-nist-cis-and-cobit.csf-functions-around-an-incident.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.privacy-framework-three-parts",
+      "hash": "ecf20e1f154d",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you know the cybersecurity framework, you already know the shape of this one. There is a list of things a privacy program should do and achieve, an organization's own selection from that list (as it is now or as it wants to be), and four levels for how mature its handling of privacy risk is.\n\nThe subject is what changes. The worry here is harm to the people whose data is used, such as being watched, embarrassed, or treated unfairly, and it can happen with no hacker anywhere in the story.",
+          "followups": [
+            "What are the five Functions in this Core?",
+            "Is the Privacy Framework mandatory?",
+            "Which version is the current final one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells fitness trackers. From the **Core** it takes one outcome: customers can have their data deleted.\n\nIts current **Profile** shows that deletion works for website accounts but not for the trackers' health readings. Its target Profile has it working for both. Meanwhile, Koala deals with privacy only when a customer complains, a different way each time, so its **Implementation Tier** is Partial.\n\nKoala now knows what to build (deletion for tracker data) and what to change in how it works (settle privacy questions before customers raise them).",
+          "followups": [
+            "Which Privacy Framework Function covers deletion?",
+            "What would the Repeatable Tier look like at Koala?",
+            "Could fitness readings be a problematic data action?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often hand privacy to the security team and call it covered. Security tools keep thieves out. They never ask whether the company should have collected the data in the first place, and a framework with its own Core makes someone answer that.\n\nThe matching structure helps too. A company can run privacy and security with the same methods and the same vocabulary, where a second, unfamiliar process would probably be ignored. Without it, customers are the ones who discover uses of their data that they never expected, and the company has to explain itself afterward.",
+          "followups": [
+            "Can a company use both NIST frameworks together?",
+            "Which team should own the Privacy Framework?",
+            "How is privacy risk measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-plain": 1,
+        "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-example": 1,
+        "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk",
+      "hash": "8ac7d64bb314",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A diary can be locked and still hold things that nobody should have written down. Cybersecurity asks whether someone can read, change, or block data they should not touch. Privacy asks whether what you do with the data hurts the people it describes.\n\nA company can do very well on the first and badly on the second, because the harm can come from its own intended use of the data. When thieves take personal records, both go wrong at once: the security failed, and people were exposed.",
+          "followups": [
+            "What kinds of harm count as privacy problems?",
+            "What is a cybersecurity-related privacy event?",
+            "Can there be cybersecurity risk with no privacy risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. runs a grocery delivery service with excellent security. It studies purchases to guess which customers have a health condition, and it sells the list to advertisers. Nobody broke in, and every system did what it was built to do. Customers could still be embarrassed or treated unfairly: **privacy risk only**.\n\nNow suppose attackers lock up Polar's truck maintenance system, which holds no personal data. That is **cybersecurity risk only**. If they steal the health list, it is **both**.",
+          "followups": [
+            "How could Polar reduce the privacy risk?",
+            "Which data action causes the problem here?",
+            "Would asking customers' consent settle the matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that hears \"we have never been breached\" as \"privacy is fine\" stops looking. Meanwhile an app keeps recording, a program keeps guessing, and a partner keeps receiving data. The people affected find out by accident, trust goes, and the damage is hard to undo.\n\nIt also leads to the wrong repair. Encryption does nothing for a worker who is tracked after hours, because the company itself is the one looking. The remedy is to stop collecting, and no security tool is going to suggest that.",
+          "followups": [
+            "Who should review an app for privacy risk?",
+            "What costs can privacy problems bring the company?",
+            "Which framework covers the breach itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-plain": 1,
+        "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-example": 1,
+        "isc-nist-cis-and-cobit.privacy-vs-cybersecurity-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.privacy-core-functions",
+      "hash": "2f4d83b3728d",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-core-functions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each Function answers a question about other people's data. What could our use of it do to them? Who is responsible here, and what are our rules? Can we handle the data finely enough to do what a person asks? Do people understand what we do with it? Is it guarded against theft?\n\nThe \"-P\" marks these as the Privacy Framework's Functions, since the CSF has some with similar names. Control and Communicate have no match there. They deal with the individuals behind the data, and the CSF looks mainly at threats to systems and data.",
+          "followups": [
+            "What does Protect-P leave to the CSF?",
+            "How do Control-P and Communicate-P differ?",
+            "What does Govern-P involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-core-functions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. launches a loyalty program and encrypts the member database, so it does well on **Protect-P**. Two other Functions have gaps.\n\nIts purchase histories are stored in one lump, so when a member asks to be deleted, Kodiak cannot pick out that person's records: a **Control-P** gap. And the sign-up page never says that purchases are shared with suppliers: a **Communicate-P** gap.\n\nThieves would have a hard time with Kodiak. Its members have no say in what happens to their data and no idea that it is being shared.",
+          "followups": [
+            "What would Identify-P have shown Kodiak?",
+            "How could Kodiak fix the Communicate-P gap?",
+            "Is sharing purchases a problematic data action?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-core-functions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Protect-P is the Function most companies already work on, because it looks like security. People get hurt in the other four. Without Govern-P, nobody can say who approved sharing the customer list. Without Control-P, a deletion request cannot be carried out, because the data has been copied into six systems.\n\nA customer who was told their data is gone then gets a mailing drawn from it, and the company has said something untrue to a real person. Five separate Functions keep a strong firewall from passing for a whole privacy program.",
+          "followups": [
+            "Which Function should a company start with?",
+            "How do Profiles use these five Functions?",
+            "Who might hold the Govern-P role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.privacy-core-functions.card-plain": 1,
+        "isc-nist-cis-and-cobit.privacy-core-functions.card-example": 1,
+        "isc-nist-cis-and-cobit.privacy-core-functions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.privacy-control-vs-communicate",
+      "hash": "7924a5589348",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Control is what you can do with the data. Communicate is what you tell people about it.\n\nTo delete one person's records, a company has to be able to find them among everyone else's and remove only those. That is what \"granularity\" means: handling data finely enough to act on one person or one detail. A privacy notice changes nothing in the database. It tells people what is going on, so they can decide whether they are comfortable with it.",
+          "followups": [
+            "Is honoring an opt-out Control-P or Communicate-P?",
+            "What makes a privacy notice reliable?",
+            "Does the CSF have anything like these two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-example.v1",
+          "preset": "card-example",
+          "text": "A Grizzly Inc. customer switches off \"use my purchases for suggestions.\" The system stops using that customer's history and carries on with everyone else's. That is **Control-P**, because the data is managed person by person.\n\nGrizzly also writes to all its customers to explain that a new delivery partner will receive their addresses, and it gives them a form for comments. That is **Communicate-P**: people learn how their data is used and can answer back.\n\nA page that explains how to delete an account is Communicate-P. Carrying out the deletion is Control-P.",
+          "followups": [
+            "What if the switch does nothing behind the scenes?",
+            "Where does encrypting the addresses fit?",
+            "Should the partner's contract cover privacy too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can be good at one and fail at the other, and people are hurt either way. If it promises deletion in a well-written notice but has no means of doing it, every reply to a request is a false statement. If it builds the tools but tells no one, the people whose data is being used never learn that they had a choice.\n\nThe repairs also belong to different teams. Notices come from the people who write to customers, while deletion needs engineers who know where each person's data sits. Naming the right Function sends the problem to the right desk.",
+          "followups": [
+            "How could an auditor test a deletion process?",
+            "Which Function covers destroying old data under policy?",
+            "What role does feedback play in Communicate-P?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-plain": 1,
+        "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-example": 1,
+        "isc-nist-cis-and-cobit.privacy-control-vs-communicate.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.privacy-event-response",
+      "hash": "e4826314b629",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-event-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The Privacy Framework builds the fence and leaves the alarm and the repairs to its sister framework. Its Protect-P Function is about keeping personal data from being stolen in the first place.\n\nOnce a theft happens, someone has to notice it, stop it, and get things working again. Those jobs are much the same whatever kind of data was taken, and the CSF already describes them. So the Privacy Framework sends you there, to Detect, Respond, and Recover.",
+          "followups": [
+            "What safeguards fall under Protect-P?",
+            "Do privacy problems without a theft use the CSF?",
+            "How else do the two frameworks match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-event-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries follows the Privacy Framework for its customer app. One night, someone copies 8,000 home addresses. Panda's Protect-P safeguards, such as limits on who could open the file, were meant to prevent this, and they failed.\n\nFrom here Panda depends on the CSF: monitoring set up under **Detect** shows that the file left, its **Respond** plan has the team shut off the intruder and report the theft, and **Recover** covers getting the app safely back online. With the Privacy Framework alone, Panda would have had a clear privacy notice and no plan for that night.",
+          "followups": [
+            "Is this a privacy event, a cybersecurity event, or both?",
+            "What should Panda tell the 8,000 customers?",
+            "Could Panda have kept fewer addresses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-event-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The first hours after a theft decide how much gets out. A company that adopted the Privacy Framework and assumed it was complete finds the hole at the worst time: no monitoring to show what was taken, nobody assigned to stop it, and no way to tell customers which of them are affected.\n\nUsing the CSF alone has its own gap. The company may handle the theft well and never have asked why it still held ten-year-old customer files. The people in those files are exposed for no good reason. Each framework covers what the other leaves out.",
+          "followups": [
+            "Which Function would question keeping old files?",
+            "How do Protect-P and the CSF's Protect compare?",
+            "Who should lead the response to a data theft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.privacy-event-response.card-plain": 1,
+        "isc-nist-cis-and-cobit.privacy-event-response.card-example": 1,
+        "isc-nist-cis-and-cobit.privacy-event-response.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.problematic-data-action",
+      "hash": "df587dabaf5f",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.problematic-data-action.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everything done with data during its life, from collecting it to shredding it, is a data action. Most are harmless. One becomes problematic when it could hurt the person the data describes: reveal a secret, cost them money, or get them treated unfairly.\n\nThe point of view is unusual for a business. The harm that counts first is the harm to the person, and the company's own losses come after. How big the risk is depends on how likely people are to run into the problem and how badly it would affect them.",
+          "followups": [
+            "What are the four ways to respond to privacy risk?",
+            "Can storing data be a problematic data action?",
+            "How does harm to individuals become a company cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.problematic-data-action.card-example.v1",
+          "preset": "card-example",
+          "text": "Every month, Cub Co. emails its 200 employees a birthday list with full birth dates. Payroll needs the dates, so collecting them causes no trouble. Sending the year of birth to 200 colleagues is a **problematic data action**: someone could be embarrassed, or treated differently because of age.\n\nCub judges that problems are fairly likely and could be serious for a few people. It drops the year from the list and includes only employees who ask to be on it. The birthdays are still celebrated, and little risk is left.",
+          "followups": [
+            "Which risk response did Cub choose?",
+            "What other data action might be a problem here?",
+            "Would encrypting the email have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.problematic-data-action.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Looking at one action at a time finds harm that a review of the whole system misses. \"Our HR system is secure\" can be perfectly true while one step inside it, sending sick-leave notes to every supervisor, exposes employees.\n\nIf nobody spots that step, the employee pays first, perhaps with a lost promotion. The company pays next, in lost trust, penalties, and a damaged name. Timing matters as well: before launch, the step is a design choice that costs little to change. After launch, it is an apology.",
+          "followups": [
+            "When should a privacy risk assessment be done?",
+            "Who decides whether the benefits outweigh the risk?",
+            "How is this different from a cybersecurity risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.problematic-data-action.card-plain": 1,
+        "isc-nist-cis-and-cobit.problematic-data-action.card-example": 1,
+        "isc-nist-cis-and-cobit.problematic-data-action.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.privacy-risk-responses",
+      "hash": "e88b3d697894",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-risk-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Asking for consent hands part of the decision, and with it part of the risk, to the customer. The company explains what it wants to do with the data, and the customer says yes or no knowing that.\n\nFor everyone who agrees, the processing goes ahead just as planned, so the risk has not shrunk or gone away. Someone else now carries a share of it. That works only if the explanation is clear: a person who does not understand what they agreed to has not really accepted anything.",
+          "followups": [
+            "How does a contract share privacy risk?",
+            "When is accepting the risk reasonable?",
+            "What is an example of mitigating privacy risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-risk-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. wants to record its customer service calls to train new staff. It has several ways to deal with the privacy risk:\n\n- Tell callers and let them say no: **transfer or share**.\n- Remove names and card numbers from the recordings: **mitigate**.\n- Drop the idea and record nothing: **avoid**.\n\nIt might also send the recordings to a training firm under a contract that makes the firm answer for any misuse. That is sharing the risk again, this time with another organization instead of the caller.",
+          "followups": [
+            "When could Polar simply accept the risk?",
+            "Can Polar combine two of these responses?",
+            "What makes recording a call a data action?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.privacy-risk-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Consent feels like a cure, so companies lean on it too hard. A box ticked under twelve pages of text leaves people exposed to something they never understood, and the harm it could do them is as large as before.\n\nCalling it \"sharing\" reminds managers that the risk is still there and that a customer is now holding part of it. The fair question is whether reducing or avoiding it would be better. A company that never asks can have perfect consent records and still lose its customers on the day they learn what they agreed to.",
+          "followups": [
+            "What should a good consent request explain?",
+            "Who weighs the benefits against the risks?",
+            "Which Function covers privacy notices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.privacy-risk-responses.card-plain": 1,
+        "isc-nist-cis-and-cobit.privacy-risk-responses.card-example": 1,
+        "isc-nist-cis-and-cobit.privacy-risk-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.sp-800-53-applicability",
+      "hash": "8a56b867a1a4",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-applicability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is a large catalog of protective measures published by a U.S. government agency. Federal systems have to use it. Everyone else is free to borrow from it, the way a careful builder might follow a strict safety code for a house the code does not cover.\n\nThe measures are worded as results to reach, such as \"accounts lock after too many wrong passwords,\" without naming the job title that must do it. A federal department and a ten-person company are staffed very differently, and wording it this way lets both use the same page.",
+          "followups": [
+            "What law makes it required for federal systems?",
+            "How many control families are there?",
+            "What did Revision 5 change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-applicability.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells camping gear and does no government work. It borrows the catalog's control on failed sign-ins for its online store. That is purely its own choice.\n\nThen Bear wins a contract to run a payroll system for a federal agency, and the agency requires SP 800-53 controls for that system. For the payroll system, the catalog is now **mandatory**. For the online store, it is still **voluntary**. What made the difference was running a federal system. Bear itself is the same private company as before.",
+          "followups": [
+            "Who picks the controls for the payroll system?",
+            "Can Bear reuse controls across both systems?",
+            "Would the CIS Controls satisfy the agency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-applicability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mistakes here cost money in both directions. A contractor that treats the catalog as optional can find that the system it built for a federal agency falls short, and it has to rebuild the system or lose the contract. A private company that believes the catalog is mandatory may spend a year on controls for risks it does not have.\n\nA third company thinks the catalog is closed to outsiders and passes up a thorough, free source of controls. An auditor also has to know which case applies before calling a missing control a violation.",
+          "followups": [
+            "How would an auditor know a system is federal?",
+            "What makes the CIS Controls easier for small companies?",
+            "Can a state government use the catalog?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.sp-800-53-applicability.card-plain": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-applicability.card-example": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-applicability.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.sp-800-53-purpose",
+      "hash": "0d81878f1c7b",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The catalog exists so that nobody has to invent protections from scratch. Look at how wide its list of dangers is, though. Hackers are only one of them. A tired employee who deletes the wrong file, a flood, or a failed cooling system can stop a business just as completely, so there are measures for those too.\n\nWhat it protects is wide as well. Besides the organization itself, it counts the people whose data is held and the other organizations that depend on it.",
+          "followups": [
+            "What are some of the control families?",
+            "Does the catalog cover privacy as well as security?",
+            "How does an organization choose from the catalog?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "A county keeps its property tax records on a server in the basement. It has a firewall and antivirus software and considers itself protected. In April a pipe bursts and floods the room. In May, while rebuilding, a clerk overwrites the only backup by mistake.\n\nNo attacker was involved in either loss. The catalog would have raised both beforehand: it has one family of controls for Physical and Environmental Protection and another for Contingency Planning. The county had read \"security\" to mean hackers, and home sales now wait while the records are rebuilt by hand.",
+          "followups": [
+            "Which type of threat was the clerk's mistake?",
+            "Must a county use SP 800-53?",
+            "Which CIS Control covers restoring the records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An organization that equates security with stopping hackers spends its whole budget on one danger. Then a power supply fails or someone mistypes a command, and the system goes down anyway. Customers cannot tell the difference, because their service is gone either way.\n\nThe harm also reaches people who had no say. When a hospital's or a power company's system fails, patients and households suffer. A catalog that names all of these threats makes it harder for managers, or their auditors, to stop at the firewall and call the job done.",
+          "followups": [
+            "Which controls deal with human error?",
+            "Why does the catalog mention the nation as a whole?",
+            "How should limited money be split across these threats?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.sp-800-53-purpose.card-plain": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-purpose.card-example": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.sp-800-53-audience",
+      "hash": "520ca235fece",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-audience.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One document has many readers because a system passes through many hands. Someone designs it, someone approves the risk of running it, someone keeps it going, and someone checks it. If each worked from a different list, the checker would be testing for things the builder had never heard of.\n\nAuditors belong on the list because the catalog is a yardstick for them. It says what a control is supposed to achieve, which gives them something definite to compare with what they find.",
+          "followups": [
+            "What is an authorizing official?",
+            "Does the catalog name who performs each control?",
+            "What does the system life cycle include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-audience.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is building an order system and uses one control from the catalog: a limit on failed sign-in attempts.\n\nThe developer builds the lockout. The chief information officer, who oversees the risk, agrees to a limit of five attempts in 15 minutes. The system administrator runs it and releases accounts that get locked. Months later, an internal auditor types wrong passwords until the limit is passed, to see whether the account locks.\n\nFour people, at four stages of the system's life, are all working from **the same control statement**.",
+          "followups": [
+            "What are the blanks like \"five attempts\" called?",
+            "What if the auditor finds no lockout?",
+            "Which of the four people decides Grizzly's risk tolerance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-audience.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When controls are seen as \"the auditor's list,\" they turn up at the end. The auditor finds that a finished system keeps no record of who changed a payment, and adding one now means rebuilding part of it and delaying the launch. Had the designers worked from the same catalog, it would have been one line in the specification.\n\nA catalog read only by technicians has the opposite weakness: executives accept risks that nobody has described to them. The company pays for either one in rework, or in losses that surprise the people who approved them.",
+          "followups": [
+            "When in a project should controls be chosen?",
+            "How do executives use a control catalog?",
+            "Is COBIT written for a different audience?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.sp-800-53-audience.card-plain": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-audience.card-example": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-audience.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.common-vs-hybrid-controls",
+      "hash": "b4a8459b9887",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.common-vs-hybrid-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tenants in an office building share one front desk. The guard is hired once, and every tenant is protected without hiring their own. In NIST's language, the 15 systems \"inherit\" the data center's protection.\n\nA lock that one tenant puts on its own file room is system-specific. A hybrid falls in between: the building issues everyone a badge, but each tenant decides which of its own rooms the badge opens. Part of the work is shared, and part is each tenant's own.",
+          "followups": [
+            "Who is responsible for a common control?",
+            "What is an example of a hybrid control?",
+            "Can security training be a common control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.common-vs-hybrid-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs 12 systems. One central team trains every employee in security, and all 12 systems rely on that training: a **common** control. The payroll system has its own approval screen for changing bank details: **system-specific**.\n\nBackups are **hybrid**. The central team copies all 12 systems every night, but each system's owner chooses which files to include and tests that they can be restored.\n\nAn auditor would test the training once, the approval screen for payroll alone, and the backups in both places.",
+          "followups": [
+            "What if one owner never tests a restore?",
+            "Could the payroll approval screen become a common control?",
+            "Which control family covers backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.common-vs-hybrid-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating a shared control as 15 separate ones means paying for it, and testing it, 15 times. The opposite error is more dangerous. Each system's owner assumes a protection is inherited, when part of it was theirs to do. The central team thinks the owners have it, the owners think the central team has it, and nobody does.\n\nCommon controls also concentrate risk. If the guard desk fails, all 15 systems lose that protection together, so an auditor who finds the failure has to think about every one of them.",
+          "followups": [
+            "How can a company document who does what?",
+            "Is a cloud provider's security a common control?",
+            "Why not make every control a common one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.common-vs-hybrid-controls.card-plain": 1,
+        "isc-nist-cis-and-cobit.common-vs-hybrid-controls.card-example": 1,
+        "isc-nist-cis-and-cobit.common-vs-hybrid-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.organization-defined-parameters",
+      "hash": "c993a11de32b",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.organization-defined-parameters.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many of these controls are forms with blanks in them. NIST knows that accounts should lock after too many wrong passwords, but it cannot say what \"too many\" is for an army base and for a flower shop alike. So it leaves a gap.\n\nIn an assignment, you write in your own number or time period. In a selection, you pick from options printed on the form. The blank stops being flexible once it is filled in: from then on, the organization is held to what it wrote.",
+          "followups": [
+            "Is filling in a parameter the same as adding an enhancement?",
+            "Who should set these values in a company?",
+            "What other blanks might a control have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.organization-defined-parameters.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries adopts the control on failed sign-ins. In the **assignment** blanks it writes four attempts in 30 minutes. From the **selection** it picks \"delay the next logon prompt.\"\n\nAn auditor then finds that the payroll system allows ten attempts. Plenty of companies get by with ten, but Panda's completed statement says four, so the control is not working as Panda defined it. If Panda had left the blank empty, the auditor would have had nothing to test against, and any number at all would have passed.",
+          "followups": [
+            "Can Panda change four to ten afterward?",
+            "Can a company pick more than one action?",
+            "Do different companies with different numbers use the same control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.organization-defined-parameters.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A policy that says accounts lock after \"a reasonable number\" of attempts sounds responsible and cannot be tested. Each administrator picks a number, and some pick none, so someone guessing passwords gets endless tries on that system.\n\nA blank filled in carelessly is little better. A company that copies another's numbers is then assessed against limits it never meant to keep, and it fails tests on settings that suited it well. Choosing the values forces a decision that someone has to make, write down, and be ready to defend.",
+          "followups": [
+            "What should drive the choice of a number?",
+            "How does this relate to tailoring controls?",
+            "What does an auditor compare the setting with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.organization-defined-parameters.card-plain": 1,
+        "isc-nist-cis-and-cobit.organization-defined-parameters.card-example": 1,
+        "isc-nist-cis-and-cobit.organization-defined-parameters.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.sp-800-53-selecting-controls",
+      "hash": "f665e94900f0",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-selecting-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "NIST prints the catalog, and the organization does the shopping. It looks at what it runs and what could go wrong, picks the measures that fit, adjusts them, puts them in place, checks that they work, and keeps checking.\n\nIt has to be done this way because only the organization knows its own systems and how much risk it is willing to live with. A control that is vital for a hospital's patient records may be pointless for a page that lists public events.",
+          "followups": [
+            "What does tailoring a control mean?",
+            "What is NIST's Risk Management Framework?",
+            "Do federal agencies choose their own controls too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-selecting-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs two systems. One holds payment details for 40,000 customers, and the other shows store opening hours. For the first, it selects controls on encryption, sign-in, and logging, sets its own values, and tests them every quarter. For the second, it picks a few basic ones to stop anyone from altering the page.\n\nSix months later, its monitoring shows that the payment system has stopped recording sign-ins, and Koala repairs it. Nobody at NIST approved either list. If the choices turn out badly, they are **Koala's** to answer for.",
+          "followups": [
+            "Why would Koala test one system more than the other?",
+            "What if Koala had skipped the monitoring?",
+            "Could both systems share a common control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.sp-800-53-selecting-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We follow NIST\" tells you only which catalog a company opened. What protects its customers is which controls it chose and whether they work.\n\nWhen managers believe someone else made the choice, nobody asks why the customer database has the same controls as the cafeteria menu, and nobody tests anything after the first year. Then the break-in comes through a control that was selected, written into a policy, and never once checked. Anyone relying on the claim should ask for the selection, the reasons for it, and the latest test results.",
+          "followups": [
+            "Who inside the company should approve the selection?",
+            "What evidence shows that a control works?",
+            "How often should controls be assessed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.sp-800-53-selecting-controls.card-plain": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-selecting-controls.card-example": 1,
+        "isc-nist-cis-and-cobit.sp-800-53-selecting-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-controls-definition",
+      "hash": "0cb4a3757fc5",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-controls-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is a to-do list for security, built around the attacks that happen most, so that a company with little time works first on the places where trouble usually starts.\n\nEach of the 18 items is a topic, such as data recovery. The safeguards inside it are the actual tasks, such as backing up files automatically. The list comes from a private organization, and using it is voluntary. Businesses adopt it because it is short and says what to do.",
+          "followups": [
+            "Which safeguards should a company do first?",
+            "What does the new Govern function cover?",
+            "How do the CIS Controls connect to the NIST CSF?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-controls-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a small furniture maker, opens the list at Data Recovery, which is **Control 11**. Inside are specific safeguards, and Cub starts with two basic ones: it backs up its order files automatically and protects the copies as carefully as the originals.\n\nThe Control is the topic, and those two tasks are **safeguards**. When a large customer asks what Cub does about security, Cub can name the safeguards it has in place instead of saying \"we take it seriously.\" Nobody ordered it to do any of this.",
+          "followups": [
+            "Which Implementation Group suits Cub?",
+            "What other Controls should Cub look at early?",
+            "Would SP 800-53 also cover backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-controls-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small companies seldom lack advice about security. They have too much of it, and they start with whatever a salesperson recommends. An expensive monitoring product goes in while a former employee's password still works.\n\nA prioritized list puts the common openings first: unknown devices, old accounts, software nobody updated. And because the safeguards are specific actions, an owner can check whether each was done, where \"security is handled\" cannot be checked at all. When a company guesses at the order, its customers are the ones who get the breach letter.",
+          "followups": [
+            "How does an owner check that a safeguard is done?",
+            "What makes this different from SP 800-53?",
+            "Do the 18 Controls cover training employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-controls-definition.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-controls-definition.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-controls-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-implementation-groups",
+      "hash": "68c4d1de6224",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-implementation-groups.card-plain.v1",
+          "preset": "card-plain",
+          "text": "IG1 is the security version of washing your hands: basics that everyone should do, whatever their size. That is what \"cyber hygiene\" means. An organization with more complicated technology and more sensitive data does the basics and adds IG2's tasks. IG3 adds the most advanced ones, for organizations that employ security specialists and hold data that regulators watch.\n\nEach group contains the one before it, so nobody outgrows the basics. A small firm with no security staff starts at IG1.",
+          "followups": [
+            "Can a small company need IG2?",
+            "Are Implementation Groups like CSF Tiers?",
+            "What decides when to move up a group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-implementation-groups.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. starts as a 15-person outfitter with one part-time IT contractor and works on **IG1**. Ten years on, it has 600 employees, four offices, and a large customer database. It keeps every IG1 safeguard and adds **IG2's**.\n\nLater it buys a health insurance business, hires a team of security specialists, and holds data under regulatory oversight. It adds **IG3's** safeguards to everything it already does. At no point did Bear drop the earlier work: at 600 employees it still needed to know which laptops it owned.",
+          "followups": [
+            "What if Bear had stopped at IG1?",
+            "Which Controls does IG1 draw from?",
+            "Does the number of employees decide the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-implementation-groups.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Faced with the whole list, the owner of a small firm either gives up or picks tasks at random. IG1 says which ones come first and are worth doing even if nothing else ever gets done.\n\nThe groups also expose a misleading claim. A company with thousands of medical records can say truthfully that it follows the CIS Controls while doing only IG1, and patients would come away with the wrong idea of how well their records are guarded. So a customer or an auditor who hears the claim should ask which group.",
+          "followups": [
+            "Which group fits a company under regulatory oversight?",
+            "How can a customer verify which group was completed?",
+            "What does IG3 add that IG2 lacks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-implementation-groups.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-implementation-groups.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-implementation-groups.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-matching-controls",
+      "hash": "5e5aed9ee5e9",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-matching-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what nobody did.\n\n(a) New equipment arrives set up to be easy to start with, often with a password printed in the manual. Nobody changed those settings, so the missing job is secure configuration. (b) Logs record who did what, and a record that no one reads catches no one. The missing job is reviewing them. (c) An outside firm that holds your data can lose it as easily as you can. Nobody looked the firm over first, so the missing job is managing service providers.",
+          "followups": [
+            "What should a company check about a service provider?",
+            "How long should logs be kept?",
+            "Which Control covers software flaws, not settings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-matching-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. opens a branch office, and three things go wrong. The installer leaves the network equipment on its factory password: **Secure Configuration** (Control 4). The branch's sign-in records are deleted every three days, before anyone could look at them: **Audit Log Management** (Control 8), which covers keeping logs as well as reading them. The branch hands boxes and drives of customer files to a shredding firm that nobody has asked about security: **Service Provider Management** (Control 15).\n\nOne office opening produced three separate failures, and fixing any one of them leaves the other two.",
+          "followups": [
+            "Which of the three should Polar fix first?",
+            "Is deleting customer files also Data Protection?",
+            "Which CSF Function matches log review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-matching-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "All three stay invisible until they hurt. Factory passwords are public knowledge, so an attacker needs no skill to use one. Unread logs let an intruder stay for months, and when customers ask what was taken, the company cannot say. A careless vendor loses the data on the company's behalf, and customers still blame the company they dealt with.\n\nA better tool for one does nothing for the others. Naming the right Control sends the work to the people who can do it: those who set up equipment, those who read the records, or those who sign the contracts.",
+          "followups": [
+            "Which of these can an auditor test most easily?",
+            "How do vendors fit into the CSF?",
+            "What happens when logs are kept but unprotected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-matching-controls.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-matching-controls.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-matching-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-account-vs-access",
+      "hash": "213721c01fa9",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-account-vs-access.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Control 5 asks who should have a key. Control 6 asks which doors each key should open.\n\nThe former employee should have no key at all, however few doors it opens. The clerk should have one, but it opens too many. The repairs differ accordingly: you cancel the first key and re-cut the second. Trimming the former employee's rights would leave a stranger with a key, and deleting the clerk's account would leave the clerk unable to work.",
+          "followups": [
+            "Where do shared passwords belong?",
+            "What are privileged accounts?",
+            "How are access rights matched to a role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-account-vs-access.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. reviews its accounting system. It finds three accounts nobody has used in eight months and one that belongs to a contractor whose project ended in the spring. Those accounts should not exist: **Account Management** (Control 5).\n\nIt also finds that a current sales rep can approve refunds as well as request them. The rep's account belongs there, but that right does not fit the job: **Access Control Management** (Control 6).\n\nGrizzly disables four accounts and removes one right from a fifth.",
+          "followups": [
+            "How often should a company review its accounts?",
+            "Why are dormant accounts attractive to attackers?",
+            "What if the sales rep changes departments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-account-vs-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each gap opens the door to a different person. A leftover account lets someone who is gone, or anyone who learns their old password, sign in looking like a colleague, and nobody is around to notice. Excess rights let a trusted current employee do alone what should take two people, such as setting up a vendor and paying it.\n\nA company that checks only one of these can report that access was reviewed and still lose money through the other. That is why an auditor compares the account list with the people who left, and then compares each person's rights with their job.",
+          "followups": [
+            "Who should tell IT when an employee leaves?",
+            "Can an audit log reveal misuse of these accounts?",
+            "What does least access look like for a clerk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-account-vs-access.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-account-vs-access.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-account-vs-access.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor",
+      "hash": "19d977100a1d",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are about signing in, so it seems odd to split them. A password is part of the account itself. If it is weak, or three people share it, the account is being badly kept, and that is Control 5's business.\n\nMultifactor authentication is a stronger gate in front of what the account can reach. After the password, the system asks for a second proof, such as a code sent to a phone. Guarding the way in to sensitive data is Control 6's business.",
+          "followups": [
+            "Which CSF Category covers authentication?",
+            "Should everyone use multifactor, or only administrators?",
+            "What other account problems belong to Control 5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., four warehouse workers share one sign-in with a simple password. Kodiak gives each of them an account with a strong password of its own. That fixes an **Account Management** problem (Control 5), and Kodiak can now tell who recorded each shipment.\n\nIt then requires a phone code from anyone who opens the payroll data. That is **Access Control Management** (Control 6). If a thief learns a payroll clerk's password, the thief still cannot open those files without the clerk's phone.",
+          "followups": [
+            "Which fix should Kodiak make first?",
+            "What if a worker loses the phone?",
+            "Do service accounts need strong passwords too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often fix one and believe they have done both. A strong password can still be stolen by a fake sign-in page, and with no second proof the thief walks straight in.\n\nMultifactor on a shared account has a different hole. The gate is sturdy, but the log shows only the shared name, so when a payment goes astray, nobody can say who made it. In the first case the company loses its data or its money. In the second it loses the evidence, and four honest employees fall under suspicion.",
+          "followups": [
+            "How does training help with fake sign-in pages?",
+            "Which Control covers the logs themselves?",
+            "Why do attackers prefer real passwords to breaking in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-passwords-vs-multifactor.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-network-controls",
+      "hash": "6692dbcb2a87",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-network-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One crew builds a road and keeps it in repair. Another patrols it. Control 12 is about the equipment that carries the company's traffic, such as routers, switches, and firewalls: a sensible design, regular updates, and a record of every change.\n\nControl 13 takes for granted that something will get through anyway, so someone keeps an eye on the traffic itself. Good building does not remove the need for a patrol, and a patrol cannot make up for a road full of holes.",
+          "followups": [
+            "What does centralizing security alerts mean?",
+            "Which of the two matches the Detect Function?",
+            "Is setting up a firewall Control 4 or 12?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-network-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries replaces an outdated firewall, updates its switches, and draws a current diagram of its network. That is **Control 12**.\n\nIn May, an employee's laptop starts sending large files to an unknown address at 3 a.m. The new firewall does exactly what it was set up to do and lets the traffic out, because employees' laptops are allowed on the internet. A monitoring system notices the odd pattern and raises an alert, and an analyst cuts the connection. That is **Control 13**, catching what a well-built network let pass.",
+          "followups": [
+            "What would have happened without the monitoring?",
+            "Which Control covers the infected laptop?",
+            "Should the firewall block all large transfers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-network-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that only builds thinks its firewall settles the matter. When someone gets past it, nobody is there to notice, and data can leave for weeks. A company that only watches buys alert software for a network of outdated devices, and its analysts drown in warnings about holes that a simple update would have closed.\n\nBudget talks go wrong the same way. \"We have spent plenty on the network\" could mean either one, so a CFO should ask whether the money went into the equipment or into someone watching it.",
+          "followups": [
+            "What evidence shows that a network is being monitored?",
+            "How do logs support network monitoring?",
+            "Can a small company afford Control 13?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-network-controls.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-network-controls.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-network-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-first-steps-small-firm",
+      "hash": "b103151ac9f6",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-first-steps-small-firm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first problem is not knowing what you own. If nobody recognizes a laptop on your network, you cannot tell a visitor's from an intruder's, because you have no list to check it against.\n\nThe second is not being able to get your work back. Ransomware scrambles a company's files and demands money to unscramble them. A firm that keeps good backups out of the attacker's reach can restore its files and carry on. So the two answers come down to knowing your devices and being able to restore.",
+          "followups": [
+            "Are both of these in Implementation Group 1?",
+            "What comes after an asset inventory?",
+            "How can backups be kept away from ransomware?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-first-steps-small-firm.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has ten employees. It walks through its office with a list of its devices and finds two tablets nobody had recorded and a stranger's laptop plugged in behind a printer. It lists the tablets and unplugs the laptop: **Control 1**.\n\nCub has backed up its files every night for a year, so it feels safe. When it finally tries a restore, the backup turns out to hold only the folders from its old server. That is a **Control 11** problem, even though a backup ran every night, because the aim is to be able to restore.",
+          "followups": [
+            "How often should Cub test a restore?",
+            "Should visitors' laptops be on the network at all?",
+            "What would Control 2 have Cub do next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-first-steps-small-firm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a small firm, these two can decide whether it survives a bad week. A laptop no one knows about is one that nobody updates or watches, which makes it a comfortable place for an intruder to sit.\n\nAnd a firm that cannot restore its files has poor choices after ransomware: pay criminals who may not keep their word, or rebuild years of records by hand while clients wait. Beside that, the cost is small. One control needs a list that someone keeps current, and the other needs a restore that someone actually tries.",
+          "followups": [
+            "What else should a small firm do first?",
+            "Which CSF Functions do these two Controls match?",
+            "Does cloud storage count as a backup?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-first-steps-small-firm.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-first-steps-small-firm.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-first-steps-small-firm.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory",
+      "hash": "a98934f25552",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One list names the machines, and the other names the programs that run on them. Both exist for the same reason: whatever is not on the list gets looked into, then approved or removed.\n\nA company needs both because they fail separately. An approved laptop can carry a program nobody approved, and an approved program can be running on a laptop nobody knows about. Checking the machines alone would miss the first, and checking the programs alone would miss the second.",
+          "followups": [
+            "Why do these two Controls come first?",
+            "Do phones and printers count as enterprise assets?",
+            "Where do insecure settings fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. scans its network and finds a wireless camera that a manager plugged in last summer without telling anyone. It is an unlisted device, so it falls under **Control 1**. Koala adds it to the list and puts someone in charge of it.\n\nThe scan also shows a free file-sharing program on an accounting laptop, installed by an employee who needed to send big files. The laptop is on the list, and the program is not authorized: **Control 2**. Koala removes the program and gives the employee an approved way to send files.",
+          "followups": [
+            "What if the camera had been an attacker's?",
+            "Can a company block unauthorized software from running?",
+            "What risk does free file-sharing software bring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything else in security is done to a list. Updates go to the known machines, backups cover the known systems, and auditors pick samples from the known population. A machine or program that is missing from the list misses all of it.\n\nOne forgotten server, running a program its maker no longer supports, is enough to let an attacker in. Meanwhile, management's report shows every listed system up to date. The report is accurate, and the customers' data leaks anyway, because nobody had counted the server.",
+          "followups": [
+            "How can an auditor test whether a list is complete?",
+            "Which CSF Category covers inventories?",
+            "How does patching depend on these lists?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-asset-vs-software-inventory.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing",
+      "hash": "bdd779eff135",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three concern weak spots, but each answers its own question.\n\n(a) Have we fixed the holes we know about? Software makers publish repairs, called patches, and someone has to keep applying them. (b) Do we stop harmful programs from running? That is the job of protective software on each machine. (c) Would our defenses hold if someone really tried? To find out, a company gives testers permission to attack it and asks how far they got.",
+          "followups": [
+            "How is a vulnerability scan different from a penetration test?",
+            "How quickly should flaws be patched?",
+            "Who should carry out a penetration test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-example.v1",
+          "preset": "card-example",
+          "text": "Every month, Polar Inc. scans for known flaws and repairs the urgent ones within a week: **Control 7**. An employee opens an infected attachment, and protective software stops the program from running: **Control 10**.\n\nIn the fall, Polar hires a firm to attack it under agreed rules: **Control 18**. The testers combine a small flaw with a reused password and reach the payroll files. The monthly scan had listed that flaw as minor. The scan looked at weaknesses one at a time, and the test showed what two of them added up to.",
+          "followups": [
+            "Which Control covers the reused password?",
+            "Should Polar scan more often than monthly?",
+            "What should Polar do with the test results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Attackers can read about known flaws as easily as defenders can, so a repair that waits for months is an open invitation. Anti-malware software does not help much if the intruder comes through that hole and uses a stolen password in place of a program.\n\nReports on scanning and malware can also look healthy while both miss a route that only a live test would find. A company that does one of the three and tells its board \"we test our security\" is offering a comfort that the other two were supposed to earn.",
+          "followups": [
+            "What should a board ask about these three?",
+            "Which of these fits a very small company?",
+            "Is anti-malware software enough to stop ransomware?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-data-software-incident",
+      "hash": "1e72e2765c48",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-data-software-incident.card-plain.v1",
+          "preset": "card-plain",
+          "text": "(a) If every file is treated the same, the payroll records get the same care as the lunch menu. Sorting data by how sensitive it is comes first, because the handling rules depend on it. (b) The programs a company writes for itself can have holes too, and no outside vendor is going to find and fix them. (c) When an attack comes, someone has to know whom to call and what to shut down. Working that out in the middle of it costs hours.\n\nIn short: know what is precious, build carefully, and be ready.",
+          "followups": [
+            "What happens after data is classified?",
+            "Does Control 16 cover software a company buys?",
+            "What belongs in an incident response plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-data-software-incident.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s programmers build a customer portal. By changing the number in the web address, a customer can see someone else's invoices: an **Application Software Security** gap (Control 16).\n\nThe invoices sat beside marketing brochures, with nothing to mark them as confidential: a **Data Protection** gap (Control 3). When a customer reports the problem, the staff argue for two days about whether to take the portal down and who should tell the other customers: an **Incident Response Management** gap (Control 17).\n\nOne flaw in the code brought all three to light.",
+          "followups": [
+            "Which gap should Grizzly close first?",
+            "How would classification have changed the portal's design?",
+            "Would a penetration test have found the flaw?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-data-software-incident.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of these makes the next one worse. A flaw in homemade software lets someone in. With no classification, the company cannot say whether they reached brochures or thousands of Social Security numbers. With no plan, the first day goes to finding the right phone numbers while the data keeps leaving.\n\nThe people whose records were taken hear about it late and get a vague letter, which can cost the company more trust than the flaw did. Repairing the code alone would leave the same confusion waiting for the next incident.",
+          "followups": [
+            "Who should be on an incident response team?",
+            "How does Data Protection cover disposing of old data?",
+            "Which CSF Functions do these Controls match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-data-software-incident.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-data-software-incident.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-data-software-incident.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cis-phishing-controls",
+      "hash": "909f4df5a436",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cis-phishing-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fake email has to win twice. First it has to arrive, and then someone has to believe it. Email and browser protections work on the first part: they filter out suspicious messages and block websites known to be dangerous. Training works on the second: an employee who stops, looks again, and reports the message.\n\nNeither is complete alone. Filters miss some messages, and tired people click, so the two Controls back each other up.",
+          "followups": [
+            "What should training teach about phishing?",
+            "Which Control helps once a password is stolen?",
+            "Is phishing a technical attack or a human one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-phishing-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "One morning, 300 fake delivery notices are sent to Panda Industries. Its email filter stops 296 of them. Of the four employees who get one, three remember a training session and report it. The fourth clicks the link, and the browser refuses to open the site, which is on a list of dangerous addresses.\n\nThe filter and the browser block are **Control 9**. The three reports are **Control 14**. With training alone, employees would have faced 300 messages. With the filter alone, nobody would have known to report the four that got through.",
+          "followups": [
+            "What if the browser had opened the site?",
+            "Should the employee who clicked be disciplined?",
+            "What should Panda do with the three reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cis-phishing-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A phishing email often leads straight to lost money: a clerk pays a fake invoice, or a supplier's bank details get changed to a thief's. A company that relies on training alone blames the clerk when one message in hundreds works, although a filter could have removed most of them.\n\nA company that relies on filters alone has staff who trust whatever arrives, since \"the system checks our email.\" Keeping both Controls in view stops management from treating repeated clicks purely as a discipline problem when part of the repair is technical.",
+          "followups": [
+            "How can a company measure whether training works?",
+            "Which other Controls limit the damage of one click?",
+            "Which CSF Function covers awareness training?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cis-phishing-controls.card-plain": 1,
+        "isc-nist-cis-and-cobit.cis-phishing-controls.card-example": 1,
+        "isc-nist-cis-and-cobit.cis-phishing-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-governance-vs-management",
+      "hash": "09f6456c60ae",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-governance-vs-management.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Governance decides where the ship should go and checks that it is on course. Management sails it.\n\nThe board weighs what different people need from the company, chooses what comes first, and watches the results. Managers turn those choices into work: planning it, building things, keeping them running, and tracking how it goes. The word \"monitor\" is on both sides, which confuses people. The board monitors whether its direction is being followed, while managers monitor the work they are doing.",
+          "followups": [
+            "What do APO, BAI, DSS, and MEA stand for?",
+            "Which COBIT principle separates the two?",
+            "Can a board delegate some governance work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-governance-vs-management.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s board hears that customers want online ordering and managers want a new accounting system. It decides that ordering comes first and asks for a progress report each quarter. That is **governance**: evaluate, direct, monitor.\n\nThe chief information officer then draws up the project, buys the software, runs it, and tracks its outages every week. That is **management**: plan, build, run, monitor.\n\nIf the directors had started choosing the software vendor themselves, they would have been doing management's job, and nobody would have been left to question whether it was a good choice.",
+          "followups": [
+            "What should the quarterly report tell the board?",
+            "Which COBIT domain covers buying the software?",
+            "What if the project goes over budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-governance-vs-management.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When the same people set the direction, do the work, and judge the result, bad projects do not get stopped. An IT director who reports on their own late project, to directors who helped choose it, finds a forgiving audience, and shareholders pay for another year of overruns.\n\nThe opposite failure is a board that never gives direction at all. Managers then spend on what interests them, and after a breach the company learns that nobody had agreed on how much risk was acceptable. Keeping the roles apart gives every large decision someone who can say no.",
+          "followups": [
+            "How does this compare with the CSF's Govern Function?",
+            "What does a board need to govern technology well?",
+            "Who answers to whom in this structure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-governance-vs-management.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-governance-vs-management.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-governance-vs-management.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-domains",
+      "hash": "0fabb014c8d3",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-domains.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The board looks at needs, sets a direction, and watches: that is the one governance domain. Managers then work through four stages. They get organized, make or buy what is needed, keep it running day to day, and check how it went.\n\nTwo of the names sound alike. In EDM, the directors look at the whole enterprise and decide where it should head. In MEA, managers check their own results and controls against the targets and rules they are supposed to meet. The verb **Direct** is the giveaway, since only the board does that.",
+          "followups": [
+            "How many objectives do the five domains hold?",
+            "Which domain would a help desk fall under?",
+            "Which domain covers compliance with laws?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-domains.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow one project at Bear Co. The board decides that a mobile app deserves money this year (**EDM**). Managers set the budget and line up suppliers (**APO**). A team builds the app and puts it in customers' hands (**BAI**). The help desk answers questions and fixes problems (**DSS**). A year later, managers measure the app against its targets and check that it follows privacy rules (**MEA**).\n\nThe same app passed through all five domains, and only the first step was governance. Checking results at the end was still management, because Bear's managers were reviewing their own work.",
+          "followups": [
+            "What if the board skipped the first step?",
+            "Where would testing the app fall?",
+            "What would the board do with the yearly results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-domains.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split shows where a technology failure began. Suppose a new billing system keeps crashing. If the fault lies in how it was built, paying for a larger help desk treats a symptom. If it lies in the day-to-day support, replacing the system wastes a fortune. If nobody at the top ever asked whether the company needed the system, neither repair helps.\n\nPlacing the failure in a domain points to the people who can correct it. It also keeps good work in one domain from hiding a gap in another when someone reviews the whole.",
+          "followups": [
+            "How might an auditor use the five domains?",
+            "Which domains matter most for a small company?",
+            "How does the goals cascade pick objectives from them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-domains.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-domains.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-domains.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-system-principles",
+      "hash": "a190156244e2",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-system-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are the marks of a healthy way to steer technology in a company. It should be worth something to the people the company serves. It should use every kind of ingredient, people and habits as well as procedures. It should change when circumstances do. Those who direct and those who do the work should be separate. It should fit this company and not some textbook one. And it should reach technology wherever it is used, including the app the sales team bought on its own.",
+          "followups": [
+            "What are the three framework principles?",
+            "Which of these relies on design factors?",
+            "What does \"holistic\" mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-system-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a trucking business with 90 employees, copies a large bank's governance setup, committees and all.\n\nIt meets one principle well: the board directs and the managers run things, so **governance is distinct from management**. It fails another. A setup made for a bank does not suit a small trucking company, so it is not **tailored to enterprise needs**. Two years later, Kodiak moves its systems to the cloud and leaves the setup untouched, so it is not **dynamic** either.\n\nA sound structure was put in the wrong company and then left alone.",
+          "followups": [
+            "What would a tailored setup look like at Kodiak?",
+            "Which design factor changed when Kodiak moved to the cloud?",
+            "Could Kodiak's setup still be end-to-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-system-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Technology governance can fade into a meeting whose purpose nobody remembers. Each principle blocks one way that happens.\n\nWithout stakeholder value, reports pile up that help no one. Without end-to-end coverage, the board oversees the IT department while marketing runs customer data through an app IT has never seen, and that is where the leak occurs. Without a dynamic system, the company keeps guarding technology it stopped using years ago. Directors who hold their setup against the six can see what is missing before a failed project or a leak shows them.",
+          "followups": [
+            "Who are the stakeholders in COBIT?",
+            "How often should a governance system be reviewed?",
+            "Which components make a system holistic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-system-principles.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-system-principles.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-system-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-framework-principles",
+      "hash": "25549b2cf314",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-framework-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These three are about the book. The other six are about the company that reads it. ISACA, the organization behind COBIT, set out to write something that hangs together as one consistent model, leaves room for new topics, and sits comfortably beside other standards.\n\nA quick test: could the sentence be describing one company's own setup? If so, it is a system principle. If it describes how the framework itself was put together, it belongs here.",
+          "followups": [
+            "What are the six system principles?",
+            "How do focus areas keep COBIT open and flexible?",
+            "Which other standards does COBIT align with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-framework-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "A new technology becomes common, and guidance on it is added to COBIT without rewriting the rest: **open and flexible**. Grizzly Inc. already uses the NIST CSF for cybersecurity. It brings in COBIT for the board's oversight and finds that the two work side by side: **aligned to major standards**.\n\nGrizzly then trims its committees to suit its size. That is something a company does to its own governance system, so it falls under a *system* principle, tailored to enterprise needs. The first two facts would be true of COBIT even if Grizzly did not exist.",
+          "followups": [
+            "What does \"based on a conceptual model\" look like?",
+            "How do COBIT and the CSF divide the work?",
+            "Which design factors would guide Grizzly's trimming?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-framework-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board that is thinking about COBIT has two fair worries: will it soon be out of date, and must we throw out what we already use? These principles answer both. The framework can take in new topics, and it is meant to sit beside the standards a company already follows.\n\nA company that misses this may tear up a working security program in order to \"switch to COBIT,\" and pay consultants to rebuild what it had. The better plan keeps the program and adds COBIT above it, where the board directs and monitors.",
+          "followups": [
+            "What does COBIT cover that the CSF does not?",
+            "Can a company adopt only part of COBIT?",
+            "Why does a consistent model help a company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-framework-principles.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-framework-principles.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-framework-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-components",
+      "hash": "2aeb0318e945",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Running technology well takes more than flowcharts. It takes a way of doing things, people with the authority to decide, written rules, facts to decide with, habits, skills, and tools. Those are the seven, in the same order.\n\nThey depend on one another. A company can have splendid policies and still fail because nobody was trained to follow them, or because the habit in the office is to ignore them. When something is going wrong, the seven work as a list of places to look.",
+          "followups": [
+            "Which component is most often underestimated?",
+            "What counts as an organizational structure?",
+            "Which principle says these must work together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. wants to stop employees from buying software without approval. It writes a policy, forms an approval committee, and installs a request system. That covers three components: policies, organizational structures, and applications.\n\nThe purchases continue. Managers praise whoever gets things done fastest, and asking permission is seen as dragging your feet. The missing component is **culture, ethics, and behavior**. When the chief executive starts using the request system and says so in public, the unapproved purchases begin to fall.",
+          "followups": [
+            "Would more training have solved this?",
+            "What information should the committee receive?",
+            "Which CIS Control covers unapproved software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When governance fails, the first instinct is to write another policy. If the real shortage is skills, or information, or a culture where nobody passes bad news up, the new page changes nothing, and the next project fails in the same way.\n\nThe seven components give managers a list to check before they spend. They help an auditor too. A policy with no trained people behind it is only a promise, and relying on it would mean telling the audit committee that a control is working when it exists only on paper.",
+          "followups": [
+            "How can an auditor judge a company's culture?",
+            "What evidence shows that people have the skills?",
+            "Do small companies need all seven components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-components.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-components.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-components.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area",
+      "hash": "579a7ac7d7e1",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A design factor is a fact about your company that shapes how it should be governed, such as its size or whether it outsources its IT. A focus area is a subject you want guidance on. When a tailor makes you a suit, your measurements are like design factors, and \"something for a wedding\" is like a focus area.\n\nDigital transformation means reworking a business around new technology. That is a subject, so it is a focus area. \"Technology adoption strategy\" sounds close, but it describes how quickly your company takes up new technology, which is a fact about you.",
+          "followups": [
+            "What are some other focus areas?",
+            "Why is the number of focus areas unlimited?",
+            "What does the \"role of IT\" factor describe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has 60 employees and gets all its systems from a cloud provider. Its size and its sourcing model are **design factors**. They shape the governance system, for instance by giving more weight to managing that provider.\n\nCub also looks for guidance on governing cloud computing as a topic. That is a **focus area**.\n\nSo \"cloud\" plays two parts here. As a description of where Cub gets its IT, it is a value of a design factor. As a subject to be guided on, it is a focus area.",
+          "followups": [
+            "What if Cub moved its systems back in-house?",
+            "Is cybersecurity a design factor or a focus area?",
+            "How do design factors keep governance dynamic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing them up leads a company to borrow without thinking. A midsize firm reads guidance on digital transformation and copies all of it, although its size and risk profile call for something lighter. It ends up with committees nobody has time to sit on and approvals that slow every change.\n\nThe reverse happens too: a firm studies its own traits with care and never looks at the guidance on cybersecurity or privacy, so a well-known problem catches it out. Owners pay for the first in delay and overhead, and for the second in an incident others knew how to avoid.",
+          "followups": [
+            "Which design factors suit a small company best?",
+            "How does risk profile change a governance system?",
+            "Can a company use several focus areas at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-goals-cascade",
+      "hash": "f6bd69bb9af9",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-goals-cascade.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The cascade turns a broad wish into a short work list. Someone wants something from the company. The company sets a business goal to deliver it. Technology gets a goal of its own that supports the business goal. Only then does the company choose which of COBIT's objectives to work on hardest.\n\n\"Alignment\" is the word that trips people up. It means technology lined up behind the business, so the business goal has to exist first. There is nothing to line up with until it does.",
+          "followups": [
+            "What are some of COBIT's enterprise goals?",
+            "What is a balanced scorecard?",
+            "How many objectives does COBIT have to choose from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-goals-cascade.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is losing customers because orders arrive late.\n\n1. The customers need deliveries they can count on.\n2. Polar makes customer service a top **enterprise goal**.\n3. For technology, that becomes an **alignment goal**: order systems that stay up and get fixed quickly.\n4. Polar then gives priority to the **objectives** on handling incidents and keeping systems available.\n\nHad Polar begun at the third step, its IT team might have chosen \"the newest systems\" as its goal, and the orders would still be late.",
+          "followups": [
+            "Which COBIT domain handles incidents day to day?",
+            "What if two enterprise goals conflict?",
+            "Are enterprise goals also a design factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-goals-cascade.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Technology money is easiest to waste when nobody can say what it is for. An IT department that picks its own goals first may build a fine data platform while the business needed fewer billing errors. Shareholders pay for both the platform and the errors.\n\nThe cascade makes every project answer two questions: which business goal does this serve, and whose need is behind it? It helps when money is short, too. Work that traces back to no important need can wait. Without that line of reasoning, the cuts fall on whoever argues least.",
+          "followups": [
+            "Who sets the enterprise goals?",
+            "How can a company check a project against the cascade?",
+            "What drivers might change stakeholder needs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-goals-cascade.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-goals-cascade.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-goals-cascade.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-classify-principles",
+      "hash": "82eda3bf10d3",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-classify-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the sentence is describing: how a company runs things, or the COBIT publication itself.\n\n(a) is about reaching all the technology in a company, wherever it sits. A publication has no IT department, so this must describe the company's own governance. (b) and (c) are about the publication: new material can be added to it, and it gets along with other people's standards.\n\nThe trap in (a) is that \"covers more\" sounds like praise for a broad framework. What is broad here is the reach inside the company.",
+          "followups": [
+            "Which framework principle is missing from this list?",
+            "What are the other five system principles?",
+            "Why does end-to-end coverage go beyond IT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-classify-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Here are three more statements to sort:\n\n1. Grizzly Inc. reworks its technology oversight after buying a rival. **System** principle: dynamic governance system.\n2. COBIT's parts and their relationships follow one consistent model. **Framework** principle: based on a conceptual model.\n3. Grizzly's oversight combines committees, policies, skills, and tools that work together. **System** principle: holistic approach.\n\nThe second is the only one that would stay true if Grizzly had never heard of COBIT. It describes the framework, while the other two describe what Grizzly built with it.",
+          "followups": [
+            "How would \"tailored to enterprise needs\" show up at Grizzly?",
+            "Which principle covers creating value for stakeholders?",
+            "Why might buying a rival change the design factors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-classify-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two kinds lead to different work. System principles are a checklist for the company. If the sales team's own apps are outside anyone's oversight, the company has to fix that itself. Framework principles describe the tool, and nobody at the company has to do anything to make them true.\n\nA manager who confuses the two may assume that adopting COBIT brings end-to-end coverage with it. The sales team's apps then stay unsupervised, holding customer data that the board believes is being looked after.",
+          "followups": [
+            "How can a company find technology outside IT's view?",
+            "What should a company do after adopting COBIT?",
+            "Who checks that the system principles are met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-classify-principles.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-classify-principles.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-classify-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.cobit-steering-committee",
+      "hash": "74c91bd94521",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-steering-committee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A steering committee is a group of people with the authority to choose between technology projects. COBIT calls bodies that make decisions **organizational structures**, and the board is another one. The policy the committee follows and the reports it reads belong to other components.\n\nThe second line is about something no chart shows: how people really behave. It is easy to overlook because you cannot point to it, yet it settles whether anyone respects the committee's decisions.",
+          "followups": [
+            "What component is the committee's written charter?",
+            "Is a steering committee governance or management?",
+            "What are the other five components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-steering-committee.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sets up a committee of five managers to approve technology projects over $50,000. The committee is an **organizational structure**. Its written rules come under principles, policies, and procedures, and the monthly project report it reads is information.\n\nIn the second year, managers begin splitting projects into $45,000 pieces to avoid the committee, and nobody objects. Every component you can see is in place. The one that is failing is **culture, ethics, and behavior**.",
+          "followups": [
+            "How could Panda change that behavior?",
+            "Would lowering the $50,000 limit help?",
+            "How might an auditor spot the split projects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.cobit-steering-committee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies like committees because they can announce them, but an announcement does not show that the committee decides anything. If its members approve whatever the loudest executive wants, the company has paid for the meetings and still ends up with three systems that do the same job.\n\nAn auditor who notes \"steering committee exists\" passes along comfort that may be empty. Better evidence is in the minutes: projects refused, delayed, or sent back. When the structure looks sound and the results are poor, the usual place to look next is how people behave.",
+          "followups": [
+            "What should a steering committee's minutes show?",
+            "Who should sit on the committee?",
+            "Which COBIT principle keeps the board separate from it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.cobit-steering-committee.card-plain": 1,
+        "isc-nist-cis-and-cobit.cobit-steering-committee.card-example": 1,
+        "isc-nist-cis-and-cobit.cobit-steering-committee.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.frameworks-by-level",
+      "hash": "5c064b99c564",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.frameworks-by-level.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These answer three questions, from the top of the company down. Who decides about technology, and how? What should our security or privacy program achieve? And which locks do we actually fit?\n\nThe middle level misleads people. \"Stored data is protected\" sounds like a control, but it is a result. It does not say how to get there. For the how, you go down a level, to the long catalog you choose from (SP 800-53) or the short list with priorities (the CIS Controls).",
+          "followups": [
+            "What are Informative References in the CSF?",
+            "Can one company use all five?",
+            "Which of the five is mandatory for anyone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.frameworks-by-level.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s board decides that customer data is its biggest technology risk and asks for a report every quarter. That is the **governance** level, where COBIT helps.\n\nThe head of security takes a result from the CSF, that stored data is protected, and records that Koala does not achieve it yet: the **outcomes** level. The IT team then encrypts the database and limits who can open it, following the CIS Controls: the **controls** level.\n\nHad Koala stopped at the middle, it would have had a clear statement of what it wanted and an unencrypted database.",
+          "followups": [
+            "When would Koala use SP 800-53 instead?",
+            "Where would the Privacy Framework help Koala?",
+            "How does Koala report progress to its board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.frameworks-by-level.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that adopts one framework and thinks it has covered every level leaves a hole at the others. With outcomes alone, it has a polished Profile and nothing for its technicians to do. With controls alone, technicians install safeguards that nobody has matched to a risk. With COBIT alone, the board holds orderly meetings about a network that no one has patched.\n\nA customer or lender who hears \"we follow a framework\" could be misled by any of the three. The useful reply is to ask which level it works at and what covers the rest.",
+          "followups": [
+            "Which framework should a company adopt first?",
+            "How do the frameworks refer to each other?",
+            "What would a small company need from each level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.frameworks-by-level.card-plain": 1,
+        "isc-nist-cis-and-cobit.frameworks-by-level.card-example": 1,
+        "isc-nist-cis-and-cobit.frameworks-by-level.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-nist-cis-and-cobit.framework-for-controls-or-governance",
+      "hash": "cdeae69b003a",
+      "answers": [
+        {
+          "id": "isc-nist-cis-and-cobit.framework-for-controls-or-governance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with who is asking. Two IT people with little time need a short list that says what to do first. Someone running a system for the federal government has no choice to make, since the government's own control catalog applies. Directors do not need a list of locks. They need a way to set a direction and hold managers to it.\n\nThe first two answers are both sources of controls. \"Small and prioritized\" points to one, and \"federal catalog\" points to the other.",
+          "followups": [
+            "When would the NIST CSF be the right pick?",
+            "Could a small company use SP 800-53 anyway?",
+            "What does starting with IG1 involve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.framework-for-controls-or-governance.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has needs of its own to match:\n\n- Show the board which security results it achieves now and which it wants by next year: the **NIST CSF**, with Current and Target Profiles.\n- Plan an app that uses customers' locations, and judge how it could affect them: the **NIST Privacy Framework**.\n- Tell its 12-person repair shop which safeguards to put in first: the **CIS Controls**, IG1.\n\nAll three needs come from one company in one year. The frameworks do different jobs, so Bear can use all of them without contradiction.",
+          "followups": [
+            "What if Bear ran a system for a federal agency?",
+            "Where would COBIT fit at Bear?",
+            "Which of these works by comparing two Profiles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-nist-cis-and-cobit.framework-for-controls-or-governance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong pick can waste a year. A ten-person firm handed the full federal catalog drowns in it, finishes little, and leaves its old accounts open. A contractor that brings the CIS Controls to a federal system has done sensible work and still falls short of what was required, which puts the contract at risk.\n\nA board handed a list of safeguards starts debating password lengths, while nobody decides what risk the company will carry or what it will spend. An adviser who matches the framework to the need saves the client from paying for the work twice.",
+          "followups": [
+            "What questions should an adviser ask first?",
+            "Can frameworks be combined for one system?",
+            "How would the choice change as a firm grows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-nist-cis-and-cobit.framework-for-controls-or-governance.card-plain": 1,
+        "isc-nist-cis-and-cobit.framework-for-controls-or-governance.card-example": 1,
+        "isc-nist-cis-and-cobit.framework-for-controls-or-governance.card-matters": 1
+      }
+    }
+  ]
+}

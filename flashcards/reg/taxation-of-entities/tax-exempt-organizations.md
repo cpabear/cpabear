@@ -164,6 +164,7 @@ A gift made directly to a foreign charity generally is not deductible, and neith
 ## political-organization-income
 title: Income of a political organization
 section: section-527-political-organizations
+calculation: no
 
 §527 organization: \$50,000 of contributions, \$2,000 of interest.
 
@@ -171,6 +172,6 @@ What is taxed? Gifts deductible?
 
 ???
 
-**Only the \$2,000 of interest**, at the highest corporate rate. Contributions, dues, and political fundraising proceeds are exempt function income.
+**Only the \$2,000 of interest**, less a \$100 deduction, at the highest corporate rate. Contributions, dues, and political fundraising proceeds are exempt function income.
 
 The donors **cannot deduct** their contributions, but the gifts are not subject to gift tax.

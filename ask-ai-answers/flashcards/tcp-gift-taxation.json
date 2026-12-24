@@ -1,0 +1,1838 @@
+{
+  "chapter": "tcp-gift-taxation",
+  "cards": [
+    {
+      "question": "tcp-gift-taxation.bargain-sale-gift",
+      "hash": "d1b0c7531074",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.bargain-sale-gift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you sell something to a relative far below its value, you have done two things at once: sold part of it and given away the rest. The gift tax looks at what left your hands and what came back. Alex parted with $300,000 of land and received $220,000, so $80,000 went to the sibling for nothing.\n\nIt does not matter that Alex called it a sale or never thought of it as generous. If the test were what Alex meant, anyone could avoid gift tax by \"selling\" property to their children for a dollar.",
+          "followups": [
+            "Is an ordinary bad deal with a stranger a gift?",
+            "Who owes any gift tax here?",
+            "How is the land's value proved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.bargain-sale-gift.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the gift.** Value given up less price received: $300,000 - $220,000 = $80,000.\n2. **Subtract the annual exclusion.** The sibling owns the land outright and at once, so this is a present interest: $80,000 - $20,000 = **$60,000** taxable gift.\n\nOne slip is to see a signed contract and a real payment and conclude there is no gift at all. Another is to compare the price with what Alex paid for the land. Cost plays no part: the gift is measured from fair market value on the date of the sale.",
+          "followups": [
+            "What if the price had been $285,000?",
+            "What if Alex were married and split gifts?",
+            "Will Alex have to pay any gift tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.bargain-sale-gift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Families sell each other land, houses, and shares at a \"family price\" all the time, and the paperwork says sale, so nobody mentions a gift. Alex needs to file Form 709 for a $60,000 taxable gift. If it goes unreported, the IRS can raise it years later, often when the land is sold or Alex's estate is settled.\n\nTax may not be due now, but $60,000 of Alex's lifetime exclusion is used, and the family should know that. An appraisal at the time of the sale is cheap protection, since the whole computation rests on the $300,000.",
+          "followups": [
+            "What does using lifetime exclusion mean?",
+            "When is Form 709 due?",
+            "Would a loan at no interest raise the same issue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.bargain-sale-gift.card-plain": 1,
+        "tcp-gift-taxation.bargain-sale-gift.card-steps": 1,
+        "tcp-gift-taxation.bargain-sale-gift.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.completed-gift",
+      "hash": "7cfc5b8221fd",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.completed-gift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You have not really given something away if you can still take it back. Money you put in an account that you can empty tomorrow is still yours, whatever name is on it. So the tax law waits until you truly let go.\n\nThat moment matters because it fixes two things: which year the gift belongs to, and what it was worth. If you keep a string attached for five years and then cut it, the gift happens in the fifth year, at that year's value.",
+          "followups": [
+            "Does putting assets in a revocable trust count?",
+            "What if I give up control of only part?",
+            "Whose income is it before the gift is complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.completed-gift.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Ava moves $100,000 of stock into a trust for Ben but keeps the right to cancel the trust. Ava could take the stock back at any time, so there is **no gift** in Year 1.\n\nIn Year 3, the stock is worth $130,000, and Ava signs away the right to cancel. Now Ava has let go. The gift is complete in **Year 3**, and its value is **$130,000**, not $100,000.\n\nHad Ava given up the right at the start, the $30,000 of growth would have been Ben's and never part of the gift.",
+          "followups": [
+            "What if Ava dies before giving up the right?",
+            "Would Ava need to file Form 709 in Year 1?",
+            "What if Ben received income in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.completed-gift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many people sign a living trust and believe they have shrunk their estate. As long as they can revoke it, they have given nothing away, and all of it is still taxed at their death. For someone well over the exclusion, $1,000,000 they thought was gone can mean $400,000 of estate tax.\n\nThe date also decides whether growth is taxed. Letting go while property is worth $500,000, and not two years later at $700,000, keeps $200,000 out of the gift. A donor who cannot quite let go should know what the hesitation costs.",
+          "followups": [
+            "What powers keep a gift from being complete?",
+            "How does a completed gift freeze the value?",
+            "Why would someone choose a revocable trust anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.completed-gift.card-plain": 1,
+        "tcp-gift-taxation.completed-gift.card-example": 1,
+        "tcp-gift-taxation.completed-gift.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.transfers-that-are-not-gifts",
+      "hash": "01707f10378d",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.transfers-that-are-not-gifts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some payments help another person so directly, or happen for such a different reason, that the gift tax leaves them alone. Paying a school for someone's tuition or a hospital for their care is encouraged. Money for a political organization is not a present to a friend. Dividing property in a divorce is a settlement, not generosity.\n\nThere is no dollar limit on any of them. You could pay $80,000 to a university for a grandchild and still give the same grandchild cash under the annual exclusion. None of the four uses any of the exclusion, and none counts when taxable gifts are added up.",
+          "followups": [
+            "Do room and board count as tuition?",
+            "What if I repay someone for their medical bill?",
+            "Do I report these transfers on Form 709?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.transfers-that-are-not-gifts.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana helps three people and causes in a year when, let us say, the annual exclusion is $20,000. Dana:\n\n- pays a hospital $60,000 for a neighbor's surgery. **Not a gift.**\n- gives $30,000 to a political organization. **Not a gift.**\n- hands a cousin $25,000 to pay the cousin's tuition, and the cousin does so. **A gift**, because the money went to the student and not to the school. After the exclusion, $5,000 is taxable.\n\nIf Dana had sent the $25,000 straight to the university, nothing would be taxable, and Dana could have given the cousin another $20,000 as well.",
+          "followups": [
+            "Must Dana be related to the person helped?",
+            "What if the cousin's bill included housing?",
+            "Does Dana have to file Form 709?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.transfers-that-are-not-gifts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a wealthy family, these are the cheapest ways to move money. A grandparent who pays $60,000 a year of tuition for four years passes $240,000 with no taxable gift. For an estate above the exclusion, that can save 40% × $240,000 = $96,000 of estate tax.\n\nThe benefit hangs on small details, mostly who receives the check. A parent who pays the student rather than the school turns a free transfer into a taxable one, and nobody can rewrite the check afterward. That is why the advice has to come before the payment.",
+          "followups": [
+            "Can tuition be prepaid for several years?",
+            "Why must the check go to the provider?",
+            "How does the divorce window work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.transfers-that-are-not-gifts.card-plain": 1,
+        "tcp-gift-taxation.transfers-that-are-not-gifts.card-example": 1,
+        "tcp-gift-taxation.transfers-that-are-not-gifts.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.form-709-filing",
+      "hash": "64e2ea4f18ce",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.form-709-filing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Small everyday gifts would bury the IRS in paper, so most gifts are never reported. A return is needed only when something about the gift calls for tracking.\n\nThe gift may be large enough to use part of your lifetime exclusion. It may be one that cannot use the annual exclusion at all, because the person has to wait for it. Or a couple may want to treat one spouse's gift as coming from both, which needs both signatures. The amount matters in the first case only. In the other two, even a small gift can require a return.",
+          "followups": [
+            "Does filing mean I owe tax?",
+            "Does the person who receives the gift file anything?",
+            "When is the return due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.form-709-filing.card-example.v1",
+          "preset": "card-example",
+          "text": "Two friends make gifts in the same year. Suppose the annual exclusion is $20,000.\n\n- **Ben** gives $18,000 in cash to each of three friends, $54,000 in all. No one received more than $20,000, so Ben **files nothing**.\n- **Kai** puts $8,000 into a trust that will pay a nephew at age 30, with no right to take anything sooner. That is a future interest, so Kai **must file**, and the entire $8,000 is a taxable gift.\n\nKai gave far less than Ben but is the one with a return to prepare. The type of gift decided it, not the size.",
+          "followups": [
+            "What if Ben gave one friend $21,000?",
+            "How could Kai's trust avoid the filing?",
+            "Would a gift to Ben's spouse need a return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.form-709-filing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People tend to connect a return with a tax bill. They owe no gift tax, so they file nothing. Form 709 has another job, which is keeping a running record of the lifetime exclusion used. If a $200,000 gift goes unreported, the donor's executor may not find out until the estate return is due, and may then face penalties and a dispute over what the property was worth 15 years earlier.\n\nA couple who forget to file also lose gift splitting for that year. The exclusion they meant to use twice is used once.",
+          "followups": [
+            "Can a late Form 709 still be filed?",
+            "What records should a donor keep?",
+            "Does a joint income tax return cover both spouses' gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.form-709-filing.card-plain": 1,
+        "tcp-gift-taxation.form-709-filing.card-example": 1,
+        "tcp-gift-taxation.form-709-filing.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.form-709-due-date",
+      "hash": "a55c64d36cc9",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.form-709-due-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Gift tax follows the giver, not the receiver. The person who had the wealth and chose to pass it on does the reporting and pays any tax. The one who opens the envelope owes nothing and files nothing.\n\nThe date is easy to remember, because it matches the income tax return: April 15 after the year of the gift. If you ask for more time on your income tax return, the gift tax return gets the same extra time without a separate request. They are still two returns, though, and couples do not file one together.",
+          "followups": [
+            "Can spouses file a joint gift tax return?",
+            "What if the donor dies during the year?",
+            "Does the donee ever have to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.form-709-due-date.card-example.v1",
+          "preset": "card-example",
+          "text": "In March of Year 1, Riley gives a nephew $75,000. Suppose the annual exclusion is $20,000, so $55,000 is a taxable gift.\n\n**Riley** files Form 709, due **April 15 of Year 2**. The nephew files nothing and owes no tax on the money.\n\nIn April of Year 2, Riley extends the income tax return to October 15. That extends Form 709 to **October 15** as well. If Riley owed gift tax, the payment would still be due on April 15, because an extension gives more time to file, not more time to pay.",
+          "followups": [
+            "Will Riley owe any gift tax?",
+            "What if Riley made the gift on December 31?",
+            "What if Riley needs more time for only Form 709?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.form-709-due-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Filing on time starts a clock that protects the donor. When a gift is properly reported, the IRS generally has three years to question its value. If it is never reported, that clock never starts, and the value can be argued over decades later, when appraisers and records are gone.\n\nThere is a family cost too. Recipients who believe they owe the tax sometimes sell the property to pay a bill that is not theirs. And if a donor who does owe gift tax fails to pay it, the IRS can go after the person who received the gift.",
+          "followups": [
+            "What makes a gift adequately reported?",
+            "How is the gift tax itself computed?",
+            "Which gifts can I leave off the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.form-709-due-date.card-plain": 1,
+        "tcp-gift-taxation.form-709-due-date.card-example": 1,
+        "tcp-gift-taxation.form-709-due-date.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.listed-stock-value",
+      "hash": "33aa82b01aa4",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.listed-stock-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A stock has many prices in a day. The rule needs one that nobody can pick to suit themselves, so it uses the midpoint between the day's highest and lowest prices. Here that is $40, halfway between $36 and $44.\n\nThe closing price is just one more moment in the day, so it gets no special weight, even though it is the number the news reports. What Pat paid years ago does not matter for this either. The gift is what the shares are worth on the day Pat lets them go.",
+          "followups": [
+            "What if the stock did not trade that day?",
+            "When does Pat's $20 cost matter?",
+            "How is a thinly traded stock valued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.listed-stock-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the mean of the high and the low.** ($36 + $44) ÷ 2 = $40 a share.\n2. **Multiply by the shares given.** 500 × $40 = **$20,000**.\n\nThe tempting wrong numbers are both on the page. Using the $43 close gives 500 × $43 = $21,500. Using cost gives 500 × $20 = $10,000. Neither is the value of the gift.\n\nThe $20 cost is still worth writing down. The person who receives the shares generally takes over Pat's basis of $10,000 and will need it when they sell.",
+          "followups": [
+            "What if the annual exclusion is $20,000?",
+            "What gain would the donee have on a sale?",
+            "What if Pat gave the shares on a Sunday?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.listed-stock-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A few dollars a share can decide whether a gift must be reported. With a $20,000 annual exclusion, Pat's gift at $40 a share uses it exactly, and nothing is taxable. Someone who used the closing price would report $21,500, file a return that was not needed, and use up $1,500 of lifetime exclusion.\n\nIt can go the other way. If the stock closes low after a high morning, the closing price understates the gift, and the donor misses a filing. Checking the day's high and low takes a minute and settles both.",
+          "followups": [
+            "Can Pat choose a date when the price is low?",
+            "How is stock in a private company valued?",
+            "What if the shares are worth less than cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.listed-stock-value.card-plain": 1,
+        "tcp-gift-taxation.listed-stock-value.card-steps": 1,
+        "tcp-gift-taxation.listed-stock-value.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.qualified-disclaimer",
+      "hash": "fff0c5612371",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.qualified-disclaimer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are allowed to say \"no, thank you\" to an inheritance. If you do it properly, the law acts as if it never came to you. It goes straight from the person who left it to whoever is next in line, and you have given nobody anything.\n\nBut it has to be a real refusal. You cannot spend some of it first, wait for years to see how things turn out, or say \"I refuse, so give it to my brother.\" Each requirement closes one of those doors. Fail any of them, and you are treated as having owned the property and given it away.",
+          "followups": [
+            "Can I disclaim only part of an inheritance?",
+            "How do I know who is next in line?",
+            "Can a surviving spouse disclaim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.qualified-disclaimer.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan's grandfather dies and leaves Jordan a rental house worth $300,000. Under the will, it goes to Jordan's child, Riley, if Jordan does not take it. In the fourth month, Jordan signs a written, irrevocable disclaimer.\n\n- **If Jordan never touched the property**, the disclaimer qualifies. The house passes to Riley, and Jordan has made **no gift**.\n- **If Jordan collected one month's rent first**, Jordan accepted a benefit. The disclaimer fails, and Jordan has made a **$300,000 gift** to Riley, $280,000 of it taxable if the annual exclusion is $20,000.",
+          "followups": [
+            "What if Jordan wanted Riley's cousin to have it?",
+            "What if Jordan signed in the tenth month?",
+            "What basis does Riley take in the house?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.qualified-disclaimer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For someone whose own estate is already over the exclusion, inheriting $500,000 and leaving it to the children later can cost 40% × $500,000 = $200,000 of estate tax. A proper disclaimer sends it to them now and uses none of the heir's exclusion.\n\nThe mistakes that ruin it are ordinary ones: cashing a dividend check, moving into the house, or telling the executor who should get it. They usually happen in the first weeks, before anyone has called an adviser. So the first advice to a wealthy heir is to touch nothing until they decide.",
+          "followups": [
+            "When does the 9-month period start?",
+            "What if I already accepted part of it?",
+            "Does a disclaimer avoid income tax too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.qualified-disclaimer.card-plain": 1,
+        "tcp-gift-taxation.qualified-disclaimer.card-example": 1,
+        "tcp-gift-taxation.qualified-disclaimer.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.disclaimer-deadline",
+      "hash": "9b55b7b605c8",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.disclaimer-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The clock starts when the property was set aside for you, not when you heard about it. For an inheritance, that is the day the person died. The will might be read in month three and the check might arrive in month eight, and the nine months have been running all along.\n\nYoung people get a fair break. Someone under 21 is not expected to make a final decision like that, so their nine months begin on their 21st birthday, no matter how long ago the transfer was.",
+          "followups": [
+            "What counts as delivering the disclaimer?",
+            "What if the interest comes from a trust?",
+            "Can the deadline be extended?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.disclaimer-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "A relative dies on March 1 of Year 1 and leaves property to two people.\n\n- **Ava** is 30 and learns of it on July 1. The deadline is nine months after the *death*: **December 1 of Year 1**. Counting from July 1 would give April 1 of Year 2, four months too late.\n- **Kai** is 19 and turns 21 on August 10 of Year 2. Kai's nine months start that day, so the deadline is **May 10 of Year 3**, more than two years after the death.\n\nBoth must also avoid accepting any benefit from the property in the meantime.",
+          "followups": [
+            "What if Kai spent some of the income at 20?",
+            "What if Ava did not know until month ten?",
+            "What happens if Ava misses the date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.disclaimer-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A disclaimer one day late is not a weaker disclaimer. It is a gift. An heir who refuses $400,000 in the tenth month, thinking the clock began when the estate's lawyer called, has given $400,000 to the next person in line. That uses up almost that much of their lifetime exclusion or, if none is left, brings a tax near $160,000 at 40%.\n\nEstates move slowly, and nine months can pass before the assets are even listed. The adviser should write down the date of death at the first meeting and count from there.",
+          "followups": [
+            "Can I disclaim before knowing the full value?",
+            "Does the period differ for lifetime gifts?",
+            "What else can disqualify a disclaimer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.disclaimer-deadline.card-plain": 1,
+        "tcp-gift-taxation.disclaimer-deadline.card-example": 1,
+        "tcp-gift-taxation.disclaimer-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.divorce-transfers",
+      "hash": "6902d56306f8",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.divorce-transfers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a couple divides their property in a divorce, neither is being generous. Each gives up claims against the other, and that is what the property pays for. So the law treats the transfer as a fair exchange, not a gift.\n\nTo keep the rule for real divorces, the agreement and the divorce must be close in time: the divorce can come up to one year before the agreement is signed or up to two years after. The amount does not matter. Money for the couple's minor children's support under the agreement is covered too.",
+          "followups": [
+            "Why isn't the marital deduction enough?",
+            "Does the agreement have to be in writing?",
+            "What about gifts to adult children in the settlement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.divorce-transfers.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Dana sign a written settlement on June 1 of Year 2. Dana is to receive a house worth $500,000. The window runs three years from June 1 of Year 1, so it ends on June 1 of Year 4.\n\n- **The divorce is final in March of Year 3**, and Ben transfers the house that September. The divorce falls inside the window, so there is **no gift**, even though they are no longer married.\n- **The divorce is delayed until August of Year 4.** It falls outside the window. The rule does not protect the transfer, and it could be treated as a gift.",
+          "followups": [
+            "What if Ben transferred the house while still married?",
+            "What if there were no written agreement?",
+            "What if they divorced before signing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.divorce-transfers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Until the divorce is final, transfers to a U.S. citizen spouse are safe anyway, because of the marital deduction. The day after, that protection is gone. A $1,000,000 payment promised in the settlement and made a year later would be a very large gift to a former spouse if this rule did not cover it.\n\nDivorces drag on, and a couple who sign early and then argue for years can run out the window without noticing. The lawyer watches the settlement, and the CPA is often the one who has to watch this date.",
+          "followups": [
+            "What can a couple do if the window has passed?",
+            "What if the spouse is not a U.S. citizen?",
+            "Is the transfer subject to income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.divorce-transfers.card-plain": 1,
+        "tcp-gift-taxation.divorce-transfers.card-example": 1,
+        "tcp-gift-taxation.divorce-transfers.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.annual-exclusion-present-interest",
+      "hash": "dfb53945c508",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.annual-exclusion-present-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The annual exclusion is for gifts a person can enjoy today. Cash in hand counts. So does a share of stock they could sell this afternoon. A promise that they will receive something in ten years does not, because for now they have nothing to use.\n\nIf the gift does qualify, the exclusion is generous. It is counted separately for each person you give to, and it renews every January. You can give the full amount to three children, ten cousins, and a neighbor in the same year without a return, and do it all again next year.",
+          "followups": [
+            "Does unused exclusion carry over to next year?",
+            "How can a trust gift qualify?",
+            "Does a married couple get two exclusions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.annual-exclusion-present-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the annual exclusion is $20,000. Alex makes two gifts:\n\n- **$20,000 in cash to Jordan.** Jordan can use it now, so it is a present interest. The exclusion covers all of it, and **$0** is taxable.\n- **$15,000 to a trust that will pay Riley in ten years**, with no right to take anything before then. It is a future interest. No exclusion applies, and all **$15,000** is a taxable gift.\n\nThe smaller gift is the taxable one. Alex also has to file Form 709 for it, although it is under $20,000.",
+          "followups": [
+            "How could Alex fix the trust gift?",
+            "Will Alex owe tax on the $15,000?",
+            "What if Riley received the trust's income each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.annual-exclusion-present-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Used every year, the exclusion moves a surprising amount. A donor who gives $20,000 to each of six family members for ten years passes on $1,200,000 without touching the lifetime exclusion. For an estate over the limit, that saves up to 40% × $1,200,000 = $480,000 of estate tax.\n\nIf the same money goes into a trust that pays out later and gives no right to withdraw, none of it is covered. All $1,200,000 counts as taxable gifts, and ten returns should have been filed. One missing sentence in the trust document makes that difference.",
+          "followups": [
+            "What sentence does the trust need?",
+            "What if I miss a year of gifts?",
+            "Are gifts to minors present interests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.annual-exclusion-present-interest.card-plain": 1,
+        "tcp-gift-taxation.annual-exclusion-present-interest.card-example": 1,
+        "tcp-gift-taxation.annual-exclusion-present-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.crummey-power",
+      "hash": "c49bc1f9f0a3",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.crummey-power.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A parent wants to put money away for a child but not let the child spend it yet. The annual exclusion wants the opposite: a gift the child can use now. The Crummey power satisfies both. For a short time after each contribution, the child may take the money out.\n\nBecause the child *could* take it, the gift counts as a present interest. Because everyone expects that the child will not, the money normally stays in the trust. The name comes from a taxpayer called Crummey, who won the court case that approved the idea.",
+          "followups": [
+            "How long must the withdrawal right last?",
+            "What if the child really takes the money?",
+            "Does it work for a young child?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.crummey-power.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam wants to save for a daughter, Mira, in a trust that will hold the money until Mira is 35. Suppose the annual exclusion is $20,000, and Sam contributes $20,000 a year for ten years.\n\n- **With no withdrawal right**, each contribution is a future interest. Sam has $20,000 of taxable gifts every year, $200,000 in all.\n- **With a right to withdraw each contribution for 30 days**, each one is a present interest. The exclusion covers it, and Sam's taxable gifts are **$0**.\n\nMira is told of each contribution, lets the 30 days pass, and the money stays invested.",
+          "followups": [
+            "What if Sam contributed $30,000 in one year?",
+            "What if Mira is only six years old?",
+            "Could Sam's spouse contribute as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.crummey-power.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one clause lets families fund long-term trusts, often to pay life insurance premiums, year after year without using lifetime exclusion. Leave it out of a trust that receives $20,000 a year for 20 years, and $400,000 of taxable gifts pile up instead of none.\n\nThe right must be real, not just written down. If the beneficiary is never told about contributions, or everyone has privately agreed that withdrawals are forbidden, the IRS can argue that there was no true right to the money. Sending a short notice with each contribution, and keeping a copy, is the usual answer.",
+          "followups": [
+            "What other trusts qualify for minors?",
+            "What should the notice say?",
+            "Is there a risk that the child withdraws everything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.crummey-power.card-plain": 1,
+        "tcp-gift-taxation.crummey-power.card-example": 1,
+        "tcp-gift-taxation.crummey-power.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.five-year-529-gift",
+      "hash": "3bb92e232885",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.five-year-529-gift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money for college does the most good when it goes in early and has time to grow. The annual exclusion pushes the other way, since it only lets you give a set amount each year. For 529 plans, the law lets you borrow from the future: put in five years' worth today, and treat it as if you gave one fifth each year.\n\nThe catch is that you have used those five exclusions for that child. Another birthday check during the five years has no exclusion left to cover it, except for any increase in the yearly amount.",
+          "followups": [
+            "How do I make the election?",
+            "Can both parents do this for the same child?",
+            "What if I contribute less than the five-year maximum?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.five-year-529-gift.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai puts $100,000 into a 529 account for a newborn niece and makes the election on Form 709. Suppose the annual exclusion stays at $20,000.\n\nThe gift is treated as $100,000 ÷ 5 = $20,000 in each of Years 1 through 5. The exclusion covers each piece, so taxable gifts are **$0**.\n\nIn Year 3, Kai also gives the niece $5,000 in cash. That year's exclusion is already used, so the **$5,000 is a taxable gift**. Kai can start again with a new contribution in Year 6.",
+          "followups": [
+            "What if Kai skipped the election?",
+            "What if Kai contributed $120,000?",
+            "Could Kai do this for several nieces?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.five-year-529-gift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Time in the account is what makes this worthwhile. All $100,000 starts growing for the child on the first day, instead of $20,000 a year, and the growth is outside the donor's estate. Without the election, the same deposit is a taxable gift of $80,000.\n\nIt has to be claimed, and a donor who makes the deposit but files no return has not elected anything. There is also a risk to mention to older donors: if the donor dies within the five years, the part assigned to the years after death goes back into the estate.",
+          "followups": [
+            "Does the donor keep control of a 529 account?",
+            "What happens if the exclusion rises in Year 2?",
+            "What if I give the child more in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.five-year-529-gift.card-plain": 1,
+        "tcp-gift-taxation.five-year-529-gift.card-example": 1,
+        "tcp-gift-taxation.five-year-529-gift.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gifts-to-minors-methods",
+      "hash": "7fd8c31a9492",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gifts-to-minors-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody hands a six-year-old $20,000 and walks away. But the annual exclusion asks for a gift the child can enjoy now. These three arrangements let an adult hold the money while the law still counts it as the child's.\n\nA custodian account is the simplest, and the child takes over at the age state law sets. A trust that ends at 21 puts a trustee in charge until then. If you want the money held past 21, the child needs a short right to withdraw each contribution. Without one of these, the gift is only a promise for later, and the exclusion is lost.",
+          "followups": [
+            "Which option is cheapest to set up?",
+            "At what age does a custodian account end?",
+            "Can a parent be the custodian?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gifts-to-minors-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley wants to give $20,000 to a six-year-old nephew. Suppose the annual exclusion is $20,000.\n\n- **Custodian account:** fully excluded. The nephew gets control at the age set by state law.\n- **Trust that pays at 30, with no withdrawal right:** a future interest. All **$20,000 is a taxable gift**.\n- **The same trust with a right to withdraw each contribution:** fully excluded, and the money can still stay in the trust until 30.\n\nRiley does not trust an 18-year-old with $20,000, so the third choice fits best, even though it costs more to draw up.",
+          "followups": [
+            "What if Riley chose a trust ending at 21?",
+            "Would a 529 plan work for Riley?",
+            "Who pays tax on the account's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gifts-to-minors-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Grandparents often have a clear wish, such as \"not before 30,\" and sign the trust that says so. If it has no withdrawal right, every dollar they put in is a taxable gift. Two grandparents giving $20,000 each per year for 15 years would use $600,000 of lifetime exclusion for nothing.\n\nThe choice also decides who controls the money and when. A custodian account is free to open, but at 18 or 21 the child can spend it on anything, and the family has no say. Tax and control have to be weighed together.",
+          "followups": [
+            "Can the child's own income be taxed at the parents' rate?",
+            "What terms must a trust ending at 21 have?",
+            "What if I leave out the withdrawal right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gifts-to-minors-methods.card-plain": 1,
+        "tcp-gift-taxation.gifts-to-minors-methods.card-example": 1,
+        "tcp-gift-taxation.gifts-to-minors-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.minors-trust-requirements",
+      "hash": "1787df977887",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.minors-trust-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A trust normally makes a child wait, and waiting costs the annual exclusion. The law makes an exception for a trust that is really the child's in every way that counts.\n\nThe trustee has to be free to spend the money on the child now. Whatever is left must be handed over when the child turns 21. And if the child dies first, it must go where the child's own property would go, not back to the giver or to a cousin. With all three terms, the money is the child's in substance, and a trustee is only looking after it.",
+          "followups": [
+            "What if the trust lets the child leave it invested at 21?",
+            "How does this compare with a custodian account?",
+            "Can the trustee refuse to spend anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.minors-trust-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana puts $15,000 into a trust for ten-year-old Sam in a year when the annual exclusion is, say, $20,000. The trustee may spend the money for Sam at any time.\n\n- **Pays out at 21, and to Sam's estate if Sam dies first:** all terms are met, and **$0** is taxable.\n- **Pays out at 25:** it fails the second term, and **$15,000** is taxable.\n- **Pays out at 21, but to Sam's cousin if Sam dies first:** it fails the third term, and **$15,000** is taxable.\n\nOne changed line in the document costs the whole exclusion.",
+          "followups": [
+            "Could a withdrawal right save the age-25 trust?",
+            "Does Dana have to file Form 709?",
+            "What if the trustee could spend only for college?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.minors-trust-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The terms that break the rule are the ones families ask for. Parents want 25 rather than 21, or want the money to go to a sibling if something happens to the child. Both feel sensible, and each turns every contribution into a taxable gift, with a return due each year.\n\nIt is better to find out before signing, since most trusts cannot simply be rewritten. If the family really cannot accept 21, the answer is a trust with a withdrawal right, which has no age limit. The rule does not forbid their plan. It only asks for a different document.",
+          "followups": [
+            "What happens on the child's 21st birthday?",
+            "How does a Crummey trust differ?",
+            "Who is taxed on the trust's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.minors-trust-requirements.card-plain": 1,
+        "tcp-gift-taxation.minors-trust-requirements.card-example": 1,
+        "tcp-gift-taxation.minors-trust-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-splitting-rules",
+      "hash": "1efbb1875ea5",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-splitting-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In many couples, one spouse holds most of the money. Each spouse has an annual exclusion for every person they give to, but the spouse with no money cannot use theirs. Gift splitting solves that: the couple tells the IRS to treat each gift to someone else as if both had given half.\n\nIt is a package, not a menu. If they split one gift, they split every gift either of them made to others during the marriage that year. And because the second spouse's exclusions are being used, that spouse has to agree in writing.",
+          "followups": [
+            "What if the money comes from a joint account?",
+            "Can a couple split one year and not the next?",
+            "What if one spouse is a nonresident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-splitting-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben marry in June. Ava gives $40,000 to a friend in March and $40,000 to a niece in September. Suppose the annual exclusion is $20,000.\n\nIf they split gifts for the year:\n\n- **The September gift** is treated as $20,000 from each, so nothing is taxable.\n- **The March gift** cannot be split, because they were not married yet. It is Ava's alone, and $40,000 - $20,000 = **$20,000** is taxable.\n\nIf Ben gave a brother $30,000 in October, that gift is split too, whether or not they wanted it to be. It becomes $15,000 from each.",
+          "followups": [
+            "What if they divorced later that year?",
+            "Do both of them need to file Form 709?",
+            "What if both gave to the same niece?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-splitting-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a couple giving $40,000 to each of three children, the election is the difference between $60,000 of taxable gifts and none. It is free, but it does not happen by itself. If they do not file and consent, the whole amount stays with the spouse who wrote the checks.\n\nThe consent deserves a moment's thought. The second spouse is using their own exclusions and possibly their lifetime exclusion, which may matter if there are children from an earlier marriage. Agreeing also makes both spouses responsible for any gift tax that year.",
+          "followups": [
+            "When is splitting a bad idea?",
+            "How is the election made?",
+            "Does splitting affect gifts to a spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-splitting-rules.card-plain": 1,
+        "tcp-gift-taxation.gift-splitting-rules.card-example": 1,
+        "tcp-gift-taxation.gift-splitting-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-splitting-computation",
+      "hash": "e2526397e4d8",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-splitting-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sam wrote both checks, but splitting lets the couple treat each one as half from Sam and half from Pat. Two givers and two children make four annual exclusions of $20,000, instead of the two Sam has alone.\n\nSo $80,000 of the $100,000 is covered, and only $20,000 is left over, $10,000 for each spouse. Without splitting, only $40,000 would be covered, and Sam alone would have $60,000 of taxable gifts. Nothing about who paid has changed, only how it is counted.",
+          "followups": [
+            "What would make the taxable amount zero?",
+            "Will either spouse owe gift tax?",
+            "Does Pat need to have income or assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-splitting-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split each gift.** $50,000 ÷ 2 = $25,000 from each spouse to each child.\n2. **Subtract each spouse's exclusion, child by child.** $25,000 - $20,000 = $5,000.\n3. **Add up the children.** $5,000 × 2 = **$10,000** of taxable gifts for each spouse.\n4. **Compare with no election.** Sam alone: ($50,000 - $20,000) × 2 = $60,000. Together, after splitting: $10,000 × 2 = $20,000.\n\nThe common slip is to use one exclusion per spouse for the year: $50,000 - $20,000 = $30,000 each. The exclusion is counted for every donee, so each spouse has two.",
+          "followups": [
+            "What if they had three children?",
+            "What if Pat also gave each child $10,000?",
+            "What if one gift were a future interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-splitting-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Here the election keeps $40,000 from being charged against the couple's lifetime exclusions. If their estates will be taxed at 40%, that is worth $16,000, for one form and a signature. A couple who do it every year for ten years protect $400,000.\n\nIt also tells them how much to give. A gift of $40,000 to each child, instead of $50,000, would leave no taxable gift at all. The extra $10,000 for each child could wait a few weeks, until January brings new exclusions.",
+          "followups": [
+            "How does the timing around January 1 help?",
+            "Do they both have to file a return?",
+            "Does the election carry over to next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-splitting-computation.card-plain": 1,
+        "tcp-gift-taxation.gift-splitting-computation.card-steps": 1,
+        "tcp-gift-taxation.gift-splitting-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.tuition-medical-exclusion",
+      "hash": "d4fb57fba031",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.tuition-medical-exclusion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying for someone's schooling or medical care is support, not a transfer of wealth, and the law does not want to tax it. So it is not counted as a gift at all, whether it is $500 or $500,000, and whether or not the person is a relative.\n\nTo be sure the money really went to school or care, the law insists that the payment go straight to the college or the hospital. Once it passes through the student's hands, it is simply cash to the student. And it covers the lesson, not the living costs: a dorm room is ordinary support.",
+          "followups": [
+            "Can I still give the same person the annual exclusion?",
+            "Does it cover books and a meal plan?",
+            "What if I pay the patient back later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.tuition-medical-exclusion.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan helps a niece in college. Suppose the annual exclusion is $20,000.\n\n| Payment | Amount | Gift? |\n|---|---:|---|\n| Tuition, paid to the university | $35,000 | No |\n| Dormitory and meals, paid to the university | $12,000 | Yes |\n| Cash to the niece | $15,000 | Yes |\n\nGifts are $12,000 + $15,000 = $27,000, and $27,000 - $20,000 = **$7,000** is taxable. The dormitory check went directly to the school, but it did not pay for tuition, so sending it there did not help.",
+          "followups": [
+            "How could Jordan bring the $7,000 to zero?",
+            "What if the niece had paid and Jordan repaid her?",
+            "Does Jordan have to file a return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.tuition-medical-exclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whose name is on the check can be worth thousands. A grandparent who pays $50,000 of tuition to the university has made no gift, and can add a cash gift under the annual exclusion. One who gives the student $50,000 for the same bill has a $30,000 taxable gift if the exclusion is $20,000.\n\nMedical bills usually come in a crisis, when someone pays by card or sends the family a transfer because it is quicker. It is worth a phone call to pay the hospital directly. Paying the patient back later does not qualify.",
+          "followups": [
+            "Can I pay a friend's bill, not a relative's?",
+            "Does this use any lifetime exclusion?",
+            "Would a 529 contribution be better for tuition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.tuition-medical-exclusion.card-plain": 1,
+        "tcp-gift-taxation.tuition-medical-exclusion.card-example": 1,
+        "tcp-gift-taxation.tuition-medical-exclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.marital-deduction-citizenship",
+      "hash": "f79302eca50d",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.marital-deduction-citizenship.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax system treats a married couple as one pocket. Moving money between spouses is not taxed, because it will be taxed later if it is given away or left to someone else.\n\nThat works only if there will be a later. A spouse who is not a U.S. citizen might move abroad and take the property out of reach of U.S. estate tax for good. So the unlimited deduction is not available. As a compromise, the law allows a yearly amount that is far larger than the ordinary annual exclusion, enough for normal life together.",
+          "followups": [
+            "Does living in the United States change the answer?",
+            "What if the donor is the noncitizen?",
+            "Must these gifts be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.marital-deduction-citizenship.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam gives a spouse $500,000 in cash. Suppose the special annual exclusion for a noncitizen spouse is $200,000.\n\n- **The spouse is a U.S. citizen.** The marital deduction covers whatever the annual exclusion does not. Taxable gift: **$0**.\n- **The spouse is a citizen of Canada living in the United States.** There is no marital deduction. Taxable gift: $500,000 - $200,000 = **$300,000**.\n\nResidence does not help. Sam probably owes no tax yet, but $300,000 of Sam's lifetime exclusion is gone. Giving $200,000 this year and more in later years would have avoided that.",
+          "followups": [
+            "What if the spouse becomes a citizen next year?",
+            "What if Sam gave stock instead of cash?",
+            "Does Sam have to file Form 709?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.marital-deduction-citizenship.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Couples who have lived in the United States for thirty years, with children and a house here, often do not know that this applies to them. Moving a stock portfolio into a noncitizen spouse's own name can be a large taxable gift that nobody reports, and it comes to light when an estate is settled.\n\nA preparer finds out only by asking. The cost of asking is one question on the client form. The cost of not asking can be hundreds of thousands of dollars of lifetime exclusion used without a plan, or a gift tax bill for a wealthy donor.",
+          "followups": [
+            "How large is the special exclusion?",
+            "Can the couple spread gifts over several years?",
+            "Can they split gifts to their children?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.marital-deduction-citizenship.card-plain": 1,
+        "tcp-gift-taxation.marital-deduction-citizenship.card-example": 1,
+        "tcp-gift-taxation.marital-deduction-citizenship.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.terminable-interest-qtip",
+      "hash": "b1f92b4a621a",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.terminable-interest-qtip.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The marital deduction is a postponement. Property passes between spouses untaxed, because it will be taxed when the second spouse gives it away or dies owning it.\n\nA life estate breaks that chain. The spouse enjoys the property while alive, but at death it is gone, and nothing is left in their estate to tax. The property would slip to the next owner without either spouse paying. So the deduction is normally refused. The QTIP election repairs the chain: the donor gets the deduction now by agreeing that the property will be taxed in the spouse's estate later.",
+          "followups": [
+            "Why would a donor use a life estate at all?",
+            "Who makes the QTIP election?",
+            "What must the spouse receive each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.terminable-interest-qtip.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex puts $2,000,000 into a trust. Alex's spouse Morgan, a U.S. citizen, receives all the income for life, and then the property goes to Alex's children from an earlier marriage.\n\n- **No election:** Morgan's interest ends at death, so there is **no marital deduction**. The transfer uses up close to $2,000,000 of Alex's lifetime exclusion now.\n- **QTIP election:** the full **$2,000,000 is deducted**, and there is no taxable gift. When Morgan dies, the trust is included in Morgan's estate at its value then, say $3,000,000.\n\nEither way the children receive the property in the end. The election changes when it is taxed.",
+          "followups": [
+            "Who pays the estate tax on the trust?",
+            "Why not give Morgan the property outright?",
+            "What if Morgan were not a citizen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.terminable-interest-qtip.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People in second marriages want to look after a spouse and still be sure that their own children inherit. A life estate does exactly that, and without the election it can be an expensive surprise: a $2,000,000 transfer to a trust \"for my spouse\" becomes a large taxable gift.\n\nThe election is made on the gift tax return, so it depends on someone remembering to file one. It also has a cost worth explaining. The trust's growth will be taxed in the spouse's estate, so for property that is rising quickly, using the donor's own exclusion now may be cheaper.",
+          "followups": [
+            "When is it better not to elect QTIP?",
+            "Is every life estate a terminable interest?",
+            "Can the spouse change who inherits the property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.terminable-interest-qtip.card-plain": 1,
+        "tcp-gift-taxation.terminable-interest-qtip.card-example": 1,
+        "tcp-gift-taxation.terminable-interest-qtip.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.charitable-gift-deduction",
+      "hash": "506cf806f4df",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.charitable-gift-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two taxes ask different questions about the same check. The gift tax asks whether wealth went to family or friends without being taxed. Money to a charity did not, so all of it comes off, whatever the size.\n\nThe income tax asks how much of this year's income should escape tax. If there were no ceiling, a rich donor could give a great deal and pay no income tax at all, so the law allows only up to a share of the year's income. One gift can therefore be fully deductible for one tax and only partly deductible, this year, for the other.",
+          "followups": [
+            "What happens to the income tax deduction above the limit?",
+            "Does a charitable gift need a gift tax return?",
+            "What counts as a qualified charity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.charitable-gift-deduction.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira has adjusted gross income of $200,000 and gives $500,000 of cash savings to a public charity. Suppose the income tax limit for this kind of gift is 60% of AGI.\n\n- **Gift tax:** the full $500,000 is covered by the annual exclusion and the charitable deduction. Taxable gift: **$0**.\n- **Income tax:** the deduction this year is at most 60% × $200,000 = **$120,000**. The rest carries over to later years.\n\nIf Mira had given the $500,000 to a friend, there would be no income tax deduction at all, and almost all of it would be a taxable gift.",
+          "followups": [
+            "How long can the unused part carry over?",
+            "What if Mira gave appreciated stock?",
+            "Would the gift reduce Mira's future estate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.charitable-gift-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the two rules hurts in both directions. A donor told that charitable gifts are \"limited to a percentage of income\" may hold back, or a preparer may show a taxable gift where there is none and use up lifetime exclusion for no reason. A donor told that they are \"unlimited\" may expect a $500,000 income tax deduction and get $120,000, then owe tax in April that they did not plan for.\n\nFor someone whose aim is to shrink a taxable estate, the gift tax rule is good news. They can give a charity any amount, in any year, at no transfer tax cost.",
+          "followups": [
+            "Is it better to give in one year or over several?",
+            "Is a gift to a private person ever charitable?",
+            "How does the estate tax treat gifts to charity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.charitable-gift-deduction.card-plain": 1,
+        "tcp-gift-taxation.charitable-gift-deduction.card-example": 1,
+        "tcp-gift-taxation.charitable-gift-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.unified-credit",
+      "hash": "4c60fe685a3a",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.unified-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are two ways of stating the same allowance. The exclusion is measured in property: how much you can pass on before any tax is due. The credit is measured in tax: how much tax that allowance wipes out.\n\nIt is like a parking pass that can be read as \"first ten hours free\" or as \"$50 off,\" where ten hours cost $50. The tax return works the second way. It first computes the tax on what you gave and then subtracts the credit. You have one pass for life. What you use on gifts is not there for your estate.",
+          "followups": [
+            "Can I save the credit and pay gift tax instead?",
+            "What happens to credit I never use?",
+            "Why isn't the credit simply 40% of the exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.unified-credit.card-example.v1",
+          "preset": "card-example",
+          "text": "With a $15,000,000 basic exclusion amount, the unified credit is $5,945,800, the tax on $15,000,000 under the rate schedule.\n\nDana's first taxable gifts total $1,000,000. The tax on that amount under the schedule is $345,800. Dana subtracts $345,800 of credit and pays **$0**.\n\nWhat is left can be stated in either language:\n\n- **Credit:** $5,945,800 - $345,800 = $5,600,000\n- **Exclusion:** $15,000,000 - $1,000,000 = $14,000,000\n\nDana's estate will start with that remaining allowance, plus any inflation increases added to the exclusion by then.",
+          "followups": [
+            "How much tax would another $14,000,000 bear?",
+            "Do gifts under the annual exclusion use any credit?",
+            "What rate applies once the credit is gone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.unified-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Confusing the two numbers leads to wild errors. A client who hears \"your credit is $5,945,800\" may believe that only $5,945,800 of property can pass free of tax and rush into complicated planning they do not need. A preparer who subtracts $15,000,000 from the *tax* would show no tax on an estate of $30,000,000.\n\nKnowing that it is one allowance for both taxes prevents another mistake. A donor who has already given away $10,000,000 does not have a fresh $15,000,000 waiting at death, and the heirs may face a 40% bill nobody planned for.",
+          "followups": [
+            "How do lifetime gifts reach the estate tax return?",
+            "Can a spouse use my unused exclusion?",
+            "Do both taxes really use the same rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.unified-credit.card-plain": 1,
+        "tcp-gift-taxation.unified-credit.card-example": 1,
+        "tcp-gift-taxation.unified-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.cumulative-transfer-tax",
+      "hash": "a1382ce46ee6",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.cumulative-transfer-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The estate tax adds up everything you passed on, during life and at death, as if it were one long gift. Otherwise, someone could give away most of their wealth in their last year, use the full allowance on the gifts, and use it again on the estate.\n\nSo at death, the taxable gifts of a lifetime are put back into the calculation. The tax already paid on them is subtracted, so nobody pays twice. Gifts covered by the annual exclusion never appear, since they were never taxable gifts in the first place.",
+          "followups": [
+            "Are the old gifts valued at today's prices?",
+            "What is the benefit of giving early, then?",
+            "Why is it called a unified system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.cumulative-transfer-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben made $4,000,000 of taxable gifts over the years and paid no gift tax. Ben dies with a taxable estate of $14,000,000. Suppose the basic exclusion amount is $15,000,000.\n\nLooking only at the estate, there would be no tax, because $14,000,000 is under $15,000,000. But the gifts are added back:\n\n- $14,000,000 + $4,000,000 = $18,000,000\n- $18,000,000 - $15,000,000 = $3,000,000 over the exclusion\n- 40% × $3,000,000 = **$1,200,000** of estate tax\n\nThe gifts used $4,000,000 of Ben's allowance, so only $11,000,000 was left for the estate.",
+          "followups": [
+            "What if Ben had paid gift tax on some gifts?",
+            "What if the gifts had grown to $9,000,000?",
+            "Could Ben's spouse's exclusion have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.cumulative-transfer-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An executor who looks only at what the person owned at death can conclude that no estate tax return is needed and distribute everything. If $4,000,000 of old taxable gifts turn up later, the estate may owe more than $1,000,000, and the money is already in the heirs' hands. The executor can be personally on the hook.\n\nThat is why old Forms 709 are worth keeping for a lifetime. The first question to a family should be whether the person ever filed one, or ever gave anyone more than the annual exclusion.",
+          "followups": [
+            "Which gifts are not added back?",
+            "Does giving property away still save estate tax?",
+            "What if a gift was never reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.cumulative-transfer-tax.card-plain": 1,
+        "tcp-gift-taxation.cumulative-transfer-tax.card-example": 1,
+        "tcp-gift-taxation.cumulative-transfer-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.estate-tax-with-lifetime-gifts",
+      "hash": "78ee6efe7720",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At death, the tax looks at everything this person ever passed on beyond the tax-free amounts. They leave $13,000,000 and had already given away $4,500,000. Together that is $17,500,000.\n\nThe first $15,000,000 of a lifetime's transfers is free. The lifetime gifts have already used $4,500,000 of that room, which leaves $10,500,000 for the estate. The estate is $2,500,000 larger than the room left, and that part is taxed at 40%. The heirs see a $13,000,000 estate, under the limit, and a $1,000,000 bill.",
+          "followups": [
+            "What if gift tax had been paid on the gifts?",
+            "What if everything had gone to a spouse?",
+            "Who pays the $1,000,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the lifetime taxable gifts to the estate.** $13,000,000 + $4,500,000 = $17,500,000.\n2. **Subtract the basic exclusion amount.** $17,500,000 - $15,000,000 = $2,500,000.\n3. **Apply the top rate.** 40% × $2,500,000 = **$1,000,000**.\n\nThe shortcut works because the credit wipes out all the tax on the first $15,000,000, and everything above that is taxed at the top rate.\n\nThe common slip is to compare $13,000,000 with $15,000,000 and report no tax. That lets the $4,500,000 of gifts use the exclusion once during life and lets the estate use the same room again.",
+          "followups": [
+            "What is the answer if the gifts were $1,500,000?",
+            "Are the gifts counted at their value at death?",
+            "How would a late spouse's unused exclusion change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A family that thinks the estate is \"under the limit\" may make no plan for cash. If the $13,000,000 is mostly a business or land, finding $1,000,000 within months can force a sale on bad terms.\n\nKnown in advance, it is manageable. A bequest of $2,500,000 to charity or to a U.S. citizen spouse would bring the tax to zero. Annual exclusion gifts to children and grandchildren would shrink the estate a little each year without using any exclusion. After death, few of these choices are left, so the old gifts have to be on the table while the client is alive.",
+          "followups": [
+            "How much could annual exclusion gifts save here?",
+            "Does a charitable bequest have a limit?",
+            "Would splitting the gifts years ago have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-plain": 1,
+        "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-steps": 1,
+        "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.dsue-amount",
+      "hash": "2e7aee7742a9",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.dsue-amount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each spouse has an allowance for passing on property free of tax. When the first spouse dies without using all of it, the leftover does not have to vanish. The survivor can take it over, like inheriting unused vouchers.\n\nHere the first spouse used $5,000,000 of $15,000,000, so $10,000,000 is handed on. That number is frozen on the day of death. The survivor's own allowance keeps rising with inflation, to $16,000,000 in this case, and the two are added together. The $10,000,000 stays $10,000,000, even if the survivor lives another twenty years.",
+          "followups": [
+            "What must be filed to keep the $10,000,000?",
+            "What if the survivor remarries?",
+            "Can the survivor use it for lifetime gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.dsue-amount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the first spouse left unused.** $15,000,000 - $5,000,000 = $10,000,000.\n2. **Leave it alone.** It is fixed at that death, so do not raise it for inflation.\n3. **Add the survivor's own exclusion**, at the amount for the year it is used: $10,000,000 + $16,000,000 = **$26,000,000**.\n\nOne slip is to figure the first spouse's leftover with the later exclusion: $16,000,000 - $5,000,000 = $11,000,000, for a total of $27,000,000. Another is to double the survivor's $16,000,000 and ignore what the first spouse had already used.",
+          "followups": [
+            "What if the first spouse had used nothing?",
+            "Which amount does the survivor use first?",
+            "How much tax does the extra $10,000,000 save?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.dsue-amount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $10,000,000 is worth up to 40% × $10,000,000 = $4,000,000 of estate tax to the couple's children. It is lost if nobody makes the election after the first death.\n\nBecause it is frozen while the survivor's property may keep growing, using it early can make sense. A survivor who gives away $10,000,000 of growing assets soon after the death uses the first spouse's amount first and moves the later growth out of the estate. One who waits may find that the assets have doubled while the $10,000,000 has not changed.",
+          "followups": [
+            "Why is the amount not indexed?",
+            "What if the survivor's estate is small?",
+            "Does remarriage put the $10,000,000 at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.dsue-amount.card-plain": 1,
+        "tcp-gift-taxation.dsue-amount.card-steps": 1,
+        "tcp-gift-taxation.dsue-amount.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.portability-election",
+      "hash": "5ba80928895e",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.portability-election.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The leftover allowance does not pass to the surviving spouse automatically. Someone has to ask for it, and the way to ask is to file an estate tax return for the spouse who died, on time, even when no tax is due and no return would otherwise be needed.\n\nTwo more rules prevent stockpiling. A person who is widowed twice can use only the amount from the latest spouse to die, not both. And the survivor spends the inherited allowance first, keeping their own for later.",
+          "followups": [
+            "Who files the estate tax return?",
+            "What if the deadline has passed?",
+            "What if the second spouse left no unused amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.portability-election.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava's spouse dies with a $15,000,000 exclusion and leaves a $3,000,000 estate entirely to Ava, a U.S. citizen. The marital deduction covers it, so none of the exclusion is used. The estate is too small to need a return, and no one files one.\n\nYears later, Ava dies with a taxable estate of $22,000,000, when the exclusion is $16,000,000.\n\n- **As it happened:** $22,000,000 - $16,000,000 = $6,000,000 is taxed at 40%, or **$2,400,000**.\n- **With a timely election:** Ava could shelter $16,000,000 + $15,000,000 = $31,000,000, and the tax would be **$0**.",
+          "followups": [
+            "Why did the first spouse use no exclusion?",
+            "What if Ava had remarried and been widowed again?",
+            "Could Ava have used the amount for gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.portability-election.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The families most likely to miss this are the ones who seem not to need it. The first estate is modest, the lawyer says no return is due, and that is true. Then a business is sold, or land is rezoned, and the survivor's estate grows past the exclusion. The missing return costs the children 40 cents on every dollar that $15,000,000 more could have covered.\n\nPreparing the return costs something, and for a small, stable estate it may not be worth it. But the family should make that choice on purpose, and the adviser should write down that it was offered.",
+          "followups": [
+            "When is the election not worth its cost?",
+            "Does the inherited amount grow with inflation?",
+            "How is the unused amount computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.portability-election.card-plain": 1,
+        "tcp-gift-taxation.portability-election.card-example": 1,
+        "tcp-gift-taxation.portability-election.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.taxable-gifts-formula",
+      "hash": "09751da26a92",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with everything the donor gave away this year, at what it was worth that day. Then remove, in turn, the parts the law has decided not to tax: a set amount for each person, whatever went to a U.S. citizen spouse, and whatever went to charity.\n\nWhat is left is the taxable gift, but \"taxable\" does not mean that a bill is coming. It means that this amount counts against the donor's lifetime allowance. For nearly everyone, the result of the whole computation is a smaller allowance and no tax.",
+          "followups": [
+            "Why is tuition missing from the formula?",
+            "What happens after I find taxable gifts?",
+            "In what order are the amounts subtracted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai is single and makes four gifts. Suppose the annual exclusion is $20,000.\n\n| Gift | Amount | Exclusion | Deduction | Taxable |\n|---|---:|---:|---:|---:|\n| Cash to a friend | $45,000 | $20,000 | $0 | $25,000 |\n| Cash to a cousin | $15,000 | $15,000 | $0 | $0 |\n| Trust paying a nephew at 30 | $10,000 | $0 | $0 | $10,000 |\n| Cash to a charity | $60,000 | $20,000 | $40,000 | $0 |\n\nTaxable gifts are $25,000 + $10,000 = **$35,000**. The cousin's exclusion stops at the $15,000 given, so the unused $5,000 cannot help the friend's gift. The nephew's trust is a future interest and gets none.",
+          "followups": [
+            "What if Kai were married and split gifts?",
+            "What if the trust had a withdrawal right?",
+            "Does Kai owe any gift tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The most expensive shortcut is to treat the exclusion as one amount for the year. A donor who gives $20,000 to each of five children has no taxable gifts when the exclusion is $20,000. A preparer who subtracts only one exclusion reports $80,000 and charges it to the donor's lifetime allowance. For an estate that will be taxed at 40%, that error costs $32,000.\n\nThe opposite shortcut, giving every gift an exclusion, understates taxable gifts whenever one went into a trust that pays out later. Going gift by gift, person by person, avoids both.",
+          "followups": [
+            "How are several gifts to one person treated?",
+            "Which gifts can be left off the return?",
+            "How is a gift of stock valued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.taxable-gifts-formula.card-plain": 1,
+        "tcp-gift-taxation.taxable-gifts-formula.card-example": 1,
+        "tcp-gift-taxation.taxable-gifts-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.taxable-gifts-computation",
+      "hash": "d2018a6ee976",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Morgan moved $450,000 this year, but the law cares about very little of it. The college payment is not a gift at all. The spouse's money stays in the family pocket and will be taxed later if at all. The charity's money left private hands for good.\n\nOnly the child's $70,000 is the kind of transfer the gift tax is meant for: wealth passing to the next generation. The first $20,000 is excused, as it would be for anyone. That leaves $50,000, which will count against Morgan's lifetime exclusion.",
+          "followups": [
+            "Will Morgan owe gift tax on the $50,000?",
+            "What if the spouse were not a U.S. citizen?",
+            "What if the $30,000 went to the niece?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Leave out what is not a gift.** The $30,000 of tuition went directly to the college.\n2. **Total the gifts.** $70,000 + $300,000 + $50,000 = $420,000.\n3. **Subtract annual exclusions**, one for each donee: 3 × $20,000 = $60,000.\n4. **Subtract the marital deduction** for the rest of the spouse's gift: $300,000 - $20,000 = $280,000.\n5. **Subtract the charitable deduction** for the rest of the charity's gift: $50,000 - $20,000 = $30,000.\n6. **Finish.** $420,000 - $60,000 - $280,000 - $30,000 = **$50,000**.\n\nThe usual slip is to deduct the spouse's full $300,000 and the charity's full $50,000 after already taking an exclusion for each. That counts $40,000 twice and leaves only $10,000.",
+          "followups": [
+            "What if Morgan and the spouse split gifts?",
+            "What if the child's gift were in a trust?",
+            "Must Morgan report the gift to the spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client like Morgan may arrive with one worry, the $300,000 to the spouse, and think nothing of the check to the child. The large gift costs nothing. The smaller one needs a return and uses $50,000 of lifetime exclusion.\n\nThe numbers also show what could have been better. If Morgan had split gifts with the spouse, each would be treated as giving the child $35,000, and total taxable gifts would fall from $50,000 to $30,000. Giving the child $40,000 in December and $30,000 in January, with splitting, would have left nothing taxable.",
+          "followups": [
+            "Does splitting affect the gift to charity?",
+            "What does the $50,000 do to Morgan's estate?",
+            "How does Morgan show the tuition was paid directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.taxable-gifts-computation.card-plain": 1,
+        "tcp-gift-taxation.taxable-gifts-computation.card-steps": 1,
+        "tcp-gift-taxation.taxable-gifts-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.taxable-gifts-under-the-exclusion",
+      "hash": "d335083a6676",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-under-the-exclusion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The word \"taxable\" frightens people more than it should. A taxable gift is one that counts against your lifetime allowance. It becomes an actual tax only after the allowance runs out, and here $80,000 is a tiny part of $15,000,000.\n\nStill, someone has to keep score. The return tells the IRS that $80,000 of the allowance is gone, leaving $14,920,000. Think of it as a statement, not a bill. No payment goes with it.",
+          "followups": [
+            "What happens if I don't file it?",
+            "Can I choose to pay tax and save the credit?",
+            "Do I report it every year afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-under-the-exclusion.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan gives a sibling $220,000 toward a house, the first gift Jordan has ever had to report. Suppose the annual exclusion is $20,000 and the basic exclusion amount is $15,000,000.\n\n- **Taxable gift:** $220,000 - $20,000 = $200,000.\n- **Gift tax due:** **$0**. The unified credit covers the tax.\n- **Lifetime exclusion left:** $15,000,000 - $200,000 = **$14,800,000**.\n- **Return:** Jordan files Form 709 by April 15 of the next year.\n\nThe sibling files nothing and pays no tax on the money.",
+          "followups": [
+            "What if Jordan gives the sibling $20,000 next year?",
+            "Would splitting the gift with a spouse help?",
+            "How does the gift affect Jordan's estate tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.taxable-gifts-under-the-exclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two wrong beliefs come from this. Some donors hold back from helping a child buy a house because they think $80,000 of taxable gifts means a tax bill of $32,000. They owe nothing. Others hear \"no tax\" and conclude that there is nothing to file.\n\nThe second mistake lasts longer. Without a return, there is no record of the exclusion used, and the IRS keeps its right to question the gift's value indefinitely. For a gift of cash, that may never matter. For a share of a family business, it can turn into a dispute that the donor's children have to settle.",
+          "followups": [
+            "When does gift tax finally become due?",
+            "Is there a penalty for filing late?",
+            "Does the exclusion used ever come back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.taxable-gifts-under-the-exclusion.card-plain": 1,
+        "tcp-gift-taxation.taxable-gifts-under-the-exclusion.card-example": 1,
+        "tcp-gift-taxation.taxable-gifts-under-the-exclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-tax-owed",
+      "hash": "fc32c79c8b10",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-tax-owed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lifetime allowance is $15,000,000, and this donor had already used $14,000,000 of it. Only $1,000,000 was left when they gave away another $3,000,000. The first $1,000,000 of this year's gift fits, and the other $2,000,000 does not.\n\nThat $2,000,000 is taxed at 40%, so the donor owes $800,000. The rest of the arithmetic, computing the tax on everything and subtracting the tax on the earlier gifts, exists to make sure that this year's gifts are taxed at the top of the rate schedule and not at the bottom of it.",
+          "followups": [
+            "What will the tax be on next year's gifts?",
+            "Who pays the $800,000?",
+            "Can the exclusion rise and cover part of it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-tax-owed.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add all taxable gifts to date.** $14,000,000 + $3,000,000 = $17,000,000.\n2. **Compute the tax on this year's gifts before credit.** Both totals are far past the point where the 40% rate starts, so the difference in tentative tax is 40% × $3,000,000 = $1,200,000.\n3. **Find the unused credit.** The exclusion left is $15,000,000 - $14,000,000 = $1,000,000, which shelters 40% × $1,000,000 = $400,000 of tax.\n4. **Subtract it.** $1,200,000 - $400,000 = **$800,000**.\n\nAs a check, 40% × ($17,000,000 - $15,000,000) = $800,000.\n\nThe common slip is to give this year's gift a full $15,000,000 exclusion, as if it stood alone, and report no tax.",
+          "followups": [
+            "Where does the 40% rate begin?",
+            "What if prior gifts had been $11,000,000?",
+            "What if gift tax had been paid in earlier years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-tax-owed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $800,000 is due the next April 15, in cash, from the donor. Someone who gives away $3,000,000 of stock in a family company may not have that much on hand, and will learn about it from the preparer after the shares are gone.\n\nCounting first would have offered choices. The donor could give $1,000,000 this year and wait for the exclusion to rise with inflation. Or they could decide that paying is worthwhile, because gift tax at 40% takes less than estate tax at 40% if the donor lives three more years. Both are fine plans. Finding out in March is not one.",
+          "followups": [
+            "Why does gift tax cost less than estate tax?",
+            "How would a spouse's exclusion help?",
+            "How would gift splitting change this result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-tax-owed.card-plain": 1,
+        "tcp-gift-taxation.gift-tax-owed.card-steps": 1,
+        "tcp-gift-taxation.gift-tax-owed.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.donee-basis-appreciated",
+      "hash": "06dd1ecfe6e8",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.donee-basis-appreciated.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you receive a gift, you also receive its history. If your aunt paid $10 for a share now worth $50, the tax law treats you as if you had paid the $10. Her untaxed profit is now yours, and you will be taxed on it if you sell.\n\nThere is one softening. If she had to pay gift tax, part of that tax was really charged on the profit, so that part is added to your basis. Few people ever pay gift tax, so for most gifts the answer is simply what the giver paid.",
+          "followups": [
+            "What if the giver cannot find what they paid?",
+            "Does the giver's holding period carry over too?",
+            "How is inherited property different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.donee-basis-appreciated.card-example.v1",
+          "preset": "card-example",
+          "text": "Lee has already used the whole basic exclusion amount. Lee gives Mira land worth $220,000 with a basis of $100,000. Suppose the annual exclusion is $20,000.\n\n- **Amount of the gift:** $220,000 - $20,000 = $200,000.\n- **Gift tax paid by Lee:** 40% × $200,000 = $80,000.\n- **Share due to appreciation:** ($220,000 - $100,000) ÷ $200,000 = 60%.\n- **Added to basis:** 60% × $80,000 = $48,000.\n\nMira's basis is $100,000 + $48,000 = **$148,000**. If Lee had owed no gift tax, it would be $100,000.",
+          "followups": [
+            "What gain would Mira have on a $220,000 sale?",
+            "Why isn't the whole $80,000 added?",
+            "What if the land were worth less than $100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.donee-basis-appreciated.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The recipient usually learns about carryover basis when they sell. A parent gives shares worth $100,000, the child sells them the next week, and assumes there is no gain. If the parent paid $15,000, the gain is $85,000, and at a 15% rate the tax is $12,750.\n\nRecords are the other problem. If nobody can show what the parent paid, the child may be taxed as if the basis were far lower, or even zero. The best thing a donor can send with the gift is a copy of the purchase record.",
+          "followups": [
+            "Would it be better to inherit the shares?",
+            "What records should come with a gift?",
+            "Does selling right away change the holding period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.donee-basis-appreciated.card-plain": 1,
+        "tcp-gift-taxation.donee-basis-appreciated.card-example": 1,
+        "tcp-gift-taxation.donee-basis-appreciated.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-tax-added-to-basis",
+      "hash": "0dd0936d999c",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-tax-added-to-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The donor paid $400,000 of tax to give this stock away. Part of what was taxed was the donor's original investment, and part was profit that had built up. The law lets the new owner add the tax on the *profit* to their basis, because that profit will be taxed again when the stock is sold.\n\nThe profit is $620,000 of a $1,000,000 taxable gift, or 62%. So 62% of the gift tax, $248,000, is added to the donor's $400,000. The other $152,000 of tax does the new owner no good.",
+          "followups": [
+            "What happens if the donor paid no gift tax?",
+            "Can the added amount push basis above FMV?",
+            "What if the donee sells for $1,020,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-tax-added-to-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net appreciation.** $1,020,000 - $400,000 = $620,000.\n2. **Find the amount of the gift.** FMV less the annual exclusion: $1,020,000 - $20,000 = $1,000,000.\n3. **Find the share of the tax due to appreciation.** $620,000 ÷ $1,000,000 = 62%, and 62% × $400,000 = $248,000.\n4. **Add it to the donor's basis.** $400,000 + $248,000 = **$648,000**.\n\nOne slip is to add all of the gift tax: $400,000 + $400,000 = $800,000. Another is to divide by the full $1,020,000, which gives a slightly smaller increase of about $243,000. The tax was figured on $1,000,000, so that is the right base.",
+          "followups": [
+            "What if the donor's basis were $1,020,000?",
+            "What if the gift were to a spouse?",
+            "Why does the exclusion reduce the denominator?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-tax-added-to-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the new owner forgets the increase and uses $400,000, a sale at $1,020,000 shows $620,000 of gain instead of $372,000. At a 20% rate, the extra $248,000 costs $49,600 of income tax on a profit that already bore gift tax.\n\nThe donor knows about the gift tax, the donee's preparer often does not, and the sale may come ten years later. So the donee should keep a copy of the donor's Form 709 with the shares' records. It is the only paper that supports the higher basis.",
+          "followups": [
+            "How does the preparer verify the gift tax paid?",
+            "Does paying gift tax make sense for the donor?",
+            "Is the increase used for figuring a loss too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-tax-added-to-basis.card-plain": 1,
+        "tcp-gift-taxation.gift-tax-added-to-basis.card-steps": 1,
+        "tcp-gift-taxation.gift-tax-added-to-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-vs-inheritance-gain",
+      "hash": "7e2a7cc7ab34",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same shares go to the same person and are sold at the same price, but the taxable gain is $160,000 in one case and $10,000 in the other. What differs is when they changed hands.\n\nA living giver passes on their own cost, so the $150,000 of profit that built up in their hands goes to the recipient, waiting to be taxed. At death, the slate is wiped clean. The heir's basis is what the shares were worth that day, and the old profit is never taxed as income by anyone.",
+          "followups": [
+            "What if the stock had lost value before death?",
+            "Does the heir's holding period matter?",
+            "When is a gift still the better choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **By gift, use the donor's basis.** No gift tax was paid, so it stays $50,000: $210,000 - $50,000 = **$160,000** gain.\n2. **By inheritance, use FMV at death.** $210,000 - $200,000 = **$10,000** gain.\n3. **Compare.** $160,000 - $10,000 = $150,000, which is exactly the gain built up before the transfer ($200,000 - $50,000).\n\nAt a 15% rate, the gift costs the recipient 15% × $150,000 = $22,500 more in income tax.\n\nThe usual slip is to use $200,000 as the basis for the gift, because that is the value reported on the gift tax return. That value sets the size of the gift, not the basis of appreciated property.",
+          "followups": [
+            "What if gift tax had been paid?",
+            "What if the recipient sold for $180,000?",
+            "What if the owner sold and gave the cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Parents who sign the house or the old shares over to their children \"to keep it simple\" often create a tax bill that need not exist. In this case, waiting would have saved the family $22,500 at a 15% rate, and for property held forty years, the amount is often much larger.\n\nIt is a mistake that is hard to undo, because the gift is complete once it is made. A CPA who hears \"we are thinking of putting it in the kids' names\" should compare two numbers before the papers are signed: the income tax the gift would cause and the estate tax it would save, which for most families is zero.",
+          "followups": [
+            "Which assets are better to give away?",
+            "What if the parents' estate is over the exclusion?",
+            "What if the recipient never sells?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-vs-inheritance-gain.card-plain": 1,
+        "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps": 1,
+        "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-vs-hold-until-death",
+      "hash": "5e8e815dd524",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-vs-hold-until-death.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two possible taxes here, and a gift trades one for the other. Giving property away can lower the estate tax, but it hands over the income tax waiting inside the property. Holding it until death erases that income tax, but leaves the property in the estate.\n\nMost people's estates will never owe estate tax, so the first benefit is worth nothing to them, and the second is worth a lot. They should hold on to property with a big built-in gain. For the few whose estates are far over the limit, a 40% tax on future growth can matter more.",
+          "followups": [
+            "How do I estimate whether an estate will be taxed?",
+            "What about property with little built-in gain?",
+            "What if the exclusion falls in the future?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-vs-hold-until-death.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana's estate is worth about $4,000,000, far below the basic exclusion amount. It includes land with a basis of $50,000 and a value of $450,000. Dana wants Alex to have it, and Alex plans to sell it.\n\n- **Give it now:** Alex takes the $50,000 basis. The gain is $400,000, and at a 15% rate the tax is 15% × $400,000 = **$60,000**.\n- **Leave it at death:** Alex's basis is the $450,000 value at that date. The gain is $0, and so is the tax.\n\nEstate tax is zero either way, so holding on saves the family **$60,000**.",
+          "followups": [
+            "What if Dana's estate were $40,000,000?",
+            "What if Alex needs the money now?",
+            "Would giving cash instead be better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-vs-hold-until-death.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Advice written for the very rich gets repeated to everyone: give early, give often. A couple with $3,000,000 who follow it with their oldest shares save no estate tax and give their children a gain to pay tax on. With $500,000 of built-in gain and a 15% rate, that is $75,000 lost.\n\nThe opposite mistake belongs to the wealthy. Someone far over the exclusion who holds everything for the step-up may save 20% or so on the built-in gain and lose 40% of all the growth from now on. The size of the estate comes first, and only then the choice.",
+          "followups": [
+            "How do I compare the two taxes in dollars?",
+            "Can someone give high-basis property instead?",
+            "Do living expenses affect how much to give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-vs-hold-until-death.card-plain": 1,
+        "tcp-gift-taxation.gift-vs-hold-until-death.card-example": 1,
+        "tcp-gift-taxation.gift-vs-hold-until-death.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-of-loss-property",
+      "hash": "08b1bee86109",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-of-loss-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law does not want people to hand their losses to someone in a higher bracket. So for stock that has fallen, the new owner carries two numbers: the giver's $50,000 for measuring a profit, and the $30,000 it was worth on the gift date for measuring a loss.\n\nSell above $50,000, and there is a true profit. Sell below $30,000, and there is a loss that happened on the new owner's watch. In between, neither test is met, and nothing is reported. The first $20,000 of decline belonged to the giver, and once the stock is given away, usually no one gets to deduct it.",
+          "followups": [
+            "Which holding period applies in each case?",
+            "What if the stock recovers completely?",
+            "When would giving loss stock still make sense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-of-loss-property.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sale at $55,000.** It is above the donor's basis, so test for gain with $50,000: $55,000 - $50,000 = **$5,000 gain**.\n2. **Sale at $25,000.** It is below the gift-date value, so test for loss with $30,000: $25,000 - $30,000 = **$5,000 loss**.\n3. **Sale at $40,000.** For a gain, compare with $50,000: the price is not higher, so there is no gain. For a loss, compare with $30,000: the price is not lower, so there is no loss. **$0**.\n\nThe common slip is to use one basis for everything. With $50,000, the $40,000 sale would show a $10,000 loss and the $25,000 sale a $25,000 loss, handing the donee the very decline the rule takes away.",
+          "followups": [
+            "What if the donee sold for exactly $30,000?",
+            "What does the donor lose by giving the stock?",
+            "Would inheriting the stock change the basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-of-loss-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A parent who gives this stock to a child gives away $30,000 of value and lets a $20,000 loss disappear. Selling first keeps it. The parent deducts $20,000 against capital gains, saving $3,000 at a 15% rate or more against short-term gains, and hands the child the same $30,000 in cash.\n\nThe child also gets something simpler. Cash has no history, while the stock comes with two basis figures and a gap where nothing counts. If the child likes the stock, they can buy it with the cash and start with a clean basis.",
+          "followups": [
+            "Could the wash sale rule affect this plan?",
+            "What if the parent has no gains to offset?",
+            "Which property should be given instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-of-loss-property.card-plain": 1,
+        "tcp-gift-taxation.gift-of-loss-property.card-steps": 1,
+        "tcp-gift-taxation.gift-of-loss-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.property-to-give",
+      "hash": "fbaecd6bdc44",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.property-to-give.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A gift is measured once, on the day it is made. After that, it can grow to any size and the donor's estate will not hear of it. So if you have two things worth the same today, give away the one that is going to be worth more and keep the one that is not.\n\nIt is like choosing between a sapling and a finished table of the same price. You want the sapling to do its growing in someone else's garden. The gift uses the same amount of your exclusion either way, but only one of them takes future growth out of the estate.",
+          "followups": [
+            "What if the growth never happens?",
+            "Should I give away cash or shares?",
+            "How does the donee's basis affect the choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.property-to-give.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira's estate will be well over the exclusion. Mira owns $1,000,000 of Cub Co. shares (basis $600,000), expected to be worth $3,000,000 at death, and a $1,000,000 bond fund expected to stay level.\n\n- **Give the bond fund:** no growth leaves the estate. Saving: $0.\n- **Give the shares:** $2,000,000 of growth leaves it. Saving: 40% × $2,000,000 = **$800,000** of estate tax.\n\nNow subtract the cost. The child keeps the $600,000 basis, so a sale at $3,000,000 has a gain of $2,400,000, or $480,000 of tax at 20%. The family is still ahead by $800,000 - $480,000 = **$320,000**.",
+          "followups": [
+            "What if the child never sells the shares?",
+            "What if the shares' basis were $950,000?",
+            "What if Mira's estate were under the exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.property-to-give.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Donors tend to give what is easiest to part with, which is often cash or a sleepy bond fund, and keep the exciting company for themselves. For a taxable estate, that is backward. Each $1,000,000 of growth that stays in the estate costs the heirs $400,000.\n\nThe choice has another side. Shares with a very low basis carry a large income tax bill to the donee, and that can eat up much of the saving. An adviser should show the client both numbers. High growth with a high basis is the best candidate, and low growth with a low basis is the one to keep.",
+          "followups": [
+            "Can the donor keep control of a growing company?",
+            "What if the client needs the income from the asset?",
+            "Which property should never be given?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.property-to-give.card-plain": 1,
+        "tcp-gift-taxation.property-to-give.card-example": 1,
+        "tcp-gift-taxation.property-to-give.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.estate-tax-saved-by-a-gift",
+      "hash": "4c43df563711",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The estate tax cannot reach growth that happened after the owner let go. If this asset stays put, the estate holds $1,400,000 of it. If it is given away today, the tax system remembers only the $400,000 it was worth on that day, however large it becomes.\n\nSo the gift does not remove the whole asset from the calculation. The $400,000 is still counted, because it used part of the lifetime exclusion. What escapes is the $1,000,000 of growth, and at 40% that is $400,000 the family keeps.",
+          "followups": [
+            "What if the asset fell in value after the gift?",
+            "What if annual exclusions covered part of the gift?",
+            "What does the gift cost in income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax if the asset is kept.** The full value is in the estate: 40% × $1,400,000 = $560,000.\n2. **Tax if it is given now.** It is counted as an adjusted taxable gift at its value on the gift date: 40% × $400,000 = $160,000.\n3. **Take the difference.** $560,000 - $160,000 = **$400,000**, the same as 40% × ($1,400,000 - $400,000).\n\nThe usual slip is to claim that the whole $560,000 is saved, as if a gift simply disappeared from the estate tax. Only the growth escapes. It is a coincidence of these numbers that the saving equals the gift's own $400,000 value.",
+          "followups": [
+            "What if the asset grew to only $600,000?",
+            "How does the donee's basis change the result?",
+            "Does it matter how long the donor lives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Waiting is the expensive choice here, and it costs more each year. If the owner holds off until the asset is worth $900,000, a gift then would save only 40% × $500,000 = $200,000, half as much.\n\nThe saving should still be weighed honestly. The donee takes over the owner's basis, so growth that escapes a 40% estate tax may face an income tax of around 20% when the asset is sold. And this depends on the estate being over the exclusion at death. If it ends up under the limit, the gift saves nothing and gives up the step-up in basis.",
+          "followups": [
+            "How sure must the donor be about the estate's size?",
+            "Can the donor still receive income from the asset?",
+            "Which assets have the most growth to move?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-plain": 1,
+        "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-steps": 1,
+        "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.minority-interest-discount",
+      "hash": "5f952ace0f10",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.minority-interest-discount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Would you pay $400,000 for a fifth of a family company? You could not choose the manager, set your own pay, or insist on a dividend, and it might take years to find someone to buy your share. You would offer less, and a gift is valued at what such a buyer would pay.\n\nThat is why $400,000 on paper becomes $300,000 here. It does not matter that Lee's family owns the rest and gets along well. The question is what this one piece would bring from a stranger, not what it is worth to the family.",
+          "followups": [
+            "Who decides the size of the discount?",
+            "What if Lee gave away 60% at once?",
+            "Does the discount lower the child's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.minority-interest-discount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the pro rata share.** 20% × $2,000,000 = $400,000.\n2. **Apply the discount.** 25% × $400,000 = $100,000, so the interest is worth $400,000 - $100,000 = $300,000.\n3. **Subtract the annual exclusion.** $300,000 - $20,000 = **$280,000**.\n\nThe order matters. Taking the exclusion first gives ($400,000 - $20,000) × 75% = $285,000, which is wrong, because the exclusion comes off the gift's value, and the discount is part of finding that value. The other slip is to refuse the discount because the family still controls the company.",
+          "followups": [
+            "What would the taxable gift be with no discount?",
+            "What if Lee gave 20% to each of two children?",
+            "What if Lee and a spouse split the gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.minority-interest-discount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The discount lets Lee pass a fifth of the business while using $280,000 of exclusion instead of $380,000. If the estate will be taxed at 40%, the $100,000 difference is worth up to $40,000, and the interest's future growth leaves the estate as well.\n\nIt also draws attention. The IRS often challenges large discounts, and a number picked by the family will not survive. If the discount is thrown out, the taxable gift rises to $380,000, with gift tax and penalties possible for a donor who has no exclusion left. A qualified appraisal costs money, but it is what makes the $300,000 stand up.",
+          "followups": [
+            "What should a qualified appraisal cover?",
+            "Does Lee still control the company?",
+            "How does the discount affect a later sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.minority-interest-discount.card-plain": 1,
+        "tcp-gift-taxation.minority-interest-discount.card-steps": 1,
+        "tcp-gift-taxation.minority-interest-discount.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.tax-exclusive-gift-tax",
+      "hash": "8a27e38f3b44",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both taxes say 40%, but they measure different things. The gift tax is added on top, like sales tax: the child receives $500,000, and the donor pays 40% of that to the government. The $200,000 used to pay the tax is not taxed itself.\n\nThe estate tax is taken out of the pile, more like income tax on a paycheck. The whole $700,000 is taxed, including the dollars that will go to the government. So the same money costs $280,000 to pass on at death and $200,000 to pass on during life. The child gets $80,000 more for having received it early.",
+          "followups": [
+            "What is the gift tax rate on the estate tax's terms?",
+            "Does the donor have to live a certain time?",
+            "Why do so few people do this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Gift now.** The $700,000 has to cover the gift and a tax of 40% of the gift, so it equals 140% of the gift: $700,000 ÷ 1.40 = **$500,000**. The tax is 40% × $500,000 = $200,000.\n2. **At death.** The entire $700,000 is taxed: 40% × $700,000 = $280,000. The child receives $700,000 - $280,000 = **$420,000**.\n3. **Compare.** $500,000 - $420,000 = $80,000 more by gift. That is 40% × $200,000, the estate tax avoided on the money that paid the gift tax.\n\nThe usual slip is to tax the full $700,000 in step 1 as well, which gives $420,000 both ways and hides the difference.",
+          "followups": [
+            "What if the donor still had some exclusion?",
+            "What if the donor dies a year later?",
+            "How does the child's basis differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Very few donors volunteer to pay a tax they could put off, so many wealthy families never consider it. For someone whose exclusion is used up, putting it off is the costlier path. On $7,000,000, the same arithmetic leaves the children $800,000 more by gift.\n\nThere are real reasons to hesitate. The donor parts with the money now, and dying within three years of the gift takes the saving away. For property with a large built-in gain, the children also lose the step-up in basis, which can outweigh it. Cash or high-basis property suits this plan best.",
+          "followups": [
+            "What happens if the donor dies within three years?",
+            "Should the donor use up the exclusion first?",
+            "Is any gift tax added to the child's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.tax-exclusive-gift-tax.card-plain": 1,
+        "tcp-gift-taxation.tax-exclusive-gift-tax.card-steps": 1,
+        "tcp-gift-taxation.tax-exclusive-gift-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-gift-taxation.gift-within-three-years",
+      "hash": "3fd9fc9a4d0f",
+      "answers": [
+        {
+          "id": "tcp-gift-taxation.gift-within-three-years.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Gift tax is cheaper than estate tax because the dollars that pay it are never taxed themselves. That makes it tempting to write large gifts from a hospital bed, pay the tax, and shrink the estate at the last minute.\n\nSo the law looks back three years. If the donor dies in that time, the gift tax they paid is added back to the estate and taxed as if it were still there. The gift itself is treated the same as any other lifetime gift. It counts at its value on the day it was given, and any growth since then stays out.",
+          "followups": [
+            "What if the donor dies after exactly three years?",
+            "Does the rule apply if no gift tax was paid?",
+            "What if the donee paid the tax instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-within-three-years.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan has no exclusion left. Morgan gives Alex $500,000 of stock, beyond the annual exclusion, pays $200,000 of gift tax, and dies two years later, when the stock is worth $650,000.\n\n- **The $200,000 of gift tax** is added to the gross estate. That costs 40% × $200,000 = **$80,000**, exactly what paying gift tax had saved.\n- **The stock** enters the computation at $500,000, its value on the gift date. The $150,000 of growth is not taxed.\n\nHad Morgan lived another year and a day, the $80,000 would have been saved as well.",
+          "followups": [
+            "Does the estate get credit for the gift tax paid?",
+            "What basis does Alex have in the stock?",
+            "What if the stock had fallen to $300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-gift-taxation.gift-within-three-years.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A plan that counts on this saving is partly a bet on the donor's health. For a donor who pays $1,000,000 of gift tax and dies in the second year, $400,000 of expected saving disappears, and the heirs have a bill they were told would not come.\n\nThe gift may still have been worthwhile, since the growth after it stays out of the estate. But the executor has to know about it. Gift tax paid within three years of death must be added to the estate tax return, and leaving out $1,000,000 understates the tax by $400,000. Recent Forms 709 are among the first papers to ask for.",
+          "followups": [
+            "Which gifts are safe to make late in life?",
+            "Do annual exclusion gifts trigger this rule?",
+            "Is the growth ever pulled back in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-gift-taxation.gift-within-three-years.card-plain": 1,
+        "tcp-gift-taxation.gift-within-three-years.card-example": 1,
+        "tcp-gift-taxation.gift-within-three-years.card-matters": 1
+      }
+    }
+  ]
+}

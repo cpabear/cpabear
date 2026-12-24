@@ -1,0 +1,1462 @@
+{
+  "chapter": "aud-business-processes-and-walkthroughs",
+  "cards": [
+    {
+      "question": "aud-business-processes-and-walkthroughs.transaction-flow-stages",
+      "hash": "0770a9361a53",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone wants something, someone says yes, someone writes it down, the system works on it, and it ends up in the statements. Nearly every business event, from a sale to a paycheck, passes through those five steps.\n\nThe stages are useful because each one is a different place for things to go wrong. A request can be made up. An approval can be skipped. An entry can be mistyped. The system can price it badly, or someone can botch the correction. And a good entry can land on the wrong line at the end. The auditor walks the stages in order and asks what guards each one.",
+          "followups": [
+            "Which stage do most controls sit in?",
+            "Do journal entries go through the same stages?",
+            "Why are corrections part of processing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-example.v1",
+          "preset": "card-example",
+          "text": "An employee of Koala Co. works 10 hours of overtime one Saturday:\n\n1. **Initiated:** the employee enters the hours on a time sheet.\n2. **Authorized:** the supervisor approves them.\n3. **Recorded:** the hours enter the payroll system.\n4. **Processed:** the system computes 10 × $30 = $300, adds it to the pay run, and posts it.\n5. **Reported:** the $300 is part of wages expense in the income statement.\n\nSuppose the supervisor never looked. The next three stages would run perfectly, and the statements would report $300 that nobody approved. A flaw early in the flow travels all the way to the end.",
+          "followups": [
+            "What control would catch unapproved hours?",
+            "Where could the overtime rate go wrong?",
+            "How would the auditor document this flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing that sales are $400,000 too high does not tell an auditor why. Fake orders, a wrong price, and an invoice posted twice all give the same total, and each calls for different work. The stages tell the auditor where to look.\n\nThey also show which stage was forgotten. Many companies guard the front, with approvals and typed-in checks, and pay little attention to processing, where someone clears rejected items by hand and can change almost anything. If the auditor skips that stage too, an error made during a correction reaches investors with everyone's approval already on it.",
+          "followups": [
+            "What is a what-could-go-wrong question?",
+            "How do the stages connect to assertions?",
+            "Who usually corrects rejected transactions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-example": 1,
+        "aud-business-processes-and-walkthroughs.transaction-flow-stages.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.accounts-and-processes",
+      "hash": "a0a00592ad65",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.accounts-and-processes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every balance is the downstream end of a river. To learn why the water is muddy, you walk upstream.\n\nWhat customers owe comes from orders, shipments, bills, and collections, so receivables lead to order to cash. What the company owes suppliers comes from ordering, receiving, and paying, so payables lead to purchase to pay. The cost of goods sold comes from what was made or bought and what was left at the end, so it leads to inventory and production. Several accounts can share one river, which is why sales and receivables are studied together.",
+          "followups": [
+            "Which process feeds payroll expense?",
+            "Which process touches every account?",
+            "How does the auditor decide which accounts are significant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.accounts-and-processes.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., the auditor starts with three significant accounts and works back:\n\n- Trade payables of $2,100,000 come from **purchase to pay**: purchase orders, the vendor file, the bank payment file.\n- Payroll expense comes from **payroll**. An outside provider runs part of it, so the auditor's understanding includes the provider's controls.\n- Cost of sales comes from **inventory and production**: the warehouse system, cost records, and count results.\n\nKodiak also has a careful process for assigning parking spaces. No significant account comes from it, so the auditor leaves it alone.",
+          "followups": [
+            "How does the auditor learn about the provider's controls?",
+            "What are relevant assertions?",
+            "Which systems usually sit behind order to cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.accounts-and-processes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Beginning with the processes instead of the accounts leads an auditor to document everything the company does, including much that never touches a number. Hours go into procedures that carry no risk, and the client pays for them.\n\nLinking an account to the wrong process does more harm. The allowance for credit losses depends on the aging of customers' balances, which order to cash produces. If the allowance is treated as only a year-end calculation, nobody may ask whether the aging is right. If it is wrong, receivables look more collectible than they are, and a bank lends on them.",
+          "followups": [
+            "Can one weak step misstate several accounts?",
+            "Where do estimates fit in this mapping?",
+            "What are indirect data flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.accounts-and-processes.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.accounts-and-processes.card-example": 1,
+        "aud-business-processes-and-walkthroughs.accounts-and-processes.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.information-processing-controls",
+      "hash": "2fbd582022ef",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.information-processing-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Being raised to be honest makes you a better shopper, but it does not tell you that the store charged you twice for milk. Checking the receipt against the bag does.\n\nInformation-processing controls are the receipt check. They sit right on the data and ask of each item: is it all here, is it right, is it genuine? The company's culture and leadership are the upbringing. They matter, because people who are careless about small things will be careless about the receipt too, but culture alone never catches a particular wrong number.",
+          "followups": [
+            "Are these the same as transaction-level controls?",
+            "Can a manual check be an information-processing control?",
+            "What are other examples of entity-level controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.information-processing-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Four things happen at Bear Co.:\n\n- The system refuses any vendor invoice that has no purchase order. It acts on the data itself: an **information-processing control**, automated.\n- A clerk agrees each day's bank deposit to the list of checks received. Also one, this time **manual**.\n- The CEO speaks to all staff about honesty every January. **Entity-level.**\n- The board reviews the hiring policy. **Entity-level.**\n\nIf the CEO shrugs when the deposit check is skipped in busy weeks, the clerk will soon stop doing it. That is what \"indirectly\" means: the tone at the top decides how well the direct controls hold up.",
+          "followups": [
+            "Which assertion does the deposit check address?",
+            "Would the auditor test the CEO's speech?",
+            "Can an entity-level control ever be precise enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.information-processing-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"They are honest people\" is a comforting finding, and it does not detect a $70,000 invoice that was posted twice by accident. Giving credit for good tone at the level of a particular balance means relying on something that never touches the balance.\n\nThe reverse also happens. A company may own an excellent matching system in a culture where managers release blocked invoices whenever a supplier complains. Judged on its own, the match looks strong. The auditor needs both views: the controls that act on the data, and the setting that decides whether they are respected.",
+          "followups": [
+            "How do entity-level controls affect the audit plan?",
+            "What does SAS 145 call these controls?",
+            "How do overrides weaken an automated match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.information-processing-controls.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.information-processing-controls.card-example": 1,
+        "aud-business-processes-and-walkthroughs.information-processing-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow",
+      "hash": "158433ebf27f",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you bake, the flour ends up in the cake. The oven's temperature setting does not, but it decides how every cake turns out.\n\nInvoices are the flour: their amounts go into the ledger and become part of sales. A credit limit is the oven setting. No one will ever find it in the statements, yet the system looks it up each time it decides whether to accept an order. If the setting is wrong, every decision that uses it is wrong, and the ledger will show nothing odd, since each entry is recorded just as the system produced it.",
+          "followups": [
+            "What are other examples of indirect flows?",
+            "Who should be able to change a price file?",
+            "Do indirect flows affect disclosures too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries bills a popular part at the price stored in its price file. On March 1, someone updates the file and types $12 in place of $15.\n\nBy the time anyone notices, 8,000 units have been sold:\n\n8,000 × ($15 - $12) = $24,000\n\nSales are $24,000 lower than they should be. The invoices are the **direct** flow, and each one posted exactly the amount it showed. The price file is the **indirect** flow, and that is where the error entered. An auditor tracing entries from invoice to ledger would have found every one in agreement.",
+          "followups": [
+            "What control would have caught the wrong price?",
+            "Which assertion does this error affect?",
+            "Can Panda bill the customers for the difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors are trained to follow entries, and an indirect flow makes none. If it is left off the map, nobody asks who can change the price file, how credit limits are set, or whether the aging behind the allowance is complete.\n\nThe notes suffer too. A report of sales by product may feed only a disclosure. If the report puts one product line's sales under another, total revenue is right, the ledger balances, and an investor who bought the shares for the growing product has been misled by a table nobody checked.",
+          "followups": [
+            "How does the auditor find the indirect flows?",
+            "What is information produced by the entity?",
+            "How would the auditor test the price file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow.card-example": 1,
+        "aud-business-processes-and-walkthroughs.direct-vs-indirect-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.hand-offs",
+      "hash": "1fa5d5d007a4",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.hand-offs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Relay runners seldom drop the baton in the middle of a lap. They drop it when it passes from one hand to the next.\n\nData is the same. While it sits in one system, little happens to it. When it is sent to another, uploaded from a file, or typed again by someone else, part of it can fall out, arrive twice, or change on the way. Each side also tends to assume that the other is watching. That is why the auditor marks every one of these crossings and asks how the company knows that what arrived is what was sent.",
+          "followups": [
+            "What controls protect a nightly interface?",
+            "Which assertions do hand-offs threaten?",
+            "How are hand-offs shown in a process diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.hand-offs.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s online store sends the day's orders to the accounting system at midnight. On May 4, the connection drops partway, and 310 of the 500 orders arrive. In the morning, someone sends the whole file again.\n\n310 + 500 = 810 orders on the books\n\nThe first attempt **lost** 190 orders. The second brought those in but **duplicated** 310. A control that compares the number and value of orders sent with those received would have caught both: 310 is not 500, and neither is 810.",
+          "followups": [
+            "What should happen to a file that fails partway?",
+            "Which assertion does each error affect?",
+            "Who should compare the two counts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.hand-offs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody owns the gap between two departments. The store's staff can show that they sent the orders, and accounting can show that it posted what it received. Both are telling the truth, and 190 sales may still be missing.\n\nAn auditor who interviews each department separately hears two sound stories and writes down two sound processes. Revenue is misstated at the line between them. Asking a single question at each crossing, \"How do you know it all arrived?\", is what brings the problem out before the statements do.",
+          "followups": [
+            "What if the receiving side rejects some records?",
+            "Is a spreadsheet upload riskier than an interface?",
+            "How does a walkthrough test a hand-off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.hand-offs.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.hand-offs.card-example": 1,
+        "aud-business-processes-and-walkthroughs.hand-offs.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.always-significant-process",
+      "hash": "b02a38a0cd70",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.always-significant-process.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One company sells shoes, and another drills wells. Their sales, purchasing, and payroll look nothing alike, but both must do the same thing at year-end: gather the totals, make the last adjustments, and write the statements. No audit can skip that step, since every number passes through it.\n\nIt is also the one place where a person with enough authority can type an amount straight into the ledger. All the careful checks on orders and shipments happen upstream. An entry made at the end never meets them.",
+          "followups": [
+            "Which controls over journal entries must be evaluated?",
+            "What does AS 2201 require for the period-end process?",
+            "What makes a journal entry look suspicious?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.always-significant-process.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s sales system bills only what was shipped, and the auditor finds no fault with it. On January 6, the CFO tells an accountant to post a December entry by hand:\n\n```journal\nDr. Accounts receivable[a] 900,000\nCr. Sales revenue[r] 900,000\n```\n\nThere is no order, no shipment, and no invoice. Not one control in the sales system had a chance to stop it, because the entry never went through that system.\n\nThe auditor evaluates the controls that could: who is able to post manual entries, who must approve them, and what support is required. It also tests entries like this one directly.",
+          "followups": [
+            "How would the auditor select entries to test?",
+            "What if the CFO also approves the entries?",
+            "Which assertion does this entry violate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.always-significant-process.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor can do good work on five processes and miss a fraud that happened in the sixth. Managers under pressure to meet a forecast rarely forge hundreds of orders. It is simpler to add one large entry after the quarter ends, and investors then pay for growth that did not occur.\n\nHonest mistakes gather here as well. A total carried to the wrong line, a late invoice nobody accrued, or a note prepared from last year's spreadsheet all happen in the final days, when people are tired and the deadline is close.",
+          "followups": [
+            "What is management override of controls?",
+            "Does a very small company need this work too?",
+            "How do disclosures go wrong during the close?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.always-significant-process.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.always-significant-process.card-example": 1,
+        "aud-business-processes-and-walkthroughs.always-significant-process.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.estimate-inputs",
+      "hash": "edd529bd87f6",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.estimate-inputs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say you are buying drinks for a party. You need a way to work it out (guests times glasses), a fact (how many people are coming), and a judgment (how thirsty they will be). You can get any one wrong while the other two are fine.\n\nAn accounting estimate has the same three parts. The method is the calculation. The data are facts you could look up. The assumptions are opinions about things nobody knows yet. A broken formula is a problem with the calculation, a report that leaves out customers is a problem with the facts, and old loss rates are a judgment that has gone stale.",
+          "followups": [
+            "Which input is most open to bias?",
+            "What controls protect each input?",
+            "Is a historical loss rate data or an assumption?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.estimate-inputs.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. estimates its warranty reserve from units sold, the share expected to fail, and the cost of a repair:\n\n20,000 × 3% × $50 = $30,000\n\nThree different things could spoil it:\n\n- The sales report leaves out December's 2,000 units: wrong **data**.\n- The spreadsheet multiplies by the selling price in place of the repair cost: wrong **method**.\n- A new supplier's parts are failing at 5%, and management keeps 3%: wrong **assumption**.\n\nThe first two can be checked against records. The third takes someone willing to ask management why the rate should still hold.",
+          "followups": [
+            "What would the reserve be at 5%?",
+            "Which control would catch the missing units?",
+            "How does the auditor evaluate the failure rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.estimate-inputs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The remedy depends on the part that failed. Locking the formulas does nothing for a report that skips customers, and a complete report does nothing for a loss rate chosen to please the bank.\n\nThat last kind deserves the most suspicion. On $10,000,000 of receivables, trimming the loss rate by one percentage point adds $100,000 to income, and no invoice or contract contradicts it. Recalculating the spreadsheet and finding that it adds up checks the arithmetic and nothing else. Lenders would be relying on a profit that came out of someone's optimism.",
+          "followups": [
+            "How does looking back at past estimates help?",
+            "What must the auditor understand about management's process?",
+            "What is estimation uncertainty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.estimate-inputs.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.estimate-inputs.card-example": 1,
+        "aud-business-processes-and-walkthroughs.estimate-inputs.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.estimate-controls",
+      "hash": "3e3f4ed3cc6c",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each part of an estimate needs its own guard, since each can fail alone. Lock the calculator, so nobody changes the formula by accident. Check the facts against the books, so nothing is left out. And have the guesses read by someone who knows the subject and dares to disagree.\n\nThen look back. If you guessed last year that the drive would take two hours and it took four, that tells you something about this year's guess. Comparing old estimates with what really happened is the closest thing to a grade that the process ever gets.",
+          "followups": [
+            "What makes a reviewer able to challenge assumptions?",
+            "Does a wrong past estimate mean an error was made?",
+            "Who should approve changes to the model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. estimates how far to write down slow-moving inventory.\n\n- **Method:** the approved model is locked, and only the finance director can change it.\n- **Data:** an assistant agrees the $4,200,000 inventory list to the ledger.\n- **Assumptions:** the head of operations, who knows which products are fading, questions the selling prices that the accountant proposed.\n\nLooking back, Kodiak had expected to sell last year's old stock for $300,000 and received $180,000. All three controls ran, and the estimate was still $120,000 too hopeful. So the auditor wants to know what changed in this year's price assumptions.",
+          "followups": [
+            "Could last year's gap be due to later events?",
+            "What would the auditor test about the list?",
+            "Is the finance director's access a risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A signature on the final figure can hide a lot. If the CFO approves an allowance of $200,000 without knowing that the aging left out one branch, the approval covers the loss rates at best. Nobody stood guard over the data.\n\nThe reviewer matters as much as the review. A junior accountant is not going to tell the head of sales that the forecast is wishful. When last year's figure, and the one before, both turned out too low, the pattern suggests lean estimates that flatter each year's profit. The owners learn the truth later, when the losses arrive.",
+          "followups": [
+            "What pattern suggests management bias?",
+            "How does the auditor use a look-back?",
+            "Which report supports the allowance for credit losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.estimate-controls.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.estimate-controls.card-example": 1,
+        "aud-business-processes-and-walkthroughs.estimate-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.documentation-forms",
+      "hash": "393028883050",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.documentation-forms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To tell a friend how to reach your house, two sentences will do if there are only two turns. For a maze of streets, you would draw a map. For a trip with a train, a bus, and a ferry, you would lay out each leg in its own column, so it is clear where to change.\n\nThe auditor chooses in the same way. Words suit a short, simple process. A flowchart suits one with choices, since you can see each fork. A process diagram suits one that passes among several departments and systems, with a lane for each.",
+          "followups": [
+            "Can the auditor combine these forms?",
+            "What must every form show?",
+            "What do the flowchart symbols mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.documentation-forms.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor documents three processes:\n\n- **Petty cash at one office:** half a page of narrative. One person, one box, one monthly count.\n- **Purchase approvals:** a flowchart, because the path splits at $5,000 and again at $50,000, with different approvers.\n- **Online returns:** a process diagram with four lanes, for customer service, the warehouse, billing, and the bank.\n\nThe third one pays off at once. The line from billing to the bank crosses lanes with nothing on it, and the auditor asks who checks the refund file before it is sent. Nobody does.",
+          "followups": [
+            "What could go wrong with the refund file?",
+            "Would a narrative have shown the same gap?",
+            "How is a control marked on a diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.documentation-forms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sentence such as \"differences are passed to the supervisor\" reads smoothly in the third paragraph of a narrative. It never says what the supervisor does with them. In a flowchart, the same sentence is an arrow into a box with no way out, and somebody asks.\n\nNotes also outlive the person who wrote them. Next year's team starts from them, and a gap hidden in tidy prose is inherited as a process that works. Whatever the form, stopping at the invoice is a mistake too, because the posting, the statements, and the notes come after it.",
+          "followups": [
+            "Can the auditor use the client's own flowcharts?",
+            "How often should the documentation be updated?",
+            "What gaps does a flowchart make visible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.documentation-forms.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.documentation-forms.card-example": 1,
+        "aud-business-processes-and-walkthroughs.documentation-forms.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.flowchart-symbols",
+      "hash": "778067ca49de",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.flowchart-symbols.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shapes work like road signs: you know what kind of message it is before you read the words. A plain box means that someone does something. A diamond asks a question, so at least two paths must leave it. A slanted box is a document or other information coming in or going out. A cylinder is a place where data is kept, and it looks like an old stack of computer disks. Rounded ends mark where the story starts and stops.\n\nIf you remember just one, make it the diamond. The questions are where a process can go two ways.",
+          "followups": [
+            "How do traditional audit flowcharts draw a document?",
+            "What shape shows a control?",
+            "How do swim lanes work in a process diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.flowchart-symbols.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s expense claims, drawn as shapes:\n\n1. **Rounded box:** employee has costs to claim.\n2. **Parallelogram:** claim form with receipts.\n3. **Diamond:** does the manager approve? If no, the form goes back to the employee.\n4. **Rectangle:** the payables clerk enters the claim.\n5. **Cylinder:** the payables file.\n6. **Rounded box:** claim is paid.\n\nReading only the shapes, you can already see one document, one decision, one step, and one place where the data is stored. You can also see what to ask next: nothing on the chart compares the receipts with the claim.",
+          "followups": [
+            "Where would a check of receipts go?",
+            "What if the manager is claiming their own costs?",
+            "What does a diamond with one exit suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.flowchart-symbols.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose someone draws the approval as a plain rectangle: \"Manager approves claim.\" It now looks as though the manager always says yes. Drawn as a diamond, it begs the question of what happens to a claim that is turned down, and perhaps the answer is that the system pays it anyway.\n\nThat is how a shape can decide whether a gap is noticed. Audit files are read by people who did not draw them: a manager reviewing the work, or a new team next year. If each symbol means what they expect, they can find the weak point in a minute. If not, improper payments go on.",
+          "followups": [
+            "Who reviews the auditor's flowcharts?",
+            "Which gaps are easiest to see in a chart?",
+            "Do process diagrams use the same symbols?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.flowchart-symbols.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.flowchart-symbols.card-example": 1,
+        "aud-business-processes-and-walkthroughs.flowchart-symbols.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.flowchart-gaps",
+      "hash": "40f7dad3f2b6",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.flowchart-gaps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three are loose ends. A paper reaches somebody's desk and the line stops, so nobody knows whether anything was done with it. A question has only one answer drawn, so nobody has said what happens when the answer is no. And one name appears beside both the stock and the list of the stock, so nobody could tell if something went missing.\n\nThe chart does not prove that anything has gone wrong. It shows where something could go wrong without anyone noticing, and that is what the auditor asks about next.",
+          "followups": [
+            "What does the auditor do after finding a gap?",
+            "Could the gap be in the chart, not the process?",
+            "Why is holding goods and records incompatible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.flowchart-gaps.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s flowchart for customer returns has all three signs.\n\n- The slip that lists returned goods goes to the warehouse office and stops. Billing never sees it, so customers wait for credits, and receivables stay too high.\n- The diamond \"Goods in good condition?\" has a line for yes only. Damaged goods, it turns out, go back on the shelf at full cost.\n- The warehouse chief stores the returned goods and also updates the inventory records. If $15,000 of returns went home with someone, the records could be made to agree.\n\nThe auditor carries three questions into the walkthrough.",
+          "followups": [
+            "Which assertion does each gap affect?",
+            "How should Polar fix the third gap?",
+            "What would the auditor ask the warehouse chief?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.flowchart-gaps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gap seen on paper costs a conversation. The same gap found after year-end costs a hunt through a year of records.\n\nEach sign points to a different loss. A paper that goes nowhere means that something happened and may never be booked. A missing \"no\" means that bad items are pushed through because nobody was told what else to do. One person with both the goods and the records means that a theft can be covered, and the statements will report inventory that is not there. A chart that is filed without being read for these is only a picture.",
+          "followups": [
+            "What would a good narrative need to show these?",
+            "Which of the three points to fraud risk?",
+            "How do these gaps become control deficiencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.flowchart-gaps.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.flowchart-gaps.card-example": 1,
+        "aud-business-processes-and-walkthroughs.flowchart-gaps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.walkthrough-definition",
+      "hash": "358f855a5f3f",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine following one parcel from the sender's hands to the front door. You stand beside each worker, look at the same label and the same screen, and see what they do with it. By the end, you know how the delivery company really works.\n\nA walkthrough does that with one transaction. The auditor stays with it from the moment it begins until it is in the books, and at each stop talks to the person, watches, looks at the paperwork, and tries some of the checks again. It follows one thing all the way through. It is not a sample of many.",
+          "followups": [
+            "What is the auditor trying to find out?",
+            "Is a walkthrough required in every audit?",
+            "Can a walkthrough replace a test of controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor picks one purchase, $7,400 of lumber, and follows it:\n\n- The buyer explains how a request becomes an order (**inquiry**), and the auditor reads the approved requisition of March 3 (**inspection**).\n- On the dock, the auditor watches a delivery being counted (**observation**) and finds the count for this lumber.\n- In payables, the auditor compares the order, the count, and the vendor's invoice (**reperformance**).\n- The entry is traced to the ledger and into the inventory line.\n\nEvery document and screen was one that Kodiak's own people use. If the auditor had read the procedures manual instead, it would have been a different exercise.",
+          "followups": [
+            "How does the auditor choose the transaction?",
+            "What if the lumber order was not typical?",
+            "What does the auditor write down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People describe their work as it is meant to be done. The manual says that two people count each delivery. The person on the dock says so too. Standing there on a Tuesday, the auditor sees one.\n\nWithout the walk, that second counter goes into the audit file as a control, and the rest of the plan is built on it. Fewer receipts are tested, short deliveries go unnoticed, and the company pays for goods it never got. The walk is also where the auditor learns what changed since last year: the new software, the clerk who left in May, the step that nobody took over.",
+          "followups": [
+            "How do probing questions improve a walkthrough?",
+            "What if practice differs from the manual?",
+            "How often is a walkthrough repeated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.walkthrough-definition.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-definition.card-example": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.nonissuer-identified-controls",
+      "hash": "d7c59e43334f",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonissuer-identified-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company may have hundreds of controls, and the auditor does not have to study them all. Four reasons put a control on the list. It guards one of the biggest dangers. It guards the back door, where entries are typed straight into the ledger. The auditor intends to lean on it. Or experience says that this one deserves a look.\n\nThe first two stay on the list even if the auditor plans to rely on no controls at all. You need to know how the riskiest places are guarded in order to decide how hard to look at them.",
+          "followups": [
+            "What makes a risk a significant risk?",
+            "What must the auditor do with each identified control?",
+            "Why are journal entries always included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonissuer-identified-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is private and has about 60 controls. Its auditor identifies these:\n\n- The CFO's review of contracts that let customers return goods, because revenue is a **significant risk**.\n- The controller's approval of manual **journal entries**.\n- The automated invoice match, because the auditor plans to **test its operation** and rely on it.\n- The monthly bank reconciliation, by **judgment**: it was done late twice last year.\n\nThe approval of travel bookings does not make the list. For each control that does, the auditor evaluates the design and sees for itself that the control is in use.",
+          "followups": [
+            "What if the auditor plans to rely on no controls?",
+            "Which related IT controls must be identified?",
+            "Would a public company's auditor use the same list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonissuer-identified-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On small audits it is tempting to say, \"We will test the balances directly, so we can skip the controls.\" The first two groups say no. An auditor who skips them may never learn that anyone in accounting can post a manual entry of any size without approval.\n\nThat fact would have changed the audit: more entries examined, more suspicion of round amounts near year-end. Without it, the auditor's direct testing is aimed at ordinary sales and purchases, while the entry that turned a loss into a profit sits elsewhere. The owners and the bank find out from someone else.",
+          "followups": [
+            "Can the auditor still take a fully substantive approach?",
+            "What counts as a control over journal entries?",
+            "What if no control exists over a significant risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.nonissuer-identified-controls.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.nonissuer-identified-controls.card-example": 1,
+        "aud-business-processes-and-walkthroughs.nonissuer-identified-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.design-and-implementation",
+      "hash": "dc239ac86012",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.design-and-implementation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions about a smoke alarm. Is it the right kind, in the right place, so that it would go off in a fire? And is it really on the ceiling, with a battery in it? The first is design. The second is implementation.\n\nYou could ask the owner both, and the owner would probably say yes. That is why asking is not enough. For the second question, somebody has to look up at the ceiling. The order matters too: if the alarm is the wrong kind, it makes no difference that it was carefully installed.",
+          "followups": [
+            "What procedures go beyond inquiry?",
+            "Is this the same as operating effectiveness?",
+            "What if the control is well designed but unused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.design-and-implementation.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s controller says that every payment over $5,000 needs two signatures.\n\n**Design:** the two signers work in different departments, and neither can change vendor records. If it is followed, the control would stop a large improper payment. It is designed effectively.\n\n**Implementation:** the auditor inspects a current payment, $12,300 to a supplier, and finds one signature. The clerk says that the second signer has been on leave since August, and nobody was named to stand in.\n\nSo the control is well designed and not implemented. If the auditor had stopped after talking to the controller, the file would say the opposite.",
+          "followups": [
+            "What should the auditor do next?",
+            "Is this a deficiency in design or operation?",
+            "How would control risk be assessed here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.design-and-implementation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The auditor's plan for the year grows out of these two answers. If the file says that a second person checks every wire transfer, the plan treats wires as fairly safe. If nobody has done it since spring, the plan is wrong from the start, and the place where money can leave the company unchecked is the place that gets the least attention.\n\nStaff are seldom lying when they describe a control. They describe what they were taught, or what the policy says. That is why the standards do not let a conversation settle the matter, however senior the person.",
+          "followups": [
+            "Does a signed policy show implementation?",
+            "Which controls must be evaluated in this way?",
+            "How many items must the auditor inspect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.design-and-implementation.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.design-and-implementation.card-example": 1,
+        "aud-business-processes-and-walkthroughs.design-and-implementation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.walkthrough-nonissuer",
+      "hash": "08fcb0a9ca99",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-nonissuer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The standards name a destination and leave the road to the auditor. The destination is knowing whether each important control makes sense and is really being used. Following a transaction from start to finish is one road there, and often a good one. Watching a control being performed, or reading the evidence that it was, may get you there faster.\n\nOne road is closed: simply asking people. So \"not required\" is about the walk itself. It is not permission to skip the looking.",
+          "followups": [
+            "When is a walkthrough the better choice?",
+            "Which controls must be evaluated for a nonissuer?",
+            "Does a walkthrough based only on interviews count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-nonissuer.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private. For its control over journal entries, the auditor inspects the system's approval settings, reads one approved entry with its support, and watches the controller reject another that has none. No transaction was followed from beginning to end, and the requirement is met.\n\nFor sales, the auditor chooses a walkthrough. Orders pass through five departments, and the auditor wants to see each hand-off.\n\nHad the sales walk consisted of five friendly conversations and no documents, it would not have been enough. A walkthrough counts because of the inspecting and watching in it.",
+          "followups": [
+            "What would the auditor document for the journal entry control?",
+            "Why do five departments favor a walkthrough?",
+            "Is the rule different for a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-nonissuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two opposite mistakes start here. One is to treat the walk as compulsory and spend days following transactions for a control that one document and ten minutes of watching would have settled. The client pays for that.\n\nThe other is worse. The auditor hears \"not required,\" drops the walk, and puts nothing in its place but a talk with the controller. The file then lists controls that nobody has seen working. If the bank reconciliation described there has not been done since June, a cash shortage can sit undiscovered, in an area that the audit had marked as well controlled.",
+          "followups": [
+            "What evidence shows that a control is implemented?",
+            "Must this work be repeated every year?",
+            "How does it affect the risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.walkthrough-nonissuer.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-nonissuer.card-example": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-nonissuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit",
+      "hash": "c50ea41dec6c",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A taxi company might say, \"You must know every street in the city.\" It does not say how to learn them, but almost everyone ends up driving around.\n\nIn an audit that also covers a public company's internal control, the auditor must know how each important kind of transaction moves, where a serious error or fraud could slip in, and what the company does to stop it. Following real transactions is usually the best way to learn that. And someone from the audit team has to do the learning, or closely supervise whoever helps, because the opinion depends on it.",
+          "followups": [
+            "What are the objectives the auditor must meet?",
+            "Can internal auditors perform the walkthrough?",
+            "How is this different for a nonissuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company, and its auditor will give an opinion on its internal control. For online sales, a senior on the team follows a $480 order from the customer's click to the revenue line, asking at each step what could be wrong or faked.\n\nFor product returns, two of Polar's internal auditors do the legwork as direct assistance. The team plans the work with them, supervises it, and reviews what they found.\n\nIf the team had simply put internal audit's old flowchart in the file, it would have a description of the process. It would not have done the work that the standard asks for.",
+          "followups": [
+            "Which areas should the team walk personally?",
+            "What makes a fraud risk part of this work?",
+            "What happens after the controls are identified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The auditor of a public company signs an opinion on the controls themselves. Everything tested afterward depends on having chosen the right ones. A team that misreads the flow can test 40 instances of a control that sits after the point where the error gets in, find them all perfect, and tell investors that internal control is effective when it is not.\n\nThe rule on supervision has the same purpose. Judging where a fraud could be hidden takes independence and experience. Handing that to the company's own staff, with nobody watching, would let the company point out its own weak spots, or fail to.",
+          "followups": [
+            "How are controls chosen for testing?",
+            "What does direct assistance mean?",
+            "What leads to an adverse opinion on internal control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit.card-example": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-integrated-audit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.placed-in-operation",
+      "hash": "1b2306c6445c",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.placed-in-operation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can own an exercise bike three ways: still in the box, set up and in use, or ridden faithfully all year. \"Placed in operation\" is the middle one.\n\nSo the phrase says more than \"there is a policy\" and less than \"it works.\" The control is real, and people are using it now. Whether they used it properly in every month is a separate question that needs separate evidence. Current standards say \"implemented,\" which is less likely to mislead, because \"in operation\" can sound like \"operating well.\"",
+          "followups": [
+            "What evidence shows that a control is implemented?",
+            "What evidence shows that it operated all year?",
+            "Where might I still see the older phrase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.placed-in-operation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. requires a second employee to check every wire transfer. In November, the auditor inspects one wire with both names on it and watches another being checked. The control is **placed in operation**.\n\nThe auditor wants to rely on it, so it goes further and examines 25 wires from the whole year. Three, all from April, have no second name.\n\nBoth conclusions stand. The control exists and is in use, and it did not operate consistently. One wire in November could never have revealed what happened in April.",
+          "followups": [
+            "Can the auditor still rely on this control?",
+            "What should the auditor ask about April?",
+            "Is this a deficiency in operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.placed-in-operation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A phrase in a file gets read by people who did not write it. \"Control placed in operation\" sounds like a seal of approval, and someone planning the receivables work may take it as permission to test less.\n\nWhat was seen may be a single item on one day. If the reviews stopped from February to May because a job was vacant, customers' overdue balances went unexamined for four months, and less testing means that nobody finds out. The bad debts stay in receivables, and a lender counts them as money coming in. Reading the phrase for exactly what it says keeps the testing where it was.",
+          "followups": [
+            "What level is control risk at after this work?",
+            "Is inquiry ever enough to conclude this?",
+            "How does a design problem differ from this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.placed-in-operation.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.placed-in-operation.card-example": 1,
+        "aud-business-processes-and-walkthroughs.placed-in-operation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.walkthrough-starting-point",
+      "hash": "b110e04323ee",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-starting-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start where the event happened in the world, not where the bookkeeping picks it up. A customer decided to buy something. That order is the beginning, and everything after it is the company's handling of it.\n\nIf you begin at the ledger and walk backward, you can only ever meet transactions that got there. You would never see the point where an order can be lost, changed, or invented. And you keep going past the ledger for a similar reason: a correct entry can still end up on the wrong line, or be left out of a note.",
+          "followups": [
+            "What is the source document for a purchase?",
+            "Can the auditor pick the sale from the ledger?",
+            "How does the trial balance fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-starting-point.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., the auditor picks a sale from the sales journal and then goes back to its beginning: a customer's phone order on April 9 for $8,600. From there, the walk runs forward through credit, shipping, billing, the ledger, and the trial balance to net sales and the revenue note.\n\nAt the very first stop, the auditor learns that phone orders are written on a pad and typed in at the end of the day. Two slips from April 9 were never typed in.\n\nStarting from the ledger, the auditor would have seen one order handled well and never heard of the pad.",
+          "followups": [
+            "What should Koala do about the pad?",
+            "Which assertion do the two slips concern?",
+            "What does the auditor check in the revenue note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.walkthrough-starting-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What is missing from the ledger cannot be found in the ledger. Beginning at the far end hides precisely the weakness that lets orders, returns, or purchases go unrecorded, and the auditor concludes that the process is complete because every entry examined was there.\n\nStopping too soon has its own cost. A sale may post to the right account, and that account may then be grouped under other income, or be left out of the table of sales by region. The ledger is right, the page that investors read is wrong, and the walk ended one step before the error.",
+          "followups": [
+            "Which hand-offs come before the ledger?",
+            "How are accounts mapped to the statements?",
+            "Does direction matter in substantive tests too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.walkthrough-starting-point.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-starting-point.card-example": 1,
+        "aud-business-processes-and-walkthroughs.walkthrough-starting-point.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.probing-questions",
+      "hash": "b050964ad4a3",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask a waiter to describe a normal evening, and you hear how things go when they go well. Ask what happens when the kitchen runs out of something, and you learn how the place is really run.\n\nThe one transaction that the auditor follows is usually an easy one, and it slides through. Questions such as \"What if these do not match?\" or \"Who does this when you are away?\" reach the evenings that go badly. They also bring up things that the easy transaction never shows, like a different kind of order that takes another path.",
+          "followups": [
+            "What are good probing questions to ask?",
+            "Who should the auditor ask?",
+            "Do the answers need to be corroborated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor follows one delivery across the receiving dock. The count matches the order, and it takes three minutes. Then the auditor asks:\n\n\"What do you do if there are more boxes than ordered?\"\n\"We keep them, and tell purchasing when we get a chance.\"\n\n\"What else comes through this door?\"\n\"Customer returns, mostly on Fridays.\"\n\nThe delivery itself had shown nothing wrong. Two questions turned up extra goods that nobody records promptly, and a whole type of transaction that was not on the auditor's flowchart.",
+          "followups": [
+            "Which assertion do the extra boxes affect?",
+            "Does the auditor now need to walk a return?",
+            "What would a well-designed procedure say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Errors and fraud live in the exceptions: the invoice that did not match, the file that failed, the two weeks when the reviewer was on vacation. A walk with no questions passes over all of it and leaves the auditor with a neat file and a false sense of order.\n\n\"Who does this when you are away?\" may bring the answer \"Nobody, I catch up.\" That is a gap of two weeks in August, when payments went out unreviewed. The person asked was never hiding it. The question was simply not put to them, and the company's money was exposed the whole time.",
+          "followups": [
+            "How do these answers show a design deficiency?",
+            "What if two employees give different answers?",
+            "Where in the process should these questions be asked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.probing-questions.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.probing-questions.card-example": 1,
+        "aud-business-processes-and-walkthroughs.probing-questions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.corroborating-an-automated-control",
+      "hash": "291d9ac0333a",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To find out if a door is locked, you try the handle. You could ask the owner, or read the leaflet that came with the lock, but the handle settles it.\n\nA block built into a system can be tested in the same direct way. Somebody enters the kind of order that ought to be refused, and the auditor watches what the system does. If it stops the order, the block is there. The same thinking applies at other checkpoints, with other tools: look at the signed form, watch the count, or redo the comparison yourself.",
+          "followups": [
+            "Does one attempt show that it works all year?",
+            "Who should enter the test order?",
+            "How would the auditor check a manual control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer of Cub Co. has a credit limit of $20,000 and owes $17,500. While the auditor watches, a clerk enters an order for $4,000:\n\n$17,500 + $4,000 = $21,500\n\nThat is over the limit, and the system puts the order on hold. The auditor then asks the clerk to enter one for $2,000, which brings the total to $19,500, and it goes through. The block works on the right side of the line and leaves good orders alone. Both test orders are canceled.\n\nThe auditor also asks the clerk to try releasing the held order. The system refuses, since only the credit manager can.",
+          "followups": [
+            "Why test an order below the limit too?",
+            "What if established customers are never checked?",
+            "Who can change the credit limit itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A screen with a field called \"credit limit\" looks like a control. It may only show a warning that clerks click away, or it may have been switched off for large customers two years ago. The credit manager may honestly not know.\n\nTrying it takes two minutes and settles the question. Take the description on faith, and the auditor assumes that customers who cannot pay are being stopped. Meanwhile, the company ships them goods, receivables grow, and the losses show up long after a lender has relied on the balance. Seeing the hold work also says something only about today, which is why access and program changes come next.",
+          "followups": [
+            "Which general IT controls support the credit hold?",
+            "What if the system only gives a warning?",
+            "Which assertion does the credit hold address?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-example": 1,
+        "aud-business-processes-and-walkthroughs.corroborating-an-automated-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer",
+      "hash": "cf263550c6be",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Watch a thermostat switch the heating on at the set temperature, and make sure that nobody can tamper with it. You can fairly say that it did the same all winter. Watch a neighbor water your plants once, and you know nothing about the other weeks.\n\nSoftware is the thermostat. It repeats itself exactly unless someone alters it, and the general IT controls are what show that nobody did. A person is the neighbor: careful one week, on vacation the next. So one look can count for the year only in the first case, and only if it was a proper test.",
+          "followups": [
+            "What makes a procedure a proper test of controls?",
+            "What if general IT controls were not tested?",
+            "How would the auditor test a manual control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private. During its walkthrough on October 8, the auditor sees two controls.\n\nThe system refuses to post an entry dated in a month that has been closed. The auditor inspects the setting and watches the refusal, and the general IT controls have been tested and work. That can serve as the test of operation for the **whole year**.\n\nA supervisor also reviews the week's price changes and initials the list. The auditor watches one review. That shows that the review is designed well and in use, **nothing more**. To rely on it, the auditor picks a sample of weeks from January to December.",
+          "followups": [
+            "What if the setting had been changed in June?",
+            "How many weeks would the auditor sample?",
+            "Would the answer differ for a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Relying on a control lets the auditor do less direct testing, so the reliance has to be earned. If one review seen in October is taken as proof for the year, the reduction in testing rests on 1 week out of 52.\n\nSuppose the supervisor was away in March and nobody reviewed the price changes. Customers were billed at old prices for a month, sales are understated, and the auditor who might have found it had already cut the sample of invoices. The one-look allowance for automated controls saves real work, but without sound general IT controls it is the same mistake in a more modern form.",
+          "followups": [
+            "What are general IT controls?",
+            "How does this change assessed control risk?",
+            "What does a walkthrough show about design?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer.card-example": 1,
+        "aud-business-processes-and-walkthroughs.operating-effectiveness-nonissuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer",
+      "hash": "f966582694ef",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The PCAOB's rule turns on how much is at stake. If a control guards against something unlikely or minor, the auditor needs less evidence that it works, and a careful walkthrough may supply enough. If it guards against something serious, one transaction will not do.\n\n\"Might\" is an honest word here. It depends on what the auditor really did during the walk. Talking would not be enough, while inspecting and redoing the control could be. The AICPA draws its line elsewhere: it asks whether a machine or a person performs the control, not how risky it is.",
+          "followups": [
+            "What makes a control lower risk?",
+            "Can a manual control qualify under PCAOB standards?",
+            "What does the AICPA require for automated controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. In one walkthrough, the auditor inspects and reperforms a simple manual check on office supply purchases, which are small, routine, and free of past errors. Under PCAOB standards, that may be enough evidence that the check operates.\n\nThe auditor also walks through the CFO's review of unusual sales contracts. A mistake there could be large, and the review takes judgment. Whatever the walkthrough showed, the auditor tests more of those reviews.\n\nKodiak Co. is private and has the same check on office supplies. There, seeing it once would not count, because a person performs it.",
+          "followups": [
+            "What would make the supplies check higher risk?",
+            "How many contract reviews would the auditor test?",
+            "Why do the two sets of standards differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many firms audit both kinds of companies, and habits travel. Carry the PCAOB's allowance to a private client, and the auditor ends up relying on a manual control seen once, with no support under the standards that apply.\n\nOn the public side, the danger is stretching the words \"lower risk.\" Call the revenue review lower risk because the budget is tight, and an opinion on internal control goes out to thousands of shareholders on the strength of one transaction. If revenue turns out to be misstated, the file will show how little was behind the word \"effective.\"",
+          "followups": [
+            "Does prior-year experience affect a control's risk?",
+            "What evidence is needed for higher-risk controls?",
+            "Which walkthrough procedures give the most evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer.card-example": 1,
+        "aud-business-processes-and-walkthroughs.operating-effectiveness-issuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.midyear-system-change",
+      "hash": "9732519319c6",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.midyear-system-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A photo of your kitchen today does not show how you cooked before the remodel. If someone wants to know about the whole year's meals, they need to hear about the old kitchen too.\n\nThe yearly statements include every sale since January, and the first eight months of them went through the old system, with its own steps and its own checks. A sale from November can teach the auditor nothing about those. There is a third thing to look at as well: the weekend when everything was carried from one system to the other, since things get lost in a move.",
+          "followups": [
+            "How can the auditor study a retired system?",
+            "What controls apply to the changeover?",
+            "Does a new system raise the risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.midyear-system-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. replaces its purchasing system on June 1. The auditor walks an August purchase through the new one and is satisfied. It then does two more things:\n\n- It asks how the **old system** worked, and inspects a February purchase and the evidence of its controls.\n- It inspects the reconciliation from **June 1**, which shows 1,960 open vendor invoices totaling $2,300,000 in both systems.\n\nThe February purchase brings a surprise. The old system let clerks pay invoices with no record that the goods had arrived. So the auditor plans more direct testing of payments from January to May.",
+          "followups": [
+            "What would the extra testing of payments involve?",
+            "What if the June 1 totals had not agreed?",
+            "Can the auditor rely on controls for June onward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.midyear-system-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With a change on September 1, two thirds of the year ran on a system that the auditor has not looked at. The file says \"sales process well controlled,\" and for January to August nobody knows.\n\nCompanies often replace a system because it was causing trouble, so the unexamined months may be the worst ones. Suppose the old system sometimes failed to bill a shipment. Those sales are still missing in December, the new system has no way of knowing about them, and the owners are looking at revenue that is too low. A single walk dated in November gives no hint that anything came before.",
+          "followups": [
+            "How would the auditor find unbilled shipments from spring?",
+            "Who should approve the changeover results?",
+            "What if records from the old system are gone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.midyear-system-change.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.midyear-system-change.card-example": 1,
+        "aud-business-processes-and-walkthroughs.midyear-system-change.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.conversion-controls",
+      "hash": "774942bac970",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.conversion-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Moving house, you would count the boxes leaving and arriving, check that the contents survived, deal with whatever broke, and ask someone who did not do the packing to look around before you hand back the old keys.\n\nMoving a company's records calls for the same four steps. Compare the counts and totals. Compare the balances. Sort out the records that the new system refused. And let a person with no stake in the project say that it is finished, while the old system is still there to check against.",
+          "followups": [
+            "What is a control total?",
+            "Why must the approver be independent of the project?",
+            "Which records are usually converted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.conversion-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. moves its receivables to a new system.\n\n| | Old system | New system |\n|---|---:|---:|\n| Open invoices | 3,100 | 3,088 |\n| Total | $5,400,000 | $5,376,000 |\n\nTwelve invoices, $24,000 in all, did not make it. The exception report from the data load lists them: their customer codes were too long for the new field. Staff enter the twelve, and both lines now agree. The director of finance, who had no part in the project, reviews the comparison and signs. Only then is the old system switched off.",
+          "followups": [
+            "What if the counts agreed but the dollars did not?",
+            "What would the auditor inspect afterward?",
+            "Could the new system hold duplicates and still agree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.conversion-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An invoice lost in the move is an invoice nobody will ever chase. The customer is not going to mention it, the new system has never heard of it, and the company has quietly given away $24,000. Any error here becomes the starting balance for everything that follows.\n\nA project team under a deadline has every reason to call a small difference \"timing\" and go live on Monday. That is why someone outside the team approves the result. Once the old system is gone, the comparison can no longer be made, and the auditor who arrives in January has nothing to hold the new balances against.",
+          "followups": [
+            "How long should the old system be kept?",
+            "Which assertions does a bad conversion threaten?",
+            "Can the auditor test the conversion after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.conversion-controls.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.conversion-controls.card-example": 1,
+        "aud-business-processes-and-walkthroughs.conversion-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.where-misstatements-arise",
+      "hash": "814905671916",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.where-misstatements-arise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A message gets garbled when someone writes it down, edits it, passes it along, or sums it up for somebody else. While it lies in a drawer, nothing happens to it.\n\nNumbers behave the same way. A figure goes wrong when it is first typed, when it is altered, when it travels from one system to another, or when many are added into one. That gives the auditor a short list of places to stand. At each one the question is \"How could this go wrong here?\", and then \"What would that do to the statements?\"",
+          "followups": [
+            "What are assertions?",
+            "Which of the four points is most often overlooked?",
+            "How does this help choose controls to evaluate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.where-misstatements-arise.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s payroll has one of each:\n\n- **Created:** a clerk types 83 hours for someone who worked 38. Wages are too high (accuracy).\n- **Changed:** someone edits a pay rate from $24 to $42. Also accuracy.\n- **Moved:** the hours are uploaded to the payroll provider, and the last page of the file is missing. Some wages are left out (completeness).\n- **Summarized:** department totals are combined for the ledger, and one department is skipped (completeness).\n\nBetween those moments, while the hours sit in the timekeeping system, there is nothing for the auditor to worry about. The four moments are where Cub needs controls.",
+          "followups": [
+            "Which control would catch the 83 hours?",
+            "What would protect the upload?",
+            "Who should be able to edit pay rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.where-misstatements-arise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Worrying about everything is the same as worrying about nothing. This rule turns \"Could sales be wrong?\" into a handful of particular spots, each of which either has a guard or does not.\n\nCompanies tend to put their guards where the data comes in. A business may check every invoice three ways and then have one person type the monthly total into the ledger by hand, where $510,000 becomes $150,000. If the auditor follows the crowd of controls and not the points of risk, that last keystroke goes unexamined, and the income statement is off by $360,000.",
+          "followups": [
+            "What control would catch the mistyped total?",
+            "How is each point tied to an assertion?",
+            "Does this apply to disclosures as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.where-misstatements-arise.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.where-misstatements-arise.card-example": 1,
+        "aud-business-processes-and-walkthroughs.where-misstatements-arise.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.wcgw-assertions",
+      "hash": "ef37343f44e3",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.wcgw-assertions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each error breaks a different promise that the statements make. \"Everything listed here really happened, and it was ours\" is broken when someone buys something that the company never agreed to buy. \"Nothing is missing\" is broken when goods arrive and no one writes it down. \"Everything is on the right shelf\" is broken when a repair is filed as equipment.\n\nSo ask what is wrong with the record. It should not be there: occurrence. It should be there and is not: completeness. It is there, in the wrong place: classification. It is there, in the wrong year: cutoff.",
+          "followups": [
+            "When is accuracy the assertion affected?",
+            "Why does unauthorized buying affect occurrence?",
+            "Which assertion covers a wrong price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.wcgw-assertions.card-example.v1",
+          "preset": "card-example",
+          "text": "Four things happened at Koala Co. in the last quarter:\n\n- An employee ordered a $2,000 television for home on the company's account. **Occurrence:** it was not Koala's purchase.\n- A $9,000 pallet arrived on December 12, and nobody recorded it. **Completeness.**\n- A $6,000 roof repair was recorded as equipment. **Classification.**\n- Supplies received on December 30 were booked in January. **Cutoff.**\n\nThe last two were recorded, at the right amounts. That is what separates them from the pallet. One is in the wrong account, and the other is in the wrong year.",
+          "followups": [
+            "What control would stop the television purchase?",
+            "What is the effect of the roof repair on income?",
+            "How would the auditor find the missing pallet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.wcgw-assertions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides which way the auditor walks. To find purchases that were never recorded, the auditor starts from the receiving records and looks for the entries. Starting from the entries would be hopeless, because the missing ones are not there. To find purchases that should not be there, the direction is reversed.\n\nMislabel the risk, and the test runs the wrong way and finds nothing, which looks just like good news. Payables of $80,000 stay off the books, the company appears to owe less than it does, and a supplier or a lender extends credit on that basis.",
+          "followups": [
+            "Which control addresses goods received but not recorded?",
+            "How does a wrong period differ from a missing entry?",
+            "What are the assertions about account balances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.wcgw-assertions.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.wcgw-assertions.card-example": 1,
+        "aud-business-processes-and-walkthroughs.wcgw-assertions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.purchasing-errors",
+      "hash": "ecb15ba7b311",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.purchasing-errors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In the first group, the books say too much, or the wrong amount. A bill was entered twice, or for something that never came, or at a price nobody agreed to. Something is recorded that did not happen, or did not happen that way.\n\nIn the second, the books say too little. The goods are on your shelf and the bill is in the mail. You owe the money from the day the goods became yours, whether or not anyone has asked for it yet. If month-end comes and nobody records it, part of what you owe is missing.",
+          "followups": [
+            "How does a three-way match prevent the first group?",
+            "What report supports the month-end accrual?",
+            "Does a missing accrual affect cutoff too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.purchasing-errors.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has one of each in December.\n\nA vendor's invoice for $14,000 is entered twice, once as INV-88 and once as INV88, and paid both times. Purchases are $14,000 too high (**occurrence**), and Panda is out the cash until the vendor returns it.\n\nOn December 30, $22,000 of parts arrive. The invoice comes on January 9, and nothing is recorded at year-end (**completeness**). The missing entry:\n\n```journal\nDr. Inventory[a] 22,000\nCr. Accounts payable[l] 22,000\n```\n\nA check for duplicate invoice numbers missed the first, because the two numbers were typed differently.",
+          "followups": [
+            "How could the duplicate check be improved?",
+            "What if the parts were still in transit?",
+            "How would the auditor search for unrecorded payables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.purchasing-errors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two errors pull in opposite directions, so they can hide each other. Purchases overstated by $50,000 of duplicates and understated by $48,000 of unrecorded receipts come out looking about normal, and a comparison with last year raises no flag.\n\nEach still has a victim. The duplicates are the company's own money, sitting with a vendor who may not mention it. The missing payables make the company look as though it owes less than it does. If its loan requires a certain ratio of current assets to current liabilities, the bank may be told that the test was met when it was not.",
+          "followups": [
+            "Why do unrecorded payables improve the current ratio?",
+            "What tests find duplicate payments?",
+            "Which error is an auditor more likely to miss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.purchasing-errors.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.purchasing-errors.card-example": 1,
+        "aud-business-processes-and-walkthroughs.purchasing-errors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.incomplete-receipts-data",
+      "hash": "96656b6db59b",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A guest book tells you who came to the party only if everyone signed it. If three people walked past, they are missing from the book, from the list you make out of the book, and from the thank-you notes you send from the list.\n\nA company's reports are built from its records in the same way. If some deliveries were never logged, the report of goods received but not yet billed leaves them out, and so does any accrual made from it. Checking the accrual against the report proves nothing, since both have the same hole.",
+          "followups": [
+            "What is a received-not-invoiced report?",
+            "How can the auditor test that a report is complete?",
+            "What control ensures that receipts are recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-example.v1",
+          "preset": "card-example",
+          "text": "In the December rush, Cub Co.'s dock workers forget to scan three deliveries worth $31,000. The received-not-invoiced report shows $120,000. The true figure is:\n\n$120,000 + $31,000 = $151,000\n\nCub accrues $120,000. If the auditor tests the accrual by agreeing it to the report, everything ties, and payables are still $31,000 too low.\n\nTo find the three deliveries, the auditor has to use something that does not come from the dock's scans, such as vendors' invoices that arrive in January and show December delivery dates.",
+          "followups": [
+            "What else might reveal the three deliveries?",
+            "Would a physical inventory count help?",
+            "What should Cub change at the dock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two figures that agree are persuasive, and here they agree because they came from the same faulty source. Taking comfort from the match amounts to checking the company's list against itself.\n\nThe harm goes past one accrual. Managers use the report to plan cash, so they are surprised by bills they did not expect. The auditor's search for unrecorded liabilities, if it starts from the same report, is blind to the very thing it is looking for. Lenders see a company that owes less than it does. The question to ask before using any report is what would have to go right for it to be complete.",
+          "followups": [
+            "What is information produced by the entity?",
+            "Which reports depend on the vendor master file?",
+            "How do IT controls affect a report's reliability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-example": 1,
+        "aud-business-processes-and-walkthroughs.incomplete-receipts-data.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.nonroutine-transactions",
+      "hash": "7a90cab6d71d",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonroutine-transactions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company's daily machinery is built for daily things. It handles ten thousand sales without much thought. Then, once in five years, it sells its headquarters, and there is no machinery for that.\n\nSo a few people work it out by hand. They may never have done it before. The accounting is harder than usual, the amount is large, and the bosses have a view on how it should look. Each of those makes a mistake, or a nudge, more likely. And because it happens so rarely, nobody has built and practiced a good check for it.",
+          "followups": [
+            "Which control should the auditor evaluate instead?",
+            "Are nonroutine transactions significant risks?",
+            "How does the auditor learn that one occurred?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonroutine-transactions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. records 12,000 ordinary purchases a year, each with an order, a receipt, and a match. This year it also buys a small competitor for $5,000,000, its first acquisition in ten years.\n\nThe acquisition never meets the purchasing controls. The CFO picks the values for the customer list and the brand, an accountant works out the goodwill in a spreadsheet, and the entry is posted by hand.\n\nThe auditor therefore asks four things about this one transaction: how it came to accounting's attention, who decided the treatment, how the entry was prepared, and who reviewed it.",
+          "followups": [
+            "Who would be a suitable reviewer here?",
+            "Which parts of this entry are estimates?",
+            "What documents would the auditor inspect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonroutine-transactions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One such entry can outweigh thousands of ordinary ones. If a $5,000,000 gain on a building is recorded as sales, revenue seems to have jumped, and investors pay for growth in a business that did not grow.\n\nRoutine errors also tend to expose themselves, because they repeat until somebody complains. A one-time error happens once, and there is no second instance to make anyone wonder. An auditor who spends the whole budget on the well-guarded routine flow can finish with excellent results there and never open the file that held the largest mistake of the year.",
+          "followups": [
+            "Why are routine controls no help here?",
+            "What role does management intervention play?",
+            "What are more examples of nonroutine transactions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.nonroutine-transactions.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.nonroutine-transactions.card-example": 1,
+        "aud-business-processes-and-walkthroughs.nonroutine-transactions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.nonroutine-controls",
+      "hash": "1ad63e9f583b",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonroutine-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The sales system knows how to check an order for forty chairs. Nobody orders a building through it, and no one will scan a building out of the warehouse. All those good checks are guarding a door that this transaction never uses.\n\nWhat is left is a person: someone who reads the contract, looks at the entry that is about to be posted, and says whether it is right. It has to be someone who understands this kind of accounting and who does not have to please the person who wrote the entry. If that person was not there, there was no control at all.",
+          "followups": [
+            "What evidence should the review leave?",
+            "What if the CFO prepared the entry?",
+            "Is this part of the financial close process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonroutine-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells an old warehouse for $3,000,000. It cost $2,500,000, with $700,000 of depreciation taken so far. An accountant proposes to record the whole $3,000,000 as sales.\n\nThe CFO reads the agreement and the draft and sends it back. The corrected entry:\n\n```journal\nDr. Cash[a] 3,000,000\nDr. Accumulated depreciation[ca] 700,000\nCr. Building[a] 2,500,000\nCr. Gain on sale of building[g] 1,200,000\n```\n\nThat review is the control the auditor evaluates. It inspects the CFO's notes on the draft and asks what the CFO compared with the agreement. Tests of Bear's ordinary sales say nothing about it.",
+          "followups": [
+            "How was the gain of $1,200,000 computed?",
+            "Why is the CFO a suitable reviewer here?",
+            "What if there were no notes on the draft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.nonroutine-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Sales controls tested, no exceptions\" can be true and still leave the largest entry of the year unguarded. If the auditor assumes that those tests cover the building, a multimillion-dollar mistake in how it was recorded goes unquestioned. Operating profit looks strong, bonuses may be paid on it, and next year it vanishes.\n\nIt also matters who did the review. An accountant who works for the person hoping for a larger gain is unlikely to object. A signature from someone who did not understand the contract is no better than none. The auditor has to judge the reviewer along with the review.",
+          "followups": [
+            "What makes a reviewer independent enough?",
+            "Would the auditor also test the entry directly?",
+            "Which other one-time events need this kind of review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.nonroutine-controls.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.nonroutine-controls.card-example": 1,
+        "aud-business-processes-and-walkthroughs.nonroutine-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-business-processes-and-walkthroughs.unreviewed-override",
+      "hash": "13b5c43f717f",
+      "answers": [
+        {
+          "id": "aud-business-processes-and-walkthroughs.unreviewed-override.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company built a good gate and gave the key to the person whose work the gate is there to check. Then nobody looks at how often the key is used.\n\nThe system still compares every bill with the order and the delivery, and still stops the ones that do not fit. But a stop means little if the same clerk can wave the bill through a moment later. In effect, the clerk decides, and the computer only offers an opinion. Exceptions will always need a way through. The fix is to have someone senior open the gate, and someone else read the list of openings.",
+          "followups": [
+            "What should an override report show?",
+            "Is this a design or an operating deficiency?",
+            "Can the auditor still rely on the match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.unreviewed-override.card-example.v1",
+          "preset": "card-example",
+          "text": "In one year, Kodiak Co.'s system blocks 240 vendor invoices. A payables clerk releases 190 of them, most with the reason \"OK.\"\n\nOne is for 100 desks at $115, or $11,500. The receiving record shows 60. Kodiak paid for 40 desks that never came:\n\n40 × $115 = $4,600\n\nNobody asked, because nobody sees the releases. Under a sound design, only a supervisor could release a blocked invoice, and the controller would get a weekly list with the reasons. The clerk may have been careless and not dishonest. The design is deficient either way.",
+          "followups": [
+            "How would the auditor test the other 189 releases?",
+            "Which assertions does the desk invoice affect?",
+            "What if the supervisor also pays invoices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-business-processes-and-walkthroughs.unreviewed-override.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word \"matched\" on a payment is supposed to mean something. Once a clerk can release anything, it may mean only that the clerk was busy. An auditor who relies on the automatic match, having seen it block a bad invoice, is relying on a control that ends one click later.\n\nWhat gets through is money: goods paid for and never delivered, prices above the contract, the same bill twice, or a friendly supplier's invention. Purchases are overstated, and the cash may be hard to recover. Asking \"Who can override this, and who looks?\" is how the auditor finds out what the match is really worth.",
+          "followups": [
+            "What does this do to the company's payables data?",
+            "How does the auditor respond to this deficiency?",
+            "Is an unreviewed override a fraud risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-business-processes-and-walkthroughs.unreviewed-override.card-plain": 1,
+        "aud-business-processes-and-walkthroughs.unreviewed-override.card-example": 1,
+        "aud-business-processes-and-walkthroughs.unreviewed-override.card-matters": 1
+      }
+    }
+  ]
+}

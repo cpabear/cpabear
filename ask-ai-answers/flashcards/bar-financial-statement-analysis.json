@@ -1,0 +1,1603 @@
+{
+  "chapter": "bar-financial-statement-analysis",
+  "cards": [
+    {
+      "question": "bar-financial-statement-analysis.horizontal-vs-vertical",
+      "hash": "6b9f790870b2",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Lay two years of an income statement side by side. Read **across** a row and you see how one item moved: rent went up 20%. That is horizontal analysis. Read **down** a single year's column and you see how the whole is divided: rent takes 8 cents of every sales dollar. That is vertical analysis.\n\nOne follows a single item through time. The other takes a snapshot of everything at once. Each is blind to something: across alone, you learn that costs rose but not whether sales rose with them. Down alone, you learn that costs take 60% but not whether that is getting better. Analysts often do both.",
+          "followups": [
+            "Which base does each statement use in vertical analysis?",
+            "How do I compute a percentage change?",
+            "When is a trend index better than yearly percentages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s revenue went from $200,000 to $250,000, and its operating expenses from $50,000 to $60,000.\n\n**Horizontal:** revenue grew $50,000 ÷ $200,000 = 25%, and operating expenses grew $10,000 ÷ $50,000 = 20%.\n\n**Vertical:** operating expenses were $50,000 ÷ $200,000 = 25% of revenue in Year 1 and $60,000 ÷ $250,000 = 24% in Year 2.\n\nThe first view says Koala is spending more. The second says that spending takes a smaller bite of each sales dollar. Both are true, and together they tell you the increase came with growth, not waste.",
+          "followups": [
+            "What would the same comparison show for cost of goods sold?",
+            "How would I compare Koala with a larger competitor?",
+            "Can vertical analysis be used on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using only one of them leads to bad calls. A manager who sees that shipping costs jumped 30% may order cuts, when sales grew 40% and shipping has actually become cheaper per dollar sold.\n\nThe opposite mistake is quieter. A lender sees costs holding steady at 60% of revenue and is reassured, without noticing that revenue and costs have both shrunk by a third and the dollars left to repay the loan have shrunk with them. The percentage of the whole looks healthy while the business gets smaller. Reading across would have shown it at once.",
+          "followups": [
+            "How large must a change be to deserve an explanation?",
+            "What does a slowing growth rate suggest?",
+            "Which ratios show whether a loan can be repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain": 1,
+        "bar-financial-statement-analysis.horizontal-vs-vertical.card-example": 1,
+        "bar-financial-statement-analysis.horizontal-vs-vertical.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.trend-index-vs-growth",
+      "hash": "6d4d7f89237e",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.trend-index-vs-growth.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These two numbers look back at different years. The index always compares with the starting year, so 132 says sales are 32% above where they began. The growth rate compares with last year only, so 10% says sales are a tenth higher than they were twelve months ago.\n\nIt is like measuring a child against the mark made on the door at age five, and then against last birthday's mark. The child grew the same inches either way. Here the same $60,000 increase is 12% of Year 1's $500,000 but only 10% of Year 2's larger $600,000.",
+          "followups": [
+            "Which year should I choose as the base?",
+            "What if the base year was a loss?",
+            "What does an index below 100 mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.trend-index-vs-growth.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 2 index.** Compare with the base year: $600,000 ÷ $500,000 × 100 = 120.\n2. **Year 3 index.** Same base, not the prior year: $660,000 ÷ $500,000 × 100 = **132**. Sales are 32% above Year 1.\n3. **Year 3 dollar change.** Growth looks at one year only: $660,000 - $600,000 = $60,000.\n4. **Year 3 growth rate.** Divide by the prior year: $60,000 ÷ $600,000 = **10%**.\n\nYou can check one against the other: 132 ÷ 120 = 1.10, which is 10% growth.\n\nThe usual slip is to subtract the indexes, 132 - 120, and call the result 12% growth. Those are 12 points of the base year.",
+          "followups": [
+            "Why was Year 2's change readable directly as 20% growth?",
+            "What would Year 4's index be with 5% growth?",
+            "Can I index expenses to the same base year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.trend-index-vs-growth.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The longer the series runs, the more misleading the points become. Suppose revenue has tripled since the base year and the index moves from 300 to 315. Fifteen points sounds like strong growth, but the year's growth was only 15 ÷ 300 = 5%.\n\nA sales director who reports the points as a percentage tells the board that growth is holding up when it is fading. A buyer who builds that rate into a forecast pays too much for the company. The index is excellent for comparing lines over many years, and wrong for quoting a single year's growth.",
+          "followups": [
+            "When does an index change read directly as a percentage?",
+            "How do indexes help compare revenue with costs?",
+            "What might cause growth to slow from year to year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.trend-index-vs-growth.card-plain": 1,
+        "bar-financial-statement-analysis.trend-index-vs-growth.card-steps": 1,
+        "bar-financial-statement-analysis.trend-index-vs-growth.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.indexes-and-gross-margin",
+      "hash": "069e467163ba",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.indexes-and-gross-margin.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both lines started at 100 in the base year. Since then, sales are up 25%, while the cost of the goods sold is up 40%. When what you pay for goods climbs faster than what customers pay you, less of each sales dollar is left over.\n\nBe careful about what this does not say. It does not tell you the margin itself, only the direction it moved. And gross profit in dollars may still have grown, because the company is selling more. What shrank is the **share** of each sale that it keeps.",
+          "followups": [
+            "What would equal indexes say about the margin?",
+            "How do I find the actual margin percentages?",
+            "What could make costs grow faster than sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.indexes-and-gross-margin.card-example.v1",
+          "preset": "card-example",
+          "text": "In the base year, Panda Industries had revenue of $400,000 and cost of goods sold of $240,000. By Year 4, its indexes are 150 for revenue and 160 for cost of goods sold.\n\n- Year 4 revenue: $400,000 × 1.50 = $600,000\n- Year 4 cost of goods sold: $240,000 × 1.60 = $384,000\n\nGross margin was $160,000 ÷ $400,000 = 40% in the base year. Now it is $216,000 ÷ $600,000 = **36%**. Panda earns $56,000 more gross profit than it did, yet keeps 4 cents less of every sales dollar. The cost index sitting above the revenue index gave that away without any computation.",
+          "followups": [
+            "What if the cost index had been 145 instead?",
+            "Could operating margin still have improved?",
+            "Does LIFO or FIFO affect this comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.indexes-and-gross-margin.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who sees sales up 25% may feel ready to open another location. The cost index of 140 says that suppliers have raised prices, or the company has been discounting, and customers are not covering the difference.\n\nIf that continues, each new sale adds less profit until growth pays for almost nothing, while rent and salaries for the expansion still come due. Spotting the gap early gives the owner a choice: raise prices, renegotiate with suppliers, or drop the weakest products. Spotted late, it is the lender who raises the subject.",
+          "followups": [
+            "Which products should an analyst look at first?",
+            "How does a falling gross margin affect return on equity?",
+            "What does a steady gross margin with falling profit mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.indexes-and-gross-margin.card-plain": 1,
+        "bar-financial-statement-analysis.indexes-and-gross-margin.card-example": 1,
+        "bar-financial-statement-analysis.indexes-and-gross-margin.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.common-size-bases",
+      "hash": "930e4c4c816b",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.common-size-bases.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Dividing every line by one number puts companies of any size on the same scale, much like quoting prices per pound. The only question is which number to divide by, and it is the one the rest of the statement is measured against.\n\nOn an income statement, sales come in first and everything else is paid out of them, so each line is a share of **net revenue**. On a balance sheet, the pieces add up to **total assets**. Liabilities and equity add up to that same total, so they use it too: 60% liabilities means that creditors financed 60% of everything the company has.",
+          "followups": [
+            "Why net revenue rather than gross revenue?",
+            "What does 40% equity on a common-size balance sheet mean?",
+            "How do I compare common-size statements across years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.common-size-bases.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. spends $1,000,000 on operating expenses and has revenue of $5,000,000. Cub Co. spends $100,000 on revenue of $400,000.\n\n- Bear: $1,000,000 ÷ $5,000,000 = 20% of revenue\n- Cub: $100,000 ÷ $400,000 = 25% of revenue\n\nBear spends ten times as much and is still the leaner company.\n\nFor the balance sheet, the base changes. Cub holds inventory of $90,000 and total assets of $300,000, so inventory is $90,000 ÷ $300,000 = **30% of total assets**. Dividing it by revenue would give a number that fits nowhere on a common-size balance sheet.",
+          "followups": [
+            "What might explain Cub's higher operating expense percentage?",
+            "Is lower spending always a good sign?",
+            "What would vertical analysis show for Cub's gross profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.common-size-bases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the industry table says that inventory is normally 30% of total assets. An analyst who divides by revenue instead gets 18% and reports that the company is short of stock. The purchasing manager orders more, and cash gets buried in goods nobody needed. The company was at 30% all along.\n\nRaw dollars mislead too. A national chain always spends more than a local shop, so comparing amounts only tells you who is bigger. A buyer choosing between the two needs to know who keeps more of each sales dollar, and only percentages of a shared base answer that.",
+          "followups": [
+            "Where do industry averages come from?",
+            "What are the limits of comparing with an industry average?",
+            "How does common-size analysis differ from ratio analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.common-size-bases.card-plain": 1,
+        "bar-financial-statement-analysis.common-size-bases.card-example": 1,
+        "bar-financial-statement-analysis.common-size-bases.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.current-and-quick-ratios",
+      "hash": "aa8dde4af0f4",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both ratios ask the same thing: if the bills due within a year landed today, how much does the company have to pay them with? They differ in how strict they are.\n\nThe current ratio counts everything expected to be turned into cash or used up within a year. The quick ratio counts only what is already cash or one step away. Inventory still has to be sold and then collected, and a prepaid item, such as insurance, never becomes cash at all.\n\nSo this company has $2.00 of current assets for each $1.00 it owes, but only 94 cents of it is quick. It is counting on selling some inventory to pay its bills.",
+          "followups": [
+            "What does the cash ratio leave out?",
+            "Is a quick ratio below 1.0 always a problem?",
+            "Do short-term investments count in the quick ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up all current assets.** $50,000 + $100,000 + $150,000 + $20,000 = $320,000.\n2. **Current ratio.** Divide by current liabilities: $320,000 ÷ $160,000 = **2.0**.\n3. **Keep only the quick assets.** Cash and receivables: $50,000 + $100,000 = $150,000. There are no short-term investments here.\n4. **Quick ratio.** $150,000 ÷ $160,000 = 0.9375, or about **0.94**.\n\nThe common slip is to remove inventory and forget the prepaids. That leaves $170,000 ÷ $160,000 = 1.06, which wrongly suggests that quick assets cover the bills.",
+          "followups": [
+            "What is the cash ratio with these numbers?",
+            "What is working capital here?",
+            "How would paying $60,000 of payables change both ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A supplier deciding whether to ship on 30-day credit sees a current ratio of 2.0 and relaxes. More than half of those current assets, $170,000 of $320,000, is inventory and prepaids. If sales slow for a season, the supplier is the one who waits to be paid.\n\nInside the company, the same misreading costs money in another way. A treasurer who looks only at 2.0 sees no need for a line of credit, and then has to arrange one in a hurry, on worse terms, when a slow month arrives. The quick ratio of 0.94 is the early warning.",
+          "followups": [
+            "What makes receivables less liquid than they look?",
+            "How do lenders use liquidity ratios?",
+            "What do solvency ratios add to this picture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.current-and-quick-ratios.card-plain": 1,
+        "bar-financial-statement-analysis.current-and-quick-ratios.card-steps": 1,
+        "bar-financial-statement-analysis.current-and-quick-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.high-current-low-quick",
+      "hash": "d42229e4736a",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.high-current-low-quick.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a shop with full shelves and a nearly empty till. The shelves count toward the current ratio, so on paper the shop looks well able to pay. But suppliers and employees are paid from the till.\n\nA wide gap between the two ratios says that the company's safety cushion is mostly goods waiting to be sold, plus costs paid ahead. Whether that is a worry depends on how fast the goods move. A business whose stock sells within days can live with it. One whose goods sit for months may run out of cash while looking comfortable.",
+          "followups": [
+            "How do I tell whether the inventory is moving slowly?",
+            "What would a small gap between the ratios mean?",
+            "Which ratio is the strictest test of liquidity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.high-current-low-quick.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owes $200,000 within the year. Its current assets are cash of $40,000, receivables of $60,000, inventory of $360,000, and prepaids of $20,000, or $480,000 in all.\n\n- Current ratio: $480,000 ÷ $200,000 = 2.4\n- Quick ratio: $100,000 ÷ $200,000 = 0.5\n\nCash and receivables cover half of the bills. For the other half, Grizzly must sell inventory and collect on it, borrow, or ask suppliers to wait. If its inventory takes eight months to sell and the bills fall due in three, the 2.4 is little comfort.",
+          "followups": [
+            "How do I compute days in inventory for Grizzly?",
+            "What would Grizzly's cash ratio be?",
+            "How could Grizzly improve its quick ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.high-current-low-quick.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goods that do not sell are often worth less than the books say. So a company with this pattern can be hit twice: the cash does not arrive, and then a write-down shrinks the current ratio it was relying on.\n\nA loan officer who approves a one-year loan on the 2.5 alone may see the first payment missed within months. An analyst who reads both numbers asks a better question before lending: how old is this inventory, and what would it bring if it had to be sold now? The answer changes the size of the loan, or its price.",
+          "followups": [
+            "What does a falling inventory turnover suggest?",
+            "Can doubtful receivables overstate the quick ratio too?",
+            "How could year-end payments distort the current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.high-current-low-quick.card-plain": 1,
+        "bar-financial-statement-analysis.high-current-low-quick.card-example": 1,
+        "bar-financial-statement-analysis.high-current-low-quick.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.roa-vs-roe",
+      "hash": "13ae441f6cb7",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.roa-vs-roe.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you buy a rental house for $200,000, using $50,000 of your own money and a loan for the rest. After interest and other costs, you clear $10,000 a year. The house earned 5% on its price, but your own money earned 20%.\n\nROA is the first number: how well the company uses everything it has, whoever paid for it. ROE is the second: what the owners earn on their own stake. The gap between them comes from **borrowing**. It cuts both ways, since a loss on the whole house is a much larger loss on your $50,000.",
+          "followups": [
+            "When are ROA and ROE equal?",
+            "What does the equity multiplier measure?",
+            "Why use average assets and average equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.roa-vs-roe.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. and Polar Inc. each have average total assets of $1,000,000 and net income of $80,000, so each has an ROA of 8%.\n\n- Bear's average equity is $800,000: ROE is $80,000 ÷ $800,000 = 10%.\n- Polar's average equity is $400,000: ROE is $80,000 ÷ $400,000 = 20%.\n\nThe multipliers explain it. Bear's is 1.25 and Polar's is 2.5, and 8% × 1.25 = 10%, while 8% × 2.5 = 20%.\n\nPolar's owners earn twice the rate, yet Polar does not use its assets any better. It has $600,000 of liabilities against Bear's $200,000.",
+          "followups": [
+            "Which company would suffer more in a bad year?",
+            "What is each company's debt-to-equity ratio?",
+            "What would DuPont analysis add here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.roa-vs-roe.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who screens companies by ROE alone will keep picking the ones with the most debt. In good years that works. When sales fall, the interest is still due, and the thin layer of equity that made ROE look so high is the first thing to absorb the losses.\n\nLooking at ROA beside it separates the two stories. If both are high, the business itself is strong. If ROA is ordinary and ROE is high, the return is being bought with risk, and the investor should ask whether it is high enough to be worth that risk.",
+          "followups": [
+            "How do I tell whether debt has become risky?",
+            "Can ROE rise while ROA falls?",
+            "What drives ROA itself up or down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.roa-vs-roe.card-plain": 1,
+        "bar-financial-statement-analysis.roa-vs-roe.card-example": 1,
+        "bar-financial-statement-analysis.roa-vs-roe.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.reading-margins-together",
+      "hash": "1b2fca9e968b",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.reading-margins-together.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sale passes through two checkpoints on its way to profit. At the first, the company pays for the goods. What is left is gross margin. At the second, it pays to run the business: salaries, rent, advertising, the office. What is left is operating margin.\n\nIf the same share of each sale gets past the first checkpoint but a smaller share gets past the second, the leak is between them. The products are as profitable as they ever were. It has become more expensive to sell them and to keep the lights on, compared with the sales they bring in.",
+          "followups": [
+            "What if gross margin had fallen instead?",
+            "Where does interest expense show up in the margins?",
+            "Which operating expenses should I check first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.reading-margins-together.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. reports:\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Sales | $1,000,000 | $1,200,000 |\n| Gross profit | $400,000 | $480,000 |\n| Operating expenses | $250,000 | $360,000 |\n| Operating income | $150,000 | $120,000 |\n\nGross margin is 40% in both years. Operating margin fell from 15% to 10%. Sales grew 20%, while operating expenses grew $110,000 ÷ $250,000 = 44%.\n\nSo Kodiak should leave its suppliers and prices alone and ask what was added to selling and administration: new staff, a bigger office, a heavy advertising campaign.",
+          "followups": [
+            "Could the higher spending be a good investment?",
+            "How would net profit margin have changed?",
+            "How would a budget comparison help Kodiak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.reading-margins-together.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Profit is down, so someone has to act, and the two margins say where. A manager who skips this step may raise prices or press suppliers for discounts. Customers leave, suppliers cut service, and the real cause, overhead growing faster than sales, is still there.\n\nReading them together also keeps the blame off the wrong people. The purchasing and production teams held their costs in line. The questions belong to whoever approved the hiring, the lease, or the advertising, and the useful one is whether that spending will bring in more sales next year or has simply crept up.",
+          "followups": [
+            "How do I tell a one-time cost from a lasting one?",
+            "What does it mean if both margins fall together?",
+            "How does a lower operating margin affect DuPont analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.reading-margins-together.card-plain": 1,
+        "bar-financial-statement-analysis.reading-margins-together.card-example": 1,
+        "bar-financial-statement-analysis.reading-margins-together.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.times-interest-earned",
+      "hash": "4aeeafa2b0fe",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.times-interest-earned.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How many times over could this company pay its interest bill out of what it earns? Five times. Its earnings could shrink to a fifth of today's level and still just cover the lender.\n\nThe earnings to use are the ones the lender gets first claim on, before interest and before tax. Net income is what remains after the interest has already been paid, so comparing it with the interest would subtract the same bill twice. Tax goes back in too, because interest is deducted before tax is figured: if earnings only just covered the interest, there would be no income left to tax.",
+          "followups": [
+            "What does a ratio of 1.0 mean?",
+            "What level of coverage do lenders usually want?",
+            "How does borrowing more change this ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.times-interest-earned.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Rebuild EBIT.** Net income comes after both tax and interest, so add them back: $150,000 + $50,000 + $50,000 = $250,000.\n2. **Divide by the interest.** $250,000 ÷ $50,000 = **5.0 times**.\n\nTwo shortcuts give wrong answers. Net income alone gives $150,000 ÷ $50,000 = 3.0. Pretax income gives $200,000 ÷ $50,000 = 4.0, because it adds back the tax but not the interest. The numerator has to be what the company earned before the lender or the government took anything.",
+          "followups": [
+            "What if the question gives operating income instead?",
+            "How would doubling the interest change the answer?",
+            "Where does EBIT appear on an income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.times-interest-earned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders often write a minimum coverage ratio into the loan agreement. Say the minimum is 4.0. The company here passes at 5.0, but an analyst who uses net income reports 3.0 and warns of a breach that never happened.\n\nThe real danger is a ratio close to 1.0. At 1.2, a modest dip in sales leaves earnings short of the interest, and the company must pay from savings or new borrowing. Lenders can then demand better terms or early repayment, at the moment the company can least afford it, and the shareholders stand last in line.",
+          "followups": [
+            "Why can profits fall faster than sales?",
+            "Which other ratios show long-term risk?",
+            "How would issuing bonds affect a coverage covenant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.times-interest-earned.card-plain": 1,
+        "bar-financial-statement-analysis.times-interest-earned.card-steps": 1,
+        "bar-financial-statement-analysis.times-interest-earned.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity",
+      "hash": "af31c68258d1",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three answer one question: whose money paid for the company's assets? Out of every $10 of assets here, creditors supplied $6 and the owners $4.\n\n- **Debt-to-assets** compares creditors with the whole: 6 out of 10.\n- **Debt-to-equity** compares creditors with owners: 6 against 4, or $1.50 for each owner's dollar.\n- **The equity multiplier** compares the whole with the owners: $10 of assets resting on $4 of their money.\n\nThey are one fact seen from three sides, so if you know any one of them, you can work out the other two.",
+          "followups": [
+            "How do I get debt-to-assets from debt-to-equity?",
+            "What does an equity multiplier of 1.0 mean?",
+            "Does \"debt\" here include accounts payable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find equity first.** Two of the three ratios need it, and it is what remains after liabilities: $1,000,000 - $600,000 = $400,000.\n2. **Debt-to-assets.** $600,000 ÷ $1,000,000 = **0.60**.\n3. **Debt-to-equity.** $600,000 ÷ $400,000 = **1.50**.\n4. **Equity multiplier.** $1,000,000 ÷ $400,000 = **2.50**.\n\nCheck the last one: 1 + 1.50 = 2.50. The 1 is the owners' own dollar, and the 1.50 is what creditors put beside it.\n\nThe usual slip is to use the 1.50 itself as the multiplier, which forgets the owners' dollar and understates any return on equity built from it.",
+          "followups": [
+            "How is the equity multiplier used in DuPont?",
+            "What if debt-to-equity were 0.8?",
+            "How would issuing $100,000 of bonds change these ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up these ratios can break a loan agreement. Say the bank caps debt-to-equity at 2.0. A manager who mistakes 0.60 for that ratio thinks the limit is far away. The real figure is 1.50, and another $200,000 of borrowing would reach the cap: $800,000 ÷ $400,000 = 2.0.\n\nBeneath the ratios is a question of who takes the loss. Owners absorb it first. With 40% equity, asset values could fall by 40% before creditors lose anything. At 20% equity, the cushion is half as thick, which is why lenders charge such borrowers more or refuse them.",
+          "followups": [
+            "Is a high debt-to-equity ratio always bad?",
+            "How does leverage raise return on equity?",
+            "What does times interest earned add to these ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-plain": 1,
+        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-steps": 1,
+        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.receivables-turnover-and-days",
+      "hash": "33b13f523ef5",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.receivables-turnover-and-days.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On average, customers take 50 days to pay. The turnover of 7.3 says the same thing as a count: the company sells on credit, collects, and lends that money out again about seven times a year.\n\nA quick way to feel it: credit sales of $3,650,000 are $10,000 a day. Customers owe $500,000, which is 50 days' worth of sales.\n\nThe average balance is used because sales pile up over the whole year, while the balance sheet shows receivables on a single day. Averaging the start and the end gives a fairer picture of what was owed along the way.",
+          "followups": [
+            "Is 50 days good or bad?",
+            "Why only credit sales, not total sales?",
+            "What if I am given only the ending balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.receivables-turnover-and-days.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Average the receivables.** Sales cover a full year, so match them with a typical balance: ($450,000 + $550,000) ÷ 2 = $500,000.\n2. **Turnover.** $3,650,000 ÷ $500,000 = **7.3 times**.\n3. **Convert to days.** Spread the year over those cycles: 365 ÷ 7.3 = **50 days**.\n\nCheck: daily credit sales are $3,650,000 ÷ 365 = $10,000, and 50 days of them is $500,000, the average balance.\n\nThe slip to avoid is dividing by the ending $550,000, which gives about 6.6 times and 55 days. Use the ending balance only when no beginning balance is given.",
+          "followups": [
+            "What if some of the sales were for cash?",
+            "How would faster collection change turnover?",
+            "How do I compute days in inventory the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.receivables-turnover-and-days.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Set the 50 days beside the company's credit terms. If invoices are due in 30 days, customers are paying 20 days late on average, and at $10,000 of sales a day, about $200,000 of the company's cash is sitting in their pockets. If the company borrows to cover the gap, it pays interest so that its customers don't have to.\n\nLate money is also shakier money: the longer an invoice goes unpaid, the less likely it is to be collected. A manager who never works out the days sees only rising sales, and learns about the bad accounts when they have to be written off.",
+          "followups": [
+            "What can a company do to collect faster?",
+            "How does the aging schedule help here?",
+            "What would a sudden rise in days suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.receivables-turnover-and-days.card-plain": 1,
+        "bar-financial-statement-analysis.receivables-turnover-and-days.card-steps": 1,
+        "bar-financial-statement-analysis.receivables-turnover-and-days.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.inventory-turnover-and-days",
+      "hash": "19a9922aef3e",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sells through its whole stock and replaces it four times a year, so a typical item waits about three months before it leaves the building.\n\nWhy cost of goods sold and not sales? Compare like with like. The $300,000 of inventory is recorded at what the company **paid** for it. Sales of $2,000,000 are what customers paid, with the markup included. Dividing one by the other would make goods seem to fly off the shelves just because they carry a high price. Cost of goods sold is measured at cost too, so the two match.",
+          "followups": [
+            "What is a good number of days in inventory?",
+            "What happens to turnover under LIFO?",
+            "Can inventory turnover be too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the right numerator.** Inventory is carried at cost, so use cost of goods sold, $1,200,000. The $2,000,000 of sales is there to tempt you.\n2. **Turnover.** $1,200,000 ÷ $300,000 = **4.0 times**.\n3. **Convert to days.** 365 ÷ 4.0 = 91.25, or about **91 days**.\n\nUsing sales would give $2,000,000 ÷ $300,000 = 6.7 times and about 55 days, which makes the goods look as if they sell five weeks faster than they do.",
+          "followups": [
+            "What if I am given beginning and ending inventory?",
+            "What is the gross margin with these figures?",
+            "How does receivables turnover differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who believes stock lasts 55 days, when it really lasts 91, reorders too soon. Goods arrive before the old ones have left, storage fills up, and cash that could have paid suppliers sits on the shelf. For fashion, food, or electronics, some of it ends up marked down or thrown out.\n\nThe wrong formula also flatters whoever charges the most. Between two stores that move the same goods at the same pace, the one with the higher markup would appear to manage its inventory better. Head office might copy its methods, when all it did was set higher prices.",
+          "followups": [
+            "What could cause inventory days to rise?",
+            "How do slow goods affect the current ratio?",
+            "How should I compare a LIFO and a FIFO company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.inventory-turnover-and-days.card-plain": 1,
+        "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps": 1,
+        "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.rising-days-sales-outstanding",
+      "hash": "033ff3843651",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.rising-days-sales-outstanding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Customers, taken together, now pay 15 days later than they used to. Sales may be the same, but the cash behind them arrives two weeks later.\n\nSeveral stories would produce this. The company may be offering more time to pay to win orders. Nobody may be chasing late invoices. Or some customers may not be able to pay at all.\n\nThere is an innocent version too: if a large part of the year's sales came in December, those invoices simply are not due yet. The ratio raises the question, but it takes a look at the invoices, by age and by customer, to answer it.",
+          "followups": [
+            "How do I rule out a year-end sales bunch?",
+            "What does an aging schedule show?",
+            "How does this change receivables turnover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.rising-days-sales-outstanding.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes credit sales of $1,460,000 a year, or $4,000 a day. Its receivables used to be $160,000, which is 40 days of sales. Now they are $220,000, which is 55 days.\n\nThe aging schedule shows where the extra $60,000 sits. If most of it is December invoices that are not yet due, Cub has a timing effect and nothing to fix. But suppose $45,000 is owed by two customers who are more than 90 days late. Then the cause is doubtful accounts, and Cub should ask whether its allowance for credit losses is large enough.",
+          "followups": [
+            "What entry would increase the allowance?",
+            "What if Cub had moved from 30-day to 60-day terms?",
+            "How does Cub's current ratio react to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.rising-days-sales-outstanding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The income statement will not show this problem. Sales are recorded when they are made, so profit can look fine while the bank balance runs down and the company borrows to meet payroll.\n\nIf the cause is customers who cannot pay, there is a second cost waiting. Receivables are shown at more than they will bring in, and income is too high until the allowance catches up. Investors who bought on those earnings then see a sudden loss for credit problems that had been building for months. Days sales outstanding is often the first place the trouble shows.",
+          "followups": [
+            "How can rising days signal channel stuffing?",
+            "Which liquidity ratio does this distort most?",
+            "When are looser credit terms a sensible choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.rising-days-sales-outstanding.card-plain": 1,
+        "bar-financial-statement-analysis.rising-days-sales-outstanding.card-example": 1,
+        "bar-financial-statement-analysis.rising-days-sales-outstanding.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.lifo-effect-on-ratios",
+      "hash": "50c2f3a99bca",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.lifo-effect-on-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine two identical shops with the same goods, the same customers, and the same prices. Only the bookkeeping differs. One assumes the newest units are sold first (LIFO), the other the oldest (FIFO). Costs have been rising, so the newest units are the expensive ones.\n\nThe LIFO shop puts those high costs into cost of goods sold, so its margin looks thinner. The cheap old costs stay in inventory, so its current assets look smaller. Turnover divides a bigger cost by a smaller inventory, so its goods seem to move faster. Yet the same boxes left both shops on the same days.",
+          "followups": [
+            "What happens to these ratios when prices fall?",
+            "What is the LIFO reserve?",
+            "How does LIFO affect net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.lifo-effect-on-ratios.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. (LIFO) and Polar Inc. (FIFO) do exactly the same things. Each starts with 100 units at $10, buys 100 at $14, and sells 100 at $20, for revenue of $2,000.\n\n| | LIFO | FIFO |\n|---|---:|---:|\n| Cost of goods sold | $1,400 | $1,000 |\n| Gross margin | 30% | 50% |\n| Ending inventory | $1,000 | $1,400 |\n| Average inventory | $1,000 | $1,200 |\n| Inventory turnover | 1.40 | 0.83 |\n\nBear looks like the weaker seller and the better manager of stock. It is neither. The lower ending inventory also gives Bear the lower current ratio, for the same goods on the shelf.",
+          "followups": [
+            "How would I restate Bear to FIFO?",
+            "What is Bear's LIFO reserve at year-end?",
+            "Would days in inventory differ too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.lifo-effect-on-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An analyst comparing two rivals may praise one for tight inventory control and mark it down for weak pricing, when all that separates them is an accounting choice. A buyer could pay extra for an efficiency that does not exist. A lender could charge more, or refuse the loan, because a current ratio looks thin while the warehouse is as full as the competitor's.\n\nLIFO companies disclose their LIFO reserve, which lets a reader put both on the same footing before drawing any conclusion. Skipping that step means ranking accounting methods, not businesses.",
+          "followups": [
+            "How does the LIFO reserve fix the comparison?",
+            "Which ratios are not affected by the method?",
+            "What other accounting differences distort comparisons?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.lifo-effect-on-ratios.card-plain": 1,
+        "bar-financial-statement-analysis.lifo-effect-on-ratios.card-example": 1,
+        "bar-financial-statement-analysis.lifo-effect-on-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.restating-lifo-to-fifo",
+      "hash": "87b8b8e89338",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The LIFO reserve is a running total: how much lower inventory stands on the books than it would under FIFO, built up over every year so far.\n\nThe balance sheet is a running total as well, so it takes the **whole** reserve, $70,000. The income statement covers one year only, so it takes only what was added **this year**, $20,000.\n\nA car's odometer works the same way. To know how far the car has ever gone, read the full number. To know how far it went this year, subtract last year's reading. Using the full reading for one year's driving would be absurd, and so would taking $70,000 off this year's cost.",
+          "followups": [
+            "What if the reserve had gone down this year?",
+            "How does restating change inventory turnover?",
+            "Where do I find the LIFO reserve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Inventory.** The balance sheet is cumulative, so add the full year-end reserve: $400,000 + $70,000 = **$470,000**.\n2. **The year's change in the reserve.** This is the part that belongs to this year's income: $70,000 - $50,000 = $20,000.\n3. **Cost of goods sold.** With rising prices, FIFO charges less to it: $1,500,000 - $20,000 = **$1,480,000**.\n4. **Pretax income.** Lower cost means higher income by the same amount: $300,000 + $20,000 = **$320,000**.\n\nThe usual slip is to take the full $70,000 off cost of goods sold. The first $50,000 built up in earlier years, so it belongs to their income, not to this year's.",
+          "followups": [
+            "How does the restatement change the current ratio?",
+            "How do I compute the restated inventory turnover?",
+            "What if the reserve had fallen by $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say an investor is choosing between this company and a FIFO competitor. As reported, this one looks $20,000 less profitable for the year and shows $70,000 less inventory than it would under the rival's method. Without restating, the investor may pass over the better company.\n\nRestating carelessly is no safer. Taking the whole $70,000 reserve through income would show pretax income of $370,000 instead of $320,000, and an investor pricing the shares on that figure would pay for $50,000 of profit that this year never earned.",
+          "followups": [
+            "How do gross margins compare after restating?",
+            "What does a shrinking LIFO reserve suggest?",
+            "Does the restatement change the company's own books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain": 1,
+        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps": 1,
+        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.three-component-dupont",
+      "hash": "8028dd6d2678",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.three-component-dupont.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are only three ways to earn more for the owners: keep more of each sales dollar, squeeze more sales out of the same assets, or run the business with less of the owners' own money and more of someone else's.\n\nA jeweler lives on the first, selling slowly at a large markup. A grocer lives on the second, earning pennies per item but selling all day long. Either one can borrow to use the third.\n\nDuPont puts a number on each and multiplies them. Revenue and average assets cancel out along the way, which leaves net income ÷ average equity, the plain definition of return on equity.",
+          "followups": [
+            "Which component shows financial risk?",
+            "How do I get the multiplier from debt-to-equity?",
+            "How does the five-component model go further?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.three-component-dupont.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has net income of $60,000, revenue of $1,200,000, average total assets of $800,000, and average equity of $500,000.\n\n- Net profit margin: $60,000 ÷ $1,200,000 = 5%\n- Asset turnover: $1,200,000 ÷ $800,000 = 1.5\n- Equity multiplier: $800,000 ÷ $500,000 = 1.6\n\nReturn on equity is 5% × 1.5 × 1.6 = **12%**, the same as $60,000 ÷ $500,000.\n\nNow compare a competitor that also earns 12%, but with a margin of 3%, turnover of 1.0, and a multiplier of 4.0. The totals match. The second company sells less from its assets, keeps less of each sale, and leans on debt to make up for it.",
+          "followups": [
+            "Which of the two would a lender prefer?",
+            "What would raise Koala's asset turnover?",
+            "What is Koala's debt-to-equity ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.three-component-dupont.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Return on equity falls, and the board wants a fix. If nobody finds out which part fell, the fix may make things worse. Suppose margins are down because costs rose, and management answers with discounts to push up sales. Each sale now earns even less.\n\nEach component has a different owner and a different remedy. Margin is about prices and costs. Turnover is about idle equipment, slow inventory, and late-paying customers. The multiplier is about how the company is financed. Splitting the return sends the problem to someone who can do something about it.",
+          "followups": [
+            "What usually causes asset turnover to fall?",
+            "Can a rising ROE hide a falling margin?",
+            "How do companies apply this to divisions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.three-component-dupont.card-plain": 1,
+        "bar-financial-statement-analysis.three-component-dupont.card-example": 1,
+        "bar-financial-statement-analysis.three-component-dupont.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio",
+      "hash": "22ac5959c7eb",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow one dollar of the owners' money. For each dollar they put in, creditors put in $1.50, so the company has $2.50 of assets to work with. Asset turnover of 1.0 means that those assets bring in $2.50 of sales. The company keeps 6% of its sales as profit, which is 15 cents.\n\nSo each owner's dollar earned 15 cents, a 15% return. The step people miss is the first one: the debt-to-equity ratio counts only the creditors' $1.50, and you have to add back the owners' own dollar to get all of the assets.",
+          "followups": [
+            "What would ROE be with no debt?",
+            "What is the debt-to-assets ratio here?",
+            "Does more debt always raise ROE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn debt-to-equity into the equity multiplier.** Assets equal liabilities plus equity. For each $1.00 of equity there is $1.50 of liabilities, so assets are $2.50: 1 + 1.5 = 2.5.\n2. **Multiply the three components.** 6% × 1.0 × 2.5 = **15%**.\n\nYou can also stop halfway. Return on assets is 6% × 1.0 = 6%, and leverage lifts it to 6% × 2.5 = 15%.\n\nThe usual slip is to plug in 1.5 as the multiplier, which gives 9%. That treats the creditors' share as if it were all of the assets.",
+          "followups": [
+            "What if I were given debt-to-assets of 0.60?",
+            "What multiplier goes with debt-to-equity of 0.8?",
+            "How would a turnover of 1.2 change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who wants at least 12% runs the numbers with 1.5 as the multiplier, gets 9%, and walks away from a company that is really earning 15%.\n\nThe correct figure also deserves a second look, which only the breakdown allows. At the same margin and turnover, a company with no debt would earn just 6% for its owners. More than half of the 15% comes from leverage. If sales weaken, that same leverage magnifies the fall, so the investor should compare this company with others that carry similar debt, not simply with others that earn 15%.",
+          "followups": [
+            "How do I judge whether the debt is manageable?",
+            "How do margin and turnover trade off?",
+            "What would paying down debt do to ROE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-plain": 1,
+        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-steps": 1,
+        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.source-of-roe-change",
+      "hash": "c58d1794352c",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.source-of-roe-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company keeps the same 6 cents of each sales dollar and gets the same sales out of its assets. As a business, it is exactly where it was.\n\nWhat changed is who paid for those assets. At a multiplier of 2.0, creditors financed half of them. At 2.5, they finance 60%. The profit made on each dollar of assets is the same, but it is now divided among fewer dollars of the owners' money, so each of those dollars earns more.\n\nThat is a real gain for the owners while things go well. It is not evidence that anybody ran the company better.",
+          "followups": [
+            "How do I convert a multiplier to a debt percentage?",
+            "What would an operating improvement look like?",
+            "Is this extra return worth the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.source-of-roe-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries tells shareholders that return on equity climbed from 12% to 16.2%.\n\n- Year 1: 5% margin × 1.2 turnover × 2.0 multiplier = 12%\n- Year 2: 4.5% margin × 1.2 turnover × 3.0 multiplier = 16.2%\n\nTurnover is flat and the margin **fell**. With the old multiplier, Year 2 would have come to 4.5% × 1.2 × 2.0 = 10.8%, a decline. The whole increase, and more, came from financing two thirds of the assets with debt instead of half.\n\nPanda's announcement is accurate. What it leaves out is that operations got worse.",
+          "followups": [
+            "What might have caused the lower margin?",
+            "What does the higher debt do to interest coverage?",
+            "How would the five-component model explain the margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.source-of-roe-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bonuses are often tied to return on equity. Managers can hit the target without improving anything: borrow, use the money to buy back shares, and watch the ratio rise. The shareholders pay the bonus and are left holding a riskier company.\n\nThe risk arrives in a weak year. Interest has to be paid whether or not there are profits, and a smaller layer of equity is left to absorb losses. Someone who bought the stock because \"performance improved\" from 12% to 15% paid for better management and got more debt.",
+          "followups": [
+            "Which measures are harder to raise by borrowing?",
+            "What note disclosures reveal the new debt?",
+            "When is adding leverage a sound decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.source-of-roe-change.card-plain": 1,
+        "bar-financial-statement-analysis.source-of-roe-change.card-example": 1,
+        "bar-financial-statement-analysis.source-of-roe-change.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.five-component-dupont",
+      "hash": "39a2794e0eca",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.five-component-dupont.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Net profit margin blends three very different things: how well the business runs, how much its lenders take, and how much the tax authorities take. The five-component model pulls them apart.\n\nStart with the operating profit in each sales dollar. That is **operating margin**. Then ask what share of it is left after interest, the **interest burden**, and what share of that is left after tax, the **tax burden**. Multiply the three and you are back at net profit margin.\n\nSo when the margin moves, you can say whether operations, borrowing, or taxes moved it.",
+          "followups": [
+            "What does an interest burden of 1.0 mean?",
+            "Which component can operating managers control?",
+            "Does leverage appear twice in this model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.five-component-dupont.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s net profit margin slipped from 8.0% to 7.2%. Was the business run badly? Both years had revenue of $1,000,000 and EBIT of $100,000.\n\n- **Year 1**, no debt, tax of $20,000: 10% × 1.00 × 0.80 = 8.0%\n- **Year 2**, interest of $10,000, tax of $18,000: 10% × 0.90 × 0.80 = 7.2%\n\nThe interest burden in Year 2 is $90,000 ÷ $100,000 = 0.90, and the tax burden is $72,000 ÷ $90,000 = 0.80.\n\nOperating margin and tax burden did not move. The whole decline is the interest on a new loan, a question for whoever decided to borrow, not for the people running operations.",
+          "followups": [
+            "Could the new loan still raise Kodiak's ROE?",
+            "What is Kodiak's times interest earned in Year 2?",
+            "How would a lower tax rate show up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.five-component-dupont.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lower net margin can cost the wrong manager a job. If the drop came from interest on a loan that head office took out, cutting the plant's staff solves nothing and hurts the part that was working.\n\nGood news needs the same care. Suppose the margin rose only because the tax rate fell. An investor who credits stronger operations will expect the margin to keep climbing year after year, and pay a price that assumes it. A tax cut lifts the level once. Knowing which of the three parts moved tells you whether the change will grow, last, or fade.",
+          "followups": [
+            "How do I spot a one-time tax benefit?",
+            "What makes operating margin itself change?",
+            "When is the three-component model enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.five-component-dupont.card-plain": 1,
+        "bar-financial-statement-analysis.five-component-dupont.card-example": 1,
+        "bar-financial-statement-analysis.five-component-dupont.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.tax-and-interest-burden",
+      "hash": "899f5f1e6a3c",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.tax-and-interest-burden.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Burden\" is an unfortunate name, because these figures measure what is **kept**, not what is lost.\n\nThe business earned $200,000 before anyone else took a share. Lenders took $40,000, so 80 cents of each dollar got past them. Tax took $40,000 of what was left, so 75 cents of each of those dollars got past the government. Multiply the two and the owners end up with 0.80 × 0.75 = 60 cents of every dollar the operations earned.\n\nA higher figure is better news: 1.0 on interest burden would mean no interest at all.",
+          "followups": [
+            "Can the interest burden be above 1.0?",
+            "How does this relate to times interest earned?",
+            "What are the other three components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.tax-and-interest-burden.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Income after interest.** EBT = $200,000 - $40,000 = $160,000.\n2. **Interest burden.** The share that survives interest: $160,000 ÷ $200,000 = **0.80**.\n3. **Income after tax.** Net income = $160,000 - $40,000 = $120,000.\n4. **Tax burden.** The share that survives tax: $120,000 ÷ $160,000 = **0.75**.\n\nCheck: 0.80 × 0.75 = 0.60, and $120,000 ÷ $200,000 = 0.60.\n\nTwo slips are common. One is to report the share lost, $40,000 ÷ $200,000 = 0.20, as the interest burden. The other is to divide net income by EBIT for the tax burden, which mixes the two effects.",
+          "followups": [
+            "What is the net profit margin if revenue is $1,000,000?",
+            "What is the effective tax rate here?",
+            "How would paying off the debt change these figures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.tax-and-interest-burden.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Read backwards, these numbers turn good news into bad. An analyst who sees the interest burden go from 0.80 to 0.95 and takes \"burden\" at its word warns clients that debt costs are soaring. The company has actually paid down its loans, and the clients sell at the wrong moment.\n\nRead correctly, they explain why two companies with the same operating profit leave their owners with different amounts. If one passes on 60 cents of each operating dollar and the other 75, the gap lies in borrowing or tax, and pressing the first one's managers for better operations will not close it.",
+          "followups": [
+            "Which of the two can management change more easily?",
+            "How does higher debt affect each component?",
+            "Why use EBIT as the starting point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.tax-and-interest-burden.card-plain": 1,
+        "bar-financial-statement-analysis.tax-and-interest-burden.card-steps": 1,
+        "bar-financial-statement-analysis.tax-and-interest-burden.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.return-on-investment",
+      "hash": "db713190914e",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.return-on-investment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For every dollar tied up in this division, it earns 20 cents of operating profit a year. That is return on investment.\n\nSplitting it shows how. The division keeps 10 cents of each sales dollar, and each dollar of assets produces two dollars of sales. Two sales at 10 cents each make 20 cents.\n\nAnother division could reach the same 20% by a different road, keeping only 5 cents per sales dollar but turning its assets over four times. Neither is better in itself. The split tells each manager which lever is weak: what they earn on a sale, or how hard their assets work.",
+          "followups": [
+            "Why use operating income rather than net income?",
+            "What counts as an operating asset?",
+            "How does residual income differ from ROI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.return-on-investment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Margin.** How much of each sales dollar becomes operating income: $300,000 ÷ $3,000,000 = **10%**.\n2. **Turnover.** How many sales dollars each dollar of assets brings in: $3,000,000 ÷ $1,500,000 = **2.0**.\n3. **ROI.** Multiply them: 10% × 2.0 = **20%**.\n\nSales cancels out, so the direct route agrees: $300,000 ÷ $1,500,000 = 20%.\n\nIf a problem also gives interest, taxes, or net income, leave them out. A division manager controls operations, not how the company is financed or taxed, so ROI uses operating income and operating assets.",
+          "followups": [
+            "What if operating assets fell to $1,200,000?",
+            "What is residual income at a 12% required return?",
+            "Why use average operating assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.return-on-investment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager whose ROI is slipping often reaches first for higher prices. If the weak part is turnover, that drives customers away and leaves the real trouble, such as idle machines or a warehouse of slow stock, untouched.\n\nFor the division here, trimming operating assets by $300,000 without losing any sales would lift ROI to $300,000 ÷ $1,200,000 = 25%, with no price change at all. Head office uses these figures too, to decide which divisions get money to expand. If it sees only the 20% and not how it was earned, it may feed a division that already has more assets than it needs.",
+          "followups": [
+            "Can cutting assets raise ROI but hurt the company?",
+            "How can ROI discourage good projects?",
+            "Which activity ratios help explain turnover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.return-on-investment.card-plain": 1,
+        "bar-financial-statement-analysis.return-on-investment.card-steps": 1,
+        "bar-financial-statement-analysis.return-on-investment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.residual-income",
+      "hash": "9814e7f342a2",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.residual-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The division uses $1,500,000 of the company's money, and that money is not free. Head office expects at least 10% on it, so think of the division as paying rent of $150,000 a year for the assets it uses.\n\nIt earned $250,000. After the rent, $100,000 is left over, and that is residual income: what the division produced beyond the minimum the company would accept.\n\nZero would not mean failure. It would mean that the division earned exactly the required 10%. A negative figure means the company's money could have been put to better use elsewhere.",
+          "followups": [
+            "Who sets the required return?",
+            "What is this division's ROI?",
+            "How is economic value added different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.residual-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the minimum acceptable profit.** Apply the required return to the assets used: 10% × $1,500,000 = $150,000.\n2. **Subtract it from what the division earned.** $250,000 - $150,000 = **$100,000**.\n\nThe 10% goes on the assets, not on the income. Taking 10% of $250,000 gives $25,000 and a residual income of $225,000, which charges the division almost nothing for the money it uses.\n\nNotice the answer is in dollars. The division's ROI, $250,000 ÷ $1,500,000 = 16.7%, is a percentage, and the two can point in different directions on a new project.",
+          "followups": [
+            "What would residual income be at a 15% required return?",
+            "What if the project's return equals the required return?",
+            "When do ROI and residual income disagree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.residual-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A division can report a profit every year and still be a poor use of money. Suppose another one also earns $250,000, but ties up $3,000,000 to do it. The charge is 10% × $3,000,000 = $300,000, so its residual income is a **negative $50,000**.\n\nOn an income statement the two divisions look equally good. Without the charge, nobody tells the second manager that hoarding equipment and inventory has a cost, and head office keeps funding it. The shareholders lose quietly: their money earns 8.3% there, when the company counts on 10%.",
+          "followups": [
+            "How could the second division fix its result?",
+            "Why is residual income hard to compare across divisions?",
+            "Does the required return depend on risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.residual-income.card-plain": 1,
+        "bar-financial-statement-analysis.residual-income.card-steps": 1,
+        "bar-financial-statement-analysis.residual-income.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.roi-vs-residual-income",
+      "hash": "ebceea4606d8",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.roi-vs-residual-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A student with a 90 average scores 85 on the next test. The average drops, even though 85 is a good grade and well above passing.\n\nThe project is that test. It earns 14%, below the division's 18%, so it pulls the average down. But the pass mark is 10%, and every dollar earned above it leaves the company better off.\n\nROI is the average, so it reacts to anything below 18%. Residual income counts dollars earned above the pass mark, so it reacts only to whether the project beats 10%. The project does, and that is why the company should want it.",
+          "followups": [
+            "What if the project earned only 9%?",
+            "Which measure should decide on the project?",
+            "What would a 20% project do to both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.roi-vs-residual-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s Toys division earns $200,000 on operating assets of $1,000,000, and Polar requires 12%. A project needing $500,000 of assets would earn $75,000, or 15%.\n\n| | Before | After |\n|---|---:|---:|\n| Operating income | $200,000 | $275,000 |\n| Operating assets | $1,000,000 | $1,500,000 |\n| ROI | 20% | 18.3% |\n| 12% charge | $120,000 | $180,000 |\n| Residual income | $80,000 | $95,000 |\n\nROI drops, and residual income rises by $15,000, the 3% that the project earns above the requirement on $500,000. A manager judged on ROI would turn it down. Polar should want it done.",
+          "followups": [
+            "What project return would leave ROI unchanged?",
+            "What if Polar required 16%?",
+            "Could a division with low ROI accept bad projects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.roi-vs-residual-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pay a division manager on ROI and you teach them to refuse good projects. This one earns 14% on money that costs 10%, so turning it down gives up profit the shareholders wanted, and the manager is rewarded for saying no.\n\nThe trap works in reverse as well. A struggling division with an ROI of 6% would raise its average with a project earning 8%, though the company needs 10%. Its manager looks better and the company is worse off. Judging both by residual income lines up what is good for the manager with what is good for the owners.",
+          "followups": [
+            "How do margin and turnover change with the new project?",
+            "Do companies use both measures together?",
+            "How does a lower required return change decisions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.roi-vs-residual-income.card-plain": 1,
+        "bar-financial-statement-analysis.roi-vs-residual-income.card-example": 1,
+        "bar-financial-statement-analysis.roi-vs-residual-income.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.explaining-a-variance",
+      "hash": "c888e1ce0565",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.explaining-a-variance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"We spent more on repairs\" repeats what the numbers already say. The person reading wants to know **what happened**, so that they can decide whether to do anything about it. A useful explanation says which way the number moved and then why: \"Repairs ran over budget because the main freezer failed in July.\"\n\nYou also have to choose which differences to explain. A line can be 50% over budget and amount to $40. Another can be $30,000 over on a $20 million line, which is a rounding matter. Save the effort for differences that are large in dollars and large compared with the line itself.",
+          "followups": [
+            "Is a higher expense always unfavorable?",
+            "How do I check that a cause is really the cause?",
+            "What if two variances share the same cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.explaining-a-variance.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. budgeted $80,000 for shipping and spent $96,000, an unfavorable variance of $16,000, or 20% of budget.\n\n**Weak:** \"Shipping was over budget by $16,000.\"\n\n**Better:** \"Shipping was $16,000 unfavorable because the carrier added a fuel surcharge in May. The surcharge continues through Year 2.\"\n\nThe second version lets a manager act: seek another carrier, raise prices, or change the forecast.\n\nOffice supplies were also 20% over, at $1,800 against a budget of $1,500. The percentage is the same, but $300 will not change any decision, so Koala leaves it out of the report.",
+          "followups": [
+            "How would Koala confirm the surcharge explains the full amount?",
+            "What if shipping rose because sales rose?",
+            "How are favorable variances explained?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.explaining-a-variance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A number without a cause invites the wrong response. Say labor is $15,000 over budget. It looks like waste, so the manager bans overtime. The overtime was serving a new client who brought in $25,000 of revenue, and now that client is getting late service and looking elsewhere. A saving of $15,000 has put the larger amount at risk.\n\nReports that explain everything fail in another way. When 40 small differences each get a paragraph, the one that threatens the year is on page six, and the people who could have acted on it stopped reading on page two.",
+          "followups": [
+            "How do I decide what counts as material?",
+            "Should linked variances be reported together?",
+            "What is the difference between favorable and unfavorable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.explaining-a-variance.card-plain": 1,
+        "bar-financial-statement-analysis.explaining-a-variance.card-example": 1,
+        "bar-financial-statement-analysis.explaining-a-variance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.bond-discount-entry",
+      "hash": "406aa3c6ce79",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.bond-discount-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investors will not pay full price for a bond whose coupon is lower than what they could earn elsewhere. So the company collects $192,000 today and promises to repay $200,000 in ten years.\n\nThat extra $8,000 is not a loss on the day of the sale. It is **interest**, paid at the end instead of along the way, to make up for the low coupon. The books park it in Discount on Bonds Payable, which reduces the debt to what was actually borrowed. Then, a little each year, it moves into interest expense, and the debt climbs back to $200,000 by the time it is due.",
+          "followups": [
+            "What does \"issued at 96\" mean?",
+            "What happens if the bonds sell above face value?",
+            "How does the effective interest method spread the discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.bond-discount-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the price into dollars.** A quote of 96 means 96% of face: 96% × $200,000 = $192,000. This is the debit to Cash.\n2. **Find the discount.** $200,000 - $192,000 = $8,000. This is the debit to Discount on Bonds Payable, a contra-liability.\n3. **Credit the bonds at face.** Bonds Payable shows what must be repaid, $200,000. Check: $192,000 + $8,000 = $200,000.\n4. **Carrying amount.** Face less unamortized discount: $200,000 - $8,000 = **$192,000**.\n\nThe usual slip is to charge the $8,000 to a loss when the bonds are issued. Nothing has been lost. It becomes interest expense over the 10 years.",
+          "followups": [
+            "What is the first year's interest entry?",
+            "What would the entry be at 102?",
+            "What is the carrying amount at maturity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.bond-discount-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out the discount and borrowing looks cheaper than it is. Interest expense would show only the coupon, so each year's income is too high, by $8,000 in total over the 10 years. Then, at maturity, the company has to pay $8,000 more than the debt on its books, and one unlucky year takes the whole hit.\n\nPeople act on those figures. A lender working out interest coverage sees more room than there is. A manager comparing this bond issue with a bank loan picks the bonds because of their low coupon, without counting the $8,000 the company never received.",
+          "followups": [
+            "What do the notes disclose about these bonds?",
+            "How do the bonds affect debt-to-equity?",
+            "How is the discount shown on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.bond-discount-entry.card-plain": 1,
+        "bar-financial-statement-analysis.bond-discount-entry.card-steps": 1,
+        "bar-financial-statement-analysis.bond-discount-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.bonds-in-cash-flows",
+      "hash": "a15266f3eb85",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.bonds-in-cash-flows.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The cash flow statement asks two things of every item: did cash move, and what for?\n\nMoney raised from investors is **financing**, and only what actually came in counts, not the face amount printed on the bonds. The interest checks are a cost of running the company, so U.S. GAAP puts them in **operating**.\n\nAmortizing the discount moves no cash at all. It is a bookkeeping entry that raises interest expense and lowers net income. The indirect method starts from net income, so that part has to be added back to get to the cash the business really produced.",
+          "followups": [
+            "Where does repaying the bonds at maturity go?",
+            "How is a premium's amortization treated?",
+            "What changes under the direct method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.bonds-in-cash-flows.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. issues $100,000 of bonds at 95. During Year 1 it pays $6,000 of cash interest and amortizes $400 of the discount.\n\n- **Financing:** an inflow of $95,000, the cash received, not $100,000.\n- **Interest expense** on the income statement: $6,000 + $400 = $6,400.\n- **Operating:** net income has already been reduced by $6,400. Bear adds back the $400 that used no cash, which leaves a net effect of -$6,000, exactly what it paid.\n\nThe $5,000 discount never appears as a line of its own in the year of issue, because no cash changed hands for it.",
+          "followups": [
+            "What if $500 of the interest were still unpaid?",
+            "What is the carrying amount of Bear's bonds at year-end?",
+            "How would Year 2's amortization compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.bonds-in-cash-flows.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders look at operating cash flow to judge whether a business can carry its debt out of its own earnings. Put the interest payments under financing by mistake and operating cash flow looks stronger than it is, and a stretched borrower appears safe.\n\nForget to add back the amortization and the error runs the other way: the business seems to generate less cash than it does. Record the proceeds at face, and the statement shows cash that never arrived, so it will not agree with the change in the bank balance. Someone then spends hours hunting for a difference that is simply the discount.",
+          "followups": [
+            "Which other noncash expenses are added back?",
+            "How is cash paid for interest disclosed?",
+            "What does issuing bonds do to the current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.bonds-in-cash-flows.card-plain": 1,
+        "bar-financial-statement-analysis.bonds-in-cash-flows.card-example": 1,
+        "bar-financial-statement-analysis.bonds-in-cash-flows.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.bond-issue-ratio-effects",
+      "hash": "cca3220a14a4",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One loan can make a company look both safer and riskier, depending on where you stand.\n\nLook at the next twelve months and things are better: there is more cash in the bank, and the bonds are not due for years, so the **current ratio** goes up. Look at who finances the company and things are worse: it owes more, while the owners have added nothing, so **debt-to-equity** goes up. Look at the years ahead and there is a new interest bill to cover from the same earnings, so **times interest earned** goes down.\n\nNo ratio is wrong. Each looks at a different piece of the same transaction.",
+          "followups": [
+            "What happens to debt-to-assets?",
+            "What if the cash is spent on equipment right away?",
+            "How would issuing stock instead change these ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. issues $200,000 of 6% bonds at face for cash. Before the issue, it had current assets of $300,000, current liabilities of $200,000, total liabilities of $400,000, equity of $500,000, EBIT of $120,000, and interest of $20,000.\n\n| | Before | After |\n|---|---:|---:|\n| Debt-to-equity | 0.80 | 1.20 |\n| Current ratio | 1.5 | 2.5 |\n| Times interest earned | 6.0 | 3.75 |\n\nThe last one assumes that EBIT stays at $120,000, while interest rises by $12,000 a year to $32,000. If Grizzly puts the money to work and EBIT grows, coverage will recover some of that ground.",
+          "followups": [
+            "How much must EBIT rise to restore 6.0 times?",
+            "What happens to Grizzly's working capital?",
+            "How does the bond issue affect return on equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A finance chief worried about a loan covenant on the current ratio might issue bonds to fix it, and it works. But if another covenant caps debt-to-equity or sets a minimum interest coverage, the cure for one breaks the other, and a lender may demand early repayment.\n\nThe improvement may also be brief. Once the cash is spent on a building, the current ratio falls back, while the debt and the interest stay for the full bond term. Anyone who judged the company by its year-end liquidity alone saw the one good day and missed the ten years of payments.",
+          "followups": [
+            "How do I test a planned transaction against covenants?",
+            "Does it matter if the bonds sell at a discount?",
+            "What note disclosures come with new bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-plain": 1,
+        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-example": 1,
+        "bar-financial-statement-analysis.bond-issue-ratio-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.loss-contingency-reporting",
+      "hash": "3e1172cb2c52",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.loss-contingency-reporting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Something bad may be coming, such as losing a lawsuit, but nobody knows yet. The rule sorts it by how likely it is.\n\nIf a loss will probably happen and you can put a reasonable number on it, treat it as already here: record the loss and the liability now, and explain it in the notes. If it could well happen but is not probable, leave the numbers alone and tell readers about it. If the chance is slight, you generally say nothing, or the notes would fill up with things that never occur.\n\nBoth conditions are needed to record it. A probable loss that nobody can estimate yet goes in the notes.",
+          "followups": [
+            "Who judges how likely the loss is?",
+            "How are gain contingencies treated?",
+            "What if the estimate is a range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.loss-contingency-reporting.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. faces two lawsuits at year-end. In the first, its lawyers expect to lose and estimate a cost of $80,000. The loss is probable and can be estimated, so Polar records it and discloses it:\n\n```journal\nDr. Loss from litigation[lo] 80,000\nCr. Estimated litigation liability[l] 80,000\n```\n\nIn the second, a competitor claims $500,000, and the lawyers call a loss reasonably possible. Polar describes the case in the notes and records nothing.\n\nThe larger claim stays off the balance sheet, because likelihood decides, not size. An analyst who reads only the statements will see the $80,000 and miss the $500,000.",
+          "followups": [
+            "How does the entry change Polar's ratios?",
+            "What if the second case becomes probable next year?",
+            "What should the note say about the second case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.loss-contingency-reporting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Losses tend to be reported later than they should, because no manager likes to admit one. When a probable, measurable loss is left out, this year's income and equity are too high. People buy shares or lend on those figures, and then next year's owners absorb a loss that was already known.\n\nThe middle category protects readers in another way. A company with a healthy current ratio may be facing a claim large enough to wipe it out. No ratio computed from the balance sheet will ever show that. The note is the only warning, and an analyst who stops at the numbers never sees it.",
+          "followups": [
+            "What other risks appear only in the notes?",
+            "How would accruing the loss affect debt-to-equity?",
+            "How do subsequent events relate to contingencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.loss-contingency-reporting.card-plain": 1,
+        "bar-financial-statement-analysis.loss-contingency-reporting.card-example": 1,
+        "bar-financial-statement-analysis.loss-contingency-reporting.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.subsequent-event-rule",
+      "hash": "31e44bb6f4e8",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.subsequent-event-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A balance sheet is a photograph taken at midnight on the last day of the year. News keeps arriving for weeks before the statements are issued, and the question about each piece is the same: was this already true when the photograph was taken?\n\nIf it was, and the news only revealed it, the picture was wrong, so you **correct the numbers**. If the event happened afterward, the picture was right on its date, so you leave it alone. When the event is big enough that readers would be misled without knowing, you add a **note** beside it.",
+          "followups": [
+            "When does the subsequent events period end?",
+            "What does the note have to include?",
+            "How is a lawsuit settled after year-end treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.subsequent-event-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s year ends December 31, and its statements will be issued in March. Two things happen in February.\n\n**A customer goes bankrupt** owing Bear $60,000. It had been missing payments since September. The bankruptcy confirms a problem that already existed at year-end, so Bear **recognizes** it: receivables come down and credit losses go up in the December 31 statements.\n\n**Bear buys a competitor** for $2,000,000. At year-end there was no deal, so the December 31 balance sheet **does not change**. Bear describes the acquisition in a note, because readers would otherwise picture a much smaller company.",
+          "followups": [
+            "What if a fire had caused the customer's bankruptcy in February?",
+            "How would a February bond issue be reported?",
+            "Which ratios change because of the bankruptcy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.subsequent-event-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving out the first kind of event lets known bad news slip into next year. A bank lends against receivables that management already knows it will not collect in full, because the bankruptcy \"happened in February.\"\n\nLeaving out the second kind hurts differently. The balance sheet can be perfectly correct for December 31 and still describe a warehouse that burned down in January. A buyer or lender working from it is counting on assets that are gone. Recording that fire in December would be wrong as well, since it would charge the old year with a loss it never had. The note solves the problem without distorting either year.",
+          "followups": [
+            "How should an analyst adjust ratios for a disclosed loss?",
+            "What if insurance covers the loss?",
+            "Which other events are reported only in notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.subsequent-event-rule.card-plain": 1,
+        "bar-financial-statement-analysis.subsequent-event-rule.card-example": 1,
+        "bar-financial-statement-analysis.subsequent-event-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.data-structure-format-source",
+      "hash": "aaed337657ed",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.data-structure-format-source.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before trusting a pile of data, ask three simple questions. How is it laid out? What kind of value is in each field? Who or what produced it?\n\nThe layout, or **structure**, decides which questions you can ask: totals by month cannot tell you which customer bought the most. The kind of value, or **format**, decides whether the computer can work with it: a date stored as plain text will not sort in date order. The **source** decides how far to believe it: a posted ledger entry deserves more trust than a figure somebody typed into a personal spreadsheet.",
+          "followups": [
+            "What is hierarchical data?",
+            "Which source is best for checking totals?",
+            "Why does the date format matter so much?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.data-structure-format-source.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. wants monthly sales by store, and its analyst checks the file first.\n\n- **Structure:** one row for each sale, with its store and date. It can be added up by store and by month.\n- **Format:** the Toronto store records sales in Canadian dollars and the others in U.S. dollars. Dates such as 03/04 could mean March 4 or April 3.\n- **Source:** the cash register system, so its total can be agreed to the general ledger.\n\nStructure and source are fine. Format is not. Until the currencies and dates are made uniform, Toronto's sales look too large, and some of them land in the wrong month.",
+          "followups": [
+            "How would the analyst find the date problem?",
+            "What if the file held only monthly totals?",
+            "What does agreeing to the general ledger prove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.data-structure-format-source.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Software never objects. It will add dollars to euros, or a sales team's hopes to actual orders, and print a tidy total. The person reading the chart has no way to tell.\n\nSource causes some of the worst cases. If a forecast is built on deals that salespeople have marked \"likely,\" rather than on invoices from the ledger, the company may hire staff and rent space for revenue that never comes. Structure causes a quieter loss: a file with only yearly totals cannot show that one product line is collapsing, so nobody asks. Checking the three first takes minutes. Unwinding the decision takes months.",
+          "followups": [
+            "How do I test data for completeness and accuracy?",
+            "What data sources do analysts commonly use?",
+            "How do segment disclosures serve as a data source?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.data-structure-format-source.card-plain": 1,
+        "bar-financial-statement-analysis.data-structure-format-source.card-example": 1,
+        "bar-financial-statement-analysis.data-structure-format-source.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.spike-in-a-chart",
+      "hash": "9ce10f725c2d",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.spike-in-a-chart.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A chart shows **what** happened. It cannot say why. A jump in December might be the holiday season, which comes every year. It might be the company persuading distributors to take more than they need so that this year's sales look better. Or it might be one large order that will never come again.\n\nAll three draw exactly the same line. They mean very different things for next year: the first repeats, the second takes sales away from January, and the third just disappears. So a spike is where the questions start: what did other Decembers look like, who bought, and did the goods come back?",
+          "followups": [
+            "What evidence would point to channel stuffing?",
+            "How do I test for seasonality?",
+            "Which other analytical outputs could help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.spike-in-a-chart.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries normally sells about $500,000 a month. This December shows $900,000, and an analyst tests each explanation.\n\n- **Seasonality:** the last two Decembers were $510,000 and $520,000, so the calendar does not explain it.\n- **One-time event:** no unusual contract or single large customer turns up.\n- **Channel stuffing:** three distributors took $350,000 more than usual, on extended payment terms, and in January they returned a good part of it.\n\nThe evidence points to goods pushed out early. The chart alone could just as easily have been read as record demand.",
+          "followups": [
+            "How would this affect days sales outstanding?",
+            "Should returned goods have reduced December's revenue?",
+            "What would Panda's January sales look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.spike-in-a-chart.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Somebody will plan next year from that chart. If the spike is read as rising demand, the company hires, stocks up, and signs a lease, and then January is empty, because the distributors already have all they can sell. Investors who bought the shares on the strong finish take the loss when the returns come in.\n\nJumping to the darkest explanation is costly too. Accusing a sales team of stuffing the channel, when toys simply sell in December, damages people who did their jobs. Either way the mistake is the same: treating a pattern as if it were a cause.",
+          "followups": [
+            "Does correlation in a scatter plot prove a cause?",
+            "How can anomaly detection help find odd sales?",
+            "What does a spike do to year-end receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.spike-in-a-chart.card-plain": 1,
+        "bar-financial-statement-analysis.spike-in-a-chart.card-example": 1,
+        "bar-financial-statement-analysis.spike-in-a-chart.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.completeness-vs-accuracy",
+      "hash": "96f55c4fb3bf",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.completeness-vs-accuracy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take a guest list for a wedding. **Completeness** asks whether everyone invited is on it, once each: no forgotten uncle, no cousin listed twice. **Accuracy** asks whether each entry is right: the correct name, address, and number of seats.\n\nA list can pass one test and fail the other. Every line may be spelled perfectly while ten guests are missing. Or everybody may be there with half of the addresses wrong. One test is about the list as a whole, the other about each line on it, so checking one tells you nothing about the other.",
+          "followups": [
+            "How do I test for duplicates?",
+            "Which test compares records with source documents?",
+            "Can a wrong date be a completeness problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.completeness-vs-accuracy.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. made 1,000 sales in March, totaling $250,000. Its analyst receives two files.\n\n- **File A** has 990 records, and every one matches its invoice. It is accurate but **not complete**: ten sales are missing.\n- **File B** has all 1,000 records, but one sale of $1,500 was entered as $15,000. It is complete but **not accurate**, and its total is $13,500 too high.\n\nA record count exposes File A and says nothing about File B. Comparing records with invoices, or flagging unusually large amounts, exposes File B and says nothing about File A.",
+          "followups": [
+            "What if a file listed ten sales twice?",
+            "How would range checks catch File B's error?",
+            "Would the ledger total catch both problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.completeness-vs-accuracy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two problems need different repairs, and treating one as the other wastes the effort. Checking every record in a file again and again will never bring back the ones a filter dropped, and pulling the file a second time will not fix an amount keyed wrong.\n\nThe damage differs too. When a day of sales is missing, salespeople are paid too little commission and every customer who bought that day looks smaller than they are. When an amount is wrong, one customer may be billed $15,000 for a $1,500 purchase. An analyst who says \"I checked the data\" should be able to say which of the two was checked.",
+          "followups": [
+            "What causes records to be dropped from an extract?",
+            "Which check should come first?",
+            "How many records should I sample for accuracy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.completeness-vs-accuracy.card-plain": 1,
+        "bar-financial-statement-analysis.completeness-vs-accuracy.card-example": 1,
+        "bar-financial-statement-analysis.completeness-vs-accuracy.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.finding-missing-records",
+      "hash": "e3e745262ac3",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.finding-missing-records.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot find out who is absent by questioning the people in the room. They can all prove who they are, and you will still know nothing about the empty chairs. You need the class list.\n\nAn extract works the same way. Tracing its records to invoices shows that what is there is right. A missing invoice is never tested, because it is not there to be picked. To notice a gap, you need something that was made without the extract: the ledger's total, a count of records from the system, or a run of invoice numbers that should have no holes.",
+          "followups": [
+            "What is an independent control total?",
+            "How do I test accuracy instead?",
+            "What if the totals agree by coincidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.finding-missing-records.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. extracts its purchase invoices for the year: 480 records totaling $1,920,000. The analyst traces 50 of them to vendor invoices, and all 50 agree. So far, the file looks perfect.\n\nThe general ledger, however, shows purchases of $1,960,000, so $40,000 is missing. The invoice numbers in the file run from 5001 to 5490, which should be 490 records, and numbers 5231 to 5240 are not there. A filter had left out one vendor's batch.\n\nThe 50 clean invoices were good evidence of accuracy. They could not have revealed the gap, however many were traced.",
+          "followups": [
+            "What should Grizzly do before continuing?",
+            "What if the extract total were higher than the ledger?",
+            "How could tracing from vendor invoices help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.finding-missing-records.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean sample gives false confidence, and that is worse than an open doubt. The analyst reports that spending is under budget, and the manager commits the \"savings\" elsewhere. The money was never saved. Its invoices were just not in the file.\n\nMissing records are seldom random either. A filter drops one branch, one currency, or the last day of the year, so the analysis goes blind in one spot and is fine everywhere else, which makes the hole hard to notice. And if somebody left the records out on purpose, testing only what they handed over is exactly what they were hoping for.",
+          "followups": [
+            "What do gaps in document numbers tell me?",
+            "How does a cutoff error drop records?",
+            "Who should provide the control total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.finding-missing-records.card-plain": 1,
+        "bar-financial-statement-analysis.finding-missing-records.card-example": 1,
+        "bar-financial-statement-analysis.finding-missing-records.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-statement-analysis.window-dressing",
+      "hash": "e5914d04c205",
+      "answers": [
+        {
+          "id": "bar-financial-statement-analysis.window-dressing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying a bill takes the same amount off what you have and what you owe. If you have more than you owe, removing equal amounts from both makes the first look larger compared with the second. Someone with $300 who owes $200 has 1.5 times the debt. After paying $100, they have $200 and owe $100, which is 2 times. They are no richer: the difference is $100 both times.\n\nDoing this in the last days of the year is like tidying the house an hour before guests arrive. The balance sheet records that one evening, not how the place usually looks.",
+          "followups": [
+            "What happens if the ratio is below 1.0?",
+            "Does the quick ratio change too?",
+            "Is paying bills early improper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.window-dressing.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 28, Koala Co. has current assets of $600,000 and current liabilities of $400,000, a current ratio of 1.5. It pays $200,000 to suppliers, some of it weeks before it is due.\n\n- New ratio: $400,000 ÷ $200,000 = 2.0\n- Working capital before: $600,000 - $400,000 = $200,000\n- Working capital after: $400,000 - $200,000 = $200,000\n\nIn January, Koala buys on credit as usual and drifts back toward 1.5.\n\nThe trick needs a ratio above 1.0. With $300,000 of current assets and $400,000 of current liabilities, paying $100,000 would lower the ratio from 0.75 to 0.67.",
+          "followups": [
+            "What if the ratio were exactly 1.0?",
+            "How would the cash ratio react to the payment?",
+            "How could an analyst spot this pattern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-statement-analysis.window-dressing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A banker reads 2.0 on the year-end balance sheet, prices the loan for a borrower with that much room, and ends up with one that runs at 1.5 for most of the year. A covenant tested only on December 31 can be passed in the same way, while the company would have failed it in October.\n\nThe payment itself also has a cost: cash that left early is not there for payroll in the first week of January. An analyst can protect the reader by comparing quarterly balances, or by asking why payables always dip in the last week of the year.",
+          "followups": [
+            "What other year-end moves flatter the ratios?",
+            "Why does working capital stay the same?",
+            "Which ratios are hardest to dress up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-statement-analysis.window-dressing.card-plain": 1,
+        "bar-financial-statement-analysis.window-dressing.card-example": 1,
+        "bar-financial-statement-analysis.window-dressing.card-matters": 1
+      }
+    }
+  ]
+}

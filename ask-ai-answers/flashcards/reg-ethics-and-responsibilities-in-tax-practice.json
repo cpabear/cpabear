@@ -1,0 +1,1791 @@
+{
+  "chapter": "reg-ethics-and-responsibilities-in-tax-practice",
+  "cards": [
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs",
+      "hash": "a0604e15d182",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Practice\" sounds like arguing a case in front of someone, but here it reaches much further. Almost anything a professional does for a client that is aimed at the IRS counts: sending in a document, writing a letter, sitting in a meeting, or advising in writing on something that will end up in a filing.\n\nThe common thread is the presentation to the IRS, not the setting. A memo written alone at a desk can be practice, because the client will rely on it when telling the IRS what it owes.",
+          "followups": [
+            "Who is allowed to practice before the IRS?",
+            "What duties does every practitioner owe?",
+            "What rules apply once work counts as practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, a CPA, does four things for Bear Co. this month:\n\n- Writes a reply to an IRS notice\n- Gives Bear a written opinion on whether a cost can be deducted on its next return\n- Attends a meeting with the revenue agent\n- Reconciles Bear's bank account\n\nThe first three are practice before the IRS, though only the meeting puts Dana face to face with the agency. The bank reconciliation is not, because it is ordinary bookkeeping, not part of a presentation to the IRS.",
+          "followups": [
+            "Could someone without a license attend that meeting for Bear?",
+            "What must Dana's written opinion consider?",
+            "Which duties does Dana owe while practicing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The definition decides when Circular 230 applies. Once work falls inside it, the person must be authorized to do it, must follow the duties on diligence, conflicts, fees, and records, and can be suspended or disbarred for breaking them.\n\nA CPA who thinks \"practice\" means only conferences may dash off a careless letter of tax advice, assuming nobody polices it. The client then files on bad advice and pays the extra tax, interest, and penalties, while the CPA faces discipline for work they never thought of as regulated.",
+          "followups": [
+            "Who enforces Circular 230?",
+            "What standards apply to written tax advice?",
+            "Can someone represent themselves before the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.practice-before-irs.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation",
+      "hash": "0ef4a5168bbc",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three credentials open every door at the IRS: any client, any kind of federal tax matter, any office of the agency. It makes no difference who prepared the return in question.\n\nEach group has proved itself somewhere first. A state board licensed the CPA, a state bar licensed the attorney, and the enrolled agent passed the IRS's own exam or qualified through work experience there. Actuaries and retirement plan agents are specialists, so their rights stop at the edge of their specialty.\n\n\"Unlimited\" describes whom and what they may represent. They still have to follow every rule in Circular 230.",
+          "followups": [
+            "How does someone become an enrolled agent?",
+            "What can an ordinary unlicensed preparer do?",
+            "Can a corporation's own employee represent it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-example.v1",
+          "preset": "card-example",
+          "text": "The IRS is examining Polar Inc.'s corporate return, which another firm prepared, and is also questioning Polar's retirement plan.\n\nRiley, an enrolled agent who has never worked for Polar, may take on both matters and stay with them through Appeals. Morgan, an enrolled retirement plan agent, may represent Polar on the retirement plan but not on the travel deductions the IRS wants to disallow on the corporate return.\n\nRiley needs no law degree or CPA license for any of this. An enrolled agent's rights before the IRS are as broad as a CPA's.",
+          "followups": [
+            "Could the firm that prepared the return represent Polar?",
+            "Who authorizes enrolled retirement plan agents?",
+            "May Riley advertise as a \"certified\" agent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A taxpayer in a dispute needs someone who can stay until it ends. If the representative has only limited rights, they may have to stop just as the case moves to Appeals, and the client pays a second professional to learn the file from the beginning.\n\nThe mistake also runs the other way. A client who believes that only a lawyer can handle an Appeals conference may pay a lawyer's rates for work that a CPA or an enrolled agent has every right to do.",
+          "followups": [
+            "What are the limits on AFSP participants?",
+            "Which matters can an enrolled actuary handle?",
+            "What happens if a representative is suspended mid-case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation",
+      "hash": "b19534898ecd",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The program is for preparers who are not CPAs, attorneys, or enrolled agents. In return for completing yearly education, they earn one narrow right: to explain their own work to the IRS's front-line staff.\n\nThat limit makes sense. The person who prepared and signed a return can best say where its numbers came from when an examiner asks. Arguing a dispute at Appeals is a different job, and the IRS leaves it to people with full credentials. A paid preparer who skips the program can still prepare returns, but has no right to speak for the client.",
+          "followups": [
+            "Who can represent the client at Appeals instead?",
+            "Does an AFSP participant need a PTIN?",
+            "How is an enrolled agent different from an AFSP participant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, who holds an AFSP record of completion, prepared and signed Ava's Year 1 return. Ava prepared the Year 2 return alone. The IRS examines both years.\n\nJordan may represent Ava before the revenue agent for Year 1 but not for Year 2, because Jordan did not prepare and sign that one. If Ava disagrees with the agent about Year 1 and asks for an Appeals conference, Jordan's role ends there too. Ava then needs a CPA, an attorney, or an enrolled agent, or can appear without a representative.",
+          "followups": [
+            "What if Jordan prepared Year 1 but did not sign?",
+            "Could Ava's spouse represent Ava at Appeals?",
+            "What happens at an Appeals conference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients rarely ask about this until a letter arrives. Someone who paid a neighborhood preparer for years may learn, in the middle of an examination, that the preparer cannot speak for them at all, or can do so only until the examination ends.\n\nThe client then has to find and brief a new representative while response deadlines run, and pay for both. For the preparer, promising \"I'll handle the IRS for you\" without the right to do so misstates their eligibility to practice, which is one of the grounds on which a court can stop a preparer's conduct.",
+          "followups": [
+            "What can lead to an injunction against a preparer?",
+            "Which preparers have unlimited rights?",
+            "Can a family member represent a taxpayer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.afsp-representation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation",
+      "hash": "a0111b1c615b",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation cannot speak for itself, so some person has to. Circular 230 lets its own officers and regular full-time employees do it, with no professional license, because they work for the taxpayer and know its affairs. They are not selling representation to the public.\n\nThe right comes from that relationship and goes no further. Shareholders are separate taxpayers with their own returns, and the controller does not work for them. An hourly outside bookkeeper is not a regular employee of the corporation, so the relationship is missing there as well.",
+          "followups": [
+            "Who may represent a partnership without a license?",
+            "Which family members can represent an individual?",
+            "What if the controller had been disbarred from practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation.card-example.v1",
+          "preset": "card-example",
+          "text": "The IRS proposes changes to Grizzly Inc.'s payroll tax returns. Sam, Grizzly's full-time payroll manager, holds no license. With identification and proof of authority, Sam may represent Grizzly before the examiner and later at Appeals.\n\nBen owns 40% of Grizzly and is being audited on a personal Form 1040. Sam may not represent Ben, even though the audit concerns dividends that Grizzly paid. A part-time consultant who bills Grizzly each month could not represent Grizzly either, because the consultant is neither an officer nor a regular full-time employee.",
+          "followups": [
+            "Who could represent Ben without a license?",
+            "What if Sam had been suspended from practice?",
+            "Could an executor represent an estate the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can save the cost of an outside representative by sending someone who already knows its books, all the way through Appeals. Many small businesses do not realize they have that choice.\n\nThe danger lies in stretching it. When a helpful controller also tries to handle an owner's personal audit, the IRS can refuse to deal with them. The owner may believe the matter is covered while the deadline to respond passes, and end up owing tax that could have been contested.",
+          "followups": [
+            "Can the corporation's outside CPA represent the shareholders?",
+            "How do these rights differ from AFSP rights?",
+            "Who may represent a trust or estate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.employee-representing-corporation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request",
+      "hash": "0ffe05188fc4",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A practitioner works for the client, but that loyalty does not include blocking a lawful request from the IRS. If the agency asks for records it is entitled to see, the practitioner hands them over promptly, even when they hurt the client's case.\n\nThe one way out is privilege, a legal right to keep certain confidential communications private. The practitioner must believe in good faith that it applies. \"This looks bad for my client\" is not a reason to hold something back, and neither is slow-walking the reply.",
+          "followups": [
+            "What kinds of tax communications are privileged?",
+            "What other duties does every practitioner have?",
+            "Is delay by itself a violation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request.card-example.v1",
+          "preset": "card-example",
+          "text": "A revenue agent examining Panda Industries asks its CPA, Morgan, for two things: Panda's depreciation schedules and a confidential memo of tax advice that Morgan wrote.\n\nMorgan must send the schedules promptly, though they show that one machine was depreciated twice. For the memo, Morgan believes in good faith that a privilege protects confidential tax advice, so Morgan may withhold it and say why.\n\nWhat Morgan cannot do is sit on the schedules, or call them privileged because they are embarrassing.",
+          "followups": [
+            "What should Morgan tell Panda about the double depreciation?",
+            "Must Morgan tell the IRS about the error?",
+            "What sanctions could follow from stalling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An examination runs on records. When a practitioner stalls, the agent may simply disallow the deductions nobody supported, and interest keeps growing on the tax, so the client pays for the delay. The practitioner also risks discipline for it.\n\nThe opposite slip is just as costly. Privilege protects the client, and a practitioner who hands over a confidential memo without stopping to think may give that protection away for good. The question to ask before sending anything is short: is it lawfully requested, and is any of it privileged?",
+          "followups": [
+            "When must a practitioner tell the client about an error?",
+            "Who carries the burden of proving deductions?",
+            "What is the duty of prompt disposition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.irs-information-request.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered",
+      "hash": "535e399ab2fd",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The practitioner is the client's adviser, not an informant. On finding a mistake in an old return, the job is to say so quickly and explain what could follow, such as more tax, interest, and penalties. Then the client decides what to do, because it is the client's return.\n\nThe client's choice has a limit, though. It covers the past return, not the one the practitioner is working on now. If the same mistake would flow into this year's numbers, the practitioner cannot knowingly prepare a return that repeats it.",
+          "followups": [
+            "Should the CPA withdraw if the client refuses to amend?",
+            "How long does a taxpayer have to amend?",
+            "What do the AICPA's tax standards say about errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered.card-example.v1",
+          "preset": "card-example",
+          "text": "While preparing Kai's Year 2 return, Dana, a CPA, sees that a $6,000 repair to a rental house was deducted twice in Year 1. Dana promptly tells Kai, explains the interest and penalties that could apply, and says that an amended return would fix it. Kai decides not to amend. Dana does not call the IRS, and since the error affects Year 1 alone, Dana may finish Year 2.\n\nSuppose instead that Year 1 had overstated what the house cost. Year 2's depreciation would be wrong too, and Dana could not prepare Year 2 using that figure.",
+          "followups": [
+            "What would the AICPA's standards have Dana do?",
+            "What penalties could Kai face for Year 1?",
+            "Could Dana recommend that Kai amend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Interest grows for as long as an error stands, so a client who hears about it early can fix it for less. A practitioner who stays silent takes that choice away, and may face both discipline and an angry client when the IRS finds the mistake first.\n\nGoing behind the client's back is also a serious mistake. Clients share facts because they expect them to stay private, and a CPA who reports an error to the IRS without permission breaks that confidence, and may face penalties for disclosing the client's information.",
+          "followups": [
+            "What are the penalties for unauthorized disclosure?",
+            "Does the duty cover omissions as well as errors?",
+            "Can the practitioner keep preparing the client's returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.client-error-discovered.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information",
+      "hash": "bb4b4b0cf6b8",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Preparing a return is not auditing the client. When a client says they spent $3,000 on advertising, the CPA can take that in good faith and use the number without asking for each receipt.\n\nGood faith ends where common sense objects. If a figure clashes with something the CPA already knows, or a label does not fit the item, the CPA has to stop and ask. The rule does not turn the CPA into a detective. It only forbids looking away from a problem that is already in plain view.",
+          "followups": [
+            "What should the CPA do if the answer seems false?",
+            "Do some credits require more questions than others?",
+            "Who must prove the deductions in an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira, who is self-employed, sends a CPA three figures: $3,000 of advertising, $2,400 of software, and 60,000 business miles in the only car Mira drives. In the same meeting, Mira mentions that the car was bought new in October and has 9,000 miles on it.\n\nThe CPA may accept the advertising and the software as given, since nothing about them looks wrong. The mileage cannot be right. The CPA must ask about it, and use only a figure that makes sense, before the deduction goes on the return.",
+          "followups": [
+            "What if Mira insists the mileage is correct?",
+            "What records does Mira need for car expenses?",
+            "Would the CPA face a penalty for using it anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule balances two costs. If CPAs had to verify everything, preparing a return would cost as much as an audit, and few people could afford it. If they could ignore obvious nonsense, their signature would mean nothing.\n\nMissing the red flag is expensive for both sides. The client owes the tax, interest, and often a penalty once the deduction is thrown out. The CPA can be penalized too, because the test for an unreasonable position asks what the preparer knew **or should have known**.",
+          "followups": [
+            "How large is the penalty for an unreasonable position?",
+            "What does due diligence as to accuracy require?",
+            "Does relying on the client count as reasonable cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.relying-on-client-information.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area",
+      "hash": "e689899d63fd",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area.card-plain.v1",
+          "preset": "card-plain",
+          "text": "No one knows all of the tax law, and Circular 230 does not pretend otherwise. A practitioner may say yes to unfamiliar work, as long as they learn what it takes before the client depends on them.\n\nFor a narrow question, reading the law may be enough. For a hard one, bringing in someone who already knows the area is usually the better route. What the rule forbids is guessing: taking the fee, skipping the preparation, and letting the client find out later that nobody understood the problem.",
+          "followups": [
+            "Can someone be disciplined for incompetence?",
+            "When should a practitioner turn the work down?",
+            "What other duties does Circular 230 impose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. asks its CPA, Alex, for federal tax help with its first foreign branch. Alex has worked only with domestic companies. There are two months until the filing, so Alex studies the rules and arranges to consult a colleague who handles foreign operations every day. Alex may accept.\n\nNow suppose Cub calls two days before the deadline and no one with experience is available. Alex cannot become competent in time and should decline or refer Cub to someone who can do the work.",
+          "followups": [
+            "What does competence require beyond knowledge?",
+            "What if Alex skips the study and files anyway?",
+            "What sanction could Alex face for incompetent work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client usually cannot tell that an adviser is out of their depth. The advice sounds confident, and the trouble shows up a year or two later as an IRS notice. By then a deadline may have passed or a transaction may have closed, and the cost can no longer be undone.\n\nThe client pays the extra tax and interest. The practitioner may face a lawsuit and discipline from the IRS, since incompetence is itself a ground for sanctions under Circular 230.",
+          "followups": [
+            "What are the sanctions under Circular 230?",
+            "What else can lead to sanctions?",
+            "What does due diligence add to competence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.competence-in-new-area.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists",
+      "hash": "2bbce1e101b9",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A conflict exists when a practitioner's loyalty is pulled in two directions. In the first kind, the pull is head-on: what helps one client hurts another.\n\nThe second kind is quieter. No two clients are fighting, but something else, such as a personal investment, a family tie, or a duty to a former client, could keep the practitioner from giving their best effort. The test is a significant **risk** of that. Nobody has to show that the work has already suffered, only that a real danger is there.",
+          "followups": [
+            "Can the practitioner continue despite a conflict?",
+            "What must the consent look like?",
+            "Do conflicts with former clients count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists.card-example.v1",
+          "preset": "card-example",
+          "text": "**Directly adverse:** Ava and Ben are divorcing, both are clients of the same CPA, and each wants to claim their only child as a dependent. Only one of them can, so helping one hurts the other.\n\n**Materially limited:** Jordan represents Grizzly Inc. in an examination of an investment that Grizzly bought from a firm Jordan partly owns. The best advice might be to admit that the investment does not work, and Jordan has a personal reason not to say so.\n\nHaving two clients in the same industry, with no opposing stake, is not a conflict by itself.",
+          "followups": [
+            "Could Ava and Ben both consent?",
+            "Would Jordan need consent from Grizzly alone?",
+            "What if the conflict appears partway through the work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A conflicted adviser rarely lies. More often they leave something out: the argument that would help one client at the other's expense, or the option that would cost the adviser money. The client cannot see what was not said.\n\nIn a divorce, that silence could mean one spouse gives up a valuable tax benefit without knowing it. Naming the conflict at the start lets each client decide whether to hire someone whose only loyalty is to them, and protects the practitioner from discipline and from a claim later on.",
+          "followups": [
+            "What are the three conditions for going ahead?",
+            "How long must a written consent be kept?",
+            "Who disciplines a practitioner who ignores a conflict?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.when-conflict-exists.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions",
+      "hash": "4870d659e698",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A conflict is not an automatic stop sign. It raises three questions, and every one needs a yes. Can the practitioner honestly do a good job for each client? Does the law allow it? And do the clients, knowing the problem, agree in writing?\n\n\"Informed\" carries a lot of weight. The clients must understand what the conflict is and how it could hurt them, not just sign a form. Consent also cannot repair the first condition: if the practitioner could not serve both sides well, two signatures do not change that.",
+          "followups": [
+            "How soon must an oral consent be put in writing?",
+            "What if only one client agrees?",
+            "What makes a conflict directly adverse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. and Cub Co. borrowed money together, and each wants to deduct the same $50,000 of interest. One CPA represents both.\n\nThe CPA reasonably believes that both can be served fairly, and no law forbids it. The CPA explains the conflict to each. Koala signs a consent. Cub says \"fine with us\" on the phone, and nothing is ever written down.\n\nTwo conditions are met, but the third fails for Cub. Without Cub's written confirmation, the CPA may not go on representing them in this matter.",
+          "followups": [
+            "How long does Cub have to confirm in writing?",
+            "Could the CPA drop Cub and keep Koala?",
+            "What must the CPA tell Cub before it consents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The conditions put the decision with the people who bear the risk. A client may have good reasons to stay with a CPA who knows their business, and banning every conflict would force them to pay for a new one. Hiding the conflict would be worse, since they would never know what they gave up.\n\nIf a practitioner skips a condition, the cost lands on both sides. The clients may have to start over with new representatives in the middle of a case, and the practitioner faces discipline even if the advice was good.",
+          "followups": [
+            "Why must the consent be informed?",
+            "When does the law prohibit a representation outright?",
+            "How long must the consents be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.conflict-of-interest-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing",
+      "hash": "3022576b4c99",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A client can say yes on the phone and the work can go on, but the agreement has to reach paper soon. Thirty days is the outer limit, not the target: the writing is due within a reasonable time, which may be shorter.\n\nThe paper matters because memories change. Months later, a client who lost money may sincerely recall never agreeing. The long storage period has the same purpose. It is counted from the **end of the engagement**, not from the consent, because disputes often surface after the work is finished.",
+          "followups": [
+            "When does a conflict need consent at all?",
+            "What must a client know before consenting?",
+            "What happens if the writing comes on day 40?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "On March 3, Year 1, a CPA explains a conflict to Kodiak Co., and Kodiak consents by phone. Thirty days later is **April 2**, so a signed letter dated March 12 is in time. A letter signed on April 20 would be late, even though Kodiak never changed its mind.\n\nThe engagement ends on June 30, Year 1. The CPA must keep the written consent for at least 36 months from that date, through **June 30, Year 4**. Counting from March 3 would let the CPA discard it too early.",
+          "followups": [
+            "What if the engagement lasts five years?",
+            "Must each affected client confirm separately?",
+            "What are the other conditions for continuing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most practitioners who trip here did the hard part right. They spotted the conflict, explained it, and got a yes. Then nobody sent the one-page letter, and a properly handled conflict became a violation.\n\nIf the matter ends badly, the practitioner has no way to show that the client understood the risk, and the client's version is likely to win. The writing helps the client as well. Reading the conflict in plain words, with time to think, is often the moment someone decides to hire a separate adviser.",
+          "followups": [
+            "What sanctions can follow a conflict violation?",
+            "What if the client was never told the risk?",
+            "Which other records must be kept for 36 months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.conflict-consent-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties",
+      "hash": "28d5c2606e95",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A client may choose to take a position that could lose, but should know the full price of losing. That price is more than the tax and the interest. It can include a penalty on top.\n\nThe practitioner also has to mention the way out. Telling the IRS about the position openly, on a disclosure form, can remove the penalty even if the position fails. With both facts in hand, the client can decide.\n\nBelow a reasonable basis there is nothing to decide. The position is too weak to go on a return the practitioner signs.",
+          "followups": [
+            "How likely to succeed is a reasonable basis?",
+            "Which form discloses a position?",
+            "Does disclosure protect a tax shelter position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. wants to deduct $80,000 of costs. Its CPA, Riley, finds a reasonable basis for the deduction but not substantial authority.\n\nRiley must tell Grizzly that a penalty is likely if the IRS wins, and that disclosing the position on Form 8275 could avoid it. Grizzly decides to disclose, and Riley may sign the return.\n\nIf the best argument Riley could find were weaker than a reasonable basis, disclosure would not help. Riley could neither sign a return with that deduction nor advise Grizzly to claim it.",
+          "followups": [
+            "Could Riley sign if Grizzly refuses to disclose?",
+            "What penalty would Riley personally risk?",
+            "When is Form 8275-R used instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client who first hears about a penalty after the audit never had the chance to avoid it. Suppose the disallowed position adds $50,000 of tax. A 20% accuracy-related penalty costs another 20% × $50,000 = **$10,000**, and one form attached to the return might have prevented it.\n\nThat client will ask why nobody said so, and the practitioner will have no good answer for the client or for the IRS. Knowing the risk may also change the decision: some positions stop looking attractive once the penalty is part of the math.",
+          "followups": [
+            "When does the accuracy-related penalty apply?",
+            "What does disclosure not protect?",
+            "Can the preparer be penalized too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds",
+      "hash": "14bc4762e604",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax advice should answer one question: is this right under the law? It may not answer a different one: will anybody notice?\n\nThe IRS examines only a small share of returns, so if the odds of an audit counted, almost any bad position could be made to look safe. The practitioner has to judge the position as if the IRS will look at it.\n\nThe same honesty applies to the facts. Advice built on a convenient assumption, or one that skips an awkward fact the practitioner knows about, is not really advice about the client's situation.",
+          "followups": [
+            "May the advice discuss the chance of winning in court?",
+            "What makes a factual assumption unreasonable?",
+            "Does the competence rule apply to written advice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries asks Morgan for a memo on deducting a $200,000 salary paid to its owner, who works about five hours a month.\n\nMorgan may analyze whether the pay is reasonable and how strong Panda's case would be on its merits. Morgan may **not** write that companies of Panda's size are rarely examined, so the risk is low. Nor may the memo leave out the five hours a month: Morgan knows that fact, and it goes to the heart of the question.",
+          "followups": [
+            "May the memo say how a court might rule?",
+            "What if Panda hid the owner's hours from Morgan?",
+            "What confidence level would Panda's deduction need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client who reads \"you will probably not be audited\" tends to hear \"you are fine.\" If the return is examined after all, the odds no longer matter. The tax, interest, and penalty are due in full, and the memo is little defense, because it never said that the position was correct.\n\nOther taxpayers pay too, since every position that survives only because nobody looked shifts the cost of government to people who filed honestly. The practitioner who wrote the memo has put the violation in writing.",
+          "followups": [
+            "When does relying on a professional protect a taxpayer?",
+            "What can the IRS do about improper written advice?",
+            "What else must written advice consider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return",
+      "hash": "f3d6235be98a",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying the preparer a share of the refund gives them a reason to make the refund bigger. Every extra deduction, real or not, raises their pay. So the rule bans fees that depend on the result.\n\nAn original return is where the temptation is greatest, because nobody at the IRS has questioned anything yet and an inflated claim may slip through. The preparer can still charge well for hard work: a flat price, an hourly rate, or a price for each form is fine, since none of them grows when the refund does.",
+          "followups": [
+            "When is a contingent fee allowed?",
+            "Is a higher fee for a complex return allowed?",
+            "What is an unconscionable fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Tax Group offers Ben two ways to pay for preparing an original Form 1040: a flat $400, or 15% of the refund.\n\nThe flat fee is fine. The percentage is not. With a $6,000 refund it comes to 15% × $6,000 = $900, and it would climb with every deduction the preparer added.\n\nThe answer stays the same if Ben prefers the percentage plan and every number on the return is correct. The ban looks at how the fee is set, not at whether anyone was cheated.",
+          "followups": [
+            "Could the firm charge a percentage during an audit?",
+            "What penalty could the firm face?",
+            "Must the firm honor the advertised $400 fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The taxpayer signs the return and answers for it. Suppose a preparer on a 20% fee invents deductions that raise the refund by $5,000. The preparer collects an extra 20% × $5,000 = $1,000 and moves on. When the IRS catches it, the taxpayer repays the whole $5,000 with interest, and perhaps a penalty.\n\nThe preparer who charged the fee has a problem even if the return was perfect. Circular 230 allows a monetary penalty of up to the gross income earned from the conduct, along with a suspension or worse.",
+          "followups": [
+            "What are the four sanctions under Circular 230?",
+            "Is the taxpayer liable if the preparer lied?",
+            "How should a preparer set a proper fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-original-return.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions",
+      "hash": "1a675f139b7c",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look for what the three have in common: someone other than the taxpayer's own side is already watching closely, or the tax itself is not in question.\n\nIn an examination, an IRS agent is testing the claim. In court, a judge decides it. And a claim for only interest or penalties leaves the tax on the return alone. So a fee based on the result is unlikely to push a made-up number past the IRS. When a return is filed with nobody looking, that safeguard is missing, and the ban stays.",
+          "followups": [
+            "When does the 120-day limit apply?",
+            "Can an ordinary amended return carry a contingent fee?",
+            "Can an allowed fee still be too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "The IRS is examining Cub Co.'s original Year 1 return and proposes $60,000 of extra tax. Cub's CPA may agree to be paid 25% of whatever the CPA gets removed. If $40,000 of the proposed tax goes away, the fee is 25% × $40,000 = **$10,000**.\n\nThe same CPA then finds a deduction Cub missed on its Year 2 return, which the IRS has never questioned. The CPA may not take 25% of the refund for amending that return. No written notice of an examination has arrived, so no exception applies.",
+          "followups": [
+            "What if the Year 2 notice came last month?",
+            "Could the CPA charge by the hour for Year 2?",
+            "Would a refund of penalties alone qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fighting the IRS costs money before it brings any back. A contingent fee lets a taxpayer with a good case and little cash still hire help, because the fee comes out of the win.\n\nThe trap is the amended return for a missed deduction. It feels like a dispute with the IRS, but nobody has challenged anything, so a percentage fee is barred. A CPA who earns $12,000 that way risks a monetary penalty of up to the full $12,000, plus suspension or another sanction, for work that a flat fee would have made perfectly proper.",
+          "followups": [
+            "How is the Circular 230 monetary penalty capped?",
+            "Which court cases qualify for a contingent fee?",
+            "Can work on an original return ever qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.contingent-fee-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute",
+      "hash": "0bc7248ba841",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The papers a client brought in still belong to the client, and the client needs them to file a correct return. A practitioner cannot hold them hostage to get paid, though keeping copies is fine.\n\nWhat the practitioner created is another matter. A finished return the client has not paid for is like a repaired watch waiting at the counter: the shop may keep its own work until the bill is settled.\n\nSome states let professionals hold client papers for an unpaid fee. There, less has to go back, but the client can still review and copy the rest.",
+          "followups": [
+            "How quickly must the records be returned?",
+            "Are the CPA's workpapers client records?",
+            "Can discipline follow if records are withheld?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai owes a CPA $700 and asks for everything back. The file holds Kai's Form W-2, a year of receipts, and a finished return the CPA has not delivered.\n\n- **State with no law on keeping records:** the W-2 and receipts go back promptly. The CPA may hold the return until paid.\n- **State that lets the CPA keep client records for an unpaid fee:** the CPA must give back the W-2, which is attached to a paper return. The receipts may stay, but Kai must have reasonable access to review and copy them.",
+          "followups": [
+            "May the CPA keep copies of everything?",
+            "Does a fee dispute ever excuse keeping records?",
+            "What could happen if the CPA kept the W-2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax deadlines do not wait for a billing argument. A client without their records files late or guesses, and then owes penalties and interest that may be larger than the fee in dispute.\n\nThe practitioner has a fair remedy without causing that harm: keep the unpaid work product, and collect the bill the way any business would. Refusing to hand over the client's own papers turns an ordinary unpaid invoice into a Circular 230 violation. The practitioner could lose the right to practice over a few hundred dollars.",
+          "followups": [
+            "Who answers if the whole firm withholds records?",
+            "Which of the practitioner's papers may be withheld?",
+            "What changes when state law allows keeping records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.client-records-fee-dispute.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising",
+      "hash": "b6ab1ac7d70d",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Enrolled agents have earned real rights before the IRS, but their title is easy to misread. \"Certified\" sounds like a certified public accountant, which is a different license. \"Agent,\" next to the letters IRS, sounds like someone who works for the government.\n\nIn fact an enrolled agent is a private professional who represents the taxpayer, often against the IRS. The approved wording says exactly that, and no more: enrolled to represent taxpayers before the agency. The rule does not stop enrolled agents from advertising. It keeps them from borrowing someone else's credibility.",
+          "followups": [
+            "How does someone qualify as an enrolled agent?",
+            "Can an enrolled agent do everything a CPA can?",
+            "What advertising rules apply to every practitioner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, an enrolled agent, drafts three lines for a website:\n\n1. \"Certified tax specialist\"\n2. \"Your local IRS agent\"\n3. \"Enrolled to represent taxpayers before the Internal Revenue Service\"\n\nThe first uses the banned word, and the second suggests that Sam works for the IRS. Only the third can stay. Sam may also add a fixed price, such as $250 for a simple return, as long as the price is true and Sam honors it for at least 30 calendar days after it was last published.",
+          "followups": [
+            "Does Sam have the same rights as a CPA?",
+            "Which kinds of fees may Sam publish?",
+            "How long must Sam keep copies of mailed ads?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many people look for tax help because a letter from the IRS has frightened them, and they are easy to mislead. Someone who thinks the adviser works for the IRS may hand over money or documents they would otherwise question, or believe that the outcome is guaranteed. Someone who reads \"certified\" may pay for a CPA and not get one.\n\nThe enrolled agent answers for the wording even when the work itself is excellent. The harm is in the false impression, so a careless line on a business card is enough to bring a complaint.",
+          "followups": [
+            "Who handles complaints against enrolled agents?",
+            "What counts as misleading advertising?",
+            "Can a practitioner contact people who did not ask?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment",
+      "hash": "5fdd01a5e14a",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A published price is a promise with a time limit. People do not act the moment they see an advertisement, so the practitioner has to honor the price for a while after it last appears.\n\nThe count starts from the **last** day it ran, not the first. Thirty days after March 10 is April 9, and a client who asks on April 2 is well inside the window. After April 9 the firm may quote something higher, provided the old price has not been published again in the meantime.",
+          "followups": [
+            "Which kinds of fees may be published?",
+            "What else may a practitioner advertise?",
+            "What limits apply to uninvited solicitations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Tax Service publishes a $450 fixed fee for a simple partnership return in a newsletter that last goes out on June 1.\n\n- A client asks on June 20. The window runs through July 1, so the price is **$450**.\n- Another asks on July 5. The window has closed, and Koala may quote $525.\n\nIf the newsletter had carried the price again on June 25, the 30 days would start over and run through July 25. The second client would then get $450 as well.",
+          "followups": [
+            "What if the partnership return is not simple?",
+            "May Koala also publish an hourly rate?",
+            "Can a firm publish a range of fees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a holding period, a firm could advertise a low price, wait until the client had handed over their papers with a deadline close, and then quote a higher one. The client would be stuck, and would pay the difference.\n\nFor a firm, the lesson is about order. To raise a price, take down the old one first, then wait out the 30 days. An old fee left on a flyer that keeps going out, or on a web page nobody updated, keeps binding the firm to a price it thought it had dropped.",
+          "followups": [
+            "What makes advertising false or misleading?",
+            "What records of advertisements must be kept?",
+            "Do the same rules apply to hourly rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.published-fee-commitment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures",
+      "hash": "46b8e28ccfad",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Circular 230 contains advice and it contains orders. Best practices are the advice: communicate clearly, get the facts straight, explain what the conclusion means. Falling short is disappointing, but not punishable by itself.\n\nProcedures are an order, aimed at whoever runs a firm's tax practice. That person must set up ways to make sure everyone follows the rules, and see that they are used. If the leader neglects this willfully, recklessly, or through gross incompetence, and people in the firm keep breaking the rules, the leader answers for it, even with a clean record of their own.",
+          "followups": [
+            "What counts as a pattern or practice?",
+            "What if the firm names no one in charge?",
+            "Is one employee's single violation enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana oversees the tax practice at a ten-person firm.\n\nDana's engagement letters are vague about what the firm will do. That falls short of a best practice, but Dana cannot be disciplined for it alone.\n\nSeparately, a staff member warns Dana twice that three preparers routinely charge a percentage of the refund on original returns. Dana shrugs and does nothing. Now Dana knows of a pattern of violations and recklessly fails to correct it promptly. The IRS may discipline Dana, although Dana never charged such a fee.",
+          "followups": [
+            "What should Dana have done after the first warning?",
+            "Can the three preparers be disciplined too?",
+            "Which sanctions could Dana face?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bad habit inside a firm can hurt hundreds of clients before anyone outside notices, and a junior preparer rarely has the power to stop it. Putting the leader's own right to practice at stake gives the one person who can fix it a reason to look.\n\nA manager who says \"I had no idea\" may still lose, because the rule covers a pattern the manager **should have known** about. The practical cost of ignoring it is severe: a suspended leader cannot represent any of the firm's clients, including those who were treated well.",
+          "followups": [
+            "What if the firm names no one responsible?",
+            "Can the firm itself pay a monetary penalty?",
+            "What are the best practices listed in Circular 230?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.best-practices-vs-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct",
+      "hash": "f36238b5e552",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone who speaks for taxpayers has to be believed by the IRS and trusted with clients' money and secrets. Disreputable conduct is behavior that destroys that trust.\n\nThat is why the list goes beyond bad tax work. Failing to file one's own return, or losing a CPA license, says something about the person even if no client's return was wrong. Notice the word **willfully**, too. Forgetting or running late is not the same as choosing not to file. These five are examples, so other conduct of the same kind can count as well.",
+          "followups": [
+            "What sanctions follow disreputable conduct?",
+            "Does a conviction unrelated to tax count?",
+            "Is a false opinion disreputable conduct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct.card-example.v1",
+          "preset": "card-example",
+          "text": "A client gives Alex, a CPA, $9,000 to send to the IRS with a return. Alex uses it to pay the office rent, planning to replace it next month. That is misappropriating a client's tax money, and it counts even if Alex repays every dollar.\n\nRiley, another CPA, files a personal return five weeks late after a long hospital stay. Riley may owe a late filing penalty, but the failure was not willful, so it does not belong on the list.",
+          "followups": [
+            "Could Alex be disbarred for this?",
+            "What if Riley had skipped filing for four years?",
+            "Could Alex also face criminal charges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The client who handed over $9,000 for taxes still owes the IRS if the practitioner spent it. The IRS never received the payment, so interest and penalties fall on someone who did everything right.\n\nThe practitioner's loss is larger. A finding of disreputable conduct can end the right to represent anyone before the IRS, which for many tax professionals is most of their living. It can also start with something private: a CPA who quietly stops filing their own returns puts the whole practice at risk without touching a client's file.",
+          "followups": [
+            "Who decides whether conduct is disreputable?",
+            "Can a disbarred practitioner come back?",
+            "Does OPR discipline affect a CPA license?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.disreputable-conduct.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions",
+      "hash": "187c814c372b",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of these are steps on a ladder. Censure is a public scolding: the practitioner is named, but keeps working. Suspension is a time-out with an end date. Disbarment has no end date. After 5 years the practitioner may **ask** to come back, and the answer can be no.\n\nThe fourth is about money rather than the right to practice, and it can be added to any of the others.\n\nAll four concern practice before the IRS. Whether a CPA keeps the CPA license is a separate question, which belongs to the state board.",
+          "followups": [
+            "Who imposes these sanctions?",
+            "How large can the monetary penalty be?",
+            "What conduct leads to a sanction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose OPR sanctions three practitioners in Year 1:\n\n- **Morgan** is censured. The reprimand is public, but Morgan can represent clients the next day.\n- **Sam** is suspended for 12 months. Sam's clients need another representative during that time, and Sam may return when it ends.\n- **Jordan** is disbarred. Jordan may ask for reinstatement in Year 6, with no promise that it will be granted.\n\nIf Jordan earned $8,000 from the misconduct, OPR could add a monetary penalty of up to $8,000 to the disbarment.",
+          "followups": [
+            "Could Jordan represent a relative while disbarred?",
+            "Can the firm be penalized as well?",
+            "What conduct can lead to disbarment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For the practitioner, the difference between the first sanction and the next two is the difference between embarrassment and lost income. A suspended CPA cannot attend Appeals conferences or answer IRS letters for clients, and clients with open cases have to find someone else, often in a hurry.\n\nThe public nature of a sanction protects clients who have not hired the person yet. A private warning would leave them to learn the hard way that their representative had lied to the IRS or kept someone's tax money.",
+          "followups": [
+            "What counts as disreputable conduct?",
+            "Can a supervisor be sanctioned for others' violations?",
+            "Does a suspended CPA lose the state license too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.opr-sanctions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty",
+      "hash": "3840d95b7e8f",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The idea is that nobody should profit from breaking the rules. So the cap is tied to what the practitioner **earned** from the misconduct, not to how much tax was at stake or how much the client lost.\n\nIt is measured on gross income, before any expenses. It can also travel with another sanction: a practitioner may be suspended and pay the penalty for the same conduct. And because a firm often collects the fee, the firm can be made to pay as well as the individual.",
+          "followups": [
+            "What are the other three sanctions?",
+            "Is this the same as the unreasonable position penalty?",
+            "Who enforces Circular 230?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, who practices at Kodiak Tax Group, charges four clients a banned percentage fee on their original returns, $1,500 each. Riley also earns $90,000 from ordinary work that follows the rules.\n\nThe gross income from the conduct is 4 × $1,500 = **$6,000**, so the penalty can be anything up to that. The $90,000 does not count, because it did not come from the violation. Nor can Riley subtract the $1,000 spent on finding those clients, since the measure is gross.\n\nThe IRS could suspend Riley too, and could penalize the firm.",
+          "followups": [
+            "When is a percentage fee allowed?",
+            "Could the penalty be less than $6,000?",
+            "Would censure alone be possible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reprimand alone could be a bargain. Someone who earned $50,000 from a scheme might gladly accept a public scolding and keep the money. A penalty of up to the full $50,000 takes away the reason to do it.\n\nReaching the firm matters for the same reason. If only the individual paid, a firm could collect the fees, let an employee take the blame, and hire another. Clients are better protected when the business that profited has something to lose.",
+          "followups": [
+            "When can a firm's leader be disciplined?",
+            "Do Code penalties apply on top of this one?",
+            "What conduct counts as disreputable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition",
+      "hash": "c0d32aa6d851",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Preparer\" is not a job title. It describes anyone who passes two tests: they were **paid**, and they did all or a **large enough piece** of the return.\n\nPass both, and the preparer rules apply even if someone else signed, and even if the work was one major schedule. Fail the first, and none of them apply: a neighbor who prepares ten returns for nothing is just a good neighbor. A business owner who pays others to prepare clients' returns counts as a preparer too, without filling in a single line.",
+          "followups": [
+            "What counts as a substantial portion?",
+            "Who is paid but still not a preparer?",
+            "Which preparer signs the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava owns a small tax office and pays Ben to prepare its clients' returns. Both are tax return preparers: Ben prepares returns for pay, and Ava employs Ben to do it.\n\nMira prepares a friend's whole Form 1040 for free. Mira is not a preparer, although the work is the same as Ben's.\n\nThe next year the friend insists on paying Mira $100. Now Mira is a preparer, needs a PTIN, and must sign the return and keep a copy or list of it for 3 years.",
+          "followups": [
+            "Does Ben need a PTIN as well?",
+            "Which penalties could Mira now face?",
+            "What if Mira prepared only one schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label switches on a whole set of duties: a PTIN, a signature, a copy for the client, records for 3 years, and penalties for weak positions. People who charge a few friends $75 a return each spring often do not know they have taken all of that on.\n\nIt protects the person who pays, too. A paid preparer who will not sign or give a PTIN leaves the taxpayer alone with any errors, and leaves the IRS no way to find who made them. A missing signature is a warning sign.",
+          "followups": [
+            "What is the penalty for not signing?",
+            "Does a preparer have the right to represent clients?",
+            "How long must a preparer keep records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer",
+      "hash": "bf39c8821ae4",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three are paid, but none of them is selling their own tax judgment to the public.\n\nThe typist records decisions that someone else made. The employee works for the taxpayer, so in effect the taxpayer is preparing its own return. The executor stands in the shoes of the person or estate whose return it is.\n\nThe exclusion belongs to the role, not to the person. The same employee who prepares a sibling's return for $200 on a Saturday is a preparer for that return.",
+          "followups": [
+            "What makes help mechanical rather than substantive?",
+            "What about someone who prepares returns for free?",
+            "Is a CPA firm's staff member a preparer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam is the salaried tax manager of Panda Industries and prepares its corporate return. Sam is not a tax return preparer, because Panda is Sam's regular employer.\n\nOn weekends Sam prepares Jordan's Form 1040 for $300. For that return, Sam **is** a preparer and must sign it, include a PTIN, and give Jordan a copy.\n\nSam also pays a student to key Jordan's W-2 amounts into the software. The student only copies numbers, so the student is not a preparer.",
+          "followups": [
+            "What if the student chose which deductions to claim?",
+            "Is Sam a preparer for a Panda shareholder's return?",
+            "Could Sam represent Panda before the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without these exclusions, a typist could owe a penalty of $1,000 or more for a legal position they never saw, and someone settling a parent's estate would need to follow rules written for a tax business.\n\nThe danger is in assuming the exclusion follows you around. An assistant who starts deciding how income is classified is no longer doing mechanical work, whatever the job title says. That person can owe preparer penalties, and probably has no PTIN and no idea that one was needed.",
+          "followups": [
+            "What penalties can a nonsigning preparer face?",
+            "How large a part of a return is substantial?",
+            "Can the executor deal with the IRS for the estate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.excluded-from-preparer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor",
+      "hash": "91c66bd67746",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone who advises on one small item should not carry a preparer's responsibility for the return. The safe harbor offers two ways to be small enough.\n\nOne is small outright: under $10,000. The other is small compared with the return: under 20% of the income shown, as long as the item is also under $400,000. **Either one is enough.** Here $30,000 is too big for the first test, but it is a modest slice of a $200,000 return, so the second test protects the advisor.",
+          "followups": [
+            "What happens when neither test is met?",
+            "Does the safe harbor help a signing preparer?",
+            "Which income figure is used for a corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Try the small-item test.** The item must be under $10,000. At $30,000 it is not, so go on to the second test.\n2. **Check the dollar limit in the second test.** $30,000 is less than $400,000, so this half is met.\n3. **Check the percentage.** $30,000 ÷ $200,000 = 15% of AGI, which is less than 20%. In dollars, the line sits at 20% × $200,000 = $40,000.\n\nBoth halves of the second test are met, so the portion is **not substantial**, and the advisor is not a preparer of this return.\n\nThe usual slip is to stop after step 1. The two tests are joined by \"or,\" so failing the first settles nothing. Inside the second test, though, both limits must be met.",
+          "followups": [
+            "What if AGI were $140,000 instead?",
+            "What if the item were $500,000 on a huge return?",
+            "Is a portion outside the safe harbor always substantial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For an outside advisor, this line decides who can be penalized. A preparer whose unreasonable position causes an understatement owes at least $1,000, while an advisor on a portion that is not substantial is not a preparer at all.\n\nBecause the test uses plain numbers, an advisor can check it before giving the advice. The risk grows with small returns: the same $30,000 item on a return with $100,000 of AGI is 30%, outside the safe harbor, and the advisor may then have to defend the position personally.",
+          "followups": [
+            "What is a nonsigning preparer?",
+            "What standard must an undisclosed position meet?",
+            "What facts matter outside the safe harbor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-steps": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning",
+      "hash": "39e69abbc605",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The signature belongs to the person who stands behind the whole return, not to the one who spent the most time on it. An architect signs the plans even when others drew most of the lines, because the architect decided that the building will stand.\n\nHere the manager made the final call on whether the return is right. The senior is not off the hook, though. Twenty hours of paid work on a large part of the return makes the senior a preparer too, just not the one who signs.",
+          "followups": [
+            "What counts as a substantial portion of a return?",
+            "Is an intern who enters data a preparer?",
+            "What is the penalty for a missing signature?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people at Kodiak Tax Group work on Grizzly Inc.'s return. A partner, the highest in rank, brought in the client and glanced at a summary. Alex, a staff accountant, spent 30 hours preparing most of the schedules. Dana, a senior manager, checked each position, settled the open questions, and approved the final return.\n\n**Dana signs**, because Dana has primary responsibility for its overall accuracy. The partner's rank and Alex's hours do not change that. Alex prepared a substantial portion for pay, so Alex is a nonsigning preparer.",
+          "followups": [
+            "Could the partner be a nonsigning preparer?",
+            "Which penalties could reach Alex?",
+            "What if Dana had only corrected typing errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The client and the IRS need one name that answers for the entire return. If the firm lets a junior sign to save the manager time, the signature no longer tells anyone who judged the return to be right, and a return without the proper signature can bring a penalty even when the tax is correct.\n\nStaff should also know that not signing is no shield. A senior who slips in a deduction with no support can personally owe the greater of $1,000 or 50% of their income from the return.",
+          "followups": [
+            "How does the IRS identify the preparer?",
+            "What makes someone a nonsigning preparer?",
+            "Can the signing preparer rely on the senior's work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards",
+      "hash": "6e3f16e2516a",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rule trades openness for certainty. If the return says nothing about a doubtful position, the position needs strong legal support. If the return points it out to the IRS, weaker but real support will do, because the IRS can look for itself.\n\nTax shelters lose that trade. The preparer must reasonably believe the position would win more often than it would lose, and pointing it out does not lower the bar. As a rough guide, people put reasonable basis near 20%, substantial authority near 40%, and more likely than not above 50%.",
+          "followups": [
+            "How is a position disclosed?",
+            "Which sources count as substantial authority?",
+            "What if a position is merely not frivolous?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan prepares three returns. Each has a position with about a 30% chance of being upheld: above a reasonable basis (about 20%), below substantial authority (about 40%).\n\n- **Kodiak Co.** does not disclose. The position is too weak, and Morgan is exposed to the penalty.\n- **Cub Co.** discloses on Form 8275. A reasonable basis is enough, so Morgan is protected.\n- **Panda Industries'** position is a tax shelter item. It needs more than 50%, so Morgan is exposed even if Panda discloses it.",
+          "followups": [
+            "How much is the penalty Morgan could owe?",
+            "Would Kodiak also face a penalty?",
+            "When is Form 8275-R needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who misjudges the level pays out of their own pocket: at least $1,000 for each return on which the position causes an understatement. The client has a parallel problem, since an undisclosed position without substantial authority can add a penalty to the tax.\n\nThe ladder also gives both of them something useful to do. When a position falls between a reasonable basis and substantial authority, disclosing it changes the outcome from penalty to no penalty. Someone who does not know the levels never thinks to ask whether to disclose.",
+          "followups": [
+            "What must the preparer tell the client about penalties?",
+            "Does reasonable cause excuse the preparer?",
+            "Why does disclosure not help tax shelters?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty",
+      "hash": "d4fcf7e3d204",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The penalty takes whichever is larger: a flat $1,000, or half of what the preparer earned on the return. The percentage makes the penalty grow with the size of the job. The flat amount makes sure that even a cheap return carries a penalty worth avoiding.\n\nThis job paid only $1,500, and half of that is less than the flat amount, so the flat amount wins. The preparer owes this, not the client. The client has separate tax, interest, and possibly penalties of their own.",
+          "followups": [
+            "What makes a position unreasonable?",
+            "What does reasonable cause look like for a preparer?",
+            "Does the penalty change if the conduct was willful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take half of the income from the return.** 50% × $1,500 = $750.\n2. **Compare it with the floor.** $1,000 is more than $750, and the penalty is the greater of the two, so it is **$1,000**.\n3. **Look for a defense.** Nothing here shows reasonable cause and good faith, so the penalty stands.\n\nDo not add the two amounts together, and do not take the smaller one. A quick check helps: the two are equal when the fee is $2,000, since 50% × $2,000 = $1,000. Below that fee the floor applies, and above it the percentage does.",
+          "followups": [
+            "What would the penalty be on a $5,000 fee?",
+            "Is the fee counted if it is still unpaid?",
+            "What if the preparer also acted recklessly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two thirds of the fee for this job disappears in one penalty ($1,000 of $1,500). That is meant to change the moment when a client says, \"Just put it on the return.\" A preparer who gives in for the sake of a small fee is taking on a risk worth most of it.\n\nThe client is better off for it as well. A preparer with their own money at stake has a reason to say that the position is too weak, or to suggest disclosing it, before the client faces extra tax and a penalty.",
+          "followups": [
+            "What standard does an undisclosed position need?",
+            "Can a nonsigning preparer owe this penalty?",
+            "How does the client avoid its own penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties",
+      "hash": "67e94787dd65",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What separates them is the preparer's state of mind. In the first, the preparer should have known the position was too weak. In the second, the preparer set out to understate the tax, or ignored the rules without caring. The second is closer to cheating than to poor judgment, so both the floor and the percentage are higher.\n\nOne position can fit both descriptions. When it does, the law does not charge twice. What was paid under the first is credited against the second, so the total is just the larger penalty.",
+          "followups": [
+            "What counts as reckless disregard of the rules?",
+            "When does the percentage beat the floor?",
+            "Does disclosure prevent the first penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley and Sam each earn $4,000 from a return that understates tax.\n\n**Riley** claims an undisclosed deduction without substantial authority. Riley thought the support was good enough but should have known better. The penalty is the greater of $1,000 or 50% × $4,000 = $2,000, so **$2,000**.\n\n**Sam** invents a deduction. The penalty is the greater of $5,000 or 75% × $4,000 = $3,000, so **$5,000**. If Sam had already paid $2,000 under the first penalty for that position, $5,000 - $2,000 = $3,000 would remain.",
+          "followups": [
+            "Could Riley avoid the penalty with reasonable cause?",
+            "Could Sam also be prosecuted?",
+            "At what fee does 75% exceed $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the only penalty were half the fee, a dishonest preparer could treat it as a cost of doing business. With the heavier one, inventing a deduction for a $2,000 fee costs $5,000, more than twice what the job paid.\n\nThe split also protects honest people. A preparer who misreads a hard question of law is not treated like one who makes up numbers. Which side of the line a preparer lands on can depend on the file: notes showing that they researched the question are hard to square with recklessness.",
+          "followups": [
+            "What would each penalty be on a $10,000 fee?",
+            "Do these penalties replace Circular 230 discipline?",
+            "What does the client owe in each case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.two-understatement-penalties.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty",
+      "hash": "50a16a7767b5",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Making up a deduction is more serious than misjudging one, so the harsher penalty applies: three quarters of what the preparer earned, which here beats the flat $5,000.\n\nThe preparer has already paid $4,000 for this same position under the milder penalty. The law does not punish one position twice in full. It tops up the first payment until the total reaches the harsher amount, and that takes another $2,000.",
+          "followups": [
+            "Why was the first penalty $4,000?",
+            "What if the two penalties concerned different positions?",
+            "Is fabricating a deduction also a crime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the percentage amount.** 75% × $8,000 = $6,000.\n2. **Compare it with the floor.** $6,000 is more than $5,000, so the full penalty is $6,000.\n3. **Subtract what was already paid for the same position.** $6,000 - $4,000 = **$2,000**.\n\nAs a check, the $4,000 is the first penalty on this fee, 50% × $8,000, and the preparer's total is $4,000 + $2,000 = $6,000.\n\nThe common slip is to charge the whole $6,000 on top of the first penalty, for a total of $10,000. The other is to subtract before comparing: choose the greater amount first, then take off the $4,000.",
+          "followups": [
+            "What if the fee had been only $3,000?",
+            "What if the first penalty had not been paid?",
+            "When would the $5,000 floor apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The credit keeps the punishment in proportion. Without it, this preparer would owe $10,000 on a job that paid $8,000. With it, the total stops at $6,000, which still leaves only a quarter of the fee.\n\nThe order matters to the preparer as well. Paying the smaller penalty first does not close the matter. If the IRS later shows that the deduction was invented, the balance comes due, and because the act was deliberate, criminal prosecution and an injunction against preparing returns are possible too.",
+          "followups": [
+            "What prison term can a false return bring?",
+            "When can a court bar someone from preparing returns?",
+            "What does the client owe for the fabricated deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-steps": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement",
+      "hash": "84bbb4011184",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are the housekeeping duties of the job: sign your work, say who you are, give the client a copy, keep a record, leave the refund alone, and ask the required questions. None of them asks whether the tax was right.\n\nThey exist so that a return can be traced. If a problem turns up later, the IRS should be able to find who prepared it, and the client should be able to see what was filed. A perfectly computed return from someone nobody can identify fails that test.",
+          "followups": [
+            "How much is the penalty per failure?",
+            "Is there a yearly cap?",
+            "Do these penalties also apply when tax is understated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan prepares Ben's return for $200 during the 2027 filing season. The tax is right to the dollar, and Jordan includes a PTIN and keeps a copy for the files. But Jordan forgets to sign, and never gives Ben a copy.\n\nThat is two failures. At the $65 set for returns filed in 2027, Jordan owes 2 × $65 = **$130**. The accuracy of the return does not help, because these penalties are about how the job was done, not about what the numbers say.",
+          "followups": [
+            "What if Jordan made the same slip on 100 returns?",
+            "Does Ben owe anything for the missing signature?",
+            "Which failures are penalized at a higher amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client without a copy cannot answer an IRS letter about the return, or start next year's from the right figures. If the preparer also left off the signature and PTIN, the client has no proof that anyone else was involved and faces the problem alone.\n\nFor the preparer, small amounts multiply. Leaving the PTIN off 200 returns filed in 2027 costs 200 × $65 = **$13,000**, all from one setting in the software that nobody checked.",
+          "followups": [
+            "How long must a copy or list be kept?",
+            "What is a PTIN?",
+            "Do these rules apply to unpaid helpers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.penalties-without-understatement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.refund-check",
+      "hash": "6870c63dd55f",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The refund is the client's money, and the check is made out to the client. Once a preparer may sign the back and deposit it, nothing stops them from holding it for a while, taking out their fee, or keeping it.\n\nSo the rule has no exception for good intentions. Putting the check in a trust account, planning to pass every cent along, or having the client's blessing does not help. The preparer should send the check on, or set up a direct deposit to the client's own account.",
+          "followups": [
+            "How much is the penalty for each check?",
+            "How can a preparer collect an unpaid fee?",
+            "Can a preparer's fee depend on the refund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai owes Mira, a paid preparer, $300. Kai's $2,000 refund check arrives at Mira's office. Mira endorses it, deposits it in a client trust account, and sends Kai $1,700.\n\nMira has broken the rule, even though the arithmetic is honest and Kai agreed to it. The moment that counts is the endorsement. Mira should have handed over the whole check and billed Kai separately.\n\nThe penalty is per check. If Mira does the same for three clients, that is three penalties.",
+          "followups": [
+            "How much would Mira owe for three checks?",
+            "Could the refund go to Mira's account by direct deposit?",
+            "Could Mira keep the finished return until paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For many families the refund is the largest payment of the year. A client whose check disappears into a preparer's account may wait weeks for it, receive less than expected, or never see it, and may not even know that it was issued.\n\nA flat ban is easy to follow and easy to check, which a rule about \"misuse\" would not be. For the preparer, a favor meant kindly still costs a penalty for every check, $665 each for returns filed in 2027, no matter how small the refund was.",
+          "followups": [
+            "What other failures bring a penalty with correct tax?",
+            "Is taking client tax money disreputable conduct?",
+            "Can a preparer guarantee a refund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope",
+      "hash": "cac1338a8e88",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These four have two things in common. They can cut a tax bill sharply or produce a refund, and they turn on personal facts that no W-2 proves: who lived in the home, who paid for it, who was in school.\n\nSince the IRS cannot see those facts, the law makes the paid preparer ask. That is why the list is specific. Something that sounds related, like the child and dependent care credit, is still outside it, so no due diligence penalty attaches to that credit.",
+          "followups": [
+            "What steps must the preparer take?",
+            "Is the penalty per return or per item?",
+            "Does the rule apply to unpaid preparers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "A paid preparer has two unmarried clients.\n\n**Riley**, who has no dependents and is not a dependent, is in the first year of college and claims the American Opportunity credit, filing as single. One item on the list applies, so the due diligence steps are needed for that credit alone.\n\n**Mira** has a 6-year-old at home and claims head of household status, the child tax credit, the earned income credit, and the child and dependent care credit. Three items on the list apply. The care credit adds a fourth line to the return, but not a fourth trigger.",
+          "followups": [
+            "How many penalties would skipping Mira's three items bring?",
+            "Which records must be kept for Riley?",
+            "What if Mira's answers seem inconsistent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong claim hits the client first. Someone given a credit they did not qualify for has often spent the refund long before the IRS asks for it back, with interest and perhaps a penalty.\n\nThe preparer loses too if they do not know which items are covered. A person who skips the questions because \"it's only a filing status\" has missed one of the four triggers, and owes a penalty even if the client truly was a head of household. The failure is in not asking.",
+          "followups": [
+            "What are the four due diligence requirements?",
+            "Who qualifies as head of household?",
+            "How large is the penalty for each failure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements",
+      "hash": "eb35654c0dae",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In everyday terms: fill in the checklist, show your math, ask when something seems off, and keep the file.\n\nThe third is the heart of it. A form with every box ticked does not protect a preparer who heard something odd and said nothing. The questions and answers have to be written down **when they happen**, because notes made after an audit letter arrives prove very little.\n\nThe first and second show what the preparer did, and the fourth lets them prove it three years later.",
+          "followups": [
+            "Which credits and statuses need these steps?",
+            "Can the preparer use their own worksheet?",
+            "What does the penalty cost per failure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai asks Dana, a paid preparer, to claim head of household status and the earned income credit for a nephew. Earlier, Kai mentioned living alone. Those facts clash.\n\nDana asks where the nephew slept during the year and who paid for the home, and writes down each question and answer that day. Kai explains that the nephew moved in last February. Dana completes Form 8867 and the credit worksheet, submits the form with the return, and keeps everything for 3 years.\n\nWithout the notes, Dana would fail the knowledge requirement even if the nephew truly qualified.",
+          "followups": [
+            "What if Kai's answers still made no sense?",
+            "Which other items need these steps?",
+            "How many penalties would skipping all steps bring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Asking one more question can save a client from a refund they would have to repay. People often misunderstand who counts as a qualifying child, and they learn it either at the preparer's desk or from an IRS letter after the money is gone.\n\nThe written record decides what happens to the preparer. Years later nobody remembers a conversation in March. With dated notes, the preparer can show that they asked. Without them, a careful preparer looks the same as a careless one, and pays the same penalty for each credit.",
+          "followups": [
+            "How long are the records kept?",
+            "What makes information appear incorrect?",
+            "Can a preparer generally rely on the client's word?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count",
+      "hash": "893cb7a37597",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Count the covered items on the return, not the returns and not the forms. This one has three things that might matter, but only two are on the list: head of household status and the earned income credit. The dependent care credit sounds like it belongs, and does not.\n\nOne skipped checklist can therefore produce more than one penalty. Each covered item needed its own questions and support, so each one left unsupported is a separate failure.",
+          "followups": [
+            "What are all of the covered items?",
+            "What is the dollar amount for each failure?",
+            "What if only one item lacked support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count.card-example.v1",
+          "preset": "card-example",
+          "text": "A preparer skips every due diligence step on Ben's return, which claims head of household status, the child tax credit, the American Opportunity credit, and a credit for retirement savings.\n\nThree of those are covered, so there are three penalties. The retirement savings credit is not on the list and adds nothing. At the $665 that applies to returns filed in 2027, the total is 3 × $665 = **$1,995**, for a single return.\n\nIt makes no difference that Ben qualified for all of them.",
+          "followups": [
+            "What if the preparer had completed Form 8867 only?",
+            "Does Ben owe any of the $1,995?",
+            "What would the count be for single filing status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Penalties that attach to each item grow quickly. A preparer who skips the steps on 50 returns with two covered items each has 50 × 2 = 100 failures. At $665 apiece for returns filed in 2027, that is **$66,500**, probably more than the season's fees on those clients.\n\nCounting correctly also stops wasted worry. A preparer who thinks every credit is covered spends time on paperwork the law does not ask for, while one who thinks the penalty is per return badly underestimates the risk.",
+          "followups": [
+            "What steps would have avoided the failures?",
+            "Is the penalty amount adjusted every year?",
+            "Can one return really bring four penalties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.due-diligence-penalty-count.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement",
+      "hash": "2f3f63b5ab50",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most preparer penalties reach only people who prepare returns for pay. This one reaches anyone who knowingly supplies the false paper behind a return: a bookkeeper, an appraiser, a vendor.\n\n**Knowledge** is what makes it a violation. Someone whose honest document turns out to be wrong has not aided anything.\n\nThe larger amount depends on whose tax the document concerns, not on who helped. A document that relates to a corporation's tax costs the helper $10,000, even when the helper is one person.",
+          "followups": [
+            "Can a preparer owe this penalty as well?",
+            "Does the taxpayer have to know about it?",
+            "Is helping with a false return also a crime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam owns a print shop and has never prepared a tax return. At the request of Grizzly Inc., a corporation, Sam writes a $30,000 invoice for printing that never happened, knowing that Grizzly will deduct it. Sam owes **$10,000**, because the document relates to a corporation's tax.\n\nIf Sam did the same for Ben, who reports a sole proprietorship on a personal return, the penalty would be **$1,000**.\n\nIf the invoice were simply an honest billing mistake, Sam would owe nothing under this rule.",
+          "followups": [
+            "What if Sam did this for two corporations?",
+            "What penalties would Grizzly face?",
+            "Could Sam go to prison for this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "False deductions usually need help. Someone has to write the inflated appraisal or the invoice for work never done. If the law reached only the taxpayer and the preparer, those helpers would risk nothing.\n\nA supplier who thinks \"it's their return, not mine\" can owe $1,000 or $10,000, far more than any favor was worth. Doing the same favor for other customers adds up: false invoices for five different corporations could cost 5 × $10,000 = $50,000. And the money is not the worst of it, since knowingly helping with a false return can also be prosecuted.",
+          "followups": [
+            "How is this different from the preparer penalties?",
+            "What must the IRS show about knowledge?",
+            "What is the criminal version of this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure",
+      "hash": "3b1015184617",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To get a return done, people hand over their income, family details, and Social Security numbers. They do it for that purpose alone. Sharing or using the information for anything else without consent is off-limits, even when the preparer thinks it would help the client.\n\nThe civil penalty is a set amount each time and does not require bad intent. The criminal one needs more: the preparer must have known, or been reckless about, what they were doing. One disclosure can bring both.",
+          "followups": [
+            "Can the client consent to a disclosure?",
+            "Does this cover a lawful IRS request?",
+            "Is using the information treated like disclosing it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan, a preparer, gives an insurance agent a list of 12 clients with their incomes. None of them agreed to it.\n\nThe civil penalty is 12 × $250 = **$3,000**. Morgan did it on purpose, so it is also a misdemeanor, with a possible fine and jail time.\n\nWith 50 clients on the list, 50 × $250 = $12,500, but the civil penalty stops at **$10,000** for the year. If each client had given written consent beforehand, Morgan would owe nothing.",
+          "followups": [
+            "When is a disclosure knowing or reckless?",
+            "Could Circular 230 discipline follow too?",
+            "Can both penalties apply to Morgan at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A tax file holds everything needed to steal an identity, or to aim a sales pitch at someone who just received a large sum. If clients thought preparers passed it around, they would leave things out, and their returns would be wrong.\n\nPreparers often slip while trying to be helpful, such as by sending a client's income to a mortgage broker who called to ask. The kind motive is no defense. One quick email without consent costs $250, and a knowing one can end in a criminal record.",
+          "followups": [
+            "What should the preparer say to the broker?",
+            "Is this a felony or a misdemeanor?",
+            "May a CPA report a client's error to the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.unauthorized-disclosure.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony",
+      "hash": "320fc2dd1e37",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Putting a lie on someone's tax return is a crime by the person who puts it there. The taxpayer signs the return, but if they believed the numbers, the guilt is not theirs. The law looks at what the helper did and knew.\n\n**Willfully** is the key word. The person must have known that the entry was false and included it on purpose. An honest mistake, even a costly one, is not this crime, though it can still bring a civil penalty.",
+          "followups": [
+            "What if the taxpayer did know?",
+            "Which civil penalties apply to the same conduct?",
+            "How does this compare with illegal disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex, a paid preparer, wants Mira to have a bigger refund. Alex adds a $15,000 gift to charity that Mira never made and says nothing about it. Mira signs, believing that the return is right.\n\nAlex has committed a felony and could face up to 3 years in prison and a fine. Mira has not committed it, but still owes the tax the deduction hid, with interest.\n\nIf Alex had misread a $1,500 receipt as $15,000, that would be an error, not a crime.",
+          "followups": [
+            "What if Alex did this on 20 returns?",
+            "Could a court also stop Alex from preparing returns?",
+            "What preparer penalty would Alex owe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer cannot hide behind the client's signature. \"They signed it\" is no defense for someone who invented the numbers.\n\nThe threat of prison is there because money may not be enough. A preparer who draws crowds by promising big refunds could pay a few penalties and still come out ahead. Meanwhile the clients, who often had no idea, each get a bill for the missing tax plus interest. Each false return can be charged separately, so a busy season of invented deductions can mean many felony counts.",
+          "followups": [
+            "When can the government seek an injunction?",
+            "What civil penalty covers knowingly aiding an understatement?",
+            "Does the client owe a penalty as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-plain": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1227 @@
+{
+  "chapter": "tcp-year-end-tax-planning",
+  "cards": [
+    {
+      "question": "tcp-year-end-tax-planning.effective-marginal-rate",
+      "hash": "74a6233be4ee",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your bracket is the advertised price of earning one more dollar. The effective marginal rate is what you pay at the register.\n\nThe two differ because the tax return is full of moving parts. Another dollar of income is taxed, but it may also take away part of a deduction or make some other income taxable that was not before. None of that shows in the bracket table.\n\nSo the reliable way is simple: figure the whole tax, add the income, figure the whole tax again, and see how much the total moved.",
+          "followups": [
+            "Which phase-outs change the rate most often?",
+            "Can the effective rate be lower than the bracket?",
+            "Does this work for deductions as well as income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Alex file jointly for 2026. Their taxable income is exactly $98,900, the top of the 0% band for long-term gains, and $10,000 of it is long-term gain. Dana can earn $1,000 more in December.\n\n- Tax on the $1,000 of pay in the 12% bracket: $120\n- The pay also pushes $1,000 of gain out of the 0% band, to be taxed at 15%: $150\n\nTotal tax rises by $120 + $150 = $270, so the effective marginal rate is $270 ÷ $1,000 = **27%**, more than twice the bracket rate. A deduction of $1,000 would save them only 12%, or $120, because their gain is already taxed at 0%.",
+          "followups": [
+            "What if they had no long-term gain?",
+            "How long does the 27% rate last?",
+            "How does the NIIT add to this rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every year-end decision is a price comparison, and the bracket is often the wrong price. A couple told that a Roth conversion \"costs 12%\" may convert $10,000 and pay $2,700 instead of $1,200, because each dollar also pushed long-term gain out of the 0% band. Had they known, they might have converted in a year with no gains.\n\nIt cuts the other way too. A deduction taken inside a phase-out saves more than the bracket suggests, so a pretax retirement contribution that looked ordinary may be the best move on the list.\n\nNobody can see this by looking at a rate table. It takes the second run of the projection.",
+          "followups": [
+            "How do I run the projection both ways?",
+            "Which clients are most likely to be in a phase-out?",
+            "How large a change should I test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.effective-marginal-rate.card-plain": 1,
+        "tcp-year-end-tax-planning.effective-marginal-rate.card-example": 1,
+        "tcp-year-end-tax-planning.effective-marginal-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.salt-zone-marginal-rate",
+      "hash": "609e56565822",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This client's extra income does two things at once. It is taxed like any other income, and it lowers the ceiling on the state taxes they may deduct. Every $10 of income costs $3 of deduction, so the return behaves as if they had earned $13.\n\nThat is why a 32% bracket acts like 41.6%. Once income is high enough that the ceiling has dropped to its $10,000 minimum, there is nothing left to take away, and the next dollar is back to costing 32%.",
+          "followups": [
+            "Where does this zone begin and end?",
+            "What if the client's state taxes were small?",
+            "Does the same thing happen to a deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Direct effect.** The conversion adds $10,000 to income.\n2. **Lost deduction.** The cap falls by 30% × $10,000 = $3,000. State taxes are already over the cap, so the deduction falls by the full $3,000.\n3. **Change in taxable income.** $10,000 + $3,000 = $13,000.\n4. **Change in tax.** 32% × $13,000 = $4,160.\n5. **Effective rate.** $4,160 ÷ $10,000 = **41.6%**.\n\nAs a shortcut, multiply the bracket by 1.3: 32% × 1.3 = 41.6%.\n\nThe slip is to stop at step 1 and quote $3,200. If state taxes were well under the cap, though, there would be no lost deduction, and $3,200 would be right.",
+          "followups": [
+            "What would the rate be in the 35% bracket?",
+            "What if only half the conversion were in the zone?",
+            "Would interest income cost even more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A Roth conversion is voluntary, so its price decides whether to do it at all. Paying 41.6% now to avoid a 24% or 32% rate in retirement is a bad trade, and the client would be $960 worse off on each $10,000 than the bracket led them to expect.\n\nThe same number is good news for deferrals. A client inside the zone who puts $10,000 more into a pretax 401(k) saves $4,160, not $3,200.\n\nSo before December 31, the question for a high earner who itemizes is not only \"What bracket are you in?\" but \"Is your SALT cap still shrinking?\"",
+          "followups": [
+            "When would be a better year to convert?",
+            "What other moves lower MAGI before year end?",
+            "Does this zone still exist in 2030?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-plain": 1,
+        "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-steps": 1,
+        "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.provisional-income",
+      "hash": "a3de11e89ab4",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.provisional-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Social Security benefits are taxed only when a retiree has enough other income. Provisional income is the yardstick for \"enough.\"\n\nIt casts a wide net on purpose. Municipal bond interest is left out of most tax figures, but it is still money to live on, so it is counted here. Half of the benefits themselves go in too.\n\nRoth IRA withdrawals are not counted. That makes them the quiet way to get spending money: they are neither taxed nor allowed to pull the benefits into tax.",
+          "followups": [
+            "What are the two base amounts?",
+            "How much of the benefits can be taxed?",
+            "Do traditional IRA withdrawals count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.provisional-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is single and retired, with a $20,000 pension, $4,000 of municipal bond interest, and $24,000 of Social Security benefits.\n\nProvisional income is $20,000 + $4,000 + $12,000 = **$36,000**. That is over the second base amount for a single filer, $34,000, so each further dollar makes 85 cents of benefits taxable.\n\nIf the $4,000 came from a Roth IRA instead, provisional income would be $32,000, between the two base amounts of $25,000 and $34,000. Taxable benefits would fall from $6,200 to $3,500, although Morgan has exactly the same money to spend.",
+          "followups": [
+            "How is the $6,200 computed?",
+            "What if Morgan were married filing jointly?",
+            "Would selling stock raise provisional income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.provisional-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retirees are often sold municipal bonds as a way to stay out of tax. For someone in the 85% zone, \"tax-exempt\" is not quite true: $1,000 of that interest makes $850 of benefits taxable, which costs $187 in the 22% bracket. They have accepted a lower yield and are still paying 18.7%.\n\nThe base amounts are fixed in the law and do not rise with inflation, so more people cross them each year.\n\nThe useful lever is where spending money comes from. Drawing on a Roth IRA or on savings, in place of a traditional IRA, can keep benefits untaxed.",
+          "followups": [
+            "Is it worth converting to a Roth before benefits begin?",
+            "When does municipal interest stop mattering?",
+            "How does a QCD affect provisional income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.provisional-income.card-plain": 1,
+        "tcp-year-end-tax-planning.provisional-income.card-example": 1,
+        "tcp-year-end-tax-planning.provisional-income.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.social-security-85-zone",
+      "hash": "3ed115ca8475",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When this retiree takes a dollar from an IRA, two things become taxable: the dollar itself, and 85 cents of Social Security that had been tax free until then. So a $1 withdrawal acts like $1.85 of income.\n\nAt a 12% rate, that is a little over 22 cents, nearly double what the bracket says. It does not go on forever. No more than 85% of the benefits can ever be taxed, so once that point is reached, there are no more benefits to pull in, and each dollar costs 12 cents again.",
+          "followups": [
+            "Where does the 85% zone start?",
+            "What if the money came from a Roth IRA?",
+            "What happens below the second base amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Income from the IRA.** $2,000 is taxable.\n2. **Benefits pulled in.** Above the second base amount, 85% of each extra dollar: 85% × $2,000 = $1,700.\n3. **Change in taxable income.** $2,000 + $1,700 = $3,700.\n4. **Tax.** 12% × $3,700 = **$444**.\n5. **Effective rate.** $444 ÷ $2,000 = 22.2%.\n\nThe usual slip is to answer 12% × $2,000 = $240. The other $204 comes from the benefits, and it appears on a different line of the return, which is why people do not connect it with the withdrawal.",
+          "followups": [
+            "What would the rate be in the 22% bracket?",
+            "What if all the benefits were already 85% taxable?",
+            "Could the withdrawal push up capital gains tax too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A retiree who budgets 12% for an IRA withdrawal comes up short. On $10,000, the tax is $2,220, not $1,200. In the 22% bracket, the same zone costs 40.7%, a rate that most people link with the very rich.\n\nIt also changes how to take money out. Small extra withdrawals every year may keep the retiree in the zone every year. One larger withdrawal in a single year can pass through it, after which each dollar costs only the bracket rate. Or the money can come from a Roth IRA, which stays outside the computation.\n\nConverting to a Roth before benefits begin avoids the zone altogether.",
+          "followups": [
+            "How do I tell when 85% has been reached?",
+            "Should large withdrawals be bunched into one year?",
+            "Do required minimum distributions cause this too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.social-security-85-zone.card-plain": 1,
+        "tcp-year-end-tax-planning.social-security-85-zone.card-steps": 1,
+        "tcp-year-end-tax-planning.social-security-85-zone.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.timing-equal-rates",
+      "hash": "fbfbbb2ec812",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.timing-equal-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the rate will be the same next year, the tax on a dollar of income is the same whichever year you report it. What changes is when you pay. Paying later is like getting a free loan from the government, so push income back.\n\nDeductions work the other way round. They put money in your pocket, and you would rather have that sooner, so pull them forward.\n\nWhen the rates are different, the rate matters far more than the wait. Then the first question is which year is cheaper, and the free loan comes second.",
+          "followups": [
+            "How large must a rate difference be to matter?",
+            "Which kinds of income can be deferred?",
+            "What if a phase-out applies in one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.timing-equal-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai is a self-employed designer who uses the cash method and expects to be in the 24% bracket this year and next. In December, Kai can choose when two things happen.\n\n- **A $10,000 invoice** sent in January rather than December moves 24% × $10,000 = $2,400 of income tax back a year. If Kai can earn 5% on that money, the delay is worth about $120.\n- **A $3,000 repair** for the studio, paid on December 30 rather than in January, brings $720 of tax saving forward a year.\n\nKai's total tax over the two years does not change. Only the dates do.",
+          "followups": [
+            "What if Kai expects the 32% bracket next year?",
+            "Does this also delay self-employment tax?",
+            "What if the customer pays before January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.timing-equal-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deferral at equal rates is real but modest: roughly a year's interest on the tax. On $10,000 of income at 24%, that might be $120. Knowing the size keeps clients from taking silly risks for it, such as delaying a bill to a customer who may not be around in January, or buying equipment they do not need because \"it's deductible.\"\n\nIt is also a habit that can hurt. People who defer every year without thinking will do it in a year when the next rate is higher, and give up far more than a year's interest. The rule is a starting point for years that look alike.",
+          "followups": [
+            "When should income be accelerated instead?",
+            "How do I estimate next year's rate?",
+            "What costs or risks come with deferring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.timing-equal-rates.card-plain": 1,
+        "tcp-year-end-tax-planning.timing-equal-rates.card-example": 1,
+        "tcp-year-end-tax-planning.timing-equal-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.timing-higher-rate-next-year",
+      "hash": "267072e814d0",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.timing-higher-rate-next-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Income is on sale this year: 24 cents of tax on the dollar rather than 35. So if some income could fall in either year, take it now, even though that means paying the tax sooner.\n\nDeductions are the opposite. Each one saves 24 cents now and 35 cents next year, so save them up.\n\nMost people have learned \"put off income, grab deductions,\" which works when rates are level or falling. A raise, a spouse going back to work, or the end of a business's early losses turns it upside down.",
+          "followups": [
+            "Which income can I realistically move?",
+            "How much should I accelerate before it backfires?",
+            "Do long-term gains follow the same logic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.timing-higher-rate-next-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira is in the 24% bracket at Polar Inc. and will be in the 35% bracket after a promotion on January 1.\n\n- **Nonqualified options** with a $20,000 bargain element: exercised in December, they cost 24% × $20,000 = $4,800 of income tax. In January, 35% × $20,000 = $7,000. Moving fast saves **$2,200**.\n- **A $5,000 gift to charity,** if Mira itemizes in both years: worth $1,200 in December and $1,750 in January. Waiting gains **$550**, before the 0.5% floor.\n\nBoth moves go against the usual year-end advice, and together they save $2,750.",
+          "followups": [
+            "What if the $20,000 pushed Mira into the 32% bracket?",
+            "What if the promotion falls through?",
+            "Would a Roth conversion help Mira too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.timing-higher-rate-next-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On autopilot, a client who defers $50,000 of income into the higher year pays 35% instead of 24%, or $5,500 more, to delay a tax bill by twelve months. That is a very expensive loan.\n\nThere are two cautions in the other direction. Enough extra income can push this year out of the 24% bracket, so the amount should be sized to fill the bracket and stop. And the plan rests on next year really being different. If the promotion does not come, the client has paid the tax a year early and gained nothing.\n\nThat is why the projection should cover both years before anyone acts.",
+          "followups": [
+            "How do I find the room left in this bracket?",
+            "What if next year's rate is only slightly higher?",
+            "Which deductions can wait until January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.timing-higher-rate-next-year.card-plain": 1,
+        "tcp-year-end-tax-planning.timing-higher-rate-next-year.card-example": 1,
+        "tcp-year-end-tax-planning.timing-higher-rate-next-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.tax-saved-by-timing",
+      "hash": "6433dc902f2b",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Neither the bonus nor the costs will go away. Whichever year they fall in, they will be taxed or deducted once. So moving them does not save the whole tax on them, only the difference between the two years' rates.\n\nThis year is the expensive year. Income is better off in the cheap year, and deductions do the most good in the expensive one. The gap between 32% and 24% is 8 cents, so each dollar put in its better year saves 8 cents. With $35,000 to place, that makes $2,800.",
+          "followups": [
+            "What if the rates were the other way around?",
+            "Can an employee choose the bonus year?",
+            "What if the bonus pushed up next year's bracket?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what a dollar moved is worth.** 32% - 24% = 8%.\n2. **Place the bonus in the 24% year.** 8% × $25,000 = $2,000 saved.\n3. **Place the deductions in the 32% year.** 8% × $10,000 = $800 saved.\n4. **Add.** $2,000 + $800 = **$2,800**.\n\nYou can check it with full totals. The best plan costs (24% × $25,000) - (32% × $10,000) = $2,800 of net tax. The worst costs (32% × $25,000) - (24% × $10,000) = $5,600. The difference is $2,800.\n\nThe slip is to count the whole 32% × $25,000 = $8,000 as saved. The bonus is still taxed, just next year at 24%.",
+          "followups": [
+            "What if both years were at 32%?",
+            "What if only half the costs could be moved?",
+            "Does deferring add any interest benefit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing that the prize is $2,800, not $8,000, keeps the decision honest. A client might accept real risk to save $8,000 but not $2,800, for example by leaving a $25,000 bonus with an employer that is short of cash.\n\nIt also shows how sensitive the plan is. If next year's rate turns out to be 32% after all, only the delay is gained. If it rises to 35%, moving the bonus costs money.\n\nAnd timing has to be real. An employee cannot ask payroll to hold a bonus check that is ready in December. It is taxed this year anyway, so the arrangement has to be in place before the money is available.",
+          "followups": [
+            "What is constructive receipt?",
+            "How certain should next year's rate be?",
+            "What if a phase-out changes one year's rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.tax-saved-by-timing.card-plain": 1,
+        "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps": 1,
+        "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.surviving-spouse-timing",
+      "hash": "abd929a047ba",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.surviving-spouse-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In the year a husband or wife dies, the survivor still files as a couple, with a couple's wide tax brackets. The next year, unless there is a dependent child, the survivor is a single person, and the brackets shrink to about half.\n\nThe income may not shrink much. Pensions, investments, and IRA withdrawals often continue. Pour the same income into half-size brackets, and more of it spills into the higher ones.\n\nSo the final joint year is the last chance to have income taxed at the couple's rates.",
+          "followups": [
+            "What kinds of income can be accelerated?",
+            "How does a dependent child change the plan?",
+            "What does filing as a qualifying surviving spouse do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.surviving-spouse-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben's spouse died in March of Year 1. There are no children. Ben expects taxable income of $90,000 in each year. To keep it simple, suppose the 12% rate ends at $100,000 on a joint return and at $50,000 for a single filer, with 22% above that.\n\n- **Year 1, joint:** all $90,000 is taxed below 22%, with $10,000 of room left.\n- **Year 2, single:** $40,000 is taxed at 22%.\n\nIf Ben converts $10,000 of a traditional IRA to a Roth in December of Year 1, it is taxed at 12%, for $1,200. Taken out in Year 2, the same $10,000 would cost $2,200. Acting in time saves **$1,000**.",
+          "followups": [
+            "What if Ben converted $30,000 instead?",
+            "What if Ben had a 10-year-old child?",
+            "How are Ben's Social Security benefits affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.surviving-spouse-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The higher tax arrives when a household has just lost part of its income, and it surprises nearly everyone. The survivor sees roughly the same pension and IRA withdrawals and a larger tax bill, year after year.\n\nThe Social Security base amounts drop as well, from $32,000 and $44,000 on a joint return to $25,000 and $34,000 for a single filer, so more of the benefits can become taxable.\n\nThe window closes on December 31 of the year of death, which may be only weeks away. A grieving person will not think of it, so an adviser who stays silent out of tact may cost them a chance that does not come back.",
+          "followups": [
+            "How much income should be accelerated?",
+            "Who signs the joint return for that year?",
+            "What if the death happens late in December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.surviving-spouse-timing.card-plain": 1,
+        "tcp-year-end-tax-planning.surviving-spouse-timing.card-example": 1,
+        "tcp-year-end-tax-planning.surviving-spouse-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.amt-year-timing",
+      "hash": "6ddd0a2b4053",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.amt-year-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In an AMT year, the regular tax is not in charge; the AMT is. So test each move by what it does to the AMT.\n\nPrepaying state tax lowers the regular tax, but the AMT ignores that deduction and simply makes up the difference. You end up paying the same total and the state has your money early.\n\nExtra income is a different story. The AMT charges it 26% or 28%, even if your regular bracket is 35%. For once, more income this year can be the cheaper choice.",
+          "followups": [
+            "How do I know I will owe AMT this year?",
+            "Which deductions still help in an AMT year?",
+            "How much income can I accelerate at that rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.amt-year-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam owes AMT this year because of a large ISO exercise. Sam itemizes, is under the SALT cap, and is in the 35% regular bracket both years. Suppose the 26% AMT rate applies and AMTI is below the exemption's phase-out threshold.\n\n- **Prepaying $8,000 of state tax in December:** the regular tax falls by 35% × $8,000 = $2,800, and the AMT rises by $2,800. Total saved: **$0**.\n- **Taking a $10,000 bonus in December rather than January:** it adds 26% × $10,000 = $2,600 this year, compared with $3,500 next year. Total saved: **$900**, as long as Sam still owes AMT after the bonus.\n\nIf Sam holds the $8,000 until January, it may save something next year.",
+          "followups": [
+            "What happens once the regular tax catches up?",
+            "Does Sam get any of the AMT back?",
+            "What if Sam's rate under the AMT were 28%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.amt-year-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Prepaying state tax is one of the most common year-end tips, and for these clients it does nothing except send money early. If the deduction would have counted next year, it is worse than nothing: at 35%, an $8,000 payment made in the wrong December wastes $2,800.\n\nThe advice on income has a limit of its own. Above the exemption's phase-out threshold, each extra dollar also takes away 50 cents of exemption, so a 28% rate really costs 42%. In that range, accelerating income is a mistake.\n\nA client who exercised ISOs this year therefore needs an AMT projection before making any other December move.",
+          "followups": [
+            "Where does the exemption phase-out begin?",
+            "Should charitable gifts be delayed in an AMT year?",
+            "What triggers the AMT besides stock options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.amt-year-timing.card-plain": 1,
+        "tcp-year-end-tax-planning.amt-year-timing.card-example": 1,
+        "tcp-year-end-tax-planning.amt-year-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.december-billing-vs-check",
+      "hash": "8575855c785b",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.december-billing-vs-check.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cash-method taxpayer has income when money comes in, or when it could have come in and they chose to wait. That second part is the trap.\n\nNobody has to send a bill the day the work is done. Until it is sent, the customer has nothing to pay, so waiting until January is fine. But when the customer is holding out a check, the money is already yours to take. Saying \"keep it until January\" does not change that. The law looks at when you could have had it, not when you decided to pick it up.",
+          "followups": [
+            "What if the check arrives in the mail in January?",
+            "Does this apply to accrual-method businesses?",
+            "What if the bank is closed that day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.december-billing-vs-check.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, a cash-method consultant, finishes a $15,000 project for Grizzly Inc. on December 18.\n\n**Jordan waits to bill.** The invoice goes out January 3 of Year 2, and Grizzly pays on January 20. The $15,000 is **Year 2** income.\n\n**Grizzly's manager gets ahead of it.** On December 22, the manager offers a check on the spot, and Jordan asks to have it held until after New Year's. Jordan deposits it on January 5, but the $15,000 is **Year 1** income, because Jordan could have had it on December 22.\n\nThe work and the deposit look almost the same in both cases. What differs is whether payment was available in December.",
+          "followups": [
+            "What if the contract said payment was due in January?",
+            "What if Grizzly reports it as paid in Year 1?",
+            "Would the result differ for an employee's bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.december-billing-vs-check.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving $15,000 off the right year's return understates that year's tax by $3,600 at 24%, before self-employment tax. The customer's records may show the check as ready in December, so the mismatch is easy for the IRS to find, and interest and penalties are added to the tax.\n\nUsed properly, the billing rule is one of the few timing tools a freelancer fully controls. Deciding by mid-December which invoices to send lets them move income to the cheaper year without any paperwork.\n\nIt has a cost, of course: a customer who is billed later pays later, and may not pay at all.",
+          "followups": [
+            "When would it be better to bill in December?",
+            "How do installment sales defer income?",
+            "What counts as constructive receipt for rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.december-billing-vs-check.card-plain": 1,
+        "tcp-year-end-tax-planning.december-billing-vs-check.card-example": 1,
+        "tcp-year-end-tax-planning.december-billing-vs-check.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.state-tax-prepayments",
+      "hash": "908b18cad442",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.state-tax-prepayments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can deduct a tax when you pay it, but it has to be a real tax, not a deposit to be sorted out later.\n\nA fourth-quarter state estimate is real if you truly expect to owe it, so paying it on December 28 instead of in January works. A property tax bill becomes real when the local government assesses it. Paying next year's tax before it has been assessed is just sending money to the county.\n\nAnd even a proper payment is worth nothing to someone who takes the standard deduction or has already hit the SALT cap.",
+          "followups": [
+            "What does assessed mean for property tax?",
+            "What if I pay more state tax than I owe?",
+            "How do I check whether I am under the cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.state-tax-prepayments.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava itemizes, is well under the SALT cap, and does not owe AMT. On December 28 of Year 1, Ava pays:\n\n- **$4,000 for the fourth state estimate,** due in January. Ava's projection shows that the tax will be owed, so the $4,000 is deductible in **Year 1**.\n- **$5,000 toward next year's property tax.** The county will not assess it until June of Year 2, so it is **not** deductible in Year 1.\n\nIf the county had already assessed the tax and sent a bill payable in two halves, Ava could have paid the second half in December and deducted it.",
+          "followups": [
+            "When can Ava deduct the $5,000?",
+            "How much does the $4,000 save in Year 1?",
+            "What if Ava were over the SALT cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.state-tax-prepayments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Paying $5,000 of unassessed property tax in December leaves a client with $5,000 less cash and no deduction. If the preparer claims it anyway, $1,200 of tax at 24% has to be paid back with interest.\n\nPadding a state estimate has the same problem. A client who sends $20,000 while expecting to owe $4,000 cannot deduct the extra, because there was never a tax to pay.\n\nMost often, though, the payment is simply pointless: the client is over the cap, takes the standard deduction, or is in the AMT. Checking those three things takes a minute and may keep the money in the bank until it is due.",
+          "followups": [
+            "Which year should the payment go in if rates change?",
+            "How does a pass-through entity tax avoid the cap?",
+            "Is a later state refund taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.state-tax-prepayments.card-plain": 1,
+        "tcp-year-end-tax-planning.state-tax-prepayments.card-example": 1,
+        "tcp-year-end-tax-planning.state-tax-prepayments.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.scheduled-law-changes",
+      "hash": "1a345f6005a1",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.scheduled-law-changes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some parts of the tax law come with an end date. The deductions for tips, overtime, car loan interest, and seniors stop after 2028. The generous ceiling on state and local taxes drops back to $10,000 in 2030, for everyone, whatever their income.\n\nThe bigger pieces, such as the tax brackets and the standard deduction, no longer have an end date. A few years ago, planners were hurrying to use low rates before they ran out. That reason to hurry is gone. Now only these few items have a clock on them.",
+          "followups": [
+            "What happens to the SALT cap between now and 2030?",
+            "Which changes began in 2026?",
+            "Could Congress change these dates again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.scheduled-law-changes.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Alex itemize, have MAGI of $250,000, and pay $25,000 of state and local tax a year.\n\n- **Through 2029,** they are under the cap and deduct all $25,000.\n- **From 2030,** they deduct $10,000. The lost $15,000 costs 24% × $15,000 = **$3,600** a year.\n\nSuppose the second half of their 2029 property tax, $6,000, has already been assessed and is due in January 2030. Paid in December 2029, it is fully deductible, because they are still well under the cap. Paid in January, it is worth nothing, because their other state taxes already fill the $10,000.",
+          "followups": [
+            "What if they also owed AMT in 2029?",
+            "How should a high-income couple plan for 2030?",
+            "What if they take the standard deduction in 2030?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.scheduled-law-changes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Planning around the wrong deadline costs money. A client who still believes that the low brackets are about to expire may rush income into this year and pay tax early for no reason.\n\nThe real deadlines deserve attention. A homeowner in a high-tax state can lose a five-figure deduction in 2030. A worker who depends on the overtime or tips deduction will see higher income tax on the same pay starting in 2029, and should adjust withholding then.\n\nIt also affects long projections. A retirement or cash flow plan that carries today's SALT and senior deductions forward for ten years understates the tax in most of them.",
+          "followups": [
+            "What is the SALT cap in 2029?",
+            "Does the 0.5% charitable floor ever expire?",
+            "Which deductions are best used before 2029?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.scheduled-law-changes.card-plain": 1,
+        "tcp-year-end-tax-planning.scheduled-law-changes.card-example": 1,
+        "tcp-year-end-tax-planning.scheduled-law-changes.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.prepaid-mortgage-interest",
+      "hash": "1541becf9f12",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Mortgage interest is rent on borrowed money, paid after you have used it. The payment due on January 1 is for December. If you make it in December, you are paying for a month that is nearly over, so it counts this year.\n\nThe February 1 payment is for January. Pay it in December and you are paying for a month that has not happened yet. The law makes you wait: interest is deducted in the period it belongs to, however early the check goes out.",
+          "followups": [
+            "What if I make several payments ahead?",
+            "Does this only help people who itemize?",
+            "What about the principal in the payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley itemizes. On December 20, Year 1, Riley makes two mortgage payments at once:\n\n- **Due January 1, Year 2:** $1,500 of interest, for December. Deductible in **Year 1**.\n- **Due February 1, Year 2:** $1,490 of interest, for January. Deductible in **Year 2**.\n\nYear 1 therefore has one extra month of interest. If Riley always paid on the due date before, that makes thirteen months in Year 1. But the January payment is now used up, so Year 2 will have only eleven unless Riley pays early again next December. The benefit comes once.",
+          "followups": [
+            "How much tax does the extra month save?",
+            "Is it better to skip this if rates rise next year?",
+            "How are points treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People looking for a last-minute deduction sometimes send the bank three or four payments in December. Only one of them counts. On $1,500 of interest a month, a client who expected to deduct $6,000 gets $1,500, and has tied up a lot of cash at the time of year when it is often needed.\n\nEven the one that counts is modest: $360 at a 24% rate, and mostly a matter of timing, since next year will have a month less unless the client does it again.\n\nIt is worth doing when this is the year they itemize, as in a bunching plan. In a year when they take the standard deduction, it is wasted entirely.",
+          "followups": [
+            "What other deductions can be moved into December?",
+            "How does bunching work with mortgage interest?",
+            "Does the $750,000 debt limit still apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-plain": 1,
+        "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-example": 1,
+        "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.mortgage-points",
+      "hash": "a783774f9139",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.mortgage-points.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Points are interest paid up front to get a lower rate. Since they buy a lower rate for the whole loan, the general rule spreads the deduction over the whole loan.\n\nBuying your main home gets an exception, because the points are part of the cost of moving in, and the law lets you deduct them at once. The other conditions make sure they are really points: lenders in the area normally charge them, and the amount is not inflated to hide some other fee.\n\nRefinancing does not get the exception. Neither does a vacation home.",
+          "followups": [
+            "How are points on a refinance deducted?",
+            "What if the seller pays the points?",
+            "Do points on a home equity loan count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.mortgage-points.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai buys a main home with a $400,000 mortgage and pays 2 points, or 2% × $400,000 = **$8,000**. Points are customary in the area, and 2 is a normal number there. Kai itemizes, so the whole $8,000 is deductible this year.\n\nFour years later, Kai refinances for a new 30-year term at a lower rate and pays $6,000 of points. The new loan does not buy, build, or improve the home, so the points are spread over its life: $6,000 ÷ 30 = **$200** a year.\n\nIt is the same kind of fee on the same house. The purpose of the loan makes the difference.",
+          "followups": [
+            "What if part of the refinance paid for a new roof?",
+            "What if Kai took the standard deduction this year?",
+            "What if the first loan were for a second home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.mortgage-points.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a buyer in the 24% bracket, $8,000 of points deducted at once saves $1,920, just when moving costs are highest. Spread over 30 years, the same points save $64 a year. A preparer who treats purchase points like refinance points makes the client wait decades for the money.\n\nThe opposite mistake, deducting refinance points in full, understates the tax and has to be paid back.\n\nThere is also a planning point. The deduction helps only if the buyer itemizes that year. Someone who closes in December, with a single month of interest, may be better off with the standard deduction, and the points then save nothing extra.",
+          "followups": [
+            "Is paying points worth it in the first place?",
+            "How do I know what is customary in my area?",
+            "Does the size limit on mortgage debt affect points?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.mortgage-points.card-plain": 1,
+        "tcp-year-end-tax-planning.mortgage-points.card-example": 1,
+        "tcp-year-end-tax-planning.mortgage-points.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.roth-deferrals-before-a-raise",
+      "hash": "372f711779d5",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two kinds of 401(k) contribution differ in when you pay the tax: now for Roth, at withdrawal for pretax. So the question is when tax is cheapest for you.\n\nAt the moment you are paying 24 cents on the dollar, and from January it will be 32. Paying now, while it is cheap, is the Roth choice. A pretax contribution would give up the 24% rate and leave the bill for later, when it may be higher.\n\nFrom January on, the answer can change, because then each pretax dollar saves 32 cents.",
+          "followups": [
+            "What if I expect a low rate in retirement?",
+            "Can I switch between Roth and pretax midyear?",
+            "Is the employer match also Roth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan will move from the 24% to the 32% bracket on January 1 and can defer $6,000 of pay before then.\n\n- **Roth now:** Morgan pays 24% × $6,000 = $1,440 of tax this year. The $6,000 and its growth later come out tax free.\n- **Pretax now:** Morgan saves $1,440 this year, but if withdrawals are taxed at 32%, the same $6,000 costs $1,920, and its growth is taxed as well.\n\nFrom January, Morgan might switch to pretax deferrals, where each $6,000 saves $1,920 up front. Roth in the cheap year and pretax in the expensive one puts each choice where it does the most good.",
+          "followups": [
+            "What if Morgan retires in the 12% bracket?",
+            "Would a Roth conversion do the same thing?",
+            "Does the plan have to allow Roth deferrals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference is easy to put in dollars. Suppose the money doubles before retirement and is then taxed at 32%. A $6,000 pretax deferral becomes $12,000, or $8,160 after tax. The same take-home cost buys $4,560 of Roth, which becomes $9,120 with no tax left to pay. That is $960 more.\n\nBut the last assumption carries the result. If the client will live on a small income in retirement and pay 12%, the pretax deferral wins, raise or no raise. A client's rate at withdrawal matters more than next year's, so ask about retirement plans as well as the promotion.",
+          "followups": [
+            "How do I guess my tax rate in retirement?",
+            "Should I split deferrals between the two?",
+            "What is the deadline for changing deferrals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-plain": 1,
+        "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-example": 1,
+        "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.long-term-gains-before-a-raise",
+      "hash": "ced0503e0b7b",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A raise changes the rate on wages and on anything taxed like wages. Short-term gains are in that group, so they go from 24% to 32% along with the salary. If they are going to be taken anyway, take them while they are cheap.\n\nLong-term gains live in a separate system with its own rates. This person is at 15% this year and at 15% next year. Selling early gains nothing, so there is no tax reason to hurry.",
+          "followups": [
+            "When does the long-term rate change to 20%?",
+            "What if I am about to reach the one-year mark?",
+            "Do losses follow the same logic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben's ordinary rate goes from 24% to 32% on January 1. Ben plans to sell two holdings soon, each with a $10,000 gain:\n\n| Holding | Tax if sold in December | Tax if sold in January |\n|---|---:|---:|\n| Cub Co., held 5 months | $2,400 | $3,200 |\n| Kodiak Co., held 3 years | $1,500 | $1,500 |\n\nSelling Cub Co. in December saves **$800**. For Kodiak Co., the date makes no difference to the rate, so Ben can decide on investment grounds alone.\n\nIf Ben is willing to keep Cub Co. for seven more months, the gain turns long-term and costs only $1,500.",
+          "followups": [
+            "What if Cub Co. falls during those seven months?",
+            "What if Ben also had a capital loss?",
+            "Would the NIIT change these numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients who hear \"accelerate income before your raise\" may sell everything, including shares they have held for years. On long-term holdings, that means paying the 15% a year early, or years early, for no saving, and perhaps leaving an investment they wanted to keep.\n\nThere are two things to check before relying on \"it does not matter.\" If the raise takes MAGI over the net investment income tax threshold, next year's long-term gains cost 18.8% instead of 15%, and selling now does help. And a short-term gain close to its one-year date is usually worth waiting for, since 15% beats 24%.",
+          "followups": [
+            "What is the NIIT threshold?",
+            "Which gains should be realized first?",
+            "How does an installment sale fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-plain": 1,
+        "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-example": 1,
+        "tcp-year-end-tax-planning.long-term-gains-before-a-raise.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.donor-advised-fund-timing",
+      "hash": "61d22e46e0f9",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.donor-advised-fund-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A donor-advised fund is like a charitable savings account run by a public charity. Once your money goes in, it belongs to the charity, and that is the gift. Later you suggest where it should go, but you are no longer giving anything of your own, so there is nothing more to deduct.\n\nThis lets you take four years of deductions at once and still support your charities a little each year.\n\nThe deduction exists only on an itemized return. The small deduction for people who do not itemize was written for direct gifts and leaves these funds out.",
+          "followups": [
+            "Can I take money back out of the fund?",
+            "Can I put stock in instead of cash?",
+            "What cannot be paid from a donor-advised fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.donor-advised-fund-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam and Jordan file jointly, with AGI of $200,000 and $20,000 of state taxes and mortgage interest. In December of Year 1 they put $40,000 in a donor-advised fund, and the fund grants $10,000 a year to a shelter in Years 2 through 5.\n\n**Year 1:** they itemize. After the 0.5% floor of $1,000, the gift counts for $39,000, for a total of $20,000 + $39,000 = **$59,000**.\n\n**Years 2 to 5:** they take the standard deduction. The four grants add **nothing**, even though the shelter's thank-you letters go to them.\n\nGiving the shelter $10,000 a year directly would have left them near the standard deduction every year.",
+          "followups": [
+            "Which AGI limit applies to the $40,000?",
+            "Would stock have been better than cash?",
+            "Can they still make small direct gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.donor-advised-fund-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The fund is most valuable in a year of unusually high income, such as the sale of a business. The client can deduct years of future giving at a top rate now, and decide on the charities later. At 35% rather than 24%, $40,000 of gifts saves $4,400 more.\n\nTwo mistakes undo it. One is putting a few thousand dollars in the fund in a year when the client takes the standard deduction: nothing is deductible, while cash given straight to a charity would have counted up to $1,000, or $2,000 on a joint return. The other is deducting the grants when they are paid, which claims the same gift twice.",
+          "followups": [
+            "How does the fund work with a bunching plan?",
+            "What deadline applies to a December contribution?",
+            "Is a private foundation a better choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.donor-advised-fund-timing.card-plain": 1,
+        "tcp-year-end-tax-planning.donor-advised-fund-timing.card-example": 1,
+        "tcp-year-end-tax-planning.donor-advised-fund-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.bunching-comparison",
+      "hash": "bd463961bbda",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.bunching-comparison.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a normal year this client's list of deductions does not beat the standard amount, so most of their giving brings no tax benefit. They get $32,000 whether they are generous or not.\n\nBy making two years of gifts in one, they push Year 1's list up to $41,000. In Year 2 they give nothing directly and simply take the $30,000 that everyone gets.\n\nOne great year and one plain year add up to $71,000, compared with two ordinary ones at $64,000. The gifts are the same; $7,000 more of them count.",
+          "followups": [
+            "What if Year 2 also had a small cash gift?",
+            "How much tax does $7,000 of deduction save?",
+            "Would bunching three years do even better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.bunching-comparison.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **No bunching.** Each year is $30,000 + $2,000 = $32,000, so two years give $32,000 × 2 = $64,000.\n2. **Bunching, Year 1.** Itemize $41,000. It replaces the standard deduction; it is not added to it.\n3. **Bunching, Year 2.** All the gifts were made in Year 1, so only the $30,000 standard deduction is left.\n4. **Compare.** $41,000 + $30,000 = $71,000, and $71,000 - $64,000 = **$7,000**.\n\nThe slip is to give Year 2 the usual $32,000, which makes the gain look like $9,000. The $2,000 extra requires cash given directly to a public charity that year.",
+          "followups": [
+            "What if Year 1's itemized total were only $33,000?",
+            "What if they gave $2,000 directly in Year 2?",
+            "Where does the $41,000 come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.bunching-comparison.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At a 24% rate, $7,000 of extra deductions is $1,680 of tax saved for changing the date on a check. A client who gives every year and never compares the two patterns leaves that behind every two years.\n\nThe comparison also shows when not to bother. The big year has to make up for the $2,000 lost in the off year, so here the plan pays only if Year 1's itemized total is more than $34,000: $64,000 - $30,000. A client whose bunched total would be $33,000 loses by it, even though $33,000 is more than the standard deduction. The two-year total is the figure to look at, not one good year.",
+          "followups": [
+            "What if rates differ between the two years?",
+            "Does a donor-advised fund help here?",
+            "How does the 0.5% floor enter the comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.bunching-comparison.card-plain": 1,
+        "tcp-year-end-tax-planning.bunching-comparison.card-steps": 1,
+        "tcp-year-end-tax-planning.bunching-comparison.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.give-stock-and-buy-back",
+      "hash": "6ad681e0bcf0",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.give-stock-and-buy-back.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You were going to give cash and keep your stock. Swap them. Give the stock, and use the cash to buy the same number of shares back.\n\nAt the end of the day, the charity has the same value and you own the same investment. But the old shares carried years of untaxed growth, and that growth left with them. Your new shares start fresh at today's price.\n\nThe wash sale rule does not get in the way. It is there to stop people from claiming a loss while keeping the stock, and here nobody is claiming a loss.",
+          "followups": [
+            "How long must I have held the stock?",
+            "Which AGI limit applies to the gift?",
+            "Can I buy the shares back the same day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.give-stock-and-buy-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai plans to give $25,000 in cash to a public charity and also owns 500 shares of Kodiak Co., bought years ago at $10 and now worth $50.\n\nInstead, Kai gives the 500 shares and spends the $25,000 on 500 new ones.\n\n- **Deduction:** 500 × $50 = $25,000, the same as for cash\n- **Gain never taxed:** 500 × ($50 - $10) = $20,000\n- **Basis in the new shares:** $25,000, up from $5,000\n\nIf Kai later sells at $50, there is no gain. With the old shares, the tax would have been 15% × $20,000 = **$3,000**.",
+          "followups": [
+            "What if Kai had held the shares for 6 months?",
+            "What if the shares were worth less than $10?",
+            "When do the new shares become long-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.give-stock-and-buy-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many donors write a check out of habit while sitting on stock with large gains. For the same deduction, they keep a tax bill they could have given away. On $20,000 of growth, that is $3,000 at 15%, or $3,760 with the 3.8% net investment income tax.\n\nThe usual objection is \"But I like that stock.\" Buying it back answers that at no tax cost. It has only small drawbacks: the new shares start a new holding period, and gifts of stock have a lower AGI limit than cash, 30% rather than 60%.\n\nIt has to be planned, though. The shares must reach the charity before year end.",
+          "followups": [
+            "How early in December should the transfer start?",
+            "Which of my shares should I give first?",
+            "Does this work with a donor-advised fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.give-stock-and-buy-back.card-plain": 1,
+        "tcp-year-end-tax-planning.give-stock-and-buy-back.card-example": 1,
+        "tcp-year-end-tax-planning.give-stock-and-buy-back.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.medical-expense-bunching",
+      "hash": "5141c36a4207",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.medical-expense-bunching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Only medical costs above $6,000 in a year count, so the first $6,000 is wasted every year. The goal is to waste it once, not twice.\n\nThis year's bills are already at $5,000, almost at the line. The dental work will push them well over, and most of it becomes deductible. Next year starts from only $3,000, so the same work would spend much of itself just climbing to the line.\n\nPut the movable cost in the year that is already nearly full.",
+          "followups": [
+            "What if next year's costs were expected to be higher?",
+            "Does this help if I take the standard deduction?",
+            "Must the work be done by December 31?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.medical-expense-bunching.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Dental work in December**\n\n1. This year: $5,000 + $4,000 = $9,000, and $9,000 - $6,000 = $3,000 deductible.\n2. Next year: $3,000 is under the floor, so $0.\n3. Two-year total: **$3,000**.\n\n**Dental work in January**\n\n1. This year: $5,000 is under the floor, so $0.\n2. Next year: $3,000 + $4,000 = $7,000, and $7,000 - $6,000 = $1,000 deductible.\n3. Two-year total: **$1,000**.\n\nDecember wins by $2,000 of deductions.\n\nThe slip is to look at only one year. Always total both, because the cost that leaves one year lands in the other.",
+          "followups": [
+            "What if the floor fell next year?",
+            "What if insurance paid half of the dental bill?",
+            "What if the work could be split between years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.medical-expense-bunching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client who itemizes at a 22% rate saves $440 by choosing December, for care they were going to have anyway. Dentists' schedules fill up near the holidays, so it has to be noticed in the fall.\n\n\"Do it now\" is not always right, though. If next year's other costs were expected to be $8,000, January would win: $8,000 + $4,000 - $6,000 = $6,000 deductible, against $3,000 this year plus $2,000 next year.\n\nAnd prepaying does not work. Paying in December for treatment to be given in March generally earns no deduction this year, so the care itself has to happen in time.",
+          "followups": [
+            "Which kinds of care can be rescheduled?",
+            "Does charging it to a credit card count as payment?",
+            "Would an HSA be a better way to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.medical-expense-bunching.card-plain": 1,
+        "tcp-year-end-tax-planning.medical-expense-bunching.card-steps": 1,
+        "tcp-year-end-tax-planning.medical-expense-bunching.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.year-end-gift-dates",
+      "hash": "8c06debda480",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.year-end-gift-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A gift is made when it has left your control, and each way of giving has its own moment for that.\n\nDrop a check in the mail and you have let go of it. Charge your card and the charity gets its money now, while you owe the bank. A pledge is only a promise, so nothing has been given until you pay. And telling your broker to move shares is only an instruction. You could still cancel it, so the gift is made when the shares arrive.\n\nThe surprise is that stock, often the largest gift, is the slowest.",
+          "followups": [
+            "What if my check is cashed in January?",
+            "What if my check bounces?",
+            "Do these dates apply to donor-advised funds too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.year-end-gift-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira makes four gifts at the end of Year 1:\n\n| Gift | What happens | Year |\n|---|---|---|\n| $1,000 check | Mailed December 30, cashed January 8 | Year 1 |\n| $500 by credit card | Charged December 31, bill paid in February | Year 1 |\n| $5,000 pledge | Signed December 15, paid in March | Year 2 |\n| $8,000 of stock | Broker told December 29, shares arrive January 3 | Year 2 |\n\nMira thought of all of it as Year 1 giving: $14,500. Only **$1,500** counts then, and $13,000 belongs to Year 2.",
+          "followups": [
+            "How could Mira have moved the stock in time?",
+            "Can Mira pay the pledge by credit card in December?",
+            "What proof of the mailing date is needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.year-end-gift-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A late transfer can undo a whole plan. Suppose a client sells a business, faces the 35% bracket this year only, and gives $50,000 of stock to match. If the shares arrive on January 3, the deduction moves to a year taxed at 24%, where it is worth $12,000 instead of $17,500. The $5,500 difference comes from a few days of processing.\n\nA bunching plan suffers in the same way: the big year is not big enough, and the gift may land in the year meant for the standard deduction.\n\nStarting stock gifts in early December and confirming their arrival prevents it. If time runs out, a mailed check still works.",
+          "followups": [
+            "When should a stock transfer be started?",
+            "Can the broker backdate the gift?",
+            "Does a text or online donation count when made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.year-end-gift-dates.card-plain": 1,
+        "tcp-year-end-tax-planning.year-end-gift-dates.card-example": 1,
+        "tcp-year-end-tax-planning.year-end-gift-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.qcd-requirements",
+      "hash": "4a9b5428a4c9",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.qcd-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally, money that comes out of a traditional IRA is income to you, even if you give it away the next minute. A QCD avoids that by never letting the money pass through your hands: the IRA pays the charity itself.\n\nBecause it is a special favor, the terms are strict. You must have reached 70½ by the actual day of the transfer, not merely sometime that year. And the money must go to a working public charity, not to a fund or foundation that might hold it for years under the donor's influence.",
+          "followups": [
+            "Does a QCD count toward my required distribution?",
+            "Is there a yearly limit on QCDs?",
+            "What if the check is mailed to me first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.qcd-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex turns 70 on June 10 and so reaches 70½ on **December 10**. Alex wants to send $6,000 from an IRA to a food bank, a public charity.\n\n- **Trustee pays the food bank on November 20:** too early. Alex has a $6,000 taxable distribution and an ordinary $6,000 gift.\n- **Trustee pays the food bank on December 15:** a valid QCD. The $6,000 is never income.\n- **Trustee pays Alex on December 15, and Alex writes a check that afternoon:** not a QCD, because the money went through Alex.\n\nOnly one of the three works, though the food bank gets $6,000 every time.",
+          "followups": [
+            "What does Alex deduct in the cases that fail?",
+            "Could Alex send it to a donor-advised fund?",
+            "How is a QCD shown on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.qcd-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mistakes here generally cannot be repaired. Once the cash has reached the owner, it is taxable income, and giving it away brings at most an ordinary deduction. On $10,000, a single client who takes the standard deduction can deduct only $1,000 of the gift, and owes 22% × $9,000 = $1,980 because the check was made out to the wrong name.\n\nOrder matters too. The first dollars out of an IRA each year count as the required distribution, so a client who takes it in cash in January cannot use a QCD to cover it in December.\n\nPreparers have to ask, because the form that reports the withdrawal may not say that it went to charity.",
+          "followups": [
+            "Can a QCD come from a 401(k)?",
+            "What if I want to give more than the limit?",
+            "When in the year should a QCD be made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.qcd-requirements.card-plain": 1,
+        "tcp-year-end-tax-planning.qcd-requirements.card-example": 1,
+        "tcp-year-end-tax-planning.qcd-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.qcd-vs-deduction",
+      "hash": "269eb43877a8",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.qcd-vs-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to be free of tax on money you give away. One is to count it as income and then subtract it. The other is never to count it at all. A QCD is the second, and it is cleaner.\n\nSubtracting has conditions: you must itemize, a floor takes the first slice, and there are limits. Many retirees get little or no deduction. Leaving the money out of income needs none of that. And because the income never appears, everything measured by income, such as how much Social Security is taxed, stays lower too.",
+          "followups": [
+            "When would an ordinary gift be better than a QCD?",
+            "Does a QCD help someone under 70½?",
+            "Why is no deduction allowed as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.qcd-vs-deduction.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is 74, single, takes the standard deduction, and gives $8,000 a year to a shelter, a public charity. The money comes from a traditional IRA, and Morgan is in the 22% bracket.\n\n- **Withdraw and donate:** AGI rises by $8,000. The non-itemizer deduction covers only $1,000, so $7,000 is taxed: 22% × $7,000 = $1,540.\n- **QCD:** AGI rises by $0 and the tax is **$0**.\n\nThe shelter gets $8,000 either way, and in both cases the $8,000 counts toward Morgan's required minimum distribution. The QCD saves Morgan $1,540, and more if the higher AGI would have made Social Security benefits taxable.",
+          "followups": [
+            "What if Morgan itemized?",
+            "What if Morgan had already taken the required distribution?",
+            "How would the senior deduction be affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.qcd-vs-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A retiree who withdraws from an IRA and writes checks to a church every Sunday may be paying tax on money they never kept, year after year. Nothing on the return points it out; only a question about where the gifts come from does.\n\nThe lower AGI can be worth nearly as much again. For a client whose benefits are phasing into tax, $5,000 left out of income also keeps up to $4,250 of Social Security untaxed.\n\nIt is not the answer for everyone. Someone who holds stock with large gains and itemizes may do better giving the shares, which also removes the capital gains tax.",
+          "followups": [
+            "How does a QCD keep benefits from being taxed?",
+            "Can I give both a QCD and stock?",
+            "Is there an annual limit on the exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.qcd-vs-deduction.card-plain": 1,
+        "tcp-year-end-tax-planning.qcd-vs-deduction.card-example": 1,
+        "tcp-year-end-tax-planning.qcd-vs-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year",
+      "hash": "4b0f964e0c4d",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This couple is adding up their list for the year in which they made two years of gifts at once. State taxes and mortgage interest go on at full value, since both are within their limits.\n\nThe gift needs a small haircut first. Since 2026, the first half of one percent of income given to charity does not count. On $200,000 of income, that is $1,000, so $20,000 of giving counts for $19,000. The list totals $39,000, well above the standard deduction they would otherwise take.",
+          "followups": [
+            "Does the floor apply to each gift separately?",
+            "What if the gift had been stock?",
+            "How does $39,000 compare with not bunching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **State and local taxes.** $14,000 is under the 2026 cap of $40,400, so all of it counts.\n2. **Mortgage interest.** $6,000 counts in full.\n3. **Charitable floor.** 0.5% × $200,000 = $1,000.\n4. **Gifts after the floor.** $20,000 - $1,000 = $19,000. This is far below 60% of AGI, so no other limit applies.\n5. **Total.** $14,000 + $6,000 + $19,000 = **$39,000**.\n\nThe slip is to skip step 3 and answer $40,000. Another is to think that a gift to a donor-advised fund does not count. It is left out only of the deduction for people who do **not** itemize.",
+          "followups": [
+            "What if AGI were $400,000?",
+            "Should they itemize with this total?",
+            "What would the total be with a $10,000 gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The total answers a yes-or-no question: is the big year big enough? The 2026 standard deduction for a couple is $32,200, so $39,000 beats it by $6,800, worth $1,496 at a 22% rate. With only one year's $10,000 of gifts, the list would be $29,000, and itemizing would be pointless.\n\nThe floor gives one more reason to bunch. It is charged in every year that a couple itemizes gifts. Giving $20,000 once loses $1,000. Giving $10,000 twice and itemizing both times would lose $2,000. A plan that ignores the floor overstates the deduction, by more the higher the income.",
+          "followups": [
+            "What do they deduct the following year?",
+            "Can the amount lost to the floor carry forward?",
+            "What raises or lowers the floor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-plain": 1,
+        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps": 1,
+        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction",
+      "hash": "3e75fc37129e",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The couple has two packages to choose from. The itemized one is worth $29,000. The other is the standard deduction, and since 2026 it comes with an extra: up to $2,000 for cash given to charity.\n\nThey gave $10,000 in cash, so they qualify for the full extra. The second package is worth $34,200, and it wins easily.\n\nThey cannot mix the two. If they itemize, their gifts are already on the list, and the extra $2,000 does not apply.",
+          "followups": [
+            "What happens to the other $8,000 of gifts?",
+            "What if they had given stock instead of cash?",
+            "Would bunching their gifts help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the itemized choice.** $29,000, gifts included.\n2. **Find the non-itemizer deduction.** They gave $10,000 in cash to public charities, but a joint return can count only $2,000.\n3. **Add it to the standard deduction.** $32,200 + $2,000 = $34,200.\n4. **Take the larger.** $34,200 is more than $29,000, so they do not itemize and deduct **$34,200**.\n\nThe slips are to stop at $32,200, forgetting the extra, or to add the $2,000 to the itemized side. The extra goes only with the standard deduction.",
+          "followups": [
+            "What itemized total would change the answer?",
+            "What if the gifts went to a donor-advised fund?",
+            "What is the limit for a single person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forgetting the $2,000 costs this couple $440 at a 22% rate. Itemizing out of habit, because they always have, costs more: $5,200 of deductions, or $1,144.\n\nIt also moves the line. For a couple who give at least $2,000 in cash, itemizing pays only when the list is over **$34,200**, not $32,200. A couple with $33,000 of itemized deductions looks as if they should itemize, and would lose $1,200 of deductions by doing it.\n\nThe other lesson is that $8,000 of their giving brings no tax benefit this way. That is the couple who should look at making two years of gifts in one.",
+          "followups": [
+            "How much would bunching add for them?",
+            "Does being 65 or older change the comparison?",
+            "Do state taxes affect the choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-plain": 1,
+        "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-steps": 1,
+        "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-year-end-tax-planning.choosing-stock-to-give",
+      "hash": "9ff5d387cd9d",
+      "answers": [
+        {
+          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The charity does not care which stock it gets; each is worth $30,000. For the donor, the three are very different.\n\nStock X has grown sixfold, and that growth has never been taxed. Give it away and the tax on the growth goes away too. Stock Y has grown, but it is too new, so the law lets the donor deduct only what it cost. Stock Z has lost money, and that loss is worth something only if the donor sells.\n\nSo give the old winner, wait on the young one, and sell the loser.",
+          "followups": [
+            "What if Y were held four more months?",
+            "Can the donor buy X back afterward?",
+            "What can Z's loss be used against?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Suppose the client is taxed at 24% on ordinary income and short-term gains and 15% on long-term gains. Compare the value of each choice, before the 0.5% floor:\n\n1. **Give X.** Deduction: 24% × $30,000 = $7,200. Tax avoided on the $25,000 gain: 15% × $25,000 = $3,750. Total: **$10,950**.\n2. **Give Y.** Held 8 months, so the deduction is its $20,000 basis: 24% × $20,000 = $4,800. Tax avoided on the $10,000 gain: $2,400. Total: $7,200.\n3. **Sell Z and give the cash.** Deduction: $7,200. Loss of $15,000 used against long-term gains: 15% × $15,000 = $2,250. Total: $9,450.\n\nX is best. Giving Z itself would be worth only $7,200, because the loss would be gone. That is the common slip: handing the charity the stock you would like to be rid of.",
+          "followups": [
+            "What if the client had no gains to offset?",
+            "What if X had been held for only 11 months?",
+            "Does an AGI limit affect the choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Left alone, many people give the stock they are unhappy with. Here that is Z, and it throws away a $15,000 loss while the untaxed gain in X stays in the account, waiting to be taxed.\n\nThe dates matter as much as the prices. Y will pass the one-year mark in a little over four months. Given then, it would be deductible at its full value, so a donor who wants to use it should wait.\n\nSomeone who gives every year can work through a portfolio this way: the oldest and largest gains go to charity, and the losses are sold. Over time, that removes a great deal of tax at no cost to the charity.",
+          "followups": [
+            "How do I find the basis of each lot?",
+            "What if I only own stocks with losses?",
+            "Is an appraisal needed for traded stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-year-end-tax-planning.choosing-stock-to-give.card-plain": 1,
+        "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps": 1,
+        "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters": 1
+      }
+    }
+  ]
+}

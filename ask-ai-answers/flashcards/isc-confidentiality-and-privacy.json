@@ -1,0 +1,1979 @@
+{
+  "chapter": "isc-confidentiality-and-privacy",
+  "cards": [
+    {
+      "question": "isc-confidentiality-and-privacy.encryption-terms",
+      "hash": "6b4b152fa230",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-terms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Encryption scrambles a message so that only someone holding the right secret can read it. The readable version is the plaintext, the scramble is the ciphertext, and the secret is the key.\n\nThe recipe for scrambling, the algorithm, is usually public, and that is fine. Everyone knows how a combination lock works, and it still keeps people out, because they do not know your numbers. So all the secrecy goes into the key. A stranger who has the scramble and the recipe, but not the key, has nothing useful.",
+          "followups": [
+            "What happens to the data if the key is lost?",
+            "Where should a company keep its keys?",
+            "Does encryption show whether data was changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-terms.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. encrypts its payroll file before storing it with a cloud provider. The file that lists each person's salary is the **plaintext**. What the provider stores is a string of meaningless characters, the **ciphertext**. A long secret number that Kodiak keeps in-house is the **key**.\n\nAn employee at the provider copies the stored file and gets nothing readable. Then a Kodiak clerk emails the key to a coworker, and the message ends up with a contractor who also has the file. The contractor can now read every salary, although nobody broke the algorithm.",
+          "followups": [
+            "How should Kodiak have shared the key?",
+            "What should Kodiak do once the key leaks?",
+            "Would the file be protected while being uploaded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-terms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers hear \"the data is encrypted\" and stop asking questions. The useful question is who can get at the key. If it sits in the same folder as the file, or in a script every developer can open, a thief who takes the data takes the key too, and the customers whose records were \"protected\" are exposed all the same.\n\nIt also tells an auditor where to look. A strong algorithm is easy to confirm in a minute. The list of people who can reach the key is what really decides who can read the data.",
+          "followups": [
+            "Who should not have access to the key?",
+            "What does a hardware security module do?",
+            "How often should a key be replaced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.encryption-terms.card-plain": 1,
+        "isc-confidentiality-and-privacy.encryption-terms.card-example": 1,
+        "isc-confidentiality-and-privacy.encryption-terms.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.symmetric-vs-asymmetric",
+      "hash": "4f6ec2dc7f6d",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.symmetric-vs-asymmetric.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With symmetric encryption, two people share one key, like roommates with copies of the same house key. It works quickly, but the second person has to get their copy somehow, and anyone who intercepts it on the way can walk in too.\n\nAsymmetric encryption solves that handoff. Each person has two matched keys and gives one away freely. What the public key locks, only the private key opens, so nothing secret has to travel. The price is speed. The math is heavy, so it is saved for small jobs, such as passing along a symmetric key.",
+          "followups": [
+            "Which algorithms belong to each kind?",
+            "How do real systems combine the two?",
+            "Which key would I use to sign something?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.symmetric-vs-asymmetric.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. needs to send its bank a huge file of transaction records. Encrypting all of it with the bank's public key would be painfully slow. A shared key would be quick, but the bank does not have that key yet, and emailing it would hand it to anyone reading the mail.\n\nSo Grizzly uses both. It makes a symmetric key and encrypts the records with it. Then it encrypts that one small key with the bank's public key and sends both. The bank opens the small key with its private key and uses it to read the records.",
+          "followups": [
+            "What if someone intercepts both pieces?",
+            "How does Grizzly know the public key is the bank's?",
+            "Is this how a secure website works?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.symmetric-vs-asymmetric.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use the wrong kind for the job and something gives. A company that emails its partners a shared key, because that was the easy way to get started, has opened every file it sends later to whoever reads that email, and nobody will notice.\n\nA company that insists on asymmetric encryption for bulk data makes its nightly backups crawl, until someone turns encryption off to finish on time. So when a reviewer hears that files are protected by one shared key, the next question is how that key reached the other side.",
+          "followups": [
+            "How can a shared key be exchanged safely?",
+            "Which kind should protect stored backups?",
+            "What are digital signatures used for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.symmetric-vs-asymmetric.card-plain": 1,
+        "isc-confidentiality-and-privacy.symmetric-vs-asymmetric.card-example": 1,
+        "isc-confidentiality-and-privacy.symmetric-vs-asymmetric.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.encryption-algorithms",
+      "hash": "bfabe26d72d9",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-algorithms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are names of scrambling recipes, and they fall into two families. AES and 3DES use one shared key. RSA and ECC use a public and private pair.\n\nAge matters as much as family. DES dates from the 1970s, and its key is so short that modern computers can simply try every possibility. 3DES ran the same recipe three times over to buy more time, and that time has run out. AES was chosen to replace them, and it is what a company should expect to find protecting its stored files today.",
+          "followups": [
+            "Which family is faster, and why use the other?",
+            "Is MD5 an encryption algorithm?",
+            "How do RSA and AES work together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-algorithms.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. lists the algorithms its systems use:\n\n| Where | Algorithm | Verdict |\n|---|---|---|\n| Customer database | AES | Symmetric, current |\n| Exchanging keys with its bank | RSA | Asymmetric, fits the job |\n| Old backup tapes | 3DES | Symmetric, obsolete |\n\nOnly the tapes need work. Koala should re-encrypt whatever it must keep with AES and securely destroy the rest. Switching the tapes to RSA would be the wrong repair: it is sound, but far too slow for that much data.",
+          "followups": [
+            "How should Koala destroy the old tapes?",
+            "Which hash algorithms are obsolete too?",
+            "What else should Koala check besides the algorithm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-algorithms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An inventory of systems often says only \"encrypted: yes.\" The algorithm's name tells you what that yes is worth. Records under DES or 3DES look protected on a checklist while a determined attacker may be able to read them, and the customers in those records find out last.\n\nThe family tells you something else: which secrets have to be guarded. With AES, everyone who holds the shared key is a possible leak. With RSA or ECC, there is one private key with one owner, and losing control of that single key undoes everything.",
+          "followups": [
+            "Who should be allowed to hold a shared key?",
+            "What happens when a private key is stolen?",
+            "How do I spot obsolete encryption in a review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.encryption-algorithms.card-plain": 1,
+        "isc-confidentiality-and-privacy.encryption-algorithms.card-example": 1,
+        "isc-confidentiality-and-privacy.encryption-algorithms.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.encrypting-to-a-recipient",
+      "hash": "087aed109e49",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a mailbox with a slot. Anyone can drop a letter in, but only the owner has the key to take letters out. Bear's public key is the slot, and Bear's private key opens the box.\n\nPolar's own keys are no use here. If Polar locked the file with its private key, anyone could open it with Polar's public key, which everyone may have. To keep a secret for Bear, start from the one thing that only Bear has, its private key, and use the key that matches it.",
+          "followups": [
+            "When would Polar use its own private key?",
+            "How does Polar know the key is really Bear's?",
+            "Can Polar decrypt the file it sent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s controller has to send tax documents to Dana, its CPA. Dana's public key is posted on the firm's website, so the controller encrypts the file with that key and emails it.\n\nThe email goes to a stranger by mistake. The stranger can download Dana's public key too, but it does not help, because the public key locked the file and cannot unlock it. Even the controller cannot open the encrypted copy. Only Dana's private key, which has never left Dana's computer, can.",
+          "followups": [
+            "What if Dana's private key were stolen?",
+            "How could Dana confirm who sent the file?",
+            "Would a shared key have worked here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pick the wrong key and the file goes out looking encrypted while anybody can read it. That is worse than sending it in the open, because both sides treat the channel as safe and put more into it: bank details, offers, tax data.\n\nIt also shows what each company has to protect. Bear can print its public key on a billboard. If its private key is copied, though, the thief can read every file that was locked with the matching public key, including old ones captured long ago and saved.",
+          "followups": [
+            "What should Bear do if its private key leaks?",
+            "Why not just share one key instead?",
+            "Who vouches that a public key is genuine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-plain": 1,
+        "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-example": 1,
+        "isc-confidentiality-and-privacy.encrypting-to-a-recipient.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.signing-a-message",
+      "hash": "06bcb5f430f3",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.signing-a-message.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A signature has to be something only the signer could have made and everyone else can check. The private key does the first job, because only its owner has it. The public key does the second, because everyone may have it.\n\nSending a secret runs the other way: anyone may write, but only one person may read. That is why the keys swap roles. Ask which act must be exclusive. For signing, it is the creating, so the sender's private key does the work.",
+          "followups": [
+            "Does a signature hide what the message says?",
+            "How does the reader know it was not altered?",
+            "Can a message be both signed and encrypted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.signing-a-message.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries emails its bank an order to pay a supplier $80,000 and signs it with Panda's private key. The bank checks the signature with Panda's public key. It verifies, so the order was signed with Panda's key, and the amount is still $80,000.\n\nA week later, someone else sends an order in Panda's name, signed with a different key. Panda's public key does not verify it, and the bank refuses to pay. The forger had Panda's public key all along, and it was useless for signing.",
+          "followups": [
+            "What if the forger changed a genuine order's amount?",
+            "Could someone on the network read the order?",
+            "How does the bank get Panda's real public key?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.signing-a-message.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Payment orders, contracts, and software updates are acted on because someone trusts where they came from. If a private signing key is passed around an office, a signature no longer points to one person. Anybody in the group could have sent the order, and the real sender can deny it after the bank has paid.\n\nTheft is worse. A stolen signing key lets an outsider issue instructions that pass every check. So access to that key deserves the care a company once gave its blank checks.",
+          "followups": [
+            "How should a signing key be stored?",
+            "What happens to a certificate after its key leaks?",
+            "Why is hashing part of checking for changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.signing-a-message.card-plain": 1,
+        "isc-confidentiality-and-privacy.signing-a-message.card-example": 1,
+        "isc-confidentiality-and-privacy.signing-a-message.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.digital-signature-limits",
+      "hash": "d57404635656",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.digital-signature-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A signed postcard is still a postcard. The signature tells you who wrote it, and a digital one also shows whether anyone altered the words. But everybody who handles the card along the way can read it.\n\nHiding the words is a separate job, done with a different key. You can do either one alone, or both together: sign with your own private key, so the reader knows it is you, and encrypt with the reader's public key, so nobody else can look.",
+          "followups": [
+            "Which keys do I need to do both?",
+            "Does encryption alone prove who sent a message?",
+            "What happens if the signature fails to verify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.digital-signature-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s CFO emails the bank a loan compliance certificate, digitally signed but not encrypted. Someone watching the network reads every figure in it. They also try to change the debt ratio and send it on, but then the signature no longer verifies, and the bank rejects it.\n\nThe signature kept the figures from being changed and did nothing to hide them. Next quarter the CFO signs the certificate and also encrypts it with the bank's public key. This time the eavesdropper sees only scrambled text.",
+          "followups": [
+            "Which key does the bank use to read it?",
+            "Why did changing one number break the signature?",
+            "Would TLS have protected the first email?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.digital-signature-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word \"secure\" gets attached to signed email, and people take it to mean private. An employee who believes that may send salaries or a merger offer that is signed and fully readable, and the leak happens while everyone feels careful.\n\nThe opposite mistake costs money too. Encryption alone hides a message but does not show who sent it, since anyone can use the recipient's public key. A clerk who pays on an encrypted but unsigned request may be paying a stranger.",
+          "followups": [
+            "When is a signature enough without encryption?",
+            "How would a clerk check a signature?",
+            "Which matters more for a payment order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.digital-signature-limits.card-plain": 1,
+        "isc-confidentiality-and-privacy.digital-signature-limits.card-example": 1,
+        "isc-confidentiality-and-privacy.digital-signature-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.hashing-vs-encryption",
+      "hash": "7bc965db2f3a",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.hashing-vs-encryption.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hash is like a fingerprint. It identifies the data, but you cannot rebuild a person from a fingerprint. Run the same file through the function twice and you get the same short string. Change one comma and you get a completely different one. So comparing two strings tells you whether the file was altered.\n\nEncryption is for a message that someone will need to read again, so it has to be reversible. Hashing never gives the original back, and it is not supposed to.",
+          "followups": [
+            "Which hash algorithms are safe to use?",
+            "Why are passwords hashed?",
+            "Can two files have the same hash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.hashing-vs-encryption.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. posts a year-end report for its lender and sends the report's SHA-256 hash separately. The lender downloads the file, computes the hash itself, and compares. The two match, so the file arrived unchanged.\n\nThe report was never hidden: anyone who got hold of it could read it. For secrecy, Grizzly would have had to encrypt it. And if Grizzly had sent only the hash, the lender would have had nothing to read, because no key turns a hash back into a report.",
+          "followups": [
+            "Why send the hash separately from the file?",
+            "What if the two hashes had not matched?",
+            "Would MD5 have worked just as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.hashing-vs-encryption.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two requests sound alike and need opposite tools. \"Make sure nobody can read it\" calls for encryption. \"Make sure nobody changed it\" calls for a hash. A team that answers the first by keeping only a hash has destroyed its data. A team that answers the second with a locked file may never notice that the wrong version was swapped in.\n\nFor an auditor, the difference decides what a control proves. Matching hashes on a data file show that it is the same file as before. They say nothing about who has read it.",
+          "followups": [
+            "How does hashing help preserve evidence?",
+            "Can a file be both hashed and encrypted?",
+            "What makes a hash algorithm broken?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.hashing-vs-encryption.card-plain": 1,
+        "isc-confidentiality-and-privacy.hashing-vs-encryption.card-example": 1,
+        "isc-confidentiality-and-privacy.hashing-vs-encryption.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.acceptable-hash-algorithms",
+      "hash": "0e6e79987af6",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hash is useful only if nobody can make two different files that share one. With MD5 and SHA-1, people have learned how. An attacker can prepare a harmless file and a harmful one with the same hash, get the first approved, and then swap in the second. The comparison still says \"match.\"\n\nNobody knows how to do that with SHA-256 or SHA-3. SHA-3 is the newer of the two, but it did not make SHA-256 obsolete. It is built on a different design, so a weakness found in one would probably not affect the other.",
+          "followups": [
+            "What is a collision, exactly?",
+            "Is a longer hash always safer?",
+            "Which hash functions suit passwords?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. records the hash of each software release when it is approved and checks it again at installation. It uses MD5. A dishonest developer builds two versions, one clean and one with a back door, that share an MD5 hash. The clean one is reviewed and approved. The other is installed, the hashes match, and the check passes.\n\nWith SHA-256, the developer could not have built such a pair. The swapped version would show a different hash, and the installation would stop.",
+          "followups": [
+            "Would SHA-1 have caught the swap?",
+            "Could a digital signature help Kodiak here?",
+            "Does TLS also protect files from being changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A broken hash fails silently. The check still runs, still reports a match, and still leaves a log for the auditor, so everyone believes that files are being verified when a prepared substitute would pass. A company could install tampered software or accept an altered contract on the strength of it.\n\nThe gap is also easy to miss, because old tools and scripts go on using MD5 and SHA-1 for years. A reviewer who asks which algorithm a check uses, rather than whether there is a check, is the one who finds it.",
+          "followups": [
+            "What should replace MD5 in an old system?",
+            "Are MD5 hashes acceptable for storing passwords?",
+            "How do collisions differ from guessing a password?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-plain": 1,
+        "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-example": 1,
+        "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.salted-passwords",
+      "hash": "cca219a14e0b",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.salted-passwords.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many people choose the same passwords, and the same password always gives the same hash. So a thief can hash millions of popular passwords once and then look for matches in any stolen list, the way you would look up a word in a dictionary.\n\nA salt spoils the dictionary. Each password gets a different random ingredient before it is hashed, so even two people with the same password end up with unrelated hashes. The thief can see the salt, but has to redo all the work for every single user.",
+          "followups": [
+            "Why does the salt not need to be secret?",
+            "What are bcrypt and Argon2 for?",
+            "Does a salt help a weak password?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.salted-passwords.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., Ana and Ben both use \"Summer24\" as a password. Without a salt, the stolen table shows the same hash twice. The thief finds it in a precomputed list and has both accounts.\n\nWith a salt, the system hashes \"Summer24\" plus \"x9Qe\" for Ana and \"Summer24\" plus \"7kLm\" for Ben. The two hashes differ, and no list made in advance contains either. The thief can still try popular passwords with Ana's salt and get lucky, since a weak password stays weak. But that tells the thief nothing about Ben.",
+          "followups": [
+            "Where does the system keep each salt?",
+            "Why use a slow hashing function too?",
+            "What happens when Ana signs in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.salted-passwords.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Password tables do get stolen, and what happens next depends on how they were stored. Unsalted, the common passwords fall almost at once, for every user who chose them. Because people reuse passwords, the damage spreads to their email and bank accounts elsewhere.\n\nSalted, the thief has to work user by user, which gives the company time to discover the theft and force new passwords. A salt costs a few characters of storage for each user. Leaving it out passes a large risk to customers in order to save almost nothing.",
+          "followups": [
+            "What should users do after a password table leaks?",
+            "Is SHA-256 alone enough for passwords?",
+            "Why not encrypt the password table instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.salted-passwords.card-plain": 1,
+        "isc-confidentiality-and-privacy.salted-passwords.card-example": 1,
+        "isc-confidentiality-and-privacy.salted-passwords.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.why-not-encrypt-passwords",
+      "hash": "d35513722665",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.why-not-encrypt-passwords.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A website does not need to know your password. It needs to know whether what you typed just now is the same as what you chose before. Hashing both and comparing the results answers that, so there is no reason to keep the password anywhere.\n\nEncryption keeps it, only locked up, and whatever is locked can be unlocked. Somewhere there is a key, and some people or programs can use it. Not storing a secret at all beats storing it well.",
+          "followups": [
+            "Why add a salt before hashing?",
+            "How does the system check a password it never stored?",
+            "What is a rainbow table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.why-not-encrypt-passwords.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. encrypts 50,000 customer passwords under one key, which sits on its web server. An intruder takes the table and the key and has all 50,000 passwords at once.\n\nKoala Co. stores salted hashes. An intruder there gets the table too, but there is no key to steal. Each password has to be guessed separately, and the strong ones may never fall. When a Koala customer signs in, the system hashes what they typed and compares it with the stored hash. Nobody at Koala could tell you what the password is.",
+          "followups": [
+            "Would moving Polar's key to an HSM be enough?",
+            "Which hashing functions should Koala use?",
+            "Can Koala tell which customers share a password?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.why-not-encrypt-passwords.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a company can email you your old password, so can anyone who breaks in, and so can a curious employee. One leaked key becomes every customer's password, and many customers use the same one at their bank.\n\nThere is a risk inside the company as well. Where staff can recover passwords, any of them could sign in as somebody else, and the activity log no longer proves who did what. With hashes nobody can, which protects the customers and also the honest employees.",
+          "followups": [
+            "How does a password reset work with hashes?",
+            "What does a thief do with stolen hashes?",
+            "Does the same reasoning apply to card numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.why-not-encrypt-passwords.card-plain": 1,
+        "isc-confidentiality-and-privacy.why-not-encrypt-passwords.card-example": 1,
+        "isc-confidentiality-and-privacy.why-not-encrypt-passwords.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.pki-roles",
+      "hash": "67fd5799b9d8",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.pki-roles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Anyone can publish a key and claim that it belongs to your bank. Somebody trusted has to vouch for it, much as a passport office vouches that a photo and a name belong together.\n\nThe certificate is the passport. The certificate authority issues it after checking who you are, and the registration authority is the local office that may look at your papers on its behalf. The revocation list names the passports that were canceled early, and a careful border officer checks it before letting anyone through.",
+          "followups": [
+            "Which key does a certificate contain?",
+            "Why would a certificate be revoked?",
+            "How does a browser use a certificate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.pki-roles.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. wants customers to trust its payment site, so it sends its public key to a **CA**. The CA's partner, an **RA**, confirms that Bear is a real company and controls the site. The CA then signs a **certificate** that ties the key to Bear. Customers' browsers trust the CA, so they trust the key.\n\nIn June, a server holding Bear's private key is stolen. The certificate has months left to run, so the CA revokes it and lists it on the **CRL**. Bear makes a new pair of keys and gets a new certificate.",
+          "followups": [
+            "What could the thief do with Bear's private key?",
+            "Does Bear ever send its private key to the CA?",
+            "What if a browser never checks the CRL?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.pki-roles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Encrypting something for the wrong party is no protection at all. If nobody vouched for keys, a criminal could copy a bank's website, offer their own public key, and receive customers' passwords, perfectly encrypted, from the customers themselves.\n\nRevocation is the part companies forget. When a private key is stolen and its certificate is never revoked, or systems never check the list, the thief can go on posing as the company until the certificate expires. Every customer who sees a trusted site during those months is trusting the thief.",
+          "followups": [
+            "Who decides which CAs to trust?",
+            "How is identity verified before a certificate is issued?",
+            "What role does a certificate play in TLS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.pki-roles.card-plain": 1,
+        "isc-confidentiality-and-privacy.pki-roles.card-example": 1,
+        "isc-confidentiality-and-privacy.pki-roles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.at-rest-vs-in-transit",
+      "hash": "5ebe580a28c4",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.at-rest-vs-in-transit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A store keeps its cash in a safe and moves it in an armored truck. The safe does nothing for money on the road, and the truck does nothing for money left in the store. Data has the same two situations: sitting somewhere, and traveling.\n\nEach needs its own lock. An encrypted laptop disk protects the files on it, but a file leaves that protection once it is attached to an email. A secure connection protects the trip and ends on arrival, where the file may land on an open disk.",
+          "followups": [
+            "Which state are backup tapes in?",
+            "Why did TLS replace SSL?",
+            "Is AES used for both states?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.at-rest-vs-in-transit.card-example.v1",
+          "preset": "card-example",
+          "text": "Each night, Grizzly Inc. copies its customer database to a backup site. The copy travels over a VPN, so someone tapping the line sees nothing useful. At the backup site, though, it is saved to a disk with no encryption, and a technician walks out with the disk. **In transit: protected. At rest: not.**\n\nNow turn it around. Suppose Grizzly encrypts the disks at both sites but sends the copy over an open connection. The stolen disk is worthless to the technician, and the tapped line gives everything away.",
+          "followups": [
+            "Where should the backup disk's key be kept?",
+            "What if the drive is encrypted but the key is attached?",
+            "How would an auditor test each half?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.at-rest-vs-in-transit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Half-protected data tends to be described as \"encrypted,\" with no word about where. A customer who is told that may have records sitting readable on backup media, which get lost, shipped, and thrown out more often than servers do.\n\nThe two gaps also suit different thieves. One needs the disk or the server, and the other needs only a spot on the network. A review that confirms the website uses HTTPS and stops there has tested one of the two. The same question has to be asked of every place the data rests and every trip it makes.",
+          "followups": [
+            "Which gap is easier to overlook?",
+            "Does encryption at rest stop a dishonest administrator?",
+            "What protects data while an application is using it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.at-rest-vs-in-transit.card-plain": 1,
+        "isc-confidentiality-and-privacy.at-rest-vs-in-transit.card-example": 1,
+        "isc-confidentiality-and-privacy.at-rest-vs-in-transit.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.tls-uses-both",
+      "hash": "517f5cf2587d",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.tls-uses-both.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two strangers want to talk privately across a crowded room. First, one has to prove who they are, and the two must settle on a secret code while everyone can hear them. Asymmetric cryptography can do exactly that, though slowly.\n\nOnce they share the code, the slow part is over. Everything after that uses the shared session key, which is symmetric and quick. A new key is agreed for each session, so today's visit to your bank does not reuse yesterday's.",
+          "followups": [
+            "How does the server prove who it is?",
+            "Does TLS protect data once it arrives?",
+            "Can TLS detect a message changed on the way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.tls-uses-both.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer opens Koala Co.'s online store. The server presents its certificate, and the browser checks it, so the customer knows the site is Koala's. The browser and the server then use asymmetric cryptography to agree on a session key that nobody listening can work out.\n\nFrom there, 60 product photos, the shipping address, and the card number all travel under that one symmetric key. If each photo went through the slow asymmetric math instead, the page would crawl, and nothing would be any safer.",
+          "followups": [
+            "Who issued Koala's certificate?",
+            "What if the certificate had been revoked?",
+            "Is the card number still encrypted in Koala's database?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.tls-uses-both.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the first step is skipped or faked, the second protects the wrong conversation: the customer's card number travels, perfectly encrypted, to an impostor. That is why a browser's certificate warning deserves more than a quick click to make it go away.\n\nOld versions matter as well. A server that still accepts SSL can be talked into using it, and SSL's flaws let an eavesdropper read what the customer thought was private. So a company has to turn the old protocol off. Adding the new one beside it does not close the hole.",
+          "followups": [
+            "How can a reviewer tell whether SSL is still on?",
+            "Why does DLP struggle with TLS traffic?",
+            "What other tools protect data in transit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.tls-uses-both.card-plain": 1,
+        "isc-confidentiality-and-privacy.tls-uses-both.card-example": 1,
+        "isc-confidentiality-and-privacy.tls-uses-both.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.key-separation-of-duties",
+      "hash": "70e0ac4d1dbc",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.key-separation-of-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Encryption should also keep data from people who handle it but have no need to read it. Database administrators come first on that list. They keep the system running, which takes no knowledge of whose salary is in it. Give them the key, and the encryption still stops outsiders but no longer stops them.\n\nThey may also be able to change the database's own records of who looked at what. Hand the key to another team, and the ability is split: the administrators have a locked box, and the key holders have no box.",
+          "followups": [
+            "What does an HSM do with the keys?",
+            "Who should hold the keys instead?",
+            "How does dual control add to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.key-separation-of-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, one administrator runs the payroll database and holds its encryption key. The administrator looks up the executives' pay and then deletes the log entries that would show it. Nobody can tell.\n\nPanda moves the key into an HSM run by two people on the security team. The administrator can still back up, tune, and repair the database, but the salary column now shows only scrambled text. The security team can use the key but has no account on the database. To misuse the data, the two sides would have to work together.",
+          "followups": [
+            "What if one person joins both teams?",
+            "How would an auditor test this split?",
+            "Where should Panda's backup keys be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.key-separation-of-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A dishonest insider with broad access is hard to catch, and this arrangement gives one person the data, the key, and the means to erase the evidence. Employees' salaries or customers' card numbers could be copied for years.\n\nIt also weakens what an auditor can conclude. \"The data is encrypted\" is little comfort when the people it should keep out hold the key. An honest administrator is worse off too. If data does leak, nothing shows that they were not the one who took it.",
+          "followups": [
+            "Which logs should administrators be unable to change?",
+            "Is this a design deficiency or an operating deviation?",
+            "What is split knowledge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.key-separation-of-duties.card-plain": 1,
+        "isc-confidentiality-and-privacy.key-separation-of-duties.card-example": 1,
+        "isc-confidentiality-and-privacy.key-separation-of-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.key-rotation-and-loss",
+      "hash": "5393283023ee",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.key-rotation-and-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A key can go wrong in two opposite ways: someone else gets it, or nobody has it.\n\nIf someone else may have a copy, change the lock. A new key alone is not enough, because data already encrypted still opens with the old one, so it has to be encrypted again. If nobody has the key, there is no locksmith to call. Good encryption is built so that it cannot be opened without the key, and that holds for the owner as much as for a thief.",
+          "followups": [
+            "How often are keys usually rotated?",
+            "Where should backup keys be stored?",
+            "What happens to old keys after rotation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.key-rotation-and-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. learns that a contractor emailed its database key to a personal account. The same day, Kodiak generates a new key, re-encrypts its customer records under it, and destroys the old one. The contractor's copy now opens nothing that Kodiak holds.\n\nThat week a server fails, and with it goes the only copy of the key to five years of archived invoices. The archive sits undamaged on another disk, and Kodiak will never read it again. A backup of that key, stored somewhere else, would have saved it.",
+          "followups": [
+            "What if the contractor had also copied the data?",
+            "Why not back up the key beside the archive?",
+            "Could losing a key ever be useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.key-rotation-and-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies plan for the thief and forget the accident. A lost key does what ransomware does, with nobody to pay: customer history, tax records, or patient files are gone while the disks work perfectly.\n\nA leaked key does its harm for as long as it stays in use, because every new record is readable the day it is saved. Regular rotation limits that. If keys change each year and one leaks unnoticed, it exposes the data encrypted under that key rather than everything the company has ever stored.",
+          "followups": [
+            "What signs suggest a key was compromised?",
+            "Who should be able to rotate a key?",
+            "Does rotation help if the key sits beside the data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.key-rotation-and-loss.card-plain": 1,
+        "isc-confidentiality-and-privacy.key-rotation-and-loss.card-example": 1,
+        "isc-confidentiality-and-privacy.key-rotation-and-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control",
+      "hash": "7592d9ccaba7",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is about what people know, and the other is about what they can do.\n\nSay a key is a long number. Under split knowledge, one officer holds the first half and another holds the second, so neither could write the whole thing down. Under dual control, the machine will not act until two people are both present and both approve. The first keeps any one person from leaking the key. The second keeps any one person from using it alone. For their most important keys, companies often want both.",
+          "followups": [
+            "Which keys deserve this much protection?",
+            "What if one of the two people leaves?",
+            "Where are whole keys stored, if nobody knows them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. must load a new master key into its payment system. The key arrives as two printed parts, and each of two officers sees only one: **split knowledge**. The system accepts the parts only while both officers are signed in: **dual control**.\n\nAt Cub Co., two managers must approve each key backup together, but the full key is printed on a sheet in a shared folder. Cub has dual control over the backup and no split knowledge. Anyone who opens the folder can copy the key and use it elsewhere.",
+          "followups": [
+            "How should Cub fix the shared folder problem?",
+            "Can two dishonest officers defeat both controls?",
+            "Would an HSM help Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For the few keys that open everything, one trusted person is not a strong enough control. That person can be bribed, threatened, tricked, or simply careless, and the result is every customer record at once. When two people are needed, a crime needs a partner, and a mistake has to slip past both.\n\nConfusing the two leaves a hole. A company may proudly require two approvals for each key operation while a single engineer knows the whole key and needs nobody's approval to use it somewhere else.",
+          "followups": [
+            "How does this relate to separation of duties?",
+            "What evidence would show dual control worked?",
+            "Do smaller companies need this too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control.card-plain": 1,
+        "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control.card-example": 1,
+        "isc-confidentiality-and-privacy.split-knowledge-vs-dual-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.confidentiality-vs-privacy",
+      "hash": "85d5dd0bb345",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Confidentiality asks whether the wrong people can see something. It does not care what the something is: a recipe, a merger plan, or a phone number.\n\nPrivacy starts from a person. It asks whether you treat that person's information the way you said you would, and much of that has nothing to do with secrecy: telling people what you collect, asking first, using it only for that, and letting them fix mistakes. A company can keep personal data perfectly secret and still violate privacy, by using it for something nobody agreed to.",
+          "followups": [
+            "Can one leak break both at once?",
+            "Which criteria cover each in a SOC 2 report?",
+            "Where do privacy obligations usually come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. holds two files. One is the formula for its waterproof coating. If it leaks, Grizzly has a **confidentiality** problem and nothing more, since the formula describes no one.\n\nThe other is a customer list with birthdays and addresses. A leak there would breach both confidentiality and privacy. And Grizzly could fail on **privacy** with no leak at all: by refusing to correct a wrong address, or by keeping the list for years after it was needed.",
+          "followups": [
+            "Would encryption solve Grizzly's privacy problem?",
+            "Is a company's contact list personal information?",
+            "Which law might apply to the customer list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A security team can report that nothing leaked, and be right, while the company is breaking its promises to every customer. Encryption does nothing for a person who was never told, was never asked, or cannot get an error corrected, and regulators fine companies for exactly those failures.\n\nIt also decides what a SOC 2 report is worth to its reader. A clinic that hands over patients' data and reads a report on confidentiality alone has learned nothing about notice, consent, or whether patients can see their own records.",
+          "followups": [
+            "When should a company add privacy to its SOC 2?",
+            "What does a privacy notice have to cover?",
+            "Who checks that a company keeps its privacy promises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-plain": 1,
+        "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-example": 1,
+        "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.confidentiality-or-privacy",
+      "hash": "31ab08d3c513",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions sort most cases. First, is the information about an identifiable person? If not, it cannot be a privacy problem, so the merger plans fall under confidentiality.\n\nIf it is about a person, ask what went wrong. Did someone see it who should not have, or did the company use it in a way it never disclosed? The email case is the second kind. The addresses stayed inside the company, so nothing leaked. What broke was the promise in the notice that customers read when they handed them over.",
+          "followups": [
+            "Which privacy criterion covers misuse of the emails?",
+            "What if the merger plans named employees to be laid off?",
+            "Could the company fix this by updating its notice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-example.v1",
+          "preset": "card-example",
+          "text": "Three things happen at Polar Inc. in one week:\n\n- A laptop with unreleased product designs is stolen: **confidentiality**. The designs describe no person.\n- HR uses employees' emergency contact numbers to sell event tickets: **privacy**. No outsider saw them, but they were collected for another purpose.\n- A list of employees on medical leave is emailed to a customer by mistake: **both**. It got out, and it is about people.",
+          "followups": [
+            "What should Polar do first about the medical list?",
+            "Does encrypting the laptop change the first case?",
+            "Which control would have stopped the third?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label sends the problem to the right people. A leaked merger plan goes to the lawyers and the deal team, whose worries are a rival bidder, the price, and a broken nondisclosure agreement. Misused email addresses go to whoever handles privacy, and the worry there is the customers, the company's notice, and a regulator.\n\nMiss the second kind and it goes on happening. A marketing team that thinks privacy only means \"no leaks\" will reuse customer data without a second look, and the company finds out from a complaint.",
+          "followups": [
+            "How are privacy complaints supposed to be handled?",
+            "Can a SOC 2 report cover only one of them?",
+            "What agreements protect confidential business information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-plain": 1,
+        "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-example": 1,
+        "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.reversible-techniques",
+      "hash": "a0275bf81765",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.reversible-techniques.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what is left behind. If something still exists that links the disguised value to the real one, then whoever holds it can undo the disguise. That something is the vault, the key, or the lookup list.\n\nAnonymization leaves nothing behind. Names and other identifying details are gone for the company as well as for everyone else. So the test is not how well hidden the data looks today. It is whether anybody, anywhere, could still get back to the person or the number.",
+          "followups": [
+            "Is pseudonymized data still personal data?",
+            "Is masking reversible?",
+            "What is shuffling data good for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.reversible-techniques.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a health study. It replaces each patient's name with a number and keeps the matching list in a separate, locked system. That is **pseudonymization**: a doctor who sees a worrying result can use the list to reach the patient. Under the GDPR it is still personal data.\n\nWhen the study ends, Koala removes every identifying detail and destroys the list. If no one can be identified from what remains, it is **anonymized**. Nobody can reach the patient through it now, and that includes Koala.",
+          "followups": [
+            "Why keep the matching list in a separate system?",
+            "Could a rare illness still identify someone?",
+            "What if the matching list were stolen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.reversible-techniques.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling data \"anonymous\" while a lookup list exists is a costly mistake. The company shares the data freely and skips protections it still owes, because pseudonymized data is personal data under the GDPR. Then the list leaks, and thousands of people are identified at once.\n\nThe opposite choice can hurt too. A hospital that anonymizes records it will need again cannot get the names back, and no key or vault will help. The question to settle first is whether anyone will ever need to know who this was.",
+          "followups": [
+            "Which technique suits sharing data with researchers?",
+            "Who should control the token vault?",
+            "Does encryption count as anonymization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.reversible-techniques.card-plain": 1,
+        "isc-confidentiality-and-privacy.reversible-techniques.card-example": 1,
+        "isc-confidentiality-and-privacy.reversible-techniques.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.masking-vs-tokenization",
+      "hash": "e6fa4ca2dd13",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.masking-vs-tokenization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Masking is a black marker. It covers part of a number, so that people looking at it see only what they need. Tokenization is a coat check. You hand over the real value, get a ticket with a meaningless number, and use the ticket from then on. The coat stays in a guarded room, and only that room can match ticket to coat.\n\nSo masking is mostly about what people see. Tokenization takes the real value out of the system and leaves a stand-in that other programs can still work with.",
+          "followups": [
+            "Can masked data be turned back into the original?",
+            "Why does tokenization reduce PCI DSS scope?",
+            "What other kinds of data obfuscation are there?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.masking-vs-tokenization.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer pays Panda Industries by card. The payment service keeps the card number in its vault and gives Panda a token, such as 7Q2-991-KX4, which goes into Panda's order system. To give a refund, Panda sends back the token, and the service looks up the card.\n\nThe service also passes along the last four digits, so a support agent's screen shows XXXX-XXXX-XXXX-4417. That is masking: enough for the customer to confirm the card, and too little for anyone to spend with.",
+          "followups": [
+            "What does a thief get from Panda's order system?",
+            "Which of Panda's systems stay in PCI DSS scope?",
+            "Could the token be used at another store?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.masking-vs-tokenization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What a thief gets depends on which one was used, and where. If the screen is masked but the database behind it holds full numbers, anyone who reaches the database has them all, and the tidy X's gave false comfort. If the database holds only tokens, the thief leaves with meaningless strings.\n\nThe choice also decides how much has to be defended. With tokens, a company can pour its effort into the few systems that touch the real numbers instead of spreading it over every program that handles a payment.",
+          "followups": [
+            "What if the token vault itself is breached?",
+            "Which should be used for test data?",
+            "How does a token differ from an encrypted number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.masking-vs-tokenization.card-plain": 1,
+        "isc-confidentiality-and-privacy.masking-vs-tokenization.card-example": 1,
+        "isc-confidentiality-and-privacy.masking-vs-tokenization.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.static-vs-dynamic-masking",
+      "hash": "45a3a6ee7c32",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Static masking changes the copy. Someone duplicates the data and overwrites the sensitive parts, so the real values are simply not there. Dynamic masking changes the view. The real values stay in the database, and the system decides, person by person, who sees them in full.\n\nThat explains where each belongs. Testers need something realistic and never need the truth. A working payroll system needs the true numbers, because it has to pay people and file reports with them.",
+          "followups": [
+            "Does dynamic masking replace encryption?",
+            "What else could testers use besides masked data?",
+            "Who decides which staff see full values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. gives a contractor a copy of its customer table with every Social Security number overwritten by invented digits. That is **static** masking. If the contractor's laptop is stolen, no real number is on it.\n\nIn Kodiak's live system, a call center agent sees XXX-XX-6021, while a benefits manager who opens the same record sees the full number. That is **dynamic** masking. The stored number never changed, so someone who gets straight into the database could read it unless it is encrypted as well.",
+          "followups": [
+            "Could Kodiak reverse the contractor's copy?",
+            "Which stage turns dynamic masking on?",
+            "How would an auditor test the agent's view?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Swap them and something breaks. Give testers a copy of the live system that only masks the screen, and the real numbers travel with it, readable by anyone who goes around the screen. Statically mask the live database, and the real numbers are gone. The company can no longer file its payroll tax forms, and nothing undoes it.\n\nDynamic masking also invites overconfidence. It protects employees' numbers from a curious coworker at a screen, not from someone who copies the whole database.",
+          "followups": [
+            "What protects the stored values behind the mask?",
+            "Is scrambling the same as static masking?",
+            "Why not give testers real data under a contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-plain": 1,
+        "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-example": 1,
+        "isc-confidentiality-and-privacy.static-vs-dynamic-masking.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.protection-by-development-stage",
+      "hash": "f32b0aecd7a9",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.protection-by-development-stage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While software is being built, sensitive data is easy to forget, because everyone is busy making the thing work. So protection gets a job at each step. Decide what is sensitive while planning, build the locks along with the house, let people try the doors with nothing valuable inside, and switch on the alarm the day someone moves in.\n\nTesting is the risky stage. Testers want realistic data, and the quickest source is a copy of the real thing, which then sits on machines with far weaker protection.",
+          "followups": [
+            "What is synthetic data?",
+            "Why classify data before writing any code?",
+            "What does extending DLP to a new application mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.protection-by-development-stage.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. builds an app for loan applications. In design, it marks incomes and Social Security numbers as restricted. In development, its engineers build in encryption and tokens for those fields. Then a deadline looms, and a tester loads last month's 12,000 real applications to check the screens.\n\nThe first two stages were done well, and the data is exposed anyway, on a test server that 30 people can open. Made-up applicants with invented names and incomes would have tested the same screens.",
+          "followups": [
+            "What should Bear do about the test server now?",
+            "Would masking the real applications have been enough?",
+            "Which steps remain before the app goes live?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.protection-by-development-stage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Careful companies often leak through their test systems. Those tend to have shared passwords, outside contractors, and little monitoring, and nobody thinks of them as holding customer data. Copy real records there, and the customers in them are exposed through a system that no security report mentions.\n\nTiming affects the cost as well. Choosing encryption at the design stage is one line in a plan. Adding it after launch means reworking a live application while customers' data sits unprotected.",
+          "followups": [
+            "Who should approve the data used for testing?",
+            "How would an auditor check a test environment?",
+            "Which controls belong to the live system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.protection-by-development-stage.card-plain": 1,
+        "isc-confidentiality-and-privacy.protection-by-development-stage.card-example": 1,
+        "isc-confidentiality-and-privacy.protection-by-development-stage.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.tokenization-vs-encryption",
+      "hash": "f7e32ee192bd",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.tokenization-vs-encryption.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An encrypted card number is the real number in disguise. A token is not the number at all, only a random label that points to it. With the right key, the disguise comes off. No key turns a random label into a card number, because there is nothing hidden inside it.\n\nPCI DSS follows the card data. Where the number still exists, even locked up, the rules apply. Where only labels exist, and the system has no way to trade them in, there is no card data left to protect.",
+          "followups": [
+            "Why does the token vault stay in scope?",
+            "What does segmenting a system mean here?",
+            "Can a stolen token be used to buy something?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.tokenization-vs-encryption.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has 12 systems that use card numbers. It encrypts the numbers in all 12 and holds the key, so all 12 stay in PCI DSS scope.\n\nThen it switches to tokens from its payment processor. Ten systems now hold only tokens, cannot exchange them for card numbers, and are walled off from the rest, so those ten can fall out of scope. The other two stay in: the checkout page, which still receives the real number, and a refund tool that can send in a token and get the card number back.",
+          "followups": [
+            "What if the ten systems were not walled off?",
+            "How could Grizzly take the checkout page out?",
+            "Does the payment processor have to comply too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.tokenization-vs-encryption.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Scope is money and risk. Every system in scope needs PCI DSS controls and testing, so a retailer that swaps card numbers for tokens can shorten the list a great deal. A thief who breaks into one of the others finds nothing to sell.\n\nGetting it backward is expensive. A company that encrypts its card numbers and declares those systems out of scope skips controls it still owes. It learns this after a theft, when the numbers and the key turn out to have been taken together and customers start seeing charges they never made.",
+          "followups": [
+            "Who controls the vault at a payment processor?",
+            "Is encryption still useful for card data?",
+            "What evidence shows that a system holds only tokens?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.tokenization-vs-encryption.card-plain": 1,
+        "isc-confidentiality-and-privacy.tokenization-vs-encryption.card-example": 1,
+        "isc-confidentiality-and-privacy.tokenization-vs-encryption.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.dlp-definition",
+      "hash": "b6037c007ccc",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most security looks at who is coming in. DLP watches what is going out, like a guard who checks bags at a warehouse exit.\n\nThe guard wants to know what is in the bag, who is carrying it, and where to. Then comes the decision: let it through, hold it, or sound the alarm. The middle question keeps the tool sensible. An employee list going to the company's own payroll provider may be routine. The same list going to someone's personal address is not.",
+          "followups": [
+            "What are the three types of DLP?",
+            "How does the tool recognize a card number?",
+            "What can DLP not see?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "A Cub Co. sales rep attaches a file to an email. The DLP tool reads it and finds 300 card numbers (**content**). It sees that the message is going to a free webmail address at 11 p.m. (**context**). Cub's rule bars card data from outside addresses, so the tool blocks the message and alerts security (**policy**).\n\nThat afternoon, the finance team had sent 300 card numbers to Cub's payment processor through an approved channel. Same content, different context: the tool let it through, encrypted.",
+          "followups": [
+            "What if the rep used a USB drive instead?",
+            "What if the file had been password-protected?",
+            "Who sets the rule about outside addresses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An employee with a legitimate login may open the customer file, so access controls will not stop them from sending it out. Nor will they stop an honest slip, such as the wrong name filled in by autocomplete. DLP is often the only check between that click and thousands of strangers' details leaving the building.\n\nWithout it, a company usually hears of the leak from outside: from a customer, a journalist, or a criminal offering the data for sale. By then nothing can call it back.",
+          "followups": [
+            "How do DLP rules relate to data classification?",
+            "Can DLP stop a determined thief?",
+            "What should happen after a DLP alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.dlp-definition.card-plain": 1,
+        "isc-confidentiality-and-privacy.dlp-definition.card-example": 1,
+        "isc-confidentiality-and-privacy.dlp-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.dlp-types",
+      "hash": "5795daf74cd9",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Data can leave by three doors, and each type of DLP stands at one. Network DLP watches the company's connection to the outside. Endpoint DLP lives on the laptop, so it sees things that never touch the company network, such as a copy to a USB stick or a printout. Cloud DLP watches files already held in online services, where one click on \"share with anyone\" can expose a folder without moving it.\n\nAsk where the data is at the moment it escapes, and the type follows.",
+          "followups": [
+            "Which type sees a file before it is encrypted?",
+            "Does a company need all three?",
+            "What steps do all three have in common?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-types.card-example.v1",
+          "preset": "card-example",
+          "text": "A Koala Co. employee wants to take the price list. Emailing it from the office would be caught by **network DLP**, so the employee copies it to a USB drive at home, away from the company's network. Only **endpoint DLP**, on the laptop itself, can see that.\n\nMeanwhile a coworker sets a cloud folder of contracts to \"anyone with the link.\" Nothing crossed Koala's network and nothing was copied from a laptop, so neither of those tools notices. That one belongs to **cloud DLP**.",
+          "followups": [
+            "What would catch a photo of the screen?",
+            "What if the employee printed the price list?",
+            "Which rule should Koala write for contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that buys one type has guarded one door, and people in a hurry find the others. Sharing links are an easy gap to miss: contracts or patient files sit in the cloud, open to anyone with the address, while the network tool reports a quiet month.\n\nA gap in the rules is just as wide. If the tool knows what a card number looks like and nobody has told it about medical records, those leave through a guarded door with no alarm. The patients pay for that, and so does the company that has to tell them.",
+          "followups": [
+            "How do I test whether a DLP rule works?",
+            "Which type should a remote workforce start with?",
+            "How often should DLP rules be updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.dlp-types.card-plain": 1,
+        "isc-confidentiality-and-privacy.dlp-types.card-example": 1,
+        "isc-confidentiality-and-privacy.dlp-types.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.dlp-blind-spot",
+      "hash": "10f938c323b5",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-blind-spot.card-plain.v1",
+          "preset": "card-plain",
+          "text": "DLP works by reading, and encryption exists to stop others from reading. The tool sees a sealed envelope addressed to a file-sharing site and has no idea what is inside.\n\nThere are two ways around that. Open the envelope at a checkpoint, read it, and seal it again: that is TLS inspection. Or look at the letter before it goes into the envelope, on the employee's own laptop: that is endpoint DLP. Both work because they find a moment when the data is still readable.",
+          "followups": [
+            "Why are banks and health sites usually exempt?",
+            "Do password-protected files cause the same problem?",
+            "Can DLP read text inside a photo?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-blind-spot.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' network DLP blocks email that contains card numbers. An employee uploads a file with 4,000 of them to a personal storage site over HTTPS. The log shows a connection to that site and nothing about the contents, and no alert fires.\n\nPanda turns on TLS inspection, and the next such upload is decrypted at the proxy, recognized, and blocked. So the employee puts the file in a password-protected archive first. The proxy can open the connection but not the archive, so Panda also starts holding files it cannot open for review.",
+          "followups": [
+            "Would endpoint DLP have caught the archive?",
+            "Should Panda tell its employees about the inspection?",
+            "Which sites should Panda leave uninspected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.dlp-blind-spot.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Much of a company's traffic is now encrypted, so a network tool without inspection is blind to most of what passes it. Its reports still arrive, showing no violations. Management reads that as good news, when it only means that nothing was seen, and customers' records may be leaving every day.\n\nClosing the gap has a cost of its own. Inspection exposes employees' private traffic, so companies usually exempt sites such as banks and health care providers and tell staff that they are monitored. Skip that, and a control meant to protect customers intrudes on employees.",
+          "followups": [
+            "How could an auditor prove the blind spot exists?",
+            "What happens to outbound files DLP cannot open?",
+            "Does encryption in transit still make sense, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.dlp-blind-spot.card-plain": 1,
+        "isc-confidentiality-and-privacy.dlp-blind-spot.card-example": 1,
+        "isc-confidentiality-and-privacy.dlp-blind-spot.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.setting-up-dlp-rules",
+      "hash": "de9bfa110f5f",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "DLP catches only what it has been taught to recognize. So first work out what you have that would hurt to lose. Then describe each kind to the tool. Then try to sneak some of it past and see whether the tool notices.\n\nThe order matters. Start with the rules, and you will write them for whatever comes to mind, usually card numbers, because those are easy to describe. The kinds nobody listed are the ones that get out. And a rule nobody has tried is only a hope.",
+          "followups": [
+            "How would a rule recognize source code?",
+            "When do DLP rules need to change?",
+            "What data should be used to test a rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes medical scheduling software. It lists its sensitive data: patient records, card numbers, and source code. It writes a rule for each, then sends made-up samples to an outside address to test them.\n\nThe card numbers are blocked. So are the patient records. The source code goes straight through, because the rule looked for a \"Confidential\" label and the engineers never label their files. Kodiak rewrites the rule to recognize the code itself and tests again. Without the third step, it would have believed that all three were covered.",
+          "followups": [
+            "What if Kodiak later starts storing Social Security numbers?",
+            "Is an untested rule a design problem?",
+            "Which DLP type would watch the engineers' laptops?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A silent tool means one of two things: nothing sensitive left, or nobody told it what to look for. On a report, the two look identical. A company that skips the setup pays for the product, tells customers that their data is monitored, and learns otherwise when health records turn up somewhere.\n\nThat makes \"DLP is installed\" weak evidence for an auditor. The rules, compared with the list of sensitive data, and the results of the tests show what the tool can really stop.",
+          "followups": [
+            "Who should own the list of sensitive data?",
+            "How does data classification feed these rules?",
+            "What should happen when a rule fails its test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-plain": 1,
+        "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-example": 1,
+        "isc-confidentiality-and-privacy.setting-up-dlp-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.breach-cost-categories",
+      "hash": "1d09a2776d1e",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.breach-cost-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bill for a breach does not arrive all at once. First come the people you have to hire: investigators, lawyers, a call center. Then come the ones who want something from you, such as regulators and angry customers. Meanwhile the business runs badly, because systems are down and staff are answering questions instead of doing their jobs.\n\nThe slowest costs can be the largest. Customers leave quietly, and next year's insurance costs more. Neither shows up in the first estimate, so early figures tend to run low.",
+          "followups": [
+            "Which costs does encryption help avoid?",
+            "Which of these costs can insurance cover?",
+            "How large can GDPR fines be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.breach-cost-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. loses 40,000 customer records. A year later, the bill looks like this:\n\n| Category | Cost |\n|---|---:|\n| Direct: forensics, notices, credit monitoring | $900,000 |\n| Regulatory and legal: a settlement | $600,000 |\n| Operational: online store down four days | $300,000 |\n| Reputational: customers who left | $1,100,000 |\n| Insurance: a higher premium | $100,000 |\n| **Total** | **$3,000,000** |\n\nThe estimate made in the first week counted only the direct costs, less than a third of the total.",
+          "followups": [
+            "Which of these would Koala find hardest to estimate?",
+            "How would faster detection have changed the bill?",
+            "What if the records had been encrypted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.breach-cost-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Arguments about security budgets are settled in dollars. If a finance team compares the price of better controls with the cleanup bill alone, the controls look too expensive, and the company ends up carrying a far larger risk than anyone knowingly approved.\n\nThe list is useful after a breach too. Someone has to decide how much cash to keep, what to tell lenders, and what to claim from the insurer, and lost customers do not send an invoice. Managers who forget them promise a recovery that the business cannot deliver.",
+          "followups": [
+            "How can breach costs be turned into a yearly figure?",
+            "Which category usually lasts the longest?",
+            "What reduces the total cost of a breach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.breach-cost-categories.card-plain": 1,
+        "isc-confidentiality-and-privacy.breach-cost-categories.card-example": 1,
+        "isc-confidentiality-and-privacy.breach-cost-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.annualized-loss-expectancy",
+      "hash": "86502670e123",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How much should you expect to lose in an average year? First ask how bad one breach would be. It would not wipe out the database's whole value, only a quarter of it. Then ask how often it happens. Once in five years is one fifth of a breach per year.\n\nNobody will actually lose $30,000 in any single year. In most years the loss is nothing, and in one it is $150,000. Spreading it out gives a yearly figure, which can be set beside things that are paid for yearly, such as a security tool.",
+          "followups": [
+            "What is the exposure factor?",
+            "Where do these estimates come from?",
+            "How is the yearly figure used to choose controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss from one breach (SLE).** One breach destroys 25% of the database's value, so multiply: $600,000 × 25% = **$150,000**.\n2. **Turn the frequency into a yearly rate.** Once every five years is 1 ÷ 5 = 0.2 breaches a year.\n3. **Multiply the two for the yearly loss (ALE).** $150,000 × 0.2 = **$30,000 a year**.\n\nThe usual slip is to multiply by 5 instead of 0.2. That gives $750,000 a year, more than the database is worth. An event that happens less than once a year must have a rate below 1. Skipping the 25% is the other trap: it treats every breach as a total loss.",
+          "followups": [
+            "What if a breach were expected twice a year?",
+            "What would halving the exposure factor do?",
+            "What is the most a control could be worth here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a yearly figure, security money goes to whoever tells the most frightening story. With one, a company can see that spending $100,000 a year against a $30,000 expected loss makes little sense, and that a $10,000 control that removes most of that loss does.\n\nThe figure is only as good as its guesses, though. If breaches really come every other year, the expected loss is $75,000, not $30,000. A manager who treats the first number as a fact may turn down a control that was well worth buying.",
+          "followups": [
+            "How can a company improve its estimate of frequency?",
+            "Can a control lower the loss from one breach?",
+            "Which breach costs belong in the single loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-plain": 1,
+        "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-steps": 1,
+        "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.value-of-a-control",
+      "hash": "64f905097232",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.value-of-a-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A control saves money by making losses rarer or smaller, and it costs money to run. It is worth adopting when the saving is bigger than the price.\n\nHere the expected loss falls by $65,000 a year and the control costs $40,000 a year, so the company comes out $25,000 ahead. Notice that the control does not have to remove the whole risk. Some expected loss is still there afterward, and that is fine. The only question is whether this control pays for itself.",
+          "followups": [
+            "What should be done about the risk that remains?",
+            "What if the control has a large one-time cost?",
+            "Can a control be worth it at zero net value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.value-of-a-control.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss the control removes.** $90,000 - $25,000 = $65,000 a year.\n2. **Subtract what the control costs.** $65,000 - $40,000 = **$25,000 a year**.\n3. **Decide.** The result is positive, so adopt it.\n\nTwo different amounts happen to be $25,000 here: the expected loss that remains and the net value of the control.\n\nThe slip to avoid is comparing the $40,000 cost with the $25,000 of loss left over and rejecting the control because it costs more. Its cost has to be compared with the loss it takes away. At a cost of $70,000 a year, it would fail: $65,000 - $70,000 = -$5,000.",
+          "followups": [
+            "What is the most the control could cost?",
+            "How would two competing controls be compared?",
+            "What if the control only lowered the frequency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.value-of-a-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Security money can be wasted in both directions. A company that buys every control it is offered spends its owners' money to prevent losses smaller than the price. One that balks at any price keeps losses it could have cut cheaply, and customers whose data is exposed share in them.\n\nThe comparison also ranks choices. If one control is worth $25,000 a year, another is worth $60,000, and there is money for only one, the answer is plain. It is not the last word, though: a law or contract may require a control whatever the arithmetic says.",
+          "followups": [
+            "How reliable are the inputs to this calculation?",
+            "Should reputational harm be included?",
+            "How does insurance compare with buying a control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.value-of-a-control.card-plain": 1,
+        "isc-confidentiality-and-privacy.value-of-a-control.card-steps": 1,
+        "isc-confidentiality-and-privacy.value-of-a-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.data-classification-levels",
+      "hash": "4dabeb84cb51",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.data-classification-levels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You do not keep everything you own in a safe. For each item, ask how bad it would be if a stranger read it: harmless, a little awkward, seriously damaging, or a disaster.\n\nSorting comes first because protection costs money and slows people down. If everything is treated as top secret, staff find ways around the rules. If nothing is, the payroll file gets the same care as the lunch menu. The label on a file tells everyone what they may do with it, without having to ask each time.",
+          "followups": [
+            "Who decides which level a file gets?",
+            "Can a file's level change over time?",
+            "Which controls usually go with restricted data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.data-classification-levels.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sorts four files:\n\n- Yesterday's press release: **public**\n- Notes from a team meeting: **internal**\n- Quarterly results not yet announced: **confidential**\n- Employees' health claims: **restricted**\n\nThe level decides the handling. Any employee may see the notes. The results go only to people who need them. The health claims are encrypted, and each person who opens them is logged. Next week, Polar announces its results, and that file becomes public. A label is not permanent, so someone has to keep it up to date.",
+          "followups": [
+            "What if one file mixes two levels?",
+            "Which level would trade secrets get?",
+            "How do DLP tools use these labels?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.data-classification-levels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every later control leans on the label. Encryption, access, retention, and data loss prevention rules are all set by class, so a file in the wrong one gets the wrong treatment everywhere at once. A patient list marked \"internal\" can be emailed around by any employee, and no tool objects.\n\nThe patients bear the harm. The company, meanwhile, may be able to show that every control worked exactly as it was set, because the mistake was made before any of them started.",
+          "followups": [
+            "How would an auditor test data classification?",
+            "What happens to data that is never classified?",
+            "Is all personal data restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.data-classification-levels.card-plain": 1,
+        "isc-confidentiality-and-privacy.data-classification-levels.card-example": 1,
+        "isc-confidentiality-and-privacy.data-classification-levels.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.controls-by-data-activity",
+      "hash": "cdde717e4582",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.controls-by-data-activity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Personal data has a life. It arrives, gets used, sits somewhere, travels, and should finally end. Something different can go wrong at each point, so each has its own main protection.\n\nOn arrival, the danger is taking more than you need or not telling people. In use, it is the wrong employee looking. At rest and on the move, it is a thief. At the end, it is that the data never really ends. A company that only encrypts has covered the middle and left both ends open.",
+          "followups": [
+            "Which privacy criteria match these stages?",
+            "What makes deletion secure?",
+            "Who sets how long data is kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.controls-by-data-activity.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs a loyalty program. It asks for a name and an email address, says what they are for, and leaves out the birth date it does not need (**collect**). Only the marketing team can open the list, and each look is logged (**process**). The list is encrypted and is to be kept until two years after a member's last purchase (**store**). It goes to the mailing vendor over TLS (**transmit**).\n\nThen the two years pass, and nobody deletes anything (**delete**). After four good controls, the list of former members still sits there waiting to be stolen.",
+          "followups": [
+            "How could Cub make sure deletion happens?",
+            "What should Cub's contract with the vendor say?",
+            "Is this a design deficiency or an operating deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.controls-by-data-activity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A thief needs only one weak stage. A retailer may encrypt its live database well and still lose customer data from old files it should have destroyed years ago, and those former customers will wonder why the company still had them.\n\nThe first stage is the cheapest place to act. Data that was never collected cannot leak, takes no storage, and requires no letter to anyone after a breach. Each extra field on a form is a small promise to look after something for years.",
+          "followups": [
+            "How does data minimization help after a breach?",
+            "What does role-based access mean?",
+            "Which stage do companies tend to neglect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.controls-by-data-activity.card-plain": 1,
+        "isc-confidentiality-and-privacy.controls-by-data-activity.card-example": 1,
+        "isc-confidentiality-and-privacy.controls-by-data-activity.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.clear-purge-destroy",
+      "hash": "963196a9d9fb",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.clear-purge-destroy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pressing \"delete\" usually removes the label and leaves the contents. These are three grades of doing it properly, matched to who might come looking.\n\nClearing writes over the data, which beats someone with ordinary recovery software. Purging beats an expert with a laboratory. Destroying leaves no drive to examine. The last one costs you the equipment, so the choice depends on how sensitive the data is, whether you want to use the drive again, and whether it will leave your control.",
+          "followups": [
+            "Which method works on a solid-state drive?",
+            "What is cryptographic erase?",
+            "What records of disposal should be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.clear-purge-destroy.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries retires three hard drives:\n\n- One from the front desk moves to another Panda department. **Clear** is enough. It holds little, and it stays in the company.\n- One with customer records will be sold. **Purge**, since Panda cannot control who examines it.\n- One with trade secrets is broken and has no further use. **Destroy**: shred it.\n\nPanda logs the date, the method, and the serial number of each. Without that log, it could not show later which drives were done, or how.",
+          "followups": [
+            "Could Panda degauss the drive it plans to sell?",
+            "What if the drives had been solid-state?",
+            "Who should do the destroying, Panda or a vendor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.clear-purge-destroy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Old equipment leaves companies all the time: sold, donated, or returned at the end of a lease. The buyer of a cheap used drive may find thousands of medical records that someone \"deleted.\" The patients are harmed, and the company has a breach caused by hardware it no longer owns.\n\nToo much care has a price as well, since shredding every drive throws away equipment that could be used again. Matching the method to the sensitivity, and writing it down, lets the company prove that a particular drive left empty.",
+          "followups": [
+            "How does data classification guide the choice of method?",
+            "What about data stored with a cloud provider?",
+            "Which SOC 2 criterion covers disposal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.clear-purge-destroy.card-plain": 1,
+        "isc-confidentiality-and-privacy.clear-purge-destroy.card-example": 1,
+        "isc-confidentiality-and-privacy.clear-purge-destroy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.sanitizing-solid-state-drives",
+      "hash": "37d7729cac1f",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.sanitizing-solid-state-drives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both old methods were designed for spinning disks, which store data as magnetic patterns. A strong magnet scrambles those. A solid-state drive holds tiny electrical charges instead, so the magnet passes over it and changes nothing.\n\nOverwriting fails for a subtler reason. To wear evenly, the drive keeps moving data among its blocks, including spare ones that the computer never sees. When you write over a file, the drive may put the new content somewhere else and leave the old copy sitting in a spare block.",
+          "followups": [
+            "Which methods do work on these drives?",
+            "Does the same problem affect USB flash drives?",
+            "Does degaussing work on backup tapes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.sanitizing-solid-state-drives.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. retires 40 laptops with solid-state drives. A technician runs each one through the degausser that Bear bought for its backup tapes and signs the log \"sanitized.\" Every file is still there.\n\nSomeone points this out, so the technician overwrites the drives. A test lab still recovers pieces of client records from the spare blocks. Two things would work: shredding the drives, or, because Bear had encrypted them from the first day and kept the keys elsewhere, destroying the keys.",
+          "followups": [
+            "What if Bear had encrypted the drives only recently?",
+            "How should Bear correct its disposal log?",
+            "What should Bear's disposal policy say from now on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.sanitizing-solid-state-drives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The paperwork can look perfect here while the data walks out the door. The log shows a method, a date, and a signature, and the buyer of a used laptop recovers clients' tax returns anyway. The clients are exposed, and the company holds a false record of having protected them.\n\nMost newer laptops use these drives, so a disposal policy written for hard disks is wrong for much of what now gets thrown out. An auditor should ask what kind of drive it was before accepting that the method worked.",
+          "followups": [
+            "Is a wrong disposal method a design deficiency?",
+            "What makes crypto-shredding fail?",
+            "How can a company verify that a drive is empty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.sanitizing-solid-state-drives.card-plain": 1,
+        "isc-confidentiality-and-privacy.sanitizing-solid-state-drives.card-example": 1,
+        "isc-confidentiality-and-privacy.sanitizing-solid-state-drives.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.crypto-shredding",
+      "hash": "71d4f946fd22",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.crypto-shredding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the only key to an uncrackable safe is melted down, whatever is inside is gone for all practical purposes, even though the safe is still standing there. Crypto-shredding does that to data. It throws away the key and leaves the scramble.\n\nBoth conditions follow from the picture. If an unlocked copy was ever saved, someone can read that one instead. And if another copy of the key lies next to the safe, melting yours achieves nothing.",
+          "followups": [
+            "What about backup copies of the key?",
+            "Which sanitization level does this belong to?",
+            "Why does this suit cloud storage so well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.crypto-shredding.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. leaves a cloud provider that holds its customer files. The files were encrypted from the first upload, and Kodiak kept the key in its own system. It destroys the key and every backup of it. The provider's copies, including old backups that Kodiak could never have tracked down, are now unreadable.\n\nGrizzly Inc. tries the same, but its first six months of uploads went up before it turned encryption on. Destroying the key does nothing to those files, which stay readable wherever a copy remains.",
+          "followups": [
+            "What can Grizzly do about its first six months?",
+            "What if the provider had held Kodiak's key?",
+            "What proof of destruction should Kodiak keep?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.crypto-shredding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In the cloud, \"please delete it\" is a request to someone else about disks you will never see, and copies may linger in replicas and backups. Destroying the key is something the customer can do itself, and can document. Without that option, a company that promised its own clients deletion may be unable to show that it happened.\n\nThe other side is that it cannot be undone. If the same key also protects records that are still needed, or that are under a legal hold, those are lost too. So someone has to know everything a key opens before destroying it.",
+          "followups": [
+            "Should each customer's data have its own key?",
+            "How does a legal hold affect deletion?",
+            "Is crypto-shredding enough for solid-state drives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.crypto-shredding.card-plain": 1,
+        "isc-confidentiality-and-privacy.crypto-shredding.card-example": 1,
+        "isc-confidentiality-and-privacy.crypto-shredding.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.legal-hold-and-disposal-test",
+      "hash": "fcdf12a30b6b",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.legal-hold-and-disposal-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The schedule says to throw old files out. A lawsuit says to keep the ones that might be evidence. The lawsuit wins, because destroying evidence can bring penalties from the court. Once the lawyers say the matter is over, the schedule takes over again.\n\nSo an old file is not a failure by itself. The auditor asks why it is still there. \"Counsel ordered it kept\" is the control working as designed, provided the control allows for that. \"Nobody ran the deletion\" is something else.",
+          "followups": [
+            "Who can place a legal hold?",
+            "What happens to the files when the hold ends?",
+            "What is spoliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.legal-hold-and-disposal-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. deletes client files one year after a project ends. The service auditor finds 14 older files. Cub's register shows a hold, approved by its counsel, on the files of one client, Koala Co., and 9 of the 14 are Koala's: **no deviation**.\n\nThe other 5 belong to clients with no dispute. The hold does not reach them, so the deletion job should have removed them, and those are **deviations**. Saying \"we had a legal hold at the time\" does not help, because it was not a hold on those files.",
+          "followups": [
+            "What evidence of the hold should the auditor inspect?",
+            "Which SOC 2 criterion do the 5 files affect?",
+            "What if Cub's policy never mentioned holds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.legal-hold-and-disposal-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both mistakes are expensive. Delete files that a court will want, and the company may face sanctions and lose a case it could have won. Stop all deletion because one client sued, and every other client's files pile up, waiting to be stolen in a breach.\n\nFor the service auditor, the hold register separates a sound exception from a convenient excuse. Report approved holds as failures, and customers read about a problem that does not exist. Accept any excuse, and they never hear of one that does.",
+          "followups": [
+            "When does the duty to preserve records begin?",
+            "Does a person's erasure request override a hold?",
+            "How does IT exempt files from automated deletion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.legal-hold-and-disposal-test.card-plain": 1,
+        "isc-confidentiality-and-privacy.legal-hold-and-disposal-test.card-example": 1,
+        "isc-confidentiality-and-privacy.legal-hold-and-disposal-test.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.confidentiality-criteria",
+      "hash": "329ea1860075",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A promise about confidential information has two halves: look after it while you have it, and get rid of it when you are done. C1.1 is the first half, and C1.2 is the second.\n\nC1.1 starts with knowing what is confidential, since nobody can guard what they have not identified. It also means not losing the information too early. C1.2 takes over on the day the retention period ends. From then on, still having the data is the problem.",
+          "followups": [
+            "How does a company set a retention period?",
+            "What disposal methods satisfy C1.2?",
+            "Do the common criteria still apply here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. stores contracts for its customers and promises to keep them for three years. An engineer accidentally wipes a folder of contracts in their second year. That goes against **C1.1**: confidential information has to be protected until its time is up, and that includes protection from erasure.\n\nIn another folder, contracts from five years ago are still there. That goes against **C1.2**, because they should have been disposed of after the third year. One folder was emptied too soon, and the other was never emptied at all.",
+          "followups": [
+            "Could a legal hold excuse the five-year-old contracts?",
+            "What control would have saved the first folder?",
+            "How would the auditor sample contracts for this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.confidentiality-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can be excellent at one and poor at the other. Strong access controls make a good impression, but they do not answer a customer who asks, \"Why did you still have my contracts when you were breached, two years after I left?\" Disposal is easy to skip, because nothing seems to go wrong until something does.\n\nKeeping the two apart also shows the reader of a SOC 2 report where the weakness lies: in how the information is guarded, or in how long it hangs around.",
+          "followups": [
+            "Is confidentiality included in every SOC 2 report?",
+            "Which privacy criterion also covers disposal?",
+            "What is a typical C1.2 deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.confidentiality-criteria.card-plain": 1,
+        "isc-confidentiality-and-privacy.confidentiality-criteria.card-example": 1,
+        "isc-confidentiality-and-privacy.confidentiality-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.privacy-criteria-first-half",
+      "hash": "480155afa478",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-first-half.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These four follow personal data in the order a customer would meet them. Tell me what you do with my information. Ask me. Take only what you said you needed. Then use it only for that, keep it no longer than necessary, and get rid of it properly.\n\nEach one leans on those before it. Consent means little if the notice was vague, and nobody can say whether a use was allowed unless the purpose was stated first. That is why notice comes first.",
+          "followups": [
+            "What do P5 through P8 cover?",
+            "How does P4 differ from C1.2?",
+            "What does a good privacy notice include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-first-half.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' app tells users that it collects email addresses to send receipts (**P1**, met), and users tick a box to agree (**P2**, met). It also quietly copies their contact lists, which no stated purpose covers. That fails **P3**.\n\nLater, marketing sends promotions to the receipt addresses. Collecting those was fine, but using them this way was not, so it fails **P4**. Two good steps at the start do not cure what came after them.",
+          "followups": [
+            "Could Panda ask for consent to send promotions?",
+            "What if the notice had mentioned contact lists?",
+            "How would an auditor discover the copied contacts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-first-half.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A finding has to land on the right criterion to get the right repair. If data was collected with no stated purpose, the fix is in the form or the app. If it was collected properly and then misused, the fix is in who may use it and for what. \"We have a privacy problem\" points to neither.\n\nPeople feel the difference as well. A customer may shrug at an extra field on a form. Learning that an address given for receipts went into a sales campaign is what makes them leave.",
+          "followups": [
+            "Is privacy part of every SOC 2 report?",
+            "What evidence shows that consent was given?",
+            "How long may personal information be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.privacy-criteria-first-half.card-plain": 1,
+        "isc-confidentiality-and-privacy.privacy-criteria-first-half.card-example": 1,
+        "isc-confidentiality-and-privacy.privacy-criteria-first-half.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.privacy-criteria-second-half",
+      "hash": "726e531fc9a1",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-second-half.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once a company holds your information, you still have some say. You can look at it and get mistakes fixed. The company has to be careful about whom it passes the data to, and tell you if it gets out. It has to keep the data right, not merely safe. And someone has to check that all of this happens, and answer when you complain.\n\nP5 and P7 are easy to mix up. P7 is the company's own job of keeping records accurate. P5 is your right to step in and correct them.",
+          "followups": [
+            "What do P1 through P4 cover?",
+            "How fast must a GDPR access request be answered?",
+            "Who has to be told when personal data leaks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-second-half.card-example.v1",
+          "preset": "card-example",
+          "text": "A Koala Co. customer finds an old address on file. There is no way to change it online, and support refuses to help: **P5**. It turns out that Koala never checks its records for stale data, so hundreds are wrong: **P7**. The customer writes to complain, and the letter sits unanswered for months: **P8**.\n\nThen the customer learns that Koala sold the list to a partner that its privacy notice never mentioned: **P6**. One person's bad experience touched all four.",
+          "followups": [
+            "How would an auditor walk through a correction request?",
+            "Should Koala tell its partner about the corrected address?",
+            "What is the difference between P1 and P6?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-second-half.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Wrong records hurt people even when nothing leaks. An old address sends a medical bill to a stranger. An error in an employment or credit file can cost someone a job or a loan, and without a way to correct it, that person has no remedy.\n\nMonitoring keeps the rest honest. A company that does not track complaints is the last to hear of a pattern, after its customers and perhaps a regulator, and by then it has repeated the same mistake hundreds of times.",
+          "followups": [
+            "What should a company do with privacy complaints?",
+            "How can a company confirm a requester's identity?",
+            "What rules cover sharing data with vendors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.privacy-criteria-second-half.card-plain": 1,
+        "isc-confidentiality-and-privacy.privacy-criteria-second-half.card-example": 1,
+        "isc-confidentiality-and-privacy.privacy-criteria-second-half.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.privacy-criteria-matching",
+      "hash": "a5dbf1055514",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Read each finding as something a person was denied. In (a), they cannot get at their own record to fix it, which is about access. In (b), nobody told them that their data got out, which is about disclosure and notification. In (c), they were never told anything to begin with, which is about notice.\n\nBoth (b) and (c) sound like \"failing to tell people.\" The difference is when. Notice comes before the data is collected and explains the plan. Notification comes after something has gone wrong.",
+          "followups": [
+            "What would a P3 finding look like?",
+            "Where would a missing consent form go?",
+            "Which criterion covers inaccurate records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor lists four findings:\n\n- The sign-up form asks for a passport number that no stated purpose needs: **P3**, collection.\n- Customer lists go to a partner that the privacy commitments do not allow for: **P6**, disclosure.\n- A person's request to see their file gets no reply: **P5**, access.\n- The privacy notice leaves out that the app tracks locations: **P1**, notice.\n\nThe last one is tempting to call collection, since tracking does collect data. But what the finding describes is that people were not told.",
+          "followups": [
+            "Could one failure break two criteria at once?",
+            "What if customers had been told but not asked?",
+            "Is each of these a design problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "File a finding under the wrong heading and the wrong thing gets fixed. Treat an unreported breach as a notice problem, and the company rewrites its privacy page while the victims still do not know that their data is out, so they do not change a password or watch their accounts.\n\nIt also misleads whoever reads the SOC 2 report. A customer whose main worry is being told about breaches will look at P6. If the failure is recorded somewhere else, they come away thinking that P6 is fine.",
+          "followups": [
+            "What is the difference between P5 and P7?",
+            "How are findings under privacy criteria reported?",
+            "Which laws set deadlines for breach notices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.privacy-criteria-matching.card-plain": 1,
+        "isc-confidentiality-and-privacy.privacy-criteria-matching.card-example": 1,
+        "isc-confidentiality-and-privacy.privacy-criteria-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.files-kept-past-retention",
+      "hash": "2f18c79bfd08",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.files-kept-past-retention.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question first: if everything had run exactly as the rule says, would this have worked? Here it would. A job that deletes files at 90 days, run every time, leaves nothing eight months old. The plan was sound, and somebody or something did not carry it out. That is an operating deviation.\n\nIt would be a design deficiency if the plan itself had a hole, such as no deletion job at all, or a job that was never set up to look in the archive folder.",
+          "followups": [
+            "What if the files were under a legal hold?",
+            "How many old files would it take to matter?",
+            "What does C1.2 require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.files-kept-past-retention.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. promises to destroy scanned IDs after 30 days, using a nightly job. The auditor finds IDs from last spring and asks why.\n\nSuppose the job crashed in April and nobody restarted it. The control was right but did not run: **operating deviation**. Now suppose the job ran every night but was set up to check only the main server, and these IDs sat on a second one. It ran perfectly and still could not do what was needed: **design deficiency**. The same old files can lead to either finding.",
+          "followups": [
+            "How would the auditor find out which it was?",
+            "What control would have noticed the crashed job?",
+            "Could both findings apply at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.files-kept-past-retention.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two findings call for different repairs. For a deviation, get the job running again and find out why nobody noticed that it had stopped. For a design problem, the control has to be rebuilt, and running the old one more faithfully changes nothing. Pick the wrong repair, and the files are still there next year.\n\nClients have a plainer interest. They were told that their files are gone after 90 days. Each one still on the server could be stolen months after its owner stopped worrying about it.",
+          "followups": [
+            "How does the auditor report this in SOC 2?",
+            "What could compensate for a failed deletion job?",
+            "Does keeping data too long also affect privacy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.files-kept-past-retention.card-plain": 1,
+        "isc-confidentiality-and-privacy.files-kept-past-retention.card-example": 1,
+        "isc-confidentiality-and-privacy.files-kept-past-retention.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-confidentiality-and-privacy.encryption-gap-classification",
+      "hash": "f78a003627fd",
+      "answers": [
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-gap-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In (a), nobody ever decided that client data must be encrypted. Everyone could do their job perfectly, and the data would still be exposed. The plan has a hole. In (b), the plan was fine, and for three months it was not followed.\n\nSo ask whether perfect performance would have solved it. If not, the design is at fault. If so, the performance is. The amount of harm does not settle the question: three months without encryption could do great damage and would still be an operating finding.",
+          "followups": [
+            "What if encryption was off for the whole period?",
+            "Can other controls make up for a missing one?",
+            "Would a Type 1 report catch the second finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-gap-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. and Cub Co. each lose an unencrypted backup tape of client files.\n\nPolar's policy covers servers and laptops and never mentions tapes. Nobody broke a rule, because there was none: **design deficiency**. Cub's policy says that every tape is encrypted, but the technician on duty that week skipped the step to save time: **operating deviation**.\n\nPolar has to write a requirement it never had. Cub has to find out why its requirement was skipped, and whether other tapes were too.",
+          "followups": [
+            "How would the auditor test Cub's other tapes?",
+            "Must Polar and Cub notify their clients?",
+            "What should Polar's new requirement say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-confidentiality-and-privacy.encryption-gap-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix them up, and the repair goes to the wrong place. Treat the missing rule as a one-time slip, and the company retrains its staff on a requirement that does not exist, while client data stays readable. Treat the switched-off encryption as a design problem, and it rewrites a good policy without asking who turned the control off, or why nothing alerted anyone for three months.\n\nClients read the finding too. They want to know whether their files were never protected or were unprotected for a known stretch of time.",
+          "followups": [
+            "How are deviations described in a SOC 2 report?",
+            "What monitoring would have caught the switch-off sooner?",
+            "Which criteria do these findings affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-confidentiality-and-privacy.encryption-gap-classification.card-plain": 1,
+        "isc-confidentiality-and-privacy.encryption-gap-classification.card-example": 1,
+        "isc-confidentiality-and-privacy.encryption-gap-classification.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,804 @@
+{
+  "chapter": "reg-other-individual-taxes",
+  "cards": [
+    {
+      "question": "reg-other-individual-taxes.self-employment-tax-rates",
+      "hash": "6b86cd6c75a6",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look at any pay stub and you will see Social Security and Medicare taken out. The employer quietly pays a matching amount. When you work for yourself, you are both sides, so you pay both shares, which is how the rate gets to 15.3%.\n\nAn employer's share is a business cost, so employees are never taxed on it. To put you on the same footing, the tax applies to a little less than all of your profit: 92.35% of it. The Social Security part also stops once your earnings reach a yearly ceiling. The Medicare part never stops.",
+          "followups": [
+            "Where does the 92.35% come from?",
+            "What happens if I also have a regular job?",
+            "Is any of this tax deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex's dog-walking business has $20,000 of net profit, and Alex has no other earnings.\n\n- **Earnings subject to the tax:** $20,000 × 92.35% = $18,470\n- **Social Security:** $18,470 × 12.4% = $2,290\n- **Medicare:** $18,470 × 2.9% = $536\n- **Total:** about **$2,826**\n\nAlex's friend Kai made $420 from a weekend stall. $420 × 92.35% = $388, which is less than $400, so Kai owes **no** self-employment tax. Kai still reports the $420 as income for the regular income tax.",
+          "followups": [
+            "How much of the $2,826 can Alex deduct?",
+            "What if Kai had made $450?",
+            "What if Alex's profit were above the wage base?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.self-employment-tax-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New freelancers often price their work as if they still had an employer. A $20,000 profit carries about $2,826 of this tax before any income tax, and nobody withholds it. Those who learn that in April may owe an underpayment penalty as well.\n\nThe details move the amount, too. Skipping the 92.35% step overpays by 15.3% of the part left out, or $234 on $20,000. Applying Social Security above the wage base overpays by 12.4 cents on every extra dollar. For that money, the worker also earns their own Social Security and Medicare coverage.",
+          "followups": [
+            "When are self-employment taxes paid during the year?",
+            "Do partners pay this tax too?",
+            "What is the current wage base?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.self-employment-tax-rates.card-plain": 1,
+        "reg-other-individual-taxes.self-employment-tax-rates.card-example": 1,
+        "reg-other-individual-taxes.self-employment-tax-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.self-employment-tax-computation",
+      "hash": "308c93b926c3",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone who works for themselves pays about 14 cents of every dollar of profit toward Social Security and Medicare. On $100,000, that is $14,130, on top of regular income tax.\n\nThen comes a small kindness. A company deducts its half of these taxes as a business cost, so the owner gets to deduct half of theirs, $7,065. It isn't a refund and it isn't a credit. It just means that the income tax is figured on $7,065 less income.",
+          "followups": [
+            "Where on the return does the deduction go?",
+            "Does the deduction reduce the self-employment tax itself?",
+            "What if the owner also had wages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Earnings subject to the tax.** $100,000 × 92.35% = $92,350.\n2. **Apply both rates together.** The owner is below the wage base and has no wages, so the full 15.3% applies: $92,350 × 15.3% = $14,129.55, or **$14,130**.\n3. **Deduct half.** $14,130 × 50% = **$7,065**, an adjustment to income on Schedule 1.\n\nThe slip is to skip the first step: 15.3% × $100,000 = $15,300, which is $1,170 too much. Another is to take the $7,065 off the profit and then figure the tax again. The deduction lowers income tax only.",
+          "followups": [
+            "What if net profit were $250,000?",
+            "Does this deduction reduce the QBI deduction?",
+            "What if the business had a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For many small business owners, this is the largest tax they pay, bigger than their income tax. An owner who plans only for income tax on $100,000 will be short by $14,130.\n\nForgetting the deduction costs money as well. In the 22% bracket, $7,065 is worth about $1,554, and because it lowers AGI, it can help with other limits that depend on AGI. It is available even to people who take the standard deduction, and they are the ones most likely to assume that they have nothing left to deduct.",
+          "followups": [
+            "How do estimated payments cover this tax?",
+            "Why is only half deductible?",
+            "Is rental income subject to this tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.self-employment-tax-computation.card-plain": 1,
+        "reg-other-individual-taxes.self-employment-tax-computation.card-steps": 1,
+        "reg-other-individual-taxes.self-employment-tax-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.wages-use-wage-base",
+      "hash": "5f69b6909056",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.wages-use-wage-base.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Social Security tax has a yearly ceiling for each person. Once your earnings reach it, you stop paying, wherever the earnings came from.\n\nA paycheck gets first claim on that ceiling, because the employer has already withheld tax on it. This person's job used up $150,000 of the $180,000, so there is room for only $30,000 of the business earnings. The other $20,000 is above the ceiling and free of the 12.4%. Medicare has no ceiling, so its 2.9% applies to every dollar from the business.",
+          "followups": [
+            "What if wages were already above the wage base?",
+            "How does the 2.9% part treat wages?",
+            "Does a spouse's paycheck use up the ceiling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.wages-use-wage-base.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Room left under the wage base.** $180,000 - $150,000 = **$30,000**.\n2. **Social Security.** The smaller of $50,000 and $30,000 is taxed: $30,000 × 12.4% = $3,720.\n3. **Medicare.** There is no cap, so all **$50,000** is taxed: $50,000 × 2.9% = $1,450.\n4. **Self-employment tax.** $3,720 + $1,450 = $5,170.\n\nThe slip is to apply 15.3% to the whole $50,000, which gives $7,650. That overpays by $2,480, exactly 12.4% of the $20,000 above the wage base.\n\nThe $50,000 here already has the 92.35% factor in it, so don't apply it again.",
+          "followups": [
+            "What would the tax be with no wages?",
+            "How much of the $5,170 is deductible?",
+            "Could the 0.9% Medicare tax apply too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.wages-use-wage-base.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person with a good job and a side business can easily overpay. Here the mistake costs $2,480, and nothing on the return looks odd, since the self-employment figures are right by themselves. The preparer has to notice the W-2 and bring it onto Schedule SE.\n\nThe rule also changes what side work is worth. For someone already above the wage base, extra business income carries 2.9% rather than 15.3%, so they keep far more of it than a full-time freelancer would. An adviser who quotes 15.3% to everyone will misstate the cost of taking on the work.",
+          "followups": [
+            "How often does the wage base change?",
+            "Does Medicare tax ever stop?",
+            "How is the 92.35% factor used with wages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.wages-use-wage-base.card-plain": 1,
+        "reg-other-individual-taxes.wages-use-wage-base.card-steps": 1,
+        "reg-other-individual-taxes.wages-use-wage-base.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.several-businesses-and-spouses",
+      "hash": "c26eb896aa2d",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.several-businesses-and-spouses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Self-employment tax buys your own Social Security record: your benefits are based on your earnings. So it is figured one person at a time, with everything that person does added together.\n\nIf you run two businesses, a bad year in one lowers the tax on the other, because both are your work. Your spouse's bad year is part of your spouse's record, not yours, so it can't lower your tax. The couple's income tax is another matter. On a joint return, all three results go into one pot.",
+          "followups": [
+            "Does a joint return combine the two Schedule SEs?",
+            "What about a partnership share of income?",
+            "Does the $400 minimum apply to each spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.several-businesses-and-spouses.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Combine the first spouse's businesses.** $60,000 - $20,000 = **$40,000**.\n2. **Look at the other spouse alone.** A $15,000 loss means no self-employment tax for that spouse, and it is not carried over to the first spouse.\n3. **Figure the tax on $40,000.** $40,000 × 92.35% = $36,940, and $36,940 × 15.3% is about $5,652.\n\nFor income tax, the joint return combines all three: $60,000 - $20,000 - $15,000 = $25,000.\n\nThe slip is to use that $25,000 for self-employment tax too. It would understate the tax by about $2,119 ($15,000 × 92.35% × 15.3%).",
+          "followups": [
+            "What if one spouse owned all three businesses?",
+            "What if the second spouse had a $15,000 profit?",
+            "Do the spouses share one wage base?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.several-businesses-and-spouses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Joint return\" suggests that everything is shared, and that is where couples go wrong. Letting one spouse's loss cancel the other's profit understates the tax here by about $2,119, and the IRS can collect it with interest.\n\nThe mistake can also hurt the couple. If all the profit is reported under one spouse's name when both have businesses, the other gets no Social Security credit for the year, which may reduce or delay benefits decades later. And someone with two businesses who fails to combine them pays tax on $60,000 when only $40,000 was earned.",
+          "followups": [
+            "How do spouses who run one business together report it?",
+            "Does the loss still reduce AGI?",
+            "Which form does each spouse file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.several-businesses-and-spouses.card-plain": 1,
+        "reg-other-individual-taxes.several-businesses-and-spouses.card-steps": 1,
+        "reg-other-individual-taxes.several-businesses-and-spouses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.additional-medicare-thresholds",
+      "hash": "3bff04312415",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.additional-medicare-thresholds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everyone who works pays the regular Medicare tax from the first dollar. High earners pay a little more, an extra 0.9%, but only on the part of their pay above a line. Cross the line by $1,000, and the extra tax is $9.\n\nThe line depends on how you file. A couple filing together gets $250,000, which is not twice a single person's $200,000. A married person who files alone gets half of the couple's amount. These lines were written into the law as fixed numbers, so they stay put while salaries rise.",
+          "followups": [
+            "Does the tax apply to self-employment income?",
+            "Do investment earnings count toward the threshold?",
+            "How do employers withhold this tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.additional-medicare-thresholds.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira is single and earns $230,000 of wages. The excess is $230,000 - $200,000 = $30,000, so Mira owes $30,000 × 0.9% = **$270**.\n\nBen and Ava are married, with wages of $150,000 and $90,000. On a joint return, their $240,000 is under $250,000, so they owe **nothing**.\n\nIf they filed separately, each would be measured against $125,000. Ben would be over by $25,000 and owe $25,000 × 0.9% = $225, while Ava, at $90,000, would owe nothing. The same two paychecks give a different result because of filing status alone.",
+          "followups": [
+            "What if Ava also had self-employment income?",
+            "What if Mira had a business loss?",
+            "Would a head of household use $200,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.additional-medicare-thresholds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two single people who earn $190,000 each owe none of this tax. If they marry and file jointly, their $380,000 is $130,000 over the line, and they owe $1,170 a year. Neither got a raise. The tax is new to them because the joint threshold is less than two single ones.\n\nBecause the amounts never move with inflation, ordinary raises bring more people over every year. Someone who uses the wrong line, say $200,000 on a joint return, overpays by $450, which is 0.9% of the $50,000 difference.",
+          "followups": [
+            "Which thresholds does the 3.8% tax use?",
+            "Does the employer pay a matching 0.9%?",
+            "Can this tax be deducted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.additional-medicare-thresholds.card-plain": 1,
+        "reg-other-individual-taxes.additional-medicare-thresholds.card-example": 1,
+        "reg-other-individual-taxes.additional-medicare-thresholds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.additional-medicare-withholding",
+      "hash": "6ad7d2ae4532",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.additional-medicare-withholding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An employer sees only the paycheck it writes. Each of these employers sees $180,000, below the $200,000 at which it must start holding back the extra tax, so neither does anything. Neither knows about the spouse.\n\nThe tax return sees both. Together the couple earned $360,000, well over the $250,000 line for married couples, so they owe the extra 0.9% on the difference. No one made a mistake. The withholding rule and the tax rule simply use different numbers, and the couple settles up when they file.",
+          "followups": [
+            "What if one spouse earned $360,000 alone?",
+            "Which form settles the difference?",
+            "Can the couple ask for extra withholding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.additional-medicare-withholding.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Combine the wages.** $180,000 + $180,000 = $360,000.\n2. **Subtract the joint threshold.** $360,000 - $250,000 = $110,000.\n3. **Tax owed.** $110,000 × 0.9% = **$990**.\n4. **Tax withheld.** Each employer looks for wages above $200,000. $180,000 is below that, so **$0** is withheld.\n5. **Due with the return.** $990 - $0 = $990.\n\nThe slip is to test each spouse against $200,000 and conclude that no tax is owed. That number tells employers when to withhold. It does not decide what a married couple owes.",
+          "followups": [
+            "What if one spouse earned $230,000 and the other nothing?",
+            "Would filing separately change the total?",
+            "Could the couple owe an underpayment penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.additional-medicare-withholding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two careful employees, with taxes withheld all year, can still find a $990 bill on their return. It comes back every year until they change something, such as asking one employer to withhold more.\n\nThe gap can favor the taxpayer instead. If one spouse earned $240,000 and the other nothing, the employer would withhold 0.9% of $40,000, or $360, though the couple owes nothing, being under $250,000. They get the $360 back only if the return settles the tax on Form 8959. A preparer who skips the form costs one couple a refund and leaves the other with an unpaid tax.",
+          "followups": [
+            "How does self-employment income fit into this?",
+            "Why doesn't the employer match this tax?",
+            "Does the same thing happen with Social Security tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.additional-medicare-withholding.card-plain": 1,
+        "reg-other-individual-taxes.additional-medicare-withholding.card-steps": 1,
+        "reg-other-individual-taxes.additional-medicare-withholding.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.half-se-tax-deduction",
+      "hash": "ec4e9d1c96a5",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.half-se-tax-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a regular job, the employer pays half of the Social Security and Medicare tax and deducts it as a cost of doing business. The worker pays the other half and deducts nothing. A self-employed person plays both roles, so they may deduct the employer's half and not the worker's.\n\nThe extra 0.9% on high earnings has no employer half. It falls on the worker alone, so there is nothing to deduct. That is the whole logic: only the part that an employer would have paid comes off your income.",
+          "followups": [
+            "Where is the deduction reported?",
+            "Do I need to itemize to get it?",
+            "Does it reduce qualified business income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.half-se-tax-deduction.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan is single, has no wages, and has $250,000 of self-employment earnings after the 92.35% factor. Suppose the Social Security wage base is $180,000.\n\n- **Self-employment tax:** ($180,000 × 12.4%) + ($250,000 × 2.9%) = $22,320 + $7,250 = $29,570\n- **Additional Medicare tax:** ($250,000 - $200,000) × 0.9% = $450\n\nJordan deducts half of the first, $29,570 × 50% = **$14,785**, and none of the $450.\n\nAGI drops by $14,785. The $250,000 of earnings does not change, so neither tax is figured again on a smaller number.",
+          "followups": [
+            "What if Jordan had wages as well?",
+            "How much income tax does the $14,785 save?",
+            "Why does Social Security stop at $180,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.half-se-tax-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A high-earning consultant who adds the 0.9% tax to the total before halving claims too much. With $30,020 of combined tax in place of $29,570, the deduction is overstated by $225. That is small, but it repeats every year and is easy for the IRS to spot, since the two taxes are on separate forms.\n\nThe larger risk is missing the deduction. On $14,785 at a 32% rate, that costs $4,731 a year. It lowers AGI, and with it anything measured against AGI, so leaving it off can shrink other tax breaks too.",
+          "followups": [
+            "Which other adjustments lower AGI for the self-employed?",
+            "Does the deduction shrink self-employment earnings?",
+            "Can an employee deduct payroll taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.half-se-tax-deduction.card-plain": 1,
+        "reg-other-individual-taxes.half-se-tax-deduction.card-example": 1,
+        "reg-other-individual-taxes.half-se-tax-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.niit-computation",
+      "hash": "6721ef3a63db",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.niit-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Wages carry Medicare tax, but dividends and gains don't. For people with higher incomes, the law adds a 3.8% tax on investment income to fill part of that gap.\n\nTwo things have to be true before it applies: you have investment income, and your total income is above the line. The tax covers only as much as both of them support. This person has $50,000 of investment income but is only $30,000 over the line, so $30,000 is taxed. The other $20,000 falls below the line and is left alone.",
+          "followups": [
+            "What counts as net investment income?",
+            "Are the thresholds adjusted for inflation?",
+            "Can someone owe this and the 0.9% tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.niit-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the threshold.** Single: $200,000.\n2. **MAGI above it.** $230,000 - $200,000 = $30,000.\n3. **Compare with net investment income.** $50,000 against $30,000. The lesser is $30,000.\n4. **Tax it.** $30,000 × 3.8% = **$1,140**.\n\nThe slip is to tax all of the investment income, $50,000 × 3.8% = $1,900. The other direction can trap you too: if net investment income were only $10,000, the tax would be on $10,000, even though MAGI is $30,000 over.\n\nIt is owed in addition to the regular income tax on the same dividends and gains.",
+          "followups": [
+            "What if this were a joint return?",
+            "What if MAGI rose to $260,000?",
+            "Which form reports this tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.niit-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody withholds this tax. An investor who sells stock at a gain and sets aside money for the 15% rate can come up 3.8 points short, or $1,140 here, and may face an underpayment penalty as well.\n\nIt also puts a hidden cost on a raise. While this person's MAGI is between $200,000 and $250,000, each extra $1,000 of wages exposes another $1,000 of dividends to the tax, for $38 more. The wages aren't taxed at 3.8%, but they lift the dividends over the line. Since that line is fixed by law, inflation alone brings in more people each year.",
+          "followups": [
+            "Do IRA withdrawals raise this tax?",
+            "Is gain on a home sale included?",
+            "Does tax-exempt interest count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.niit-computation.card-plain": 1,
+        "reg-other-individual-taxes.niit-computation.card-steps": 1,
+        "reg-other-individual-taxes.niit-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.total-tax-with-niit",
+      "hash": "e204bcf107cc",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.total-tax-with-niit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tax return builds up the bill in layers. First comes the ordinary income tax. Credits are then taken off that layer. Only after that are the extra taxes added, including the 3.8% on investment income.\n\nSo the credit makes the first layer smaller, and the extra tax goes on top untouched. For the extra layer, this person has plenty of investment income, but is only $40,000 above the $200,000 line, so that is the amount taxed. The two layers together make the total.",
+          "followups": [
+            "Which other taxes are added after credits?",
+            "Can a refundable credit reduce this total?",
+            "Is the investment income also taxed in the first layer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.total-tax-with-niit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the credit off the regular tax.** $45,000 - $1,000 = $44,000.\n2. **MAGI above the threshold.** $240,000 - $200,000 = $40,000.\n3. **Choose the lesser.** $60,000 of net investment income against $40,000: use $40,000.\n4. **Net investment income tax.** $40,000 × 3.8% = $1,520.\n5. **Add the layers.** $44,000 + $1,520 = **$45,520**.\n\nTaxing the full $60,000 gives $2,280 and a total of $46,280, which is $760 too much. The other slip is to stop at $44,000 and forget that the return isn't finished after credits.",
+          "followups": [
+            "What if the taxpayer also had $240,000 of wages?",
+            "What if the credit were larger than $45,000?",
+            "What would change on a joint return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.total-tax-with-niit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The order protects the extra tax from the credits. Someone whose nonrefundable credits wipe out the whole regular tax still owes the $1,520, and may be surprised to have a bill after \"zeroing out\" the return.\n\nThe full $45,520 is also the figure to plan payments around. This year's safe harbor for estimated tax is 90% of the total, extra taxes included: 90% × $45,520 = $40,968. A taxpayer who aims at 90% of the $44,000 pays in $39,600, falls $1,368 short of that test, and may owe a penalty.",
+          "followups": [
+            "What are the other estimated tax safe harbors?",
+            "How is regular tax on the investment income figured?",
+            "Does the alternative minimum tax come before credits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.total-tax-with-niit.card-plain": 1,
+        "reg-other-individual-taxes.total-tax-with-niit.card-steps": 1,
+        "reg-other-individual-taxes.total-tax-with-niit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.not-net-investment-income",
+      "hash": "20157bc2fa32",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.not-net-investment-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The 3.8% tax is aimed at money your money makes. Most items on this list are something else: pay for your own work, or retirement income that comes from it.\n\nA business you truly work in also belongs with \"work\", even if you own it. A business you only put money into belongs with \"investments\", so its income is taxed. Tax-exempt interest is out for a simpler reason: it isn't taxed at all, so it isn't picked up here either. When something looks doubtful, ask whether you worked for it or only waited for it.",
+          "followups": [
+            "What does net investment income include?",
+            "What makes participation material?",
+            "Does rental income count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.not-net-investment-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava is single, with MAGI of $260,000:\n\n- $180,000 of wages: not counted\n- $30,000 from an IRA: not counted\n- $10,000 of taxable interest: **counted**\n- $40,000 share of income from a restaurant where Ava never works: **counted**\n\nNet investment income is $10,000 + $40,000 = $50,000. That is less than the $60,000 by which MAGI exceeds $200,000, so the tax is $50,000 × 3.8% = **$1,900**.\n\nIf Ava worked 600 hours a year at the restaurant, that income would drop out, and the tax would be only $10,000 × 3.8% = $380.",
+          "followups": [
+            "Does the IRA distribution still count in MAGI?",
+            "What if Ava sold the restaurant interest?",
+            "Would the restaurant income face self-employment tax instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.not-net-investment-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retirees often fear a 3.8% charge on their IRA withdrawals. There is none, but the withdrawals still raise MAGI, so they can push dividends over the line. A single person with $190,000 of MAGI, including $30,000 of dividends, who takes out another $40,000 goes from no tax to $1,140, which is 3.8% of $30,000.\n\nFor business owners, one fact decides a large amount. On $200,000 of profit, being an investor rather than a real participant can cost up to $7,600 a year. A list of hours worked is worth keeping for that reason alone.",
+          "followups": [
+            "How many hours count as material participation?",
+            "Are annuities and royalties included?",
+            "Is gain from selling stock included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.not-net-investment-income.card-plain": 1,
+        "reg-other-individual-taxes.not-net-investment-income.card-example": 1,
+        "reg-other-individual-taxes.not-net-investment-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.niit-home-sale",
+      "hash": "9aed36dc982c",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.niit-home-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling the home you live in can bring a large profit, and the law lets you keep much of it tax-free. The free part is ignored completely: it isn't investment income, and it doesn't make your total income look bigger either. Only the profit above the free amount can be reached by the 3.8% tax.\n\nA beach house gets no such treatment. There is no free part, so the entire profit counts as investment income, and it raises total income at the same time.",
+          "followups": [
+            "What are the tests for the home sale exclusion?",
+            "Which tax rates apply to the taxable gain?",
+            "What if the gain is below the exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.niit-home-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai and Mira file jointly, with $220,000 of wages and no other income. They sell the home they have lived in for 15 years at a $600,000 gain and exclude $500,000.\n\n- Taxable gain, and net investment income: $100,000\n- MAGI: $220,000 + $100,000 = $320,000, which is $70,000 over the threshold\n- Tax: the lesser amount, $70,000 × 3.8% = **$2,660**\n\nHad the same $600,000 gain come from a vacation home, MAGI would be $820,000, or $570,000 over. The tax would be $570,000 × 3.8% = **$21,660**.",
+          "followups": [
+            "What if the gain had been $480,000?",
+            "What if Kai and Mira had other investment income?",
+            "Is this tax in addition to capital gains tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.niit-home-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Homeowners hear about a \"3.8% sales tax on houses\" and hold off selling because of it. Most owe nothing. On a gain of $250,000 or less for a qualifying single owner, the charge is zero, not the $9,500 they feared.\n\nThose with larger gains, and owners of second homes, face the real thing. They need proof of what they spent on improvements, because each $10,000 added to the home's basis removes $10,000 of taxable gain and up to $380 of this tax, on top of the regular capital gains tax. Without the receipts, the seller pays on money that was never profit.",
+          "followups": [
+            "How much gain can a couple exclude?",
+            "Does the taxable gain count in MAGI?",
+            "What else counts as net investment income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.niit-home-sale.card-plain": 1,
+        "reg-other-individual-taxes.niit-home-sale.card-example": 1,
+        "reg-other-individual-taxes.niit-home-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.kiddie-tax-ages",
+      "hash": "17231971e343",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Parents in high brackets once put investments in their children's names, so that the income was taxed at a child's low rate. The kiddie tax takes that advantage away for as long as the child really lives off the parents.\n\nThat is what the ages are getting at. Anyone under 18 is assumed to depend on them. From 18, and through 23 for full-time students, the law asks a question: does this young person earn more than half of their own keep? If so, they are on their own, and the rule lets go.",
+          "followups": [
+            "How much investment income can a child have first?",
+            "What if the student is 24?",
+            "Do summer wages get taxed at the parents' rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-example.v1",
+          "preset": "card-example",
+          "text": "Each of these people has $9,000 of dividends, living parents, and no spouse. Suppose their support costs $24,000 a year, so half is $12,000.\n\n- **Riley, 20, a full-time student** who earned $5,000 at a summer job: earnings are under $12,000, so the kiddie tax **applies**.\n- **Ben, 20, a full-time student** who earned $15,000: that is more than half of Ben's support, so it **does not apply**.\n- **Sam, 21, who works and is not a student:** it **does not apply**, whatever Sam earned.\n\nA 16-year-old with the same dividends would be covered, however much they earned.",
+          "followups": [
+            "How much of Riley's $9,000 is taxed at the parents' rate?",
+            "What if Riley marries and files jointly?",
+            "What if Sam were a full-time student?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A common family plan is to give appreciated stock to a college student, who sells it and pays little or no tax. The plan fails if the student is covered. On a $20,000 long-term gain, with a base amount of $1,350, $17,300 is taxed at the parents' rate. At 15%, that is $2,595 the family didn't expect.\n\nThe birthday and the pay stubs decide it. Waiting until the year the student turns 24, or graduates, or earns more than half of their support would change the result, but the facts at year-end are what count.",
+          "followups": [
+            "How does the tax work in layers?",
+            "What happens once earnings pass half of support?",
+            "Is the child's income added to the parents' return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.kiddie-tax-ages.card-plain": 1,
+        "reg-other-individual-taxes.kiddie-tax-ages.card-example": 1,
+        "reg-other-individual-taxes.kiddie-tax-ages.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.kiddie-tax-computation",
+      "hash": "a300479b3072",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A child's investment income is sliced into three layers. The first small slice is free, because a dependent child has a small standard deduction. The second slice, the same size, is taxed at the child's own low rate. Everything above that is taxed as if the parents had earned it.\n\nSo a savings account from grandma stays nearly untouched, but a large portfolio in a teenager's name does not save the family much. Here the two protected slices use up $2,700 of the $7,700, and $5,000 lands in the parents' layer.",
+          "followups": [
+            "Which children are covered by this tax?",
+            "What if the child also had a summer job?",
+            "Does the base amount change every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **First layer, tax free.** $7,700 - $1,350 = $6,350 left.\n2. **Second layer, the child's own rate.** $6,350 - $1,350 = **$5,000** left.\n3. **Third layer.** The whole $5,000 is taxed at the parents' rate.\n\nTo see the effect, suppose that all of it is ordinary income, the child's rate is 10%, and the parents' is 32%. The tax is $1,350 × 10% = $135 plus $5,000 × 32% = $1,600, or $1,735. At the child's own rate throughout, it would be $6,350 × 10% = $635.\n\nThe slip is to subtract the $1,350 only once and tax $6,350 at the parents' rate.",
+          "followups": [
+            "What if the child had $4,000 of wages?",
+            "What if unearned income were only $2,000?",
+            "What if the parents were in the 12% bracket?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who prepares a teenager's return with the ordinary tables gets the wrong answer and never knows it. Here, with parents in the 32% bracket, the return would show $635 instead of $1,735, and the family would later owe the $1,100 difference with interest.\n\nThe layers also tell a family what is worth doing. Moving enough investments to a child to produce about $2,700 a year does save tax. Beyond that, the income is taxed as though it had never moved, while the money legally belongs to the child, who can spend it as they like at the age of majority.",
+          "followups": [
+            "What counts as unearned income?",
+            "When does a child stop being covered?",
+            "What is a dependent child's standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.kiddie-tax-computation.card-plain": 1,
+        "reg-other-individual-taxes.kiddie-tax-computation.card-steps": 1,
+        "reg-other-individual-taxes.kiddie-tax-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.estimated-tax-due-dates",
+      "hash": "d819cdbf4b7d",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.estimated-tax-due-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees pay tax out of every paycheck. People without paychecks are expected to keep up too, so they send in four payments along the way.\n\nPeople call them quarterly, but the gaps are uneven: two months, three months, four months. The odd one is June 15, which comes just two months after April 15. The last payment arrives after the year is over, in the middle of January, once you know what you earned. It still belongs to the old year, not the new one.",
+          "followups": [
+            "Who has to make estimated payments?",
+            "Why is the second payment due so soon?",
+            "Do farmers have the same dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.estimated-tax-due-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai, a freelance designer, needs to pay in $16,000 for Year 1, or $4,000 at a time: April 15, June 15, and September 15 of Year 1, and January 15 of Year 2.\n\nKai assumes that \"second quarter\" means through June 30 and pays the second $4,000 on July 15. That is a month late. The penalty works like interest, so if the rate is 7%, it is about $4,000 × 7% ÷ 12 = **$23**.\n\nOne late payment is cheap. Skipping all four and paying in April of Year 2 costs far more, because each installment runs its own clock.",
+          "followups": [
+            "What if Kai's income all came in December?",
+            "How is the penalty rate set?",
+            "Can Kai pay all $16,000 in April of Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.estimated-tax-due-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Missing a date costs money even if the whole tax is paid by the filing deadline. The penalty is figured installment by installment, and it can't be deducted.\n\nThe calendar also squeezes cash. April 15 brings last year's balance and this year's first payment on the same day, and June 15 follows 61 days later. A new business owner who sets money aside by calendar quarter will be a month short in June. The January date is easy to forget as well, since the year is already closed and everyone is thinking about W-2s and 1099s.",
+          "followups": [
+            "How much must each payment be?",
+            "Which exceptions avoid the penalty?",
+            "Can year-end withholding replace a missed payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.estimated-tax-due-dates.card-plain": 1,
+        "reg-other-individual-taxes.estimated-tax-due-dates.card-example": 1,
+        "reg-other-individual-taxes.estimated-tax-due-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.estimated-tax-safe-harbor",
+      "hash": "28e217711564",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can't know this year's tax until the year is over, so the law doesn't demand a perfect guess. It gives two targets, and hitting either one is enough.\n\nThe first is most of this year's tax, 90% of it. The second looks back: pay what you owed last year, plus 10% if your income was high, and you are safe however much you earn now. This taxpayer's tax is jumping from $20,000 to $30,000, so the backward-looking target is much lower. They pay $22,000 along the way and the rest when they file.",
+          "followups": [
+            "When is the remaining $8,000 due?",
+            "What if last year's tax were zero?",
+            "Does withholding count toward the target?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Current-year test.** 90% × $30,000 = $27,000.\n2. **Pick the prior-year percentage.** Last year's AGI of $200,000 is over $150,000, so it is 110%.\n3. **Prior-year test.** 110% × $20,000 = $22,000.\n4. **Take the lesser.** $22,000 is less than $27,000: **$22,000**.\n5. **Spread it out.** $22,000 ÷ 4 = $5,500 by each due date.\n\nThe other $8,000 of tax is due with the return, with no penalty.\n\nThe slip is to use 100% of last year's tax and pay $20,000. That misses both targets. The AGI that decides it is last year's, not this year's.",
+          "followups": [
+            "What if last year's AGI had been $140,000?",
+            "What if this year's tax drops to $18,000?",
+            "What if withholding already covers $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A good year can bring a penalty on top of a bigger tax bill, unless the taxpayer has a target that can't move. Last year's tax is known on the day the year starts. Paying $22,000 on time makes this person safe, even if income triples.\n\nMissing the 110% rule is the costly part. Someone who pays exactly last year's $20,000 believes they are protected, yet is $2,000 short, and owes a penalty that can't be deducted. The rule also lets the taxpayer hold the last $8,000 until April, though they need to keep it ready.",
+          "followups": [
+            "How is the underpayment penalty computed?",
+            "What are the due dates for the four payments?",
+            "Are the safe harbors different for farmers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-plain": 1,
+        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-steps": 1,
+        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.no-underpayment-penalty",
+      "hash": "1785d9869f20",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.no-underpayment-penalty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The penalty is meant for people who should have paid during the year and didn't. Two groups are let off without looking at any percentages.\n\nIf you owe less than $1,000 when you file, the shortfall is too small to chase. And if you owed nothing at all for the whole of last year, you had no reason to think that you should be making payments. In both cases you still owe the tax itself. The only thing forgiven is the charge for paying it late in the year.",
+          "followups": [
+            "What are the regular safe harbors?",
+            "Does a refund last year mean no tax liability?",
+            "Does the $1,000 count estimated payments too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.no-underpayment-penalty.card-example.v1",
+          "preset": "card-example",
+          "text": "**Riley** has $6,000 of tax and $5,200 withheld from pay. That is under 90% of the tax ($5,400), so the current-year test fails. But Riley owes only $6,000 - $5,200 = $800, less than $1,000, so there is **no penalty**.\n\n**Jordan,** a U.S. citizen, had no tax liability for all of last year, then started a business and owes $9,000 this year, with nothing paid in. There is **no penalty** here either.\n\nIf Riley's withholding had been $4,500, the balance would be $1,500, and Riley would need one of the safe harbors.",
+          "followups": [
+            "Will Jordan be exempt next year too?",
+            "When must Jordan pay the $9,000?",
+            "What if Riley's prior-year tax were $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.no-underpayment-penalty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is possible to pay a penalty that isn't owed, simply because nobody checked the exceptions. A recent graduate with no tax last year can owe thousands in the first working year and still owe no penalty.\n\nThe danger lies in reading the second exception loosely. \"I got a refund last year\" is not the same as \"I had no tax.\" Someone whose tax was $4,000 and whose withholding was $5,000 got money back, but had a tax liability, so the exception doesn't apply. Relying on it means skipping payments and owing the penalty after all.",
+          "followups": [
+            "Does the first year in business get special treatment?",
+            "How is the penalty calculated when it applies?",
+            "Can the 110% rule apply to someone with no tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.no-underpayment-penalty.card-plain": 1,
+        "reg-other-individual-taxes.no-underpayment-penalty.card-example": 1,
+        "reg-other-individual-taxes.no-underpayment-penalty.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-other-individual-taxes.late-withholding-vs-estimates",
+      "hash": "cf274c1e9ad1",
+      "answers": [
+        {
+          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The IRS cares about when tax was paid, not only how much. An estimated payment counts on the day you send it. Money sent in January can't have been there in April, so the early shortfall stays.\n\nTax taken from a paycheck gets different treatment. Nobody wants to track every payday, so the law pretends that the year's withholding came in evenly. A large amount withheld in December is spread back over all four due dates, as if part of it had been there in April. That fills the earlier gaps.",
+          "followups": [
+            "What if I have no paycheck?",
+            "Can a spouse's withholding help on a joint return?",
+            "When would someone elect the actual dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben has a job and a side business. To avoid a penalty, Ben needs to have paid $3,000 by each of the four due dates, $12,000 in all. By December, Ben has paid nothing.\n\n**January estimate of $12,000:** it covers the fourth installment. The first three were each $3,000 short on their due dates, so a penalty runs on those.\n\n**December withholding of $12,000:** Ben asks the employer to hold back that much extra. It counts as $12,000 ÷ 4 = $3,000 on each due date, so there is **no penalty**.\n\nThe cash left Ben's hands within weeks of the same date either way.",
+          "followups": [
+            "What if Ben could withhold only $8,000?",
+            "How is the penalty on each installment figured?",
+            "What if Ben had paid one estimate in June?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A taxpayer who notices in November that they are behind still has a way to fix it, but only one that works. Sending a large January estimate feels responsible, yet the penalty on the April, June, and September installments is already running, and it isn't deductible.\n\nThe chance ends with the last paycheck of the year, because withholding has to happen by December 31. A person with no wages, such as a full-time freelancer, doesn't have this option and must get the early installments right. An adviser who reviews the client's payments in the fall can still help; one who waits for tax season can't.",
+          "followups": [
+            "How much should each installment be?",
+            "Does extra withholding raise my total tax?",
+            "What are the safe harbor amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-other-individual-taxes.late-withholding-vs-estimates.card-plain": 1,
+        "reg-other-individual-taxes.late-withholding-vs-estimates.card-example": 1,
+        "reg-other-individual-taxes.late-withholding-vs-estimates.card-matters": 1
+      }
+    }
+  ]
+}

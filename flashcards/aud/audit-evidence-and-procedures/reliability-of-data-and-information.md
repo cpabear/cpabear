@@ -86,7 +86,7 @@ Control totals for an extract: which two?
 - The **dollar total**, against the general ledger or trial balance.
 - The **record count**, against the source system's count.
 
-Agreement shows that the extraction did not drop or add records. It is evidence about the extract in total, not yet about individual records.
+Agreement is evidence that the extraction did not drop or add records. It covers the extract in total, not yet the individual records.
 
 ## hash-total
 title: Hash total

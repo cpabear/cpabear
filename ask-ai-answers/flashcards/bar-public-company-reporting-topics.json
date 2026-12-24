@@ -1,0 +1,1509 @@
+{
+  "chapter": "bar-public-company-reporting-topics",
+  "cards": [
+    {
+      "question": "bar-public-company-reporting-topics.regulation-s-x-vs-s-k",
+      "hash": "0a03e157fb4e",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.regulation-s-x-vs-s-k.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A public company's annual report has two kinds of pages, and each has its own rulebook. Regulation S-X covers the accounting pages: what the statements look like, what the notes must hold, and how many years to show. Regulation S-K covers the pages of explanation: what the company does, what could go wrong, how management sees the year, and what the top executives are paid.\n\nYou need both to judge a company. The numbers tell you what happened, and the words tell you why and what might happen next.",
+          "followups": [
+            "Which regulation covers auditor independence?",
+            "What does Regulation S-K require about cybersecurity?",
+            "Which articles of S-X are most important?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.regulation-s-x-vs-s-k.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is preparing its Form 10-K and has been sued by a former supplier. The one lawsuit falls under both rulebooks:\n\n- In the notes to the **financial statements**, Polar reports any loss accrued or disclosed for the case. The form and content of those statements come under S-X.\n- In the **legal proceedings** section, Polar describes the case itself if it is material. That is S-K.\n\nElsewhere in the report, a third year of income statements is there because of S-X. The pages on risk factors and executive pay are there because of S-K.",
+          "followups": [
+            "What would MD&A say about the lawsuit?",
+            "Which periods does S-X require in a 10-K?",
+            "Does S-K apply to quarterly reports too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.regulation-s-x-vs-s-k.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A controller who thinks \"SEC rules\" means only the financial statements could file perfect numbers and leave out the fact that one supplier provides 80% of the company's parts. Investors would buy the shares without knowing how fragile the business is.\n\nThe line between the two also tells a reader where the auditor's opinion stops. The auditor reports on the financial statements, not on the description of the business or on MD&A. Someone who assumes that every page was audited is trusting management's own words more than they should.",
+          "followups": [
+            "What are the main topics of MD&A?",
+            "Which disclosures did the SEC eliminate in 2020?",
+            "Are the SEC's climate disclosure rules in force?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.regulation-s-x-vs-s-k.card-plain": 1,
+        "bar-public-company-reporting-topics.regulation-s-x-vs-s-k.card-example": 1,
+        "bar-public-company-reporting-topics.regulation-s-x-vs-s-k.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.annual-statement-periods",
+      "hash": "2dfdecda7a51",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.annual-statement-periods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A balance sheet is a snapshot, and two of them show where the company stood at the beginning and the end of the year. The other statements each tell the story of a whole year, and one more year of story lets a reader see a direction and not just a change.\n\nSmaller companies get a lighter load. Preparing and auditing a third year costs money, so the SEC lets a smaller reporting company stop at two years of everything.",
+          "followups": [
+            "Which article of S-X sets these periods?",
+            "What periods go in a quarterly report?",
+            "Which statements cover three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.annual-statement-periods.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. files its annual report for the year ended December 31, Year 5. It presents:\n\n- **Balance sheets** at December 31, Year 5, and December 31, Year 4\n- **Statements of income, comprehensive income, cash flows, and changes in stockholders' equity** for Years 5, 4, and 3\n\nIf Kodiak were a smaller reporting company, it could leave out Year 3 and present Years 5 and 4 for every statement. The balance sheets would be the same either way, since two years is already the rule for them.",
+          "followups": [
+            "What would Kodiak show in its next Form 10-Q?",
+            "Which article covers smaller reporting companies?",
+            "Must segment data cover all three years too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.annual-statement-periods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A private company getting ready to sell shares to the public may have only two years of audited statements in the drawer. If it does not qualify for a lighter requirement, the missing year has to be prepared and audited first. That can hold up the offering for months while the market moves and the company waits for its cash.\n\nFor investors, the third year changes the picture. Profit that rose from Year 4 to Year 5 looks like growth, until Year 3 shows that the company has only climbed back to where it was.",
+          "followups": [
+            "Why are only two balance sheets required?",
+            "What other relief do smaller reporting companies get?",
+            "What goes in the supporting schedules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.annual-statement-periods.card-plain": 1,
+        "bar-public-company-reporting-topics.annual-statement-periods.card-example": 1,
+        "bar-public-company-reporting-topics.annual-statement-periods.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.form-10-q-assurance",
+      "hash": "aace168c6489",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-assurance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Quarterly reports have to come out fast, so the SEC accepts a lighter check. In a review, the accountant asks management questions and looks for numbers that do not make sense. The accountant does not count the inventory or write to customers to confirm balances, as in an audit.\n\nThe statements can be shorter as well. A reader is assumed to have the last annual report at hand, so the company need not repeat every policy and every table. It updates the picture and does not redraw it.",
+          "followups": [
+            "What does condensed mean here?",
+            "Which periods does each interim statement cover?",
+            "When must the review be finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-assurance.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. prepares its Form 10-Q for March 31. Its accountant asks why revenue rose 30%, compares margins with last year's, and reads the minutes of board meetings. The accountant does **not** confirm receivables with customers or attend an inventory count.\n\nIn the statements, Bear shows property, plant, and equipment as one line and leaves out the full note on useful lives, which has not changed since the annual report. In March, however, it borrowed heavily to buy a competitor. That is significant and new, so Bear explains it.",
+          "followups": [
+            "Would the accountant issue an opinion on these statements?",
+            "Which balance sheets does Bear present?",
+            "What income statement periods does Bear show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-assurance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who treats quarterly numbers as audited trusts them too much. A review can miss a warehouse that is half empty, because nobody went to look.\n\nHaving no check at all would be worse. Without the review, a mistake made in March could run through three quarterly reports before the annual audit found it, and people who bought shares in the summer would have paid a price based on profits that never existed. The review catches the obvious problems while there is still time to fix them within the year.",
+          "followups": [
+            "How do annual requirements differ?",
+            "Is ASC 270 the same as Article 10?",
+            "What must a company add if something significant changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.form-10-q-assurance.card-plain": 1,
+        "bar-public-company-reporting-topics.form-10-q-assurance.card-example": 1,
+        "bar-public-company-reporting-topics.form-10-q-assurance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.form-10-q-balance-sheets",
+      "hash": "106eb9a0c317",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-balance-sheets.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A quarterly balance sheet answers one question: what has changed since the last year-end? The last year-end is also the last balance sheet that was audited, so it is the natural place to measure from.\n\nA year-ago June balance sheet would answer another question, how this June compares with last June. That is useful for a seasonal business, whose inventory and debt always swell at the same time of year. So it is added when it is needed, and otherwise left out.",
+          "followups": [
+            "Which periods does the income statement cover?",
+            "Must the December 31 balance sheet be the audited one?",
+            "What counts as a seasonal swing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-balance-sheets.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes garden equipment and reports on a calendar year. Its Form 10-Q for March 31, Year 3, presents balance sheets at **March 31, Year 3**, and **December 31, Year 2**.\n\nInventory is $900,000 in March, up from $400,000 in December. That looks alarming, but Cub always builds up stock before spring. So it also shows March 31, Year 2, when inventory was $880,000. A reader can now see that the jump is the season, not unsold goods.\n\nA company with steady sales through the year would have no reason to add that third balance sheet.",
+          "followups": [
+            "What would Cub's September 10-Q present?",
+            "What if Cub's fiscal year ended in June?",
+            "Are the notes shortened too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-balance-sheets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two balance sheets and the cash flow statement are meant to fit together. The cash flow statement in the 10-Q runs from January 1 to June 30, so it starts with the cash on the December 31 balance sheet and ends with the cash in June. Show last June instead, and a reader cannot trace how one became the other.\n\nLeaving out the seasonal comparison when it is needed hurts as well. A lender who sees debt double between December and June might cut a credit line that the company always repays by fall.",
+          "followups": [
+            "Why is the cash flow statement year to date only?",
+            "Which balance sheets go in an annual report?",
+            "Who decides whether seasonal information is needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.form-10-q-balance-sheets.card-plain": 1,
+        "bar-public-company-reporting-topics.form-10-q-balance-sheets.card-example": 1,
+        "bar-public-company-reporting-topics.form-10-q-balance-sheets.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.form-10-q-flow-statements",
+      "hash": "ec2ca4b4bb83",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-flow-statements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The income statement answers two questions at once: how was the quarter, and how is the year going? So it has a column for each. The cash flow statement answers only the second. It runs from the first day of the fiscal year to the end of the quarter, and it picks up from the cash balance at the last year-end.\n\nLast year's figures for the same periods sit beside them, so that summer is compared with summer and not with spring.",
+          "followups": [
+            "What periods does the first quarter's report show?",
+            "How can I find one quarter's cash flow?",
+            "Which balance sheet dates go with these statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-flow-statements.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, on a calendar year, files its Form 10-Q for June 30, Year 2.\n\n- **Income statements:** the three months and the six months ended June 30, for Year 2 and Year 1. That is four columns.\n- **Cash flow statements:** the six months ended June 30, for Year 2 and Year 1. That is two columns.\n\nAn analyst who wants the second quarter's cash alone has to work it out. If operating cash flow is $500,000 for six months and was $180,000 in the first-quarter report, the second quarter brought in $500,000 - $180,000 = **$320,000**.",
+          "followups": [
+            "What would the September report show?",
+            "Are these statements audited?",
+            "Does comprehensive income follow the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.form-10-q-flow-statements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is easy to compare columns that do not match. In a third-quarter report, operating cash flow might be $900,000 beside quarterly net income of $250,000. A reader could decide that the company turns every dollar of profit into almost four dollars of cash. But the $900,000 covers nine months, and the $250,000 covers three.\n\nPeople buy shares and make loans on ratios like that. Lining up the periods first, year to date against year to date, takes a minute and prevents a badly wrong conclusion.",
+          "followups": [
+            "Why does the income statement show both periods?",
+            "How do annual cash flow periods differ?",
+            "What is the comparative balance sheet date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.form-10-q-flow-statements.card-plain": 1,
+        "bar-public-company-reporting-topics.form-10-q-flow-statements.card-example": 1,
+        "bar-public-company-reporting-topics.form-10-q-flow-statements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.s-x-or-s-k",
+      "hash": "b14fc5f66888",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.s-x-or-s-k.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask whether the topic concerns the financial statements or the people who audit them. If so, it is Regulation S-X. If it describes the company, its risks, or its leaders, it is Regulation S-K.\n\nAuditor independence is the one that fools people, because it sounds like governance. But the statements are only as good as the audit behind them, so the rules on who may audit sit in the same regulation as the rules on what the statements must show.",
+          "followups": [
+            "Which article of S-X covers independence?",
+            "Where do pro forma statements after an acquisition belong?",
+            "What does Regulation S-K say about market risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.s-x-or-s-k.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s reporting team has three questions about its annual filing.\n\n1. Its audit firm offered to keep Grizzly's books for a few months. Is that allowed? This is about **independence**, so it is in **S-X**.\n2. How much should it say about guarding against data breaches and the board's oversight? This is **cybersecurity**, so it is in **S-K**.\n3. How should it report the chief financial officer's bonus? This is **executive compensation**, so it is in **S-K** too.\n\nOnly the first one touches the reliability of the audited statements themselves.",
+          "followups": [
+            "What if the audit firm did keep the books?",
+            "What does the filing say about related-person transactions?",
+            "Where does MD&A fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.s-x-or-s-k.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that looks for independence rules among the governance disclosures may miss them until too late. If its auditor turns out not to be independent, the audit does not count. The statements may have to be audited again by another firm, filings are delayed, and shareholders pay for both the second audit and the drop in confidence.\n\nLosing track of an S-K topic hurts in another way. A lawsuit or a serious risk that no one placed in the filing is one investors were never told about, and the company and its officers may have to answer for that.",
+          "followups": [
+            "How do the two regulations divide the annual report?",
+            "What must be said about legal proceedings?",
+            "Which topics belong to corporate governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.s-x-or-s-k.card-plain": 1,
+        "bar-public-company-reporting-topics.s-x-or-s-k.card-example": 1,
+        "bar-public-company-reporting-topics.s-x-or-s-k.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.mda-content",
+      "hash": "374c6d558554",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.mda-content.card-plain.v1",
+          "preset": "card-plain",
+          "text": "MD&A is management sitting down to explain the year. Can we pay our bills, and where will the money come from? How did we do, and why? Which of our numbers rest on hard guesses?\n\nIt also has to look ahead. If management already knows about something likely to change the picture, such as a contract about to end or a cost about to jump, it has to say so. A list of percentage changes that a reader could work out from the statements is not enough.",
+          "followups": [
+            "What makes an accounting estimate critical?",
+            "Where are off-balance-sheet arrangements discussed?",
+            "How does a government's MD&A differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.mda-content.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s sales rose 8% this year. Its MD&A covers:\n\n- **Liquidity:** a $30 million loan comes due next year, and Koala is negotiating to refinance it.\n- **Results:** of the 8% rise, 6 points came from higher prices and only 2 from selling more.\n- **Critical estimates:** its warranty liability depends on failure rates for a new product with little history.\n\nKoala also knows that its largest customer's contract ends in June and is unlikely to be renewed. Nothing in this year's statements shows it, but it is a **known uncertainty** reasonably likely to affect the future, so it belongs in MD&A.",
+          "followups": [
+            "What if the renewal were nearly certain?",
+            "What must Koala say about its contractual obligations?",
+            "What are material cash requirements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.mda-content.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Financial statements look backward. A company can report its best year ever while its biggest customer is packing up to leave, and the statements will not say a word. MD&A is where that has to come out.\n\nWhen management knows and keeps quiet, people buy shares at a price built on a future that is already gone. They lose when the news breaks, and the company may face the SEC and lawsuits. Lenders rely on it as well: the discussion of cash needs is often the first place a coming shortage can be seen.",
+          "followups": [
+            "What are known trends and uncertainties?",
+            "Is MD&A covered by the audit opinion?",
+            "Which regulation requires MD&A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.mda-content.card-plain": 1,
+        "bar-public-company-reporting-topics.mda-content.card-example": 1,
+        "bar-public-company-reporting-topics.mda-content.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.critical-accounting-estimates",
+      "hash": "3ad011ae10a6",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.critical-accounting-estimates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some amounts in the statements are counted, and others are guessed. A critical estimate is a guess that is both shaky and important: it could easily have come out differently, and if it had, the results would look different too.\n\nBoth parts are needed. A rough guess about something tiny does not matter much. A large amount that is known for certain is not an estimate at all. MD&A singles out the few numbers where a reasonable change of mind would change the story.",
+          "followups": [
+            "What must MD&A say about each one?",
+            "Which estimates are commonly critical?",
+            "How is this different from the accounting policies note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.critical-accounting-estimates.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. looks at three numbers.\n\n- **Goodwill of $80 million.** Its value depends on forecasts of sales growth for ten years. Uncertain and material: **critical**.\n- **Useful life of office chairs.** It could be five years or eight, but the effect on profit is trivial. Not critical.\n- **Cash of $45 million.** Large, but there is nothing to estimate. Not critical.\n\nFor goodwill, Bear explains why growth is hard to predict in its market. It also shows the sensitivity: growth one point lower would mean an impairment charge of about $12 million.",
+          "followups": [
+            "What if the growth forecast had been wrong before?",
+            "Would a warranty liability qualify?",
+            "Where else in MD&A might goodwill come up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.critical-accounting-estimates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can report the same profit, one from cash sales and one from an optimistic guess about what customers will repay. On the income statement they look alike. This disclosure lets an investor see which profit would disappear if a single assumption moved.\n\nIf the section says only \"we make estimates, and actual results may differ,\" readers learn nothing. Then the assumption fails, a large charge appears, and shareholders ask why no one said the number was so delicate. The sensitivity is the useful part, because it puts a size on the doubt.",
+          "followups": [
+            "What are the other two areas of MD&A?",
+            "Who prepares MD&A?",
+            "Does the auditor examine these estimates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.critical-accounting-estimates.card-plain": 1,
+        "bar-public-company-reporting-topics.critical-accounting-estimates.card-example": 1,
+        "bar-public-company-reporting-topics.critical-accounting-estimates.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.xbrl-purpose",
+      "hash": "d2c64fbbc37d",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can look at a page and see that the number next to \"Total revenues\" is revenue. A computer sees only characters. XBRL attaches a label to each number that says what it is, whose it is, which period it covers, and what unit it is in.\n\nOnce every company labels its numbers from the same list, software can pull one figure out of thousands of reports in seconds. Nobody has to open each file, find the line, and type it into a spreadsheet.",
+          "followups": [
+            "What is a taxonomy?",
+            "What does Inline XBRL add?",
+            "What information goes with each tagged number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "An analyst wants to compare the revenue of Polar Inc., Grizzly Inc., and Kodiak Co. Their income statements call it \"Net sales,\" \"Revenue,\" and \"Total revenues.\"\n\nBy hand, the analyst opens three filings, hunts for each line, and types the numbers, with a chance of a slip each time. With XBRL, all three companies have attached the same standard revenue element, so software collects the three figures, each with its period and currency, whatever the printed caption says.\n\nNow make it 3,000 companies. The first way is no longer possible, and the second takes about as long as before.",
+          "followups": [
+            "What if one company used its own element?",
+            "How does software tell Year 1 from Year 2?",
+            "Which parts of a filing must be tagged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people it helps most are those without a research department. Small investors, students, and local lenders can get the same comparable data that once took a paid service or days of typing.\n\nThe cost of an error grows in the same way. Someone who tags an amount in thousands as if it were in millions sends a figure 1,000 times too large into every database that reads the filing. Investors screening for bargains may buy or skip the company because of a number that is correct on the page and wrong in the data.",
+          "followups": [
+            "Are XBRL tags audited?",
+            "What is an extension element?",
+            "Who maintains the U.S. GAAP taxonomy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.xbrl-purpose.card-plain": 1,
+        "bar-public-company-reporting-topics.xbrl-purpose.card-example": 1,
+        "bar-public-company-reporting-topics.xbrl-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.inline-xbrl",
+      "hash": "27d79b9660b6",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.inline-xbrl.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Companies used to file the same report twice: once as a page for people and once as a data file for computers. Two versions can disagree.\n\nWith Inline XBRL there is only one. The page looks normal in a browser, but behind each number sits its tag, and software reads those tags from the same page you are reading. In a viewer that supports it, you can click a number and see what the company says it is.",
+          "followups": [
+            "What parts of the filing must be tagged?",
+            "What information does a tag carry?",
+            "Is the tagging covered by the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.inline-xbrl.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is about to file its annual report. The night before, net income changes from $4,200,000 to $4,250,000.\n\nWith a separate XBRL exhibit, someone corrects the report and forgets the exhibit. People read $4,250,000, and databases load $4,200,000, both from the same company on the same day.\n\nWith Inline XBRL, the tag wraps the number in the report itself. Correcting the number on the page corrects the data as well, because there is no second copy to forget.",
+          "followups": [
+            "What if the tag itself were the wrong element?",
+            "Does the cover page carry tags too?",
+            "What is the period type of net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.inline-xbrl.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When the page and the data differ, someone acts on the wrong one. An investor who downloads figures for hundreds of companies never sees the page, so a mismatch goes unnoticed until a decision has been made on it.\n\nOne document also saves the company from preparing and checking two. It does not protect against a poor choice of tag, though. If staff attach the wrong element, the reader and the computer see the same number and understand different things, so the tags still need a careful review before filing.",
+          "followups": [
+            "Why did the SEC require tagging in the first place?",
+            "What does the taxonomy contain?",
+            "When is an extension element allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.inline-xbrl.card-plain": 1,
+        "bar-public-company-reporting-topics.inline-xbrl.card-example": 1,
+        "bar-public-company-reporting-topics.inline-xbrl.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.xbrl-taxonomy",
+      "hash": "7d704f57b45f",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-taxonomy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If every company made up its own names for things, computers could not match one report with another. A taxonomy is the shared dictionary: one agreed name for revenue, one for inventory, and so on, along with how they add up and where each is explained in the accounting rules.\n\nAn extension is a word the company has invented because the dictionary has none that fits. Sometimes that is unavoidable. But no one else uses the word, so whatever it describes cannot be compared with anybody.",
+          "followups": [
+            "What else does a taxonomy contain besides elements?",
+            "What are dimensions used for?",
+            "Who decides whether a standard element fits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-taxonomy.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is tagging two unusual items.\n\n- **\"Bear-proof container revenue.\"** The name is unusual, but it is still revenue. Kodiak uses the standard revenue element and marks the product line with a dimension. No extension is needed.\n- **An obligation to replant a forest under a logging license.** Suppose Kodiak searches the taxonomy and finds nothing that matches it. Here it may create an **extension element** with a clear label.\n\nA caption that is different from everyone else's is not a reason to extend. The question is whether the concept itself is missing from the dictionary.",
+          "followups": [
+            "What does a dimension look like in practice?",
+            "Can Kodiak keep its own caption on the page?",
+            "What other attributes does an element have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-taxonomy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every needless extension makes a company a little harder to find. An investor who screens for companies by research spending will miss one that tagged it with a home-made element, though the amount is right there on the page. The company loses attention, and the investor loses a choice.\n\nIt can also be used to blur. A company that would rather not have a weak figure compared with competitors' could give it a tag of its own. Requiring the standard element wherever one fits takes away that way out.",
+          "followups": [
+            "How does tagging help comparisons across companies?",
+            "Who maintains the taxonomy?",
+            "What is a balance type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.xbrl-taxonomy.card-plain": 1,
+        "bar-public-company-reporting-topics.xbrl-taxonomy.card-example": 1,
+        "bar-public-company-reporting-topics.xbrl-taxonomy.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.xbrl-audit-coverage",
+      "hash": "e50010f94d37",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-audit-coverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor gives an opinion on the statements a person reads. The tags are labels behind the numbers, added so that computers can sort them, and the opinion does not reach that far.\n\nSo a number can be audited and correct while its tag is wrong. Revenue of $50 million on the page may be entirely sound, and the label attached to it may still say the wrong period or the wrong item. The company alone answers for the labels.",
+          "followups": [
+            "Who checks the tags, then?",
+            "What kinds of tagging errors are common?",
+            "What does the SEC require to be tagged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-audit-coverage.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s audited statements show revenue of $50,000,000. While tagging, an employee sets the scale wrong, and the data says $50,000,000,000.\n\nThe auditor's opinion is still right. It covers the statements, and they show the correct $50,000,000. But every database that loads the filing now lists Grizzly as a giant.\n\nGrizzly has to correct the filing. An investor who downloaded the figure cannot say that the auditor approved it, because the auditor never gave an opinion on the tag.",
+          "followups": [
+            "How could Grizzly have caught this error?",
+            "Would Inline XBRL have prevented it?",
+            "What is the unit attached to a tagged amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-audit-coverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Downloaded data looks official, and it comes from an audited report, so people assume that it is audited too. An analyst who builds a model on it without checking a few figures against the page has more confidence than anyone has earned.\n\nFor the company, it means there is no safety net. If its own staff or its filing service gets a tag wrong, no opinion will catch it, and the first to notice may be an investor who has already traded. Tagging needs its own review, by someone who knows the accounting.",
+          "followups": [
+            "Does the opinion cover the notes to the statements?",
+            "Is MD&A covered by the opinion?",
+            "Why use standard elements where possible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.xbrl-audit-coverage.card-plain": 1,
+        "bar-public-company-reporting-topics.xbrl-audit-coverage.card-example": 1,
+        "bar-public-company-reporting-topics.xbrl-audit-coverage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.xbrl-period-type",
+      "hash": "57e9ad386771",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-period-type.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A balance is like a photograph, and a flow is like a video. A photograph has one date. A video has a start and an end.\n\nTotal assets are what the company has at a moment, so they are an instant. Net income builds up over the year, so it is a duration. The ending cash balance is printed at the bottom of a statement about a whole year, but the balance itself is still a photograph taken on the last day.",
+          "followups": [
+            "What dates does each type carry?",
+            "Who sets the period type of an element?",
+            "What is the difference between period type and balance type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-period-type.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is tagging three amounts for Year 2.\n\n- **Accounts payable at year-end:** an amount owed on one date, so **instant**, dated December 31, Year 2.\n- **Dividends paid during the year:** payments that added up over twelve months, so **duration**, January 1 to December 31, Year 2.\n- **Retained earnings at the start of the year,** shown at the top of the statement of changes in equity: a balance, so **instant**, dated December 31, Year 1.\n\nThe last one appears in a statement that covers a full year, but where it is printed does not matter.",
+          "followups": [
+            "What type is depreciation expense?",
+            "What type is a change in inventory?",
+            "What else does a context identify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.xbrl-period-type.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Confusing the two puts the wrong kind of number in the data. Suppose a company tags the $30,000 increase in inventory on its cash flow statement with the element for the inventory balance. Databases may then list its inventory as $30,000 when it is $400,000, and any ratio built on it, such as how fast goods sell, comes out absurdly high.\n\nAn investor screening for efficient companies could pick this one for that reason alone. Asking \"one date or a span of time?\" before choosing the element prevents it.",
+          "followups": [
+            "How does software use the dates?",
+            "What data types can an element have?",
+            "How are prior-year amounts tagged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.xbrl-period-type.card-plain": 1,
+        "bar-public-company-reporting-topics.xbrl-period-type.card-example": 1,
+        "bar-public-company-reporting-topics.xbrl-period-type.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.codm",
+      "hash": "e602485b5108",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.codm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Find whoever decides which parts of the company get money and judges how each one is doing. That person or group is the CODM. In many companies it is the CEO, but it could as well be a committee that meets each month to go over the results.\n\nIt matters who really does the job, not what the business card says. And since segments are meant to show the company as this person sees it, readers are told who it is and how they use the numbers.",
+          "followups": [
+            "Can a company have more than one CODM?",
+            "How does the CODM shape the segments?",
+            "What has to be disclosed about the CODM?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.codm.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, the CEO spends most of the time with investors and customers. A committee of the CEO, the chief financial officer, and the chief operating officer meets every month, goes through each division's results, and sets the budgets.\n\nThe **committee** is the CODM, because it allocates resources and assesses performance. Panda discloses that its CODM is an executive committee made up of those three officers. It adds that the committee compares each segment's operating income with its budget when it decides where to spend.",
+          "followups": [
+            "What if the CEO overruled the committee regularly?",
+            "What reports would show who the CODM is?",
+            "Which segment measure would Panda report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.codm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything in the segment note hangs on this choice, because segments are the parts whose results the CODM reviews. Name the wrong person, and the segments come out wrong too.\n\nA company might claim that its CODM looks only at the consolidated results, so that it has a single segment. If a committee is in fact going over five divisions every month, two of them losing money, shareholders are being shown one blended number while the people in charge see the real picture. Auditors and the SEC may ask to see the monthly reports for that reason.",
+          "followups": [
+            "What are the three characteristics of an operating segment?",
+            "Which expenses are disclosed because the CODM sees them?",
+            "Do single-segment companies disclose the CODM?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.codm.card-plain": 1,
+        "bar-public-company-reporting-topics.codm.card-example": 1,
+        "bar-public-company-reporting-topics.codm.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.operating-segment-characteristics",
+      "hash": "5ba5572770c0",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.operating-segment-characteristics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Is it a business, does the boss watch it, and does it have its own numbers? A part of the company that gets three yes answers is an operating segment.\n\nIt has to be able to earn money and spend it, not just provide a service to everyone else in the building. Its results have to go regularly to the person who decides where resources go. And separate figures for it have to exist. If its results are always blended with another unit's, there is nothing to report on its own.",
+          "followups": [
+            "Is every operating segment reported separately?",
+            "Can a unit with no revenue yet qualify?",
+            "What if the boss sees results in two different groupings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.operating-segment-characteristics.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. looks at three units.\n\n- **Online store:** it sells to customers, the CEO goes over its monthly results, and it has its own income statement. **Operating segment.**\n- **Legal department:** it has a budget the CEO reviews, but it earns no revenue and never will. **Not one.**\n- **Airport kiosks:** they earn revenue, but their results are mixed in with Retail's, and the CEO never sees them alone. **Not one**, though they are part of the Retail segment.\n\nThe kiosks fail on the second and third characteristics. If the CEO began to receive separate monthly figures for them, they could become a segment of their own.",
+          "followups": [
+            "Would the online store have to be reported?",
+            "What if two segments are nearly identical?",
+            "Who is the CODM here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.operating-segment-characteristics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tying segments to what the CODM really reviews keeps a company from drawing the map to suit itself. If the CEO sees a losing division's results each month, management cannot fold it into a healthy one and tell shareholders that the lines \"do not exist.\"\n\nWithout that, one business can live off another for years unnoticed. Investors see an average result and have no reason to ask questions, while the losses eat money that could have gone into the part that works, or to the shareholders.",
+          "followups": [
+            "What tests make an operating segment reportable?",
+            "When may two segments be combined?",
+            "Does headquarters count as a segment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.operating-segment-characteristics.card-plain": 1,
+        "bar-public-company-reporting-topics.operating-segment-characteristics.card-example": 1,
+        "bar-public-company-reporting-topics.operating-segment-characteristics.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.operating-segment-calls",
+      "hash": "42387055d655",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.operating-segment-calls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The key word is \"may.\" A start-up unit has costs now and expects sales later. It is a business in the making, so it counts. The plant sells everything to sister units, but those are still sales, with revenue and costs of their own, so it counts too.\n\nHeadquarters is different. It runs the company and spends money, but it is not trying to earn any. A bit of side income, such as rent for a spare office, does not turn it into a business.",
+          "followups": [
+            "What are the other two characteristics?",
+            "Would the start-up be reported separately?",
+            "Where do headquarters costs appear in the segment note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.operating-segment-calls.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s CEO reviews results for four units every month, and each has its own figures.\n\n- **Drones:** in development, with first sales planned for next year. An operating segment, because it **may** earn revenue.\n- **Packaging:** makes boxes only for Bear's other units. An operating segment, because sales to them count.\n- **Snacks:** sells to supermarkets. An operating segment, the ordinary kind.\n- **Corporate office:** pays executives and sublets one floor. Not a segment, because its revenue is incidental.\n\nWhether Drones is **reported** separately is the next question. With no revenue yet, it could still pass on the size of its loss or its assets.",
+          "followups": [
+            "Which 10% tests could Drones meet?",
+            "What if the CEO never saw Packaging's results?",
+            "Does Packaging count in the 75% test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.operating-segment-calls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A start-up unit is often where a company is burning its cash. If a unit counted only after its first sale, years of losses would sit in corporate costs, and shareholders would not know how much was being spent on the bet until it had paid off or failed.\n\nInternal suppliers matter for another reason. If a plant sells parts to a sister unit cheaply, that unit's profit is partly the plant's work. Leave the plant out of the picture, and an investor could overvalue the unit that looks so profitable.",
+          "followups": [
+            "How are sales between segments eliminated?",
+            "What does discrete financial information mean?",
+            "Are functional departments ever segments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.operating-segment-calls.card-plain": 1,
+        "bar-public-company-reporting-topics.operating-segment-calls.card-example": 1,
+        "bar-public-company-reporting-topics.operating-segment-calls.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-aggregation-criteria",
+      "hash": "f90f19cbc0fd",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-aggregation-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two segments may be shown as one only when they are so alike that seeing them apart would teach a reader nothing. They sell similar things, made in a similar way, to similar customers, through similar channels, under similar rules.\n\nAll five have to match, and their economics have to match too, such as earning about the same margins over the long run. Two units can sell the same product and still be different businesses if one makes twice the margin of the other.",
+          "followups": [
+            "Is aggregation ever required?",
+            "When is a majority of the criteria enough?",
+            "Is aggregation done before or after the 10% tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-aggregation-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has three operating segments that sell camping gear: North stores, South stores, and Online.\n\n**North and South** buy from the same makers, sell the same goods to the same kind of shopper through similar stores, and earn gross margins of about 40%. Grizzly **may** aggregate them.\n\n**Online** sells the same goods to similar customers but ships them to homes. Its distribution method is different, so it **cannot** join them under this test.\n\nIf South's long-term margin were 22% instead, North and South could not be combined either, however alike the stores looked.",
+          "followups": [
+            "What if Online were too small to report alone?",
+            "Must Grizzly disclose that it aggregated segments?",
+            "How similar do margins need to be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-aggregation-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Combining is the easiest way to make a weak business disappear. Put a unit with thin margins in with a strong one, and readers see a decent average. Investors who would have asked why the weak one is still open never learn that it exists.\n\nThe criteria make that hard to do, because different margins alone are enough to prevent it. They also spare readers from the opposite nuisance: forty nearly identical regional stores, each with its own column, would bury anything worth noticing.",
+          "followups": [
+            "What tests follow aggregation?",
+            "What is the objective of segment reporting?",
+            "How many reportable segments is too many?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-aggregation-criteria.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-aggregation-criteria.card-example": 1,
+        "bar-public-company-reporting-topics.segment-aggregation-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-ten-percent-tests",
+      "hash": "a313594ad7ac",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-ten-percent-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each test asks the same thing in another way: is this part big enough that a reader would miss it? It can be big in sales, in what it earns or loses, or in what it owns. One yes is enough.\n\nThe profit test has a twist. Profits go in one pile and losses in another, and the bigger pile is the yardstick. If they were netted, a company with large gains and large losses could end up with a yardstick close to zero, and even the tiniest segment would look important.",
+          "followups": [
+            "What is the 75% test?",
+            "What happens to segments that fail all three?",
+            "Do intersegment sales count in the revenue test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-ten-percent-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s Drilling segment has revenue of $120,000, a loss of $90,000, and 5% of the combined segment assets. All of Kodiak's segments together have revenue of $2,000,000. The profitable ones earned $500,000, and the losing ones lost $140,000.\n\n- **Revenue:** $120,000 ÷ $2,000,000 = 6%. Fails.\n- **Profit or loss:** the greater total is $500,000, so the threshold is $50,000. A $90,000 loss **passes**.\n- **Assets:** 5%. Fails.\n\nOne pass is enough, so Drilling is a **reportable segment**, even though it is small on two of the three measures.",
+          "followups": [
+            "What if Drilling had lost only $45,000?",
+            "Why is the loss compared with total profits?",
+            "Does Kodiak still need the 75% test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-ten-percent-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single yardstick would let the wrong things slip through. Judge by sales alone, and a small unit with a huge loss is tucked into \"all other,\" which is exactly the unit shareholders need to hear about. Judge by profit alone, and a unit that ties up a third of the company's assets while breaking even stays hidden.\n\nWith three tests, a segment has to be small in every way before it can be left out. That makes it hard for a costly mistake to stay out of sight.",
+          "followups": [
+            "Can a company report a segment that fails every test?",
+            "Are the tests applied every year?",
+            "Which segments can be combined before testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-ten-percent-tests.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-ten-percent-tests.card-example": 1,
+        "bar-public-company-reporting-topics.segment-ten-percent-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-revenue-test-computation",
+      "hash": "b70e33f0ec90",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-revenue-test-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The test measures how much business a segment does, and business with sister segments is still business. So this one's sales are $105,000, not $70,000.\n\nTo be fair, the yardstick has to be built the same way. If the segment's inside sales count, then everyone's do. That is why the company's $900,000 of outside sales is raised by $100,000 of sales between segments before taking 10%. Like is compared with like, and the segment just passes.",
+          "followups": [
+            "Do intersegment sales count in the 75% test?",
+            "What if the segment had sold only $25,000 inside?",
+            "Why does consolidation remove these sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-revenue-test-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The segment's revenue.** Outside plus inside: $70,000 + $35,000 = $105,000.\n2. **Combined revenue of all segments.** Consolidated revenue leaves out intersegment sales, so add them back: $900,000 + $100,000 = $1,000,000.\n3. **Threshold.** 10% × $1,000,000 = $100,000.\n4. **Compare.** $105,000 is at least $100,000, so the test is **met**.\n\nThe slip is to use outside sales only: $70,000 against 10% × $900,000 = $90,000, which fails. Another is to compare $105,000 with $90,000. It gives the right answer here, but only by luck, since the two amounts are not measured the same way.",
+          "followups": [
+            "What if revenue had been exactly $100,000?",
+            "Is one test enough to make it reportable?",
+            "What are the other two tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-revenue-test-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting only outside sales, this segment would drop into \"all other,\" and readers would never learn that other parts of the company depend on it for $35,000 of goods. If it ran into trouble, several segments would feel it, and shareholders would have had no warning.\n\nIt also stops a company from arranging a segment out of view. A unit could route its sales through a sister segment so that its outside revenue looks small. Since inside sales count, that changes nothing.",
+          "followups": [
+            "How are intersegment revenues disclosed?",
+            "What if management wants to report it anyway?",
+            "How does the 75% test treat this segment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-revenue-test-computation.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-revenue-test-computation.card-steps": 1,
+        "bar-public-company-reporting-topics.segment-revenue-test-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-profit-test-computation",
+      "hash": "93b9514de959",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-profit-test-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Put the winners in one pile and the losers in another. The winners made $400,000, and the losers lost $492,000. The bigger pile sets the standard, and a tenth of it is $49,200.\n\nA loss counts by its size, just as a profit does, because a big loss is at least as interesting to a reader as a big profit. This segment's $42,000 is close but not enough. It could still qualify on revenue or on assets.",
+          "followups": [
+            "Which of the other segments pass this test?",
+            "What if the segment meets the asset test?",
+            "Why take the greater of the two totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-profit-test-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total the profits.** $300,000 + $100,000 = $400,000.\n2. **Total the losses.** $450,000 + $42,000 = $492,000.\n3. **Take the greater.** $492,000.\n4. **Threshold.** 10% × $492,000 = **$49,200**.\n5. **Compare.** $42,000 is less than $49,200, so this test is **not met**.\n\nThe slip is to net the two: $492,000 - $400,000 = $92,000, for a threshold of $9,200. Then $42,000 would pass easily, and so would almost anything else. Before you call the segment not reportable, check the revenue and asset tests as well, since any one of the three is enough.",
+          "followups": [
+            "What if the small loss had been $52,000?",
+            "Does the $100,000 segment pass?",
+            "What happens if it fails all three tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-profit-test-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Netting would make the test useless just when a company is in trouble. When big gains and big losses nearly cancel, 10% of the net is close to nothing, so every minor unit becomes reportable, and the $450,000 loss that readers should be looking at is lost in the crowd.\n\nWith the right base, the page stays short, and the large loser stands out. Anyone deciding whether to keep the shares wants to see that one unit lost more than all the healthy ones earned.",
+          "followups": [
+            "Where does the $42,000 loss end up?",
+            "Is segment profit measured under GAAP?",
+            "How does the test treat a break-even segment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-profit-test-computation.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-profit-test-computation.card-steps": 1,
+        "bar-public-company-reporting-topics.segment-profit-test-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-seventy-five-percent-test",
+      "hash": "734981d648db",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-seventy-five-percent-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After picking the segments that are big enough, the company steps back and asks: have we shown most of the business? At least three quarters of what outside customers paid has to be covered by the segments on display. If it is not, the company keeps adding more, even small ones.\n\nSales between segments are left out because they are the company selling to itself. No outside customer paid for them, and they are not in consolidated revenue, so counting them would make the coverage look better than it is.",
+          "followups": [
+            "Which segment should be added first?",
+            "What happens to the segments not reported?",
+            "Is there an upper limit on the number of segments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-seventy-five-percent-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has consolidated revenue of $1,000,000. Three segments pass a 10% test, and together they sell $720,000 to outside customers. Five small segments sell $56,000 each and fail every 10% test.\n\nCoverage is $720,000 ÷ $1,000,000 = 72%, which is too low. Cub adds one of the small segments: $720,000 + $56,000 = $776,000, or 77.6%. That is enough, so it reports **four** segments, and the other four small ones go into \"all other.\"\n\nThe added segment is reported like the rest, with all of the segment disclosures.",
+          "followups": [
+            "Could Cub combine some small segments instead?",
+            "What if the three had $750,000 of outside sales?",
+            "What does Cub say about \"all other\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-seventy-five-percent-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company made of many small businesses could pass every 10% test honestly and still show almost nothing. If only two units are big enough and they bring in half the revenue, the other half would sit in one line called \"all other.\" Shareholders would own a company they could only half see.\n\nThis test puts a floor under what is shown. Counting sales between segments would let a company reach the floor just by shuffling goods among its own units, with no more of its real customers' business on the page.",
+          "followups": [
+            "How is this different from the 10% revenue test?",
+            "What if management thinks an added segment is unimportant?",
+            "Does the test apply every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-seventy-five-percent-test.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-seventy-five-percent-test.card-example": 1,
+        "bar-public-company-reporting-topics.segment-seventy-five-percent-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.seventy-five-percent-computation",
+      "hash": "c2b3aa21136b",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.seventy-five-percent-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Customers paid this company $800,000. The segments it plans to report account for $580,000 of that, or 72.5 cents of every dollar. The rule asks for at least 75 cents, so the company is $20,000 short.\n\nThe other $60,000 does not help. Those are sales from one part of the company to another, and no customer paid for them. To close the gap, the company has to bring another segment, with its own outside sales, into the report.",
+          "followups": [
+            "Which segments could be added?",
+            "What if intersegment sales were counted by mistake?",
+            "Would the added segment need to pass a 10% test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.seventy-five-percent-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the right sales.** Only external revenue counts, so use $580,000 and leave out the $60,000 of intersegment sales.\n2. **Pick the right base.** Consolidated revenue, $800,000, which already excludes sales between segments.\n3. **Compute coverage.** $580,000 ÷ $800,000 = **72.5%**, below 75%.\n4. **Find the shortfall.** The threshold is 75% × $800,000 = $600,000, so the company needs $600,000 - $580,000 = $20,000 more. One added segment with at least that much external revenue is enough.\n\nThe slip is to add in the $60,000: $640,000 ÷ $800,000 = 80%, which looks like a pass and leaves the note one segment short.",
+          "followups": [
+            "What if the next segment sells only $15,000 outside?",
+            "Where do intersegment sales count?",
+            "What is disclosed about the segment added?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.seventy-five-percent-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Get it wrong, and $800,000 - $580,000 = $220,000 of revenue, more than a quarter of the company, stays in a single \"all other\" line. An investor would not know what those businesses sell or whether they make money.\n\nThe mistake tends to be found by someone outside. If the auditor or the SEC redoes the sum, the company has to go back, prepare the missing segment's figures, and correct the note, all for the sake of one unit it could have added at the start.",
+          "followups": [
+            "What is shown for \"all other\"?",
+            "How is consolidated revenue reconciled to segments?",
+            "Can small segments be combined to reach 75%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.seventy-five-percent-computation.card-plain": 1,
+        "bar-public-company-reporting-topics.seventy-five-percent-computation.card-steps": 1,
+        "bar-public-company-reporting-topics.seventy-five-percent-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.combining-small-segments",
+      "hash": "77cd44c0eb79",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.combining-small-segments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Small segments that pass no test would normally disappear into \"all other.\" The rules offer them another way to be seen: two or more may join and be shown as one segment if they are mostly alike.\n\n\"Mostly\" means at least three of the five features, along with similar economics. The bar is lower than for larger segments because the choice is different. For these, the alternative to an imperfect group is a line that tells readers nothing at all.",
+          "followups": [
+            "What are the five criteria?",
+            "Must a company combine its small segments?",
+            "Can a combined segment help meet the 75% test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.combining-small-segments.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has two small segments, Payroll and Bookkeeping. Neither meets any 10% test, and they earn similar long-term margins.\n\n- **Alike:** both sell office services, both serve small businesses, and one sales team sells both.\n- **Different:** Payroll runs on software while Bookkeeping is done by staff, and only Payroll is subject to tax deposit rules.\n\nThat is three of the five, a **majority**, so Panda may combine them into one reportable segment.\n\nIf Payroll alone had met a 10% test, this route would be closed. Combining would then require similarity in all five areas, and they match in only three.",
+          "followups": [
+            "What if the two had very different margins?",
+            "What if they matched on only two criteria?",
+            "Could Panda report Payroll alone by choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.combining-small-segments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Four small service businesses in one group tell an investor something: the company is building a line of services, and here is how it is doing. The same four in \"all other,\" mixed with a vineyard and a parking lot, tell an investor nothing.\n\nThe limit matters as well. If the looser standard were open to large segments, a company could blend a big failing unit with a small healthy one that is only roughly similar. Keeping it for segments below every threshold means that nothing important can be blurred this way.",
+          "followups": [
+            "How does ordinary aggregation differ?",
+            "What must be disclosed about \"all other\"?",
+            "Are the tests repeated for the combined segment next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.combining-small-segments.card-plain": 1,
+        "bar-public-company-reporting-topics.combining-small-segments.card-example": 1,
+        "bar-public-company-reporting-topics.combining-small-segments.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-drops-below-thresholds",
+      "hash": "1f01b6e9705a",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-drops-below-thresholds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A segment can have one odd year. If it vanished from the report whenever it slipped under 10% and came back the year after, readers could never follow it.\n\nSo management asks whether the segment still matters to the company going forward. If it does, it stays on its own line, even though it met no test this year. If it has truly become minor, it can move into \"all other.\"",
+          "followups": [
+            "What suggests continuing significance?",
+            "What happens when a segment newly passes a test?",
+            "Must the segment have been reportable last year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-drops-below-thresholds.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s Mining segment was 14% of combined revenue last year. This year it is 8%, and it fails the profit and asset tests too.\n\n- **If the cause was a long strike** and Mining is expected to return to normal next year, management would judge it to be of continuing significance. Kodiak **keeps reporting it separately**.\n- **If Kodiak has been closing mines** and Mining will stay a small leftover, it no longer has that significance, and it can go into **\"all other.\"**\n\nThe figures for this year are the same in both cases. What differs is where the segment is going.",
+          "followups": [
+            "What if Mining stays below the tests for years?",
+            "Does the 75% test still have to be met?",
+            "What if Kodiak reorganized its divisions instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-drops-below-thresholds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A segment usually falls below the tests because something went wrong, and that is when shareholders most want to see it. If failing the tests meant automatic removal, a collapse in sales would erase its own evidence: last year's report shows a healthy division, and this year's does not mention it.\n\nKeeping the segment on the page lets readers watch what happens next and ask about it. Management's judgment is involved, though, so a decision to drop a struggling segment deserves a hard look from the auditor.",
+          "followups": [
+            "How are prior years shown when a segment is dropped?",
+            "Which three tests are applied each year?",
+            "Can management report any segment it finds useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-drops-below-thresholds.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-drops-below-thresholds.card-example": 1,
+        "bar-public-company-reporting-topics.segment-drops-below-thresholds.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.newly-reportable-segment",
+      "hash": "9f3cf063ab42",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A segment that gets its own line for the first time this year would have nothing beside it to compare with. So the company goes back to the earlier years in the report, takes that segment's figures out of \"all other,\" and shows them separately there as well.\n\n\"Restate\" sounds like a mistake was found, but none was. The earlier totals were right and do not change. Only the way they are divided among the segments does.",
+          "followups": [
+            "What makes restating impracticable?",
+            "How many earlier years are restated?",
+            "What if a segment drops below the tests instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s Pet Food segment passes the 10% revenue test for the first time in Year 3, with sales of $300,000. In earlier years it was part of \"all other.\"\n\nIts sales were $150,000 in Year 2, when \"all other\" was reported as $400,000. In the Year 3 report, Koala shows Year 2 again with **Pet Food at $150,000** and \"all other\" at $400,000 - $150,000 = **$250,000**. It does the same for Year 1.\n\nTotal revenue for each year is the same as before. A reader can now see that Pet Food doubled in a year.",
+          "followups": [
+            "What if Koala had no Year 1 records for it?",
+            "Are the consolidated statements restated too?",
+            "What if Koala reorganized its segments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the earlier figures, the most interesting fact about a new segment, how fast it got here, would be missing. Worse, \"all other\" would seem to have shrunk suddenly, and an investor might think that some business had been sold or had failed.\n\nThe word needs careful handling with the public. A shareholder who sees \"restated\" may assume that the company corrected an error and lose confidence. A short explanation in the note, that a segment became large enough to show separately, avoids a scare over what is good news.",
+          "followups": [
+            "How does this differ from correcting an error?",
+            "What if all the data is hard to gather?",
+            "How are interim periods handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.newly-reportable-segment.card-plain": 1,
+        "bar-public-company-reporting-topics.newly-reportable-segment.card-example": 1,
+        "bar-public-company-reporting-topics.newly-reportable-segment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-expense-disclosures",
+      "hash": "8ef1577e5f8c",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-expense-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the boss gets a regular report that lists a segment's big costs, investors get to see those costs too. The test is not what the company thinks outsiders should know. It is what already lands on the CODM's desk.\n\nWhatever costs are left over go into one line, \"other segment items,\" so that the numbers run all the way from revenue to profit. The company has to say what kinds of cost are in that line, so it cannot be a mystery.",
+          "followups": [
+            "How is the other segment items amount computed?",
+            "Do these disclosures apply in interim reports?",
+            "What if the CODM sees no expense detail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-expense-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s Bakery segment has revenue of $1,000,000 and segment profit of $250,000. The CEO's monthly report shows flour of $350,000 and labor of $280,000. Rent, utilities, and insurance are not broken out.\n\nGrizzly discloses:\n\n- Flour, $350,000, and labor, $280,000, because the CODM regularly receives them and they are significant\n- Other segment items: $1,000,000 - $350,000 - $280,000 - $250,000 = **$120,000**, described as rent, utilities, and insurance\n\nIf the CEO's report began to show rent on its own line and it was significant, Grizzly would have to disclose rent as well.",
+          "followups": [
+            "What makes an expense category significant?",
+            "Must Grizzly say who its CODM is?",
+            "Does this change which segments are reportable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-expense-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Segment notes often used to give revenue and profit and little in between. If a segment's profit fell by half, investors could not tell whether wages had jumped, materials had cost more, or prices had been cut, and each of those has a different future.\n\nNow they can see what moved. Because the list comes from the CODM's own reports, a company cannot leave out a cost just because it is embarrassing or because a competitor might like to know it. Management may not welcome that, but shareholders are the owners.",
+          "followups": [
+            "Which update added these requirements?",
+            "Did the 10% tests change too?",
+            "Can a company report more than one profit measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-expense-disclosures.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-expense-disclosures.card-example": 1,
+        "bar-public-company-reporting-topics.segment-expense-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.other-segment-items-computation",
+      "hash": "eb483508f44f",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.other-segment-items-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The segment took in $700,000 and kept $180,000, so $520,000 went out in costs. The company can name two of them, wages and freight, which come to $440,000. The remaining $80,000 is everything else.\n\nIt is a balancing figure. Nobody adds it up from receipts. It is whatever is needed to get from revenue, past the costs the CODM sees, to the profit the CODM sees. The company then has to say in words what is in it.",
+          "followups": [
+            "What might be included in the $80,000?",
+            "What if the CODM also saw rent of $30,000?",
+            "Can other segment items be negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.other-segment-items-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **All costs in the segment.** Revenue less profit: $700,000 - $180,000 = $520,000.\n2. **The named costs.** $300,000 + $140,000 = $440,000.\n3. **What is left.** $520,000 - $440,000 = **$80,000**.\n4. **Check.** $700,000 - $300,000 - $140,000 - $80,000 = $180,000, the segment's profit.\n\nThe slip is to stop after subtracting the two named costs: $700,000 - $300,000 - $140,000 = $260,000. That is what remains before the other items, so it still includes the $180,000 of profit. The line has to bridge the gap down to segment profit, not down to zero.",
+          "followups": [
+            "How is this shown in the segment note?",
+            "What if the CODM uses two profit measures?",
+            "Does this line appear in quarterly reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.other-segment-items-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader should keep an eye on the size of this line. Here it is about 15% of the segment's costs ($80,000 ÷ $520,000), which is not alarming. If next year it grows to $200,000 while profit falls, something the company has not named is eating the margin, and an investor knows exactly what to ask.\n\nThe description keeps management honest about it. A large \"other\" with nothing said about what is inside could hold a legal settlement or a failing contract, and shareholders would find out only when it got too big to leave there.",
+          "followups": [
+            "Which expenses must be shown separately?",
+            "Who decides what the CODM regularly receives?",
+            "How is segment profit tied to consolidated income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.other-segment-items-computation.card-plain": 1,
+        "bar-public-company-reporting-topics.other-segment-items-computation.card-steps": 1,
+        "bar-public-company-reporting-topics.other-segment-items-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.single-segment-entity",
+      "hash": "4b0484763be1",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.single-segment-entity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Having only one business does not mean there is nothing to say. The consolidated statements show the totals, but not which costs the CODM watches, who the CODM is, or what measure the CODM uses to judge the year.\n\nSo a company with one segment fills in the same note as a company with ten. For it, the segment's figures may look a lot like the income statement. The added value is in the breakdown of costs and in seeing the business the way its leaders do.",
+          "followups": [
+            "What are other segment items?",
+            "Which measure of profit would it report?",
+            "Do entity-wide disclosures apply as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.single-segment-entity.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is a public software company with one reportable segment. In the past, it might have written \"the company operates in one segment\" and stopped.\n\nNow its note says that the CODM is the chief executive officer, who uses consolidated net income to decide how much to put into new products. It lists the costs in the CEO's monthly report, engineering pay and cloud hosting, and then other segment items, down to net income.\n\nAn investor can see that hosting costs grew faster than revenue. The income statement alone, which has both in one \"cost of revenue\" line with other costs, would not have shown that.",
+          "followups": [
+            "Would Bear need a reconciliation?",
+            "What if the CEO sees only consolidated totals?",
+            "Does Bear still apply the 10% tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.single-segment-entity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many public companies have a single segment: young drug companies, small software firms, local banks. If one segment meant no segment note, their shareholders would get less information than those of a large conglomerate, although a company with one business is often the riskier one to own.\n\nFor a drug company, the difference might be between one research total and an amount for each trial, if that is what the CEO reviews. An investor could see which trial is using up the cash before the company has to come back and ask for more.",
+          "followups": [
+            "How does a company conclude that it has one segment?",
+            "Which update removed the doubt about this?",
+            "Are interim disclosures required too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.single-segment-entity.card-plain": 1,
+        "bar-public-company-reporting-topics.single-segment-entity.card-example": 1,
+        "bar-public-company-reporting-topics.single-segment-entity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.entity-wide-disclosures",
+      "hash": "489b474949da",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.entity-wide-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Segments follow the way management runs the company, and that may not answer some basic questions: what do you sell, where in the world do you sell it and keep your assets, and do you depend on a few big customers?\n\nThese three disclosures answer them directly, whatever the segments look like. A company organized by region still tells you about its products, and a company organized by product still tells you about its countries.",
+          "followups": [
+            "What makes a customer a major one?",
+            "Do single-segment companies give these?",
+            "Is every foreign country listed separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.entity-wide-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes games and has just one segment, with revenue of $10,000,000. Its note still gives:\n\n- **Products:** board games, $6,000,000; puzzles, $4,000,000.\n- **Geography:** revenue of $7,000,000 in the United States and $3,000,000 abroad. Long-lived assets of $5,000,000 in the United States and $2,000,000 in Mexico.\n- **Major customers:** one retail chain bought $2,200,000, or 22% of revenue.\n\nThe segment information alone would have shown one company selling \"games.\" These facts show that it relies on a single chain and has a plant abroad.",
+          "followups": [
+            "Must Cub name the retail chain?",
+            "What if Cub had segments by product already?",
+            "What counts as a long-lived asset here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.entity-wide-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company divided into \"Consumer\" and \"Commercial\" could have most of its factories in one foreign country and never mention it in its segment figures. If that country raises tariffs or seizes property, shareholders would learn how exposed they were on the day it happened.\n\nThe product figures work the same way. Steady segment revenue can hide an old product fading while a new one grows, or the reverse. Someone deciding whether to hold the shares for ten years needs to know which it is.",
+          "followups": [
+            "How do these differ from segment disclosures?",
+            "What is the threshold for a major customer?",
+            "Are long-lived assets shown by product too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.entity-wide-disclosures.card-plain": 1,
+        "bar-public-company-reporting-topics.entity-wide-disclosures.card-example": 1,
+        "bar-public-company-reporting-topics.entity-wide-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.major-customer",
+      "hash": "dc6bbd443599",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.major-customer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company that earns a big share of its money from one customer is like a freelancer with one client. Things are fine until that client leaves. Once a customer reaches 10% of total revenue, readers have to be told that it exists, how much it buys, and which segments sell to it.\n\nThe company need not say who it is. And related buyers are added together, because companies with the same owner can all leave on the same day.",
+          "followups": [
+            "How are government customers counted?",
+            "Is the 10% measured against segment or total revenue?",
+            "Where does this disclosure appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.major-customer.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has total revenue of $5,000,000.\n\n- **Chain A** buys $300,000 and **Chain B** buys $280,000. Each is about 6%, but the same parent owns both. Together they are $580,000 ÷ $5,000,000 = 11.6%, so they count as **one major customer**. Polar discloses the $580,000 and that its Retail and Outdoor segments made the sales.\n- **Chain C** buys $450,000, or 9%, and has no connection with the others. **No disclosure** is required.\n\nPolar may write \"Customer X\" in place of a name.",
+          "followups": [
+            "What if Chain C grows to exactly 10%?",
+            "What if two federal agencies were the customers?",
+            "Would sales to another Polar segment count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.major-customer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Losing a customer that buys 30% of your output can finish a business that looked healthy the week before. A bank deciding on a five-year loan, or a supplier deciding how much credit to give, needs to know that so much hangs on one buyer's decision.\n\nAdding up related buyers is what makes the warning honest. Listed separately, six stores with one owner at 5% each would raise no flag at all, and the company could tell itself, and its investors, that its customers are nicely spread out.",
+          "followups": [
+            "Would MD&A discuss losing such a customer?",
+            "What are the other entity-wide disclosures?",
+            "Do segments that sell to the customer get named?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.major-customer.card-plain": 1,
+        "bar-public-company-reporting-topics.major-customer.card-example": 1,
+        "bar-public-company-reporting-topics.major-customer.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-measurement-basis",
+      "hash": "f87833458d0c",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-measurement-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The segment note is meant to show the company through the CODM's eyes. If the CODM looks at inventory under FIFO, that is the number that shaped the decisions, so that is the number in the note, even though the balance sheet uses LIFO.\n\nNobody is left to wonder why the two do not agree. The reconciliation starts with the segment figures, lists the differences, and ends at the consolidated amount.",
+          "followups": [
+            "What if the CODM uses two profit measures?",
+            "Which totals have to be reconciled?",
+            "Are corporate costs allocated to segments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-measurement-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s CODM judges each segment by profit before stock compensation, because the segment managers do not control it. The segments' profits on that basis total $900,000. Stock compensation was $150,000, and there are no other differences.\n\nThe segment note reports the **$900,000**, divided among the segments the way the CODM sees it. Koala does not spread the $150,000 over the segments to make them match GAAP. It shows it in the reconciliation: $900,000 - $150,000 = **$750,000** of consolidated income before income taxes.",
+          "followups": [
+            "What if the CODM's reports did allocate that cost?",
+            "Must Koala explain how profit is measured?",
+            "Would the 10% tests use the $900,000 basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-measurement-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a company converted the segment figures to match its consolidated statements, investors would see numbers that no one inside uses. A decision to close a segment might look baffling, because the report shows it earning a profit while the CODM's own report shows a loss.\n\nThere is a trap for the reader, though. When costs are rising, FIFO profit runs higher than LIFO profit, so adding up the segments gives a rosier total than the company reports. Anyone valuing the company from its segments has to follow the reconciliation all the way down.",
+          "followups": [
+            "When is an allocation included in segment profit?",
+            "Which measure must be reported if there are several?",
+            "How are segment assets decided?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-measurement-basis.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-measurement-basis.card-example": 1,
+        "bar-public-company-reporting-topics.segment-measurement-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-public-company-reporting-topics.segment-reconciliations",
+      "hash": "69ecfa08e172",
+      "answers": [
+        {
+          "id": "bar-public-company-reporting-topics.segment-reconciliations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Add up the segments, and you will not get the company. Some costs, such as the head office, belong to no segment. Sales between segments cancel out. The CODM may measure profit in a special way.\n\nA reconciliation is the bridge. It starts at the segments' total, names each big difference, and lands on the figure in the consolidated statements. For profit, it lands before income taxes, since most segments are not measured after tax.",
+          "followups": [
+            "Where does \"all other\" appear in the bridge?",
+            "Why do intersegment sales have to come out?",
+            "Are liabilities ever reconciled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-reconciliations.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s reportable segments have revenue of $1,000,000 and profit of $210,000. Its other small segments have revenue of $60,000 and profit of $15,000.\n\n- **Revenue:** $1,000,000 + $60,000 = $1,060,000. Less $110,000 of sales between segments, consolidated revenue is **$950,000**.\n- **Profit:** $210,000 + $15,000 = $225,000. Less unallocated head office costs of $70,000 and interest of $25,000, consolidated income before income taxes is **$130,000**.\n\nEach deduction gets its own line and a description. \"All other\" is kept apart from the adjustments, because it is a real business and not a correction.",
+          "followups": [
+            "What would the reconciliation of assets look like?",
+            "What if the CODM's measure included interest?",
+            "Where would discontinued operations go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-public-company-reporting-topics.segment-reconciliations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every segment can be profitable while the company loses money. If the segments earn $225,000 and the head office costs $300,000, the shareholders are losing $75,000, and only the reconciliation shows it. Someone who values each segment and adds them up, without looking at that line, will pay too much.\n\nIt also shows when something is being pushed out of view. If \"unallocated expenses\" doubles while segment profits stay smooth, costs may be moving from the segments to a line that no segment manager has to answer for.",
+          "followups": [
+            "Which corporate costs stay out of segment profit?",
+            "How detailed must the reconciling items be?",
+            "Are these reconciliations required in interim periods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-public-company-reporting-topics.segment-reconciliations.card-plain": 1,
+        "bar-public-company-reporting-topics.segment-reconciliations.card-example": 1,
+        "bar-public-company-reporting-topics.segment-reconciliations.card-matters": 1
+      }
+    }
+  ]
+}

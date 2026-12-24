@@ -1,0 +1,1227 @@
+{
+  "chapter": "reg-sales-article-of-the-ucc",
+  "cards": [
+    {
+      "question": "reg-sales-article-of-the-ucc.predominant-purpose-test",
+      "hash": "e781feabfd97",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many deals are a bit of both: someone sells you a thing and also does some work. Two sets of rules could apply, and they give different answers, so a court asks what you were really paying for.\n\nIf you wanted the thing and the work was just a way to get it running, the sales rules cover the whole deal. If you wanted the skill and the parts came along with it, the ordinary contract rules do. The newer version is gentler: even in a service deal, the parts themselves still get the protections that come with goods.",
+          "followups": [
+            "What counts as goods under Article 2?",
+            "Do separate prices for parts and labor matter?",
+            "Which rules differ most between the UCC and common law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes two contracts.\n\n- It buys a $60,000 printing press from Polar Inc., which charges $3,000 to install it. The press is the point of the deal, so **Article 2** governs everything, installation included.\n- It hires a painter for $10,000, of which about $1,000 is paint. Kodiak is paying for skilled labor, so the **common law** governs.\n\nSuppose the paint itself is defective. In a state with the 2022 amendments, the Article 2 rules on goods, such as the warranty of merchantability, can still apply to the paint, though not to the painting.",
+          "followups": [
+            "What if the press needed $50,000 of custom work?",
+            "Does the painter have to be a merchant?",
+            "How long does Kodiak have to sue Polar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Which law applies can decide the case. Suppose equipment is delivered and installed with one small flaw. Under Article 2 the buyer may reject goods that fail in any respect. Under the common law, substantial performance is enough, and the buyer has to pay, less an allowance for the flaw.\n\nWarranties turn on it too. A buyer of goods from a merchant can rely on an implied promise that they work. A buyer of services usually has to show that the work was done carelessly, which is harder. A business that signs a mixed contract without thinking about this may learn which rules it chose only once something breaks.",
+          "followups": [
+            "What is the perfect tender rule?",
+            "Can the parties choose which law applies?",
+            "Does a price change need consideration under both laws?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-plain": 1,
+        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-example": 1,
+        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.merchant-only-rules",
+      "hash": "4ac267801e16",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-only-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People who trade for a living are held to more than people who sell something once. A dealer knows how offers, forms, and confirmations work, so the law lets a dealer's signed promise bind, lets the fine print in routine paperwork count, and expects a dealer who gets a wrong confirmation to speak up. And buyers trust a dealer to sell things that work.\n\nIt would be harsh to apply all that to someone selling a sofa to a neighbor. So these four rules switch on only for merchants, and the question is always about the goods in this sale.",
+          "followups": [
+            "Do both parties have to be merchants?",
+            "Is a business always a merchant in every sale?",
+            "Which rules apply to every seller?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-only-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. deals in office furniture.\n\n- It sells Mira a **desk**. Bear is a merchant for desks, so the sale carries a warranty of merchantability, and a desk that collapses in normal use is a breach.\n- It sells Mira its old **delivery van**. Bear does not deal in vehicles, so no warranty of merchantability comes with the van.\n\nIf Mira later sells the desk to a neighbor, none of the four rules applies. Mira's written promise to hold the desk for a month, for example, would not bind Mira unless the neighbor paid for it.",
+          "followups": [
+            "What if Bear described the van as recently repaired?",
+            "Does Mira owe a duty of good faith?",
+            "Would Bear warrant that it owns the van?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-only-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Merchants can be bound without meaning to be. A dealer who signs a letter holding a price until June cannot take it back when costs rise in May. A buyer for a store who ignores a confirmation letter can lose the defense that nothing was ever signed. An office that treats these papers as junk mail pays for it.\n\nFor ordinary people the split works the other way. They get the protection of merchantability when they buy from a dealer, but they get none when they buy from another individual, so they had better inspect before paying.",
+          "followups": [
+            "How long can a firm offer last?",
+            "What should a merchant do with an unexpected confirmation?",
+            "How can a dealer disclaim merchantability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.merchant-only-rules.card-plain": 1,
+        "reg-sales-article-of-the-ucc.merchant-only-rules.card-example": 1,
+        "reg-sales-article-of-the-ucc.merchant-only-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.essential-term-quantity",
+      "hash": "1e13c97b890e",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.essential-term-quantity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A court can work out a fair price by looking at the market. It can work out where and when to deliver from ordinary practice. But it has no way of guessing how many chairs you wanted. Only you know that, so you have to say it.\n\nSome deals name a formula instead of a number: \"all the flour my bakery needs\" or \"all the eggs your farm produces\". That works, because the real amount will show itself, as long as nobody inflates it to take advantage.",
+          "followups": [
+            "How are delivery and payment terms filled in?",
+            "What does good faith mean in a requirements contract?",
+            "Would a missing price defeat a contract at common law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.essential-term-quantity.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. and Panda Industries both sign a note: \"200 folding chairs, delivery in May.\" It says nothing about price.\n\nThere is a contract. If a reasonable price at delivery is $45, Grizzly owes 200 × $45 = **$9,000**.\n\nIf the note had said only \"folding chairs, delivery in May\", there would be nothing to enforce, since no court could tell whether that meant 20 or 2,000. But \"all the folding chairs Grizzly needs for its new hall this year\" would work, because it is a requirements contract.",
+          "followups": [
+            "What if they had tried and failed to agree on price?",
+            "Could Grizzly suddenly order 20,000 chairs?",
+            "When would Grizzly have to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.essential-term-quantity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Businesses often shake hands first and sort out the details later. A rule that threw out every deal with a missing price would let either side walk away the moment the market moved. Article 2 keeps those deals alive.\n\nThe one gap it will not fill can sink an otherwise good deal. A supplier who gears up on the strength of \"we'll take a large order this spring\" has nothing to enforce when the buyer goes elsewhere. The materials it bought are its own loss. Writing down the number is what turns the talk into an obligation.",
+          "followups": [
+            "Does the Statute of Frauds also require a quantity?",
+            "What if the writing states too small a quantity?",
+            "What makes a requirements contract binding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.essential-term-quantity.card-plain": 1,
+        "reg-sales-article-of-the-ucc.essential-term-quantity.card-example": 1,
+        "reg-sales-article-of-the-ucc.essential-term-quantity.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.merchant-firm-offer",
+      "hash": "20e9725734ae",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-firm-offer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally an offer can be taken back at any time until someone accepts it, even if the person promised to wait, unless they were paid to wait. That leaves the other side guessing.\n\nArticle 2 lets a merchant's word stand by itself. If a dealer puts in writing, over a signature, that the offer will stay open, the dealer is stuck with it. No payment is needed. Three months is the ceiling, because holding a price free of charge for longer would be a heavy burden in a moving market.",
+          "followups": [
+            "What if the letter promises six months?",
+            "Does the person receiving the offer have to be a merchant?",
+            "How could an offer stay open longer than three months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-firm-offer.card-example.v1",
+          "preset": "card-example",
+          "text": "On March 1 Cub Co., a tool dealer, sends Panda Industries a signed letter: \"40 drills at $90 each. This offer will stay open until April 15.\" On March 20 Cub writes that the offer is withdrawn. On April 1 Panda accepts.\n\nThere **is a contract** for 40 × $90 = $3,600. The withdrawal had no effect.\n\nIt would have worked if Cub had made the promise by phone, because there would be no signed writing. It would also have worked if the letter had only quoted the price, without saying that the offer would be held open.",
+          "followups": [
+            "What if Panda accepted on April 20?",
+            "What if an individual had written the same letter?",
+            "Would the offer end if Panda rejected it first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-firm-offer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A builder pricing a job needs to know that the supplier's quote will still be there when the job is won. If suppliers could withdraw at will, the builder would bid on one price and pay another, and the difference would come out of the builder's profit.\n\nThe risk moves to the merchant. A salesperson who signs \"good for 90 days\" has given away the chance to raise the price if costs jump next week. Sellers who want to stay flexible should quote without promising to hold, and buyers should look for those words before relying on a quote.",
+          "followups": [
+            "What if no time period is stated?",
+            "How do common law option contracts work?",
+            "Can a buyer make a firm offer too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.merchant-firm-offer.card-plain": 1,
+        "reg-sales-article-of-the-ucc.merchant-firm-offer.card-example": 1,
+        "reg-sales-article-of-the-ucc.merchant-firm-offer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.additional-terms-between-merchants",
+      "hash": "f4bf6e15b03f",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.additional-terms-between-merchants.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two businesses rarely send matching paperwork. One sends an order, and the other sends back its own form with a few extra lines. The law assumes they meant to do business anyway, so there is a deal.\n\nThen what about the extra lines? Small, normal ones slide in, because a merchant is expected to read what arrives and speak up. They stay out if the first side said \"my terms only\", if it objects in time, or if the line is a big change that would come as a nasty surprise. Silence is agreement to the small things, not to the large.",
+          "followups": [
+            "What counts as a material alteration?",
+            "What if the forms contradict each other?",
+            "How soon must the offeror object?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.additional-terms-between-merchants.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. orders 300 lamps at $30 each from Polar Inc. Both are merchants. Polar's acceptance form adds two lines.\n\n- \"A normal late charge applies to overdue invoices.\" This is routine, so it **joins the contract** unless Koala objects within a reasonable time.\n- \"Seller gives no warranties of any kind.\" This takes away an important right, so it **materially alters** the deal and stays out unless Koala agrees.\n\nThe sale of 300 lamps for $9,000 stands either way. If Koala's order had said \"only on the terms of this order\", both lines would be out.",
+          "followups": [
+            "What if Koala were a consumer?",
+            "What if Polar made its acceptance conditional on its terms?",
+            "Would an arbitration clause join the contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.additional-terms-between-merchants.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody reads the back of the form until there is a dispute, and then it decides who pays. A buyer that never objected may find that it owes late charges. A seller that thought its form had removed all warranties may find that the clause never entered the contract, and pay for the defective goods after all.\n\nThe old common law rule was worse: any difference meant no contract, so a party could escape a bad bargain by pointing to a trivial mismatch. A company that cares about its terms can protect itself with one sentence in its offer, limiting acceptance to those terms.",
+          "followups": [
+            "What is the mirror image rule?",
+            "Can the parties' conduct create a contract without matching forms?",
+            "Which party's silence matters here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.additional-terms-between-merchants.card-plain": 1,
+        "reg-sales-article-of-the-ucc.additional-terms-between-merchants.card-example": 1,
+        "reg-sales-article-of-the-ucc.additional-terms-between-merchants.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.additional-terms-nonmerchant",
+      "hash": "d5e866f61595",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.additional-terms-nonmerchant.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Saying \"yes, and could you also...\" is still saying yes. The deal is made on the terms that were offered, and the extra request is a separate question that the other person can answer or ignore.\n\nBetween two dealers, silence about a small extra can count as agreement. An ordinary person is not expected to know that game, so when one side is not a merchant, nothing extra gets in unless the other side actually agrees. The only way the reply stops being a yes is if it says, in effect, \"yes, but only if you accept this too\".",
+          "followups": [
+            "What if both parties were merchants?",
+            "What does expressly conditioned mean?",
+            "Would this be a contract under common law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.additional-terms-nonmerchant.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, a consumer, offers Bear Co. $1,200 for a sofa. Bear emails back: \"We accept. An $80 delivery fee applies.\"\n\nThey have a contract for the sofa at **$1,200**. The $80 fee is only a proposal, because Ava is not a merchant. If Ava says nothing, the fee is not owed, and Bear must still sell the sofa.\n\nIf Bear had written, \"We accept only if you agree to pay an $80 delivery fee,\" there would be no contract yet. That is a new offer for Ava to take or leave.",
+          "followups": [
+            "What if Ava pays the $80 without complaint?",
+            "Would the fee join if Ava ran a furniture store?",
+            "Does Ava's deal need a signed writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.additional-terms-nonmerchant.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes are common here. A seller may think that the added term defeated the deal and sell the goods to someone else, and then owe damages for breaking a contract it did not know it had. Or a consumer may think that the term in the reply is binding and pay a charge that was only a suggestion.\n\nThe rule protects people who do not read business forms for a living. Without it, a dealer could slip a fee or a waiver into its acceptance and collect on a customer's silence.",
+          "followups": [
+            "How does the offeror agree to an added term?",
+            "What remedies would the buyer have?",
+            "Do merchants have to object to extra terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.additional-terms-nonmerchant.card-plain": 1,
+        "reg-sales-article-of-the-ucc.additional-terms-nonmerchant.card-example": 1,
+        "reg-sales-article-of-the-ucc.additional-terms-nonmerchant.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance",
+      "hash": "8a004db14b12",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Shipping goods in answer to an order says \"yes, deal\". If the goods are the wrong ones, the seller has said yes and broken the promise in the same move. Otherwise a seller could send whatever was in stock and, when the buyer complained, say that there had never been a contract.\n\nAn honest seller has a way out. By telling the buyer, \"I don't have what you ordered, but here is something close if you'd like it,\" the seller has not said yes. That is an offer of its own, and the buyer owes nothing for turning it down.",
+          "followups": [
+            "When must the seller give the accommodation notice?",
+            "Can the seller fix a wrong shipment?",
+            "What can the buyer do with the wrong goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. orders 100 blue binders for prompt shipment at $500. Cub Co. has only black ones.\n\n- **Cub ships black binders without a word.** It has accepted the order and breached. Grizzly can reject them, buy blue binders elsewhere for $560, and recover the extra $60.\n- **Cub ships them with a note:** \"Out of blue. Sending black as an accommodation; return them if they won't do.\" This is a counteroffer. Grizzly may keep them and pay, or send them back, but it has no claim for the $60, because no contract was broken.",
+          "followups": [
+            "What if Grizzly uses the black binders?",
+            "Could Cub send blue binders the next day instead?",
+            "What if Cub had only promised to ship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One sentence on a packing slip decides whether the seller owes damages. A warehouse that substitutes a similar item to be helpful, and says nothing, has made its company liable for whatever it costs the buyer to get the right goods, and possibly for losses that follow, such as a missed job.\n\nBuyers rely on this. A contractor who ordered copper pipe and opened a box of plastic pipe needs a remedy, not an argument about whether an order was ever accepted.",
+          "followups": [
+            "What is the buyer's right to cover?",
+            "Can a seller accept an order just by promising?",
+            "Who bears the loss if nonconforming goods are damaged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-plain": 1,
+        "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-example": 1,
+        "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.modification-without-consideration",
+      "hash": "7c5d58265a60",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Businesses change their deals all the time. Costs move, dates slip, and both sides agree to adjust. The old rule asked each side to give something new for a change to count. Article 2 drops that: if both agreed honestly, the change stands.\n\nBut an agreement to change can be misremembered, or invented. So once the new deal reaches $500, it can be enforced only against someone who signed something. What counts is the size of the deal after the change. A $400 contract needed no writing, but the $650 one does.",
+          "followups": [
+            "What counts as good faith in asking for a change?",
+            "What if the price drops below $500?",
+            "How does the common law treat the same change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. agrees to buy 100 chairs from Panda Industries at $60 each. Panda will be two weeks late and offers to cut the price to $55. Bear agrees, and Panda signs a letter saying so.\n\nThe change **is binding**. Bear gave nothing new, and did not have to. It owes 100 × $55 = $5,500.\n\nIf they had only agreed by phone, Panda could later insist on the original $6,000, because the modified contract is for $500 or more and Panda signed nothing. Had the whole deal been for $300, the phone call would have been enough.",
+          "followups": [
+            "What if Panda had demanded a higher price as a threat?",
+            "Would a SWAP exception save the phone agreement?",
+            "Whose signature is needed on the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both halves catch people. A supplier who agrees to a lower price to keep a customer cannot take it back later by saying \"you gave me nothing for it\". A buyer who agreed to pay more is held to that as well.\n\nThe missing signature is the more common loss. A seller who is told \"fine, $650\" over the phone, and ships, may be able to collect only the original $400. A one-line message signed by the buyer would have protected the $250. The requirement of good faith guards the other side, since a party cannot squeeze a better price out of a customer who has no time to go elsewhere.",
+          "followups": [
+            "Which contracts need a writing under the UCC?",
+            "What are the exceptions to the writing requirement?",
+            "Can a contract require all changes in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.modification-without-consideration.card-plain": 1,
+        "reg-sales-article-of-the-ucc.modification-without-consideration.card-example": 1,
+        "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.swap-exceptions",
+      "hash": "37e199a52b08",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.swap-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The signed paper is there to prove that a deal was really made. In these four situations something else proves it just as well.\n\nNobody prints 500 mugs with your logo unless you ordered them. A merchant who gets a letter confirming a deal and says nothing has more or less admitted it. Someone who says in court \"yes, we agreed\" has settled the question. And no one takes delivery of goods, or keeps payment for them, without a deal, though that proves only as much as was delivered or paid for.",
+          "followups": [
+            "Which sales need a writing in the first place?",
+            "Why is performance limited to the quantity accepted?",
+            "Does the letter exception apply to consumers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.swap-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. orders 500 mugs at $8 each from Cub Co. by phone. The $4,000 deal calls for a writing, and there is none. Polar then cancels.\n\n- **The mugs carry Polar's logo, and Cub has printed 200.** Nobody else would want them, and Cub has substantially begun. The oral contract is **enforceable**.\n- **The mugs are plain.** Cub can sell them to anyone, so this exception fails. But if Polar has already received and accepted 100 of them, the contract is enforceable for those: 100 × $8 = $800.",
+          "followups": [
+            "What if Cub had not yet started printing?",
+            "What if Polar admits the order in court?",
+            "Could Cub have protected itself with a letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.swap-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the exceptions, a rule meant to stop invented contracts would let real ones be broken. A buyer could phone in a custom order, let the seller make it, and then refuse to pay because \"nothing was signed\". The seller would be left with goods that no one else will buy.\n\nThe exceptions have edges, though. Suppose a phone order for 500 units of ordinary stock, of which the buyer accepts 100 and refuses the rest. The seller can collect for the 100 and nothing more, even when everyone knows what was said. A signed confirmation, sent to a merchant buyer on the day of the call, would have covered all 500 unless the buyer objected in time.",
+          "followups": [
+            "Does the $500 test use the total price?",
+            "How quickly must a merchant object to a confirmation?",
+            "What must the writing contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.swap-exceptions.card-plain": 1,
+        "reg-sales-article-of-the-ucc.swap-exceptions.card-example": 1,
+        "reg-sales-article-of-the-ucc.swap-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.quantity-in-the-writing",
+      "hash": "f750eb6f6142",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The writing sets a ceiling. A court will take other evidence about the price, the delivery date, and most other things, but on the number of units it goes no higher than what was signed. Otherwise a person could sign for a little and be sued for a lot on someone else's word.\n\nSo the missing price here does no harm: a witness can prove the $10. The wrong quantity does harm. The other 200 units may well have been agreed to, but in court they do not count.",
+          "followups": [
+            "What if the writing stated no quantity at all?",
+            "Who has to have signed the writing?",
+            "Could an exception cover the other 200 units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-example.v1",
+          "preset": "card-example",
+          "text": "By phone, Kodiak Co. agrees to buy 50 laptops from Koala Co. at $900 each. Kodiak signs an email that says only, \"Confirming 30 laptops.\"\n\nKodiak then backs out. Koala can enforce the contract for **30** laptops, 30 × $900 = $27,000, and may prove the $900 price by testimony. It cannot recover for the other 20.\n\nThe writing never adds units, either. If the email had said 80 by mistake, Koala could still prove only the 50 that were agreed on.",
+          "followups": [
+            "What if Kodiak had accepted delivery of all 50?",
+            "What if Kodiak admits in court to ordering 50?",
+            "Can a price in the writing be contradicted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A typing mistake can cost real money. Here the seller loses the protection of a contract on 200 units, or $2,000 of sales at the agreed price. If the market has fallen, the buyer has every reason to take only 400 and buy the rest more cheaply elsewhere.\n\nIt can hurt a buyer just as much in a rising market, when the seller will honor only the written number. The habit worth having is to read the quantity before anything else when a confirmation arrives, and to correct it at once in writing. A missing price can be proved later, but a low number cannot be raised.",
+          "followups": [
+            "Which terms may be missing from the writing?",
+            "How does the UCC set a price that was never agreed?",
+            "Does an unsigned order form count as a writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-plain": 1,
+        "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-example": 1,
+        "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.merchant-confirmation",
+      "hash": "3d18885c01ad",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-confirmation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally only the person who signed can be held to an unwritten deal. Among merchants that would be unfair. The one who sends a letter saying \"this confirms your order\" has signed and is bound, while the one who received it could wait, watch the market, and pretend it never came.\n\nSo a merchant who gets such a letter has 10 days to say in writing, \"No, we did not agree to this.\" Staying quiet removes the excuse that nothing was signed. The sender still has to prove that the oral deal was made.",
+          "followups": [
+            "What must the confirmation contain?",
+            "Does the rule work against a consumer?",
+            "What if the confirmation misstates the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-confirmation.card-example.v1",
+          "preset": "card-example",
+          "text": "On May 1 Grizzly Inc. phones Panda Industries and orders 300 tires at $80 each, a $24,000 deal. Both are merchants. Panda sends a signed confirmation, which Grizzly receives on May 3. A manager reads it and puts it in a drawer. Tire prices drop, and on May 20 Grizzly says that it never signed anything.\n\nThat is too late. The 10 days ran out, so the missing signature is **no defense**, and Panda can enforce the order.\n\nIf Grizzly had written on May 10, \"We placed no such order,\" it could still have used the Statute of Frauds.",
+          "followups": [
+            "What if Grizzly objected by phone on May 10?",
+            "What if Panda waited six months to confirm?",
+            "Would the result differ if Grizzly were a consumer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchant-confirmation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ignoring the mail can bind a company to thousands of dollars of goods. The confirmation may land with a clerk who does not recognize the order and throws it away, and 10 days later the best defense is gone. A business needs someone whose job is to compare confirmations with actual orders and object in writing to any that are wrong.\n\nFor sellers, it is one of the cheapest protections there is. A one-page signed letter after each phone order turns an oral promise into something that will hold up when the price moves against the buyer.",
+          "followups": [
+            "What other exceptions replace a signed writing?",
+            "When do the 10 days start?",
+            "Is the sender bound by its own confirmation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.merchant-confirmation.card-plain": 1,
+        "reg-sales-article-of-the-ucc.merchant-confirmation.card-example": 1,
+        "reg-sales-article-of-the-ucc.merchant-confirmation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.ucc-statute-of-limitations",
+      "hash": "677a2ffaaf5e",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot wait forever to complain about something you bought. The law gives four years, and for a defective product the clock starts when it is handed over, not when you notice the problem. If a hidden flaw shows up in year five, it is usually too late.\n\nThat sounds harsh, but it lets a seller know when a sale is truly behind it. The parties can agree on a shorter time, down to one year. They cannot agree on a longer one, so old disputes do not go on without end.",
+          "followups": [
+            "When does the clock start for a failure to deliver?",
+            "Which warranties come with goods automatically?",
+            "Why can't the parties extend the period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. delivers a boiler to Koala Co. on March 1, Year 1. A weld inside is cracked, and nobody can see it. The contract says nothing about time limits.\n\nKoala has until **March 1, Year 5**, to sue for breach of the implied warranty.\n\n- The boiler fails in January of Year 5: Koala can still sue, but has only weeks.\n- It fails in April of Year 5: Koala is **too late**, although it had no way of knowing sooner.\n\nIf the contract had shortened the period to one year, the limit would have been March 1, Year 2.",
+          "followups": [
+            "Could a contract have given Koala six years?",
+            "What if Koala had noticed the crack in Year 2?",
+            "Does Koala have a claim outside the UCC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The loss falls on buyers who put a problem aside. A machine that never worked quite right, a repair that is always \"next month\", and four years go by; then the seller has a complete defense to a claim that was once strong.\n\nThe contract can make it worse. A clause that cuts the time to one year is enforceable, and it is easy to overlook in the fine print. A buyer of expensive equipment should look for it before signing, inspect on delivery, and put the date on a calendar. The seller gains certainty, and can stop keeping records and reserves for very old sales.",
+          "followups": [
+            "Does Article 2 cover service contracts?",
+            "What warranties usually lead to these suits?",
+            "Does accepting the goods end the right to sue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-plain": 1,
+        "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-example": 1,
+        "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.commercial-impracticability",
+      "hash": "2c35ac86a68f",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.commercial-impracticability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you agree to sell at a fixed price, you are partly selling protection: the buyer pays the same whatever happens to your costs. If you could walk away whenever costs rose, the promise would be worth nothing.\n\nSo a seller who guessed wrong about prices has to live with it. What excuses a seller is a different kind of event, one that both sides took for granted would not happen and that makes the job itself impracticable, not just unprofitable. \"It costs me more\" is not enough. \"The government has banned the material\" may be.",
+          "followups": [
+            "Why is this defense so narrow?",
+            "Could a natural disaster excuse the seller?",
+            "Does the same rule help a buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.commercial-impracticability.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. agrees to sell Bear Co. 1,000 oak chairs at $50 each. It expects them to cost $35 to make.\n\n- **Oak prices jump, and each chair now costs $60.** Cub must still deliver and loses 1,000 × $10 = $10,000. Changing prices are the ordinary risk of a fixed-price sale.\n- **The government bans imports of the only oak that the contract calls for.** Both parties had assumed that the oak could be bought. Cub may be **excused**, and owes Bear no damages for failing to deliver.",
+          "followups": [
+            "What if another kind of oak would do?",
+            "Could Cub have protected itself in the contract?",
+            "What could Bear recover if Cub simply refused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.commercial-impracticability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A seller that stops deliveries because its costs doubled, believing that it is excused, has broken the contract. It then pays the buyer the difference between the market price and the contract price, which may be more than it would have lost by performing.\n\nFor the buyer, a fixed price is a plan. A builder who locked in the cost of steel has already quoted the job on that basis, and an easy excuse for the supplier would push the loss onto the builder. Sellers who fear rising costs can write in a price adjustment clause at the start. The courts will not add one later.",
+          "followups": [
+            "What damages can the buyer recover for nondelivery?",
+            "Can the parties agree to change the price instead?",
+            "What if the agreed delivery method becomes unavailable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.commercial-impracticability.card-plain": 1,
+        "reg-sales-article-of-the-ucc.commercial-impracticability.card-example": 1,
+        "reg-sales-article-of-the-ucc.commercial-impracticability.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.shipment-vs-destination",
+      "hash": "a39703eaed20",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.shipment-vs-destination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is where the seller's job ends. In a shipment contract, the seller's job ends at the loading dock: hand the goods to a trucker, make sensible arrangements, and the trip is the buyer's concern. In a destination contract, the seller has to get them all the way there.\n\nThe word after \"FOB\" names the place where that handover happens. CIF misleads people, because the seller pays the freight and insurance to the far end, yet its job still ends when the goods are shipped. Who pays the freight is one question, and who carries the risk is another.",
+          "followups": [
+            "When does the risk of loss pass under each?",
+            "What does FAS mean?",
+            "When does title pass under each kind of contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.shipment-vs-destination.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries in Chicago sells machinery to Koala Co. in Denver.\n\n- **\"FOB Chicago\"** is a shipment contract. Panda is done once the carrier has the goods and transport is arranged.\n- **\"FOB Denver\"** is a destination contract. Panda must get the goods to Denver and tender them there.\n- **\"Ship to Koala, 400 Main Street, Denver\"**, with nothing more, is a **shipment** contract. An address only says where the goods are going. Without words that make delivery there the seller's duty, a shipment contract is presumed.",
+          "followups": [
+            "What if the truck crashes on the way?",
+            "What if Panda agreed to pay the freight?",
+            "What if Koala picks up the goods itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.shipment-vs-destination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Three letters and a city name settle who absorbs the loss when a truck burns or a ship sinks. A buyer who reads \"CIF\" and thinks \"the seller is taking care of everything\" may be shocked to owe the full price for goods at the bottom of the sea. It then has to collect from the insurer.\n\nThe same term helps decide when the seller has made a sale and when the buyer owns the inventory, so it reaches both sets of books near year-end. A buyer who wants the seller to carry the risk of the trip has to ask for a destination term, because silence gives the opposite.",
+          "followups": [
+            "Which party should insure the goods in transit?",
+            "Can the parties agree on some other rule?",
+            "When does the buyer get an insurable interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.shipment-vs-destination.card-plain": 1,
+        "reg-sales-article-of-the-ucc.shipment-vs-destination.card-example": 1,
+        "reg-sales-article-of-the-ucc.shipment-vs-destination.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier",
+      "hash": "d57172ab9a90",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Something can go wrong on the road with nobody to blame, and someone has to bear it. The law asks how far the seller promised to take the goods. If the promise was only to put them on a truck, the buyer carries the risk from that moment. If the promise was to bring them to the buyer's city, the seller carries it until they are there and ready for the buyer.\n\nA seller who ships the wrong goods gets no benefit from this. It has not done its part, so the risk stays with it wherever the goods are.",
+          "followups": [
+            "What if the carrier was at fault?",
+            "What if the buyer had already repudiated?",
+            "Who bears the risk when no carrier is used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. in Seattle sells Bear Co. in Dallas a $30,000 machine. The truck crashes on the way and the machine is destroyed.\n\n- **FOB Seattle:** the risk passed when the carrier got the machine. **Bear** owes the $30,000 and has to look to the carrier or its insurance.\n- **FOB Dallas:** the machine was never tendered in Dallas. **Polar** bears the loss, cannot collect the price, and still owes Bear a machine.\n\nIf Polar had loaded the wrong model, the loss would be Polar's even under FOB Seattle, because Bear could have rejected it.",
+          "followups": [
+            "Does it matter who hired the carrier?",
+            "What if Bear had already paid?",
+            "Could Polar sue for the full price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer can owe full price for something it never saw. A company that thinks \"we'll insure it when it arrives\" has an uninsured loss if the contract was FOB shipping point, and that could be the largest purchase of its year.\n\nFor the seller, the danger is a destination term agreed to as a courtesy. It then carries the risk across the country, and if the goods are lost it has to supply them again at its own cost. Whoever has the risk should have the insurance, so the delivery term ought to be read before the policy is bought.",
+          "followups": [
+            "Is risk of loss the same as owning the goods?",
+            "What does it mean to tender goods?",
+            "How can a breach change who bears the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier.card-plain": 1,
+        "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier.card-example": 1,
+        "reg-sales-article-of-the-ucc.risk-of-loss-with-carrier.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.risk-of-loss-pickup",
+      "hash": "58369cda1284",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.risk-of-loss-pickup.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A store has locks, alarms, and insurance on everything in its stockroom, including the sofa you have paid for and not yet collected. It is in the best position to protect it, so the risk stays with the store until you take it away.\n\nA neighbor selling a used sofa has none of that. Once the neighbor says, \"It's ready, come and get it,\" they have done all they can. From then on, the delay is yours, and so is the risk.",
+          "followups": [
+            "What does it mean to tender delivery?",
+            "What if the buyer had already paid in full?",
+            "What if the goods sit in a warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.risk-of-loss-pickup.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira buys a piano for $2,000 from Riley, who is not a dealer. Riley says it is ready and can be picked up any day. Mira plans to come on Saturday. On Friday a flood ruins it, through no fault of Riley's.\n\nThe loss is **Mira's**. Riley tendered delivery when the piano was made available, so Mira still owes the $2,000.\n\nIf Mira had bought it from Kodiak Co., a piano store, the result would flip. A merchant keeps the risk until the buyer **receives** the goods, so Kodiak would bear the loss.",
+          "followups": [
+            "What if Riley had not yet said it was ready?",
+            "What if they had agreed that Riley keeps the risk?",
+            "Did title pass to Mira before the flood?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.risk-of-loss-pickup.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone buying from an individual may pay for a car or a boat that is destroyed before they collect it, and get no refund. Picking it up promptly, or agreeing in writing that the seller keeps the risk, avoids that.\n\nA dealer has the reverse problem. Goods that are sold, paid for, and waiting in the back still count as its risk. If a fire takes the building, it owes those customers replacements or refunds, so its insurance has to cover sold goods as well as unsold ones. A dealer that drops them from coverage at the moment of sale has a gap.",
+          "followups": [
+            "Which rule applies when a carrier is involved?",
+            "What if the buyer repudiates before pickup?",
+            "Who is a merchant for this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.risk-of-loss-pickup.card-plain": 1,
+        "reg-sales-article-of-the-ucc.risk-of-loss-pickup.card-example": 1,
+        "reg-sales-article-of-the-ucc.risk-of-loss-pickup.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.express-warranty-vs-puffery",
+      "hash": "75c1c9e451a6",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Could you test it and find out that it is false? \"Fifty gallons a minute\" can be checked with a bucket and a watch, so a buyer is entitled to count on it. \"Best pump\" cannot be checked. Everyone knows that sellers talk that way, and nobody takes it as a promise.\n\nThe first kind of statement becomes part of what you bought, whether or not the seller used the word \"guarantee\". Showing you a sample or describing the item can do the same: what arrives has to match.",
+          "followups": [
+            "Can fine print cancel an express warranty?",
+            "Can a statement in an advertisement be a warranty?",
+            "Does the seller have to know the statement is false?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells Dana a tent. The salesperson says two things: \"It stays dry in up to 3 inches of rain an hour,\" and \"You'll never find a better tent.\"\n\nIt leaks in a light drizzle. The first statement was a **fact about the tent**, so Koala has breached an express warranty. The second is **puffery**, and Dana could not sue over finding a better one.\n\nKoala points to the receipt, which says \"no warranties, express or implied\". That does not remove the promise about rain, because a disclaimer that contradicts an express warranty is ignored.",
+          "followups": [
+            "What could Dana recover from Koala?",
+            "What if Koala was not a merchant?",
+            "Would the leak breach an implied warranty too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who picks a pump because it moves 50 gallons a minute may have built a whole irrigation system around that number. If it moves 30, the crops suffer, and the buyer needs a claim that does not depend on proving a lie or carelessness. An express warranty gives it: the number was wrong, and that is enough.\n\nFor sellers, the danger is an eager sales team. Every specific claim in a brochure or an email is a promise that the company will have to pay for if it is not true. Praise is free, and numbers are not.",
+          "followups": [
+            "Why doesn't the buyer have to prove reliance?",
+            "How long does the buyer have to sue?",
+            "Does an as-is sale remove this warranty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-plain": 1,
+        "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-example": 1,
+        "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.merchantability-vs-fitness",
+      "hash": "1e283f8bcc9a",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.merchantability-vs-fitness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One promise is about the product, and the other is about the advice. When you buy a drill from a tool store, the law assumes that it will drill, as drills do. The store need not say so. That is merchantability.\n\nBut if you say, \"I need to drill through concrete. Which one should I buy?\" and take the one the seller hands you, there is a second promise: that this one suits your job. A perfectly good drill can keep the first promise and break the second. Because the second rests on trust in someone's advice, any seller can make it.",
+          "followups": [
+            "Can one sale carry both warranties?",
+            "How can a seller disclaim each one?",
+            "What if the buyer ignored the seller's advice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchantability-vs-fitness.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam buys boots from Grizzly Inc., a shoe dealer.\n\n- **Sam picks a pair off the shelf, and the soles come off on the first ordinary walk.** The boots are not fit for what boots are for, so **merchantability** is breached.\n- **Sam says, \"I'm going ice climbing. Which pair do I need?\" and buys the pair Grizzly picks.** They are fine on trails but slip on ice. Merchantability is satisfied, but **fitness** is breached, because Grizzly knew the purpose and Sam relied on its choice.\n\nIf Sam had chosen the trail boots without asking and then climbed ice in them, there would be no claim.",
+          "followups": [
+            "What if the seller had been an individual?",
+            "What if Sam had insisted on a certain brand?",
+            "Could someone other than Sam sue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.merchantability-vs-fitness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing which one applies tells a buyer what has to be proved. For merchantability, it is enough that the goods fail at their ordinary job and that the seller deals in them. For fitness, the buyer has to show the conversation: what the seller was told, and that the choice was left to the seller. Without a note or an email, that is hard to do.\n\nA buyer with an unusual need who says nothing takes the risk that ordinary goods will not do. A seller who offers advice takes that risk instead, and may owe for the damage when the recommended product ruins the customer's equipment.",
+          "followups": [
+            "What makes goods merchantable?",
+            "Does \"as is\" remove both of these?",
+            "What damages can follow a breach of warranty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.merchantability-vs-fitness.card-plain": 1,
+        "reg-sales-article-of-the-ucc.merchantability-vs-fitness.card-example": 1,
+        "reg-sales-article-of-the-ucc.merchantability-vs-fitness.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.as-is-sale",
+      "hash": "ac707c135368",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.as-is-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"As is\" means \"I'm making no promises about how well it works\". It wipes out the promises the law would have added by itself: that the thing works as such things do, and that it suits your purpose.\n\nIt does not take back what the seller actually said. If the seller told you the engine was rebuilt, that was a statement of fact, and you can hold them to it. Nor does it mean \"I may not own this\". A buyer who accepts a worn-out machine has not agreed to a stolen one.",
+          "followups": [
+            "What other words disclaim the implied warranties?",
+            "Can title ever be disclaimed?",
+            "Must the words \"as is\" be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.as-is-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells Ben a used forklift for $6,000 \"as is\". Its ad said, \"Engine rebuilt last year.\" Three things go wrong.\n\n- **The brakes wear out in a week.** Ben has no claim, because the implied warranties are gone.\n- **The engine was never rebuilt.** Ben can sue. The ad made an **express warranty**, and \"as is\" does not remove it.\n- **A bank repossesses the forklift under a lien that Polar never mentioned.** Ben can sue here too, because the warranty of **title** is still in place.",
+          "followups": [
+            "What if Polar had told Ben about the lien?",
+            "How would a dealer disclaim only merchantability?",
+            "What could Ben recover for the engine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.as-is-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers of used cars and equipment pay for these two words. If the machine dies the next day, the repair bill is theirs, so the time to have it inspected is before the sale. The lower price is what they receive in exchange for that risk.\n\nSellers overrate the words. A dealer who writes \"as is\" on the invoice but tells the buyer that the mileage is accurate, or sells something it does not fully own, can still be made to pay. And a buyer who believes that \"as is\" ended all rights may walk away from a claim worth the entire price.",
+          "followups": [
+            "How conspicuous must a disclaimer be?",
+            "Does \"as is\" stop a claim for fraud?",
+            "What does the warranty of title promise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.as-is-sale.card-plain": 1,
+        "reg-sales-article-of-the-ucc.as-is-sale.card-example": 1,
+        "reg-sales-article-of-the-ucc.as-is-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.adequate-assurance",
+      "hash": "c16e2deb211b",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.adequate-assurance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You have a contract, and then you hear something worrying about the other side. They have not broken their promise yet, so you cannot treat the deal as over. But you do not want to keep paying into a hole.\n\nThis rule gives you a middle step: write and ask, \"Can you show me that you will perform?\" You may hold back your own side while you wait. If they answer convincingly, the deal goes on. If they give no good answer in time, at most 30 days, the law treats that as a refusal, and you are free to act.",
+          "followups": [
+            "What counts as reasonable grounds for insecurity?",
+            "What makes an assurance adequate?",
+            "Can a seller use this rule against a buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.adequate-assurance.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries must deliver $50,000 of parts to Bear Co. in June. In April Bear learns that Panda has closed its factory. On April 10 Bear sends a **written demand** for assurance and holds back a $10,000 deposit due on April 15.\n\n- **Panda shows within a week that a second plant is making the parts.** The contract continues, and Bear must pay the deposit.\n- **Panda has not replied by May 10.** That is a **repudiation**. Bear can buy the parts elsewhere at once, instead of waiting for June, and recover any extra cost from Panda.",
+          "followups": [
+            "What if Bear had only phoned Panda?",
+            "What if Bear's fears were based on a rumor?",
+            "Could Panda change its mind on May 15?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.adequate-assurance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Acting too soon and acting too late are both expensive. A buyer who hears a rumor and cancels has broken the contract itself, and owes the seller damages. One who waits politely until the delivery date may find that nothing comes and that every other supplier is booked.\n\nThe written demand is what makes it safe to stop paying. Skip it, or make it a vague phone call, and holding back a deposit can look like the first breach. A supplier who receives one should take it seriously as well: silence for 30 days ends a contract that it may have been fully able to perform.",
+          "followups": [
+            "What is anticipatory repudiation?",
+            "Can a repudiation be taken back?",
+            "What remedies follow a repudiation by the seller?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.adequate-assurance.card-plain": 1,
+        "reg-sales-article-of-the-ucc.adequate-assurance.card-example": 1,
+        "reg-sales-article-of-the-ucc.adequate-assurance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.seller-resale-damages",
+      "hash": "3f5a8c747606",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.seller-resale-damages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller should end up where it would have been if the buyer had kept the promise: $20,000 for these goods. It has already collected $16,500 from someone else, so the buyer owes the gap.\n\nThen two adjustments make it exact. Finding a new customer cost money that the seller would never have spent, so that is added. But the broken deal also spared it some costs, so those come off. The aim is to make the seller whole, not to give it a bonus.",
+          "followups": [
+            "What are incidental damages for a seller?",
+            "What if the goods were resold for more than $20,000?",
+            "What if the seller never resells?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the shortfall in price.** $20,000 - $16,500 = $3,500. This is what the breach cost on the goods themselves.\n2. **Add incidental damages.** Storing, advertising, and moving the goods for resale cost money because of the breach: $3,500 + $400 = $3,900.\n3. **Subtract expenses saved.** The seller avoided some costs of the first deal, such as delivery: $3,900 - $300 = **$3,600**.\n\nThe usual slip is to add both amounts, which gives $4,200, or to leave out the savings and stop at $3,900. A check: $16,500 from the resale + $3,600 of damages - $400 spent + $300 saved = $20,000, the price the seller was promised.",
+          "followups": [
+            "How would market price damages be computed instead?",
+            "Does the resale have to be public?",
+            "Could the seller sue for the full $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.seller-resale-damages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the resale, the two sides would argue over what the goods were worth. A real sale answers the question, but only if it was commercially reasonable. A seller who dumps $20,000 of goods on a friend for $5,000 cannot send the first buyer a bill for $15,000.\n\nIt also tells the seller what not to do. Leaving the goods to gather dust while demanding the whole price usually fails, since most goods can be sold again. And a buyer who wants out can estimate the cost of walking away: here $3,600, not $20,000.",
+          "followups": [
+            "When can a seller recover the full price?",
+            "What does it mean to mitigate losses?",
+            "Can a seller stop goods already in transit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.seller-resale-damages.card-plain": 1,
+        "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps": 1,
+        "reg-sales-article-of-the-ucc.seller-resale-damages.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.action-for-the-price",
+      "hash": "24dffc7c1a0e",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.action-for-the-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually a seller whose buyer backs out still has the goods and can sell them to someone else. Paying the full price on top would be too much, so the seller gets only the difference.\n\nThe three cases are the ones in which that is not possible. The buyer has the goods. Or the goods were destroyed when they were already the buyer's risk. Or nobody else wants them. In each, the seller has nothing left to sell, so the only fair result is that the buyer pays the price it agreed to.",
+          "followups": [
+            "What if the accepted goods turn out to be defective?",
+            "What makes goods impossible to resell?",
+            "What if the goods were damaged before delivery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.action-for-the-price.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. agrees to buy 100 tables from Cub Co. for $12,000, then refuses to take them.\n\n- **Standard tables.** Cub can sell them to someone else for $10,000. It cannot demand the full price. Its claim is $12,000 - $10,000 = $2,000, plus incidental damages and less any expenses saved.\n- **Tables carved with Koala's name.** After a real effort, Cub finds no buyer at any reasonable price. It can recover the full **$12,000**, and must hold the tables for Koala.\n\nIf Koala had accepted the tables and simply not paid, Cub could sue for the $12,000 whatever kind they were.",
+          "followups": [
+            "What if the tables burned after shipment?",
+            "How hard must Cub try to resell?",
+            "What if Koala rejected them for a real defect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.action-for-the-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sellers often assume that \"a deal is a deal\" and sue for everything. If the goods could have been resold, they win only the difference, and any extra loss from letting them sit is their own. Goods that spoil or go out of style in the meantime make it worse.\n\nA buyer who takes delivery should know that this closes a door. Once it has accepted the goods, it owes the whole price, and complaints about quality become a claim for damages against that price rather than a reason not to pay. Inspecting before accepting keeps the stronger remedy.",
+          "followups": [
+            "When has a buyer accepted goods?",
+            "How are damages measured without a resale?",
+            "When does the risk of loss pass to the buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.action-for-the-price.card-plain": 1,
+        "reg-sales-article-of-the-ucc.action-for-the-price.card-example": 1,
+        "reg-sales-article-of-the-ucc.action-for-the-price.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.buyer-cover-damages",
+      "hash": "010e94f48491",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller promised these goods for $8,000. When they did not come, the buyer had to go out and get them elsewhere, and paid more. The seller has to make up the difference, so that the buyer ends up paying what it agreed to and no more.\n\nThe extra shipping counts too, because the buyer would never have paid it if the seller had delivered. The buyer does not get the whole $9,500 back. It would have had to spend $8,000 anyway, and it does have the goods.",
+          "followups": [
+            "What are consequential damages?",
+            "What if the buyer had already paid the seller?",
+            "What if the buyer decides not to cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the extra cost of the goods.** Cover price minus contract price: $9,500 - $8,000 = $1,500.\n2. **Add incidental damages.** The breach also caused $200 of extra shipping: $1,500 + $200 = **$1,700**.\n3. **Consider consequential damages.** None are given here. Lost profits on a resale, for example, would be added if the seller had reason to know of them and the buyer could not reasonably have avoided them.\n\nA check: the buyer spent $9,500 + $200 = $9,700 and recovers $1,700, so its net cost is $8,000, the contract price. The slip is to claim the full $9,700, which would give the buyer free goods.",
+          "followups": [
+            "What if the buyer had covered for $7,500?",
+            "How would damages be measured by market price?",
+            "Does the substitute have to be identical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cover lets a buyer keep its business running. It does not have to stop the production line, prove what the market price was, or wait for a court. It buys what it needs now and sends the seller the bill for the difference.\n\nIt has to act sensibly, though. A buyer who waits three months while prices climb, or replaces basic goods with luxury ones, may have to bear the extra itself. So the record matters: the date the seller failed, the quotes the buyer collected, the invoice it paid. Sellers should see the other side of this, that a missed delivery can cost more than the profit on the sale.",
+          "followups": [
+            "How soon must a buyer cover?",
+            "When can a buyer demand the goods themselves?",
+            "Can a contract limit these damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-plain": 1,
+        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps": 1,
+        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.perfect-tender-vs-installment",
+      "hash": "e7a9333ed7fc",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.perfect-tender-vs-installment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a one-time purchase, you may insist on exactly what you ordered. Any flaw lets you send it back, though the seller may still have time to fix it.\n\nA year of monthly deliveries is more like a working relationship. If one small flaw let the buyer refuse a shipment, either side could wreck the arrangement over a trifle, especially when prices had moved. So the buyer has to put up with small problems that the seller will fix, and may refuse a delivery only when it is seriously wrong and cannot be put right.",
+          "followups": [
+            "When can the buyer cancel the whole contract?",
+            "How long does the seller have to cure?",
+            "How does this compare with substantial performance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.perfect-tender-vs-installment.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. buys mugs from Panda Industries. A delivery of 500 arrives with 5 chipped.\n\n- **It is the whole order.** The goods do not conform, so Bear may reject all 500. If the delivery date has not passed, Panda may still cure by delivering 500 good mugs in time.\n- **It is one of twelve monthly deliveries.** Five chipped mugs do not substantially impair the value of the lot, and Panda promises to replace them. Bear must **accept**.\n\nIf all 500 in the monthly lot were cracked and Panda could not replace them, Bear could reject that lot, and the other eleven would still be due.",
+          "followups": [
+            "What if every month's lot had been bad?",
+            "Can Bear keep the 495 good mugs in the first case?",
+            "What damages can Bear claim for the 5 mugs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.perfect-tender-vs-installment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who rejects a monthly lot over a few flaws, when the seller has offered to fix them, is the one breaking the contract, and can owe damages for it. That is a painful surprise for a purchasing manager who learned that \"any defect\" is enough.\n\nFor the seller, the difference decides how much room there is for error. In a single sale, one flawed item can bring back the whole shipment, just when the market has fallen and the buyer is looking for a way out. In an installment contract, a quick written promise to cure usually keeps the revenue coming.",
+          "followups": [
+            "What counts as an installment contract?",
+            "When can a buyer revoke acceptance?",
+            "What if the seller does not promise to cure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.perfect-tender-vs-installment.card-plain": 1,
+        "reg-sales-article-of-the-ucc.perfect-tender-vs-installment.card-example": 1,
+        "reg-sales-article-of-the-ucc.perfect-tender-vs-installment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.entrusting",
+      "hash": "7b4ddf53e296",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.entrusting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two innocent people, one watch. The owner trusted the shop with it, and the customer bought it from a shop that sells watches every day. One of them has to lose, and the law picks the owner, who was the one who chose the shop.\n\nA customer in a store has no way to know which watches in the case really belong to the store. So the sale stands. The owner does not lose the money, only the watch: the dealer who sold it has to pay. The rule needs a shop that sells such things, because only then does a buyer have reason to trust it.",
+          "followups": [
+            "What if the customer knew the watch was there for repair?",
+            "How is this different from theft?",
+            "What is a buyer in the ordinary course?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.entrusting.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai leaves a $1,200 bicycle for a tune-up at Cub Co., a shop that repairs bicycles and also sells used ones. By mistake a clerk sells it for $900 to Dana, who has no idea that it is Kai's.\n\n**Dana owns the bicycle.** Kai's claim is against Cub, for the bicycle's value.\n\nChange a fact and Kai gets it back:\n\n- Dana saw Kai's repair tag and bought it anyway, so Dana did not buy in good faith.\n- Cub only repairs bicycles and never sells them, so it had no power to pass on Kai's rights.",
+          "followups": [
+            "What if a thief had left the bicycle at Cub?",
+            "Does the low price of $900 matter?",
+            "What if Cub is bankrupt and cannot pay Kai?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.entrusting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Shopping would be nerve-racking if anyone could turn up later and claim what you bought. This rule lets people buy from a dealer's stock without investigating the history of every item.\n\nThe cost falls on owners. Leaving jewelry, a guitar, or a painting with a shop that also sells them means trusting its honesty, its record keeping, and its solvency. If the shop sells the item and goes under, the owner has a claim that may never be paid and no right to the thing itself. Choosing a repair-only shop, or one with good insurance, is worth a thought when the item cannot be replaced.",
+          "followups": [
+            "Does it matter why the goods were left with the merchant?",
+            "Can the owner recover from the customer?",
+            "Does the rule cover a gift from the dealer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.entrusting.card-plain": 1,
+        "reg-sales-article-of-the-ucc.entrusting.card-example": 1,
+        "reg-sales-article-of-the-ucc.entrusting.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.stolen-vs-voidable-title",
+      "hash": "05c9174e2bbf",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A thief took the goods; the owner never agreed to anything. So the thief has nothing to sell, and even the most honest buyer gets nothing.\n\nWith the bad check, the owner did agree to sell. They were cheated on the payment, and could undo the sale, but until they do, the crook really holds a kind of ownership. If an honest person pays for the goods in the meantime, it is too late to undo it. Of the two innocent people, the one who handed over the goods for a check was better placed to prevent the loss.",
+          "followups": [
+            "What if the buyer suspected something was wrong?",
+            "Does the price paid have to be fair?",
+            "How does entrusting compare with these two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley sells a camera to Alex for $1,500. Alex's check bounces, but Alex has already sold the camera to Morgan, who pays $1,300 in good faith. **Morgan keeps it.** Riley can sue Alex for the money.\n\nRiley's second camera is stolen. The thief sells it to Morgan, also for $1,300 and also in good faith. **Riley gets this one back**, and Morgan has to chase the thief.\n\nIf Alex had given the first camera to a friend instead of selling it, Riley could recover it, because the friend paid nothing.",
+          "followups": [
+            "What if Riley had reclaimed the camera before the resale?",
+            "What if a dealer had sold Morgan the stolen camera?",
+            "Can Morgan sue the thief for breach of warranty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The buyer of a stolen item loses both the item and the money, unless the thief can be found and can pay. Honesty and a fair price do not help, so a deal that looks too good deserves questions about where the goods came from.\n\nA seller who hands over goods for a personal check takes a different risk. If the check bounces and the goods have been resold, they are gone for good, and all that remains is a claim against someone who has already shown that they do not pay. Waiting for the check to clear, or asking for a cashier's check, avoids most of it.",
+          "followups": [
+            "Does the same rule apply to goods bought by fraud?",
+            "What does giving value mean?",
+            "Can a dealer pass good title to stolen goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-plain": 1,
+        "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-example": 1,
+        "reg-sales-article-of-the-ucc.stolen-vs-voidable-title.card-matters": 1
+      }
+    }
+  ]
+}

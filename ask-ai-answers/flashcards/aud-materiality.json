@@ -1,0 +1,1274 @@
+{
+  "chapter": "aud-materiality",
+  "cards": [
+    {
+      "question": "aud-materiality.materiality-definition",
+      "hash": "7eecbda80cf7",
+      "answers": [
+        {
+          "id": "aud-materiality.materiality-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you are buying a used car and the ad has two mistakes. It says the floor mats are gray when they are black. It also says 40,000 miles when the truth is 90,000. You would not care about the first. The second would change what you pay, or whether you buy at all.\n\nThat is the test. An error is material if there is a good chance that a sensible reader would judge the company differently once it was fixed. Errors are also taken together, because ten small ones can change the picture when no single one would.",
+          "followups": [
+            "Whose judgment counts as reasonable?",
+            "Can a small amount ever be material?",
+            "How does the auditor turn this into a number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.materiality-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is a private company with $6 million of pretax income. The auditor finds two kinds of errors.\n\nOne is a $700 phone bill recorded in the wrong month. Nobody lending to Koala would think twice about it.\n\nThe other is a pattern: 14 supplier bills of about $30,000 each were left out of December. Each is small, but together they come to 14 × $30,000 = **$420,000**, or 7% of pretax income. A lender deciding whether to renew Koala's loan would probably see the company differently, so in total they are material and need to be corrected.",
+          "followups": [
+            "What if management corrects only half of the bills?",
+            "What if the $700 bill were an illegal payment?",
+            "Which benchmark would the auditor use for Koala?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.materiality-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody could afford an audit that hunted down every wrong dollar, and no bank needs one. The definition lets the auditor spend its hours where a mistake would change a decision and say honestly that the rest does not matter.\n\nIt also decides what happens at the end. A material misstatement that management refuses to fix changes the auditor's opinion, while an immaterial one does not. If the auditor draws the line too high, a lender approves a loan it would have turned down, on statements that carry a clean report.",
+          "followups": [
+            "What happens to the opinion if management won't correct?",
+            "Who decides where the line is?",
+            "Are omissions judged the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.materiality-definition.card-plain": 1,
+        "aud-materiality.materiality-definition.card-example": 1,
+        "aud-materiality.materiality-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.materiality-definition-pcaob",
+      "hash": "e98072e84e0b",
+      "answers": [
+        {
+          "id": "aud-materiality.materiality-definition-pcaob.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture everything an investor already knows about a company as a painting. Adding one more dot of blue to the sky changes nothing. Painting a hole in the side of the boat changes the whole scene.\n\nA fact is material if there is a good chance that a sensible investor would say, \"that changes the picture.\" It does not have to change the final decision to buy or sell. It has to shift the overall view in a way that counts. The words were written for securities law, and that is why they speak of investors and not of users in general.",
+          "followups": [
+            "What does \"total mix\" include?",
+            "How does the AICPA's wording differ?",
+            "Would the two definitions ever give different answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.materiality-definition-pcaob.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a public company, reports that sales grew 2%. The auditor learns two things that the draft notes leave out.\n\nFirst, Polar has moved its head office to another floor of the same building. Investors would shrug.\n\nSecond, a customer that buys 35% of Polar's output has given notice that it will stop in June. Everything investors have read so far suggests slow, steady growth. This fact turns that picture around, so there is a substantial likelihood that a reasonable investor would find it important. The auditor treats leaving it out as material.",
+          "followups": [
+            "Does an omitted fact count as a misstatement?",
+            "What if newspapers had already reported the lost customer?",
+            "What percentage of sales would be too small?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.materiality-definition-pcaob.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors in a public company cannot call the controller with questions. They have what is published, and they price the shares on it. If a fact that would change that picture is missing, thousands of people trade at the wrong price on the same day.\n\nThe words also come from the law under which those investors can sue. An auditor who works with its own private idea of \"important\", say, only errors above 5% of income, may pass over a small fact that a court later calls material. The firm would then have to explain why it stayed silent.",
+          "followups": [
+            "Do percentages play any role for issuers?",
+            "Which PCAOB standard covers materiality?",
+            "What qualitative factors would investors care about?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.materiality-definition-pcaob.card-plain": 1,
+        "aud-materiality.materiality-definition-pcaob.card-example": 1,
+        "aud-materiality.materiality-definition-pcaob.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.materiality-users",
+      "hash": "a741eb90dfca",
+      "answers": [
+        {
+          "id": "aud-materiality.materiality-users.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cookbook writer does not write for a master chef or for someone who has never boiled water. The writer has in mind a normal home cook who can follow a recipe and will read all of it.\n\nAuditors picture a reader in the same way: someone who understands business and basic accounting, takes the time to read the statements, and is using them to make a decision. One particular person's special needs do not set the bar, and neither does a careless reader's confusion. The question is what would matter to people like that as a group.",
+          "followups": [
+            "Do management's views count at all?",
+            "What if one user has a special interest?",
+            "How do primary users affect the benchmark?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.materiality-users.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people read Cub Co.'s statements.\n\n- A bank officer compares debt with earnings before renewing a loan.\n- The owner's nephew skims the first page and does not know what depreciation is.\n- A former partner, in a lawsuit with Cub, wants every figure exact to the dollar.\n\nThe auditor sets materiality with readers like the **bank officer** in mind. A $900 error means nothing to that officer, though the former partner would make a great deal of it. An unclear covenant note is a real problem, even if the nephew would never have noticed.",
+          "followups": [
+            "Would materiality change if Cub went public?",
+            "Can the former partner ask for more detailed work?",
+            "What does \"reasonable diligence\" mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.materiality-users.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If each reader's own standard counted, no amount would ever be small enough, and the audit would never end. If the least careful reader set the bar, notes could be full of errors that such a reader would not catch.\n\nFixing on a sensible group gives the auditor something it can defend. It also keeps the wrong person from choosing. Management may say that a $300,000 error \"doesn't matter to us\", but management already knows the truth about the business. The lender does not, and it is the lender's decision that a wrong figure would spoil.",
+          "followups": [
+            "How does the auditor find out who the users are?",
+            "Do government financial statements have different users?",
+            "Can users' interests lower materiality for one item?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.materiality-users.card-plain": 1,
+        "aud-materiality.materiality-users.card-example": 1,
+        "aud-materiality.materiality-users.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.qualitative-factors",
+      "hash": "93f7e1b16247",
+      "answers": [
+        {
+          "id": "aud-materiality.qualitative-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a basketball game, two points in the first quarter hardly matter. The same two points with one second left decide who wins. The size did not change. What it did to the result did.\n\nSmall errors work like that near a line that people care about: between profit and loss, between keeping a promise to the bank and breaking it, between a bonus and none. And some errors matter for what they say about the people involved. A $5,000 bribe is tiny, but it tells you something about management that a $5,000 typing mistake does not.",
+          "followups": [
+            "Can an error below performance materiality be material?",
+            "Does intent matter for a small misstatement?",
+            "Which of the five is most serious?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.qualitative-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s auditor set overall materiality at $200,000. It finds two errors of $30,000 each.\n\n**Error A** puts $30,000 of rent under office supplies. Total expenses are right, and nobody's decision would change.\n\n**Error B** leaves out a $30,000 repair bill. Cub reported pretax income of $510,000, and its loan requires at least $500,000. Corrected, income is $510,000 - $30,000 = $480,000, and the covenant is broken.\n\nThey are the same size and far below $200,000. Error A can be passed over by its nature as well as its amount. **Error B is material**, because the bank would want to know.",
+          "followups": [
+            "What if the bank agreed to waive the covenant?",
+            "Would Error B matter if income were $900,000?",
+            "How does the auditor learn about covenants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.qualitative-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A pure numbers test can be gamed. A manager who knows that the auditor ignores anything under $200,000 can take $150,000 and use it exactly where it counts, to meet a forecast or earn a bonus, and expect to hear \"immaterial.\"\n\nLooking at what an error does closes that door. Without it, a bank would go on lending to a company that has already broken its loan terms, and shareholders would pay bonuses for a target that was missed. In both cases the auditor would have known the facts and let them pass.",
+          "followups": [
+            "How does management bias fit in here?",
+            "Do these factors change planning materiality?",
+            "What does the auditor do with a small illegal act?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.qualitative-factors.card-plain": 1,
+        "aud-materiality.qualitative-factors.card-example": 1,
+        "aud-materiality.qualitative-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.profit-to-loss",
+      "hash": "fbb2198f3eaa",
+      "answers": [
+        {
+          "id": "aud-materiality.profit-to-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company says that it made a little money. Fix this one error, and it lost a little money. Those are two different stories, and readers care which one is true.\n\nNext to $300,000, the error looks like nothing. But that yardstick was built to measure how big an error is, not what it does. Here it carries the company across the line between profit and loss. A lender or owner who reads \"profit\" and later hears \"loss\" would feel misled, and rightly so.",
+          "followups": [
+            "What if pretax income had been $2 million?",
+            "Should materiality have been set lower here?",
+            "What if management refuses to correct it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.profit-to-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the error with overall materiality.** $35,000 against $300,000 is about 12%, so by size alone it would not be material.\n2. **Correct the income figure.** Overstated revenue means overstated income: $20,000 - $35,000 = **-$15,000**, a pretax loss.\n3. **Ask what changed.** A reported profit became a loss. That is one of the qualitative factors, so the misstatement is **material** despite step 1.\n\nThe usual slip is to stop after step 1. The comparison with $300,000 is where the evaluation begins, and an error that passes it still has to be checked for its effect.",
+          "followups": [
+            "Which benchmark probably gave the $300,000?",
+            "What if the error were $15,000 instead?",
+            "Which other qualitative factors should be checked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.profit-to-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company this close to zero has every reason to land just above it. \"We are profitable\" keeps the credit line open, calms suppliers, and helps the owner sell. So an error that happens to produce a small profit deserves a second look, not a pass.\n\nIf the auditor waves it through because it is under $300,000, the statements will say the opposite of the truth on the one point that many readers check first. A supplier who ships on 60 days' credit to a \"profitable\" customer may find out too late.",
+          "followups": [
+            "Could this error point to fraud?",
+            "Is a small loss turned into a profit always material?",
+            "How are such misstatements reported to governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.profit-to-loss.card-plain": 1,
+        "aud-materiality.profit-to-loss.card-steps": 1,
+        "aud-materiality.profit-to-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.match-benchmark",
+      "hash": "9def13a1325f",
+      "answers": [
+        {
+          "id": "aud-materiality.match-benchmark.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You judge a runner by time and a weightlifter by weight. The right measure depends on what the person is trying to do.\n\nSo it is with a company. If it earns steady profits, people watch the profit. If the profit jumps around or barely exists, sales are a steadier picture of its size. A bank is mostly a pile of loans and investments, so its assets tell the story. A charity is not trying to make a profit at all; its supporters want to know what it spent and on what.",
+          "followups": [
+            "When would equity be the benchmark?",
+            "What percentage goes with each benchmark?",
+            "Can an auditor switch benchmarks from year to year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.match-benchmark.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. starts out selling scooters. In its first three years, pretax income is -$900,000, $50,000, and -$200,000, on revenue that grows from $20 million to $30 million. The auditor uses **total revenue**, since 5% of $50,000 would be a meaningless $2,500.\n\nBy Year 8, Koala earns between $4 million and $4.5 million every year, and its bank watches earnings closely. The auditor moves to **income before taxes**.\n\nThe company is the same one. What changed is which figure is steady and which one its readers rely on. The file should explain the change.",
+          "followups": [
+            "What would materiality be in Year 8 at 5%?",
+            "What if Year 9 earnings suddenly collapse?",
+            "Who are Koala's primary users?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.match-benchmark.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The benchmark is where every later number comes from, so a poor choice spreads. Use pretax income for a company that barely breaks even, and materiality is so small that the team tests almost everything and runs up a fee the client should not have to pay. Use total assets for a small, asset-heavy company whose lender watches earnings, and it may be so large that an error wiping out half the profit is called immaterial.\n\nIn the second case the lender is the one hurt, holding a clean report on earnings that were wrong by half.",
+          "followups": [
+            "Who picks the benchmark?",
+            "How does the auditor justify the choice in the file?",
+            "What is a normalized benchmark?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.match-benchmark.card-plain": 1,
+        "aud-materiality.match-benchmark.card-example": 1,
+        "aud-materiality.match-benchmark.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.benchmark-ranges",
+      "hash": "b311b70f106f",
+      "answers": [
+        {
+          "id": "aud-materiality.benchmark-ranges.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The percentages differ because the bases differ in size. A company may sell $100 million and keep $8 million as pretax profit. Take 5% of the profit and you get $400,000. Take 5% of the sales and you get $5 million, which is more than half the profit and far too loose.\n\nSo a big base gets a small percentage, and a small base gets a bigger one. Both aim at about the same place: an amount that people reading the statements would begin to care about. Firms worked these ranges out from practice. No rule sets them.",
+          "followups": [
+            "How does the auditor choose within a range?",
+            "What range applies to a not-for-profit's expenses?",
+            "Can an auditor go outside these ranges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.benchmark-ranges.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gives its auditor three possible starting points:\n\n| Benchmark | Amount | Range | Result |\n|---|---:|---|---|\n| Income before taxes | $8 million | 5% to 10% | $400,000 to $800,000 |\n| Revenue | $100 million | 0.5% to 1% | $500,000 to $1 million |\n| Equity | $40 million | 1% to 2% | $400,000 to $800,000 |\n\nThe three land close together. Grizzly's earnings are steady and its lenders watch them, so the auditor uses pretax income. This is its first audit of Grizzly, so it chooses the low end: $8,000,000 × 5% = **$400,000**.",
+          "followups": [
+            "Would a repeat audit justify a higher percentage?",
+            "What if pretax income fell to $1 million?",
+            "Must the auditor compute all three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.benchmark-ranges.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Applying the right percentage to the wrong base is an easy mistake with a large effect. Put the 5% meant for profit onto revenue, and materiality comes out ten times too high. The team then tests a handful of items and calls a serious error \"small.\"\n\nThe ranges are a sanity check for just that. They also keep two teams in one firm from treating similar clients very differently. But they are a place to start, and a lender is badly served by an auditor who picks 10% because the table allows it, when this client's thin margins call for 5%.",
+          "followups": [
+            "Why are the ranges not in the standards?",
+            "When would the low end of a range fit?",
+            "How do qualitative factors work with these amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.benchmark-ranges.card-plain": 1,
+        "aud-materiality.benchmark-ranges.card-example": 1,
+        "aud-materiality.benchmark-ranges.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.percentages-not-prescribed",
+      "hash": "c999eb8b8030",
+      "answers": [
+        {
+          "id": "aud-materiality.percentages-not-prescribed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Doctors have typical doses, but no law says that every patient gets 200 milligrams. The doctor looks at the patient and decides, and has to be able to say why.\n\nMateriality is like that. Firms have learned what usually works and written it into their manuals, so you will see the same percentages again and again. The auditing standards themselves give no number. They ask the auditor to think about who will read these statements and what would matter to them, and then to stand behind the answer.",
+          "followups": [
+            "What factors guide the auditor's choice?",
+            "What must the file say about the percentage?",
+            "Do PCAOB standards give a percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.percentages-not-prescribed.card-example.v1",
+          "preset": "card-example",
+          "text": "Two firms are asked to audit Panda Industries, with pretax income of $5 million.\n\nFirm A uses 5%, or $250,000, because Panda has a new loan with tight covenants. Firm B uses 8%, or $400,000, because it sees stable earnings and few users beyond the family that owns Panda. Neither has broken a rule. Each has to show that its reasons fit the facts, and the new loan makes Firm A's case the stronger one.\n\nWhat no firm could defend is choosing 8% because the higher number means fewer tests and Panda complained about last year's fee.",
+          "followups": [
+            "Could a reviewer reject Firm B's judgment?",
+            "Would 12% ever be acceptable?",
+            "How does a covenant affect materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.percentages-not-prescribed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fixed percentage would be simple, and it would often be wrong. Five percent of income means one thing for a steady manufacturer and quite another for a company that made $3,000 this year. It would also tell a dishonest client exactly how much it can hide.\n\nThe price of that freedom is having to explain. An auditor who writes \"5%, per firm policy\" and nothing else has skipped the judgment that the standards ask for. If a lender later loses money on an error just under that line, the firm has no reason on file for why the line was there.",
+          "followups": [
+            "Is firm policy enough support for a percentage?",
+            "Who reviews the materiality judgment?",
+            "Can the amount change after planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.percentages-not-prescribed.card-plain": 1,
+        "aud-materiality.percentages-not-prescribed.card-example": 1,
+        "aud-materiality.percentages-not-prescribed.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.volatile-earnings-computation",
+      "hash": "84c19baabc48",
+      "answers": [
+        {
+          "id": "aud-materiality.volatile-earnings-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This company sells $60 million a year and happened to end up with almost nothing left over. Last year the profit may have been large, and next year there may be a loss. Measuring errors against that one odd figure is like setting your whole budget by the coins in your pocket today.\n\nIts sales tell you much more about how big the business is, and they do not swing wildly. So sales make the better measuring stick, with a much smaller percentage, because the base is so much larger.",
+          "followups": [
+            "Could average income be used instead?",
+            "What if revenue were volatile too?",
+            "Is a $50,000 error still a concern here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.volatile-earnings-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Try pretax income.** $40,000 × 5% = $2,000. In a company with $60 million of sales, that would make almost every small slip \"material\".\n2. **Ask whether the base is steady.** It swings every year and is now close to zero, so it is a poor guide to what users care about.\n3. **Apply the percentage to revenue.** $60,000,000 × 0.5% = $60,000,000 × 0.005 = **$300,000**.\n\nWatch the decimal: 0.5% is 0.005, and using 0.05 would give $3,000,000. And $300,000 is not the last word. With income of only $40,000, an error of $45,000 would turn the profit into a loss, so it could still be material by its nature.",
+          "followups": [
+            "What would performance materiality be at 70%?",
+            "When would 1% of revenue be the better choice?",
+            "How often should the benchmark be reconsidered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.volatile-earnings-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A $2,000 threshold might look like the careful choice. In practice it swamps the team: every freight bill becomes an issue, hundreds of hours go to trivia, and the big contracts get the same shallow look as the postage. The client pays more for a worse audit.\n\nNext year, if earnings bounce back to $5 million, the same method would jump to $250,000, though the business hardly changed. A measuring stick that moves 125 times over in a year tells a lender nothing about how closely the accounts were examined.",
+          "followups": [
+            "What makes earnings volatile?",
+            "Is lower materiality always safer?",
+            "Which clients usually use revenue as a benchmark?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.volatile-earnings-computation.card-plain": 1,
+        "aud-materiality.volatile-earnings-computation.card-steps": 1,
+        "aud-materiality.volatile-earnings-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.overall-materiality-nfp",
+      "hash": "a081ab9139f7",
+      "answers": [
+        {
+          "id": "aud-materiality.overall-materiality-nfp.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A charity is not trying to make a profit, so \"how much did it earn?\" is the wrong question to size it by. People who give money want to know what the charity did with it. What it spent over the year is the best measure of how much it did.\n\nThe other two figures can mislead. Income may jump in a year with one big gift. Assets may include a building or an endowment that has little to do with the year's work. Spending is usually steadier and closer to what donors care about.",
+          "followups": [
+            "Do governments use the same benchmark?",
+            "What percentage range is typical for expenses?",
+            "When might total assets suit a not-for-profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.overall-materiality-nfp.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the base.** For a not-for-profit the usual benchmark is total expenses, so use $8,000,000 and leave the other two figures aside.\n2. **Turn the percentage into a decimal.** 0.5% = 0.005.\n3. **Multiply.** $8,000,000 × 0.005 = **$40,000**.\n\nThe other figures are there to tempt you. Revenue would give $9,000,000 × 0.005 = $45,000, and assets $20,000,000 × 0.005 = $100,000. Revenue is the likeliest wrong pick, because it is the benchmark for a business with unsteady earnings. A not-for-profit goes by what it spends.",
+          "followups": [
+            "What would the answer be at 1%?",
+            "What would performance materiality be at 75%?",
+            "Who are a not-for-profit's primary users?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.overall-materiality-nfp.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Donors and grant makers decide whether to give again by looking at where the money went. If the auditor sized materiality from this charity's $20 million of assets, the line would be $100,000, and a $90,000 program expense that never took place could be passed over as small. At $40,000 it cannot.\n\nFor a charity, trust is the whole business. One misused grant that the audit should have caught can end the giving, and then the people who lose most are the ones the charity was set up to help.",
+          "followups": [
+            "Could one grant need its own lower materiality?",
+            "What if a huge gift arrives this year?",
+            "Do qualitative factors matter for a not-for-profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.overall-materiality-nfp.card-plain": 1,
+        "aud-materiality.overall-materiality-nfp.card-steps": 1,
+        "aud-materiality.overall-materiality-nfp.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.particular-items",
+      "hash": "95e73df073f6",
+      "answers": [
+        {
+          "id": "aud-materiality.particular-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You might not notice $20 missing from the household budget for the month. You would notice $20 missing from your child's birthday envelope. The amount is the same, and people simply care more about some things.\n\nFinancial statements have such spots. Readers will forgive a modest error in utilities. They want to know precisely what the boss is paid and what the company buys from the boss's brother. For those items, the auditor draws the line lower and tests to an even finer level, so that small errors do not slip past.",
+          "followups": [
+            "Which other items might need a lower level?",
+            "Does the lower level replace overall materiality?",
+            "Do PCAOB standards have the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.particular-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has 40 shareholders, most of them relatives of the founder. Overall materiality is $800,000. Executive pay has been a sore subject at every annual meeting, so the auditor sets a level of **$50,000** for the pay disclosure and a performance materiality of $35,000 for it.\n\nReading employment contracts, the auditor finds a $70,000 housing allowance for the president that the note leaves out. Against $800,000 it is under 9%. Against $50,000 it is material, and the auditor asks management to add it.\n\nFor office rent, a $70,000 error would still be judged against $800,000.",
+          "followups": [
+            "What if the omitted allowance were $30,000?",
+            "Why is performance materiality lower still?",
+            "Must the auditor document the $50,000 level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.particular-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Self-dealing usually comes in small amounts. An officer who steers $60,000 a year to a relative's company will never trouble a $500,000 threshold, and yet that is precisely the fact owners would want to hear.\n\nWith one line for everything, the auditor would test these items lightly and shrug at what it found. Setting a lower one in advance changes the work itself: more contracts read, more questions asked. Otherwise the shareholders learn about the arrangement from a lawsuit, and the auditor admits that it saw the payment and called it immaterial.",
+          "followups": [
+            "How does the auditor identify related parties?",
+            "What makes users care about an item?",
+            "Is a level for particular items always required?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.particular-items.card-plain": 1,
+        "aud-materiality.particular-items.card-example": 1,
+        "aud-materiality.particular-items.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.related-party-level-applied",
+      "hash": "ba9a05b58647",
+      "answers": [
+        {
+          "id": "aud-materiality.related-party-level-applied.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two measuring sticks here, a long one for the statements in general and a short one for deals with insiders. This purchase is a deal with an insider, so the short one applies, and $60,000 is longer than that.\n\nWhy have a short stick at all? Because when the CFO's own company is the seller, readers do not ask only \"how much?\" They ask whether the price was fair and why nobody told them. A modest amount kept quiet can bother them more than a large amount spent on steel.",
+          "followups": [
+            "Does it matter if the price was fair?",
+            "What if the purchase had been disclosed?",
+            "What if it had been $35,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.related-party-level-applied.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s overall materiality is $900,000, and the auditor set $75,000 for related party transactions. It finds two that the notes leave out.\n\n1. **Rent of $110,000** paid to a building owned by the president. That is above $75,000, so leaving it out is material, and management must add it.\n2. **A $20,000 loan** to the president's brother. That is below $75,000, so it is not material by amount. The auditor still accumulates it, and it asks why it was left out, since hiding a loan to a relative says something about management.\n\nTogether, the two make the auditor look for a third.",
+          "followups": [
+            "Would the two be added together?",
+            "What if management refuses to disclose the rent?",
+            "What procedures find undisclosed related parties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.related-party-level-applied.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Judged by the general line, this purchase is 12% of materiality, and an auditor in a hurry would cross it off. The CFO, who prepares the statements, is also the person who gained from the deal and the one who left it out. That combination is what owners are most entitled to know about.\n\nCrossing it off tells the CFO that small arrangements are safe. Next year there may be five of them. The shareholders end up paying above-market prices to their own executive, with an audit report that raised no concern.",
+          "followups": [
+            "Does this finding affect the fraud risk assessment?",
+            "What must a related party note disclose?",
+            "Who at the client should be told?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.related-party-level-applied.card-plain": 1,
+        "aud-materiality.related-party-level-applied.card-example": 1,
+        "aud-materiality.related-party-level-applied.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.annualized-benchmark",
+      "hash": "bbd99d7f63d4",
+      "answers": [
+        {
+          "id": "aud-materiality.annualized-benchmark.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor will give an opinion on a whole year, but it has to plan before the year is over. Only eight months of profit are known. Measuring a 12-month job with an eight-month stick would make the stick too short.\n\nSo the auditor stretches it: if the company earns about the same each month, 12 months will bring in half as much again as eight. That works only because business is steady through the year. A toy store in August could not be stretched this way, since most of its profit is still to come.",
+          "followups": [
+            "What would the auditor do for a seasonal business?",
+            "What if actual results turn out differently?",
+            "Could the budget be used instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.annualized-benchmark.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find a typical month.** Eight months earned $1,600,000: $1,600,000 ÷ 8 = $200,000 a month.\n2. **Stretch it to a year.** The business is not seasonal, so the other four months should look the same: $200,000 × 12 = $2,400,000.\n3. **Apply the percentage.** $2,400,000 × 5% = **$120,000**.\n\nThe slip is to skip step 2: $1,600,000 × 5% = $80,000. That is one third too low, because it measures a full year's statements against two thirds of a year's income. A quick check is that the annual figure must be larger than the eight-month one.",
+          "followups": [
+            "What would performance materiality be at 60%?",
+            "What if there were a one-time gain in March?",
+            "When would planning materiality be revised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.annualized-benchmark.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Planning on $80,000 instead of $120,000 means larger samples and more hours than the audit needs, and the client is billed for them. Then, when the full-year profit comes in, the amount has to be changed in the middle of the work.\n\nThe opposite mistake is more dangerous. Multiply the good months of a seasonal business by 12, and the estimate is far too high. Materiality is set too loosely, samples are too small, and by the time the real figure is known in February, the team has already finished testing that it now has to extend.",
+          "followups": [
+            "How can prior years check an annualized figure?",
+            "What if results drop in the last quarter?",
+            "Which other data can planning materiality rest on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.annualized-benchmark.card-plain": 1,
+        "aud-materiality.annualized-benchmark.card-steps": 1,
+        "aud-materiality.annualized-benchmark.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.normalized-benchmark",
+      "hash": "ce442fdfde7c",
+      "answers": [
+        {
+          "id": "aud-materiality.normalized-benchmark.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If someone who normally weighs 160 pounds steps on the scale while carrying a 60-pound suitcase, you do not start planning meals for a 220-pound person. You take the suitcase off first.\n\nA one-time loss is the suitcase. The business is the same size as before, its customers are still there, and next year will probably look normal. If the auditor used this year's nearly empty profit, it would be measuring the accident and not the company. So it looks at what the company usually earns, because that is what readers have in mind too.",
+          "followups": [
+            "What counts as a one-time item?",
+            "Would revenue work as a benchmark instead?",
+            "Does normalizing work for unusual gains too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.normalized-benchmark.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. earns about $5 million before taxes each year. In Year 4 a flood causes an uninsured loss of $4.6 million, and pretax income is $400,000.\n\nUsing Year 4 as it stands: $400,000 × 5% = $20,000.\n\nLeaving out the flood: ($400,000 + $4,600,000) × 5% = $5,000,000 × 5% = **$250,000**.\n\nThe auditor uses $250,000, because lenders look past the flood to what Koala normally earns. The flood loss itself still gets close attention: it is large, unusual, and easy to pad with costs that have nothing to do with the water.",
+          "followups": [
+            "What if losses like this happened every year?",
+            "Could the auditor average several years instead?",
+            "What must the file say about this choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.normalized-benchmark.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the adjustment, one bad event changes the audit of everything else. A company that normally earns millions would suddenly be tested for errors of a few thousand dollars, at the moment when it is least able to pay for the extra work.\n\nThere is a danger the other way too. Managers like to call bad results \"one-time\", and an auditor who agrees too easily will measure errors against profits the company no longer earns. If the losses keep coming back, materiality is too high, and investors holding a shrinking business get an audit designed for a healthy one.",
+          "followups": [
+            "How does the auditor test a \"one-time\" claim?",
+            "Which years should an average include?",
+            "Does a normalized benchmark affect performance materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.normalized-benchmark.card-plain": 1,
+        "aud-materiality.normalized-benchmark.card-example": 1,
+        "aud-materiality.normalized-benchmark.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.performance-materiality-purpose",
+      "hash": "cbf54048700f",
+      "answers": [
+        {
+          "id": "aud-materiality.performance-materiality-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a bridge that can hold 10 tons. You would not post a sign that says \"limit: 10 tons\", because a scale may be a little off and two trucks may cross at once. You post 7 tons and keep the rest as a margin.\n\nMateriality is what the bridge can bear, and performance materiality is the sign. The auditor knows that testing never catches everything. By hunting for errors at a smaller size than the one that would do harm, it leaves room for the ones it does not find.",
+          "followups": [
+            "How large should the cushion be?",
+            "What is the difference between uncorrected and undetected?",
+            "Can there be more than one performance materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.performance-materiality-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s overall materiality is $100,000. Its books contain three separate errors, each overstating income by $80,000.\n\nIf the tests are designed to catch only errors of $100,000 or more, all three could get by. Together they come to 3 × $80,000 = **$240,000**, more than twice what users could accept, and the auditor would give a clean opinion.\n\nNow set performance materiality at $60,000. Tests designed for that size use more items and look closer, so each $80,000 error has a good chance of being found. Even if one is missed, the total stays under $100,000.",
+          "followups": [
+            "What happens to errors under $60,000?",
+            "How does this change sample sizes?",
+            "Is performance materiality used to judge the errors found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.performance-materiality-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An audit with no margin works only if every test is perfect, and none is. The auditor looks at samples, people make mistakes, and some errors sit where nobody looked.\n\nSkipping the cushion does not show up in any single workpaper. Each area looks fine, since nothing in it exceeds the limit. The harm is in the sum: four accounts, each off by a bit less than the limit in the same direction, and a lender reads a profit that was never there. The auditor's file would show no error at all, only a plan that could not have found it.",
+          "followups": [
+            "Who decides the size of the cushion?",
+            "What makes undetected errors more likely?",
+            "How does this relate to tolerable misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.performance-materiality-purpose.card-plain": 1,
+        "aud-materiality.performance-materiality-purpose.card-example": 1,
+        "aud-materiality.performance-materiality-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.lower-performance-materiality",
+      "hash": "4cf244087339",
+      "answers": [
+        {
+          "id": "aud-materiality.lower-performance-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You drive slower on a road where you have skidded before, in weather that looks bad, or in a town you do not know. In each case something tells you that trouble is more likely, so you leave yourself more room.\n\nThese three conditions are the auditor's version. Errors turned up before, errors are likely again, or the auditor does not know the company well enough to be sure where they might be. All mean that more could slip past, so the auditor looks for smaller errors and keeps a wider margin.",
+          "followups": [
+            "How far down can performance materiality go?",
+            "Does overall materiality change as well?",
+            "What would raise performance materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.lower-performance-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm audits Cub Co. for the first time. Overall materiality is $600,000. The firm knows little about Cub, and the bookkeeper has just left, so it sets performance materiality at 50%: $600,000 × 50% = **$300,000**.\n\nThree years later, the firm knows the business well and has found only two small errors in three audits. It now uses 75%: $600,000 × 75% = $450,000.\n\nIn Year 5, Cub changes its accounting system, and errors from the switch are likely. The firm goes back down to 55%, or $330,000. Overall materiality was the same throughout.",
+          "followups": [
+            "How do sample sizes differ between those years?",
+            "Is 75% ever right for a first-year audit?",
+            "What should the file say about each change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.lower-performance-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving the percentage where it was last year ignores what last year taught. If the prior audit found nine errors and the auditor plans the same amount of testing with the same margin, it is betting that the client has fixed everything.\n\nWhen it has not, the extra errors use up the cushion without anyone knowing. The total drifts past what a lender could accept, and the report still says that the statements are fairly presented. A lower amount costs some extra hours. A wrong opinion on a loan of several million costs far more.",
+          "followups": [
+            "Does a weak control system lower it too?",
+            "How does the auditor estimate expected misstatements?",
+            "Can different accounts have different amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.lower-performance-materiality.card-plain": 1,
+        "aud-materiality.lower-performance-materiality.card-example": 1,
+        "aud-materiality.lower-performance-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.performance-materiality-computation",
+      "hash": "e8e7aa6f3012",
+      "answers": [
+        {
+          "id": "aud-materiality.performance-materiality-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor can leave a thin margin or a thick one. Last year's audit turned up many errors, so there are probably more this year, including some that no test will catch. That calls for the thick margin.\n\nA thick margin means aiming at smaller errors, and that is why the **lower** percentage is the more careful one. It feels backward at first: the smaller number leads to the bigger audit, because catching a $200,000 error takes more digging than catching a $300,000 one.",
+          "followups": [
+            "What would justify using 75%?",
+            "Could the auditor choose something in between?",
+            "Does last year's result change overall materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.performance-materiality-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide which end fits.** Many errors last year means that more are likely this year, so the auditor wants more room for ones it misses. That points to the **low end, 50%**.\n2. **Compute the amount.** $400,000 × 50% = **$200,000**.\n3. **Check the cushion.** $400,000 - $200,000 = $200,000 is left for undetected misstatements. At 75%, performance materiality would be $300,000 and the cushion only $100,000.\n\nThe slip is to pair \"more errors\" with the higher percentage. A higher performance materiality means less testing and a thinner cushion, the opposite of what a troubled client needs.",
+          "followups": [
+            "What if this were a first-year audit too?",
+            "Would tolerable misstatement also be $200,000?",
+            "What if overall materiality later drops to $300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.performance-materiality-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Get the direction wrong here, and the client with the worst records gets the lightest audit. At $300,000, samples are smaller, and a $250,000 error in inventory might never be looked for, though last year's file says plainly that such errors happen.\n\nA bank reading the clean report has no idea that the margin was thin. The partner does, or should, because the choice and the reason for it are written down. \"Many misstatements last year, so we used 75%\" is a sentence that no firm would want to defend.",
+          "followups": [
+            "How does this affect the size of samples?",
+            "Who reviews the choice of percentage?",
+            "Can performance materiality be revised midway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.performance-materiality-computation.card-plain": 1,
+        "aud-materiality.performance-materiality-computation.card-steps": 1,
+        "aud-materiality.performance-materiality-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.plan-vs-evaluate",
+      "hash": "c9b54fb1a34a",
+      "answers": [
+        {
+          "id": "aud-materiality.plan-vs-evaluate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fisherman who must not let any big fish escape uses a net with small holes. That is planning: the holes are smaller than the fish that matter, to be safe. At the end of the day, whether enough got away to matter is a separate question, and it is judged by the size that counts, not by the holes.\n\nPerformance materiality is the net. Overall materiality is the size that counts. The first decides how hard to look. The second decides whether what is still wrong would change a reader's mind.",
+          "followups": [
+            "What if uncorrected errors land between the two?",
+            "Is the evaluation purely about numbers?",
+            "When does tolerable misstatement come in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.plan-vs-evaluate.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., overall materiality is $300,000 and performance materiality is $200,000. The auditor sizes its samples using the $200,000.\n\nAt the end, management has declined to correct errors that overstate income by $230,000 in total. That is above $200,000, but that is not the test. Compared with **$300,000**, the total is not material by amount.\n\nThe auditor does not stop there. It asks whether any error matters by its nature, and it notes that only $70,000 of room is left for errors it did not find. It may do more work before signing, or press management to correct some.",
+          "followups": [
+            "What if the total were $320,000?",
+            "Why would management refuse to correct errors?",
+            "Are clearly trivial errors in the $230,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.plan-vs-evaluate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Swap the two and both halves of the audit go wrong. Plan with the larger figure, and the tests are too coarse to find the errors that add up. Judge with the smaller one, and the auditor could qualify its opinion over errors that no reader would care about, costing a sound company its loan.\n\nThe two amounts also keep the auditor honest at the end, when time is short and the client is pressing. What was good enough for planning cannot be stretched into a new limit for what is acceptable.",
+          "followups": [
+            "Does the auditor use both for an issuer?",
+            "What are uncorrected misstatements?",
+            "Can overall materiality change before the evaluation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.plan-vs-evaluate.card-plain": 1,
+        "aud-materiality.plan-vs-evaluate.card-example": 1,
+        "aud-materiality.plan-vs-evaluate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.tolerable-misstatement",
+      "hash": "906683fc1602",
+      "answers": [
+        {
+          "id": "aud-materiality.tolerable-misstatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An auditor who checks 60 customer balances out of 2,000 will not learn the exact error in the other 1,940. It can only estimate. So before looking, it decides how much error in the whole group it could live with.\n\nThat number is tolerable misstatement. If the estimate comes out well under it, the balance is good enough. If it comes close or goes over, the group may be wrong by too much. It takes performance materiality, which covers the audit in general, and puts it to work on one particular sample.",
+          "followups": [
+            "Why might it be set below performance materiality?",
+            "How does it affect the sample size?",
+            "What is a projected misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.tolerable-misstatement.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., a private company, performance materiality is $150,000. The auditor samples inventory costs and, because the costing system is new, sets tolerable misstatement for this test at $120,000.\n\nThe errors in the sample, projected to all of the inventory, come to **$130,000**. That is above $120,000, so the auditor cannot conclude that inventory is fairly stated. It tests more items and asks Kodiak to look into the cause.\n\nHad the projection been $25,000, the auditor would have accepted the balance and carried the error forward to its list for the final evaluation.",
+          "followups": [
+            "What if the projection were $115,000?",
+            "Why not compare only the errors actually found?",
+            "What happens if Kodiak corrects the errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.tolerable-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sample needs a finish line set before the race. If the auditor waits to see the result and then asks \"is this much all right?\", it is tempting to say yes, with the client waiting and the deadline near.\n\nThe amount also sets how much work is done. Put it too high and a small sample seems enough, one that would probably miss a $100,000 overstatement of inventory. A bank that lends against that inventory is then relying on a test that was never sensitive enough to protect it.",
+          "followups": [
+            "Does a lower amount mean a larger sample?",
+            "How does the PCAOB use this term?",
+            "Does each sample get its own amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.tolerable-misstatement.card-plain": 1,
+        "aud-materiality.tolerable-misstatement.card-example": 1,
+        "aud-materiality.tolerable-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.issuer-terminology",
+      "hash": "50b42a84cc6b",
+      "answers": [
+        {
+          "id": "aud-materiality.issuer-terminology.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two rulebooks use different words for the same safety margin, much as one person says \"elevator\" and another says \"lift.\"\n\nIn both, the auditor picks an amount smaller than the one that would mislead readers and tests down to that size, so that errors it misses do not pile up. For a private company the AICPA calls it performance materiality. For a public company the PCAOB calls it tolerable misstatement and sets it account by account. The confusing part is that the AICPA uses \"tolerable misstatement\" too, for something narrower: one sample.",
+          "followups": [
+            "What does tolerable misstatement mean for a nonissuer?",
+            "Can the amount differ from account to account?",
+            "Which PCAOB standard covers this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.issuer-terminology.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. Its auditor sets materiality for the statements as a whole at $5 million, and then:\n\n- **Receivables:** tolerable misstatement of $3.5 million. Past audits found little.\n- **Inventory:** tolerable misstatement of $2.5 million. Counts at two warehouses went badly last year.\n\nThe lower figure for inventory leads to more counting and larger samples there.\n\nIf Polar were private, the auditor could make the very same choices and write \"performance materiality\" in the file. Only the label and the standard it cites would change.",
+          "followups": [
+            "Could tolerable misstatement equal $5 million?",
+            "Do issuers have lower levels for particular items too?",
+            "How are Polar's uncorrected errors evaluated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.issuer-terminology.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Teams that audit both kinds of company can trip over this. A senior who has always worked on private clients reads \"tolerable misstatement\" in a public company's file, thinks that it is about one sample, and assumes that somebody else has set the general margin. If nobody has, accounts are tested against overall materiality and the cushion is gone.\n\nInvestors in public companies depend on that cushion more than most, because they rarely have any other way to check. Getting the word right is how the team knows that the job was done.",
+          "followups": [
+            "What other terms differ for issuers?",
+            "Is the definition of materiality the same?",
+            "Does the PCAOB prescribe percentages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.issuer-terminology.card-plain": 1,
+        "aud-materiality.issuer-terminology.card-example": 1,
+        "aud-materiality.issuer-terminology.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.ranking-materiality-amounts",
+      "hash": "7c97a65d1a70",
+      "answers": [
+        {
+          "id": "aud-materiality.ranking-materiality-amounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine three sieves stacked up, coarse at the top and very fine at the bottom.\n\nThe coarse one asks: would this change a reader's mind? The middle one is what the auditor searches with, finer so that small things do not slip through and add up. The finest catches nearly everything, and only what falls through it is dust, not worth writing down even in a heap.\n\nThe order has to be this way around. A search net coarser than the size that matters would be useless, and dust has to be much smaller than what you are searching for.",
+          "followups": [
+            "Where does materiality for a particular item rank?",
+            "When is tolerable misstatement below performance materiality?",
+            "How small should clearly trivial be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.ranking-materiality-amounts.card-example.v1",
+          "preset": "card-example",
+          "text": "For Panda Industries, a private company, the auditor sets overall materiality at $500,000, performance materiality at $350,000, tolerable misstatement for the receivables sample at $300,000, and clearly trivial at $20,000.\n\nThree findings show what each does:\n\n- A $3,000 pricing slip is under $20,000, so it is not carried forward.\n- A $90,000 unrecorded bill goes on the list of misstatements, though it is well under the other amounts.\n- At the end, uncorrected items on the list total $410,000. That is compared with $500,000, and it is close enough to make the auditor careful.",
+          "followups": [
+            "What might the auditor do about the $410,000?",
+            "What if there were 200 pricing slips?",
+            "Which amount sets the size of samples?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.ranking-materiality-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each amount answers its own question: how much is too much, how hard should we look, what can we ignore? Mix up the order and the answers stop making sense. If clearly trivial crept up near performance materiality, the auditor would be throwing away errors of $200,000 without adding them up, and four of them could sink the statements unseen.\n\nManagement would like that, since fewer errors on the list means fewer corrections. The people who pay for it are the investors, who are told that all known errors were considered.",
+          "followups": [
+            "Who decides what is clearly trivial?",
+            "Do all these amounts move when materiality changes?",
+            "Which of these amounts must be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.ranking-materiality-amounts.card-plain": 1,
+        "aud-materiality.ranking-materiality-amounts.card-example": 1,
+        "aud-materiality.ranking-materiality-amounts.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.clearly-trivial",
+      "hash": "e0500606b70a",
+      "answers": [
+        {
+          "id": "aud-materiality.clearly-trivial.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A crumb on the kitchen floor is trivial. A thousand crumbs are still just a quick sweep. A dripping tap is different: one drip is nothing, but you would not ignore it, because drips add up to a flooded floor.\n\n\"Immaterial\" can describe the drip: on its own it changes nobody's mind. \"Clearly trivial\" is only for the crumbs, amounts so small that even a pile of them would not count. So the auditor keeps a list of every drip and ignores only the crumbs.",
+          "followups": [
+            "What does it mean to accumulate misstatements?",
+            "What if it is unclear whether something is trivial?",
+            "Is the clearly trivial amount documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.clearly-trivial.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s overall materiality is $400,000. The auditor decides that anything under $15,000 is clearly trivial.\n\nIt finds a $2,000 error in postage and lets it go. It also finds five errors of about $90,000 each. Each is immaterial by itself, at less than a quarter of materiality. But none is trivial, so all five go on the list: 5 × $90,000 = **$450,000**.\n\nIn total they are material. Had the auditor treated \"immaterial\" and \"trivial\" as the same thing, it would have dropped all five, one at a time, and never seen the sum.",
+          "followups": [
+            "What if some errors offset the others?",
+            "Must management be asked to correct all five?",
+            "Could a $2,000 error ever need attention?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.clearly-trivial.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Errors are nearly always found one at a time, by different people, weeks apart. Each person can honestly say \"that's too small to matter.\" Unless someone writes them all down, nobody notices that eleven of them overstate profit by more than the limit.\n\nSetting the cutoff too high has the same result, with paperwork to excuse it. The statements go to the bank with a clean opinion, and the auditor's own team had found every piece of the error that misled it.",
+          "followups": [
+            "How do uncorrected errors get evaluated at the end?",
+            "Are uncorrected errors reported to those in charge?",
+            "How does the auditor pick the cutoff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.clearly-trivial.card-plain": 1,
+        "aud-materiality.clearly-trivial.card-example": 1,
+        "aud-materiality.clearly-trivial.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.integrated-audit-materiality",
+      "hash": "89066db94e61",
+      "answers": [
+        {
+          "id": "aud-materiality.integrated-audit-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A smoke alarm exists to warn you of a fire that could hurt you. To judge whether the alarm is good enough, you ask about the same fires you would worry about without it. It would make no sense to have one idea of \"dangerous\" for fires and another for alarms.\n\nControls are the alarm, and wrong numbers are the fire. The auditor gives two opinions, one on the numbers and one on the controls that protect them. Since the controls are there to stop errors that matter, the same amount decides what matters for both.",
+          "followups": [
+            "What is a significant account?",
+            "When is a deficiency a material weakness?",
+            "Are the same accounts significant in both audits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.integrated-audit-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company with materiality of $3 million for both opinions.\n\nNobody reviews its customer rebate calculations. The auditor tests this year's rebates and finds no error. But rebates run to $40 million, and a wrong rate could easily misstate them by $4 million without anyone noticing.\n\nSince $4 million is above $3 million and such an error is reasonably possible, the missing review is a **material weakness**. The opinion on controls is adverse, though the opinion on the statements can still be clean, because the numbers turned out to be right.",
+          "followups": [
+            "How can the two opinions differ?",
+            "What if the likely error were only $500,000?",
+            "Does a missing control affect the statement audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.integrated-audit-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two yardsticks would let a problem fall between them. With a looser one for controls, the auditor could say that controls are effective while knowing that they would let through an error big enough to mislead the readers of the statements. Investors would get two reports that contradict each other.\n\nA tighter one would be wasteful: the company would pay to have controls tested over accounts that could never hurt anyone. With one amount, the work also counts twice, since the accounts that need testing are the same for both opinions.",
+          "followups": [
+            "Which PCAOB standard requires the same materiality?",
+            "Does performance materiality exist in an integrated audit?",
+            "What if materiality is revised midway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.integrated-audit-materiality.card-plain": 1,
+        "aud-materiality.integrated-audit-materiality.card-example": 1,
+        "aud-materiality.integrated-audit-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.when-to-revise",
+      "hash": "d10a964ca6e9",
+      "answers": [
+        {
+          "id": "aud-materiality.when-to-revise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You plan a dinner for 20 and buy food for 20. On the day, only eight say they are coming. You would not cook for 20 just because that was the plan.\n\nMateriality is set early, from estimates. If you learn something later that would have made you pick a different number on day one, you change it on the day you learn it. The test is a simple look back: \"Had I known this at the start, would I have chosen the same amount?\" If the honest answer is no, the old amount has to go.",
+          "followups": [
+            "Can materiality be revised upward?",
+            "What kinds of news lead to a revision?",
+            "What else changes when materiality does?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.when-to-revise.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries expected pretax income of $10 million, and the auditor set materiality at 5%, or $500,000.\n\nIn November, Panda sells its largest division. Expected income drops to $7 million. Had the auditor known that in September, it would have used $7,000,000 × 5% = **$350,000**, so it revises.\n\nIn the same month Panda also replaces its delivery trucks for $600,000. That is news, but it would not have changed the starting amount, since expected income barely moves. No revision is needed for it.",
+          "followups": [
+            "What if income had risen to $10.2 million?",
+            "Must the auditor redo the work already done?",
+            "What must the file show after the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.when-to-revise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A plan built on hopes can go stale quickly. Companies often miss their forecasts, and when they do, the old materiality is too high just when the business is in trouble and errors are more likely.\n\nAn auditor who keeps the old amount because the work is nearly done will accept errors that now matter. The bank sees weak earnings and a clean opinion, and it has no way to know that the audit was sized for much stronger ones. The auditor had the new figures in hand, which makes the choice hard to defend later.",
+          "followups": [
+            "When is the latest that materiality can change?",
+            "How do interim figures lead to revisions?",
+            "Does a new related party count as such information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.when-to-revise.card-plain": 1,
+        "aud-materiality.when-to-revise.card-example": 1,
+        "aud-materiality.when-to-revise.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.after-lowering-materiality",
+      "hash": "815386641b98",
+      "answers": [
+        {
+          "id": "aud-materiality.after-lowering-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you are searching a beach for lost coins, and halfway through you are told to look for smaller ones. It is not enough to write the new size on your notepad. You also need a finer sieve, and you may have to go back over the stretch you already searched.\n\nLowering materiality is that message. The finer sieve is performance materiality, which was a share of the old amount and has to come down too. Going back over the sand is asking whether the kind of tests, their dates, and the number of items were enough for the new size.",
+          "followups": [
+            "What if materiality is raised instead?",
+            "Does the clearly trivial amount change too?",
+            "Must completed tests always be repeated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.after-lowering-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "In January, Grizzly Inc.'s auditor lowers overall materiality from $400,000 to $240,000. Performance materiality was 75% of it, so it moves from $300,000 to $180,000.\n\nThe auditor then looks back at the work. It had confirmed 30 receivables as of October 31 and relied on brief procedures for the last two months. For the new amounts, that is too thin. It now:\n\n- confirms 20 more balances (**extent**)\n- as of December 31 rather than October (**timing**)\n- and inspects shipping documents instead of only comparing totals (**nature**)",
+          "followups": [
+            "Why 75% again and not a lower percentage?",
+            "What if there is no time for more work?",
+            "Do uncorrected errors need another look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.after-lowering-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Changing the number and nothing else is the worst of both worlds. Say that it drops from $400,000 to $240,000. The file then shows the new figure, while every sample was sized for the old one. An outside reader would think that the audit could catch errors it had no real chance of catching.\n\nIt is an easy trap late in the job, when testing is finished and people want to go home. But a $250,000 error that nobody looked for is now a material one. The lender finds it the hard way, and the auditor's own file shows that it knew the target had moved.",
+          "followups": [
+            "Which tests are affected first?",
+            "How is this documented?",
+            "What usually causes materiality to drop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.after-lowering-materiality.card-plain": 1,
+        "aud-materiality.after-lowering-materiality.card-example": 1,
+        "aud-materiality.after-lowering-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.revised-materiality-computation",
+      "hash": "d41004b543cf",
+      "answers": [
+        {
+          "id": "aud-materiality.revised-materiality-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company will earn a third less than everyone thought. An error that looked small beside $6 million looks bigger beside $4 million, just as a $50 mistake matters more to someone with $400 than to someone with $600.\n\nSo the line for \"too much\" moves down by a third, and so does the finer line that the auditor searches with. Smaller errors now count, and finding smaller things takes more looking. That is why worse results for the client mean more work for the auditor, not less.",
+          "followups": [
+            "Why does performance materiality move too?",
+            "Would an increase in income mean less work?",
+            "What if the drop was caused by a one-time loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.revised-materiality-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Old amounts, for comparison.** Materiality: $6,000,000 × 5% = $300,000. Performance materiality: $300,000 × 70% = $210,000.\n2. **New materiality.** $4,000,000 × 5% = **$200,000**.\n3. **New performance materiality.** $200,000 × 70% = **$140,000**.\n4. **Effect on the work.** Tests designed to find errors of $210,000 now have to find errors of $140,000, so the auditor reconsiders their nature, timing, and extent and usually does **more**.\n\nTwo slips are common: taking 70% of pretax income instead of materiality in step 3, and reading \"lower\" as less work. A lower amount is a stricter standard.",
+          "followups": [
+            "How large is the cushion before and after?",
+            "What if errors of $190,000 were already uncorrected?",
+            "What must be documented about the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.revised-materiality-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Consider an error of $250,000 that the client has declined to fix. Under the first estimate it was below materiality and could be passed. Under the new one it is above, and the auditor must insist on a correction or change its opinion.\n\nNothing about the error is different. The company behind it is smaller than it appeared to be. An auditor who forgets to update would sign a clean report over a misstatement that now counts, and shareholders already hurt by the lower earnings would find that even those were overstated.",
+          "followups": [
+            "What opinion results if management will not correct?",
+            "Should the 70% be reconsidered as well?",
+            "How late in the audit can this happen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.revised-materiality-computation.card-plain": 1,
+        "aud-materiality.revised-materiality-computation.card-steps": 1,
+        "aud-materiality.revised-materiality-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-materiality.documenting-materiality",
+      "hash": "5bd7317b5084",
+      "answers": [
+        {
+          "id": "aud-materiality.documenting-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a math class, the answer alone gets half credit. The teacher wants to see how you got there. Materiality is a judgment, so the \"how\" matters even more, since there is no answer key to check it against.\n\nThe file has to show each amount and what lay behind it: which figure the auditor started from and why it suits these readers, what percentage it used, and why the margin is wide or narrow. When an amount changes along the way, both the old and the new one stay, with the reason. And the decision is the auditor's own, so the client does not sign off on it.",
+          "followups": [
+            "Is the clearly trivial amount documented too?",
+            "Should the auditor tell management the amount?",
+            "Why keep the original amount after a revision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.documenting-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Koala Co., a private company, writes in its file:\n\n\"Overall materiality **$250,000**: 5% of expected pretax income of $5,000,000. Earnings are stable, and the main users are two banks that watch them. Performance materiality **$150,000** (60%): seven misstatements were found last year. Officer loans **$25,000**: the banks' agreements restrict them.\n\n\"January 20: actual income is $4,200,000. Revised to **$210,000** and **$126,000**. Two samples extended.\"\n\nA reviewer who has never met Koala can follow each step and decide whether to agree. A note saying only \"materiality: $250,000\" would leave that person guessing.",
+          "followups": [
+            "How was the $126,000 computed?",
+            "What if the officer loan level also changed?",
+            "Who reviews these judgments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-materiality.documenting-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every sample size and every \"we passed on this error\" rests on these amounts. If the reasons are missing, a reviewer cannot tell a careful choice from a convenient one, such as a percentage picked to make last week's error look small.\n\nThe auditor feels it when something goes wrong. Two years on, a bank has lost money on an error of $230,000 and asks why it was let go. With a file that explains the choice, the firm can show a reasonable judgment. With a bare number, it has nothing but memories.",
+          "followups": [
+            "How long must this documentation be kept?",
+            "Does a change late in the audit look suspicious?",
+            "What makes a benchmark easy to defend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-materiality.documenting-materiality.card-plain": 1,
+        "aud-materiality.documenting-materiality.card-example": 1,
+        "aud-materiality.documenting-materiality.card-matters": 1
+      }
+    }
+  ]
+}

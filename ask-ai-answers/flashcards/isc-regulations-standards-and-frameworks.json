@@ -1,0 +1,2261 @@
+{
+  "chapter": "isc-regulations-standards-and-frameworks",
+  "cards": [
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-covered-entities",
+      "hash": "ba219f1fbd3f",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "HIPAA doesn't protect health information wherever it turns up. It binds certain organizations, and those are the ones at the heart of paying for and giving care.\n\nSomebody treats you: the **provider**. Somebody pays the bill: the **plan**. And in between there may be a translator, the **clearinghouse**, which turns one side's data format into one that the other side can read. Those three see your diagnosis as a matter of course. A gym, an employer, or an app maker may know a great deal about your health too, but none of them is on the list just for knowing it.",
+          "followups": [
+            "What does a clearinghouse actually do?",
+            "Is every doctor a covered entity?",
+            "What about companies that work for these three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow one prescription. Kodiak Pharmacy fills it and sends the claim electronically: it is a **provider** that uses standard transactions, so it is covered. The claim goes through Den Exchange, which converts the pharmacy's format into the one that insurers use: a **clearinghouse**, so covered. It reaches Polar Health Insurance, which pays: a **health plan**, so covered.\n\nThat evening the patient types the same prescription into a reminder app made by Cub Co. The app now holds the same fact as the other three. But Cub Co. isn't a plan, a clearinghouse, or a provider, and it works for the patient, not for one of them. HIPAA doesn't reach it, although other laws may.",
+          "followups": [
+            "When would the app maker fall under HIPAA?",
+            "Does an employer's group health plan count?",
+            "Is Medicare covered as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Get the list wrong in one direction, and a small insurer or pharmacy skips the duties it has: no risk analysis, no notices, no agreement with its cloud host. When its records leak, the patients find out late, and HHS finds a company that never knew it was regulated.\n\nGet it wrong in the other direction, and people feel safer than they are. A user pours health details into an app, believing that \"HIPAA protects it\", when the only promise that applies may be the app's own privacy policy.",
+          "followups": [
+            "Who enforces HIPAA?",
+            "What must a covered entity do first?",
+            "Which organizations handle PHI but aren't covered entities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-provider-condition",
+      "hash": "9457ee3d72d7",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would expect every doctor's office to be under HIPAA, but the law was drawn around something narrower: health data traveling electronically in standard form, such as insurance claims. A provider comes under it by sending data that way.\n\nSo a clinic that takes cash, keeps paper charts, and never sends an electronic claim stays outside. That says nothing about how private its patients' secrets are or how ethical its doctor is. It says only that this federal law, with its particular rules and notices, doesn't apply to it. State laws and professional duties still can.",
+          "followups": [
+            "What is a standard transaction?",
+            "Does the same condition apply to health plans?",
+            "What changes on the day it files electronically?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-example.v1",
+          "preset": "card-example",
+          "text": "A counselor in a small town sees patients for cash, writes notes by hand, and gives each patient a paper receipt. Nothing goes to an insurer electronically. The counselor is **not a covered entity**.\n\nIn March, patients ask to use their insurance, and the counselor begins submitting claims to insurers online. From then on the practice is a **covered entity**. The Privacy Rule applies to *all* of its patients' information, including the paper notes and the patients who still pay cash. The new claims software means ePHI, so the Security Rule's safeguards and a risk analysis come with it. One change in how the bills were sent brought in the whole set of duties.",
+          "followups": [
+            "Would the software company be a business associate?",
+            "What agreements would the practice now need?",
+            "Would a gym with a nurse be covered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The condition is easy to cross without noticing. A practice signs up for online billing to get paid faster, and nobody mentions that it has just become subject to a federal privacy law. Two years later a laptop is stolen, and there is no risk analysis, no breach plan, and no agreement with the billing firm. The patients pay for that, and so does the practice.\n\nIt cuts the other way for an adviser. Tell a cash-only clinic that it needs a full HIPAA program, and you have charged it for work that the law doesn't ask of it.",
+          "followups": [
+            "What is the first Security Rule step for a new entity?",
+            "How would an adviser check a clinic's status?",
+            "Do other laws protect a cash clinic's patients?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-business-associate",
+      "hash": "b42c11e489dd",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-business-associate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hospital doesn't do everything itself. It hires others to store its records, send its bills, and fix its computers, and in doing so it hands them its patients' secrets. If the law stopped at the hospital door, those secrets would be unprotected the moment they were handed over.\n\nSo the law follows the data. An outside firm that needs patient information to do its job for the hospital becomes a *business associate*. It signs an agreement saying what it may do with the information, and part of HIPAA binds it directly, whatever the agreement says.",
+          "followups": [
+            "What does the agreement usually cover?",
+            "Is a business associate the same as a covered entity?",
+            "What if the firm hires someone else?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-business-associate.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Clinic hires two firms in the same week.\n\n**Den IT** maintains the server that holds the patient records, and its technicians can open them. The work involves PHI, so Den IT is a business associate, and the clinic signs an agreement with it *before* handing over the passwords.\n\n**Koala Landscaping** mows the lawn. It is also a contractor, it is also on the premises every week, and it has no reason to see a patient's record. It isn't a business associate, and no agreement is needed.\n\nWhat separates them isn't the size of the contract or how often they visit. It is whether the job involves patient information.",
+          "followups": [
+            "What if Den IT could never read the records?",
+            "Would an auditor of the clinic be a business associate?",
+            "Which HIPAA rules bind Den IT directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-business-associate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Vendors hold huge amounts of patient data, often for hundreds of clinics at once, so one careless host can expose more people than any single hospital.\n\nWithout the agreement, a clinic finds that out at the worst moment. The vendor has been hacked, no document says that it had to protect the data or report the breach promptly, and the two sides argue while patients aren't told. The clinic has also broken the rule simply by handing over the records without an agreement, even if nothing is ever stolen.",
+          "followups": [
+            "How soon must the vendor report a breach?",
+            "Who tells the patients if a vendor is hacked?",
+            "How would an auditor test for missing agreements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-business-associate.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-business-associate.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-business-associate.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-subcontractor",
+      "hash": "cdb603f52e5c",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of the patient's information as a borrowed book. The hospital lent it to the billing company, and the billing company lends it on to someone else. Each borrower has to promise the person they got it from. The third borrower promises the second, not the library.\n\nSo the subcontractor carries the same legal label as the billing company, because it holds the same information for the same purpose. But it signs with the billing company, which chose it and knows what it does. The hospital may never have heard of it.",
+          "followups": [
+            "Must the hospital approve the subcontractor?",
+            "What if the subcontractor hires someone too?",
+            "How does the GDPR treat the same chain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Hospital uses Polar Billing to send its patients' bills. Polar pays Cub Print to print and mail them, so Cub Print sees names, addresses, and treatments.\n\n- Grizzly and Polar have a business associate agreement.\n- Polar and Cub Print must have one as well, because Cub Print is a business associate too.\n- Grizzly and Cub Print need **none**.\n\nAn auditor at the hospital who finds no agreement with Cub Print has found nothing wrong. An auditor at *Polar* who finds none has a real problem to report. And if Cub Print loses a box of bills, it tells Polar, which tells Grizzly, which tells the patients.",
+          "followups": [
+            "How long does each party have to pass on the news?",
+            "What should Grizzly ask Polar about its subcontractors?",
+            "What if Cub Print printed only blank forms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Data tends to escape at the far end of the chain, where the smallest company with the fewest safeguards does the last bit of work. If the rule stopped at the first vendor, a billing company could shed its duties simply by passing the job along.\n\nThe mix-up about *who* signs does harm as well. The billing company assumes that the hospital has it covered, the hospital assumes the same of the billing company, and nobody has a signed promise from the firm that holds the records. After a leak, no one was clearly obliged to report it, and patients hear about it from the news.",
+          "followups": [
+            "Which HIPAA duties apply to a subcontractor directly?",
+            "How can the hospital protect itself by contract?",
+            "Does PCI DSS have a similar rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate",
+      "hash": "ad2711daea17",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three touch patient information, so ask what each one does with it.\n\nThe specialist is treating the patient, just as the clinic is: a colleague, not a hired hand. The courier carries a sealed envelope from one door to another and keeps nothing. The cloud host *keeps* the records, month after month, on the clinic's behalf. That is a service, and it makes the host responsible.\n\n\"But the files are encrypted, and the host can't read them.\" True, and it can still lose them, corrupt them, or let malware lock them. A patient whose allergy record has vanished isn't comforted that no one read it.",
+          "followups": [
+            "What makes a company a mere conduit?",
+            "Is an internet provider a business associate?",
+            "Why aren't employees business associates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Dental lists everyone outside its treatment rooms who handles patient records.\n\n- **An orthodontist** gets X-rays to plan a patient's braces: treatment, so no agreement.\n- **The Postal Service** delivers appointment letters: a conduit, so no agreement.\n- **A student volunteer** files charts under the office manager's direction: workforce, paid or not, so no agreement. Koala trains the student instead.\n- **A storage company** keeps 200 boxes of old charts in its warehouse. It never opens them, but it *maintains* PHI for Koala: a **business associate**, and an agreement is required.\n\nThe last is the one that people miss, because \"they never look inside\" sounds like a good reason.",
+          "followups": [
+            "What if the volunteer worked from home?",
+            "Would the orthodontist be a covered entity?",
+            "Does it matter whether the boxes hold paper or tapes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The storage arguments sound convincing, which is why they are costly. A clinic accepts a cloud host's line that \"we can't see your data, so HIPAA doesn't concern us\" and signs no agreement. Then ransomware locks the host's servers. The records are still secret, and the clinic can't treat its patients, with no contract saying that the host had to keep backups or call within a set time.\n\nGoing too far wastes effort instead. A practice that demands an agreement from every specialist delays referrals, and a patient waits for care over a form that the law doesn't require.",
+          "followups": [
+            "Why doesn't encryption settle the question?",
+            "What should a contract with a cloud host cover?",
+            "How would I find every business associate a clinic has?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-required-disclosures",
+      "hash": "631f2674b938",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-required-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most of HIPAA's privacy rules say what an organization *may* do. Only twice do they say *must*.\n\nThe first is you: ask for your own record, and they can't refuse just because they would rather not. The second is the regulator: when HHS checks whether the organization follows the rules, it has to open its files. Everybody else, even a doctor or a police officer, falls under \"may\" at best. HIPAA allows the disclosure without forcing it, although another law, such as a state's reporting law, might.",
+          "followups": [
+            "Can a patient's request ever be refused?",
+            "Is a report to a health department required by HIPAA?",
+            "What needs written authorization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-required-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Four requests reach Bear Clinic on the same day.\n\n1. Lee, a patient, wants a copy of Lee's own test results: **required**.\n2. An HHS investigator, looking into a complaint, asks for the clinic's records of disclosures: **required**.\n3. A specialist who will treat Lee asks for the same results: **permitted**, as treatment. HIPAA doesn't compel it.\n4. A reporter asks what a local celebrity is being treated for: **neither**. Without the person's written authorization, the clinic doesn't say.\n\nIf a rushed clerk treated number 3 like number 1, no harm would be done. Treating number 1 like number 4 would deny Lee a right.",
+          "followups": [
+            "What if Lee wants the results sent to a relative?",
+            "How long does the clinic have to answer Lee?",
+            "Would a court order change number 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-required-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Patients need their records to get a second opinion, fight a denied claim, or notice a mistake in their chart. Clinics that are nervous about privacy sometimes refuse, \"because of HIPAA\". That turns the law upside down: the person it protects is the one shut out.\n\nThe other duty is what gives the rules teeth. If an organization could decline to show its files to HHS, the only evidence of a violation would be in the hands of whoever committed it, and patients would have nobody to complain to who could find out.",
+          "followups": [
+            "What other rights do patients have?",
+            "Does the minimum necessary standard limit these two?",
+            "What does permitted mean, compared with required?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-required-disclosures.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-required-disclosures.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-required-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-tpo",
+      "hash": "d02911bfee5c",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-tpo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you go to a hospital, you expect certain things to happen with your record. The surgeon reads it. The insurer gets a bill. The hospital looks back at cases to see how well it did. If each of these needed a signature, nothing would ever get done, and you would sign without reading.\n\nSo the law treats them as part of the bargain: care, paying for care, and running the place well. What you *wouldn't* expect is your diagnosis being passed to a company that wants to sell you something. For that they have to ask, in writing.",
+          "followups": [
+            "What counts as health care operations?",
+            "Why does HIPAA say \"authorization\" and not \"consent\"?",
+            "Does the minimum necessary standard still apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-tpo.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Hospital uses Kim's record four times in a month.\n\n- The emergency doctor sends it to the surgeon: **treatment**.\n- The billing office sends a claim to Kim's insurer: **payment**.\n- A quality team reviews all knee surgeries, Kim's included, to see why some patients came back: **operations**.\n- The hospital wants to give Kim's name to a maker of knee braces for its mailing list: **marketing**.\n\nThe first three need no signature from Kim. The fourth does, and it makes no difference that the hospital already holds the information properly, or that Kim might even like the brace. What counts is the purpose of the new use.",
+          "followups": [
+            "What if the hospital used Kim's case to train nurses?",
+            "Could the mailing list ever be allowed?",
+            "Would these uses appear in an accounting of disclosures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-tpo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Draw the line too tightly, and care suffers: a hospital that waits for a signed form before calling the pharmacist has hurt the patient it meant to protect.\n\nDraw it too loosely, and patients are sold. A name on a list of people with a certain illness has a price, and \"we are in the health business\" can be stretched to cover almost anything. Once the list is out, the patient can't get the secret back. People who fear that start hiding things from their doctors, and then everyone's care gets worse.",
+          "followups": [
+            "What are other examples of health care operations?",
+            "What must a patient's authorization look like?",
+            "Which uses outside this group are still permitted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-tpo.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-tpo.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-tpo.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-agree-or-object",
+      "hash": "b778b78f8dcd",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some situations are too small and too human for a form. Your sister sits by the bed while the doctor talks. A friend phones the front desk to ask for your room number. Most patients want these things to happen, but a few very much don't.\n\nSo the rule takes the middle path. The hospital doesn't need your signature, but it must give you the chance to say, \"Please don't.\" If you say nothing against it, your name can be in the directory and your sister can hear the news. If you object, that settles it.",
+          "followups": [
+            "Could the hospital use my name in an advertisement?",
+            "Can the patient change their mind later?",
+            "How is this different from written authorization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-example.v1",
+          "preset": "card-example",
+          "text": "At check-in, Polar Hospital asks two patients whether they may be listed in the directory.\n\n**Diaz** says yes. When a cousin calls, the desk gives the room number.\n\n**Kim** says no. When a florist arrives with flowers for Kim, the desk says only that it can't confirm whether such a person is there. Nobody had to sign anything in either case. The chance to refuse was enough.\n\nLater the doctor finds Diaz's daughter in the room and asks, \"Is it all right to go over your results now?\" Diaz nods. That nod is all that is needed, since the daughter is helping with Diaz's care.",
+          "followups": [
+            "What if Diaz had asked the daughter to leave?",
+            "Could the doctor phone a neighbor with the results?",
+            "Should the hospital record what Kim said?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For most patients, a mistake here means worry: a hospital so afraid of the rules that it won't tell a frightened spouse whether the operation is over. No law asks for that.\n\nFor a few, it means danger. Someone hiding from a violent partner can be found through one friendly answer at the front desk. The hospital can't know in advance which patient that is, and that is why it asks everyone. Skip the question, and the person who had the most to lose never got the chance to speak.",
+          "followups": [
+            "What reasonable safeguards should a front desk have?",
+            "Which other disclosures need no authorization?",
+            "Is a family member ever entitled to the records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-public-interest",
+      "hash": "683308186449",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-public-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes one person's privacy runs up against another person's safety. A child may be in danger, a disease may be spreading, or a court may need the facts. If the law insisted on the patient's permission, the people with the most reason to refuse could block it: the abuser, for one.\n\nSo HIPAA steps back in a short list of cases where the public has a stake. The organization may share what is needed without asking the patient. It isn't a free pass for anyone who says \"public interest\". Each case has a recognized purpose behind it.",
+          "followups": [
+            "Must the patient be told afterward?",
+            "Does HIPAA require these disclosures?",
+            "Are these included in an accounting of disclosures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-public-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "A nurse at Kodiak Clinic sees bruises on a child that don't fit the parent's story, and reports it to the child protection agency. The parent objects, and says that the clinic needs permission. It doesn't: reporting abuse is on the list.\n\nThe same afternoon, the parent's employer calls, \"in the interest of public safety\", to ask whether the parent has a drinking problem. The parent drives a delivery truck. That isn't a public health activity, a court matter, or a law enforcement request. It is an employer who wants to know. Without the patient's written authorization, the clinic declines.",
+          "followups": [
+            "What if a court ordered the clinic to answer?",
+            "What does a serious threat to safety mean?",
+            "How much may the nurse include in the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-public-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Staff who don't know this list tend to freeze. A receptionist refuses to report a contagious disease \"because of HIPAA\", and a dozen more people fall ill before the health department hears of it. The law was never in the way.\n\nThe list also protects patients from overreach. An official voice on the phone can be very persuasive, and an anxious clerk may hand over a file that nobody was entitled to. Knowing which purposes count lets the clerk ask the one question that matters: under what authority are you asking?",
+          "followups": [
+            "Do law enforcement requests always qualify?",
+            "What should be recorded about such a disclosure?",
+            "Which disclosures are required rather than permitted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-public-interest.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-public-interest.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-public-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary",
+      "hash": "6a635e63f9d1",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a plumber asks for the key, you give out the key to the basement, not to the whole house. That is the idea: share what the job needs and no more. A billing company needs the procedure, the date, and the insurer. It doesn't need the notes about the patient's marriage.\n\nA treating surgeon is different. A forgotten allergy or an old operation could matter in ways that nobody can guess beforehand, and a clerk shouldn't decide what a doctor doesn't need to know. So for treatment, the limit is lifted.",
+          "followups": [
+            "Who decides what is necessary?",
+            "Does the limit apply inside the organization too?",
+            "Why doesn't it apply when patients ask for their own data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Clinic gets three requests about Diaz, who broke a wrist in May.\n\n- **The insurer** wants support for the wrist claim. This is payment, so the limit applies: Cub sends the May visit and the X-ray report, and leaves out Diaz's counseling sessions.\n- **A hand surgeon** who will operate asks for the full history. This is treatment, so the limit doesn't apply, and Cub sends everything.\n- **Diaz** asks for a complete copy. No limit there either, because it is Diaz's own information.\n\nHad the clerk sent the insurer the whole file \"to be on the safe side\", it would have been the *un*safe side: a disclosure of more than payment required.",
+          "followups": [
+            "What if the insurer asks for the entire file?",
+            "Would a quality review be limited as well?",
+            "What if Diaz authorized sending everything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Oversharing seems harmless because each extra page goes to someone respectable. But every copy is one more that can leak. If the billing company is hacked and holds only dates and codes, patients are exposed a little. If it holds complete charts, they lose everything, for the sake of somebody's convenience.\n\nApplied in the wrong place, the same rule does physical harm. A clerk who trims a record for the surgeon and drops the line about a drug reaction has protected no one's privacy and put a patient at risk on the table.",
+          "followups": [
+            "How do access controls support this standard?",
+            "Which other exceptions are there?",
+            "Does the GDPR have a similar principle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified",
+      "hash": "f0ebd0d4b6ae",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Researchers often need health data without needing to know whose it is. There are two ways to give it to them, and they differ in how much could still be traced back.\n\nIn a limited data set, the obvious labels are gone (names, street addresses, phone numbers), but useful details stay, such as the date of an operation and the ZIP code. Someone determined might still work out who it was. So the law keeps hold of the data: only three purposes, and a signed promise not to try. De-identified data is scrubbed until there is no reasonable way back to a person. Then the privacy rule lets go of it.",
+          "followups": [
+            "How is data de-identified properly?",
+            "What does the data use agreement promise?",
+            "Why are dates and ZIP codes a concern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Hospital has records of 5,000 asthma patients. A university wants to see whether attacks rise on smoky days.\n\nIt needs exact dates and ZIP codes, so Polar removes names, street addresses, account numbers, and the other direct identifiers, and keeps the rest: a **limited data set**. Research is one of the three purposes, and the university signs a data use agreement.\n\nThen a drug company asks for the same file to plan its advertising. **No.** The file is still PHI, and advertising isn't one of the purposes.\n\nPolar could offer the company a table of attacks by state and year, with everything on the list of identifiers removed and nothing left that it knows could identify someone. That is **de-identified**, and HIPAA doesn't limit it.",
+          "followups": [
+            "What if the university matched the file to voter records?",
+            "Does the limited data set need patients' authorization?",
+            "What are the two methods of de-identifying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking out the names feels like enough, and it often isn't. A birth date, a small town, and the day of an accident can point to one person, especially if the accident was in the paper. A company that publishes such a file as \"anonymous\" has exposed real patients and disclosed PHI without permission.\n\nThe gap also decides what a leak means. Lose a limited data set, and the hospital has lost PHI and has to work out whether it was a breach. Lose properly de-identified data, and no patient has been exposed.",
+          "followups": [
+            "Which identifiers must be removed?",
+            "Is GDPR pseudonymized data more like the first or second?",
+            "Who can certify that data is de-identified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-three-rules",
+      "hash": "2cd3c8ad0882",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each rule answers a different question about your medical record.\n\n\"Who may see it, and what may they do with it?\" is the **Privacy Rule**, and it covers a paper chart and a conversation in the hallway as well as a file. \"How must the electronic version be protected?\" is the **Security Rule**: locks, passwords, training, and backups. \"What happens when it gets out?\" is the **Breach Notification Rule**: who has to be told, and how soon.\n\nOne is about permission, one about protection, and one about owning up.",
+          "followups": [
+            "Can one event break all three?",
+            "Which rule gives patients their rights?",
+            "What makes PHI \"unsecured\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Panda Clinic emails a spreadsheet of 900 patients, unencrypted, to a stranger with a similar address.\n\n- **Security Rule:** electronic PHI went over the internet with no protection. Did Panda assess that risk, train its staff, and have safeguards for sending data?\n- **Privacy Rule:** the stranger had no right to the information, so the disclosure wasn't permitted.\n- **Breach Notification Rule:** the PHI was unsecured, so Panda must tell the 900 patients and HHS, unless its risk assessment shows a low probability that the data was compromised.\n\nNow suppose the clerk had handed over a *printed* list. The first bullet falls away, since the Security Rule covers electronic PHI only. The other two remain.",
+          "followups": [
+            "Would encryption have changed the outcome?",
+            "Does the media have to be told?",
+            "Who at the clinic should assess the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Organizations tend to spend on one of the three and think that they are done. A clinic with excellent encryption can still break the law every day, if its staff share patient lists with a marketing firm: secure delivery of something that should never have been sent.\n\nAnother has careful privacy forms and no breach plan. When records are stolen, weeks go by while people argue about whom to tell. Patients who could have frozen their credit or watched for false claims don't learn of the danger until someone has used their identity.",
+          "followups": [
+            "What should a breach plan contain?",
+            "Do all three rules bind business associates?",
+            "Which rule requires a risk analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule",
+      "hash": "211944d6b343",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The names mislead a little. \"Security\" sounds as if it ought to cover anything left lying around. But the Security Rule was written for *electronic* information, with its passwords, server rooms, and transmissions. A paper chart has none of these.\n\nThe Privacy Rule is the broader of the two. It protects the information itself, whatever it is written on, and even if it is only spoken. And it doesn't merely say who may see it. It also tells the organization to take reasonable care of it, so leaving charts on a counter is a failure under that rule.",
+          "followups": [
+            "What if the paper chart is scanned?",
+            "Do both rules apply to electronic records?",
+            "What are reasonable safeguards for paper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Three incidents happen at Grizzly Hospital in a week.\n\n1. Two doctors discuss a patient by name in a crowded elevator. Spoken words: **Privacy Rule** only.\n2. A folder of printed lab results is left on a bus. Paper: **Privacy Rule** only.\n3. A laptop with unencrypted patient files is stolen from a car. Electronic: **both rules**. The information was exposed, *and* the safeguards for electronic PHI failed.\n\nIf the hospital's review looked only at the Security Rule, it would work on incident 3 and call the other two bad manners. The patients in the elevator story and on the bus were exposed all the same.",
+          "followups": [
+            "Would any of these need a breach notice?",
+            "What training would address the elevator talk?",
+            "Does the Security Rule cover anything spoken?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Budgets follow the word \"security\" to the IT department, and paper is forgotten. A practice can pass every technical test and still have charts in an open hallway, old records in an unlocked shed, and names called out with diagnoses in the waiting room.\n\nIf its adviser says that paper isn't covered because the Security Rule is only for electronic data, the practice stops looking. The first person to find the shed might be a neighbor or a thief, and the patients' privacy is as thoroughly lost as if a server had been hacked.",
+          "followups": [
+            "How should paper records be thrown away?",
+            "Which rule covers a conversation on the phone?",
+            "What does the Security Rule start from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-privacy-vs-security-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories",
+      "hash": "e4e2eaead2c7",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort them by what does the protecting. If it is *people and plans*, it is administrative: deciding, training, and preparing. If it is *something you could touch*, such as a door, a lock, or a disk being destroyed, it is physical. If *the computer system* does it by itself, it is technical.\n\nA contingency plan is a plan, so it is administrative, even though it may be all about computers. Rules for getting rid of old disks concern objects, so they are physical. Audit controls are logs that the system keeps, so they are technical.",
+          "followups": [
+            "Which category is encryption?",
+            "Is a badge reader physical or technical?",
+            "Why are vendor agreements administrative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "A nurse's laptop is stolen from a clinic run by Koala Health. All three kinds of safeguard had a part to play.\n\n- **Administrative:** staff are trained to report a loss within the hour, and the nurse does. The risk analysis had named laptops as a danger.\n- **Physical:** laptops are meant to be locked in a cabinet overnight, and a list shows who has which one. That night the cabinet was open, and here the protection failed.\n- **Technical:** the disk is encrypted, and the login locks after a few wrong tries, so the thief has a machine and no patient data.\n\nOne layer broke, and the others held. That is why the rule asks for all three kinds and not just the strongest.",
+          "followups": [
+            "Would Koala have to send breach notices?",
+            "Which category did the open cabinet belong to?",
+            "How does a clinic choose which safeguards it needs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buying technology is easier than changing habits, so the technical column fills up first. Then a cleaner walks into an unlocked server room, or an employee who was never trained gives a password to a caller, and the expensive software is beside the point.\n\nSorting safeguards by kind shows where a column is empty. An organization that lists its measures and finds nothing under \"administrative\" has no plan for the day when its systems go down. On that day, the patients in its beds are treated by people who can't see their records.",
+          "followups": [
+            "What belongs in a contingency plan?",
+            "Does a small clinic need the same safeguards as a hospital?",
+            "What is the role of the risk analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-individual-rights",
+      "hash": "5bf3047c54e9",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-individual-rights.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The record belongs to the clinic's files, but the story in it is yours. So the law gives you three things that you can ask for.\n\n\"Show me\" is access. \"That's wrong, please fix it\" is amendment. \"Who else did you tell?\" is the accounting of disclosures. They follow each other naturally, since you can't ask for a correction until you have seen the record. The notice of privacy practices comes from the other direction: the organization tells *you*, without being asked, how it uses your information and that you have these rights.",
+          "followups": [
+            "What does an accounting leave out?",
+            "Is there a deadline for giving access?",
+            "Does the GDPR give similar rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-individual-rights.card-example.v1",
+          "preset": "card-example",
+          "text": "Lee is turned down for a treatment and wonders why.\n\n1. **Access:** Lee asks Bear Clinic for a copy of the record, and finds a note that Lee is a heavy smoker. Lee has never smoked.\n2. **Amendment:** Lee asks the clinic to correct it. Someone had written another patient's answer in Lee's chart.\n3. **Accounting of disclosures:** Lee asks whom the clinic told. The list shows a report to a state agency last spring, which may hold the wrong fact too.\n\nThe accounting *doesn't* mention that the record also went to Lee's insurer, because disclosures for payment are left out. Lee will have to ask the insurer directly.",
+          "followups": [
+            "What else is left out of the accounting?",
+            "How far back does the accounting go?",
+            "Could the clinic charge Lee or refuse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-individual-rights.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong line in a medical record travels. It can lead to the wrong drug, a refused claim, or a doctor who doesn't believe the patient. The only person sure to notice that it is wrong is the patient, and only if they are allowed to look.\n\nAn organization that treats these requests as a nuisance loses its cheapest quality check. It also breaks the law in a way that is easy to prove: the patient has a letter with a date on it, and no answer.",
+          "followups": [
+            "Which disclosure must be made on request?",
+            "What does the notice of privacy practices say?",
+            "How would an auditor test these rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-individual-rights.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-individual-rights.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-individual-rights.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-breach-notices",
+      "hash": "b41ed13a0048",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The people whose data got out always hear about it, and soon: 60 days is the outer limit, not the target. That part doesn't depend on size.\n\nSize decides who *else* hears, and when. A large breach (500 or more people) goes to the government at the same time as to the people. A small one can wait for a yearly list. And if more than 500 of those affected live in one state, the news media there must be told too, since letters may not reach everyone. Watch the two counts: HHS looks at the total, and the media rule looks at each state by itself.",
+          "followups": [
+            "What starts the 60-day clock?",
+            "Does encrypted data trigger these notices?",
+            "Who gives notice when a vendor is breached?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Health Plan discovers on May 2 that the records of 620 members were stolen: 540 in Ohio and 80 in Iowa.\n\n- **Members:** all 620, without unreasonable delay and no later than July 1, which is 60 days after May 2.\n- **HHS:** 620 is at least 500, so at the same time as the members.\n- **Media:** Ohio has more than 500, so media outlets there are told. Iowa, with 80, doesn't reach the mark.\n\nNow change it to 30 members. All 30 still get their letters by July 1. HHS gets a report within 60 days after the end of the calendar year, and no media notice is needed.",
+          "followups": [
+            "What if there were 450 in Ohio and 170 in Iowa?",
+            "What if exactly 500 people lived in one state?",
+            "Must Panda wait until its investigation is finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone whose Social Security number and diagnosis have been stolen can do something about it: freeze their credit, warn the insurer, look out for odd bills. Each week of silence is a week when only the thief knows.\n\nTwo mistakes are common. One is to treat 60 days as an allowance, and mail the letters on day 60 although they were ready on day 20. That is already an unreasonable delay. The other is to think that a breach of 30 people is too small to matter. For those 30, it isn't small at all.",
+          "followups": [
+            "How does the GDPR deadline compare?",
+            "Can a risk assessment remove the duty to notify?",
+            "What is a breach of unsecured PHI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures",
+      "hash": "03f224f1f86d",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People often imagine a list of everyone who has opened their file. This isn't that. It is a list of the times when the information left for a reason that you probably *didn't know about*.\n\nYou know that your insurer gets the bills, and that your specialist gets your records. Listing those would fill pages and tell you nothing. But that the police were given your record, or that a report went to a health agency, may come as news. So (a) and (b) are left out, and (c) is in. So is a disclosure that should never have happened.",
+          "followups": [
+            "Why six years?",
+            "Would a hospital directory listing appear?",
+            "How would I learn who opened my file inside the clinic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Diaz asks Kodiak Clinic for an accounting. In the past six years, the clinic sent Diaz's information to:\n\n- an insurer, to be paid;\n- a physical therapist, for treatment;\n- a researcher, after Diaz signed an authorization;\n- a court, in answer to a court order;\n- a stranger, when a fax went to the wrong number.\n\nThe accounting lists **two**: the court order and the misdirected fax. The first three are left out, because each was for treatment or payment or was authorized by Diaz.\n\nLeaving out the fax because it is embarrassing would defeat the purpose. A disclosure that the rule didn't permit is just what Diaz has no other way of finding out.",
+          "followups": [
+            "Would the fax need a breach notice as well?",
+            "What if the court order was ten years ago?",
+            "Does a report to a health department belong on the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For the patient, this may be the only way to discover that information went somewhere unexpected, and to ask why. For the clinic, it means keeping track as it goes. Nobody can rebuild six years of disclosures from memory, and an organization that never logged them can't answer truthfully.\n\nMisunderstanding the scope causes trouble on both sides. A clinic that hands over every claim it ever sent buries the one police request on page 40. And a patient who gets a short list may be alarmed, or falsely calmed, without being told what it leaves out.",
+          "followups": [
+            "What should a clinic record for each disclosure?",
+            "Which disclosures are left out, in full?",
+            "How does this differ from an access log?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-breach-presumption",
+      "hash": "58885131f6ff",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the usual \"innocent until proven guilty\" runs the other way. If patient information went where it shouldn't have, the law assumes that harm was done, and the organization has to show otherwise.\n\nIt does that by asking sensible questions. How sensitive was it, and could you tell who it was about? Who got it: another doctor, or a thief? Did they really look? And has anything been done to make it safe, such as getting it back? If the honest answers add up to \"very unlikely that anyone's data was compromised\", no notice is due. \"We think it's probably fine\" is not an assessment.",
+          "followups": [
+            "Do all four factors have to favor the organization?",
+            "Must the assessment be written down?",
+            "How are the exceptions different from this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Clinic has two mishaps.\n\n**A fax** with one patient's lab result goes to the wrong doctor's office. That office is bound by HIPAA itself, calls within minutes, and confirms in writing that the page was shredded. The recipient is trustworthy, and the risk has been dealt with. The clinic may well be able to show a **low probability** of compromise, and it keeps the assessment on file.\n\n**A laptop** with 2,000 names and diagnoses, unencrypted, is stolen from a car. The data is sensitive and identifies people, the recipient is a thief, and nothing has been recovered. Nobody can prove that the thief looked, but that doesn't help. The clinic can't overcome the presumption, so it gives notice.",
+          "followups": [
+            "What if the laptop comes back a week later?",
+            "Would encryption have changed the second case?",
+            "What if the wrong office had read the fax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the organization didn't carry the burden, it could always say, \"We have no evidence that anyone misused the data.\" That is nearly always true, because the evidence is in the hands of the thief. Patients would seldom be told anything.\n\nThe other extreme has a cost too. Announce every misdirected page, and people get letters about nothing, stop reading them, and ignore the one that matters. The assessment sorts them, but only if it is done honestly and at once. Written up a year later to excuse a decision, it convinces nobody.",
+          "followups": [
+            "Who decides that the probability is low?",
+            "How long does the organization have to decide?",
+            "Which incidents aren't breaches at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions",
+      "hash": "1a1e947109a2",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Offices are full of small slips. You click on the wrong name and close it. You send a colleague the wrong patient's page. A letter goes to an old address and comes back sealed. If each of these set off formal notices, patients would be alarmed for nothing.\n\nSo three kinds of slip don't count. What they share is that the information **never really got away**: it stayed with people who are trusted with such records, or nobody could have kept it. Honest intent alone isn't enough. If the information traveled further, the exception is gone.",
+          "followups": [
+            "What happens if none of the three fits?",
+            "Does curiosity count as good faith?",
+            "What does \"scope of authority\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people at Polar Clinic open a record that they didn't need.\n\n- **A billing clerk** types one digit wrong, sees the wrong patient, and closes the page at once. An honest slip on the job that goes no further: **not a breach**.\n- **A nurse** sends a patient's chart to a doctor in the clinic who treats someone with the same name. The doctor is authorized to see such records, tells the nurse, and deletes it: **not a breach**.\n- **A receptionist** looks up a neighbor out of curiosity and tells nobody. This was deliberate and had nothing to do with the job. **No exception applies**, so it is presumed to be a breach.\n\n\"It went no further\" is true of all three. Only the first two were innocent.",
+          "followups": [
+            "What must the clinic do about the receptionist?",
+            "What if the billing clerk mentioned it at dinner?",
+            "Could a risk assessment still clear the third case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Snooping is one of the commonest ways for patients' secrets to get out, and it is usually explained away: \"I only looked.\" If a manager files that under \"unintentional access\", the patient is never told that a neighbor or a former partner has read their record, and the employee does it again.\n\nThe opposite failure punishes honesty. If a clerk who clicks on the wrong name is treated like a thief, staff stop reporting their slips. Then the organization can no longer tell the harmless ones from the one that went out the door.",
+          "followups": [
+            "How would a clinic detect snooping?",
+            "When is a returned letter not a breach?",
+            "Which four factors apply if no exception fits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach",
+      "hash": "a194df26c7a9",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a moving company loses your grandmother's china, it tells you, not your grandmother. You hired it, and you know whom the china belongs to.\n\nThe cloud provider works for the insurer, so it reports to the insurer. The members have never heard of the provider, and a letter from a strange company saying \"your medical data was stolen\" would look like a scam. The insurer has the relationship, the addresses, and the legal duty as the covered entity, so it tells the members and the government. The provider's part is to speak up quickly, and to say whose records were involved.",
+          "followups": [
+            "What if the provider finds out from a subcontractor?",
+            "Can the contract demand faster notice than 60 days?",
+            "When do the media have to be told?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Cloud stores records for Polar Health Plan. On August 1, Den discovers that a file on 700 members was copied.\n\n- **Den** must tell **Polar** without unreasonable delay, and by September 30 at the latest, 60 days after August 1.\n- **Polar** then tells the 700 members and, since 500 or more are affected, HHS at the same time. If more than 500 of them live in one state, it tells the media there as well.\n\nDen doesn't write to the members or to HHS on its own account. And it can't sit on the news until the last day because the letter of the rule seems to allow it: \"without unreasonable delay\" comes first, and 60 days is only the outer limit.",
+          "followups": [
+            "What information should Den give Polar?",
+            "What if Den had never signed an agreement?",
+            "What if the copied file had been encrypted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A breach at a vendor has two waiting periods, one after the other, and the patient sits at the end of both. A vendor that spends two months \"confirming the details\" has already used up time in which members could have protected themselves.\n\nThe insurer is exposed as well. It has to answer to the members and to HHS for an event that it learned about late, from a company that its members never chose. That is why careful insurers write a much shorter deadline into the contract and ask how the vendor would notice a breach in the first place.",
+          "followups": [
+            "Who is blamed if the vendor stays silent?",
+            "How would GDPR name these two companies?",
+            "What should the insurer check before hiring a host?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-scope",
+      "hash": "c760a1dfbb33",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two doors lead into this law. The first is *where you are*: an organization settled in the EU is covered for what it does with personal data, even if the computers are in Canada. The second is *whom you reach out to*. A company with no office in Europe is covered if it sells to people there or watches what they do.\n\n\"Reaching out\" is the point. A website can be opened from anywhere, and that alone means nothing. But if the shop quotes prices in euros and ships to Madrid, it has clearly decided to do business with people there.",
+          "followups": [
+            "Does the size of the company matter?",
+            "What counts as monitoring behavior?",
+            "Does a U.S. company need someone in the EU?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Toys sells from Ohio. Its site is in English, shows prices in dollars, and ships only within the United States. Someone in Berlin browses it one evening. The GDPR **doesn't apply**: the site can be seen from Germany, but it offers nothing there.\n\nThe next year Cub adds a German version, prices in euros, and delivery to German addresses. Now it is offering goods to people in the EU, and the GDPR **applies** to its handling of those customers' data, though it still has no office outside Ohio.\n\nA design studio in Dublin that keeps all its files on servers in Canada is covered as well, through the other door: it is established in the EU.",
+          "followups": [
+            "Would Cub need a representative in the EU?",
+            "Does the law cover Cub's Ohio customers too?",
+            "What if Cub only tracked visitors from Germany?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We have no office in Europe\" is one of the most expensive sentences in this field. A company that believes it collects European customers' data with no lawful basis, no way to answer their requests, and no plan for a breach. When one happens, a 72-hour clock starts that nobody in the building has heard of.\n\nA mistake the other way is costly too, though quieter. A local U.S. shop that fears the GDPR because \"anyone can visit our website\" may block foreign visitors or pay for a compliance program that the law never asked of it.",
+          "followups": [
+            "What are the first things a covered U.S. company should do?",
+            "Do citizens of EU countries carry the law with them?",
+            "Who enforces the GDPR?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-scope.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-scope.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship",
+      "hash": "b0c7ae844ac5",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law looks at where a person is standing, not at their passport. An Italian who has moved to Texas and shops at a Texas store is, for this purpose, just a customer in Texas. An American on vacation in Rome, whose movements are being tracked by an app, is a person in the EU for as long as they are there.\n\nIt works like the speed limit on a road. The limit applies to whoever is driving on that road, wherever their car is registered, and nobody takes their home country's limit along with them.",
+          "followups": [
+            "Does it matter how long the person stays?",
+            "What if the U.S. firm opened an office in Rome?",
+            "Does the GDPR protect non-citizens in the EU?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Fitness is a U.S. company with no office in Europe.\n\n**Situation 1:** it sells memberships at its Boston gym. A dozen members are German students living in Boston. Koala offers its service to them in Boston, so the GDPR **doesn't apply** because of them.\n\n**Situation 2:** its running app records users' routes and builds a profile of their habits to target ads. A group of American students uses it during a semester in Madrid. Koala is monitoring the behavior of people who are in the EU, so the GDPR **applies** to that tracking.\n\nAnyone who sorted these by nationality would get both wrong.",
+          "followups": [
+            "What if the app never built profiles?",
+            "What happens when the students fly home?",
+            "Would selling memberships online to Madrid count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that sorts its customers by nationality protects the wrong people. It gives special handling to a French customer in Chicago, whom the law doesn't cover here, and leaves the American in Paris with nothing, although the law covers that person.\n\nIt is also a bad idea in its own right, because asking everybody's citizenship means collecting one more sensitive fact that nobody needs. The useful question is a business one: do we sell to, or watch, people who are in the EU? The answer comes from the shipping addresses and the app's settings, not from anyone's passport.",
+          "followups": [
+            "What signs show that a firm targets people in the EU?",
+            "What counts as monitoring?",
+            "What must a covered U.S. firm put in place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-location-not-citizenship.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-personal-data",
+      "hash": "5640e4749b3b",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-personal-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is wider than most people guess. Any piece of information counts if it is about a human being who can be picked out, and picking out doesn't need a name.\n\n\"Device 7F3A visited this page at 9:02\" has no name in it, but if you can link that device to somebody, it says something about a person. The same goes for a customer number or a trail of locations. The question to ask isn't \"Does it look private?\" but \"Could someone get from this to a particular person?\" Facts about a company, such as its sales, don't count, because a company isn't a person.",
+          "followups": [
+            "Is a work email address personal data?",
+            "Is coded data still personal data?",
+            "Which personal data gets extra protection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-personal-data.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s Dublin office goes through a spreadsheet, column by column.\n\n- **Customer number 48213:** linked to a named customer in another table, so **personal data**.\n- **Phone location at the time of purchase:** **personal data**.\n- **Supplier: \"Den Timber\", yearly revenue 4 million euros:** a company's figure, so **not**.\n- **Contact at Den Timber: \"Kim Rivers\", with a direct number:** Kim is a person, so **personal data**, even in a business file.\n- **Total sales for March:** a sum over thousands of customers that points to nobody, so **not**.\n\nThe team had planned to protect only the \"Name\" column. They now protect three more.",
+          "followups": [
+            "What if a total covered only one customer?",
+            "Would removing names be enough?",
+            "Which principles apply to these columns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-personal-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything in the law hangs on this definition. If a company decides that device IDs and location trails \"aren't personal\", it won't secure them, won't mention them when somebody asks for their data, and won't report it when they leak.\n\nYet a few weeks of locations can show where a person sleeps, prays, and sees a doctor. The one who suffers is the person whose life could be read from a file that the company had labeled \"technical data\". It also means that the inventory of data, the first thing a regulator asks for, is wrong from the start.",
+          "followups": [
+            "What is a data subject?",
+            "How does this compare with PHI under HIPAA?",
+            "What rights come with being a data subject?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-personal-data.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-personal-data.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-personal-data.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-special-categories",
+      "hash": "54d2011794b7",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some facts about a person can be used to hurt them. If a shop leaks your shoe size, you shrug. If someone leaks your illness, your religion, or whom you love, you could lose a job, a friend, or your safety. And you can't change these things as you would a password.\n\nSo the law sets them apart and starts from \"no\": such data may be handled only when one of a few specific conditions is met. Ordinary personal data needs a lawful reason. This kind needs a lawful reason *and* a way through a much narrower gate.",
+          "followups": [
+            "Is a bank account number a special category?",
+            "Is a photo of a face biometric data?",
+            "Does HIPAA have special categories too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs a warehouse in Ireland, and its HR team lists what it holds on workers.\n\n- Names, home addresses, and pay: **ordinary** personal data. It still has to be protected, but there is nothing special about it in this sense.\n- Fingerprint scans that identify workers at the time clock: **biometric**, so a special category.\n- A note that a worker is off for a week in order to observe a religious festival: it reveals **religious belief**, so a special category, though it looks like a calendar entry.\n\nPay feels like the most private item on the list, and it isn't a special category. The calendar note is. Kodiak could avoid the fingerprints altogether by using badges.",
+          "followups": [
+            "How should Kodiak record the absence instead?",
+            "Which principle favors badges over fingerprints?",
+            "Would workers' consent solve the problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often hold this data without meaning to. A diet plan reveals a disease, and a list of cafeteria meals reveals a religion. If nobody notices that it belongs to the protected group, it sits in an ordinary file that half the office can open.\n\nWhen that file gets out, the harm can't be undone. A stolen card is replaced within days, while a published diagnosis stays published. That is also why a breach of such data is far more likely to count as high risk, so that the people themselves have to be told.",
+          "followups": [
+            "When must individuals be told of a breach?",
+            "How do I find special category data I hold by accident?",
+            "Does it affect the need for an EU representative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-six-principles",
+      "hash": "0d7a57872493",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine lending a neighbor your house key so that they can water the plants. You would expect them to be open about what they do there, to use the key only for the plants, to take only the key they need, to keep it safe, and to give it back when you come home.\n\nThe six principles ask the same of a company holding your data. Be honest about it, use it for what you said, take no more than you need, keep it correct, don't hang on to it, and guard it. And the extra one, accountability: be ready to *show* that you did.",
+          "followups": [
+            "Why do some lists have seven principles?",
+            "What evidence demonstrates compliance?",
+            "How does minimization differ from storage limitation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s Dublin shop runs a prize draw. The form asks for an email address, a date of birth, and household income, \"to contact the winner\".\n\n- An email address is enough to contact a winner. The birth date and income break **data minimization**.\n- After the draw, marketing adds all the entrants to its newsletter. They gave their details for a prize, so this breaks **purpose limitation**.\n- Two years later the entries are still on file, with nobody left to contact: **storage limitation**.\n\nThe list was never hacked, and only four trusted people can open it. So **integrity and confidentiality** is in good order, and Polar has broken three principles all the same.",
+          "followups": [
+            "What should the form have asked for?",
+            "How could Polar have built a newsletter list properly?",
+            "Who at Polar must be able to show compliance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies hear \"data protection\" and think of firewalls. Security is one principle out of six. The other five can be broken by polite people in a well-run office who collect too much, keep it forever, and find clever new uses for it.\n\nEach unnecessary item is also a risk with no benefit. When the break-in comes, the thief takes what is there: ten years of old records that should have been deleted, and birth dates that nobody had a reason to ask for. The customers whose data served no purpose are harmed the same as everybody else.",
+          "followups": [
+            "Which principle covers wrong or outdated data?",
+            "What does transparency ask of a company?",
+            "Which PCI DSS rule resembles storage limitation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios",
+      "hash": "5cc6a838e634",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of the principles sound alike, so tie each one to a moment.\n\n**When you collect:** did you take more than you needed? That is data minimization. **When you use it:** are you doing what you said you would, or something else? That is purpose limitation. **When you are finished:** did you let it go? That is storage limitation.\n\nSo the same phone number can pass at the first two and fail at the third. Work out *when* things went wrong, and you usually have the principle.",
+          "followups": [
+            "What if the data is simply wrong?",
+            "Can one act break two principles?",
+            "What counts as a compatible new use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Hotels in Lisbon has three habits.\n\n- Its booking page won't let guests finish until they give their employer's name. A room can be booked without that: **data minimization**.\n- Guests give a mobile number so that the hotel can reach them about their stay. The hotel passes the numbers to a car rental firm for its offers: **purpose limitation**.\n- It keeps former guests' passport details for years after the last reason for holding them has passed: **storage limitation**.\n\nNow a harder one: the hotel deletes nothing, and a guest's old address is used for a bill. The address is *wrong*, so this time it is **accuracy**, although a tidy deletion policy would have helped as well.",
+          "followups": [
+            "How long may the hotel keep a guest's bill?",
+            "What would make sharing the numbers lawful?",
+            "Which principle covers a stolen guest list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The fix depends on the label. If too much was *collected*, change the form. If it was *reused*, stop the project, or find a proper basis for it. If it was *kept*, set a deletion date and meet it.\n\nPut the wrong name to the problem, and the wrong thing gets fixed. A hotel told that it has \"a storage problem\" buys a deletion tool while its booking form goes on demanding the employer's name from every guest. The complaint comes back next year, and the regulator is less patient the second time.",
+          "followups": [
+            "How do I decide what a purpose really needs?",
+            "Who is accountable for these principles?",
+            "What role does data protection by default play?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-lawful-bases",
+      "hash": "3f3896110aff",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-lawful-bases.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company needs a good reason to use your data, and the law lists six. \"You said yes\" is only one of them.\n\nIf you order a chair, the shop needs your address to deliver it, and asking your permission for that would be silly: the *contract* is the reason. The tax office demands that invoices be kept: a *legal obligation*. You collapse in the street, and a paramedic checks your medical bracelet: *vital interests*. So before asking for consent, a company should see whether it already has a better reason. One is enough.",
+          "followups": [
+            "Why not ask for consent anyway, to be safe?",
+            "When do a person's rights override legitimate interests?",
+            "Is a lawful basis enough for health data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-lawful-bases.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s Dublin shop goes through what it does with customers' data.\n\n- Sends a delivery driver to a customer's address: **contract**.\n- Keeps invoices because tax law says so: **legal obligation**.\n- Checks orders for signs of stolen cards: **legitimate interests**. The shop has a fair reason, and an honest customer would hardly object.\n- Emails a weekly newsletter to people who checked \"Yes, send me offers\": **consent**.\n\nOne customer now writes, \"I withdraw my consent. Stop everything.\" The newsletter stops at once. The invoices stay, because they never depended on consent. Had the shop rested them on consent too, it would have a problem with the tax office.",
+          "followups": [
+            "What if the customer objects to the fraud checks?",
+            "Can the shop switch to another basis later?",
+            "What must the shop tell customers about its reasons?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-lawful-bases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies that believe consent is always required ask for it everywhere. Customers click through box after box and stop reading, so the one question that deserved thought gets the same tired \"yes\".\n\nIt is also a trap for the company, because consent can be withdrawn. If the payroll or the invoices rest on it, one email could forbid the company to do what the law demands. The opposite error is worse for people: an app that has no reason at all calls its tracking a \"legitimate interest\", and hopes that nobody will weigh that interest against theirs.",
+          "followups": [
+            "What makes consent valid?",
+            "How does a company weigh its interests against a person's?",
+            "Does HIPAA work with a similar list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-lawful-bases.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-lawful-bases.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-lawful-bases.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-consent",
+      "hash": "478706e7c921",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-consent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A real \"yes\" has a few marks. You could have said no without being punished for it: **freely given**. You knew what it was for: **specific** and **informed**. And you did something to say it, rather than failing to say no: **unambiguous**.\n\nLast, you can take it back as easily as you gave it. If one click signs you up, then a phone call during office hours, a form, and a wait are not a fair way out. Hold a request up to ordinary manners between people, and most of the bad ones fail at once.",
+          "followups": [
+            "Does a box checked in advance count?",
+            "What happens to the data after I withdraw?",
+            "Is consent the only lawful basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-consent.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Travel in Vienna tries three versions of its sign-up page.\n\n1. \"By booking, you agree to receive offers from us and our partners.\" Booking a trip and agreeing to ads are tied together, so the yes isn't **freely given** or **specific**.\n2. A box reading \"Send me offers\", already checked. Someone who overlooks it has said nothing, so it isn't **unambiguous**.\n3. An empty box: \"Email me Koala's travel offers about once a month. You can unsubscribe with one click.\" The trip can be booked either way.\n\nThe third is **valid consent**. It will collect fewer addresses than the other two, but they belong to people who want the emails.",
+          "followups": [
+            "What should happen to addresses from versions 1 and 2?",
+            "Would partners' offers need a separate box?",
+            "How would Koala prove that someone agreed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-consent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the consent wasn't valid, then in the eyes of the law there was none, and everything built on it falls: the mailing list, the profiles, and the data sold to partners. A company may discover that a list it paid years to build can't be used.\n\nFor the person, it is about control. A yes that was tricked out of them, or that can't be taken back, isn't a choice. They go on getting messages and being tracked, and they learn that saying no is pointless, which is just the habit that such pages count on.",
+          "followups": [
+            "Who has to prove that consent was given?",
+            "Can an employee freely consent to an employer's request?",
+            "What is HIPAA's word for written permission?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-consent.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-consent.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-consent.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor",
+      "hash": "3b6bbf28c27b",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who gives the orders. If you hire a photographer for your wedding, you decide whom to photograph and what the pictures are for. The photographer does the work. You are the controller, and the photographer is the processor.\n\nNow suppose that the photographer uses your guests' faces in an advertisement. Nobody told them to. For *that* use they are giving the orders themselves, so they answer for it as a controller. The label follows the decision, not the size of the company, or who owns the computers, or what the contract calls anybody.",
+          "followups": [
+            "Can there be two controllers at once?",
+            "What must the contract with a processor say?",
+            "Which one reports a breach to the authority?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s Dublin office sends its staff records to Den Payroll, which calculates the pay each month.\n\nKodiak decided to hold the data and what it is for, so it is the **controller**. Den follows its instructions: a **processor**. Den's servers, software, and staff do all the actual work, and that changes nothing.\n\nThen Den notices that it holds salary data for 300 employers, and uses it to build and sell a pay survey. No client asked for that. For the survey, Den has chosen its own purpose, so it is treated as a **controller** and needs its own lawful basis. Kodiak has a complaint as well, because Den went beyond its instructions.",
+          "followups": [
+            "What should Kodiak do about the survey?",
+            "What is Den for its own employees' records?",
+            "Could Den hire another firm to help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The controller is the one that people can turn to. It answers their requests, picks the lawful basis, and has 72 hours to tell the authority about a breach. If two companies each believe that the other is the controller, a customer who asks for their data is sent back and forth, and a breach goes unreported while both wait.\n\nIt also stops responsibility from being outsourced. A company can't say, \"Our host lost the data, talk to them.\" It chose the host, it set the purpose, and the customers gave their data to *it*.",
+          "followups": [
+            "What is a processor's duty after a breach?",
+            "What are the HIPAA names for these roles?",
+            "What does \"purposes and means\" cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data",
+      "hash": "c67d54cf767c",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Replace every name with a number, and lock the list of names in a drawer. The file looks anonymous, and to a thief who steals only the file it nearly is. But the drawer exists. Someone can open it and turn number 27 back into a person.\n\nAs long as that is possible, the information is still *about* somebody who can be found, so the law still applies. The coding isn't wasted: it makes a leak far less harmful, and the law welcomes it as a safeguard. It just isn't a way out of the law.",
+          "followups": [
+            "When does data stop being personal?",
+            "Why code the data at all, then?",
+            "Where should the key be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Research in Brussels studies sleep. Each volunteer's file is labeled P-001, P-002, and so on, and the list that links codes to names is on a separate, locked system.\n\nA manager says, \"These files are anonymous, so we can keep them forever and send them to anyone.\" **Not so.** P-014 can be turned back into Lee by looking at the list. The files are still personal data, and since they concern health, they are a special category as well.\n\nSo Lee can still ask to see the data, Panda still needs a reason to keep it, and a leak must still be assessed. What the coding does buy is that a stolen file, without the list, tells the thief very little about Lee.",
+          "followups": [
+            "What if the thief got the list too?",
+            "How does this compare with HIPAA's de-identified data?",
+            "Would deleting the list make the files anonymous?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It's coded, so it doesn't count\" is a tempting shortcut. A company that takes it sends the files to partners with no contract, keeps them for good, and tells people who ask for their data that it has none.\n\nThen someone combines the coded file with another list, matching a birth date and a postal code, and the names come back. The people in the study were promised privacy and got a code number. Had the company treated the data as personal all along, there would have been a contract, a deletion date, and a much smaller file to lose.",
+          "followups": [
+            "What kinds of extra information can reveal a person?",
+            "Does coding affect breach notification?",
+            "Which principle does separate key storage support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default",
+      "hash": "70d12dea3ab6",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is about how the thing is *built*, and the other about how it is *set* when you first switch it on.\n\nA car designed with crumple zones and seat belts is safe by design: nobody bolted them on after the first crash. If the doors also lock themselves when you drive off, that is safe by default: you are protected without having to know about it. In the same way, a system should have privacy planned in from the first sketch, and a person who never opens the settings page should end up with the *private* settings, not the revealing ones.",
+          "followups": [
+            "Who has to act on these, controller or processor?",
+            "What does privacy by design look like in practice?",
+            "Can a user still choose to share more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. builds a cycling app for users in the Netherlands.\n\n**By design:** before any code is written, the team decides that routes will be stored under a code instead of a name, and deleted after a year. Deletion is part of the system, not something to be added when somebody complains.\n\n**By default:** a new user's rides are visible only to that user. Sharing them with friends or with everyone is possible, but the user has to switch it on.\n\nSuppose Cub kept the first and dropped the second, so that every ride was public until the user changed it. The app would be well built, and it would still tell the whole world where each new user lives.",
+          "followups": [
+            "Which principle does the one-year deletion serve?",
+            "What if most users want to share?",
+            "How would an auditor check the defaults?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most people never change a setting. Whoever picks the starting position therefore decides for nearly everybody. If the default is \"share\", millions of people share without ever having chosen to.\n\nAs for design, privacy that is added at the end is expensive and thin. A company whose system was never built to delete anything finds, on the day of its first erasure request, that one person's data sits in eleven tables and every backup. Rebuilding costs far more than planning would have, and in the meantime it can't do what the law and the customer ask.",
+          "followups": [
+            "How does this relate to data minimization?",
+            "When in a project should privacy be considered?",
+            "How does good design help with erasure requests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-breach-notice",
+      "hash": "0ddc39c97e8c",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two audiences, two speeds, and two thresholds.\n\nThe regulator is told first and fast: within three days of the organization learning of the breach. It is told unless the breach is harmless, so the bar for telling it is low. The people affected are told only if they are in real danger, because constant alarms would teach them to stop listening. But when the danger is high, they must hear quickly, so that they can protect themselves.\n\nThe clock starts when the organization becomes *aware*, not when the break-in happened. And it runs in hours, so it doesn't wait for the investigation to be finished.",
+          "followups": [
+            "What if the facts aren't known within 72 hours?",
+            "What makes a risk high?",
+            "How long does a processor have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s Dublin office becomes aware of a breach on Tuesday at 9:00 a.m. The deadline for telling the authority is **Friday at 9:00 a.m.**, 72 hours later.\n\nWhat happens next depends on what was taken.\n\n- **A lost, encrypted laptop,** with the key safe: unlikely to put anyone at risk. Bear needn't notify the authority, but writes down why.\n- **A list of names and work emails:** some risk, such as unwanted mail. The authority is told, and the individuals probably need not be.\n- **Names, bank details, and copies of passports:** a high risk of fraud. The authority is told by Friday, *and* the people are told without undue delay.",
+          "followups": [
+            "Must the harmless case still be recorded?",
+            "What if a processor discovered the breach on Monday?",
+            "What would HIPAA require for the same event?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Three days is short, and that is on purpose: stolen passwords are used within hours. An organization that has never decided who calls the authority, or who can judge the risk, will spend the first two days in meetings.\n\nThe commonest failure is waiting for certainty. \"Let's tell them when we know everything\" is a natural reaction, and it breaks the rule, while customers go on using a password that is already for sale. Late notice also adds a second violation to the first one, and it is the one that the company could have avoided completely.",
+          "followups": [
+            "When exactly is an organization \"aware\"?",
+            "What should a breach response plan include?",
+            "Is the 72-hour deadline going to change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-second-processor",
+      "hash": "b160483d63a5",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You leave your child with a babysitter. If the sitter wants to bring in a friend for the evening, you would expect to be asked first. And if the friend breaks something, you would still look to the sitter, because that is the person you hired.\n\nThe GDPR treats data the same way. The helper you chose can't pass the work to another helper without your written say-so, given either for that one firm or as a general permission with a warning before each change. However many hands the data goes through, the first helper answers to you for all of them.",
+          "followups": [
+            "What if the controller objects to the new firm?",
+            "What must the second processor agree to?",
+            "Why does HIPAA handle this differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Inc., in Lyon, hires Ursa Mail to send its customer letters. The contract gives Ursa *general* written permission to use other processors.\n\nIn May, Ursa plans to have the letters printed by Cub Print. It must tell Panda **before** the change, so that Panda can object, and it must hold Cub to the same data protection duties by contract. Panda has no objection.\n\nIn June, Cub loses a disk with 4,000 addresses. Panda looks to **Ursa**, which is fully liable to it for Cub's failure, and Ursa can take it up with Cub.\n\nIf Ursa's contract had given no permission at all, using Cub would have been a violation even if nothing was ever lost.",
+          "followups": [
+            "Who tells the authority about the lost disk?",
+            "What would specific permission look like?",
+            "What if Cub used the addresses for its own ads?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each time data is handed on, the person it belongs to gets one step further from anyone they have heard of. Without this rule, a customer's address could pass through five companies while the one they dealt with knew only the first.\n\nIt also tells the injured party where to go. If the chain could shift the blame downward, a controller would have to chase a small subcontractor in another country, perhaps with no money and no contract between them. Keeping the first processor liable gives it every reason to choose its helpers with care.",
+          "followups": [
+            "How should a controller keep track of the chain?",
+            "What does the main processing contract have to say?",
+            "What is a processor that goes beyond its instructions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-request-deadline",
+      "hash": "a2921e5afdc2",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-request-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone writes and asks, \"What do you have on me?\" The company has one month to deal with it. A calendar makes this easy: a request that arrives on the 10th must be answered by the 10th of the next month.\n\nIf the job is truly large or tangled, the company can take two more months. But it can't just go quiet: before the first month is up, it has to write and say that it needs longer and why. So in every case, *something* reaches the person within a month. And as a rule, asking costs them nothing.",
+          "followups": [
+            "What if the company decides not to act?",
+            "When may the company charge a fee?",
+            "Does the same deadline apply to erasure requests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-request-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s Dublin office receives an access request on **September 12**.\n\n- **Ordinary case:** the answer is due without undue delay, and by **October 12**.\n- **Complex case:** the person has been a customer, an employee, and a supplier, and the records are in four systems. Koala may take until **December 12**, if it tells the person by October 12 that it needs more time and gives the reasons.\n\nSuppose that Koala writes on October 20 to say that it is extending. That is too late. The right to extend had to be used within the first month, so Koala has missed the deadline, however good its reasons were.",
+          "followups": [
+            "What if the same person asks every week?",
+            "How long would HIPAA give for a similar request?",
+            "Can being busy justify an extension?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-request-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These requests often come from people with a problem: someone refused a loan, a former employee in a dispute, or a customer who suspects that a mistake is being repeated. Without a deadline, the easiest reply would be silence, and the evidence would arrive after it had stopped being useful.\n\nFor the company, the month is shorter than it sounds. If nobody knows where the data is, two weeks go by before the search begins. A request that lands in a general mailbox and is noticed on day 29 has already been lost, and the person can take it to the supervisory authority.",
+          "followups": [
+            "Who should receive these requests in a company?",
+            "What does \"manifestly unfounded\" mean?",
+            "How does good data mapping help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-request-deadline.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-request-deadline.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-request-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests",
+      "hash": "f6d468261d8d",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both people are leaving, but they want different things.\n\nThe first says, \"Give me my things, I'm moving.\" They want their data in a form that the next company can use, just as you keep your phone number when you change carriers. That is portability. The second says, \"Throw my things out.\" They want nothing kept, since there is no reason to have it anymore. That is erasure.\n\nAsking for one doesn't bring the other with it. A customer who takes a copy to a competitor hasn't asked for the original to be deleted, and may have to ask for that too.",
+          "followups": [
+            "Can a company refuse to erase data?",
+            "What format does portability call for?",
+            "What other rights does a person have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Music, in Stockholm, gets two messages.\n\n**Kim** is switching to another streaming service and wants the playlists built up over six years, in a file that the new service can read. **Portability.** Grizzly sends a structured, machine-readable file. A stack of printed pages would show the data but not let it move.\n\n**Diaz** closed an account last year and wants everything deleted. **Erasure.** Grizzly deletes the listening history and the profile. It keeps last year's invoices, because tax law requires it to, and tells Diaz so.\n\nDiaz might feel cheated, but the right to erasure gives way where the law itself requires the data to be kept.",
+          "followups": [
+            "How long may Grizzly take to answer?",
+            "Must Grizzly delete Kim's account as well?",
+            "What if Diaz's data was in a dispute?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Portability keeps companies from holding people hostage. If six years of history can't be moved, a customer stays with a service they dislike, and a better competitor never gets a chance.\n\nErasure is about not being followed by an old self, and about shrinking what can be stolen. Mixing them up is worse than being slow. If the clerk *deletes* the account of someone who asked for a copy to take along, six years of data are gone, and no apology brings them back. So read the request for what the person wants to happen, not for the legal term they happened to use.",
+          "followups": [
+            "When does the right to erasure not apply?",
+            "Which right lets me correct wrong data?",
+            "Does HIPAA give a right to deletion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-two-customer-requests.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-dss-enforcement",
+      "hash": "68bfd9213736",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody passed a law saying that shops must follow PCI DSS. The card companies wrote the rules through a council that they founded. But if you want to take cards, you need a bank that processes them, and the bank will only sign you up if you promise to follow the rules.\n\nIt is like a tennis club's dress code. No police officer cares what you wear, but you agreed to it when you joined, and the club can show you the door. For a shop that lives on card sales, being shown the door can hurt more than many a legal penalty.",
+          "followups": [
+            "What happens to a shop that breaks the rules?",
+            "Who checks compliance?",
+            "Can a law and PCI DSS cover the same data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Diner's owner reads that PCI DSS \"is not a law\" and stops the yearly security questionnaire.\n\nNo government agency writes. The bank that handles the diner's card payments does. The merchant agreement that the owner signed makes compliance a condition of accepting cards, and the bank asks for proof. If the diner can't give it, the bank can use whatever remedies the contract gives it, up to refusing to process the cards.\n\nThe owner was right about the law and wrong about the consequence. If customers' health data had been involved instead, the letter could have come from HHS, because HIPAA *is* a law.",
+          "followups": [
+            "What is a self-assessment questionnaire?",
+            "Would a cash-only diner have to comply?",
+            "Who founded the council behind PCI DSS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It isn't a law\" is often heard as \"it's optional\". A merchant who acts on that finds out otherwise after a theft of card numbers, when the bank opens the contract and asks for evidence of compliance that was never gathered.\n\nThe confusion also spoils advice. A consultant who tells a client that a *regulator* will come has sent it looking in the wrong place, while the real question is what the agreement with the bank says. And a breach of card data can bring laws into play too, so meeting the contract doesn't end the matter.",
+          "followups": [
+            "How does an entity prove that it complies?",
+            "Which of the three sources are laws?",
+            "Who sets the levels for large and small merchants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-who-must-comply",
+      "hash": "af6a70333de4",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two circles. The first is everyone who *touches* card data: the shop that takes it, the company that passes it on, and the bank that issued the card. Size makes no difference. A flower stall with a card reader is inside.\n\nThe second circle surprises people. It takes in systems that never see a card number but could *open the way* to one. If the office printer sits on the same network as the cash register, a burglar who gets into the printer is already in the building. So the question about any system isn't only \"Does it hold card data?\" but \"Could it be used to get there?\"",
+          "followups": [
+            "How can a company shrink the second circle?",
+            "What exactly is account data?",
+            "Is a company that outsources its payments still in scope?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. lists the systems in its store.\n\n- **Card terminals and the payment server:** they process and transmit card data. In scope.\n- **The server that manages staff passwords for the payment server:** it holds no card data at all, but whoever controls it can let themselves in. **In scope.**\n- **The company that hosts Polar's online checkout:** a service provider, so it has to comply too.\n- **A tablet that plays music, on its own separate network with no path to the payment systems:** out of scope.\n\nThe password server is the one that got left off Polar's first list, because the question asked was \"Where are the card numbers?\"",
+          "followups": [
+            "What if the tablet joined the main network?",
+            "Who confirms that the scope is right?",
+            "Does Polar stay responsible for its host?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Attackers rarely walk straight to the card database. They come in through something dull: a heating system, a printer, or a supplier's login, and work their way across. A company that left those off its list never patched or watched them, and it truly believed that it had protected \"everything with card data in it\".\n\nA scope that is too small makes the whole assessment misleading. The report says \"compliant\", the bank and the customers rely on it, and the hole was in the part that nobody was asked to look at.",
+          "followups": [
+            "What is the cardholder data environment?",
+            "What does segmentation do to the scope?",
+            "Which requirement covers testing for such holes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data",
+      "hash": "af26f3c1726b",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some card data says *which* card it is, such as the number and the name. Other data proves that the real card or its owner is *there*: the code on the back, the PIN, and the contents of the stripe or chip.\n\nThe proof is needed once, for a few seconds, while the bank says yes. After that, the shop has no more use for it, but a thief would, since with it a stolen number becomes spendable. So the rule isn't \"lock it up well\". It is \"don't have it\". Encryption doesn't help, because keys can be stolen too.",
+          "followups": [
+            "What may a shop keep for repeat purchases?",
+            "How should stored card numbers be protected?",
+            "May the code be held until the bank approves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. takes orders by phone and records the calls \"for training\". Customers read out their card number, expiration date, and the three-digit code.\n\nThe recordings are stored on an encrypted drive that two managers can open. It is still a violation. The code is sensitive authentication data, and after the payment is authorized it **may not be kept in any form**, which includes a customer's voice reading it aloud.\n\nThe card number and expiration date are different: those may be stored if they are protected. Cub fixes it by pausing the recording while the customer gives the card details. That leaves the training calls and removes the problem.",
+          "followups": [
+            "What should Cub do with the old recordings?",
+            "Which requirement does this violation fall under?",
+            "Would typing the code on a keypad help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A thief with only card numbers has a hard time online, because many shops ask for the code. A thief with numbers *and* codes can go shopping. A merchant that keeps the codes has turned a nuisance into a disaster for every customer on file.\n\nThe usual motive is kindness: \"so that regular customers don't have to type it again\". Encryption makes it feel responsible. But no amount of care makes this data worth holding. A file that doesn't exist can't be stolen, however good the thief is.",
+          "followups": [
+            "How do sites remember cards without storing the code?",
+            "What is included in account data?",
+            "Which GDPR principle is this similar to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-network-segmentation",
+      "hash": "a8d7ee4b4122",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A ship is divided by watertight walls, so that one hole doesn't sink it. Segmentation puts such walls into a computer network: the card systems sit in one compartment, and the office computers, the guest Wi-Fi, and the printers in others.\n\nPCI DSS doesn't say that you must build the walls. It says that whatever *can reach* the card systems has to meet its rules. Without walls, everything can reach them, so everything has to be secured, documented, and tested. The walls are optional, and going without them is very expensive.",
+          "followups": [
+            "What creates the walls in practice?",
+            "Does the firewall itself come into scope?",
+            "How is the separation tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' store has 3 card terminals, 1 payment server, 60 office computers, and a guest Wi-Fi network, all on one flat network. **Everything is in scope**: all 64 machines, and the Wi-Fi as well.\n\nPanda installs a firewall and moves the 3 terminals and the payment server into a segment of their own that nothing else can reach. Now 4 machines are in scope, along with the firewall that keeps the others out.\n\nThen somebody opens a path \"just for a day\", so that an office computer can print a payment report, and forgets to close it. That computer is back in scope, and so is whatever can get at the card systems through it.",
+          "followups": [
+            "How would Panda notice the forgotten path?",
+            "Does segmentation reduce the 12 requirements?",
+            "Which requirement covers the firewall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On a flat network, one careless click on an office computer can lead to the card numbers. With walls, the same click costs the company one office computer. That is the security side.\n\nThe money side is just as real. Every system in scope has to be configured, logged, patched, and assessed. A company that doesn't know that segmentation is optional *and* useful either thinks that it has broken a rule by having a flat network, or, more often, pays year after year to bring sixty machines up to a standard that only four of them needed.",
+          "followups": [
+            "When might a company choose not to segment?",
+            "What is the cardholder data environment?",
+            "What happens if the walls turn out to leak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-six-goals",
+      "hash": "c98ef5c10d1b",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine keeping a jewelry shop. You put up solid walls and change the locks that came with the building (goal 1). You keep the jewels in a safe (2). You repair what wears out before a thief finds it (3). You decide who gets a key (4). You put up cameras, and now and then try your own doors (5). And you write down the rules, so that all of this still happens when you are away (6).\n\nThe six goals say the same about card data. The twelve requirements are only the details under each of them.",
+          "followups": [
+            "How are the 12 requirements spread over the goals?",
+            "Which goal has the most requirements?",
+            "Which goal covers staff training?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow a thief through Grizzly Inc.'s web shop, and see which goal should have stopped each step.\n\n1. The router still has the password it was sold with: **secure network and systems**.\n2. A server hasn't been patched for a year, and the thief gets in: **vulnerability management**.\n3. An ordinary clerk's account can open everything: **access control**.\n4. The card file is stored in readable form: **protect account data**.\n5. The copying goes on for three weeks, and no one looks at the logs: **monitor and test**.\n6. When it is noticed, nobody knows whom to call: **security policy**, which includes the plan for an incident.\n\nAny one of the first four might have ended it. The fifth would have shortened it.",
+          "followups": [
+            "Which specific requirement matches each step?",
+            "What should the incident plan include?",
+            "Would segmentation have helped here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that sees the standard as twelve boxes tends to check off the ones it can buy. It gets a firewall and antivirus software, and feels most of the way there. The goals show what is missing: nobody watches the logs, nobody has tested anything, and nobody is in charge.\n\nWeakness in one goal cancels strength in another. The best encryption doesn't help if every clerk has the key. Customers whose cards are used by strangers don't care which five goals were met. The thief came in through the sixth.",
+          "followups": [
+            "How does an entity prove that it meets the goals?",
+            "Which goals depend on people more than technology?",
+            "Is there a goal about physical security?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-six-goals.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-six-goals.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6",
+      "hash": "7894a882d141",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These six are about building something solid and keeping it that way. They come in three pairs.\n\n**The network (1, 2):** guard the entrances, and change the settings that everything came with, since factory passwords are printed in manuals that thieves can read. **The data (3, 4):** protect it where it *sits*, and protect it while it *travels* over networks that anyone can listen to. **The upkeep (5, 6):** keep harmful software out, and keep your own software repaired and safely written.\n\nThe pair to keep apart is 3 and 4: at rest, and on the move.",
+          "followups": [
+            "What counts as a public network?",
+            "Where does patching belong?",
+            "What do requirements 7 to 12 cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Outfitters' assessor finds four things in the web shop.\n\n- Card numbers are encrypted in the database, but the shop sends them to the processor over the internet with weak, outdated encryption: **Requirement 4**. The stored data is fine, so it isn't 3.\n- The shop's software has a known flaw, and the repair has been available for eight months: **Requirement 6**.\n- Two servers have no protection against malware: **Requirement 5**.\n- A firewall rule lets any computer on the internet reach the database: **Requirement 1**.\n\nA common mistake is to file the missing repair under 5, since both concern attacks. Requirement 5 is about harmful software getting in. Requirement 6 is about flaws in your own.",
+          "followups": [
+            "What would break Requirement 2?",
+            "What if the database held verification codes?",
+            "Which finding should Kodiak fix first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Protecting data in one place and not the other is the classic half-measure. A shop encrypts its database, tells customers that their cards are safe, and sends the same numbers across a network where they can be read on the way. The thief picks whichever is easier.\n\nDefault settings are the cheapest failure of all. Nobody has to break anything: the password is in the product's manual. When that is how the cards were lost, the shop can hardly tell its bank or its customers that it was the victim of a clever attack.",
+          "followups": [
+            "Which of these requirements protect against ransomware?",
+            "How does a shop show that it patches in time?",
+            "What does strong cryptography mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12",
+      "hash": "0f25ee40ff67",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first six build the house. These six are about *who comes in* and *whether anyone is paying attention*.\n\nSeven, eight, and nine control entry: does this person need it (7), is it really this person (8), and could someone just walk up and take it (9)? Ten keeps a record of who did what, and somebody reads it. Eleven tries the locks on purpose, before a thief does. Twelve holds everything together: written rules, trained staff, vendors under control, and a plan for a bad day.",
+          "followups": [
+            "What is the difference between 7 and 8?",
+            "What kinds of tests does 11 involve?",
+            "Where do vendors fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s assessor visits a store and writes four notes.\n\n- A delivery driver waits alone in the room where the payment server stands: **Requirement 9**, physical access.\n- The system records every login, but the last review of the records was in March: **Requirement 10**, which means monitoring as well as logging.\n- Nobody has checked the network for weaknesses since the store opened: **Requirement 11**.\n- Asked what to do if a terminal has been tampered with, the manager says, \"Call someone, I suppose\": **Requirement 12**, because there is no plan that staff know.\n\nThe second is the subtle one. Bear Co. has the logs, and so thought that it had met the requirement.",
+          "followups": [
+            "How often should logs be reviewed?",
+            "What if the driver had been escorted?",
+            "Which requirement covers shared passwords?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many card thefts are found out late, and often by someone outside the company, such as a bank that notices fraud on cards used at the same shop. The records of the break-in were there all along. Nobody had read them.\n\nThat is what this half of the list is for. The first six requirements try to prevent a break-in, and one day they will fail. After that, whether a thief has three hours or three months with the customers' cards depends on whether anyone was watching, testing, and prepared.",
+          "followups": [
+            "What should an incident response plan contain?",
+            "Why test security that already seems to work?",
+            "Which requirement deals with service providers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-access-requirements",
+      "hash": "a14228b6319c",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three questions stand between a person and the card data, and each has its own requirement.\n\n*Do you need this at all?* That is 7. Most clerks can do their job with the last four digits. *Are you who you say you are?* That is 8, and it takes one login for each person, because \"clerk\" isn't a person. *Can you get your hands on it?* That is 9: the server, the paper receipts, and the backup disk.\n\nIn (a), nobody can tell which clerk did something, so the failure is about identity. In (b), everyone is properly identified and simply sees too much.",
+          "followups": [
+            "Can one situation break both 7 and 8?",
+            "How does least privilege relate to Requirement 7?",
+            "What does Requirement 9 cover besides doors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a call center with 50 agents.\n\n- Each agent has a personal login with a second factor. **Requirement 8 is met.**\n- The screen shows all 50 of them each customer's full card number, though they need only the last four digits to confirm an order. **Requirement 7 is broken.**\n- Old order forms with card numbers written on them are kept in an open closet next to the kitchen. **Requirement 9 is broken.**\n\nKoala's manager protests that the logins are excellent. They are, and they answer a different question. A thief among the agents wouldn't need to fool the login at all: the number is on the screen, and the form is by the coffee machine.",
+          "followups": [
+            "How should Koala fix the screen?",
+            "What should happen to the old forms?",
+            "Would logging catch a dishonest agent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The three failures are repaired by different people. A shared login is fixed by giving everybody an account. Showing too much is fixed by changing roles and screens. An open closet is fixed with a lock. Report \"poor access control\" without saying which, and the company buys a better login system while the forms stay in the closet.\n\nShared logins do extra damage afterward. When card data has been taken and the log says \"cashier\" 9,000 times, the honest cashiers can't be cleared, and the dishonest one can't be found.",
+          "followups": [
+            "How do Requirements 8 and 10 depend on each other?",
+            "Who should approve access to card data?",
+            "How often should access be reviewed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating",
+      "hash": "52a8b611223a",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both let you do something other than what the requirement literally says, but for opposite reasons.\n\nWith the **customized approach**, you *could* follow the recipe, and you have a better one of your own. You show that the dish comes out as it should. It is for organizations that are good at managing risk. With a **compensating control**, you *can't* follow the recipe, because something real stands in the way, such as an old machine that won't do it. You explain the obstacle and put other protection in its place. One is a choice made from strength, and the other a workaround for a limit.",
+          "followups": [
+            "What must a compensating control achieve?",
+            "Who designs the tests for a customized control?",
+            "Can one company use both routes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example.v1",
+          "preset": "card-example",
+          "text": "**Polar Inc.** has a strong security team. For one requirement, it designs its own control, shows that it meets the stated objective, and performs a targeted risk analysis. The assessor works out how to test it. Nothing stopped Polar from doing it the standard way: this is the **customized approach**.\n\n**Cub Co.** has an old warehouse terminal that can't run anti-malware software. The vendor confirms this in writing. Cub documents the constraint, isolates the terminal, lets only approved programs run on it, and checks its activity every day. This is a **compensating control**, recorded on a worksheet.\n\nIf Cub's reason had been \"we didn't get around to it\", there would be no constraint, and so no compensating control.",
+          "followups": [
+            "Why must the control go beyond other requirements?",
+            "What is a targeted risk analysis?",
+            "What happens when Cub replaces the terminal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A merchant that skips a requirement and calls it \"our customized approach\" has a nicer name for a gap. The approach demands *more* work than the standard route: documents, a risk analysis, and tests made to measure. Without them, an assessor will reject it, and the card data was exposed all the while.\n\nThe same goes for compensating controls. Pointing to a firewall that another requirement already demands doesn't make up for anything, because the merchant had to have it anyway. On paper a safeguard was replaced. In fact one was dropped and nothing was added.",
+          "followups": [
+            "What makes a constraint legitimate?",
+            "Which approach do most merchants use?",
+            "How is this like a compensating control in an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-service-providers",
+      "hash": "699af4aefb97",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-service-providers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can hire a driver, but if the car is yours, you still have to see that it is insured. In the same way, a shop can pay an expert to run its checkout page. The expert may do it better than the shop ever could. The shop's own promise to its bank is still the shop's.\n\nSo hiring a good provider isn't the end of the matter. The shop has to know who does what, get it in writing, and look once a year to see whether the provider is still up to standard, since last year's good report says nothing about this one.",
+          "followups": [
+            "What evidence can a provider give?",
+            "What must a shop check before hiring one?",
+            "Which duties always stay with the shop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-service-providers.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. moves its online checkout to Den Pay, which shows a clean compliance report. \"That's PCI taken care of,\" says the owner.\n\nEighteen months later the bank asks some questions.\n\n- *Is Den still compliant?* Nobody has looked since the contract was signed. The check is due at least every 12 months.\n- *Who patches the web page that leads to the checkout?* Den thought that Cub did. Cub thought that Den did. Nothing says which.\n- *What about the card terminals in Cub's store?* Den has nothing to do with them, and nobody has assessed them.\n\nDen did its part well. **Cub isn't compliant**, on account of the three things that were Cub's to do.",
+          "followups": [
+            "What should the written agreement say?",
+            "How would Cub divide up the requirements?",
+            "What if Den's report shows a failure next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-service-providers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The danger sits in the gap between the two companies. Each does its own share and assumes that the other has the rest. Thieves look for precisely those places, such as a page that belongs to the shop but loads the provider's payment form.\n\nWhen cards are stolen there, the bank turns to the shop, because the shop signed the merchant agreement. \"Our provider is certified\" doesn't answer the question. Customers don't see a distinction either: they typed their number on the shop's website, and it is the shop that they stop trusting.",
+          "followups": [
+            "How does HIPAA handle outsourced work?",
+            "What is an Attestation of Compliance?",
+            "How should a shop keep track of its providers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-service-providers.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-service-providers.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-service-providers.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.pci-findings-by-requirement",
+      "hash": "2ab61bacedc8",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look for what was *not done*.\n\nA password that came with the product: nobody **set the thing up** properly. That is configuration, Requirement 2. It is tempting to say 8, since a password is involved, but the problem isn't who is logging in. The equipment was never made safe to begin with.\n\nLogs that no one reads: nobody was **watching**, Requirement 10. No one has tried to break in as a thief would: nobody was **testing**, Requirement 11. Watching tells you what has happened. Testing tells you what could.",
+          "followups": [
+            "What does a penetration test involve?",
+            "When is a password problem Requirement 8 instead?",
+            "Does keeping logs without review meet Requirement 10?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-example.v1",
+          "preset": "card-example",
+          "text": "Three more findings, this time at Grizzly Inc.:\n\n- The payment server was delivered with a file-sharing service switched on. No one uses it, and no one turned it off: **Requirement 2**. A secure setup removes what isn't needed.\n- Ten people have access to the card database, and for six of them nobody can say why: **Requirement 7**, need to know.\n- An employee who left in April can still log in with a personal account: **Requirement 8**, because managing accounts includes closing them.\n\nThe last two are both about access, and they are easy to swap. Ask whether the person *should* have the access as a matter of their job (7), or whether the *account* is being handled properly (8).",
+          "followups": [
+            "What would make one of these Requirement 9?",
+            "How would Grizzly find other unused services?",
+            "Who should be told when an employee leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An assessment report is a work list. Give a finding the wrong number, and it goes to the wrong team, which reads it, sees nothing wrong on its side, and closes it.\n\nThe three here also show how one failure hides another. A default password lets someone in. The unread logs mean that nobody sees them. The missing test means that nobody finds out that this was possible. Fix only the password, and the next way in will stay secret just as long. For customers, that is the difference between a scare and months of fraud on their cards.",
+          "followups": [
+            "Which of the six goals do these findings fall under?",
+            "Who may perform the assessment?",
+            "How are findings followed up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.one-vendor-three-labels",
+      "hash": "cff81cf8dd1d",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One person can be a parent at home, a patient at the dentist, and a passenger on the bus. The person doesn't change. The rules of the place do.\n\nThe cloud vendor is like that. For the health law it is someone who handles patient data for the hospital. For the European law it is someone who handles personal data on orders. For the card industry it is someone who handles payments for a merchant. Each set of rules has its own name for \"the company that does it for you\", and each wants its own promises in writing.",
+          "followups": [
+            "Could one contract cover all three?",
+            "What if the vendor never sees card data?",
+            "Which label comes with the shortest breach deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example.v1",
+          "preset": "card-example",
+          "text": "Not every vendor wears all three labels. Panda Dental, in Ohio, bills insurers electronically, takes credit cards, and has no patients in Europe. Den Cloud hosts its patient records and its payment page.\n\n- **HIPAA:** Den stores patient records for a covered provider, so it is a **business associate**.\n- **PCI DSS:** Den handles card payments for a merchant, so it is a **service provider**.\n- **GDPR:** it doesn't apply to Panda, so Den isn't a **processor** here.\n\nNext year Panda starts online consultations for people in France, priced in euros. Now the third label applies as well, along with a third set of contract terms, although Den's servers and work are exactly what they were.",
+          "followups": [
+            "What would Panda be called under each source?",
+            "What must the third contract contain?",
+            "What if Den hired a backup company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A hospital that signs one agreement and thinks that it is finished has left two sets of rules uncovered. The missing one is usually noticed after a breach. Under one source the vendor promised prompt notice. Under another nobody ever told it that the clock runs in hours, so the hospital misses the 72-hour deadline while waiting for its own vendor to call.\n\nIt also matters to an auditor reading a contract file. \"Vendor agreement: yes\" is no answer. The question is *which* agreements this vendor needs, and whether each one is there.",
+          "followups": [
+            "What does each agreement have to include?",
+            "How do the three breach deadlines compare?",
+            "Who enforces each of the three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example": 1,
+        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-regulations-standards-and-frameworks.breach-deadlines-compared",
+      "hash": "4848f39ff502",
+      "answers": [
+        {
+          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three alarms go off at once, and each has its own timer and rings in a different room.\n\nThe European one is the fastest: three days, and it rings at the *regulator's* office. The American health one allows up to 60 days, and it rings at the *patients'* homes (with the government told as well). The card one has no timer for telling cardholders. It tells you to have a plan and to call the *card companies and your bank*. Comparing 72 hours with 60 days is a little unfair, then, because they aren't deadlines for telling the same people.",
+          "followups": [
+            "When does each clock start?",
+            "Do affected people in the EU get told too?",
+            "Is HHS told on the same deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example.v1",
+          "preset": "card-example",
+          "text": "On June 1 at 9:00 a.m., Koala Health discovers that a thief has copied 1,800 unencrypted patient records, 90 of them from its online patients in Ireland, along with card numbers.\n\n- **By June 4 at 9:00 a.m.:** the supervisory authority in Ireland, for the 90. Health data means high risk, so those 90 people are told as well, without undue delay.\n- **Straight away, under its incident plan:** the payment brands and the bank that processes its cards.\n- **By July 31 at the latest:** all 1,800 patients, because July 31 is 60 days after June 1. HHS is told at the same time (500 or more affected).\n\nIf Koala had planned around the 60 days alone, it would have missed the Irish deadline by eight weeks.",
+          "followups": [
+            "Would the media have to be told?",
+            "What if the records had been encrypted?",
+            "What if only 300 patients had been affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whichever deadline the staff happen to know becomes the one they work to. A U.S. hospital that knows HIPAA well may calmly begin its investigation, with two months in mind, and break European law before the week is out.\n\nA single plan has to list all the clocks beside one another, with a name next to each. It has to put the shortest first. And it has to say that the bank must be called although no deadline forces it, since each hour in which the bank doesn't know is an hour in which the stolen cards still work.",
+          "followups": [
+            "What should be decided before a breach happens?",
+            "Can encryption stop all three clocks?",
+            "Whom does a vendor have to notify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example": 1,
+        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-matters": 1
+      }
+    }
+  ]
+}
