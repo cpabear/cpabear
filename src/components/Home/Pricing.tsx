@@ -88,7 +88,7 @@ function usePlans(): Plan[] {
         {
           icon: MessageCircleQuestion,
           text: "Ask AI about any section, question, or flashcard",
-          note: "10 questions a day, and no limit on suggested answers for multiple choice",
+          note: "10 questions a day, and no limit on the answers to suggested questions",
           highlight: "Ask AI",
         },
       ],
