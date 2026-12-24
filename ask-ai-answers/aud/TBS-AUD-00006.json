@@ -3,9 +3,9 @@
   "hash": "2df826cba3da",
   "answers": [
     {
-      "id": "TBS-AUD-00006.tbs-concept.v1",
+      "id": "TBS-AUD-00006.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The audit file must be complete by a deadline, kept for years, and able to show what was done and when.\n\n- **Completion.** Nonissuers have 60 days and issuers 14 days, both counted from the report release date.\n- **Retention.** At least five years for nonissuers and seven for issuers, also from release.\n- **Assembly and later changes.** Evidence agreed before the report date may be written up. After completion, you may add, with date, people and reasons, but not delete.\n- **Content.** Identify items tested. For issuers, oral explanation alone cannot prove work was done. The file is not the client's books.\n\nEllery follows GAAS and Corliss PCAOB standards, so apply each rule set. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
+      "text": "The audit file must be complete by a deadline, kept for years, and able to show what was done and when.\n\n- **Completion.** Nonissuers have 60 days and issuers 14 days, both counted from the report release date.\n- **Retention.** At least five years for nonissuers and seven for issuers, also from release.\n- **Assembly and later changes.** During assembly, the team may write up evidence that it obtained and agreed on before the report date. After the completion date, it may not delete anything. It may add to the file if it shows when, by whom, and why.\n- **Content.** The file must identify the specific items tested. For issuers, an oral explanation alone cannot prove that work was done. The file does not replace the client's own books.\n\nEllery follows GAAS and Corliss PCAOB standards, so apply each rule set. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
       "followups": [
         "What is the difference between report date and release date?",
         "What may be discarded during assembly?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00006.tbs-steps.v1",
+      "id": "TBS-AUD-00006.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ellery completion date.** A nonissuer has 60 days after the report release date to complete its file. Ellery's release was March 9, so choose May 8, Year 3.\n2. **Corliss completion date.** An issuer has 14 days after release. Corliss's release was March 4, so keep the original March 18, Year 3.\n3. **\"Staff may discard superseded drafts\".** Keep the text, because superseded drafts and duplicates do not need to stay in the final file.\n4. **\"Ellery's sales cutoff test\".** Keep the text. The results were agreed on February 24, before the March 2 report date, so writing them up is allowed.\n5. **\"Tested a sample of 40\".** Choose the version identifying each invoice by number and date, with preparer, reviewer, results and conclusion. Another auditor needs these to follow the test.\n6. **Oral explanation for Corliss.** Oral explanation alone cannot show that work was done. Choose the version requiring persuasive other evidence.\n7. **\"Both files must be kept\".** Choose at least five years for Ellery and seven for Corliss, both counted from the report release date.\n8. **\"If the PCAOB inspection team asks\".** Do not replace the working paper. Choose the added memo showing its date, preparer, reviewer and reasons, with the original left in place.\n9. **\"At the request of Ellery's CFO\".** Delete the text, because audit documentation cannot replace the client's own accounting records.",
+      "text": "1. **Ellery completion date.** A nonissuer has 60 days after the report release date to complete its file. Ellery's release was March 9, so choose May 8, Year 3.\n2. **Corliss completion date.** An issuer has 14 days after release. Corliss's release was March 4, so keep the original March 18, Year 3.\n3. **\"Staff may discard superseded drafts\".** Keep the text, because superseded drafts and duplicates do not need to stay in the final file.\n4. **\"Ellery's sales cutoff test\".** Keep the text. The results were agreed on February 24, before the March 2 report date, so writing them up is allowed.\n5. **\"Tested a sample of 40\".** Choose the version identifying each invoice by number and date, with preparer, reviewer, results and conclusion. Another auditor needs these to follow the test.\n6. **Oral explanation for Corliss.** Oral explanation alone cannot show that work was done. Choose the version requiring persuasive other evidence.\n7. **\"Both files must be kept\".** Ellery is a nonissuer and Corliss is an issuer, whose file must be kept longer. Choose at least five years for Ellery and seven for Corliss, both counted from the report release date.\n8. **\"If the PCAOB inspection team asks\".** By summer the completion date has passed, so a working paper may not be replaced, but material may be added. Choose the added memo showing its date, preparer, reviewer and reasons, with the original left in place.\n9. **\"At the request of Ellery's CFO\".** Delete the text, because audit documentation cannot replace the client's own accounting records.",
       "followups": [
         "Why can't a working paper be backdated?",
         "What if evidence conflicts with a final conclusion?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00006.tbs-concept": 1,
-    "TBS-AUD-00006.tbs-steps": 1,
+    "TBS-AUD-00006.tbs-concept": 2,
+    "TBS-AUD-00006.tbs-steps": 2,
     "TBS-AUD-00006.tbs-exhibits": 1
   }
 }

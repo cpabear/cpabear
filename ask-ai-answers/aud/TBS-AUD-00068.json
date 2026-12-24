@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00068.tbs-exhibits.v1",
+      "id": "TBS-AUD-00068.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Management's Schedule of Legal Matters.** Note each firm and matter, management's evaluation, and what was recorded for Ellenbrook. Compare the firms listed with the other evidence.\n\n**Status of Letters of Audit Inquiry.** Each item is one row of the first table. Check who replied or sends, the effective date, the limits stated, and the March 12 expected report date. Item 1 gives the range and insurance facts for the second table and the entry. Materiality at the end drives the third table, along with what each situation says.",
+      "text": "**Management's Schedule of Legal Matters.** Note each firm and matter, management's evaluation, and what was recorded for Ellenbrook. Compare the firms listed with the other evidence.\n\n**Status of Letters of Audit Inquiry.** Each item is one row of the first table. Check who replied and to whom, who would send the letter, the effective date, the limits stated, and the March 12 expected report date. Item 1 gives the range and insurance facts for the second table and the entry. The third table turns on what each situation says, including the partner's judgments. Materiality at the end only helps you check the last one.",
       "followups": [
         "How current must a lawyer's response be?",
         "What limits may a lawyer place on a reply?",
@@ -42,6 +42,6 @@
   "versions": {
     "TBS-AUD-00068.tbs-concept": 1,
     "TBS-AUD-00068.tbs-steps": 1,
-    "TBS-AUD-00068.tbs-exhibits": 1
+    "TBS-AUD-00068.tbs-exhibits": 2
   }
 }

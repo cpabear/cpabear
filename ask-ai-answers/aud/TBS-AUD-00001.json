@@ -3,9 +3,9 @@
   "hash": "5efeff78a704",
   "answers": [
     {
-      "id": "TBS-AUD-00001.tbs-concept.v1",
+      "id": "TBS-AUD-00001.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A firm judges a matter by the threat it creates to independence, then by what the Code requires about it.\n\n- **Self-review and management participation.** Auditing your own work is self-review. Doing management's job, such as authorizing payments, is management participation, and no safeguard cures it.\n- **Self-interest.** A direct financial interest held by a covered member or immediate family impairs independence, however small.\n- **Familiarity.** A team member whose close relative holds a key position at the client impairs independence.\n- **Adverse interest.** It arises when the firm's interests oppose the client's. A lawsuit naming both as defendants does not by itself create it.\n\nEach matter in the memo turns on who is involved and what relationship or act it is. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "text": "A firm judges a matter by the threat it creates to independence, then by what the Code requires about it.\n\n- **Self-review and management participation.** Auditing your own work is self-review. The firm may prepare records it will audit only if a qualified client employee oversees it. Doing management's job, such as authorizing payments, is management participation, and no safeguard cures it.\n- **Self-interest.** A direct financial interest held by a covered member or immediate family impairs independence, however small. An inherited one does not if it is disposed of promptly, within 30 days.\n- **Familiarity.** A team member whose close relative holds a key position at the client impairs independence.\n- **Adverse interest.** It arises when the firm's interests oppose the client's. A lawsuit naming both as defendants does not by itself create it.\n\nEach matter turns on who is involved and what that person holds or does. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
       "followups": [
         "What makes someone a covered member?",
         "Which nonattest services can an auditor never provide?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00001.tbs-concept": 1,
+    "TBS-AUD-00001.tbs-concept": 2,
     "TBS-AUD-00001.tbs-steps": 1,
     "TBS-AUD-00001.tbs-exhibits": 1
   }

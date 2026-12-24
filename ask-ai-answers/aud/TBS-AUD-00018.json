@@ -3,9 +3,9 @@
   "hash": "fc96102cb999",
   "answers": [
     {
-      "id": "TBS-AUD-00018.tbs-concept.v1",
+      "id": "TBS-AUD-00018.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Planned responses must match the assessed risks, both overall and for each assertion.\n\n- **Financial statement level.** A fraud risk there needs overall responses, such as experienced staff, closer supervision, skepticism, and unpredictability.\n- **Significant risks.** A control relied on must be tested this year. If only substantive procedures respond, they must include tests of details.\n- **Prior-year evidence.** It can support reliance on an unchanged control that does not address a significant risk, if confirmed by inquiry plus observation or inspection.\n- **Always.** Material balances need substantive procedures, and interim results must be rolled forward.\n\nPennefold's planned sale raises risk across the statements. See [Detection Risk and the Auditor's Response](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response).",
+      "text": "Planned responses must match the assessed risks, both overall and for each assertion.\n\n- **Financial statement level.** A fraud risk there needs overall responses, such as experienced staff, closer supervision, skepticism, and unpredictability.\n- **Significant risks.** A control relied on must be tested this year. If only substantive procedures respond, they must include tests of details.\n- **Prior-year evidence.** It can support reliance on an unchanged control that does not address a significant risk, if confirmed by inquiry plus observation or inspection. The control must still be tested at least once in every third audit.\n- **Material balances.** Each one needs substantive procedures, whatever its assessed risk.\n- **Interim work.** Tests done before year end must be extended to year end with further procedures.\n\nPennefold's planned sale raises risk across the statements. See [Detection Risk and the Auditor's Response](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response).",
       "followups": [
         "What makes a risk significant?",
         "When can prior-year control tests be used?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00018.tbs-steps.v1",
+      "id": "TBS-AUD-00018.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Because the team knows Pennefold well\".** Revise it: assign more experienced staff, increase supervision, and emphasize skepticism, because of the sale-driven fraud risk.\n2. **\"We will also build unpredictability\".** Keep the original text, since unpredictable procedures are a required response to fraud risk.\n3. **\"Revenue cutoff\".** Revise it to include tests of details, comparing shipping records with sales around year end. Analytics alone cannot answer a significant risk.\n4. **\"Warranty reserve\".** Revise it: test the controller's review in Year 2, because it addresses a significant risk.\n5. **\"Purchases\".** Keep the original text. The risk is not significant, and inquiry plus the change log show no change.\n6. **\"Accounts receivable\".** Revise it: cover October through December with further substantive procedures, together with control tests for those months.\n7. **\"Inventory valuation\".** Revise it: test more items than in Year 1, comparing costs with selling prices after year end, because the risk is high.\n8. **\"Because control risk for payroll\".** Delete the text. Maximum control risk needs no control tests.\n9. **\"Prepaid expenses\".** Revise it: perform substantive procedures, because $640,000 exceeds the $400,000 materiality.",
+      "text": "1. **\"Because the team knows Pennefold well\".** Revise it: assign more experienced staff, increase supervision, and emphasize skepticism, because of the sale-driven fraud risk.\n2. **\"We will also build unpredictability\".** Keep the original text, since unpredictable procedures are a required response to fraud risk.\n3. **\"Revenue cutoff\".** Revise it to include tests of details, comparing shipping records with sales around year end. The team relies on no controls here, and then analytical procedures alone are not enough for a significant risk.\n4. **\"Warranty reserve\".** Revise it: test the controller's review in Year 2, because it addresses a significant risk.\n5. **\"Purchases\".** Keep the original text. The risk is not significant, and inquiry plus the change log show no change.\n6. **\"Accounts receivable\".** Results at September 30 must be extended to year end. Revise it: cover October through December with further substantive procedures, together with control tests for those months.\n7. **\"Inventory valuation\".** Revise it: test more items than in Year 1, comparing costs with selling prices after year end, because the risk is high.\n8. **\"Because control risk for payroll\".** Delete the text. The team assessed control risk at the maximum, so it does not rely on these controls, and testing them would serve no purpose.\n9. **\"Prepaid expenses\".** Revise it: perform substantive procedures, because $640,000 exceeds the $400,000 materiality.",
       "followups": [
         "Why isn't inquiry alone enough for prior-year evidence?",
         "Why must material balances always be tested?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00018.tbs-concept": 1,
-    "TBS-AUD-00018.tbs-steps": 1,
+    "TBS-AUD-00018.tbs-concept": 2,
+    "TBS-AUD-00018.tbs-steps": 2,
     "TBS-AUD-00018.tbs-exhibits": 1
   }
 }

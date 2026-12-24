@@ -3,9 +3,9 @@
   "hash": "d94719d77c8e",
   "answers": [
     {
-      "id": "TBS-AUD-00019.tbs-concept.v1",
+      "id": "TBS-AUD-00019.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An auditor may use internal auditors and specialists, but keeps sole responsibility for the opinion and for significant judgments.\n\n- **Using internal audit's work.** The function needs objectivity, competence and a disciplined approach. The auditor reperforms some of the work.\n- **Direct assistance.** It is barred for people with significant threats to objectivity, their own reported work, and significant judgments. It needs written agreements.\n- **Specialists.** A management's specialist's work is evaluated as evidence. An auditor's specialist's findings must be relevant, reasonable and consistent with other evidence.\n- **Reporting.** An unmodified report does not mention a specialist.\n\nAt Thornlea, first decide whose work each matter involves. See [Using the Internal Audit Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-internal-audit-function).",
+      "text": "An auditor may use internal auditors and specialists, but keeps sole responsibility for the opinion and for significant judgments.\n\n- **Using internal audit's work.** The function needs objectivity, competence and a disciplined approach. The auditor reperforms some of the work.\n- **Direct assistance.** Internal auditors may work under the team's supervision once they and the client agree in writing. They may not if they face significant threats to objectivity, if internal audit has already reported on work they did in that area, or if the task needs significant judgment.\n- **Specialists.** A management's specialist's work is evaluated as evidence. An auditor's specialist's findings must be relevant, reasonable and consistent with other evidence.\n- **Reporting.** An unmodified report does not mention a specialist.\n\nAt Thornlea, first decide whose work each matter involves. See [Using the Internal Audit Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-internal-audit-function).",
       "followups": [
         "What is direct assistance?",
         "How does an auditor's specialist differ from management's specialist?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00019.tbs-concept": 1,
+    "TBS-AUD-00019.tbs-concept": 2,
     "TBS-AUD-00019.tbs-steps": 1,
     "TBS-AUD-00019.tbs-exhibits": 1
   }

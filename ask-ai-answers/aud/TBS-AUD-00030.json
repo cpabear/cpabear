@@ -3,9 +3,9 @@
   "hash": "df76ff22f1d0",
   "answers": [
     {
-      "id": "TBS-AUD-00030.tbs-concept.v1",
+      "id": "TBS-AUD-00030.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "For debt and equity, the auditor looks beyond agreeing balances to completeness, covenants, classification, and authorization.\n\n- **Lenders.** Confirm even zero-balance lenders, to find unrecorded borrowing.\n- **Covenants.** After a violation, debt is current unless the lender waives its demand right for more than one year from the balance sheet date.\n- **Refinancing.** Short-term debt is noncurrent only up to what a qualifying agreement, signed before issuance, makes available.\n- **Dividends.** A liability arises at declaration, on outstanding shares only.\n- **Analytics.** Compare differences with the procedure's threshold.\n\nThe Stonebridge memo's passages turn on these ideas. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
+      "text": "For debt and equity, the auditor looks beyond agreeing balances to completeness, covenants, classification, and authorization.\n\n- **Lenders.** Confirm even zero-balance lenders, to find unrecorded borrowing.\n- **Covenants.** After a violation, debt is current unless the lender waives its demand right for more than one year from the balance sheet date.\n- **Refinancing.** Short-term debt can be noncurrent if the company intends to refinance it long term and signs a qualifying agreement before the statements are issued. Only the amount that the agreement makes available counts.\n- **Dividends.** A liability arises at declaration, on outstanding shares only.\n- **Analytics.** Compare differences with the procedure's threshold.\n\nThe Stonebridge memo's passages turn on these ideas. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
       "followups": [
         "What does a debt covenant violation do to classification?",
         "Why exclude treasury shares from dividends?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00030.tbs-exhibits.v1",
+      "id": "TBS-AUD-00030.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Debt Summary.** Use lenders, balances, rates, due dates, and the covenant to check the confirmation, covenant, refinancing, and interest passages. Note the line of credit's balance, the principal payment date, the recorded interest, and both coverage ratios, asking which ratio an auditor should rely on.\n\n**Minutes and Agreements.** Check the dividend passages against the declaration dates and share counts. Check the Ashcombe passage against the waiver's end date, and the Larchfield passage against the agreement's amount, date, and terms. The transfer agent note supports the capital stock passages.\n\n**Planning Notes.** Use the interest threshold and performance materiality for the interest passage, deciding which applies. The expected issuance date helps with the refinancing and waiver passages.",
+      "text": "**Debt Summary.** Use lenders, balances, rates, due dates, and the covenant to check the confirmation, covenant, refinancing, and interest passages. Note the line of credit's balance, the principal payment date, the recorded interest, and both coverage ratios, asking which ratio an auditor should rely on.\n\n**Minutes and Agreements.** Check the dividend passages against the declaration dates and share counts. Check the Ashcombe passage against the waiver's end date, and the Larchfield passage against the agreement's amount, date, and terms. For the capital stock passages, note who the transfer agent is, and decide what its reply about shares can and cannot show.\n\n**Planning Notes.** Use the interest threshold and performance materiality for the interest passage, deciding which applies. The expected issuance date helps with the refinancing and waiver passages.",
       "followups": [
         "What does a confirmation of debt prove?",
         "Why look at minutes after year end?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00030.tbs-concept": 1,
+    "TBS-AUD-00030.tbs-concept": 2,
     "TBS-AUD-00030.tbs-steps": 1,
-    "TBS-AUD-00030.tbs-exhibits": 1
+    "TBS-AUD-00030.tbs-exhibits": 2
   }
 }

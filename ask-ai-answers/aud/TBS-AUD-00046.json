@@ -3,9 +3,9 @@
   "hash": "0543f9f58145",
   "answers": [
     {
-      "id": "TBS-AUD-00046.tbs-concept.v1",
+      "id": "TBS-AUD-00046.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor's responsibility for each part of an annual report depends on what kind of information it is.\n\n- **Basic financial statements.** Audited, with opinions.\n- **Supplementary information the firm was engaged to report on.** An opinion in relation to the basic statements as a whole.\n- **Required supplementary information (RSI).** Limited procedures and no assurance.\n- **Other information.** Read for material inconsistency and no assurance.\n\nA problem in one part affects only the matching part of the report. Ashby Falls has all four kinds, so classify each section before judging each finding. See [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
+      "text": "The auditor's responsibility for each part of an annual report depends on what kind of information it is.\n\n- **Basic financial statements.** The auditor audits them and expresses opinions on them.\n- **Supplementary information the firm was engaged to report on.** The auditor gives an opinion on it in relation to the basic statements as a whole.\n- **Required supplementary information (RSI).** The auditor applies limited procedures and gives no assurance.\n- **Other information.** The auditor reads it for material inconsistencies and gives no assurance.\n\nA problem in one part usually affects only the matching part of the report. Ashby Falls has all four kinds, so classify each section before judging each finding. See [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
       "followups": [
         "How does RSI differ from other information?",
         "What happens if other information is materially misstated?",
@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00046.tbs-exhibits.v1",
+      "id": "TBS-AUD-00046.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Annual Report Contents.** The section and its contents tell you what kind of information each part is, which drives every row of the first table. Note where the basic financial statements, required supplementary information, and combining statements sit.\n\n**Engagement Facts and Findings.** Item 1 shows what the firm was engaged to opine on and what the GASB requires. Items 3 to 8 each match a row in the second table. For each, weigh what kind of information is affected, whether it is material, and whether it was corrected. Item 2 confirms that the firm had the whole draft before its report date. You can skip the residents and fund count in item 9.",
       "followups": [
         "Which parts of an ACFR are audited?",
         "What procedures apply to required supplementary information?",
-        "What is supplementary information in relation to?"
+        "What does an \"in relation to\" opinion mean?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     }
   ],
   "versions": {
-    "TBS-AUD-00046.tbs-concept": 1,
+    "TBS-AUD-00046.tbs-concept": 2,
     "TBS-AUD-00046.tbs-steps": 1,
-    "TBS-AUD-00046.tbs-exhibits": 1
+    "TBS-AUD-00046.tbs-exhibits": 2
   }
 }

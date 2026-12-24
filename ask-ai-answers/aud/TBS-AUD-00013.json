@@ -3,9 +3,9 @@
   "hash": "5feb6e42c549",
   "answers": [
     {
-      "id": "TBS-AUD-00013.tbs-concept.v1",
+      "id": "TBS-AUD-00013.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A control deficiency is classified by how likely a misstatement is and how large it could be.\n\n- **Likelihood.** Is a misstatement reasonably possible? A tested, effective compensating control may mean it is not.\n- **Magnitude.** If it is, could it be material? Look at all the amounts exposed, not only errors found. Material means a material weakness. Otherwise, under this firm's guidance, it is a significant deficiency if above the clearly trivial amount.\n- **Indicators.** Senior management fraud and a material misstatement the controls missed point to a material weakness.\n- **Design or operation.** Design means the needed control is missing or could not work. Operation means a sound control was not performed properly.\n\nWeigh each Ostrander item alone, then combine related ones. See [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity).",
+      "text": "A control deficiency is classified by how likely a misstatement is and how large it could be.\n\n- **Likelihood.** First ask whether a misstatement is reasonably possible. A compensating control that was tested and found effective may mean it is not.\n- **Magnitude.** Then ask how large the misstatement could be, looking at all the amounts exposed and not only at errors found. If it could be material, the deficiency is a material weakness. Otherwise, under this firm's guidance, it is a significant deficiency if above the clearly trivial amount.\n- **Indicators.** Senior management fraud and a material misstatement the controls missed point to a material weakness.\n- **Design or operation.** Design means the needed control is missing or could not work. Operation means a sound control was not performed properly.\n\nWeigh each Ostrander item alone, then combine related ones. See [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity).",
       "followups": [
         "What is a compensating control?",
         "Which deficiencies must be communicated in writing?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00013.tbs-concept": 1,
+    "TBS-AUD-00013.tbs-concept": 2,
     "TBS-AUD-00013.tbs-steps": 1,
     "TBS-AUD-00013.tbs-exhibits": 1
   }

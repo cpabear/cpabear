@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00039.tbs-steps.v1",
+      "id": "TBS-AUD-00039.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Alder Ridge (B2).** Refusing the write-down leaves a material misstatement confined to inventory. Give a qualified opinion for misstatement.\n2. **Brookvale (B3).** No alternative procedure exists, and the possible effects are material but not pervasive. Give a qualified opinion for inability to obtain evidence.\n3. **Cinder Lane (B4).** Failing to consolidate the controlled subsidiary is a material and pervasive GAAP departure, so the opinion is adverse.\n4. **Dunmore (B5; B2 of the second table).** Missing records have pervasive possible effects: disclaim. Use the \"Disclaimer of Opinion\" heading with \"We were engaged to audit.\"\n5. **Elmswood and Hollis (B6, B9).** Both get unmodified opinions. Elmswood adequately discloses its going concern doubt, and Hollis's $38,000 is below the $150,000 materiality.\n6. **Fairhaven (B7).** Management refuses the representations about its own responsibilities, which calls for a disclaimer of opinion.\n7. **Glenrock (B8).** Opening inventory affects Year 2 results and cash flows, not the closing balance sheet. Give an unmodified opinion on the balance sheet and a qualified one on the other statements.\n8. **Cash request (B3).** The Email from the Cinder Lane Engagement Partner asks for a cash sentence. Decline, because it would be a piecemeal opinion beside an adverse one.",
+      "text": "1. **Alder Ridge (B2).** Refusing the write-down leaves a material misstatement confined to inventory. Give a qualified opinion for misstatement.\n2. **Brookvale (B3).** No alternative procedure exists, and the possible effects are material but not pervasive. Give a qualified opinion for inability to obtain evidence.\n3. **Cinder Lane (B4).** Failing to consolidate the controlled subsidiary is a material and pervasive GAAP departure, so the opinion is adverse.\n4. **Dunmore (B5; B2 of the second table).** Missing records have pervasive possible effects: disclaim. Use the \"Disclaimer of Opinion\" heading with \"We were engaged to audit.\"\n5. **Elmswood and Hollis (B6, B9).** Both get unmodified opinions. Elmswood adequately discloses its going concern doubt, and Hollis's $38,000 is below the $150,000 materiality.\n6. **Fairhaven (B7).** Management refuses the representations about its own responsibilities, which calls for a disclaimer of opinion.\n7. **Glenrock (B8).** Opening inventory affects Year 2 results and cash flows, not the closing balance sheet. Give an unmodified opinion on the balance sheet and a qualified one on the other statements.\n8. **Cash request (B3 of the second table).** The Email from the Cinder Lane Engagement Partner asks for a cash sentence. Decline, because it would be a piecemeal opinion beside an adverse one.",
       "followups": [
         "Why does a disclaimer change the opening wording?",
         "Why is Glenrock's balance sheet unmodified?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00039.tbs-concept": 1,
-    "TBS-AUD-00039.tbs-steps": 1,
+    "TBS-AUD-00039.tbs-steps": 2,
     "TBS-AUD-00039.tbs-exhibits": 1
   }
 }

@@ -3,9 +3,9 @@
   "hash": "15326a2b4940",
   "answers": [
     {
-      "id": "TBS-AUD-00060.tbs-concept.v1",
+      "id": "TBS-AUD-00060.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In an agreed-upon procedures engagement, the accountant performs set procedures and reports the findings, with no opinion or conclusion.\n\n- **Report.** The title includes \"independent\". It names the responsible party and follows the attestation standards.\n- **Findings.** They state factual results in full, unless an agreed threshold applies, which the report describes.\n- **Independence.** It is required from the responsible party.\n- **Restricted use.** An alert is optional under SSAE 19.\n\nHere, the bank engaged the firm, but Maplecrest prepared the documents. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
+      "text": "In an agreed-upon procedures engagement, the accountant performs set procedures and reports the findings, with no opinion or conclusion.\n\n- **Report.** The title includes \"independent\". The report names the responsible party and says that the work followed the attestation standards.\n- **Findings.** They state factual results in full, unless an agreed threshold applies, which the report describes.\n- **Independence.** The accountant must be independent of the responsible party.\n- **Restricted use.** An alert is optional under SSAE 19.\n\nHere, the bank engaged the firm, but Maplecrest prepared the documents. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
       "followups": [
         "How does an agreed-upon procedures report differ from a review?",
         "Who must acknowledge that the procedures are appropriate?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00060.tbs-concept": 1,
+    "TBS-AUD-00060.tbs-concept": 2,
     "TBS-AUD-00060.tbs-steps": 1,
     "TBS-AUD-00060.tbs-exhibits": 1
   }

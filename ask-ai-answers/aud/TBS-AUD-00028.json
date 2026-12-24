@@ -3,9 +3,9 @@
   "hash": "8fe7ff7345c8",
   "answers": [
     {
-      "id": "TBS-AUD-00028.tbs-concept.v1",
+      "id": "TBS-AUD-00028.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A confirmation is evidence only if the reply is reliable, and every exception or nonresponse must be followed up.\n\n- **Reliability.** A reply from an unexpected address needs checking directly with the customer through contact details the auditor obtains.\n- **Exceptions.** A timing difference is not a misstatement once verified. A cutoff or pricing error is.\n- **Nonresponses.** Alternative procedures, such as matching later cash receipts to open invoices, can support a balance.\n- **Undeliverable requests.** They raise whether the customer exists.\n\nThe overstatement is only the part that is wrong at year end. Quillfeather's six results each test one of these points. See [Evaluating Responses](/aud/audit-evidence-and-procedures/external-confirmations#evaluating-responses).",
+      "text": "A confirmation is evidence only if the reply is reliable, and every exception or nonresponse must be followed up.\n\n- **Reliability.** A reply from an unexpected address needs checking directly with the customer through contact details the auditor obtains.\n- **Exceptions.** A timing difference is not a misstatement once verified. A cutoff or pricing error is.\n- **Nonresponses.** Alternative procedures, such as matching later cash receipts to open invoices, can support a balance.\n- **Undeliverable requests.** They raise the question of whether the customer exists, so the auditor looks for evidence from outside the company.\n\nThe overstatement is only the part that is wrong at year end. Quillfeather's six results each test one of these points. See [Evaluating Responses](/aud/audit-evidence-and-procedures/external-confirmations#evaluating-responses).",
       "followups": [
         "What counts as an alternative procedure for receivables?",
         "How is a timing difference different from a misstatement?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00028.tbs-concept": 1,
+    "TBS-AUD-00028.tbs-concept": 2,
     "TBS-AUD-00028.tbs-steps": 1,
     "TBS-AUD-00028.tbs-exhibits": 1
   }

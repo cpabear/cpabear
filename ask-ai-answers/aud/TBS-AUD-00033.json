@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00033.tbs-steps.v1",
+      "id": "TBS-AUD-00033.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"which comprise the balance sheet\" (periods).** The Email From Engagement Partner shows two audited years, so name balance sheets for Year 2 and Year 1 and statements for the years then ended.\n2. **\"to the best of our knowledge\" and \"Dana Whitcombe\" (wording and signers).** Keep both original texts. Management may give representations to the best of its knowledge and belief, having made the inquiries it considers necessary. The chief executive and chief financial officers, who are responsible, sign.\n3. **\"We have no knowledge of any fraud\" (fraud).** Pick the wording with no $50,000 limit that covers management, employees with significant internal control roles, and others whose fraud could be material. Omit any claim that the audit detects it.\n4. **\"The attached summary\" (misstatements).** Keep item 3 on the summary, state that the effects are immaterial individually and in aggregate, and record management's disagreement.\n5. **\"Because of this representation\" (legal letter).** Delete it, because representations cannot replace the letter of audit inquiry.\n6. **Situations 1 and 2 (B2, B3).** Disclaim or withdraw. Missing responsibility representations, or a CFO who faked documents, undermine the whole audit.\n7. **Bonds (B4; B2 of the second table).** Qualify for inability to obtain evidence. The $380,000 gap between cost and fair value exceeds $310,000 materiality, but only one investment is affected. Use \"except for the possible effects.\"\n8. **Inventory (B5).** Management's exception describes a departure from GAAP. Give a qualified opinion for misstatement, because $420,000 is material but confined to inventory and cost of sales.\n9. **Wrong date (B6).** Get a letter dated as of the report date; then the opinion is unmodified.\n10. **Travel (B7; B3 of the second table).** Date the report March 16, Year 3, when management signs, extending subsequent events work to then. The opinion is unmodified.",
+      "text": "1. **\"which comprise the balance sheet\" (periods).** The Email From Engagement Partner shows two audited years, so name balance sheets for Year 2 and Year 1 and statements for the years then ended.\n2. **\"to the best of our knowledge\" and \"Dana Whitcombe\" (wording and signers).** Keep both original texts. Management may give representations to the best of its knowledge and belief, having made the inquiries it considers necessary. The chief executive and chief financial officers, who are responsible, sign.\n3. **\"We have no knowledge of any fraud\" (fraud).** Pick the wording with no $50,000 limit that covers management, employees with significant internal control roles, and others whose fraud could be material. Omit any claim that the audit detects it.\n4. **\"The attached summary\" (misstatements).** Keep item 3 on the summary, state that the effects are immaterial individually and in aggregate, and record management's disagreement.\n5. **\"Because of this representation\" (legal letter).** Delete it, because representations cannot replace the letter of audit inquiry.\n6. **Situations 1 and 2 (B2, B3).** Disclaim or withdraw. Missing responsibility representations, or a CFO who faked documents, undermine the whole audit.\n7. **Bonds (B4; B2 of the second table).** Qualify for inability to obtain evidence. The $380,000 gap between cost and fair value exceeds $310,000 materiality, but only one investment is affected. Use \"except for the possible effects.\"\n8. **Inventory (B5).** Management's exception describes a departure from GAAP. Give a qualified opinion for misstatement, because $420,000 is material but confined to inventory and cost of sales.\n9. **Wrong date (B6).** The representations must cover events up to the report date, and a December 31 letter does not. Get a letter dated as of the report date; then the opinion is unmodified.\n10. **Travel (B7; B3 of the second table).** Date the report March 16, Year 3, when management signs, extending subsequent events work to then. The opinion is unmodified.",
       "followups": [
         "Why does doubt about integrity outweigh a small amount?",
         "When is a qualified opinion not enough?",
@@ -27,11 +27,11 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00033.tbs-exhibits.v1",
+      "id": "TBS-AUD-00033.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Email From Engagement Partner.** Check the periods in the letter against the years audited, and the signers against who is responsible. Test the materiality threshold against each representation that uses it. The notes on litigation and misstatements show what those passages must square with. The bond and date facts help with Part 2 and Part 3. You can skip the lease with the chief executive officer's partnership.\n\n**Summary of Uncorrected Misstatements.** Use it to check what the letter says about misstatements, including management's disagreement on item 3. The materiality figure is the yardstick for judging the bonds and inventory situations. The individual effects matter less, since management's refusal to correct is already stated.",
       "followups": [
-        "What can management's knowledge wording limit?",
+        "When may management say \"to the best of our knowledge\"?",
         "How are uncorrected misstatements reported in the letter?",
         "Which representations can materiality limit?"
       ],
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00033.tbs-concept": 1,
-    "TBS-AUD-00033.tbs-steps": 1,
-    "TBS-AUD-00033.tbs-exhibits": 1
+    "TBS-AUD-00033.tbs-steps": 2,
+    "TBS-AUD-00033.tbs-exhibits": 2
   }
 }

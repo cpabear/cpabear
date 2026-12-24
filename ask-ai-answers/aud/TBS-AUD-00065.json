@@ -27,11 +27,11 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00065.tbs-exhibits.v1",
+      "id": "TBS-AUD-00065.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Group Structure.** Use it for the second table: Drummore's assets and revenues against the consolidated totals. It also shows which firm covers which component. The other components' amounts change no answer.\n\n**Group Planning Memo.** Items 1 to 5 each decide one firm's treatment, so note its independence, competence, report restrictions, and role. Item 6 gives the figures and policy for Ambergate de Mexico's component performance materiality, including the significant risk in item 1. You can skip the board and audit committee detail in item 7.",
       "followups": [
-        "What makes a component auditor's report usable for reference?",
+        "When may a group auditor make reference to another auditor's work?",
         "What must a group auditor tell component auditors?",
         "How does a significant risk affect component work?"
       ],
@@ -42,6 +42,6 @@
   "versions": {
     "TBS-AUD-00065.tbs-concept": 1,
     "TBS-AUD-00065.tbs-steps": 1,
-    "TBS-AUD-00065.tbs-exhibits": 1
+    "TBS-AUD-00065.tbs-exhibits": 2
   }
 }

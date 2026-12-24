@@ -3,9 +3,9 @@
   "hash": "372b8ff8201f",
   "answers": [
     {
-      "id": "TBS-AUD-00048.tbs-concept.v1",
+      "id": "TBS-AUD-00048.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A special-purpose framework is a basis other than GAAP, such as cash, tax, regulatory, or contractual. The report must warn readers about it, and the statements are judged against that framework.\n\n- **Basis of Accounting paragraph.** Required for special-purpose statements other than general-use regulatory ones, with a purpose description and restricted-use alert for regulatory and contractual bases.\n- **General-use regulatory basis.** Two opinions, one on GAAP and one on the regulatory basis.\n- **Misstatements and limits.** They modify the opinion as in a GAAP audit, measured against the chosen framework.\n\nSo first identify each client's framework and users. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
+      "text": "A special-purpose framework is a cash, tax, regulatory, contractual, or similar basis of accounting, rather than a general-purpose framework such as U.S. GAAP or IFRS. The report must warn readers about it, and the statements are judged against that framework.\n\n- **Basis of Accounting paragraph.** Required for special-purpose statements other than general-use regulatory ones. For restricted regulatory statements and contractual ones, the report also describes their purpose and carries an alert restricting its use.\n- **General-use regulatory basis.** Two opinions, one on GAAP and one on the regulatory basis.\n- **Misstatements and missing evidence.** They modify the opinion as in a GAAP audit, but a misstatement is measured against the chosen framework.\n\nSo first identify each client's framework and users. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
       "followups": [
         "Which frameworks count as special-purpose?",
         "Why restrict use of contractual-basis reports?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00048.tbs-steps.v1",
+      "id": "TBS-AUD-00048.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ashcombe and Foxley (B2, B7).** The cash basis and FRF for SMEs get a Basis of Accounting paragraph only, with no alert and no purpose description.\n2. **Brindle and Corwin (B3, B4).** Brindle's loan agreement is contractual and Corwin's filing is regulatory. Each gets the paragraph, a purpose description, and an alert.\n3. **Delmont (B5).** Its regulatory statements go to the public, so give an adverse opinion on GAAP and a separate opinion on the regulatory basis. No paragraph or alert.\n4. **Eastgate (B6).** IFRS as issued by the IASB is general-purpose, so report under AU-C 700 with no paragraph or alert.\n5. **Depreciation and deferred taxes (second table, B2, B6).** Both follow the tax basis, which uses MACRS and has no deferred taxes. Opinion: unmodified.\n6. **Credit loss allowance (second table, B3).** The tax basis deducts bad debts when written off, so the $180,000 allowance is a misstatement. It is material but not pervasive: qualified.\n7. **GAAP differences (second table, B4).** They must be described, not quantified, so the opinion is unmodified.\n8. **Term loan (second table, B5).** The statements need disclosures similar to GAAP's for similar items. This material, not pervasive omission calls for a qualified opinion.\n9. **Destroyed records (second table, B7).** Evidence is missing and the possible effects are pervasive, so disclaim an opinion.",
+      "text": "1. **Ashcombe and Foxley (B2, B7).** The cash basis and FRF for SMEs are special-purpose, but neither is a regulatory or contractual basis. Their reports get a Basis of Accounting paragraph only, with no alert and no purpose description.\n2. **Brindle and Corwin (B3, B4).** Brindle's loan agreement is contractual and Corwin's filing is regulatory. Each gets the paragraph, a purpose description, and an alert.\n3. **Delmont (B5).** Its regulatory statements go to the public, so give an adverse opinion on GAAP and a separate opinion on the regulatory basis. Because the statements are for general use, add no Basis of Accounting paragraph and no alert.\n4. **Eastgate (B6).** IFRS as issued by the IASB is general-purpose, so report under AU-C 700 with no paragraph or alert.\n5. **Depreciation and deferred taxes (second table, B2, B6).** Both follow the tax basis, which uses MACRS and has no deferred taxes. Opinion: unmodified.\n6. **Credit loss allowance (second table, B3).** The tax basis deducts bad debts when written off, so the $180,000 allowance is a misstatement. It is material but not pervasive: qualified.\n7. **GAAP differences (second table, B4).** They must be described, not quantified, so the opinion is unmodified.\n8. **Term loan (second table, B5).** The statements need disclosures similar to GAAP's for similar items. This material, not pervasive omission calls for a qualified opinion.\n9. **Destroyed records (second table, B7).** Evidence is missing and the possible effects are pervasive, so disclaim an opinion.",
       "followups": [
         "Why is MACRS depreciation acceptable here?",
         "When would Kittredge get an adverse opinion?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00048.tbs-concept": 1,
-    "TBS-AUD-00048.tbs-steps": 1,
+    "TBS-AUD-00048.tbs-concept": 2,
+    "TBS-AUD-00048.tbs-steps": 2,
     "TBS-AUD-00048.tbs-exhibits": 1
   }
 }

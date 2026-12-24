@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00037.tbs-steps.v1",
+      "id": "TBS-AUD-00037.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Low end (B2).** Galloway's $120,000 comes out of the over-90 bucket and is provided in full. Apply three-year average rates to the rest: $19,200 + $27,500 + $33,600 + $36,000 + $52,000 = $168,300. Adding $120,000 gives $288,300.\n2. **High end (B3).** Apply the highest annual rates to the same adjusted aging: $25,600 + $33,000 + $42,000 + $45,000 + $65,000 = $210,600. Adding $120,000 gives $330,600.\n3. **Misstatement (B4).** Management's $162,000 is below the range, so measure to the low end: $288,300 - $162,000 = $126,300.\n4. **Galloway (B2 of the second table).** Its default came before year-end, so the February filing is evidence about an existing condition. Provide for all $120,000.\n5. **Rate change (B3).** Treat it as an indicator of possible management bias, since losses and old balances suggest conditions worsened.\n6. **Type (B4).** It is judgmental, because it comes from an estimate outside the team's range.\n7. **Entry.** Record the shortfall as expense and raise the allowance, not receivables.\n\n```journal\nDr. Credit loss expense[x] 126,300\nCr. Allowance for credit losses[ca] 126,300\n```",
+      "text": "1. **Low end (B2).** Galloway's $120,000 is provided for in full and comes out of the over-90 bucket, leaving $130,000 there. Apply three-year average rates to the rest: $19,200 + $27,500 + $33,600 + $36,000 + $52,000 = $168,300. Adding $120,000 gives $288,300.\n2. **High end (B3).** Apply the highest annual rates to the same adjusted aging: $25,600 + $33,000 + $42,000 + $45,000 + $65,000 = $210,600. Adding $120,000 gives $330,600.\n3. **Misstatement (B4).** Management's $162,000 is below the range, so measure to the low end: $288,300 - $162,000 = $126,300.\n4. **Galloway (B2 of the second table).** Its default came before year-end, so the February filing is evidence about an existing condition. Provide for all $120,000.\n5. **Rate change (B3).** Management moved to the lowest rates, which shrinks the allowance. Yet balances over 90 days past due rose, and Year 3 losses exceeded that year's allowance. Treat the change as an indicator of possible management bias.\n6. **Type (B4).** It is judgmental, because it comes from an estimate outside the team's range.\n7. **Entry.** Record the shortfall as expense and raise the allowance, not receivables.\n\n```journal\nDr. Credit loss expense[x] 126,300\nCr. Allowance for credit losses[ca] 126,300\n```",
       "followups": [
         "Why measure to the low end, not the midpoint?",
         "Why not credit accounts receivable?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00037.tbs-exhibits.v1",
+      "id": "TBS-AUD-00037.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Management's Allowance Calculation.** Use the balances in each aging category and management's total, which you compare with the team's range. The note describes a change in rates that you must evaluate.\n\n**Loss History and Audit Plan.** Take the average and highest rates from the table, not the single-year ones. The audit plan sets how to build the two ends of the range. The bullets on older receivables, the local market, and the Year 3 review bear on the rate change.\n\n**Credit File Note.** Use Galloway's amount, age, default date, and filing date to decide how this account enters the range and whether the February filing matters at December 31.",
+      "text": "**Management's Allowance Calculation.** Use the balances in each aging category and management's total, which you compare with the team's range. The note describes a change in rates that you must evaluate.\n\n**Loss History and Audit Plan.** Take the average and highest rates from the table, not the single-year ones. The audit plan sets how to build the two ends of the range. The bullets on older receivables, the local market, and the Year 3 review bear on the rate change.\n\n**Credit File Note.** Use Galloway's amount, age, default date, and filing date to decide how this account enters the range and whether the February filing matters at December 31. What the trustee expects and the lack of collateral bear on how much to provide for.",
       "followups": [
         "How are aging loss rates applied to receivables?",
         "What is a retrospective review?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00037.tbs-concept": 1,
-    "TBS-AUD-00037.tbs-steps": 1,
-    "TBS-AUD-00037.tbs-exhibits": 1
+    "TBS-AUD-00037.tbs-steps": 2,
+    "TBS-AUD-00037.tbs-exhibits": 2
   }
 }

@@ -3,9 +3,9 @@
   "hash": "8fd14192e3d7",
   "answers": [
     {
-      "id": "TBS-AUD-00057.tbs-concept.v1",
+      "id": "TBS-AUD-00057.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The best evidence for an investment depends on how it is measured.\n\n- **Fair value.** Level 1 prices are agreed to the market at year end. Level 2 methods and inputs are evaluated. Level 3 models and assumptions are challenged.\n- **Equity method.** The carrying amount rises with the investor's share of income and falls with distributions.\n- **Available-for-sale debt.** If the holder need not sell, credit loss goes to net income, limited to the decline in value. The rest goes to other comprehensive income.\n- **Existence and rights.** A custodian confirmation helps, but it does not prove value or disclosure.\n\nWyndcliff holds investments of several kinds, so match each one. See [Investments in Securities](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#investments-in-securities).",
+      "text": "The best evidence for an investment depends on how it is measured.\n\n- **Fair value.** Level 1 prices are agreed to the market at year end. Level 2 methods and inputs are evaluated. Level 3 models and assumptions are challenged.\n- **Equity method.** The carrying amount rises with the investor's share of income and falls with distributions.\n- **Available-for-sale debt.** If the holder does not intend to sell and is not likely to be required to, the credit loss goes to net income, limited to the decline in value. The rest goes to other comprehensive income.\n- **Existence and rights.** A custodian confirmation helps, but it does not prove value or disclosure.\n\nWyndcliff holds investments of several kinds, so match each one to the evidence its measurement calls for. See [Investments in Securities](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#investments-in-securities).",
       "followups": [
         "How do Level 1, 2, and 3 inputs differ?",
         "What does a custodian confirmation prove?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00057.tbs-steps.v1",
+      "id": "TBS-AUD-00057.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Norwick and Merrin (first table, B2, B3).** Norwick is Level 1, so agree the December 31 closing price and recompute. Merrin is priced by a service, so understand its method and inputs and compare a second source.\n2. **Fallowfield and Ardent (B4, B5).** Fallowfield uses management's model, so test it with a specialist or develop an estimate. For Ardent, read the audited statements and evaluate the year-end difference.\n3. **Ardent amounts (second table, B2, B3).** The equity in income is $2,400,000 × 30% = $720,000. The distribution share, $500,000 × 30% = $150,000, reduces the investment: $4,100,000 + $720,000 - $150,000 = $4,670,000.\n4. **Merrin loss (B4, B5).** Amortized cost less expected cash flows gives the credit loss: $2,000,000 - $1,960,000 = $40,000. The total decline is $2,000,000 - $1,912,000 = $88,000, so other comprehensive income takes $88,000 - $40,000 = $48,000.\n5. **Pledged bonds (third table, B2).** The custodian reports a pledge, so evaluate whether the notes disclose it.\n6. **Norwick's later price (B3).** The drop followed a January, Year 3, event, so do not adjust. Evaluate disclosure as a nonrecognized subsequent event.\n7. **Fallowfield assumptions (B4).** The 9% rate and 30% growth conflict with market returns and history. Challenge them and evaluate management bias.",
+      "text": "1. **Norwick and Merrin (first table, B2, B3).** Norwick is Level 1, so agree the December 31 closing price and recompute. Merrin is priced by a service, so understand its method and inputs and compare a second source.\n2. **Fallowfield and Ardent (B4, B5).** Fallowfield uses management's model, so test it with a specialist or develop an estimate. For Ardent, read the audited statements and evaluate the year-end difference.\n3. **Ardent amounts (second table, B2, B3).** The equity in income is $2,400,000 × 30% = $720,000. The distribution share, $500,000 × 30% = $150,000, reduces the investment: $4,100,000 + $720,000 - $150,000 = $4,670,000.\n4. **Merrin loss (B4, B5).** Wyndcliff does not intend to sell and is not likely to have to, so only the credit loss goes to net income. It is amortized cost less the present value of expected cash flows: $2,000,000 - $1,960,000 = $40,000. The total decline is $2,000,000 - $1,912,000 = $88,000, so other comprehensive income takes $88,000 - $40,000 = $48,000.\n5. **Pledged bonds (third table, B2).** The custodian reports a pledge, so evaluate whether the notes disclose it.\n6. **Norwick's later price (B3).** The drop followed a January, Year 3, event, so do not adjust. Evaluate disclosure as a nonrecognized subsequent event.\n7. **Fallowfield assumptions (B4).** The 9% rate and 30% growth conflict with market returns and history. Challenge them and evaluate management bias.",
       "followups": [
         "Why is Ardent recorded three months in arrears?",
         "What if Wyndcliff intended to sell the Merrin bonds?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00057.tbs-exhibits.v1",
+      "id": "TBS-AUD-00057.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Investment Schedule.** Note each investment's classification, hierarchy level, and carrying amount. The level tells you how much work each value needs in the first table. Ardent's prior year-end balance is the starting point for this year's carrying amount. The Treasury notes matter to none of the responses.\n\n**Confirmation from Custodian.** Read the quantities and especially the note under the table. Decide what that note means for the financial statement notes and what a confirmation cannot show.\n\n**Audit Senior's Notes.** Use Norwick's later price and its cause, the Merrin cash flow estimate and intent to sell, Fallowfield's rates and growth against market and history, and Ardent's income, distribution, and ownership share.",
+      "text": "**Investment Schedule.** Note each investment's classification, hierarchy level, and carrying amount. The level tells you how much work each value needs in the first table. Ardent's prior year-end balance is the starting point for this year's carrying amount. The Treasury notes matter to none of the responses.\n\n**Confirmation from Custodian.** Read the quantities and especially the sentence under the table. Decide what that sentence means for the auditor's work on the bonds, and which assertions a confirmation does and does not support.\n\n**Audit Senior's Notes.** Use Norwick's later price and its cause, the Merrin cash flow estimate and intent to sell, Fallowfield's rates and growth against market and history, and Ardent's income, distribution, and ownership share.",
       "followups": [
         "What is a nonrecognized subsequent event?",
         "How does the equity method treat distributions?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00057.tbs-concept": 1,
-    "TBS-AUD-00057.tbs-steps": 1,
-    "TBS-AUD-00057.tbs-exhibits": 1
+    "TBS-AUD-00057.tbs-concept": 2,
+    "TBS-AUD-00057.tbs-steps": 2,
+    "TBS-AUD-00057.tbs-exhibits": 2
   }
 }

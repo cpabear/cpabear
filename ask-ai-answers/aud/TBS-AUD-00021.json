@@ -3,9 +3,9 @@
   "hash": "03b43ff46ed3",
   "answers": [
     {
-      "id": "TBS-AUD-00021.tbs-concept.v1",
+      "id": "TBS-AUD-00021.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "For payables, the main risk is usually that liabilities are missing, so the auditor looks outside the recorded balances.\n\n- **Completeness.** A test that starts from the listing cannot find what was left off it. Start from later payments, or confirm with vendors, including those with zero balances.\n- **Existence.** Vouch recorded payables back to purchase orders, receiving reports, and invoices.\n- **Cutoff.** The liability belongs to the period when the goods or services were received, not when they were invoiced or paid.\n- **Debit balances.** A vendor who owes the company is an asset, not a reduction of what other vendors are owed.\n\nFor Cobblestone, first decide whether each risk is that something is missing, fictitious, misdated, or misstated. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
+      "text": "For payables, the main risk is usually that liabilities are missing, so the auditor looks outside the recorded balances.\n\n- **Completeness.** A test that starts from the listing cannot find what was left off it. Start from later payments, or confirm with vendors, including those with zero balances.\n- **Existence.** Vouch recorded payables back to purchase orders, receiving reports, and invoices.\n- **Cutoff.** The liability belongs to the period when ownership of the goods passed or the services were received, not when they were invoiced or paid.\n- **Debit balances.** What a vendor owes the company is an asset, not a reduction of what other vendors are owed.\n\nFor Cobblestone, first decide whether each risk is that something is missing, fictitious, misdated, or misstated. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
       "followups": [
         "Why confirm vendors with zero balances?",
         "How do payables confirmations differ from receivable confirmations?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00021.tbs-steps.v1",
+      "id": "TBS-AUD-00021.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Missing suppliers (B2, C2).** Selecting from the listing cannot find a payable left off it, and Cobblestone discards vendor statements. Send blank confirmation requests to vendors chosen from the vendor master file, including zero balances. This tests Completeness.\n2. **Early Year 3 arrivals (B3, C3).** Purchases are recorded at invoice approval, not receipt. Compare receiving reports dated around December 31 with the period in which each purchase was recorded. This tests Cutoff.\n3. **Lakeshore balance (B4, C4).** Vouch recorded payables to purchase orders, receiving reports, and vendor invoices, to see that goods were ordered and received. A confirmation could go to a post office box the clerk controls. This tests Existence.\n4. **Accrual estimates (B5, C5).** Recalculate the accruals from invoices received after year end and the days of service before year end. This tests Accuracy, valuation and allocation.\n5. **Calloway & Pruitt (entry 1).** The legal work was done in Year 2, so Cobblestone owed for it at year end, even with a January invoice. Debit Professional fees expense and credit Accounts payable for $26,500.\n6. **Kesterline ovens (entry 2).** Shipped FOB destination, the ovens belonged to Kesterline until they arrived on January 6, Year 3. Cobblestone correctly recorded nothing in Year 2: No entry required.\n7. **Debit balances (entry 3).** Larchmont's agreed refund of a duplicate payment is a receivable. Ostrander's advance for undelivered shelving is a prepayment, not inventory. Netting them understated payables:\n\n```journal\nDr. Other receivables[a] 11,200\nDr. Prepaid expenses[a] 6,300\nCr. Accounts payable[l] 17,500\n```",
+      "text": "1. **Missing suppliers (B2, C2).** Selecting from the listing cannot find a payable left off it, and Cobblestone discards vendor statements. Send blank confirmation requests to vendors chosen from the vendor master file, including zero balances. This tests Completeness.\n2. **Early Year 3 arrivals (B3, C3).** Purchases are recorded at invoice approval, not receipt. Compare receiving reports dated around December 31 with the period in which each purchase was recorded. This tests Cutoff.\n3. **Lakeshore balance (B4, C4).** Vouch recorded payables to purchase orders, receiving reports, and vendor invoices, to see that goods were ordered and received. A confirmation could go to a post office box the clerk controls. This tests Existence.\n4. **Accrual estimates (B5, C5).** The accruals are recorded, but their amounts are estimates, and later invoices show the actual cost. Recalculate the accruals from invoices received after year end and the days of service before year end. This tests Accuracy, valuation and allocation.\n5. **Calloway & Pruitt (entry 1).** The legal work was done in Year 2, so Cobblestone owed for it at year end, even with a January invoice. Debit Professional fees expense and credit Accounts payable for $26,500.\n6. **Kesterline ovens (entry 2).** Shipped FOB destination, the ovens belonged to Kesterline until they arrived on January 6, Year 3. Cobblestone correctly recorded nothing in Year 2: No entry required.\n7. **Debit balances (entry 3).** Larchmont's agreed refund of a duplicate payment is a receivable. Ostrander's advance for undelivered shelving is a prepayment, not inventory. Netting them understated payables:\n\n```journal\nDr. Other receivables[a] 11,200\nDr. Prepaid expenses[a] 6,300\nCr. Accounts payable[l] 17,500\n```",
       "followups": [
         "Why can't vouching find unrecorded liabilities?",
         "How would FOB shipping point change the oven entry?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00021.tbs-concept": 1,
-    "TBS-AUD-00021.tbs-steps": 1,
+    "TBS-AUD-00021.tbs-concept": 2,
+    "TBS-AUD-00021.tbs-steps": 2,
     "TBS-AUD-00021.tbs-exhibits": 1
   }
 }
