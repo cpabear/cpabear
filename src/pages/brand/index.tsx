@@ -112,15 +112,6 @@ const MAIN_COLORS: Color[] = [
   { name: "Page", use: "The background", light: "#ffffff", dark: "#1b1b1d" },
 ];
 
-const SECTION_COLORS: Color[] = [
-  { name: "FAR", use: "Green", light: "#007533", dark: "#28bc5e" },
-  { name: "AUD", use: "Azure", light: "#0068a5", dark: "#2ea9ff" },
-  { name: "REG", use: "Red", light: "#cb0015", dark: "#ff786d" },
-  { name: "BAR", use: "Purple", light: "#a127c0", dark: "#d67ff0" },
-  { name: "ISC", use: "Teal", light: "#007268", dark: "#00beaf" },
-  { name: "TCP", use: "Orange", light: "#9a5200", dark: "#fd8a00" },
-];
-
 /** Bears from the home page's hero, with their widths at 180px tall. */
 const BEARS = [
   { file: "bicycle", width: 120 },
@@ -480,8 +471,8 @@ export default function Brand(): React.JSX.Element {
         <Section id="colors" title="Colors">
           <p>
             The palette is called Glacier. The page and its text are neutral,
-            and color marks meaning: a link, a right or wrong answer, an exam
-            section. Each color has a value for light backgrounds and one for
+            and color marks meaning: a link, a highlight, a right or wrong
+            answer. Each color has a value for light backgrounds and one for
             dark. Click a value to copy it.
           </p>
           <Swatches colors={MAIN_COLORS} />
@@ -490,13 +481,6 @@ export default function Brand(): React.JSX.Element {
             Text on lemon is always dark ({MAIN_COLORS[3].light}), in dark mode
             too.
           </p>
-          <h3 className={styles.subheading}>Exam sections</h3>
-          <p>
-            Each section of the exam has its own color. Use it only for that
-            section, and write the section's name with it, so that nothing
-            depends on color alone.
-          </p>
-          <Swatches colors={SECTION_COLORS} />
         </Section>
 
         <Section id="type" title="Typefaces">

@@ -1,16 +1,14 @@
-import {
-  useEffect,
-  useRef,
-  useState,
-  type CSSProperties,
-  type KeyboardEvent,
-} from "react";
+import React, { useState, type KeyboardEvent, type ReactNode } from "react";
 import clsx from "clsx";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import { ArrowRight, CalendarDays, ExternalLink, FileText } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import styles from "./blueprint.module.css";
+
+// The guide to the 2027 blueprints (/blueprint/2027), laid out like the About
+// page: text on the page, with each part's name at the left of what it says.
+// The tabs are the practice pages', and the bears the home page's.
 
 /* Data: Uniform CPA Examination Blueprints effective January 1, 2027
    (approved by the AICPA Board of Examiners on September 16, 2026). */
@@ -33,6 +31,24 @@ interface Section {
 
 const SECTIONS: Section[] = [
   {
+    id: "far",
+    code: "FAR",
+    name: "Financial Accounting and Reporting",
+    kind: "Core",
+    mcqs: 50,
+    tbs: 7,
+    testlets: [25, 25, 2, 3, 2],
+    mcqWeight: 50,
+    areas: [
+      { name: "Financial Reporting", range: [30, 40] },
+      { name: "Select Balance Sheet Accounts", range: [30, 40] },
+      { name: "Select Transactions", range: [25, 35] },
+    ],
+    skills: { remembering: [5, 15], application: [45, 55], analysis: [35, 45] },
+    change2027:
+      "Adds NCGA Statements and Interpretations to the state and local government references. No change to what is tested.",
+  },
+  {
     id: "aud",
     code: "AUD",
     name: "Auditing and Attestation",
@@ -50,24 +66,6 @@ const SECTIONS: Section[] = [
     skills: { remembering: [30, 40], application: [30, 40], analysis: [15, 25], evaluation: [5, 15] },
     change2027:
       "Clarifies examples in the evidence and sampling tasks, including data and evidence generated with technologies such as artificial intelligence, and focuses the investments task on audit considerations.",
-  },
-  {
-    id: "far",
-    code: "FAR",
-    name: "Financial Accounting and Reporting",
-    kind: "Core",
-    mcqs: 50,
-    tbs: 7,
-    testlets: [25, 25, 2, 3, 2],
-    mcqWeight: 50,
-    areas: [
-      { name: "Financial Reporting", range: [30, 40] },
-      { name: "Select Balance Sheet Accounts", range: [30, 40] },
-      { name: "Select Transactions", range: [25, 35] },
-    ],
-    skills: { remembering: [5, 15], application: [45, 55], analysis: [35, 45] },
-    change2027:
-      "Adds NCGA Statements and Interpretations to the state and local government references. No change to what is tested.",
   },
   {
     id: "reg",
@@ -234,50 +232,61 @@ const SCALE_MAX = 70;
 
 const AXIS_TICKS = [0, 10, 20, 30, 40, 50, 60, 70];
 
-const ON_THIS_PAGE = [
-  { id: "testing-in-2026", label: "Testing in 2026" },
-  { id: "structure", label: "How the exam is built" },
-  { id: "sections", label: "Section by section" },
-  { id: "changes", label: "What changed" },
-  { id: "dates", label: "Key dates" },
-  { id: "compare", label: "Side by side" },
-  { id: "skills", label: "Skill levels" },
-  { id: "sources", label: "Sources" },
-];
-
-/* Components */
-
-function secStyle(id: Section["id"]): CSSProperties {
-  return { "--sec": `var(--sec-${id})` } as CSSProperties;
+/** A part of the page, its name at the left. The name stays in view beside a
+ *  long part. */
+function Part({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+  return (
+    <section className={styles.part} aria-labelledby={id}>
+      <h2 id={id} className={styles.heading}>
+        {title}
+      </h2>
+      <div className={styles.body}>{children}</div>
+    </section>
+  );
 }
 
-function Spot({ id, className }: { id: Section["id"]; className?: string }) {
+function Bear({ id, size }: { id: Section["id"]; size: number }) {
   return (
     <img
-      className={className}
-      src={useBaseUrl(`/img/illustrations/spot-${id}.webp`)}
+      src={useBaseUrl(`/img/home/sections/bear-${id}.webp`)}
       alt=""
-      aria-hidden="true"
+      width={size}
+      height={size}
       loading="lazy"
     />
   );
 }
 
-function RangeBar({ label, range }: { label: string; range: Range }) {
-  const [low, high] = range;
+function Sections({ label, kind }: { label: string; kind: Section["kind"] }) {
   return (
-    <div className={styles.rangeRow}>
-      <div className={styles.rangeLabel}>{label}</div>
+    <div>
+      <h3 className={styles.subhead}>{label}</h3>
+      <ul className={styles.sections}>
+        {SECTIONS.filter((section) => section.kind === kind).map(({ id, code, name }) => (
+          <li key={id}>
+            <Link to={`/${id}`} className={styles.section}>
+              <Bear id={id} size={48} />
+              <span>
+                <strong>{code}</strong>
+                <span>{name}</span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function RangeBar({ label, range: [low, high] }: { label: string; range: Range }) {
+  return (
+    <div className={styles.range}>
+      <div>{label}</div>
       <div className={styles.rangeValue}>
         {low}-{high}%
       </div>
-      <div
-        className={styles.rangeTrack}
-        role="img"
-        aria-label={`${label}: ${low} to ${high} percent`}
-      >
+      <div className={styles.track} aria-hidden>
         <span
-          className={styles.rangeBand}
           style={{
             left: `${(low / SCALE_MAX) * 100}%`,
             width: `${((high - low) / SCALE_MAX) * 100}%`,
@@ -290,518 +299,287 @@ function RangeBar({ label, range }: { label: string; range: Range }) {
 
 function Axis() {
   return (
-    <div className={styles.axis} aria-hidden="true">
-      {AXIS_TICKS.map((t) => (
-        <span key={t} style={{ left: `${(t / SCALE_MAX) * 100}%` }}>
-          {t}%
+    <div className={styles.axis} aria-hidden>
+      {AXIS_TICKS.map((tick) => (
+        <span key={tick} style={{ left: `${(tick / SCALE_MAX) * 100}%` }}>
+          {tick}%
         </span>
       ))}
     </div>
   );
 }
 
-function TestletStrip({ section }: { section: Section }) {
-  return (
-    <ol className={styles.testlets} aria-label="Testlets in order">
-      {section.testlets.map((count, i) => {
-        const isMcq = i < 2;
-        return (
-          <li
-            key={i}
-            className={clsx(styles.testlet, isMcq ? styles.testletMcq : styles.testletTbs)}
-          >
-            <span className={styles.testletNumber}>Testlet {i + 1}</span>
-            <span className={styles.testletCount}>
-              {count} {isMcq ? "MCQs" : count === 1 ? "TBS" : "TBSs"}
-            </span>
-          </li>
-        );
-      })}
-    </ol>
-  );
-}
-
 function SectionPanel({ section }: { section: Section }) {
-  const skills = SKILLS.filter((s) => section.skills[s.key]);
   return (
-    <div style={secStyle(section.id)} data-section={section.id}>
-      <div className={styles.panelHeader}>
+    <>
+      <div className={styles.panelHead}>
+        <Bear id={section.id} size={80} />
         <div>
-          <p className={styles.panelEyebrow}>{section.kind} section</p>
           <h3 className={styles.panelTitle}>
-            {section.code}: {section.name}
+            {section.name} ({section.code})
           </h3>
+          <Link to={`/${section.id}`} className={styles.study}>
+            Read the {section.code} textbook
+            <ArrowRight size={15} aria-hidden />
+          </Link>
         </div>
-        <Link to={`/${section.id}`} className={styles.panelLink}>
-          Study {section.code} <ArrowRight size={16} aria-hidden="true" />
-        </Link>
       </div>
 
-      <dl className={styles.factGrid}>
-        <div className={styles.fact}>
-          <dt>Time</dt>
-          <dd>4 hours</dd>
+      <dl className={styles.facts}>
+        <div>
+          <dt>Kind</dt>
+          <dd>{section.kind}</dd>
         </div>
-        <div className={styles.fact}>
-          <dt>Multiple-choice questions</dt>
+        <div>
+          <dt>MCQs</dt>
           <dd>{section.mcqs}</dd>
         </div>
-        <div className={styles.fact}>
-          <dt>Task-based simulations</dt>
+        <div>
+          <dt>TBSs</dt>
           <dd>{section.tbs}</dd>
         </div>
-        <div className={styles.fact}>
-          <dt>Score weight (MCQ / TBS)</dt>
+        <div>
+          <dt>MCQ and TBS weight</dt>
           <dd>
-            {section.mcqWeight}% / {100 - section.mcqWeight}%
+            {section.mcqWeight}% and {100 - section.mcqWeight}%
           </dd>
         </div>
       </dl>
 
-      <TestletStrip section={section} />
+      <h4 className={styles.subhead}>The five testlets, in order</h4>
+      <ol className={styles.testlets}>
+        {section.testlets.map((count, i) => (
+          <li key={i} data-kind={i < 2 ? "mcq" : "tbs"}>
+            {count} {i < 2 ? "MCQs" : count === 1 ? "TBS" : "TBSs"}
+          </li>
+        ))}
+      </ol>
 
-      <div className={styles.panelColumns}>
+      <div className={styles.ranges}>
         <div>
-          <h4 className={styles.panelSubhead}>Content areas</h4>
+          <h4 className={styles.subhead}>Content areas</h4>
           {section.areas.map((area) => (
             <RangeBar key={area.name} label={area.name} range={area.range} />
           ))}
           <Axis />
         </div>
         <div>
-          <h4 className={styles.panelSubhead}>Skill levels</h4>
-          {skills.map((skill) => (
-            <RangeBar
-              key={skill.key}
-              label={skill.name}
-              range={section.skills[skill.key] as Range}
-            />
-          ))}
+          <h4 className={styles.subhead}>Skill levels</h4>
+          {SKILLS.map(({ key, name }) => {
+            const range = section.skills[key];
+            return range ? <RangeBar key={key} label={name} range={range} /> : null;
+          })}
           <Axis />
         </div>
       </div>
-
-      <p className={styles.panelChange}>
-        <strong>What changed for 2027: </strong>
-        {section.change2027}
-      </p>
-    </div>
+    </>
   );
 }
 
+/** One section at a time, picked with the practice pages' tabs. */
 function SectionExplorer() {
   const [active, setActive] = useState(0);
-  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
-
-  const onKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
-    const delta = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
-    if (!delta) return;
-    e.preventDefault();
-    const next = (active + delta + SECTIONS.length) % SECTIONS.length;
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    const step = event.key === "ArrowRight" ? 1 : event.key === "ArrowLeft" ? -1 : 0;
+    if (!step) return;
+    event.preventDefault();
+    const next = (active + step + SECTIONS.length) % SECTIONS.length;
     setActive(next);
-    tabRefs.current[next]?.focus();
+    (event.currentTarget.children[next] as HTMLElement).focus();
   };
-
   const section = SECTIONS[active];
   return (
-    <div>
+    <>
       <div className={styles.tabs} role="tablist" aria-label="Exam sections" onKeyDown={onKeyDown}>
-        {SECTIONS.map((s, i) => (
+        {SECTIONS.map(({ id, code, name }, i) => (
           <button
-            key={s.id}
-            ref={(el) => {
-              tabRefs.current[i] = el;
-            }}
+            key={id}
+            type="button"
             role="tab"
-            id={`tab-${s.id}`}
+            id={`tab-${id}`}
             aria-selected={i === active}
-            aria-controls={`panel-${s.id}`}
+            aria-controls="section-panel"
             tabIndex={i === active ? 0 : -1}
-            className={clsx(styles.tab, i === active && styles.tabActive)}
-            style={secStyle(s.id)}
+            className={styles.tab}
+            title={name}
             onClick={() => setActive(i)}
           >
-            <Spot id={s.id} className={styles.tabArt} />
-            <span className={styles.tabCode}>{s.code}</span>
-            <span className={styles.tabKind}>{s.kind}</span>
+            {code}
           </button>
         ))}
       </div>
-      <div role="tabpanel" id={`panel-${section.id}`} aria-labelledby={`tab-${section.id}`}>
+      <div role="tabpanel" id="section-panel" aria-labelledby={`tab-${section.id}`}>
         <SectionPanel section={section} />
       </div>
-    </div>
+    </>
   );
 }
 
-function fmt(range?: Range) {
-  return range ? `${range[0]}-${range[1]}%` : "Not tested";
-}
-
-/** Tracks which page section is under the top of the viewport. */
-function useActiveSection(ids: string[]) {
-  const [active, setActive] = useState(ids[0]);
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const hit = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-        if (hit) setActive(hit.target.id);
-      },
-      { rootMargin: "-15% 0px -75% 0px" }
-    );
-    ids.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-    return () => observer.disconnect();
-  }, [ids]);
-  return active;
-}
-
-function BlockHeader({ id, kicker, title, children }: {
-  id: string;
-  kicker: string;
-  title: string;
-  children?: React.ReactNode;
-}) {
-  return (
-    <div className={styles.blockHeader}>
-      <p className={styles.kicker}>{kicker}</p>
-      <h2 id={id} className={styles.blockTitle}>
-        {title}
-      </h2>
-      {children ? <p className={styles.blockLead}>{children}</p> : null}
-    </div>
-  );
-}
-
-/* Page */
-
-const TOC_IDS = ON_THIS_PAGE.map((item) => item.id);
+const percent = (range?: Range) => (range ? `${range[0]}-${range[1]}%` : "Not tested");
 
 export default function Blueprint2027(): React.JSX.Element {
-  const activeId = useActiveSection(TOC_IDS);
-  const core = SECTIONS.filter((s) => s.kind === "Core");
-  const disciplines = SECTIONS.filter((s) => s.kind === "Discipline");
-
   return (
     <Layout
       title="CPA Exam Blueprints 2027"
       description="A plain-English guide to the 2027 Uniform CPA Examination Blueprints: exam format, what each section covers, what changed for 2027, and what it means if you test in 2026."
     >
-      <div className={clsx("landing", styles.page)}>
-        <header className={styles.hero}>
-          <div className={clsx(styles.container, styles.heroGrid)}>
-            <div>
-              <p className={styles.eyebrow}>
-                <CalendarDays size={15} aria-hidden="true" />
-                Effective January 1, 2027
-              </p>
-              <h1 className={styles.heroTitle}>
-                What the CPA Exam tests <span className={styles.heroAccent}>in 2027</span>
-              </h1>
-              <p className={styles.heroSubtitle}>
-                A plain-English guide to the AICPA&apos;s Uniform CPA Examination
-                Blueprints: how the exam is built, what each section covers, and
-                what changed this year. This book follows the 2027 blueprints.
-              </p>
-              <div className={styles.heroActions}>
-                <a href="#sections" className={styles.primaryCta}>
-                  Explore the sections <ArrowRight size={18} aria-hidden="true" />
-                </a>
-                <a
-                  href={SOURCES[0].href}
-                  className={styles.secondaryCta}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Official blueprints <ExternalLink size={15} aria-hidden="true" />
-                </a>
-              </div>
-            </div>
-            <div className={styles.heroArt}>
-              <img
-                src={useBaseUrl("/img/illustrations/bear-drafting.webp")}
-                alt="A bear pointing a pencil at a blueprint pinned to a drafting easel"
-                width={1000}
-                height={939}
-                fetchPriority="high"
-              />
-            </div>
+      <main className={styles.page}>
+        <header className={styles.header}>
+          <div>
+            <h1 className={styles.title}>What the CPA exam tests in 2027</h1>
+            <p className={styles.lead}>
+              A plain-English guide to the AICPA's Uniform CPA Examination Blueprints: how the exam
+              is built, what each section covers, and what changed this year. They take effect
+              January 1, 2027, and this book follows them.
+            </p>
           </div>
-
-          <div className={styles.container}>
-            <dl className={styles.titleBlock}>
-              <div>
-                <dt>Sections to pass</dt>
-                <dd>3 Core + 1 Discipline</dd>
-              </div>
-              <div>
-                <dt>Time per section</dt>
-                <dd>4 hours</dd>
-              </div>
-              <div>
-                <dt>Testlets</dt>
-                <dd>5: 2 MCQ, then 3 TBS</dd>
-              </div>
-              <div>
-                <dt>Approved</dt>
-                <dd>September 16, 2026</dd>
-              </div>
-            </dl>
-          </div>
+          <img
+            className={styles.art}
+            src={useBaseUrl("/img/blueprint/bears-drafting.webp")}
+            alt="A brown bear draws on a large blueprint at a low table, beside a polar bear with a set square and a giant panda with a rolled-up plan."
+            width={960}
+            height={653}
+          />
         </header>
 
-        <div className={clsx(styles.container, styles.layout)}>
-          <nav className={styles.toc} aria-label="On this page">
-            <p className={styles.tocTitle}>On this page</p>
-            <ol>
-              {ON_THIS_PAGE.map((item) => (
-                <li key={item.id}>
-                  <a
-                    href={`#${item.id}`}
-                    className={clsx(styles.tocLink, activeId === item.id && styles.tocActive)}
-                    aria-current={activeId === item.id ? "location" : undefined}
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </nav>
+        <Part id="testing-in-2026" title="If you test in 2026">
+          <p>
+            This book still works for you. The 2027 revisions are clarifications: the exam format,
+            content areas, weights, and skill levels are the same as in the 2026 blueprints, so what
+            you study here is what you will be tested on.
+          </p>
+          <p>
+            <strong>Tax law is the same for you.</strong> The H.R. 1 (One Big Beautiful Bill Act)
+            changes this book teaches have been testable in REG and TCP since July 1, 2026.
+          </p>
+          <p>
+            <strong>A few topics differ.</strong> In AUD, QC 1000, SAS 149 (group audits), and SSARS
+            27 are not tested until January 1, 2027, and the 2026 ISC blueprint still includes a task
+            on using COSO to evaluate blockchain risks. The AUD and ISC chapters point out each
+            difference.
+          </p>
+        </Part>
 
-          <main className={styles.main}>
-            <section id="testing-in-2026" className={styles.callout} aria-labelledby="testing-2026-title">
-              <img
-                className={styles.calloutArt}
-                src={useBaseUrl("/img/illustrations/bear-thumbs-up.webp")}
-                alt=""
-                aria-hidden="true"
-                width={388}
-                height={520}
-              />
-              <div className={styles.calloutBody}>
-                <p className={styles.kicker}>Testing in 2026</p>
-                <h2 id="testing-2026-title" className={styles.calloutTitle}>
-                  Testing before January 1, 2027? Yes, this book still works for you.
-                </h2>
-                <p>
-                  The 2027 revisions are clarifications. The exam format, content
-                  areas, weights, and skill levels are exactly the same as in the
-                  2026 blueprints, so what you study here is what you will be tested on.
-                </p>
-                <ul className={styles.calloutList}>
-                  <li>
-                    <strong>Tax law is the same for you.</strong> The H.R. 1 (One Big
-                    Beautiful Bill Act) changes this book teaches have been testable in
-                    REG and TCP since July 1, 2026.
-                  </li>
-                  <li>
-                    <strong>A few topics differ.</strong> In AUD, QC 1000, SAS 149
-                    (group audits), and SSARS 27 are not tested until January 1, 2027,
-                    and the 2026 ISC blueprint still includes a task on using COSO to
-                    evaluate blockchain risks. The AUD and ISC chapters point out each
-                    difference.
-                  </li>
-                </ul>
+        <Part id="structure" title="How the exam is built">
+          <p>
+            You pass three Core sections and one Discipline of your choice. Each section is four
+            hours and five testlets: two of multiple-choice questions (MCQs), then three of
+            task-based simulations (TBSs). MCQs and TBSs each count for half of your score, except in
+            ISC, where MCQs count for 60%.
+          </p>
+          <div className={styles.columns}>
+            <Sections label="Core: take all three" kind="Core" />
+            <Sections label="Discipline: choose one" kind="Discipline" />
+          </div>
+        </Part>
+
+        <Part id="sections" title="What each section covers">
+          <p>
+            The blueprints give each content area and skill level a range of the exam. All bars share
+            one scale, from 0 to {SCALE_MAX}%, so you can compare sections.
+          </p>
+          <SectionExplorer />
+        </Part>
+
+        <Part id="changes" title="What changed for 2027">
+          <p>
+            The AICPA says none of the revisions significantly changes the nature or scope of what is
+            tested.
+          </p>
+          <dl className={styles.items}>
+            {SECTIONS.map(({ id, code, change2027 }) => (
+              <div key={id}>
+                <dt>{code}</dt>
+                <dd>{change2027}</dd>
               </div>
-            </section>
+            ))}
+          </dl>
+        </Part>
 
-            <section id="structure" aria-labelledby="structure-title">
-              <BlockHeader
-                id="structure-title"
-                kicker="How the exam is built"
-                title="Three Core sections, then one Discipline of your choice"
-              >
-                Every candidate passes AUD, FAR, and REG, plus one Discipline: BAR,
-                ISC, or TCP. Each section is four hours and five testlets. The first
-                two testlets are multiple-choice questions (MCQs). The last three are
-                task-based simulations (TBSs). MCQs and TBSs each count for half of
-                your score in every section except ISC, where MCQs count for 60%.
-              </BlockHeader>
-              <div className={styles.path}>
-                <div>
-                  <p className={styles.pathLabel}>Core: take all three</p>
-                  <ul className={styles.pathList}>
-                    {core.map((s) => (
-                      <li key={s.id}>
-                        <Link to={`/${s.id}`} className={styles.pathItem} style={secStyle(s.id)}>
-                          <Spot id={s.id} className={styles.pathArt} />
-                          <span>
-                            <strong>{s.code}</strong>
-                            <span>{s.name}</span>
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className={styles.pathJoin} aria-hidden="true">
-                  +
-                </div>
-                <div>
-                  <p className={styles.pathLabel}>Discipline: choose one</p>
-                  <ul className={styles.pathList}>
-                    {disciplines.map((s) => (
-                      <li key={s.id}>
-                        <Link to={`/${s.id}`} className={styles.pathItem} style={secStyle(s.id)}>
-                          <Spot id={s.id} className={styles.pathArt} />
-                          <span>
-                            <strong>{s.code}</strong>
-                            <span>{s.name}</span>
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+        <Part id="dates" title="Key dates">
+          <dl className={clsx(styles.items, styles.dates)}>
+            {KEY_DATES.map(({ date, title, body }) => (
+              <div key={date}>
+                <dt>{date}</dt>
+                <dd>
+                  <strong>{title}.</strong> {body}
+                </dd>
               </div>
-            </section>
+            ))}
+          </dl>
+          <p>
+            Your board of accountancy sets your credit window for passed sections (often 30 months),
+            and it keeps running while you wait for scores. Check your board's rules before you
+            schedule around the July 2027 pause.
+          </p>
+        </Part>
 
-            <section id="sections" aria-labelledby="sections-title">
-              <BlockHeader id="sections-title" kicker="Section by section" title="What each section covers">
-                The blueprints give each content area and skill level a range of the
-                exam. All bars share one scale (0 to {SCALE_MAX}%), so you can compare
-                sections.
-              </BlockHeader>
-              <SectionExplorer />
-            </section>
+        <Part id="skills" title="Skill levels">
+          <p>
+            The blueprints tag every task with a skill level based on Bloom's Taxonomy. Higher levels
+            lean on judgment rather than recall.
+          </p>
+          <dl className={clsx(styles.items, styles.skills)}>
+            {SKILLS.map(({ key, name, description }) => (
+              <div key={key}>
+                <dt>{name}</dt>
+                <dd>{description}</dd>
+              </div>
+            ))}
+          </dl>
+        </Part>
 
-            <section id="changes" aria-labelledby="changes-title">
-              <BlockHeader id="changes-title" kicker="New for 2027" title="What changed, in one line each">
-                The AICPA says none of the 2027 revisions significantly changes the
-                nature or scope of what is tested.
-              </BlockHeader>
-              <div>
-                <div className={styles.revisionsHead} aria-hidden="true">
-                  <span>Section</span>
-                  <span>Revision</span>
-                </div>
-                <ul className={styles.revisionList}>
-                  {SECTIONS.map((s) => (
-                    <li key={s.id} className={styles.revision} style={secStyle(s.id)}>
-                      <span className={styles.revisionCode}>{s.code}</span>
-                      <p>{s.change2027}</p>
-                    </li>
+        <Part id="compare" title="All six side by side">
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead>
+                <tr>
+                  <th scope="col">Section</th>
+                  <th scope="col">MCQs</th>
+                  <th scope="col">TBSs</th>
+                  <th scope="col">MCQ weight</th>
+                  {SKILLS.map(({ key, name }) => (
+                    <th key={key} scope="col">
+                      {name}
+                    </th>
                   ))}
-                </ul>
-              </div>
-            </section>
-
-            <section id="dates" aria-labelledby="dates-title">
-              <BlockHeader id="dates-title" kicker="Plan ahead" title="Key dates for 2026 and 2027" />
-              <div className={styles.datesGrid}>
-                <ol className={styles.timeline}>
-                  {KEY_DATES.map((d) => (
-                    <li key={d.date} className={styles.timelineItem}>
-                      <time className={styles.timelineDate}>{d.date}</time>
-                      <h3 className={styles.timelineTitle}>{d.title}</h3>
-                      <p>{d.body}</p>
-                    </li>
-                  ))}
-                </ol>
-                <img
-                  className={styles.datesArt}
-                  src={useBaseUrl("/img/illustrations/bear-calendar.webp")}
-                  alt=""
-                  aria-hidden="true"
-                  loading="lazy"
-                  width={546}
-                  height={640}
-                />
-              </div>
-              <p className={styles.note}>
-                Your credit window for passed sections is set by your board of
-                accountancy (often 30 months), and it keeps running while you wait for
-                scores. Check your board&apos;s rules before you schedule around the
-                July 2027 pause.
-              </p>
-            </section>
-
-            <section id="compare" aria-labelledby="compare-title">
-              <BlockHeader id="compare-title" kicker="At a glance" title="All six sections side by side" />
-              <div className={styles.tableWrap}>
-                <table className={styles.table}>
-                  <thead>
-                    <tr>
-                      <th scope="col">Section</th>
-                      <th scope="col">MCQs</th>
-                      <th scope="col">TBSs</th>
-                      <th scope="col">MCQ / TBS weight</th>
-                      {SKILLS.map((s) => (
-                        <th key={s.key} scope="col">
-                          {s.name}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {SECTIONS.map((s) => (
-                      <tr key={s.id} style={secStyle(s.id)}>
-                        <th scope="row">
-                          <span className={styles.tableCode}>{s.code}</span>
-                          <span className={styles.tableKind}>{s.kind}</span>
-                        </th>
-                        <td>{s.mcqs}</td>
-                        <td>{s.tbs}</td>
-                        <td>
-                          {s.mcqWeight}% / {100 - s.mcqWeight}%
-                        </td>
-                        {SKILLS.map((k) => (
-                          <td key={k.key} className={s.skills[k.key] ? undefined : styles.muted}>
-                            {fmt(s.skills[k.key])}
-                          </td>
-                        ))}
-                      </tr>
+                </tr>
+              </thead>
+              <tbody>
+                {SECTIONS.map((section) => (
+                  <tr key={section.id}>
+                    <th scope="row">{section.code}</th>
+                    <td>{section.mcqs}</td>
+                    <td>{section.tbs}</td>
+                    <td>{section.mcqWeight}%</td>
+                    {SKILLS.map(({ key }) => (
+                      <td key={key} data-none={section.skills[key] ? undefined : ""}>
+                        {percent(section.skills[key])}
+                      </td>
                     ))}
-                  </tbody>
-                </table>
-              </div>
-            </section>
-
-            <section id="skills" aria-labelledby="skills-title">
-              <BlockHeader id="skills-title" kicker="Skill levels" title="How deeply each question asks you to think">
-                The blueprints tag every task with a skill level based on Bloom&apos;s
-                Taxonomy. Higher levels lean on judgment rather than recall.
-              </BlockHeader>
-              <ol className={styles.stairs}>
-                {SKILLS.map((s, i) => (
-                  <li
-                    key={s.key}
-                    className={styles.stair}
-                    style={{ "--level": i } as CSSProperties}
-                  >
-                    <span className={styles.stairLevel}>Level {i + 1}</span>
-                    <h3>{s.name}</h3>
-                    <p>{s.description}</p>
-                  </li>
+                  </tr>
                 ))}
-              </ol>
-            </section>
+              </tbody>
+            </table>
+          </div>
+        </Part>
 
-            <footer id="sources" className={styles.sources}>
-              <h2 className={styles.sourcesTitle}>
-                <FileText size={18} aria-hidden="true" /> Sources
-              </h2>
-              <ul>
-                {SOURCES.map((s) => (
-                  <li key={s.href}>
-                    <a href={s.href} target="_blank" rel="noopener noreferrer">
-                      {s.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-              <p>
-                Last checked October 21, 2026. This page summarizes the AICPA
-                blueprints and announcements; the official documents govern.
-              </p>
-            </footer>
-          </main>
-        </div>
-      </div>
+        <Part id="sources" title="Sources">
+          <ul className={styles.sources}>
+            {SOURCES.map(({ label, href }) => (
+              <li key={href}>
+                <a href={href} target="_blank" rel="noopener noreferrer">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className={styles.quiet}>
+            Last checked October 21, 2026. This page summarizes the AICPA blueprints and
+            announcements; the official documents govern.
+          </p>
+        </Part>
+      </main>
     </Layout>
   );
 }

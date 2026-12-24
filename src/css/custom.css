@@ -73,6 +73,14 @@
   /* A tab's underline (Docusaurus tabs in chapters) */
   --ifm-tabs-color-active-border: var(--cpab-link-accent);
 
+  /* The books' cloth covers (/textbook and the phone drawer), a neutral gray:
+     the cloth, its shaded back, the lettering (5.5:1 or more on the cloth),
+     and the paper inside. */
+  --cpab-cover: #dcdee1;
+  --cpab-cover-shade: #c3c6cb;
+  --cpab-cover-ink: #1c1e21;
+  --cpab-paper: #fbfaf7;
+
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
   --cpab-question-id: #b4b9c1;
@@ -105,6 +113,9 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
+  --cpab-cover: #5d636b;
+  --cpab-cover-shade: #464b52;
+  --cpab-cover-ink: #f7f7f5;
   /* Body text: nearer white than Infima's #e3e3e3. --land-ink and the
      AuditReport ink use the same value. */
   --ifm-color-content: #f0f0f0;
@@ -956,42 +967,32 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-weight: inherit;
 }
 
-/* Design tokens for the home page and the blueprint guide. Both pages wrap
-   their content in `.landing` and read every color from these variables.
-   They follow the book's palette: neutral grays, the lemon highlight for
-   main buttons (with dark text), and the link color for kickers and links.
-   The highlight is the book's own (--cpab-highlight and
-   --cpab-highlight-text). The home page sits on the page background rather
-   than --land-bg, and draws its bears in --land-art, a quiet gray. The
-   blueprint band keeps its blueprint blue. Each exam section has its own color (--sec-*), one of the
-   palette's accent hues: FAR green, AUD azure, REG red, BAR purple, ISC
-   teal, and TCP orange. In dark mode they are the admonition title colors
-   (purple is Glacier's own); in light mode they are a little deeper than
-   the titles, so section labels keep 4.5:1 on the page background and on
-   their own tint. They are set on the root, since the phone drawer uses
-   them too. */
+/* The short wave that sets the parts of a page apart, in place of a rule
+   across it: on the practice and flashcards pages, the About page, and the
+   blueprint guide. A mask over its color: five waves, and three on phones. */
 :root {
-  --sec-far: #007533;
-  --sec-aud: #0068a5;
-  --sec-reg: #cb0015;
-  --sec-bar: #a127c0;
-  --sec-isc: #007268;
-  --sec-tcp: #9a5200;
+  --cpab-wave-color: color-mix(in srgb, var(--ifm-font-color-base) 26%, transparent);
+  --cpab-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 78.67 8' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M1 4q3.83-6.5 7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0'/%3E%3C/svg%3E");
+  --cpab-wave-width: 4.917rem;
 }
 
-[data-theme="dark"] {
-  --sec-far: #28bc5e;
-  --sec-aud: #2ea9ff;
-  --sec-reg: #ff786d;
-  --sec-bar: #d67ff0;
-  --sec-isc: #00beaf;
-  --sec-tcp: #fd8a00;
+@media (max-width: 996px) {
+  :root {
+    --cpab-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 8' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M1 4q3.83-6.5 7.667 0t7.667 0t7.667 0t7.667 0t7.667 0t7.667 0'/%3E%3C/svg%3E");
+    --cpab-wave-width: 3rem;
+  }
 }
 
+/* Design tokens for the home page, which wraps its content in `.landing` and
+   reads every color from these variables. They follow the book's palette:
+   neutral grays, the lemon highlight for main buttons (with dark text), and
+   the link color for kickers and links. The highlight is the book's own
+   (--cpab-highlight and --cpab-highlight-text). The page sits on the page
+   background rather than --land-bg, and draws its outline bears in the text
+   color, or in --land-art, a quiet gray. */
 .landing {
   --land-bg: #f5f6f7;
   --land-surface: #ffffff;
-  --land-surface-2: #ebedf0;
   --land-ink: #1c1e21;
   --land-ink-2: #444950;
   --land-ink-3: #606770;
@@ -999,20 +1000,14 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
      than --land-ink-3, still 4.5:1 on the page. */
   --land-ink-4: #6e757e;
   --land-line: #dadde1;
-  --land-on-dark: #f2f4f7;
-  --land-accent: #007b3a;
-  --land-accent-soft: #e6f4e8;
   --land-art: #bfc4cb;
-  --land-blueprint: #1c3d6b;
-  --land-grid: rgba(255, 255, 255, 0.08);
-  --land-grid-major: rgba(255, 255, 255, 0.14);
 
   background: var(--land-bg);
   color: var(--land-ink);
   font-feature-settings: "cv11";
 }
 
-/* These pages keep type at weight 600 or lighter, emphasis included. */
+/* The page keeps type at weight 600 or lighter, emphasis included. */
 .landing strong,
 .landing b,
 .landing th {
@@ -1022,19 +1017,12 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 [data-theme="dark"] .landing {
   --land-bg: #1b1b1d;
   --land-surface: #242526;
-  --land-surface-2: #2c2d30;
   --land-ink: #f0f0f0;
   --land-ink-2: #b4b9c1;
   --land-ink-3: #8d949e;
   --land-ink-4: #7d848e;
   --land-line: #3a3c40;
-  --land-on-dark: #eef0f3;
-  --land-accent: #30c162;
-  --land-accent-soft: #182b1c;
   --land-art: #50555d;
-  --land-blueprint: #132b4b;
-  --land-grid: rgba(255, 255, 255, 0.06);
-  --land-grid-major: rgba(255, 255, 255, 0.11);
 }
 
 /* Ask AI (src/components/AskAI). The panel sits on the page background,

@@ -87,7 +87,7 @@ export default function HistoryEntries<E extends HistoryEntry>({
                   <span className={styles.entryMeta}>
                     {who?.(entry)}
                     {entry.exam ? (
-                      <span className={styles.exam} data-exam={entry.exam}>
+                      <span className={styles.exam}>
                         {entry.exam.toUpperCase()}
                       </span>
                     ) : null}

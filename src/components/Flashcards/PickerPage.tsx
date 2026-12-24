@@ -21,11 +21,13 @@ import {
   writePicks,
 } from "@site/src/components/ChapterPicker/picks";
 import { newSeed } from "@site/src/components/shuffle";
+import SampleCard, { Hand } from "./SampleCard";
 import { countCards, pickerUrl, studyUrl } from "./session";
 
 /**
  * /flashcards (a prototype): what to study, from the index of the book
- * (src/components/ChapterPicker). The page's address holds the section on show
+ * (src/components/ChapterPicker), with a card to turn over beside the title, so
+ * it does not look like the practice pages, which share the index. The page's address holds the section on show
  * and the chapters ticked, from one section or several, so they are still
  * there when the reader comes back.
  */
@@ -66,7 +68,11 @@ export default function PickerPage({ catalog }: { catalog: FlashcardCatalog }): 
           section={section.id}
           title="Flashcards"
           lead="The key ideas of every chapter, a term or a short question on the front and its answer on the back. Study a whole section, a few chapters, or just one."
-        />
+        >
+          {section.sample ? (
+            <SampleCard key={section.id} section={section.id} card={section.sample} />
+          ) : null}
+        </PageHead>
         <SectionTabs
           current={section.id}
           picks={picks}
@@ -83,12 +89,14 @@ export default function PickerPage({ catalog }: { catalog: FlashcardCatalog }): 
           }
           count={countCards}
           unit="cards"
+          stacks
           verb="Study"
           to={(list) => studyUrl(list, null)}
         />
         <Dock
           name={chapters.length > 0 ? picksName(catalog, picks) : null}
           detail={plural(countCards(chapters), "card")}
+          mark={<Hand cards={chapters.length} />}
           onClear={() => history.replace(pickerUrl(section.id, ""))}
         >
           <Link to={studyUrl(deck, seed)} className={styles.button}>

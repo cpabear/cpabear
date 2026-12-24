@@ -1,9 +1,8 @@
 /* The About page (/about), laid out like the practice pages
    (src/components/Practice/pages.module.css): text on the page, with each
-   section's name at the left of what it says and a faint rule between them. */
+   section's name at the left of what it says and a short wave between them. */
 
 .page {
-  --about-rule: color-mix(in srgb, var(--ifm-font-color-base) 9%, transparent);
   box-sizing: border-box;
   width: 100%;
   max-width: 62rem;
@@ -63,8 +62,17 @@
   display: grid;
   grid-template-columns: 14rem minmax(0, 1fr);
   column-gap: 3rem;
-  padding: 1.75rem 0;
-  border-top: 1px solid var(--about-rule);
+  padding-bottom: 2.25rem;
+}
+
+.section::before {
+  grid-column: 1 / -1;
+  width: var(--cpab-wave-width);
+  height: 0.5rem;
+  margin-bottom: 1.75rem;
+  background: var(--cpab-wave-color);
+  mask: var(--cpab-wave) center / contain no-repeat;
+  content: "";
 }
 
 .heading {
@@ -107,7 +115,10 @@
   .section {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 0.75rem;
-    padding: 1.5rem 0;
+  }
+
+  .section::before {
+    margin-bottom: 0.75rem;
   }
 }
 

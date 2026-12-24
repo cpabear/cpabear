@@ -28,9 +28,9 @@ import styles from "./study.module.css";
 /**
  * One card at a time, with nothing around it: its text alone, in the middle
  * of the window. A click on the card turns it over, and another turns it
- * back. Dragging the card aside, with the mouse or a finger, goes to the card
- * before or after, and so do a click to its left or right and the buttons in
- * the dock under it. The dock also holds the progress bar (Scrubber.tsx), a
+ * back. Dragging it aside, with the mouse or a finger, from the card or
+ * anywhere around it, goes to the card before or after, and so do a click to
+ * its left or right and the buttons in the dock under it. The dock also holds the progress bar (Scrubber.tsx), a
  * link to the card's place in the book, the shuffle button, and the one that
  * shows or hides the sidebar, the outline of every card (Outline.tsx). On
  * phones the outline is a bottom sheet. Ask AI opens from the dock too, and
@@ -170,6 +170,8 @@ export default function Study({
   const previousUrl = index > 0 ? urlOf(order[index - 1]) : null;
   const nextUrl = index + 1 < order.length ? urlOf(order[index + 1]) : null;
 
+  const [swipe, dragArea] = useSwipe(card.key, previousUrl, nextUrl);
+
   // The card comes in from the side the reader is moving toward.
   const [move, setMove] = useState<{ index: number; from: "left" | "right" }>({ index, from: "right" });
   if (move.index !== index) setMove({ index, from: index < move.index ? "left" : "right" });
@@ -226,7 +228,11 @@ export default function Study({
         ) : null}
 
         <main className={styles.main}>
-          <div className={styles.table}>
+          <div
+            className={styles.table}
+            data-dragging={swipe.dx !== 0 || swipe.leaving ? "" : undefined}
+            {...dragArea}
+          >
             <Side to={previousUrl} side="left" />
             {sides ? (
               <Card
@@ -239,8 +245,7 @@ export default function Study({
                 holder={holder}
                 revealed={revealed}
                 onTurn={turn}
-                previousUrl={previousUrl}
-                nextUrl={nextUrl}
+                swipe={swipe}
               />
             ) : (
               <p className={styles.waiting}>
@@ -453,6 +458,99 @@ function scrollsSideways(target: EventTarget | null, card: HTMLElement): boolean
 
 type Drag = { id: number; at: number; x: number; y: number; dx: number; active: boolean };
 
+/** How far the card is dragged aside, in pixels, or which way it is leaving. */
+type Swipe = { dx: number; leaving: "left" | "right" | null };
+
+/** Dragging the card aside, with the mouse or a finger, from anywhere between
+ *  the navbar and the dock: the card or the space around it. A mostly vertical
+ *  move is left to scrolling, and with no card on that side, the card gives a
+ *  little and springs back. Returns the drag and the props of the element it
+ *  starts in. */
+function useSwipe(
+  card: string,
+  previousUrl: string | null,
+  nextUrl: string | null,
+): [Swipe, React.HTMLAttributes<HTMLElement>] {
+  const history = useHistory();
+  const drag = useRef<Drag | null>(null);
+  const dragged = useRef(false);
+  // A drag is the card's it began on, so the next one starts in its place.
+  const [state, setState] = useState<Swipe & { card: string }>({ card, dx: 0, leaving: null });
+  if (state.card !== card) setState({ card, dx: 0, leaving: null });
+  const { dx, leaving } = state;
+  // A reader who goes back while a dragged card is leaving has left it.
+  const leave = useRef(0);
+  useEffect(() => {
+    drag.current = null;
+    return () => window.clearTimeout(leave.current);
+  }, [card]);
+  const targetOf = (moved: number) => (moved < 0 ? nextUrl : previousUrl);
+
+  const onPointerEnd = (event: React.PointerEvent<HTMLElement>) => {
+    const d = drag.current;
+    drag.current = null;
+    if (!d?.active) return;
+    const target = targetOf(d.dx);
+    const enough = event.timeStamp - d.at < FLICK_MS ? FLICK : DRAG;
+    if (event.type === "pointerup" && target && Math.abs(d.dx) > enough) {
+      const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      setState({ card, dx: d.dx, leaving: d.dx < 0 ? "left" : "right" });
+      leave.current = window.setTimeout(() => history.replace(target), still ? 0 : LEAVE_MS);
+    } else {
+      setState({ card, dx: 0, leaving: null });
+    }
+  };
+
+  return [
+    { dx, leaving },
+    {
+      onDragStart: (event) => event.preventDefault(),
+      onPointerDown: (event) => {
+        dragged.current = false;
+        if (event.button !== 0 || leaving) return;
+        if (scrollsSideways(event.target, event.currentTarget)) return;
+        drag.current = {
+          id: event.pointerId,
+          at: event.timeStamp,
+          x: event.clientX,
+          y: event.clientY,
+          dx: 0,
+          active: false,
+        };
+      },
+      onPointerMove: (event) => {
+        const d = drag.current;
+        if (!d || d.id !== event.pointerId) return;
+        const moveX = event.clientX - d.x;
+        const moveY = event.clientY - d.y;
+        if (!d.active) {
+          if (Math.abs(moveX) < 8 && Math.abs(moveY) < 8) return;
+          // Either way it is no longer a click.
+          dragged.current = true;
+          if (Math.abs(moveY) > Math.abs(moveX)) {
+            drag.current = null;
+            return;
+          }
+          d.active = true;
+          event.currentTarget.setPointerCapture(event.pointerId);
+        }
+        d.dx = targetOf(moveX) ? moveX : moveX / 5;
+        setState({ card, dx: d.dx, leaving: null });
+      },
+      onPointerUp: onPointerEnd,
+      onPointerCancel: onPointerEnd,
+      // The click that ends a drag turns no card and follows no link. One from
+      // the keyboard (detail is 0) is never a drag's.
+      onClickCapture: (event) => {
+        if ((dragged.current && event.detail > 0) || leaving) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+    },
+  ];
+}
+
 function Card({
   card,
   sides,
@@ -462,8 +560,7 @@ function Card({
   holder,
   revealed,
   onTurn,
-  previousUrl,
-  nextUrl,
+  swipe,
 }: {
   card: StudyCard;
   sides: Sides;
@@ -474,11 +571,9 @@ function Card({
   holder: React.RefObject<HTMLElement | null>;
   revealed: boolean;
   onTurn: () => void;
-  previousUrl: string | null;
-  nextUrl: string | null;
+  /** How far the reader has dragged it. */
+  swipe: Swipe;
 }) {
-  const history = useHistory();
-
   // A new card takes focus, so the keys and a screen reader start from it,
   // and the page scrolls back up to its top. Turning it moves focus to the
   // answer, and back. The question sits over the answer, so when a long one
@@ -526,79 +621,22 @@ function Card({
   const [turns, setTurns] = useState(revealed ? 1 : 0);
   if ((turns % 2 === 1) !== revealed) setTurns(turns + 1);
 
-  // Dragging the card aside, with the mouse or a finger. A mostly vertical
-  // move is left to scrolling, and with no card on that side, the card gives a
-  // little and springs back.
-  const drag = useRef<Drag | null>(null);
-  const dragged = useRef(false);
-  const [dx, setDx] = useState(0);
-  const [leaving, setLeaving] = useState<"left" | "right" | null>(null);
-  // A reader who goes back while a dragged card is leaving has left it.
-  const leave = useRef(0);
-  useEffect(() => () => window.clearTimeout(leave.current), []);
-  const targetOf = (moved: number) => (moved < 0 ? nextUrl : previousUrl);
-
-  const onPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
-    dragged.current = false;
-    if (event.button !== 0 || leaving) return;
-    if (scrollsSideways(event.target, event.currentTarget)) return;
-    drag.current = {
-      id: event.pointerId,
-      at: event.timeStamp,
-      x: event.clientX,
-      y: event.clientY,
-      dx: 0,
-      active: false,
-    };
-  };
-  const onPointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
-    const d = drag.current;
-    if (!d || d.id !== event.pointerId) {
-      const moved = event.movementX !== 0 || event.movementY !== 0;
-      if (event.pointerType === "mouse" && moved && !down.current) setLift(true);
-      return;
-    }
-    const moveX = event.clientX - d.x;
-    const moveY = event.clientY - d.y;
-    if (!d.active) {
-      if (Math.abs(moveX) < 8 && Math.abs(moveY) < 8) return;
-      // Either way it is no longer a click.
-      dragged.current = true;
-      if (Math.abs(moveY) > Math.abs(moveX)) {
-        drag.current = null;
-        return;
-      }
-      d.active = true;
-      setDown();
-      event.currentTarget.setPointerCapture(event.pointerId);
-    }
-    d.dx = targetOf(moveX) ? moveX : moveX / 5;
-    setDx(d.dx);
-  };
-  const onPointerEnd = (event: React.PointerEvent<HTMLDivElement>) => {
-    const d = drag.current;
-    drag.current = null;
-    if (!d?.active) return;
-    const target = targetOf(d.dx);
-    const enough = event.timeStamp - d.at < FLICK_MS ? FLICK : DRAG;
-    if (event.type === "pointerup" && target && Math.abs(d.dx) > enough) {
-      const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      setLeaving(d.dx < 0 ? "left" : "right");
-      leave.current = window.setTimeout(() => history.replace(target), still ? 0 : LEAVE_MS);
-    } else {
-      setDx(0);
-    }
-  };
+  const { dx, leaving } = swipe;
+  const dragging = dx !== 0;
+  if (dragging && lift) setLift(false);
+  useEffect(() => {
+    if (dragging) down.current = true;
+  }, [dragging]);
 
   const onClick = (event: React.MouseEvent) => {
-    if (dragged.current || leaving || (event.target as HTMLElement).closest("a")) return;
+    if ((event.target as HTMLElement).closest("a")) return;
     setDown();
     onTurn();
   };
 
   const transform = leaving
     ? `translateX(${leaving === "right" ? 110 : -110}%)`
-    : dx
+    : dragging
       ? `translateX(${dx}px)`
       : undefined;
 
@@ -612,16 +650,19 @@ function Card({
       aria-label={position}
       className={styles.stage}
       data-from={from}
-      data-dragging={dx !== 0 && !leaving ? "" : undefined}
+      data-dragging={dragging && !leaving ? "" : undefined}
       data-leaving={leaving ? "" : undefined}
       style={{ transform }}
       onClick={onClick}
-      onDragStart={(event) => event.preventDefault()}
-      onPointerDown={onPointerDown}
-      onPointerMove={onPointerMove}
-      onPointerUp={onPointerEnd}
-      onPointerCancel={onPointerEnd}
-      onPointerLeave={() => {
+      onPointerMove={(event) => {
+        const moved = event.movementX !== 0 || event.movementY !== 0;
+        // With a button down, the move may be the start of a drag.
+        if (event.pointerType !== "mouse" || event.buttons !== 0 || !moved) return;
+        if (!down.current) setLift(true);
+      }}
+      onPointerLeave={(event) => {
+        // A drag takes the pointer to the space around the card.
+        if (event.buttons !== 0) return;
         down.current = false;
         setLift(false);
       }}

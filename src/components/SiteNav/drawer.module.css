@@ -16,15 +16,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Each section's color, for the book covers and index cards */
-[data-section="far"] { --sec: var(--sec-far); }
-[data-section="aud"] { --sec: var(--sec-aud); }
-[data-section="reg"] { --sec: var(--sec-reg); }
-[data-section="bar"] { --sec: var(--sec-bar); }
-[data-section="isc"] { --sec: var(--sec-isc); }
-[data-section="tcp"] { --sec: var(--sec-tcp); }
-
-/* The textbook as book covers in the sections' colors, with a darker spine and
+/* The textbook as book covers in the cloth of /textbook, with a darker spine and
    page edges, then practice and flashcards as ruled index cards. On a tablet,
    whose drawer is wide, they keep the size they have on a large phone. */
 .label {
@@ -54,13 +46,13 @@
   aspect-ratio: 4 / 5;
   padding-left: 7px;
   border-radius: 3px 7px 7px 3px;
-  background: var(--sec);
-  /* The spine on the left; the page's color reads on every section color */
+  background: var(--cpab-cover);
+  /* The spine on the left */
   box-shadow:
     inset 7px 0 0 rgb(0 0 0 / 0.22),
     inset 8px 0 0 rgb(255 255 255 / 0.15),
     0 1px 2px rgb(0 0 0 / 0.2);
-  color: var(--cpab-page-background);
+  color: var(--cpab-cover-ink);
   text-decoration: none;
   transition: transform var(--ifm-transition-fast);
 }
@@ -78,14 +70,9 @@
 }
 
 .book:hover {
-  color: var(--cpab-page-background);
+  color: var(--cpab-cover-ink);
   text-decoration: none;
   transform: translateY(-2px);
-}
-
-[data-theme="dark"] .book[data-section="far"],
-[data-theme="dark"] .book[data-section="far"]:hover {
-  color: var(--cpab-on-green);
 }
 
 .bookIcon {
@@ -112,7 +99,7 @@
   aspect-ratio: 5 / 3;
   padding: 0.3rem 0.5rem;
   border: 1px solid var(--ifm-color-emphasis-300);
-  border-top: 3px solid var(--sec);
+  border-top: 3px solid var(--cpab-link-accent);
   border-radius: 3px;
   /* Ruled lines under the code */
   background:
@@ -136,7 +123,6 @@
 
 .card[aria-current="page"] {
   border-color: var(--cpab-link-accent);
-  border-top-color: var(--sec);
   color: var(--ifm-link-color);
 }
 

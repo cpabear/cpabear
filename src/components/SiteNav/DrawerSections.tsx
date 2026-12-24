@@ -8,7 +8,7 @@ import styles from "./drawer.module.css";
 /**
  * The six exam sections in the phone drawer, in place of the navbar's three
  * menus, which its stylesheet hides there: the textbook as six book covers in
- * the sections' colors, then practice and flashcards as six ruled index cards
+ * one cloth, as on /textbook, then practice and flashcards as six ruled index cards
  * each. This item, `custom-drawerSections` in docusaurus.config.ts, shows
  * only in the drawer.
  */
@@ -32,7 +32,6 @@ export default function DrawerSectionsNavbarItem({ mobile = false, onClick }: Pr
                   // Named in full for screen readers, since it shows the code alone.
                   aria-label={`${name} (${code}), ${kind}`}
                   className={kind === "textbook" ? styles.book : styles.card}
-                  data-section={id}
                 >
                   {kind === "textbook" ? <Icon className={styles.bookIcon} aria-hidden /> : null}
                   <span className={styles.code}>{code}</span>
