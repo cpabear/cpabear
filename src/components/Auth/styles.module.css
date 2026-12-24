@@ -420,13 +420,15 @@
   text-wrap: balance;
 }
 
-.note a {
+.note a,
+.note button {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
 
-.note a:hover {
+.note a:hover,
+.note button:hover {
   color: var(--ifm-color-primary);
 }
 

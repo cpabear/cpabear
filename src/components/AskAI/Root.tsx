@@ -3,6 +3,7 @@ import { useLocation } from "@docusaurus/router";
 import { isAt, useIsBookPage } from "@site/src/components/activeDoc";
 import { STUDY_PATH } from "@site/src/components/Flashcards/address";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
+import { noteAskOpened } from "@site/src/components/SiteData/collect";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
 import { watchQuestions } from "./page";
@@ -75,7 +76,10 @@ export default function AskAIRoot(): React.JSX.Element | null {
   }, [pathname, onBookPage]);
 
   useEffect(() => {
-    if (open) setLoaded(true);
+    if (open) {
+      setLoaded(true);
+      noteAskOpened();
+    }
     // custom.css makes room for the panel on desktop: it hides the sidebar
     // and the table of contents while this is set.
     const root = document.documentElement;

@@ -15,6 +15,13 @@ export interface Env {
    *  Google and GitHub sign-ins started on previews (worker/auth.ts). */
   OAUTH_PROXY_URL?: string;
 
+  /** "on" keeps data about how people use the site (worker/siteData.ts).
+   *  Production only: previews share its database. */
+  SITE_DATA?: string;
+  /** The rate limit on that data, by address (ratelimits in
+   *  wrangler.jsonc). */
+  SITE_DATA_LIMIT?: RateLimit;
+
   // Secrets. Ask AI reports itself unavailable until the API key, the auth
   // secret, and at least one sign-in provider are set.
   ANTHROPIC_API_KEY?: string;
@@ -45,4 +52,7 @@ export interface Env {
   /** For local testing only: "1" prints each email's link to the console
    *  instead of sending it. */
   EMAIL_LOG?: string;
+  /** For local testing only: the country to take the reader to be in, such as
+   *  "DE", in place of the one Cloudflare gives. */
+  SITE_DATA_COUNTRY?: string;
 }

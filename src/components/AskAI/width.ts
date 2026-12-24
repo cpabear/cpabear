@@ -61,14 +61,19 @@ export function resetAskWidth(): void {
   }
 }
 
+/** The width the reader chose, in pixels, or null for the default. */
+export function savedAskWidth(): number | null {
+  try {
+    return Number(window.localStorage.getItem(KEY)) || null;
+  } catch {
+    // Storage blocked: the default.
+    return null;
+  }
+}
+
 /** Applies the width the reader chose before, if any. Called once, when
  *  Ask AI mounts. */
 export function applySavedAskWidth(): void {
-  let saved: number | null = null;
-  try {
-    saved = Number(window.localStorage.getItem(KEY)) || null;
-  } catch {
-    // Storage blocked: the default.
-  }
+  const saved = savedAskWidth();
   if (saved) document.documentElement.style.setProperty("--ask-ai-width", asCss(saved));
 }

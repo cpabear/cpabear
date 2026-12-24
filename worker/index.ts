@@ -1,5 +1,6 @@
 import { API, type Status } from "../src/components/AskAI/protocol";
 import { DASHBOARD_API } from "../src/components/Dashboard/protocol";
+import { SITE_DATA_API } from "../src/components/SiteData/protocol";
 import { handleAccount } from "./account";
 import { handleAdminHistory, handleAdminUsage, handleAdminUsers } from "./admin";
 import { configuredProviders, currentUser, getAuth, signInReady } from "./auth";
@@ -10,10 +11,12 @@ import { handleFeedback } from "./feedback";
 import { handleHistory } from "./history";
 import { apiError, json, onOwnHost } from "./http";
 import { isAdmin, planOf, questionLimit } from "./plans";
+import { handleSiteData } from "./siteData";
 import { readUsage } from "./usage";
 
 // The book's Worker. Static assets serve every page; wrangler.jsonc sends
-// only /api/* here (run_worker_first), for Ask AI and readers' accounts:
+// only /api/* here (run_worker_first), for Ask AI, readers' accounts, and data
+// about how people use the site:
 //
 //   /api/auth/*           sign-in with Google, GitHub, or an email and
 //                         password (better-auth), and its admin routes
@@ -26,8 +29,10 @@ import { readUsage } from "./usage";
 //                         (worker/history.ts)
 //   /api/admin/*          the admin pages' readers, history, and Ask AI usage
 //                         (worker/admin.ts)
+//   /api/site-data        how people use the site, and what they allow
+//                         (worker/siteData.ts)
 //
-// See "Ask AI" and "Accounts" in AGENTS.md for the setup.
+// See "Ask AI", "Accounts", and "Site data" in AGENTS.md for the setup.
 
 async function handleStatus(request: Request, env: Env): Promise<Response> {
   const available = isAvailable(request, env);
@@ -90,6 +95,9 @@ export default {
           return apiError(503, "unavailable", "Sign-in is not set up yet.");
         }
         return await handleHistory(request, env, pathname);
+      }
+      if (pathname === SITE_DATA_API.data || pathname === SITE_DATA_API.choice) {
+        return await handleSiteData(request, env, pathname);
       }
       return apiError(404, "not-found", "Not found.");
     } catch (error) {

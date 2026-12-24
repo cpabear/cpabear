@@ -52,9 +52,12 @@ const practiceSets: PluginConfig = [
   },
 ];
 
-// The stylesheets of the exam view: its own, and its typefaces.
-const isExamStyle = (module: { identifier(): string }): boolean =>
-  /[\\/](components[\\/]Exam|@fontsource)[\\/]/.test(module.identifier());
+// The stylesheets that load with their code: the exam view's own and its
+// typefaces, and the privacy banner's.
+const isLazyStyle = (module: { identifier(): string }): boolean =>
+  /[\\/](components[\\/]Exam|@fontsource|vanilla-cookieconsent|components[\\/]SiteData)[\\/]/.test(
+    module.identifier(),
+  );
 
 const config: Config = {
   title: "CPA Bear",
@@ -204,6 +207,7 @@ const config: Config = {
     "./src/clientModules/tableLayout.ts",
     "./src/clientModules/sidebarScroll.ts",
     "./src/clientModules/history.ts",
+    "./src/clientModules/siteData.ts",
   ],
 
   plugins: [
@@ -225,17 +229,18 @@ const config: Config = {
     // /dev/illustration-styles: sample illustration styles, for choosing one
     // for the book's pictures.
     illustrationStyles,
-    // The exam view's stylesheets (src/components/Exam) load with its code.
-    // Docusaurus puts every other stylesheet in one file, which each page
-    // loads, and these would add about a quarter to it.
+    // The stylesheets of the exam view (src/components/Exam) and the privacy
+    // banner (src/components/SiteData) load with their code. Docusaurus puts
+    // every other stylesheet in one file, which each page loads, and the
+    // exam's alone would add about a quarter to it.
     () => ({
-      name: "exam-styles",
+      name: "lazy-styles",
       configureWebpack(_config, isServer) {
         if (isServer || process.env.NODE_ENV !== "production") return;
         return {
           optimization: {
             splitChunks: {
-              cacheGroups: { styles: { test: (module: { identifier(): string }) => !isExamStyle(module) } },
+              cacheGroups: { styles: { test: (module: { identifier(): string }) => !isLazyStyle(module) } },
             },
           },
         } as object;
@@ -418,6 +423,10 @@ const config: Config = {
             { label: "License", to: "/license" },
             { label: "Terms of Service", to: "/terms" },
             { label: "Privacy Policy", to: "/privacy" },
+            // Opens the reader's choices (src/components/SiteData/consent.ts).
+            {
+              html: '<button type="button" class="footer__link-item" data-privacy-choices>Privacy choices</button>',
+            },
             { label: "Brand guidelines", to: "/brand" },
             { label: "GitHub", href: repository },
             { label: "Bear illustrations", to: "/dev/bears" },
