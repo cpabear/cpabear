@@ -759,12 +759,12 @@ if (strips && stripHTML.length) {
   const from = Math.min(...stripHTML.map((s) => s.time));
   const until = CUES.scenes.question?.start ?? lastScene.start;
   const starts = strips.map((_, i) => (stripHTML.find((s) => s.step === i + 1 && !s.done) ?? stripHTML.find((s) => s.step === i + 1))?.time);
-  // From one circle to the next runs the website's wave, which gives way to a straight black line as the next step begins.
-  const pitch = 1720 / strips.length, run = pitch - 40, halves = 2 * Math.round(run / 36.8), half = run / halves;
-  const wave = `<svg width="${run.toFixed(1)}" height="24"><path d="M0 12q${(half / 2).toFixed(2)}-15.6 ${half.toFixed(3)} 0${`t${half.toFixed(3)} 0`.repeat(halves - 1)}" /></svg>`;
+  // Dots run from one circle to the next, and a straight black line covers them as the next step begins.
+  const run = 1720 / strips.length - 60, gaps = Math.round((run - 8) / 18);
+  const dots = `<svg width="${run.toFixed(1)}" height="8">${Array.from({ length: gaps + 1 }, (_, n) => `<circle cx="${(4 + (n * (run - 8)) / gaps).toFixed(1)}" cy="4" r="4" />`).join("")}</svg>`;
   strip = `<div class="strip" style="grid-template-columns:repeat(${strips.length},1fr)"${fx(from - 0.3)} data-out="${(until - 0.28).toFixed(3)}">${strips.map((label, i) => {
     const done = stripHTML.find((s) => s.step === i + 1 && s.done), begins = starts[i], next = starts[i + 1], reached = i ? 0.45 : 0;
-    return `<div><div class="way">${i < strips.length - 1 ? wave : ""}${next ? `<i${fx(next, "grow")}></i>` : ""}<em>${i + 1}</em>${begins ? `<em class="on"${fx(begins + reached, "fade")}>${i + 1}</em>` : ""}</div><b${begins ? fx(begins + reached, "ink") : ""}>${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
+    return `<div><div class="way">${i < strips.length - 1 ? dots : ""}${next ? `<i${fx(next, "grow")}></i>` : ""}<em>${i + 1}</em>${begins ? `<em class="on"${fx(begins + reached, "fade")}>${i + 1}</em>` : ""}</div><b${begins ? fx(begins + reached, "ink") : ""}>${inline(label)}</b>${done?.text ? `<span${fx(done.time + 0.15)}>${inline(done.text)}</span>` : ""}</div>`;
   }).join("")}</div>`;
 }
 const footerFrom = first.end, footerTo = lastScene.start;

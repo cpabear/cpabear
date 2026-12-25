@@ -151,7 +151,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
 | `image name 4:3 ;; What it shows` | A picture. Until `name.webp` (or `.png`, `.jpg`, `.svg`) is in the video's folder, a dashed frame keeps its place and says what goes there. `4:3` is the shape and `w=900` the width. In `buckets`, `  - image name 2:1 ;; ...` puts one over a column's heading |
 | `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |
-| `strip 2`, `strip done 2 @cue $1,800` | Moves along the numbered steps at the top (a straight line draws over the wave to the next one), and writes the result of one under its name |
+| `strip 2`, `strip done 2 @cue $1,800` | Moves along the numbered steps at the top (a black line draws over the dots to the next one), and writes the result of one under its name |
 | `svg h=600` | Anything else, drawn by hand, with `data-at="cue+0.5"` on its parts. Name colors by the kit's variables (`var(--tint)`, `var(--green)`, `var(--text)`, `var(--quiet)`), never by value. Draw an amount with `<bar x="0" y="0" width="600" class="green" />`, a bar of fine lines like the ones in `stack` (`lines="30"` sets how many; `hatch` is what is missing), or `<column x="0" y="0" width="230" height="300" class="gray" />`, which stands up like the ones in `columns`, and put its label beside or under it, never on it |
 
 [2.7](far/2-7-the-indirect-method/script.md), [8.4](far/8-4-the-effective-interest-method/script.md), and [10.1](far/10-1-five-steps-of-revenue/script.md) are good ones to start from.
