@@ -466,6 +466,20 @@ const BLOCKS = {
     ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 18}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
     html = `<g${fx(t, "fade")}>${html}</g>`;
     const painted = items.some((i) => /^area\b/.test(i.rest)); // where a label may sit on a color
+    const drawn = items.flatMap((i) => /\bline\s/.exec(i.rest.split(" ;; ")[0]) ? [[...i.rest.split(" ;; ")[0].matchAll(/(?<![\w=.,-])(-?[\d.]+),(-?[\d.]+)/g)].map((m) => [x(+m[1]), y(+m[2])])] : []);
+    // How far to move a label placed with at=, so that its words and the lines have 12 px between them
+    const nudge = (left, base, rows, dash) => {
+      const wide = dash + Math.max(...rows.map(wideOf)), low = /[gjpqy,;()$]/.test(rows.at(-1)) ? 8 : 0, end = base + (rows.length - 1) * LINE;
+      const clear = (by) => drawn.every((line) => line.slice(1).every((b, i) => {
+        const a = line[i], steps = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 4);
+        for (let k = 0; k <= steps; k++) {
+          const px = a[0] + ((b[0] - a[0]) * k) / (steps || 1), py = a[1] + ((b[1] - a[1]) * k) / (steps || 1);
+          if (Math.hypot(Math.max(left - px, 0, px - left - wide), Math.max(base - 27 + by - py, 0, py - end - low - by)) < 16) return false;
+        }
+        return true;
+      }));
+      return [0, 1, 2, 3, 4, 5, 6, 7, 8].flatMap((k) => (k ? [-k * 4, k * 4] : [0])).find(clear) ?? 0;
+    };
     const times = step(items, t + 0.4, 0.5);
     items.forEach((item, n) => {
       const [spec, text] = item.rest.split(/\s*;;\s*/);
@@ -500,7 +514,8 @@ const BLOCKS = {
         html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
-      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * LINE}" text-anchor="${anchor}" font-weight="600"${kind[1] === "area" || painted ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
+      const by = text && oo.at && kind[1] !== "area" ? nudge(x(at[0]) + dx - (kind[1] === "line" ? 40 : 0), y(at[1]) + dy, text.split(" // "), kind[1] === "line" ? 40 : 0) : 0;
+      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) + by - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + by + i * LINE}" text-anchor="${anchor}" font-weight="500"${kind[1] === "area" || painted ? "" : ' class="clear"'}>${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },
