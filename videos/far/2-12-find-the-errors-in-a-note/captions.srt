@@ -1,0 +1,900 @@
+1
+00:00:00,600 --> 00:00:04,235
+Ashgrove Specialty Foods
+makes soups and sauces.
+
+2
+00:00:04,235 --> 00:00:07,675
+It buys its jars from a
+company called Cedar Hollow,
+
+3
+00:00:07,675 --> 00:00:10,227
+and a draft note says
+that it pays the same
+
+4
+00:00:10,227 --> 00:00:12,555
+prices that a stranger would charge.
+
+5
+00:00:12,555 --> 00:00:13,755
+That sounds good.
+
+6
+00:00:14,075 --> 00:00:16,395
+But look at the controller's email.
+
+7
+00:00:16,555 --> 00:00:19,755
+Ashgrove's CEO owns Cedar Hollow.
+
+8
+00:00:19,755 --> 00:00:22,155
+The CEO set the prices.
+
+9
+00:00:22,155 --> 00:00:26,155
+And nobody has ever compared
+them with anyone else's.
+
+10
+00:00:26,155 --> 00:00:29,755
+In this simulation, there
+are ten passages to check.
+
+11
+00:00:29,755 --> 00:00:34,315
+Some are wrong, some don't belong,
+and some are fine the way they are.
+
+12
+00:00:34,315 --> 00:00:38,415
+We'll work through all ten, and
+you'll learn what a note has to say,
+
+13
+00:00:38,415 --> 00:00:40,122
+and what it can't say.
+
+14
+00:00:40,822 --> 00:00:43,365
+Here it is, in our practice exam view.
+
+15
+00:00:43,365 --> 00:00:45,125
+It's linked below the video.
+
+16
+00:00:45,285 --> 00:00:47,125
+There are two exhibits.
+
+17
+00:00:47,125 --> 00:00:51,765
+One is the company's policies
+manual, and the other is that email.
+
+18
+00:00:51,765 --> 00:00:53,845
+They open beside the task.
+
+19
+00:00:53,845 --> 00:00:58,245
+The task is the draft
+itself, Note 1 and Note 9.
+
+20
+00:00:58,245 --> 00:01:01,365
+The underlined parts are
+the passages you check.
+
+21
+00:01:01,365 --> 00:01:04,245
+Click one, and you get a list like this.
+
+22
+00:01:04,245 --> 00:01:07,205
+The first choice keeps
+the passage as it is.
+
+23
+00:01:07,205 --> 00:01:09,125
+The second one deletes it.
+
+24
+00:01:09,125 --> 00:01:11,045
+The others replace it.
+
+25
+00:01:11,045 --> 00:01:15,509
+So "leave it alone" is a real
+answer, and so is "take it out."
+
+26
+00:01:16,209 --> 00:01:21,462
+Read the whole draft first, both
+notes, before you change a word.
+
+27
+00:01:21,462 --> 00:01:25,142
+Then ask two questions about each passage.
+
+28
+00:01:25,142 --> 00:01:27,062
+Does it belong in this note?
+
+29
+00:01:27,062 --> 00:01:30,502
+If it doesn't, delete
+it, even if it's true.
+
+30
+00:01:30,742 --> 00:01:32,182
+Is it right?
+
+31
+00:01:32,182 --> 00:01:35,782
+Check it against the exhibit, and
+against the rule you learned.
+
+32
+00:01:35,782 --> 00:01:37,942
+If it isn't, replace it.
+
+33
+00:01:37,942 --> 00:01:40,422
+And if it passes both, keep it.
+
+34
+00:01:40,662 --> 00:01:43,062
+The two notes have different jobs.
+
+35
+00:01:43,062 --> 00:01:46,236
+Note 1 tells readers how
+the numbers were prepared,
+
+36
+00:01:46,236 --> 00:01:49,382
+so the policies manual
+is where you check it.
+
+37
+00:01:49,542 --> 00:01:53,566
+Note 9 tells readers about dealings
+with insiders, and for that,
+
+38
+00:01:53,566 --> 00:01:55,142
+you need the email.
+
+39
+00:01:55,302 --> 00:02:00,422
+The email also has a farm that
+supplied 45% of the tomatoes.
+
+40
+00:02:00,422 --> 00:02:02,502
+That's a lot of tomatoes.
+
+41
+00:02:02,502 --> 00:02:04,822
+But doing a lot of business with somebody
+
+42
+00:02:04,822 --> 00:02:07,062
+doesn't make them a related party.
+
+43
+00:02:07,062 --> 00:02:10,702
+It might be a concentration,
+which is a different disclosure,
+
+44
+00:02:10,702 --> 00:02:13,462
+and none of the ten passages is about it.
+
+45
+00:02:13,462 --> 00:02:14,958
+So let it go.
+
+46
+00:02:15,658 --> 00:02:17,312
+Now try it yourself.
+
+47
+00:02:17,312 --> 00:02:19,632
+Open the simulation from the link below.
+
+48
+00:02:19,632 --> 00:02:21,792
+About 15 minutes should do it.
+
+49
+00:02:21,792 --> 00:02:25,632
+Answer all ten before you
+look at the correct answers.
+
+50
+00:02:25,632 --> 00:02:28,629
+Stop the video here, and
+come back when you're done.
+
+51
+00:02:37,329 --> 00:02:38,511
+Welcome back.
+
+52
+00:02:38,671 --> 00:02:42,271
+We'll start at the top of
+Note 1, with estimates.
+
+53
+00:02:42,431 --> 00:02:46,591
+The draft says that actual results
+won't differ much from them.
+
+54
+00:02:46,751 --> 00:02:48,671
+Nobody can promise that.
+
+55
+00:02:48,671 --> 00:02:52,591
+An estimate can be careful,
+and still turn out wrong.
+
+56
+00:02:52,591 --> 00:02:56,431
+So every set of GAAP statements
+has to say two things.
+
+57
+00:02:56,431 --> 00:03:01,391
+Preparing it took estimates, and
+actual results could differ.
+
+58
+00:03:01,631 --> 00:03:05,631
+The draft tells readers not
+to worry, so replace it.
+
+59
+00:03:05,631 --> 00:03:09,108
+Actual results could differ
+from those estimates.
+
+60
+00:03:09,808 --> 00:03:12,333
+Next, cash equivalents.
+
+61
+00:03:12,333 --> 00:03:15,973
+The draft counts investments
+that mature within a year.
+
+62
+00:03:15,973 --> 00:03:17,533
+That's too long.
+
+63
+00:03:17,533 --> 00:03:21,453
+The limit is three months,
+and the manual says so too.
+
+64
+00:03:21,453 --> 00:03:26,413
+But two of the choices have three
+months in them, so read closely.
+
+65
+00:03:26,413 --> 00:03:29,253
+One counts what's left on
+the balance sheet date,
+
+66
+00:03:29,253 --> 00:03:32,093
+and the other counts from
+the day of purchase.
+
+67
+00:03:32,093 --> 00:03:33,653
+Does that matter?
+
+68
+00:03:33,653 --> 00:03:37,000
+Say that Ashgrove buys a
+note with five months to go.
+
+69
+00:03:37,000 --> 00:03:40,573
+On December 31, there's
+only one month left.
+
+70
+00:03:40,573 --> 00:03:42,573
+Is it a cash equivalent now?
+
+71
+00:03:42,573 --> 00:03:43,293
+No.
+
+72
+00:03:43,293 --> 00:03:47,933
+It had five months to go when Ashgrove
+bought it, and that never changes.
+
+73
+00:03:47,933 --> 00:03:50,013
+So it isn't what remains.
+
+74
+00:03:50,013 --> 00:03:52,959
+It's three months or less
+from the day you buy.
+
+75
+00:03:53,659 --> 00:03:56,192
+The next one catches a lot of people,
+
+76
+00:03:56,192 --> 00:04:00,339
+because "the lower of cost
+and market" sounds familiar.
+
+77
+00:04:00,339 --> 00:04:04,579
+It's a real rule, but it goes
+with other costing methods.
+
+78
+00:04:04,579 --> 00:04:10,339
+With FIFO or average cost, you compare
+cost with net realizable value.
+
+79
+00:04:10,499 --> 00:04:13,939
+Market is for LIFO, and
+for the retail method.
+
+80
+00:04:14,179 --> 00:04:16,179
+Which one does Ashgrove use?
+
+81
+00:04:16,339 --> 00:04:20,179
+The same sentence of the
+draft tells you: FIFO.
+
+82
+00:04:20,179 --> 00:04:24,259
+So take out market, and put
+in net realizable value.
+
+83
+00:04:24,819 --> 00:04:27,939
+Right after that, there's a
+sentence with amounts in it.
+
+84
+00:04:27,939 --> 00:04:34,899
+$412,000 of raw materials, and
+$968,000 of finished goods.
+
+85
+00:04:34,899 --> 00:04:37,459
+Check them against the
+email, and they're right.
+
+86
+00:04:37,459 --> 00:04:39,151
+So does the sentence stay?
+
+87
+00:04:40,251 --> 00:04:40,731
+No.
+
+88
+00:04:40,731 --> 00:04:44,971
+The policies note describes
+methods, not amounts,
+
+89
+00:04:44,971 --> 00:04:47,931
+and these amounts are already in Note 4.
+
+90
+00:04:48,091 --> 00:04:50,651
+This is why you ask two questions.
+
+91
+00:04:50,651 --> 00:04:54,497
+If you only asked whether the
+sentence was right, you'd keep it.
+
+92
+00:04:55,197 --> 00:04:59,793
+The last two passages in Note 1
+are about property and revenue.
+
+93
+00:04:59,953 --> 00:05:02,833
+Check property one piece at a time.
+
+94
+00:05:02,833 --> 00:05:06,273
+The draft says cost,
+and so does the manual.
+
+95
+00:05:06,273 --> 00:05:09,473
+Straight-line, over 5 to 30 years.
+
+96
+00:05:09,473 --> 00:05:10,593
+The same.
+
+97
+00:05:10,593 --> 00:05:12,753
+Land isn't depreciated.
+
+98
+00:05:12,753 --> 00:05:13,793
+The same.
+
+99
+00:05:13,953 --> 00:05:15,553
+Now revenue.
+
+100
+00:05:15,553 --> 00:05:18,913
+The draft recognizes it
+when control transfers,
+
+101
+00:05:18,913 --> 00:05:21,793
+on delivery to the customer's
+distribution center.
+
+102
+00:05:21,793 --> 00:05:23,713
+The manual agrees again.
+
+103
+00:05:23,713 --> 00:05:25,313
+So keep both.
+
+104
+00:05:25,473 --> 00:05:28,280
+You've just changed
+four passages in a row,
+
+105
+00:05:28,280 --> 00:05:31,313
+so it's tempting to go on fixing things.
+
+106
+00:05:31,313 --> 00:05:32,193
+Don't.
+
+107
+00:05:32,193 --> 00:05:35,731
+If a passage agrees with the
+exhibit and with the rule,
+
+108
+00:05:35,731 --> 00:05:38,033
+the original text is the answer.
+
+109
+00:05:38,033 --> 00:05:39,473
+That's Note 1.
+
+110
+00:05:39,473 --> 00:05:43,131
+Three replaced, one deleted, and two kept.
+
+111
+00:05:43,831 --> 00:05:44,831
+Now Note 9.
+
+112
+00:05:44,831 --> 00:05:48,391
+Before you check the
+passages, sort out who's who.
+
+113
+00:05:48,391 --> 00:05:53,031
+The email puts one person in the
+middle of everything: the CEO,
+
+114
+00:05:53,031 --> 00:05:55,591
+who owns 70% of Ashgrove.
+
+115
+00:05:55,591 --> 00:06:00,338
+Ashgrove has a delivery company
+of its own, Ashgrove Logistics.
+
+116
+00:06:00,338 --> 00:06:05,391
+The CEO also owns all of Cedar
+Hollow, the company with the jars,
+
+117
+00:06:05,391 --> 00:06:09,698
+and 85% of Brookfield
+Kitchens, a competitor.
+
+118
+00:06:09,698 --> 00:06:12,603
+With the same person on
+both sides of a deal,
+
+119
+00:06:12,603 --> 00:06:15,271
+you can't assume that the terms are fair.
+
+120
+00:06:15,271 --> 00:06:18,510
+That's why this note exists.
+
+121
+00:06:19,210 --> 00:06:22,890
+So what does the note have
+to say about Cedar Hollow?
+
+122
+00:06:22,890 --> 00:06:27,210
+What the relationship is, and what the
+two companies did with each other.
+
+123
+00:06:27,210 --> 00:06:28,890
+The draft has that.
+
+124
+00:06:28,890 --> 00:06:33,210
+Then the dollar amount, and what's
+still owed at the end of the year.
+
+125
+00:06:33,210 --> 00:06:36,010
+The draft gets both of those wrong.
+
+126
+00:06:36,010 --> 00:06:41,690
+Cedar Hollow sent invoices for $1,860,000.
+
+127
+00:06:41,690 --> 00:06:43,530
+That's what Ashgrove bought.
+
+128
+00:06:43,530 --> 00:06:47,850
+It paid $1,712,000.
+
+129
+00:06:47,850 --> 00:06:52,330
+So it still owes $148,000.
+
+130
+00:06:52,330 --> 00:06:56,730
+The draft says that nothing was
+due, and it reports the payments.
+
+131
+00:06:56,730 --> 00:07:03,850
+They really were $1,712,000, and
+that's what makes this a good trap.
+
+132
+00:07:03,850 --> 00:07:07,770
+The number is true, but it isn't
+the one that the note needs.
+
+133
+00:07:07,770 --> 00:07:11,428
+Put in what Ashgrove bought,
+and what it still owes.
+
+134
+00:07:12,128 --> 00:07:14,288
+Now the sentence we started with.
+
+135
+00:07:14,448 --> 00:07:18,128
+Can Ashgrove say that these
+are arm's-length prices?
+
+136
+00:07:18,128 --> 00:07:20,048
+Only if it can support that.
+
+137
+00:07:20,048 --> 00:07:21,328
+And it can't.
+
+138
+00:07:21,328 --> 00:07:22,814
+The CEO set the prices,
+
+139
+00:07:22,814 --> 00:07:26,928
+and nobody has ever checked them
+against another supplier's.
+
+140
+00:07:27,168 --> 00:07:30,608
+One of the choices says
+"management believes."
+
+141
+00:07:30,608 --> 00:07:34,288
+That's the same claim, with
+no more evidence behind it.
+
+142
+00:07:34,288 --> 00:07:36,768
+So delete the whole sentence.
+
+143
+00:07:36,768 --> 00:07:39,408
+The next one is about
+the delivery company.
+
+144
+00:07:39,408 --> 00:07:44,688
+It charged Ashgrove
+$2,100,000, and that's true.
+
+145
+00:07:44,688 --> 00:07:47,648
+On its own books, Logistics has revenue.
+
+146
+00:07:47,648 --> 00:07:50,848
+On its own books, Ashgrove has an expense.
+
+147
+00:07:50,848 --> 00:07:53,408
+But these are consolidated statements.
+
+148
+00:07:53,408 --> 00:07:58,048
+They show the two as one company,
+so the charge is eliminated.
+
+149
+00:07:58,048 --> 00:08:01,428
+What's been eliminated doesn't
+have to be disclosed here,
+
+150
+00:08:01,428 --> 00:08:03,248
+so delete this one too.
+
+151
+00:08:03,248 --> 00:08:07,332
+If Logistics issued statements of
+its own, they'd still disclose it.
+
+152
+00:08:08,032 --> 00:08:10,395
+The last passage is the one to watch.
+
+153
+00:08:10,395 --> 00:08:14,739
+The CEO owns other companies,
+and the draft says so,
+
+154
+00:08:14,739 --> 00:08:17,435
+but it doesn't describe them.
+
+155
+00:08:17,435 --> 00:08:21,355
+Its reason is that Ashgrove
+had no transactions with them.
+
+156
+00:08:21,515 --> 00:08:23,035
+That sounds sensible.
+
+157
+00:08:23,275 --> 00:08:25,275
+But think about Brookfield.
+
+158
+00:08:25,275 --> 00:08:27,915
+The CEO controls both companies,
+
+159
+00:08:27,915 --> 00:08:30,875
+and they sell soup to
+the same grocery chains.
+
+160
+00:08:30,875 --> 00:08:34,235
+The CEO could send an order to either one.
+
+161
+00:08:34,235 --> 00:08:38,715
+So Ashgrove's sales might look very
+different if it were on its own.
+
+162
+00:08:38,875 --> 00:08:40,715
+And that's the test.
+
+163
+00:08:40,715 --> 00:08:44,836
+If common control could significantly
+change the company's results,
+
+164
+00:08:44,836 --> 00:08:49,115
+you disclose the relationship,
+even with no transactions at all.
+
+165
+00:08:49,275 --> 00:08:53,515
+So the draft's sentence goes,
+and Brookfield goes in.
+
+166
+00:08:53,515 --> 00:08:58,075
+One of the choices combines
+Brookfield's results with Ashgrove's.
+
+167
+00:08:58,075 --> 00:08:58,875
+No.
+
+168
+00:08:58,875 --> 00:09:00,955
+Ashgrove doesn't own Brookfield.
+
+169
+00:09:00,955 --> 00:09:02,522
+The CEO does.
+
+170
+00:09:03,222 --> 00:09:04,980
+So here are all ten.
+
+171
+00:09:04,980 --> 00:09:10,420
+In Note 1, three replaced,
+one deleted, and two kept.
+
+172
+00:09:10,580 --> 00:09:14,340
+In Note 9, two replaced, and two deleted.
+
+173
+00:09:14,340 --> 00:09:18,740
+But there's no balance sheet to land
+on here, so how do you prove it?
+
+174
+00:09:18,740 --> 00:09:20,180
+Turn it around.
+
+175
+00:09:20,180 --> 00:09:22,820
+You went from the draft to the exhibits.
+
+176
+00:09:22,820 --> 00:09:25,382
+Now go from the exhibits to the draft,
+
+177
+00:09:25,382 --> 00:09:28,420
+and make sure that every fact has a place.
+
+178
+00:09:28,420 --> 00:09:31,860
+The purchases and the
+amount owed are in Note 9.
+
+179
+00:09:31,860 --> 00:09:34,660
+The payments are left out, but they tie.
+
+180
+00:09:34,660 --> 00:09:43,460
+$1,860,000, minus $148,000, is $1,712,000.
+
+181
+00:09:43,460 --> 00:09:47,300
+Nobody compared the prices,
+and that sentence is gone.
+
+182
+00:09:47,300 --> 00:09:49,060
+Brookfield is in.
+
+183
+00:09:49,060 --> 00:09:51,220
+Logistics is eliminated.
+
+184
+00:09:51,220 --> 00:09:53,540
+The inventory is in Note 4.
+
+185
+00:09:53,540 --> 00:09:55,780
+And the farm, we let go.
+
+186
+00:09:55,780 --> 00:09:58,180
+This is how you catch what's missing.
+
+187
+00:09:58,180 --> 00:10:00,263
+The draft never mentioned Brookfield,
+
+188
+00:10:00,263 --> 00:10:03,349
+and you could read it ten
+times without noticing.
+
+189
+00:10:04,049 --> 00:10:06,996
+Here's what to keep for
+the next draft you review.
+
+190
+00:10:07,556 --> 00:10:10,036
+Read every part first.
+
+191
+00:10:10,036 --> 00:10:14,516
+Ask whether a sentence belongs,
+and only then whether it's right.
+
+192
+00:10:14,516 --> 00:10:16,756
+Leave alone what agrees.
+
+193
+00:10:16,756 --> 00:10:18,836
+Match the number to the question.
+
+194
+00:10:18,836 --> 00:10:22,436
+An amount can be true, and
+still be the wrong one.
+
+195
+00:10:22,436 --> 00:10:24,916
+And prove it from the other side.
+
+196
+00:10:24,916 --> 00:10:28,956
+Take each fact in the exhibits,
+and find its place in the notes.
+
+197
+00:10:29,656 --> 00:10:31,480
+That's a whole note review.
+
+198
+00:10:31,480 --> 00:10:36,520
+It's free on cpabear.com, along
+with the full chapter on the notes.
+
+199
+00:10:36,520 --> 00:10:39,493
+In the next video, we'll
+start on the assets,
+
+200
+00:10:39,493 --> 00:10:43,480
+with the one that seems the
+simplest: what counts as cash.
+
+201
+00:10:43,480 --> 00:10:44,575
+See you there.

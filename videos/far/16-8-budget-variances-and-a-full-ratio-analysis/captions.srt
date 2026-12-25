@@ -1,0 +1,624 @@
+1
+00:00:00,600 --> 00:00:05,287
+It's January, and Grizzly's board
+has two numbers in front of it.
+
+2
+00:00:05,287 --> 00:00:13,127
+The company planned to sell $1,000,000
+of goods, and it sold $1,100,000.
+
+3
+00:00:13,127 --> 00:00:14,727
+Everybody's happy.
+
+4
+00:00:14,727 --> 00:00:19,407
+It also planned to earn
+$150,000 from operations.
+
+5
+00:00:19,407 --> 00:00:22,887
+It earned $130,000.
+
+6
+00:00:22,887 --> 00:00:27,207
+So Grizzly sold more than
+it planned, and made less.
+
+7
+00:00:27,207 --> 00:00:31,687
+The board wants to know why, and
+you're the one who has to explain it.
+
+8
+00:00:31,687 --> 00:00:34,448
+In this video, we'll follow the money from
+
+9
+00:00:34,448 --> 00:00:36,727
+the budget to the actual results.
+
+10
+00:00:36,727 --> 00:00:39,044
+Then we'll use the
+ratios from the last two
+
+11
+00:00:39,044 --> 00:00:41,181
+videos to find out what happened.
+
+12
+00:00:41,881 --> 00:00:46,482
+The difference between the budget
+and the actual amount is a variance.
+
+13
+00:00:46,482 --> 00:00:48,642
+And it has a direction.
+
+14
+00:00:48,642 --> 00:00:52,162
+It's favorable if it makes
+income higher than planned,
+
+15
+00:00:52,162 --> 00:00:55,282
+and unfavorable if it makes income lower.
+
+16
+00:00:55,442 --> 00:01:00,723
+So for revenue, more is favorable,
+and less is unfavorable.
+
+17
+00:01:00,882 --> 00:01:03,362
+For a cost, turn it around.
+
+18
+00:01:03,362 --> 00:01:08,402
+Spending less is favorable, and
+spending more is unfavorable.
+
+19
+00:01:08,402 --> 00:01:10,882
+Don't look at whether
+the number is bigger.
+
+20
+00:01:10,882 --> 00:01:13,042
+Ask what it does to income.
+
+21
+00:01:13,442 --> 00:01:15,442
+Now try it on Grizzly.
+
+22
+00:01:15,442 --> 00:01:18,642
+Sales are $100,000 over the budget.
+
+23
+00:01:18,642 --> 00:01:20,122
+That's favorable.
+
+24
+00:01:20,122 --> 00:01:24,322
+Cost of goods sold is $115,000 over.
+
+25
+00:01:24,322 --> 00:01:28,083
+It's a cost, so that's unfavorable.
+
+26
+00:01:28,083 --> 00:01:30,962
+Advertising came in $20,000 under.
+
+27
+00:01:30,962 --> 00:01:32,083
+Favorable.
+
+28
+00:01:32,083 --> 00:01:36,882
+Other expenses ran $25,000
+over, unfavorable.
+
+29
+00:01:36,882 --> 00:01:42,389
+Put them together, and operating
+income is $20,000 worse than the plan.
+
+30
+00:01:43,089 --> 00:01:45,563
+Here's the same thing as a picture.
+
+31
+00:01:45,563 --> 00:01:49,403
+Start with the plan, $150,000.
+
+32
+00:01:49,403 --> 00:01:54,043
+The extra sales should take
+income up to $250,000.
+
+33
+00:01:54,043 --> 00:01:59,803
+But cost of goods sold takes back
+all of it, and $15,000 more.
+
+34
+00:01:59,803 --> 00:02:02,363
+Lower advertising gives a little back.
+
+35
+00:02:02,363 --> 00:02:04,683
+Other expenses take it away again.
+
+36
+00:02:04,683 --> 00:02:08,203
+And you land on $130,000.
+
+37
+00:02:08,203 --> 00:02:10,563
+Now you can see where to look first.
+
+38
+00:02:10,563 --> 00:02:13,643
+The biggest step down
+is cost of goods sold.
+
+39
+00:02:13,643 --> 00:02:15,767
+The others are small beside it.
+
+40
+00:02:16,467 --> 00:02:21,652
+So was somebody careless with $115,000?
+
+41
+00:02:21,652 --> 00:02:23,252
+Not so fast.
+
+42
+00:02:23,252 --> 00:02:26,532
+If you sell more, you use up more goods.
+
+43
+00:02:26,532 --> 00:02:31,732
+The budget had $600,000 of
+cost for $1,000,000 of sales.
+
+44
+00:02:31,732 --> 00:02:35,119
+That's 60 cents for each dollar of sales.
+
+45
+00:02:35,119 --> 00:02:41,732
+So on an extra $100,000 of sales,
+you'd expect another $60,000 of cost.
+
+46
+00:02:41,732 --> 00:02:44,052
+Nobody did anything wrong there.
+
+47
+00:02:44,052 --> 00:02:48,932
+That leaves $55,000 that the
+extra sales don't explain.
+
+48
+00:02:48,932 --> 00:02:51,092
+This is the part that matters.
+
+49
+00:02:51,092 --> 00:02:53,492
+And one ratio shows you what it is.
+
+50
+00:02:53,492 --> 00:02:56,292
+Compare the sales with the gross profit.
+
+51
+00:02:56,292 --> 00:02:59,279
+Grizzly sold more, and it kept less.
+
+52
+00:02:59,279 --> 00:03:04,105
+The gross profit margin
+fell from 40% to 35%.
+
+53
+00:03:04,105 --> 00:03:07,092
+Either prices went down,
+or goods cost more.
+
+54
+00:03:07,092 --> 00:03:09,252
+These numbers can't tell you which one.
+
+55
+00:03:09,252 --> 00:03:10,755
+You have to go and ask.
+
+56
+00:03:11,455 --> 00:03:15,963
+Before you write anything
+down, there are three traps.
+
+57
+00:03:16,243 --> 00:03:18,563
+Advertising has a favorable variance.
+
+58
+00:03:18,563 --> 00:03:19,843
+Is that good?
+
+59
+00:03:19,843 --> 00:03:23,363
+It raised this year's income,
+so the label is right.
+
+60
+00:03:23,363 --> 00:03:28,083
+But if Grizzly stopped advertising,
+it may lose customers later.
+
+61
+00:03:28,083 --> 00:03:32,963
+Favorable is about income,
+not about good management.
+
+62
+00:03:32,963 --> 00:03:35,683
+Next, look at the two
+expense lines together.
+
+63
+00:03:35,683 --> 00:03:40,003
+They're only $5,000 over,
+and that sounds fine.
+
+64
+00:03:40,003 --> 00:03:42,403
+But one variance is hiding the other.
+
+65
+00:03:42,403 --> 00:03:45,923
+When you add them up,
+you lose the problem.
+
+66
+00:03:45,923 --> 00:03:47,683
+And last, look at the budget.
+
+67
+00:03:47,683 --> 00:03:51,763
+If nobody could've met it, the
+variances don't mean much.
+
+68
+00:03:51,763 --> 00:03:54,323
+So a variance tells you where to look.
+
+69
+00:03:54,323 --> 00:03:56,483
+It doesn't tell you why.
+
+70
+00:03:56,483 --> 00:03:58,274
+For that, you need more evidence.
+
+71
+00:03:58,974 --> 00:04:04,332
+So let's do a full ratio analysis,
+and compare this year with last year.
+
+72
+00:04:04,332 --> 00:04:05,932
+Start with liquidity.
+
+73
+00:04:05,932 --> 00:04:08,212
+The current ratio was 2.00.
+
+74
+00:04:08,212 --> 00:04:16,092
+Now it's $306,000 of current assets
+over $170,000 of current liabilities,
+
+75
+00:04:16,092 --> 00:04:17,892
+and that's 1.80.
+
+76
+00:04:17,892 --> 00:04:20,572
+A little lower, but it looks all right.
+
+77
+00:04:20,732 --> 00:04:23,612
+The quick ratio isn't all right.
+
+78
+00:04:23,612 --> 00:04:30,292
+Take out the inventory and the prepaids,
+and it went from 1.11 to 0.82.
+
+79
+00:04:30,292 --> 00:04:32,012
+It's below one now.
+
+80
+00:04:32,252 --> 00:04:34,492
+So what is Grizzly holding?
+
+81
+00:04:34,492 --> 00:04:35,692
+Inventory.
+
+82
+00:04:35,692 --> 00:04:38,412
+It used to turn over six times a year.
+
+83
+00:04:38,412 --> 00:04:42,372
+This year, it's cost of goods
+sold over average inventory,
+
+84
+00:04:42,372 --> 00:04:43,932
+and that's five.
+
+85
+00:04:43,932 --> 00:04:49,852
+In days, goods used to wait 61
+days, and now they wait 73.
+
+86
+00:04:49,852 --> 00:04:52,046
+Grizzly is selling more, and still,
+
+87
+00:04:52,046 --> 00:04:54,884
+more goods are sitting in the warehouse.
+
+88
+00:04:55,584 --> 00:04:57,024
+Now the owners.
+
+89
+00:04:57,024 --> 00:05:01,744
+Return on equity fell from 25% to 20%.
+
+90
+00:05:01,744 --> 00:05:03,664
+You know how to take that apart.
+
+91
+00:05:03,664 --> 00:05:07,744
+Net profit margin went from 10% to 8%.
+
+92
+00:05:07,744 --> 00:05:12,064
+Asset turnover was 1.25, and it still is.
+
+93
+00:05:12,064 --> 00:05:16,064
+The equity multiplier was
+2.0, and it still is.
+
+94
+00:05:16,064 --> 00:05:19,824
+So it isn't the assets,
+and it isn't the debt.
+
+95
+00:05:19,824 --> 00:05:22,464
+The whole drop comes from the margin.
+
+96
+00:05:22,464 --> 00:05:25,424
+That's the same thing
+the variances told us.
+
+97
+00:05:25,424 --> 00:05:26,384
+One more.
+
+98
+00:05:26,384 --> 00:05:30,984
+Times interest earned
+went from 9.3 to 6.5.
+
+99
+00:05:30,984 --> 00:05:35,464
+Grizzly can still pay its interest,
+but it has less room than it had.
+
+100
+00:05:36,164 --> 00:05:38,324
+So what do you tell the board?
+
+101
+00:05:38,324 --> 00:05:40,884
+You don't read them a list of ratios.
+
+102
+00:05:40,884 --> 00:05:43,164
+You tell them one story.
+
+103
+00:05:43,164 --> 00:05:45,364
+We sold more than we planned.
+
+104
+00:05:45,364 --> 00:05:47,481
+But we made less on each sale,
+
+105
+00:05:47,481 --> 00:05:51,044
+and that cost more than the
+extra sales brought in.
+
+106
+00:05:51,044 --> 00:05:55,363
+Goods are taking longer to sell, so
+more of our money is in inventory,
+
+107
+00:05:55,363 --> 00:05:58,057
+and less of it is ready to pay the bills.
+
+108
+00:05:58,057 --> 00:06:00,511
+And here's what we still have to find out.
+
+109
+00:06:00,511 --> 00:06:04,084
+Did we cut our prices,
+or did our costs go up?
+
+110
+00:06:04,084 --> 00:06:06,111
+That's a real answer.
+
+111
+00:06:06,111 --> 00:06:10,327
+It says what happened, how you
+know, and what to ask next.
+
+112
+00:06:11,027 --> 00:06:12,540
+Here's the whole thing.
+
+113
+00:06:12,540 --> 00:06:15,820
+A variance is favorable
+if it raises income,
+
+114
+00:06:15,820 --> 00:06:18,700
+and unfavorable if it lowers it.
+
+115
+00:06:18,700 --> 00:06:22,700
+When a cost runs over, check
+whether sales went up too.
+
+116
+00:06:22,700 --> 00:06:25,100
+Don't let one line hide another.
+
+117
+00:06:25,260 --> 00:06:29,020
+A ratio says more when you
+compare it with last year's.
+
+118
+00:06:29,020 --> 00:06:33,328
+And when the return on equity
+changes, find the lever that moved.
+
+119
+00:06:34,028 --> 00:06:36,261
+Now you try one from the book.
+
+120
+00:06:36,261 --> 00:06:39,781
+Bear Co. also sold more than it planned.
+
+121
+00:06:39,781 --> 00:06:41,861
+You need two variances.
+
+122
+00:06:41,861 --> 00:06:44,981
+For each one, ask what it does to income.
+
+123
+00:06:44,981 --> 00:06:47,506
+Stop the video here, and work it out.
+
+124
+00:06:56,206 --> 00:07:00,246
+Sales came in $40,000 over the budget.
+
+125
+00:07:00,246 --> 00:07:01,566
+That's favorable.
+
+126
+00:07:01,726 --> 00:07:05,486
+Cost of goods sold is $40,000 over, too.
+
+127
+00:07:05,486 --> 00:07:09,326
+But it's a cost, so that's unfavorable.
+
+128
+00:07:09,326 --> 00:07:11,406
+The first two cancel each other.
+
+129
+00:07:11,726 --> 00:07:17,086
+Operating expenses came in $10,000
+under, and that's favorable.
+
+130
+00:07:17,086 --> 00:07:21,566
+So operating income is
+$10,000 better than the plan.
+
+131
+00:07:21,566 --> 00:07:22,686
+You can check it.
+
+132
+00:07:22,686 --> 00:07:28,926
+The budget was $120,000, and
+the actual was $130,000.
+
+133
+00:07:29,406 --> 00:07:32,846
+The first choice calls the
+cost overrun favorable.
+
+134
+00:07:32,846 --> 00:07:36,126
+The second does too, and
+then adds everything up.
+
+135
+00:07:36,286 --> 00:07:39,844
+And the third treats lower
+expenses as bad news,
+
+136
+00:07:39,844 --> 00:07:42,568
+but spending less raises income.
+
+137
+00:07:43,268 --> 00:07:45,695
+And that's the last
+video in the FAR series.
+
+138
+00:07:45,695 --> 00:07:50,590
+The full chapter is free on cpabear.com,
+with its practice questions,
+
+139
+00:07:50,590 --> 00:07:55,695
+and a simulation where you do this
+same analysis for another company.
+
+140
+00:07:55,695 --> 00:07:59,603
+If there's a topic you're still not
+sure about, go back to its video,
+
+141
+00:07:59,603 --> 00:08:01,535
+and then do its questions.
+
+142
+00:08:01,535 --> 00:08:03,106
+Good luck on the exam.
