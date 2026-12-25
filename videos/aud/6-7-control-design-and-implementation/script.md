@@ -132,7 +132,7 @@ table The control | Good design? | In use?
 - @m5 Manual entries | @both Yes | Yes
 ```
 
-So here's the whole thing. [m1] The credit check [m2] and the credits [use] are both in use every day, [bad] and neither design can do the job. [m3] The unbilled report [m3a] has a good design, [m3b] and nobody's using it. [m4] The reconciliation [m5] and the manual entries [both] get two yeses each. Does it matter which kind of no it is? It does to Bear. A bad design means that somebody has to change the rule. If it's just not in use, somebody has to go and do it.
+So here's the whole thing. [m1] The credit check [m2] and the credits [use] are both in use, [bad] and neither design can do the job. [m3] The unbilled report [m3a] has a good design, [m3b] and nobody's using it. [m4] The reconciliation [m5] and the manual entries [both] get two yeses each. Does it matter which kind of no it is? It does to Bear. A bad design means that somebody has to change the rule. If it's just not in use, somebody has to go and do it.
 
 ## What the auditor does next (next)
 

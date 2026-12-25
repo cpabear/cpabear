@@ -25,14 +25,14 @@ Cub Entertainment sells board games. You just counted every box in its warehouse
 ```screen
 # The boxes are in more than one place
 svg h=560
-<path d="M100 362H1580" stroke="var(--line)" stroke-width="4" />
+<road y="362" from="150" to="1530" around="440 840 1240" data-at="own" />
 <g data-at="pub"><icon name="building" x="300" y="30" size="72" /><text x="364" y="58" font-weight="500">Public warehouse</text><text class="ax" x="364" y="104">$250,000</text></g>
 <g data-at="con"><icon name="store" x="1090" y="30" size="72" /><text x="1154" y="58" font-weight="500">Maple Toys</text><text class="ax" x="1154" y="104">$80,000, on consignment</text></g>
-<g data-at="own"><rect x="42" y="326" width="96" height="72" fill="#ffffff" /><icon name="factory" x="90" y="330" size="64" /><text x="90" y="458" text-anchor="middle" font-weight="500">Supplier</text></g>
-<g data-at="inb"><rect x="392" y="326" width="96" height="72" fill="#ffffff" /><icon name="truck" x="440" y="330" size="64" /><text x="440" y="458" text-anchor="middle" font-weight="500">Coming in</text><text class="ax" x="440" y="504" text-anchor="middle">$45,000</text></g>
-<g data-at="own"><rect x="774" y="308" width="132" height="108" fill="#ffffff" /><icon name="warehouse" x="840" y="312" size="100" /><text x="840" y="458" text-anchor="middle" font-weight="500">Cub's warehouse</text><text class="ax" x="840" y="504" text-anchor="middle">$620,000</text></g>
-<g data-at="outb"><rect x="1192" y="326" width="96" height="72" fill="#ffffff" /><icon name="truck" x="1240" y="330" size="64" /><text x="1240" y="458" text-anchor="middle" font-weight="500">Going out</text><text class="ax" x="1240" y="504" text-anchor="middle">$55,000</text></g>
-<g data-at="own"><rect x="1542" y="326" width="96" height="72" fill="#ffffff" /><icon name="store" x="1590" y="330" size="64" /><text x="1590" y="458" text-anchor="middle" font-weight="500">Customer</text></g>
+<g data-at="own"><icon name="factory" x="90" y="330" size="64" /><text x="90" y="458" text-anchor="middle" font-weight="500">Supplier</text></g>
+<g data-at="inb"><icon name="truck" x="440" y="330" size="64" /><text x="440" y="458" text-anchor="middle" font-weight="500">Coming in</text><text class="ax" x="440" y="504" text-anchor="middle">$45,000</text></g>
+<g data-at="own"><icon name="warehouse" x="840" y="312" size="100" /><text x="840" y="458" text-anchor="middle" font-weight="500">Cub's warehouse</text><text class="ax" x="840" y="504" text-anchor="middle">$620,000</text></g>
+<g data-at="outb"><icon name="truck" x="1240" y="330" size="64" /><text x="1240" y="458" text-anchor="middle" font-weight="500">Going out</text><text class="ax" x="1240" y="504" text-anchor="middle">$55,000</text></g>
+<g data-at="own"><icon name="store" x="1590" y="330" size="64" /><text x="1590" y="458" text-anchor="middle" font-weight="500">Customer</text></g>
 ```
 
 So let's draw a map. [own] Here's Cub's warehouse, between the companies that it buys from and the customers that it sells to. [pub] Cub rents space in a public warehouse, and it says that there's $250,000 of games in there. [con] It's sent $80,000 of games to a shop called Maple Toys, on consignment. [inb] There's $45,000 on a truck, coming in from a supplier. [outb] And there's $55,000 on its way out to customers. All of that was true on the night of December 31. So which of these belong on Cub's balance sheet?
@@ -45,7 +45,7 @@ svg h=470
 <g data-at="trip"><icon name="factory" x="500" y="10" size="60" /><text class="ax" x="548" y="52">Seller</text><icon name="store" x="1560" y="10" size="60" /><text class="ax" x="1514" y="52" text-anchor="end">Buyer</text></g>
 <g data-at="fs"><text x="0" y="172" font-weight="500">FOB shipping point</text></g><g data-at="fs" data-fx="fade"><bar x="560" y="120" width="940" class="green" /></g><text data-at="fsb" data-fx="fade" x="560" y="246">The buyer's, all the way</text>
 <g data-at="fd"><text x="0" y="332" font-weight="500">FOB destination</text></g><g data-at="fd" data-fx="fade"><bar x="560" y="280" width="940" class="gray" /></g><text data-at="fdb" data-fx="fade" x="560" y="406">The seller's, until it arrives</text>
-<g data-at="ye" data-fx="fade"><path d="M1030 70V430" stroke="var(--text)" stroke-width="5" /><text x="1030" y="52" text-anchor="middle" font-weight="500">December 31</text></g>
+<g data-at="ye" data-fx="fade"><path d="M1130 70V430" stroke="var(--text)" stroke-width="5" /><text x="1130" y="52" text-anchor="middle" font-weight="500">December 31</text></g>
 --- @cub
 # Three trucks were on the road that night
 table  | Terms | Whose is it? | Cub counts
@@ -77,7 +77,7 @@ Next, Maple Toys. [g1] It has $80,000 of Cub's games on its shelves. [g2] But lo
 ```screen
 # Ask the warehouse, and then decide if that is enough
 [left 42]
-image depot 4:3 ;; A huge public warehouse with pallets from many companies, and an auditor at the gate handing over a letter
+image depot 4:3 ;; An auditor at the gate of a huge public warehouse, handing a letter to a worker
 [right]
 doc Confirmation ;; Sent straight to the auditor
 - @c1 Held for | Cub Entertainment
@@ -89,7 +89,7 @@ flow
 - @q1 Is the warehouse independent of the client? | No > @n1 Do more than confirm
 - @q2 Is it a small part of total assets? | No > @n2 Do more than confirm
 - @fin (end) A confirmation may be enough
-note @what What is more? ;; @what2 Go and watch a count, or read a report on the warehouse's controls
+note @what More than a letter ;; @what2 Go and watch a count, or read a report on the warehouse's controls
 ```
 
 Now for the public warehouse. We know that it's Cub's. But is it really there? You can write to the warehouse, and ask. [c1] It tells you what it's holding for Cub, [c2] how much there is, [c3] and what shape it's in. And the answer comes straight to you, and not through Cub. When the warehouse is independent, that's good evidence. [more] But a letter's only as good as the person who signs it. [q1] So who owns that warehouse? [n1] If it's somebody close to the client, you need more than a letter. [q2] And how much is in there? [n2] If it's a large part of everything the company has, you need more, too. [fin] If you get past both, the letter may be enough. [what] So what does more look like? [what2] You could go there, and watch them count. Or you could read another auditor's report on the warehouse's controls, called a SOC 1 report. And if Cub borrowed against those goods, you may want to write to the lender, too.
@@ -125,7 +125,7 @@ eq @v5 $4 too high | × 5,000 games | @v6 **= $20,000**
 note @v7 Ask who would know ;; The sales team, and the aging report
 ```
 
-Before you go, there's one more thing to ask. What's it worth? [v1] Cub paid $14 each for one of these games. [v2] In January, it sold some of them for $12, [v3] and it cost $2 to sell each one. [v4] So it only gets to keep $10. Inventory can't stay on the books for more than that. [v5] That's $4 too much on every game, and Cub has 5,000 of them. [v6] So there's a write-down of $20,000. A count won't tell you that, and neither will a confirmation. [v7] So ask the people in sales and production what isn't selling, and look at how long each game has been sitting there.
+Before you go, there's one more thing to ask. What's it worth? [v1] Cub paid $14 each for one of these games. [v2] In January, it sold some of them for $12, [v3] and it cost $2 to sell each one. [v4] So it only gets to keep $10. Inventory can't stay on the books for more than that. [v5] That's $4 too much on every game, and Cub has 5,000 of them. [v6] So there's a write-down of $20,000. A count won't tell you that, and neither will a confirmation. [v7] So ask the people in sales what isn't selling, and look at how long each game has been sitting there.
 
 ## In or out? (try)
 

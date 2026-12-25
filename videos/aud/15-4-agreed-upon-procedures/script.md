@@ -29,7 +29,7 @@ Somebody worked all week for this sentence. The balances appeared reasonable, ex
 ## Who is who (who)
 
 ```screen
-# The bank picks the steps, and we do them
+# The bank agrees to the steps, and we do them
 svg h=600
 <g data-at="bk"><icon name="landmark" x="260" y="70" size="110" /><text x="260" y="240" text-anchor="middle" font-weight="500">Kodiak Bank</text></g><text data-at="eng" x="260" y="286" text-anchor="middle" class="ax">Engaging party</text>
 <g data-at="us"><icon name="briefcase" x="840" y="70" size="110" /><text x="840" y="240" text-anchor="middle" font-weight="500">Our firm</text></g>
@@ -150,7 +150,7 @@ svg h=650
 </g>
 [right]
 list
-- @a1 The bank chose the steps ;; Other readers need to judge them
+- @a1 The bank agreed to the steps ;; Other readers need to judge them
 - @a2 It isn't an examination ;; And it isn't a review
 - @a3 There may be more to find ;; We only did what was asked
 - @use Who can read it? ;; Anybody, unless we restrict it

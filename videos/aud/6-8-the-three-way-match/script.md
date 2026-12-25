@@ -194,4 +194,4 @@ What's wrong with a second copy? [k1] There was an order, so [x1] checking the n
 
 ## Where to go next (outro)
 
-So the bill was real, and it was still $1,000 too high. It took two more pieces of paper to see it. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll open a simulation, and walk through a payroll process, one employee at a time. [date] See you there.
+So the bill was real, and it was still $1,000 too high. It took two more pieces of paper to see it. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll open a simulation, and walk through a payroll process, one control at a time. [date] See you there.

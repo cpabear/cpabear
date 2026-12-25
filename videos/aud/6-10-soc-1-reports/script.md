@@ -4,7 +4,7 @@ title: SOC 1 reports: relying on // someone else's controls
 subtitle: How to audit a company that isn't your client
 bear: guest
 question: MCQ-AUD-00432
-links: SOC Reports: the chapter, practice questions, and simulations
+links: SOC Reports: the chapter, practice questions, and a simulation
 ---
 
 ## Somebody else sells the tickets (hook)
@@ -120,7 +120,7 @@ note @chk Who examined it? ;; Nobody
 note @inq What is it worth? ;; As much as an answer to a question
 ```
 
-Paw knows about this problem, so it sends a bridge letter. Some people call it a gap letter. [l1] It says that there've been no significant changes since September 30, [l2] and that Paw doesn't know of any deficiencies. That helps, and you should always get one. [l3] But look at who signed it. [who] It isn't the CPA. It's Paw's own management. [chk] No CPA has examined it, and there's no opinion in it. [inq] So treat it like any other answer to a question. It's a good start, and it isn't enough alone when we're leaning on Paw this much. So we go back to Grizzly. Every month, somebody there compares Paw's statement with the tickets that were scanned at the door. We test that comparison, for October, November, and December. If the gap were short, and we weren't relying on Paw very much, the letter and a look at Grizzly's own reviews might be enough.
+Paw knows about this problem, so it sends a bridge letter. Some people call it a gap letter. [l1] It says that there've been no significant changes since September 30, [l2] and that Paw doesn't know of any deficiencies. That helps, and it's worth asking for. [l3] But look at who signed it. [who] It isn't the CPA. It's Paw's own management. [chk] No CPA has examined it, and there's no opinion in it. [inq] So treat it like any other answer to a question. It's a good start, and it isn't enough alone when we're leaning on Paw this much. So we go back to Grizzly. Every month, somebody there compares Paw's statement with the tickets that were scanned at the door. We test that comparison, for October, November, and December. If the gap were short, and we weren't relying on Paw very much, the letter and a look at Grizzly's own reviews might be enough.
 
 ## Read past the opinion (try)
 
@@ -154,7 +154,7 @@ table Paw expects each theater to | Does Grizzly?
 note @cu Complementary user entity controls ;; The report lists them, and we test them at Grizzly
 ```
 
-The third mistake is to skip a list in the back of the report. Paw built its system for customers who do their part. [cu] Those are called complementary user entity controls. [h1] Every theater should compare the statement with its own count. [a1] Grizzly does. [h2] It should approve each price that Paw sends back. [a2] It does. [h3] And when somebody leaves, it should take away their login to Paw's website. [a3] It doesn't. A manager who left in March can still sign in, and change a price. Did Paw do anything wrong? No. Everything in its report could be true, and that control still wouldn't work at Grizzly. So we can't rely on it without more testing.
+The third mistake is to skip one of the lists in the report. Paw built its system for customers who do their part. [cu] Those are called complementary user entity controls. [h1] Every theater should compare the statement with its own count. [a1] Grizzly does. [h2] It should approve each price that Paw sends back. [a2] It does. [h3] And when somebody leaves, it should take away their login to Paw's website. [a3] It doesn't. A manager who left in March can still sign in, and change a price. Did Paw do anything wrong? No. Everything in its report could be true, and that control still wouldn't work at Grizzly. So we can't rely on it without more testing.
 
 ## Whose opinion is it? (ours)
 
@@ -210,4 +210,4 @@ Who wrote it? [k1] The processor's own management. [k2] And no CPA has looked at
 
 ## Where to go next (outro)
 
-So you can rely on somebody else's controls. You just have to know where their report stops. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll have six pieces of evidence that all say the same thing, and we'll decide which one to believe. [date] See you there.
+So you can rely on somebody else's controls. You just have to know where their report stops. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll have six pieces of evidence that all say the same thing, and we'll decide which one to believe. [date] See you there.

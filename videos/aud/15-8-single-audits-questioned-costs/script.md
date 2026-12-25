@@ -120,7 +120,7 @@ note @m3 After school ;; Qualified opinion
 note @m4 Health centers, meals, and the statements ;; Unmodified opinions
 ```
 
-Does a problem like that change our opinion? It depends on what you hold it up against. [m2] Next to all of Bruin's federal money, $36,000 is a rounding error. [m1] But for compliance, we don't look at Bruin as a whole. We look at each major program by itself. In a $600,000 program, it's 6%. We judge that it's material, but not pervasive. [m3] So after school gets a qualified opinion. [m4] And that's as far as it goes. Health centers and meals are fine, and so are the financial statements, so all of those stay unmodified. One bad program doesn't drag the others down.
+Does a problem like that change our opinion? It depends on what you hold it up against. [m2] Next to all of Bruin's federal money, $36,000 is a rounding error. [m1] But for compliance, we don't look at Bruin as a whole. We look at each major program by itself. In a $600,000 program, it's 6%. No rule sets a percentage for this, so it's our judgment. And we say that it's material, but not pervasive. [m3] So after school gets a qualified opinion. [m4] And that's as far as it goes. Health centers and meals are fine, and so are the financial statements, so all of those stay unmodified. One bad program doesn't drag the others down.
 
 ## Two opinions, two without (reports)
 
@@ -148,7 +148,7 @@ timeline 0..3 pad=200
 text @t5 Bruin sends the package, with its own plan to fix each finding.
 ```
 
-Last, it all gets sent in, and there's a deadline. [t1] Bruin's year ends on December 31. [t2] It gets our reports on March 31. [t3] It has 30 days from there, so that's April 30. [t4] Or it has nine months from the end of the year, and that's September 30. It's whichever comes first, so April 30. [t5] And Bruin does its own share of this. It writes a plan to fix each finding, and it follows up on the old ones. Then the whole package goes to the Federal Audit Clearinghouse.
+Last, it all gets sent in, and there's a deadline. [t1] Bruin's year ends on December 31. [t2] It gets our reports on March 31. [t3] It has 30 days from there, so that's April 30. [t4] Or it has nine months from the end of the year, and that's September 30. It's whichever comes first, so April 30. [t5] And Bruin does its own share of this. It writes a plan to fix each finding, and it reports on where the old ones stand. Then the whole package goes to the Federal Audit Clearinghouse.
 
 ## From a laptop to an opinion (recap)
 

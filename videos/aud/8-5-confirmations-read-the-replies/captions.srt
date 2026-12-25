@@ -1,0 +1,719 @@
+1
+00:00:00,600 --> 00:00:02,920
+Grizzly Inc. sells kayaks.
+
+2
+00:00:02,920 --> 00:00:07,476
+You're its auditor, and you wrote to
+five of its customers to ask what
+
+3
+00:00:07,476 --> 00:00:09,160
+they owed at December 31.
+
+4
+00:00:09,160 --> 00:00:10,760
+Here's what came back.
+
+5
+00:00:10,760 --> 00:00:13,800
+Sun Bear says that it owes a lot less.
+
+6
+00:00:13,800 --> 00:00:15,160
+So does Panda.
+
+7
+00:00:15,160 --> 00:00:18,040
+Kodiak says that it doesn't owe anything.
+
+8
+00:00:18,040 --> 00:00:20,120
+Koala never wrote back.
+
+9
+00:00:20,120 --> 00:00:23,000
+And the last one came back unopened.
+
+10
+00:00:23,000 --> 00:00:25,240
+None of them agrees with the books.
+
+11
+00:00:25,240 --> 00:00:27,560
+So is everything wrong?
+
+12
+00:00:27,560 --> 00:00:28,360
+No.
+
+13
+00:00:28,360 --> 00:00:30,760
+Some of these are perfectly fine.
+
+14
+00:00:30,760 --> 00:00:34,040
+And at least one of them could be a crime.
+
+15
+00:00:34,040 --> 00:00:38,497
+In this video, we'll open all
+five, and find out which is which.
+
+16
+00:00:39,197 --> 00:00:43,588
+When a reply doesn't match the
+books, it's called an exception.
+
+17
+00:00:43,588 --> 00:00:45,668
+And here's the first thing to know.
+
+18
+00:00:45,668 --> 00:00:50,068
+An exception isn't a
+misstatement, at least not yet.
+
+19
+00:00:50,068 --> 00:00:51,588
+It's a question.
+
+20
+00:00:51,588 --> 00:00:53,988
+There are four possible answers.
+
+21
+00:00:53,988 --> 00:00:55,428
+It could be timing.
+
+22
+00:00:55,428 --> 00:00:59,188
+A payment or some goods were
+on their way at year-end.
+
+23
+00:00:59,188 --> 00:01:03,508
+It could be a dispute, where the customer
+thinks that it was billed wrong.
+
+24
+00:01:03,508 --> 00:01:07,028
+It could be a real misstatement
+in the client's books.
+
+25
+00:01:07,028 --> 00:01:09,828
+Or the customer could've made a mistake.
+
+26
+00:01:09,828 --> 00:01:12,108
+You don't know until you look.
+
+27
+00:01:12,108 --> 00:01:13,697
+So let's look.
+
+28
+00:01:14,397 --> 00:01:20,197
+Sun Bear says that it
+owes $9,000, not $24,000.
+
+29
+00:01:20,197 --> 00:01:24,397
+It mailed a check for
+$15,000 on December 29.
+
+30
+00:01:24,397 --> 00:01:25,517
+Is that true?
+
+31
+00:01:25,997 --> 00:01:28,557
+You don't have to take
+Sun Bear's word for it.
+
+32
+00:01:28,557 --> 00:01:31,517
+You look at Grizzly's
+January cash receipts.
+
+33
+00:01:31,517 --> 00:01:37,437
+There's the check, for $15,000,
+and it arrived on January 3.
+
+34
+00:01:37,437 --> 00:01:41,437
+So on December 31, it
+wasn't Grizzly's cash yet.
+
+35
+00:01:41,437 --> 00:01:43,037
+The books are right.
+
+36
+00:01:43,037 --> 00:01:45,517
+Here's how both sides can be right.
+
+37
+00:01:45,517 --> 00:01:49,037
+Sun Bear took it off its books
+on the day it mailed the check.
+
+38
+00:01:49,037 --> 00:01:52,557
+On December 31, the check
+was still in the mail.
+
+39
+00:01:52,557 --> 00:01:55,277
+Grizzly didn't have it until January.
+
+40
+00:01:55,277 --> 00:01:56,877
+That's a timing difference.
+
+41
+00:01:56,877 --> 00:01:59,734
+You check it, you write
+it down, and you're done.
+
+42
+00:02:00,434 --> 00:02:04,100
+Panda says that it owes $12,000.
+
+43
+00:02:04,100 --> 00:02:06,180
+It's not about a check this time.
+
+44
+00:02:06,180 --> 00:02:09,125
+It sent back three cracked
+kayaks in November,
+
+45
+00:02:09,125 --> 00:02:11,460
+and it doesn't want to pay for them.
+
+46
+00:02:11,460 --> 00:02:13,180
+You'd understand that.
+
+47
+00:02:13,180 --> 00:02:16,940
+So go down to Grizzly's warehouse,
+and look at the receiving log.
+
+48
+00:02:16,940 --> 00:02:19,500
+There they are, on November 20.
+
+49
+00:02:19,500 --> 00:02:23,380
+The kayaks came back, and
+nobody ever told accounting.
+
+50
+00:02:23,380 --> 00:02:26,740
+So Panda's right, and the books are wrong.
+
+51
+00:02:26,740 --> 00:02:31,460
+That's a misstatement, and you
+propose an adjustment for $6,000.
+
+52
+00:02:31,460 --> 00:02:34,020
+And then you ask one more question.
+
+53
+00:02:34,020 --> 00:02:37,455
+If this return got missed,
+how many others did?
+
+54
+00:02:38,155 --> 00:02:39,355
+Now Kodiak.
+
+55
+00:02:39,355 --> 00:02:42,955
+It says that it's never
+ordered from Grizzly at all.
+
+56
+00:02:42,955 --> 00:02:44,795
+Maybe it mixed up the name.
+
+57
+00:02:44,795 --> 00:02:45,915
+So you look.
+
+58
+00:02:45,915 --> 00:02:47,195
+Is there an order?
+
+59
+00:02:47,195 --> 00:02:47,995
+No.
+
+60
+00:02:47,995 --> 00:02:49,595
+Did anything ship?
+
+61
+00:02:49,595 --> 00:02:50,475
+No.
+
+62
+00:02:50,475 --> 00:02:52,875
+Has it ever paid for anything?
+
+63
+00:02:52,875 --> 00:02:53,755
+No.
+
+64
+00:02:53,915 --> 00:02:56,475
+This sale doesn't look like a mistake.
+
+65
+00:02:56,475 --> 00:02:58,635
+It looks like somebody made it up.
+
+66
+00:02:58,795 --> 00:03:02,795
+So you don't just take out
+the $40,000 and move on.
+
+67
+00:03:02,795 --> 00:03:07,355
+You find out who recorded it, and
+you expand your work on fraud.
+
+68
+00:03:07,515 --> 00:03:11,979
+One fake sale is almost never
+about the amount of that one sale.
+
+69
+00:03:12,679 --> 00:03:14,679
+Koala never answered.
+
+70
+00:03:14,919 --> 00:03:19,879
+This was a positive confirmation,
+so silence doesn't mean yes.
+
+71
+00:03:19,879 --> 00:03:21,559
+You asked once.
+
+72
+00:03:21,559 --> 00:03:25,239
+So ask again, and maybe pick up the phone.
+
+73
+00:03:25,479 --> 00:03:29,879
+If you still don't hear anything,
+you do alternative procedures.
+
+74
+00:03:29,879 --> 00:03:32,919
+That means finding the
+proof some other way.
+
+75
+00:03:32,919 --> 00:03:36,559
+The best one is cash that
+came in after year-end.
+
+76
+00:03:36,559 --> 00:03:40,759
+Koala paid $30,000 on January 19.
+
+77
+00:03:40,759 --> 00:03:43,319
+People don't pay bills
+that they don't owe.
+
+78
+00:03:43,479 --> 00:03:47,079
+You can also look at the order,
+and at the shipping document.
+
+79
+00:03:47,079 --> 00:03:50,279
+15 kayaks went out on December 8.
+
+80
+00:03:50,279 --> 00:03:52,759
+Or read what they've
+written to each other.
+
+81
+00:03:52,759 --> 00:03:54,961
+Koala asked for more time to pay,
+
+82
+00:03:54,961 --> 00:03:58,519
+and you don't do that for
+a bill that isn't yours.
+
+83
+00:03:58,519 --> 00:04:00,279
+There's one catch.
+
+84
+00:04:00,279 --> 00:04:02,839
+Sometimes nothing else will do.
+
+85
+00:04:02,839 --> 00:04:07,194
+If you needed Koala itself to tell
+you about the terms of a big,
+
+86
+00:04:07,194 --> 00:04:11,319
+unusual sale, then a shipping
+document can't replace that.
+
+87
+00:04:11,319 --> 00:04:15,144
+Without the answer, you may have
+a problem with your opinion.
+
+88
+00:04:15,844 --> 00:04:18,804
+And the last one never even got there.
+
+89
+00:04:18,804 --> 00:04:21,844
+The post office couldn't
+find Moon Bear Marine.
+
+90
+00:04:22,004 --> 00:04:27,124
+That counts as a nonresponse, but it
+bothers you more than Koala does.
+
+91
+00:04:27,124 --> 00:04:29,284
+Koala was just quiet.
+
+92
+00:04:29,284 --> 00:04:31,284
+This one might not exist.
+
+93
+00:04:31,764 --> 00:04:34,484
+So where do you get a better address?
+
+94
+00:04:34,484 --> 00:04:35,764
+Not from Grizzly.
+
+95
+00:04:35,764 --> 00:04:37,764
+That's who gave you the bad one.
+
+96
+00:04:37,764 --> 00:04:42,164
+You look it up yourself, on its
+website, or in a business directory.
+
+97
+00:04:42,164 --> 00:04:45,444
+If you find it, you
+send the request again.
+
+98
+00:04:45,444 --> 00:04:48,884
+And you look for cash that
+came in from the customer.
+
+99
+00:04:48,884 --> 00:04:51,604
+Here, there's no address to be found.
+
+100
+00:04:51,604 --> 00:04:56,484
+The sale was recorded on December
+28, and nobody's paid a dollar.
+
+101
+00:04:56,484 --> 00:05:00,726
+Put those together, and you may
+be looking at another fake sale.
+
+102
+00:05:01,426 --> 00:05:03,986
+So far, we've believed the replies.
+
+103
+00:05:03,986 --> 00:05:05,346
+Should we?
+
+104
+00:05:05,666 --> 00:05:08,622
+In 2011, the auditor of Longtop Financial
+
+105
+00:05:08,622 --> 00:05:11,426
+was working on that year's audit.
+
+106
+00:05:11,426 --> 00:05:15,026
+It already had written replies
+from the company's banks.
+
+107
+00:05:15,026 --> 00:05:18,386
+Then it made follow-up
+visits to some of the banks.
+
+108
+00:05:18,386 --> 00:05:20,911
+And according to its resignation letter,
+
+109
+00:05:20,911 --> 00:05:24,946
+replies that it had already
+received were said to be false.
+
+110
+00:05:25,106 --> 00:05:26,706
+The auditor quit.
+
+111
+00:05:26,946 --> 00:05:30,595
+False records of the company's
+cash were its first reason,
+
+112
+00:05:30,595 --> 00:05:33,426
+and its letter was filed with the SEC.
+
+113
+00:05:33,426 --> 00:05:36,386
+So ask where a reply came from.
+
+114
+00:05:36,386 --> 00:05:40,257
+A strange email address, a sign
+that something was changed,
+
+115
+00:05:40,257 --> 00:05:44,786
+or a reply that went through the
+client all mean the same thing.
+
+116
+00:05:44,786 --> 00:05:46,578
+Contact the sender yourself.
+
+117
+00:05:47,278 --> 00:05:48,259
+Try these.
+
+118
+00:05:48,259 --> 00:05:52,379
+A customer calls you up and
+says, "Yes, that's right."
+
+119
+00:05:52,379 --> 00:05:54,136
+A bank confirms a balance,
+
+120
+00:05:54,136 --> 00:05:57,419
+and adds that it's doing
+this without liability.
+
+121
+00:05:57,419 --> 00:05:59,891
+And another bank confirms a balance,
+
+122
+00:05:59,891 --> 00:06:03,699
+and adds that its answer may
+not include all accounts.
+
+123
+00:06:03,699 --> 00:06:06,179
+Only one of these is good as it is.
+
+124
+00:06:06,179 --> 00:06:07,099
+Which one?
+
+125
+00:06:07,099 --> 00:06:09,660
+Stop the video here, and work it out.
+
+126
+00:06:17,260 --> 00:06:19,595
+A phone call isn't a confirmation.
+
+127
+00:06:19,595 --> 00:06:21,515
+It has to be in writing.
+
+128
+00:06:21,675 --> 00:06:23,755
+"Without liability" is fine.
+
+129
+00:06:23,755 --> 00:06:25,995
+The bank is just protecting itself.
+
+130
+00:06:25,995 --> 00:06:30,635
+But "may not include all accounts"
+is a warning about the answer.
+
+131
+00:06:30,635 --> 00:06:32,743
+So you ask the bank to clear it up,
+
+132
+00:06:32,743 --> 00:06:35,486
+or you find the evidence somewhere else.
+
+133
+00:06:36,186 --> 00:06:37,857
+So let's sort them.
+
+134
+00:06:38,017 --> 00:06:39,857
+Sun Bear was timing.
+
+135
+00:06:39,857 --> 00:06:41,697
+The books were right.
+
+136
+00:06:41,697 --> 00:06:45,777
+Panda was a misstatement, so
+you propose an adjustment.
+
+137
+00:06:45,777 --> 00:06:48,817
+Kodiak was a sale that never happened.
+
+138
+00:06:48,817 --> 00:06:53,057
+Koala didn't answer, but it
+paid, and that's good evidence.
+
+139
+00:06:53,057 --> 00:06:55,617
+And Moon Bear may not be real.
+
+140
+00:06:55,777 --> 00:07:00,141
+Five surprises, and only one of
+them was an ordinary mistake.
+
+141
+00:07:00,841 --> 00:07:02,321
+Here's one from the book.
+
+142
+00:07:02,481 --> 00:07:07,601
+It's Panda Industries this time, and
+three requests came back in the mail.
+
+143
+00:07:07,601 --> 00:07:09,884
+Look at when those customers showed up,
+
+144
+00:07:09,884 --> 00:07:12,961
+and think about where you'd
+get a better address.
+
+145
+00:07:12,961 --> 00:07:15,453
+Stop the video here, and work it out.
+
+146
+00:07:24,153 --> 00:07:29,513
+Three new customers, all added in
+December, and none of them can be found.
+
+147
+00:07:29,673 --> 00:07:31,273
+That's not bad luck.
+
+148
+00:07:31,273 --> 00:07:32,633
+That's a pattern.
+
+149
+00:07:32,873 --> 00:07:35,864
+So you check on them
+yourself, outside of Panda,
+
+150
+00:07:35,864 --> 00:07:38,953
+and you think about
+whether they were made up.
+
+151
+00:07:38,953 --> 00:07:40,793
+They aren't exceptions.
+
+152
+00:07:40,793 --> 00:07:45,273
+An exception is a reply that
+disagrees, and nobody replied.
+
+153
+00:07:45,433 --> 00:07:47,562
+The credit manager works for Panda,
+
+154
+00:07:47,562 --> 00:07:51,113
+and Panda gave you the bad
+addresses in the first place.
+
+155
+00:07:51,113 --> 00:07:53,589
+And if you swap them for
+three other customers,
+
+156
+00:07:53,589 --> 00:07:57,240
+you've thrown out the only ones
+that you needed to worry about.
+
+157
+00:07:57,940 --> 00:08:03,354
+So when a reply surprises you, don't
+fix it, and don't throw it out.
+
+158
+00:08:03,354 --> 00:08:04,874
+Find out why.
+
+159
+00:08:04,874 --> 00:08:07,720
+The full chapter is free on cpabear.com,
+
+160
+00:08:07,720 --> 00:08:11,194
+along with practice
+questions and simulations.
+
+161
+00:08:11,194 --> 00:08:15,251
+In the next video, the client's
+own auditors offer to help you,
+
+162
+00:08:15,251 --> 00:08:18,394
+and you'll decide how much to let them do.
+
+163
+00:08:18,394 --> 00:08:19,420
+See you there.

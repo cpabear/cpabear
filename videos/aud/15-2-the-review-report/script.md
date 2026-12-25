@@ -217,7 +217,7 @@ Now one from the book. Birch and Burrow has finished its review of Polar Inc. It
 table The sentence | Its report
 - @x1 "Present fairly" | <Audit
 - @x2 "Do not express..." | <Compilation
-- @x3 "Not independent" | <Compilation
+- @x3 "Not required..." | <Nobody's
 - (hl@ok+0.4) @ok "Not aware of" | <Review
 [right]
 answers
@@ -227,7 +227,7 @@ answers
 - @x3 We were not required... ;; A review requires independence
 ```
 
-Take them one at a time. [x1] "Present fairly" is positive. That's an audit opinion, and a review didn't do the work for it. [x2] No opinion, no conclusion, no assurance? You know that one. It's a compilation. A review does have a conclusion. [x3] And not being independent is something that you'd only read in a compilation report. A firm that isn't independent can't do a review at all. [ok] So it's the one that says, we're not aware of any material modifications.
+Take them one at a time. [x1] "Present fairly" is positive. That's an audit opinion, and a review didn't do the work for it. [x2] No opinion, no conclusion, no assurance? You know that one. It's a compilation. A review does have a conclusion. [x3] And not required to be independent? No report says that. For a review, the firm has to be independent, and its report says so. [ok] So it's the one that says, we're not aware of any material modifications.
 
 ## What's next (outro)
 

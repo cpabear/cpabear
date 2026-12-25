@@ -82,17 +82,17 @@ journal The day they were sold
 - @j4 Cr Gain on disposal | 4,000
 ```
 
-Next, they sold some old vans. [d1] The vans cost $120,000. [d2] By January 1, they'd taken $80,000 of depreciation. [d3] But they didn't sell the vans until later in the year, so there's another $10,000 to take first. [d4] That leaves $30,000. [d5] They sold for $34,000, [d6] so there's a gain of $4,000. What if somebody forgot that last $10,000? The vans would look like they were worth $40,000, and you'd get a loss instead of a gain. So always check that one. [entry] Then look at the entry. [j1] The cash comes in, [j2] the depreciation comes off, [j3] and so does the cost. [j4] And the gain is what's left.
+Next, they sold some old vans. [d1] The vans cost $120,000. [d2] By January 1, they'd taken $80,000 of depreciation. [d3] But they didn't sell the vans until later in the year, so there's another $10,000 to take first. [d4] That leaves $30,000. [d5] They sold for $34,000, [d6] so there's a gain of $4,000. What if somebody forgot that last $10,000? The vans would still be on the books at $40,000, and you'd get a loss instead of a gain. So always check that one. [entry] Then look at the entry. [j1] The cash comes in, [j2] the depreciation comes off, [j3] and so does the cost. [j4] And the gain is what's left.
 
 ## The one nobody recorded (scrapped)
 
 ```screen
 # The old cameras are gone, but not from the books
-[left 42]
+[left 38]
 image scrap 4:3 ;; Old security cameras in a scrap bin, under a shiny new camera on the wall
 [right]
 table Where to look | What you find
-- @s1 Other income | $1,500 for scrap
+- @s1 Miscellaneous income | $1,500 for scrap
 - @s2 The staff | "We tossed those"
 - @s3 The register | $60,000, still listed
 ```
@@ -120,7 +120,7 @@ journal The fix
 note @low Before the fix ;; Assets and income were both too low
 ```
 
-The other one isn't in property and equipment at all. It's in repairs expense. So print out the account, and look for anything big, or odd. [r1] [r2] Oil and filters, fine. A door lock, fine. [r3] A new heating and cooling system, for $75,000? [r4] And some paint. [r5] That one isn't a repair. [t1] Ask if it makes the building last longer, or lets it do more, or makes it run better. [t2] If so, it's an asset. A repair just keeps things the way they were. [fix] So you'd ask Sloth to fix it. [f1] It goes into building improvements, [f2] and it comes out of expense. [low] When somebody expenses an asset, the assets are too low, and so is the income. And once it's on the books as an asset, it starts to depreciate.
+The other one isn't in property and equipment at all. It's in repairs expense. So print out the account, and look for anything big, or odd. [r1] [r2] Oil and filters, fine. A door lock, fine. [r3] A new heating and cooling system, for $75,000? [r4] And some paint. [r5] That one isn't a repair. [t1] Ask if it makes the building last longer, or lets it do more, or makes it run better. [t2] If so, it's an asset. A repair just keeps things the way they were. [fix] So you'd ask Sloth to fix it. [f1] It goes into building improvements, [f2] and it comes out of expense. [low] When somebody expenses an asset, the assets are too low, and so is the income. And now that it's an asset, Sloth has to depreciate it, starting on the day that it went into use.
 
 ## Fix the schedule (fixed)
 
@@ -134,7 +134,7 @@ bridge h=420 $
 note @x5 The errors nearly cancel out ;; @x6 You still fix both of them
 ```
 
-So let's fix it. [x1] The books say $2,730,000. [x2] Add the new system, [x3] and take off the old cameras. [x4] It should be $2,745,000. [x5] That's only $15,000 away from where we started. It'd be easy to say, that's close enough. But it only looks close because one mistake was too high, and the other one was too low. [x6] They're two different mistakes, and you want both of them fixed. The new system changes this year's income, too, by $75,000 before depreciation.
+So let's fix it. [x1] The books say $2,730,000. [x2] Add the new system, [x3] and take off what the old cameras cost. Their depreciation comes off its own schedule. [x4] It should be $2,745,000. [x5] That's only $15,000 away from where we started. It'd be easy to say, that's close enough. But it only looks close because one mistake was too high, and the other one was too low. [x6] They're two different mistakes, and you want both of them fixed. The new system changes this year's income, too, by $75,000 before depreciation.
 
 ## Work out the gain (try)
 

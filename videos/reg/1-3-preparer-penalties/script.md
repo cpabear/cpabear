@@ -70,8 +70,8 @@ Now make it worse. On Finn's return, she didn't misread anything. She made up a 
 chart h=560 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee"
 - @v1 vline gray 2000 ;; $2,000 fee
 - @v2 vline gray 6667 ;; $6,667 fee
-- @w line gray 0,5000 6667,5000 10000,7500 at=1700,6000 ;; On purpose
-- @s line green 0,1000 2000,1000 10000,5000 at=5200,1700 ;; Should have known
+- @w line gray 0,5000 6667,5000 10000,7500 at=2700,6000 ;; On purpose
+- @s line green 0,1000 2000,1000 10000,5000 at=3000,700 ;; Should have known
 small @x The fee is along the bottom, and the penalty is up the side.
 ```
 

@@ -28,7 +28,7 @@ table Bear Co. says... | Can we report on it?
 - @bad "We care about the planet" | @badn No
 - @good "We emitted 11,100 tons, measured as Note 1 says" | @goody Yes
 --- @suit
-# A good ruler passes five tests
+# Good criteria are suitable, and available
 list numbers
 - @c1 Relevant ;; It fits the subject
 - @c2 Objective ;; It isn't tilted toward one answer
@@ -37,7 +37,7 @@ list numbers
 - @c5 Available ;; The reader can see it, too
 ```
 
-You don't have to be a carbon expert first. You need a ruler. Look at two things that Bear could say. [bad] "We care about the planet." Could you report on that? [badn] No. There's nothing to check it against, and two people could look at the same company and disagree. [good] Now this one. "We emitted 11,100 tons, measured the way that Note 1 says." [goody] That you can work with. The ruler is called the criteria, and you can't take the job unless it's a good one. [suit] So what's a good one? [c1] It's relevant to the subject. [c2] It's objective, so it doesn't push toward the answer that Bear wants. [c3] It's measurable. You and I would get about the same number. [c4] It's complete. [c5] And the people who read the report can see it, too. If only a few of them can, the report has to restrict its use to those few.
+You don't have to be a carbon expert first. You need a ruler. Look at two things that Bear could say. [bad] "We care about the planet." Could you report on that? [badn] No. There's nothing to check it against, and two people could look at the same company and disagree. [good] Now this one. "We emitted 11,100 tons, measured the way that Note 1 says." [goody] That you can work with. The ruler is called the criteria, and you can't take the job unless it's a good one. [suit] So what's a good one? [c1] It's relevant to the subject. [c2] It's objective, so it doesn't push toward the answer that Bear wants. [c3] It's measurable. You and I would get about the same number. [c4] And it's complete. Those four make the criteria suitable. [c5] And they have to be available, so the people who read the report can see them, too. If only a few of them can, the report has to restrict its use to those few.
 
 ## Three building blocks (blocks)
 
@@ -137,7 +137,7 @@ svg h=600
 <path data-at="k3" data-fx="fade" d="M1004 250H1236" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" />
 ```
 
-One subject looks like the future, but it isn't. Koala Inc. buys Sloth Security in October, and it wants to show what the year would have looked like if it had owned Sloth since January. That's pro forma information. It starts from the past, so you can examine it, and you can review it. But there's a limit. You can't be more sure of the new numbers than you were of the old ones. [k1] Koala's own statements were audited. [k2] But Sloth's were only reviewed. [k3] So the lowest one sets the limit, and the pro forma statements can only be reviewed. If both had been audited, you could do either.
+One subject looks like the future, but it isn't. Koala Inc. buys Sloth Security in October, and it wants to show what the year would have looked like if it had owned Sloth since January. That's pro forma information. It starts from the past, so you can examine it, and you can review it. But there's a limit. You can't be more sure of the new numbers than you were of the old ones. [k1] Koala's own statements were audited. [k2] But Sloth is a big part of the new company, and its statements were only reviewed. [k3] So the lowest one sets the limit, and the pro forma statements can only be reviewed. If both had been audited, you could do either.
 
 ## All on one page (recap)
 

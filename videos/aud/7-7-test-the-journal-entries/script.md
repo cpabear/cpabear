@@ -185,8 +185,8 @@ stack max=378269 The five entries you selected: $378,269
 - @s1 gray 58914 $58,914 ;; 0942
 - @s2 gray 150000 $150,000 ;; 1180
 - @s3 gray 46815 $46,815 ;; 2266
-- @s4 gray 37940 $37,940 ;; 2417
-- @s5 green 84600 $84,600 ;; 2501
+- @s4 green 84600 $84,600 ;; 2501
+- @s5 gray 37940 $37,940 ;; 2417
 --- @take
 # Then go and get the support, one entry at a time
 table For entry 2501, ask for | And find out
@@ -195,7 +195,7 @@ table For entry 2501, ask for | And find out
 - @n3 Whoever approved it | Why was it so late?
 ```
 
-That's the end of the simulation, but don't put it away yet. Look at the five that you picked. [s1] This one raises income. [s2] So does this one. [s3] And this one, [s4] and this one, [s5] and this one. All five go the same way, and somebody has a bonus that depends on it. Does that prove anything? No. And $378,269 isn't a misstatement. It's how much you have to look into. So for each of these, you go and get the support. [take] Take that last sale. [n1] Did a customer order it? [n2] Did it leave the building by December 31? [n3] And who approved it, and why was it so late? If it really shipped in December, then it's just late paperwork.
+That's the end of the simulation, but don't put it away yet. Look at the five that you picked. [s1] This one raises income. [s2] So does this one. [s3] And this one, [s4] and this one, [s5] and this one. All five go the same way, and somebody has a bonus that depends on it. Does that prove anything? No. And $378,269 isn't a misstatement. It's how much you have to look into. So for each of these, you go and get the support. [take] Take the sale that we started with. [n1] Did a customer order it? [n2] Did it leave the building by December 31? [n3] And who approved it, and why was it so late? If it really shipped in December, then it's just late paperwork.
 
 ## In every audit (recap)
 

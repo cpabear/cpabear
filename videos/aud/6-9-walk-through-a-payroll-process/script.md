@@ -132,7 +132,7 @@ strip 4
 # Hours: we tried to sneak one through
 [left 54]
 doc Test payroll run ;; What the system did with each time record
-- @in Approved records | Paid
+- @in Approved records | In the run
 - (hl@out) @out One unapproved record | Left out
 [right]
 note @w A supervisor approved the week ;; We watched
@@ -140,7 +140,7 @@ note @con Designed effectively and implemented ;; Risk left open: None
 strip done 4 @con Passes
 ```
 
-Control 4 is hours. Supervisors approve them every Monday, and the system won't pay the ones that aren't approved. [w] We watched a supervisor do it. Then we asked for a payroll run with one record that nobody had approved. [in] It paid the others, [out] and it left that one out. So we've seen both halves of this control. The person does their part, and so does the system. [con] That's designed effectively, and implemented, and None again. That's two out of four.
+Control 4 is hours. Supervisors approve them every Monday, and the system won't pay the ones that aren't approved. [w] We watched a supervisor do it. Then we asked for a payroll run with one record that nobody had approved. [in] The others went through, [out] and it left that one out. So we've seen both halves of this control. The person does their part, and so does the system. [con] That's designed effectively, and implemented, and None again. That's two out of four.
 
 ## Control 5 (list)
 
@@ -166,7 +166,7 @@ Control 5 looks great. Every month, an HR analyst compares the names on the payr
 strip 6
 # Codes: the total can't see it
 svg h=430
-<g data-at="tot" data-fx="fade"><text x="0" y="40" font-weight="500">What the books say</text></g>
+<g data-at="tot" data-fx="fade"><text x="0" y="40" font-weight="500">What the books say</text><text x="1680" y="40" class="ax" text-anchor="end">Not to scale: we only know the total</text></g>
 <g data-at="tot" data-fx="sweep"><bar x="0" y="64" width="1180" class="gray" lines="80" /><bar x="1190" y="64" width="490" class="dark" lines="33" /></g>
 <g data-at="tot" data-fx="fade"><text x="0" y="184" class="ax">Production, and into inventory</text></g>
 <g data-at="tot" data-fx="fade"><text x="1190" y="184" class="ax">Selling and administrative</text></g>
