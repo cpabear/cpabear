@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00857.mcq-steps.v1",
+      "id": "MCQ-FAR-00857.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income.** $210,000.\n2. **Add back income tax expense.** $210,000 + $70,000 = $280,000, income before taxes.\n3. **Add back interest expense.** $280,000 + $40,000 = $320,000, EBIT.\n4. **Leave depreciation alone.** The $30,000 is already deducted in EBIT and stays deducted.\n5. **Divide by interest expense.** $320,000 ÷ $40,000 = 8.00 times.\n6. **Read the result.** Sloth's operating profit covers its interest expense eight times over.\n\nOn the exam, keep the chapter's common trap in mind: EBIT is not net income. Whenever a coverage question starts from net income, add back interest and taxes, and only those two.",
+      "text": "1. **Starting point.** Times interest earned asks how many times earnings before interest and taxes (EBIT) could pay the interest. Net income of $210,000 is after both, so add both back.\n2. **Income taxes.** $210,000 + $70,000 = $280,000, income before taxes. Taxes are computed after interest is deducted, so they do not reduce what is available to pay it.\n3. **Interest.** Interest is the cost being covered, so measure earnings before it: $280,000 + $40,000 = $320,000 of EBIT.\n4. **Depreciation.** The $30,000 stays deducted. It is an operating expense, and adding it back would give EBITDA, a different measure.\n5. **Times interest earned.** $320,000 ÷ $40,000 = **8.00 times**.\n\nThe most common slip is to divide net income by interest, which gives 5.25 times. Adding back the taxes but not the interest gives 7.00 times. Adding back depreciation as well gives 8.75 times.",
       "followups": [
         "What would Sloth's EBITDA be?",
         "What if the question gave income before taxes instead?",
-        "Why isn't depreciation added back for this ratio?"
+        "How far could EBIT fall before it no longer covers interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00857.mcq-explain-choices": 1,
     "MCQ-FAR-00857.mcq-concept": 1,
-    "MCQ-FAR-00857.mcq-steps": 1
+    "MCQ-FAR-00857.mcq-steps": 2
   }
 }

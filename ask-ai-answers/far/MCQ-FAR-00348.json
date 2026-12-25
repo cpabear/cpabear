@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00348.mcq-steps.v1",
+      "id": "MCQ-FAR-00348.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Back out sales from the receipts.** $318,000 ÷ 1.06 = $300,000.\n2. **Find the sales tax.** $318,000 - $300,000 = $18,000. Check: $300,000 × 6% = $18,000.\n3. **Income tax withheld.** Given: $15,000.\n4. **Employee FICA withheld.** $100,000 × 7.65% = $7,650.\n5. **Employer FICA.** Sloth matches: $100,000 × 7.65% = $7,650.\n6. **Unemployment taxes and wages.** None owed on December wages, and net wages were paid: $0.\n7. **Add.** $18,000 + $15,000 + $7,650 + $7,650 = $48,300.\n\nThe answer is $48,300. On the exam, list every amount the company owes the government, whoever bears it: the tax it collected, the tax it withheld, and its own taxes.",
+      "text": "1. **Sales.** The receipts include the tax, so they are 106% of sales: $318,000 ÷ 1.06 = $300,000.\n2. **Sales tax owed.** $318,000 - $300,000 = $18,000. Sloth collected it for the state and will not remit it until January 15.\n3. **Taxes withheld from employees.** Sloth holds these for the government: $15,000 of income tax, and FICA of $100,000 × 7.65% = $7,650.\n4. **Employer FICA.** Sloth owes a matching $7,650 of its own, the only one of these amounts that is also its expense.\n5. **What adds nothing.** No unemployment tax is owed on December wages, and the net wages were paid on December 31.\n6. **Total.** $18,000 + $15,000 + $7,650 + $7,650 = **$48,300**.\n\nThe most common slip is to take 6% of the total receipts, $19,080, instead of 6% of sales. That gives $49,380. Leaving out the employer's matching FICA gives $40,650, and leaving out the sales tax gives $30,300.",
       "followups": [
         "What if receipts of $318,000 excluded the sales tax?",
         "What were Sloth's net wages paid on December 31?",
         "What if Sloth remitted the payroll taxes on December 31?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00348.mcq-explain-choices": 1,
     "MCQ-FAR-00348.mcq-concept": 3,
-    "MCQ-FAR-00348.mcq-steps": 1
+    "MCQ-FAR-00348.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00875.mcq-steps.v1",
+      "id": "MCQ-FAR-00875.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Convert the margin into cost of goods sold.** A 40% gross profit margin leaves 60% for cost of goods sold: $1,500,000 × 60% = $900,000.\n2. **Average the inventory.** ($160,000 + $200,000) ÷ 2 = $180,000.\n3. **Divide.** $900,000 ÷ $180,000 = 5.00 times.\n4. **Convert to days, if asked.** 365 ÷ 5.00 = 73 days in inventory.\n\nOn the exam, when a turnover question gives sales and a margin instead of cost of goods sold, convert first. Each wrong choice here uses an easier figure, gross profit, sales, or ending inventory, in place of cost of goods sold and the average.",
+      "text": "1. **Cost of goods sold.** Inventory is carried at cost, so turnover compares it with cost of goods sold, not sales. A 40% gross profit margin leaves 60% of sales as cost: $1,500,000 × 60% = $900,000.\n2. **Average inventory.** The cost of goods sold covers a whole year, so use the average balance during it: ($160,000 + $200,000) ÷ 2 = $180,000.\n3. **Inventory turnover.** $900,000 ÷ $180,000 = **5.00 times**.\n4. **Meaning.** Kodiak sold and replaced its average stock five times in the year, or once every 365 ÷ 5.00 = 73 days.\n\nThe most common slip is to divide net sales by average inventory, which gives 8.33 times. That mixes selling prices with cost and makes the stock look faster moving than it is. Another is to use the 40% itself, so that gross profit of $600,000 gives 3.33 times. Using ending inventory alone gives 4.50 times.",
       "followups": [
         "What if net sales were $1,800,000 instead?",
         "How would I work back to inventory from days in inventory?",
         "How much would using beginning inventory change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00875.mcq-explain-choices": 1,
     "MCQ-FAR-00875.mcq-concept": 1,
-    "MCQ-FAR-00875.mcq-steps": 1
+    "MCQ-FAR-00875.mcq-steps": 2
   }
 }

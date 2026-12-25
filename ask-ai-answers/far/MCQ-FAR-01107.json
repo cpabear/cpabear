@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01107.mcq-steps.v1",
+      "id": "MCQ-FAR-01107.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the principal.** $200,000 × 0.793832 = $158,766.\n2. **Value the stated interest.** $200,000 × 3% = $6,000 a year, paid at year-end, an ordinary annuity: $6,000 × 2.577097 = $15,463.\n3. **Add for the carrying amount.** $158,766 + $15,463 = $174,229.\n4. **Apply the market rate.** $174,229 × 8% = $13,938.\n5. **Split it, as a check.** $6,000 is cash; $13,938 - $6,000 = $7,938 is discount amortization.\n6. **Answer.** Interest income for Year 1 is $13,938.\n\nExam habit: apply the market rate to the carrying amount, never to the face, and treat interest paid at year-end as an ordinary annuity.",
+      "text": "1. **Yearly cash interest.** $200,000 × 3% = $6,000.\n2. **Present value of the principal.** The 3% rate is well below market and the goods have no cash price, so Bear records the note at present value, using the 8% market rate: $200,000 × 0.793832 = $158,766.\n3. **Present value of the interest.** Interest arrives at each year-end, so it is an ordinary annuity: $6,000 × 2.577097 = $15,463.\n4. **Carrying amount at January 1.** $158,766 + $15,463 = $174,229.\n5. **Interest income.** The effective interest method applies the market rate to the carrying amount at the start of the year: $174,229 × 8% = **$13,938**.\n6. **What it holds.** Bear collects $6,000 in cash, and the other $7,938 amortizes the discount. Both are income.\n\nThe most common slip is to report only the $6,000 collected, which ignores the discount. Applying 8% to the $200,000 face amount gives $16,000.",
       "followups": [
         "What is the carrying amount at December 31, Year 1?",
         "What if interest were paid at the start of each year?",
         "How much sales revenue does Bear record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01107.mcq-explain-choices": 1,
     "MCQ-FAR-01107.mcq-concept": 3,
-    "MCQ-FAR-01107.mcq-steps": 1
+    "MCQ-FAR-01107.mcq-steps": 2
   }
 }

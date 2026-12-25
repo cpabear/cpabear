@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00200.mcq-steps.v1",
+      "id": "MCQ-FAR-00200.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the bank-side formula.** Adjusted balance = balance per bank + deposits in transit - outstanding checks + bank error.\n2. **Plug in the known amounts.** $38,600 = balance per bank + $4,200 - $7,100 + $350.\n3. **Combine the reconciling items.** $4,200 - $7,100 + $350 = -$2,550, so $38,600 = balance per bank - $2,550.\n4. **Solve.** Balance per bank = $38,600 + $2,550 = $41,150.\n5. **Check by working forward.** $41,150 + $4,200 - $7,100 + $350 = $38,600.\n\nOn the exam, write the reconciliation forward first, then solve for the missing figure. Reversing the signs in your head is where mistakes creep in.",
+      "text": "1. **Bank side of the reconciliation.** Correct the bank's balance for what the bank has not recorded yet or got wrong: balance per bank + deposits in transit - outstanding checks + bank error = adjusted balance.\n2. **Sign of the error.** The bank charged Bear for someone else's check, so its balance is $350 too low, and the reconciliation adds $350.\n3. **Net reconciling items.** $4,200 - $7,100 + $350 = -$2,550. The adjusted balance is therefore $2,550 less than the bank's.\n4. **Balance per bank.** The question gives the end of the reconciliation, so undo the net change: $38,600 + $2,550 = **$41,150**.\n5. **Check.** Work forward: $41,150 + $4,200 - $7,100 + $350 = $38,600.\n\nThe slip here is nearly always a sign. Treating the bank error as a deduction from the bank's balance gives $41,850, and leaving it out gives $41,500. Putting the deposits in transit and outstanding checks on the wrong sides gives $35,350.",
       "followups": [
         "Would a $90 error in Bear's books change the answer?",
         "What if deposits in transit were $5,000 instead?",
         "How would an NSF check change this computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00200.mcq-explain-choices": 3,
     "MCQ-FAR-00200.mcq-concept": 3,
-    "MCQ-FAR-00200.mcq-steps": 1
+    "MCQ-FAR-00200.mcq-steps": 2
   }
 }

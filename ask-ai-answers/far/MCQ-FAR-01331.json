@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01331.mcq-steps.v1",
+      "id": "MCQ-FAR-01331.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the excess depreciation.** $40,000 ÷ 8 = $5,000 a year.\n2. **Compute consolidated net income.** Bear's own $600,000 + Polar's $200,000 + $5,000 of excess depreciation eliminated = $805,000.\n3. **Adjust Polar's income.** Polar was the seller, so add the gain realized this year: $200,000 + $5,000 = $205,000. Do not subtract the gain again; that happened in Year 1.\n4. **Compute the noncontrolling interest's share.** 25% × $205,000 = $51,250.\n5. **Subtract.** $805,000 - $51,250 = $753,750.\n\nNet income attributable to Bear is $753,750. On the exam, note the year: only the year of the sale removes the gain, and every year adds back the excess depreciation.",
+      "text": "1. **Excess depreciation.** Bear's cost includes Polar's $40,000 gain, so Bear depreciates more than the group's own cost: $40,000 ÷ 8 = $5,000 a year.\n2. **Consolidated net income.** Removing that depreciation raises income: $600,000 + $200,000 + $5,000 = $805,000.\n3. **Polar's adjusted income.** The group realizes the gain bit by bit as Bear uses the equipment. Polar was the seller, so the $5,000 realized in Year 3 belongs to Polar: $200,000 + $5,000 = $205,000.\n4. **Noncontrolling interest's share.** 25% × $205,000 = $51,250.\n5. **Net income attributable to Bear.** $805,000 - $51,250 = **$753,750**.\n6. **The gain itself.** The $40,000 came out of income in Year 1, the year of the sale, so it does not come out again.\n\nThe most common slip is to treat the sale as downstream and give Bear all of the $5,000, which gives $755,000. Making no adjustment gives $750,000, and removing the gain a second time gives $723,750.",
       "followups": [
-        "What is the noncontrolling interest's share if the sale were downstream?",
+        "What would change if the question asked about Year 1?",
         "How much of the gain remains unrealized after Year 3?",
         "What if Bear used the equity method instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01331.mcq-explain-choices": 3,
     "MCQ-FAR-01331.mcq-concept": 1,
-    "MCQ-FAR-01331.mcq-steps": 1
+    "MCQ-FAR-01331.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01198.mcq-steps.v1",
+      "id": "MCQ-FAR-01198.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set the initial liability.** No fee, so use the estimated standalone premium: $24,000 (debit guarantee expense, credit guarantee liability).\n2. **Find the monthly release.** $24,000 ÷ 48 months = $500.\n3. **Count the months.** July 1, Year 1, to December 31, Year 2: 6 + 12 = 18 months.\n4. **Compute the release.** 18 × $500 = $9,000.\n5. **Compute the balance.** $24,000 - $9,000 = $15,000.\n\nThe answer is $15,000. On the exam, when a guarantee starts mid-year, count months, not years, and make sure you report the balance left, not the amount released.",
+      "text": "1. **Initial liability.** Grizzly must stand ready to pay, fee or no fee, so it records the fair value of that obligation. With no fee to use, it takes what it would charge at arm's length, $24,000, and debits guarantee expense.\n2. **Monthly release.** The four-year term is 48 months: $24,000 ÷ 48 = $500.\n3. **Months passed.** The guarantee began on July 1, Year 1, so 6 months of Year 1 and 12 of Year 2 make 18.\n4. **Released so far.** 18 × $500 = $9,000, credited to income as the risk expires.\n5. **Liability left.** $24,000 - $9,000 = **$15,000**, the same as the 30 months left × $500.\n6. **The loan.** The $800,000 is disclosed as the maximum Grizzly might pay, but it does not measure the liability.\n\nThe most common slip is to count two full years, which gives $12,000. Another is to report the $9,000 released instead of the amount that remains.",
       "followups": [
         "How much guarantee income does Grizzly report in Year 2?",
         "What is the guarantee's net effect on Year 1 income?",
-        "What maximum payment does Grizzly disclose?"
+        "What if Grizzly had received a $20,000 fee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01198.mcq-explain-choices": 3,
     "MCQ-FAR-01198.mcq-concept": 3,
-    "MCQ-FAR-01198.mcq-steps": 1
+    "MCQ-FAR-01198.mcq-steps": 2
   }
 }

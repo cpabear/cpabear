@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01016.mcq-steps.v1",
+      "id": "MCQ-FAR-01016.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item: business or owner?** Revenue and business expenses belong to the business. The car loan payments and the cash withdrawn are withdrawals. The equipment is an investment by the owner.\n2. **Net income.** $320,000 - $190,000 = $130,000.\n3. **Withdrawals.** $6,000 + $50,000 = $56,000.\n4. **Ending capital.** $150,000 + $130,000 + $15,000 - $56,000 = $239,000.\n\nThe answer is $130,000; $239,000. Exam habit: compute net income from business items only, then roll capital forward with net income, investments by the owner, and withdrawals.",
+      "text": "1. **Business or owner?** The business is accounted for apart from Logan, even though a sole proprietorship is not a separate legal entity. So sort each item before computing anything.\n2. **Net income.** Only business revenue and expenses count: $320,000 - $190,000 = $130,000.\n3. **Withdrawals.** The car loan is Logan's personal cost. Paying it from the business account is the same as handing Logan the cash: $6,000 + $50,000 = $56,000.\n4. **Investment by the owner.** The equipment adds its $15,000 fair value to capital. It is not income, because the business did not earn it.\n5. **Ending capital.** $150,000 + $130,000 + $15,000 - $56,000 = $239,000.\n6. **Answer in the order asked.** **$130,000; $239,000**.\n\nThe most common slip is to deduct the car payments as an expense, which gives net income of $124,000. Capital still ends at $239,000, so checking capital will not reveal the mistake. Counting the equipment as income gives $145,000.",
       "followups": [
         "How would the business record the contributed equipment?",
         "What if Logan had withdrawn $80,000 instead?",
-        "Does the opening capital balance affect net income?"
+        "Would the answer change if Logan had incorporated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01016.mcq-explain-choices": 3,
     "MCQ-FAR-01016.mcq-concept": 1,
-    "MCQ-FAR-01016.mcq-steps": 1
+    "MCQ-FAR-01016.mcq-steps": 2
   }
 }

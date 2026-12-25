@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01296.mcq-steps.v1",
+      "id": "MCQ-FAR-01296.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the gross profit percentage.** $200,000 ÷ $500,000 = 40%.\n2. **Find the gain taxed in Year 1.** $125,000 collected × 40% = $50,000.\n3. **Find the gain not yet taxed.** $200,000 - $50,000 = $150,000, the same as the $375,000 uncollected × 40%.\n4. **Apply the enacted rate.** $150,000 × 21% = $31,500.\n5. **Classify it.** The gain will raise taxable income as it is collected, so the tax on it is a deferred tax liability.\n\nThe deferred tax liability is $31,500. On the exam, apply the rate to the untaxed gain, never to the receivable itself.",
+      "text": "1. **Gross profit percentage.** Each dollar Panda collects is part recovery of the land's cost and part gain. The gain's share is $200,000 ÷ $500,000 = 40%.\n2. **Gain taxed in Year 1.** The installment method taxes the gain as the cash comes in: $125,000 × 40% = $50,000. The tax on it is part of current tax.\n3. **Gain not yet taxed.** The books already hold the whole gain, so the rest will add to taxable income in Years 2 through 4: $200,000 - $50,000 = $150,000.\n4. **Deferred tax liability.** Apply the enacted rate to the untaxed gain: $150,000 × 21% = **$31,500**.\n5. **Other income.** The $800,000 stays out, because it is taxed in Year 1 and affects only current tax.\n\nThe most common slip is to apply the rate to the $375,000 receivable, which gives $78,750 and taxes the recovery of cost as if it were gain. Using the whole $200,000 gain gives $42,000.",
       "followups": [
         "How much of the liability reverses in Year 2?",
         "What is Panda's Year 1 deferred tax expense?",
         "How is the liability shown on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01296.mcq-explain-choices": 3,
     "MCQ-FAR-01296.mcq-concept": 3,
-    "MCQ-FAR-01296.mcq-steps": 1
+    "MCQ-FAR-01296.mcq-steps": 2
   }
 }

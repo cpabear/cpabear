@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01293.mcq-steps.v1",
+      "id": "MCQ-FAR-01293.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each difference.** Depreciation and installment profit will add to future taxable income (taxable). Warranty and unearned rent will reduce it (deductible).\n2. **Total the taxable differences.** $90,000 + $50,000 = $140,000.\n3. **Measure the liability.** $140,000 × 21% = $29,400.\n4. **Total the deductible differences.** $40,000 + $20,000 = $60,000.\n5. **Measure the asset.** $60,000 × 21% = $12,600.\n6. **Take the changes.** Both balances started at zero in Bear's first year, so the changes equal the balances.\n7. **Compute deferred tax expense.** $29,400 - $12,600 = $16,800.\n\nDeferred income tax expense is $16,800. On the exam, mark each difference taxable or deductible before you multiply anything.",
+      "text": "1. **Future taxable amounts.** Tax depreciation has run ahead of the books, so later deductions will be smaller. The installment profit is in book income but not yet taxed. Both add to future taxable income: $90,000 + $50,000 = $140,000.\n2. **Deferred tax liability.** This is the tax still to come: $140,000 × 21% = $29,400.\n3. **Future deductible amounts.** The warranty costs will be deducted when paid. The rent has already been taxed, so it will not be taxed again when earned. Both reduce future taxable income: $40,000 + $20,000 = $60,000.\n4. **Deferred tax asset.** This is the tax to be saved: $60,000 × 21% = $12,600.\n5. **Deferred tax expense.** It is the change in the deferred balances, and in Bear's first year both started at zero: $29,400 - $12,600 = **$16,800**.\n6. **Taxable income.** The $600,000 stays out, because it decides only current tax.\n\nThe rent causes the most trouble. Treating it as income still to be taxed gives $25,200, and treating all four differences as taxable gives $42,000.",
       "followups": [
         "What is Bear's current tax expense for Year 1?",
         "How would the computation change in Year 2?",
         "What journal entry records Bear's Year 1 income taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01293.mcq-explain-choices": 3,
     "MCQ-FAR-01293.mcq-concept": 3,
-    "MCQ-FAR-01293.mcq-steps": 1
+    "MCQ-FAR-01293.mcq-steps": 2
   }
 }

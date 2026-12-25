@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01011.mcq-steps.v1",
+      "id": "MCQ-FAR-01011.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each inflow by activity.** Selling merchandise is Bear's central operation; selling a delivery truck is not.\n2. **Revenue.** Report merchandise sales gross: $800,000. The $480,000 cost is an expense and does not reduce revenue.\n3. **Gain.** Report the truck sale net: $18,000 proceeds - $12,000 carrying amount = $6,000.\n4. **Skip the noise.** The truck's $40,000 original cost is already reflected in its carrying amount.\n\nThe answer is $800,000; $6,000. Exam habit: ask whether the item sold is what the company is in business to sell; if it is not, net the proceeds against the carrying amount.",
+      "text": "1. **The test.** Whether an inflow is revenue or a gain depends on the activity it comes from, not on its size. Bear is a retailer, so its central operation is selling merchandise.\n2. **Revenues.** The $800,000 of merchandise sales is revenue, reported gross. The $480,000 cost of the merchandise is an expense of its own, so it does not reduce revenue.\n3. **Gains.** Selling a used truck is incidental to a retailer, so the profit is a gain, reported net: $18,000 - $12,000 = $6,000.\n4. **Original cost.** The $40,000 stays out, because the carrying amount already reflects the depreciation taken on the truck.\n5. **Answer in the order asked.** Revenues, then gains: **$800,000; $6,000**.\n\nThe most common slip is to report the truck's full $18,000 proceeds as the gain, which ignores the asset Bear gave up. Another is to add the gain to revenue, which gives $806,000; $0.",
       "followups": [
         "How would Bear record the truck sale?",
         "What if the truck's carrying amount were $20,000?",
-        "Why is revenue reported gross but a gain net?"
+        "What if Bear's business were selling used trucks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01011.mcq-explain-choices": 3,
     "MCQ-FAR-01011.mcq-concept": 3,
-    "MCQ-FAR-01011.mcq-steps": 1
+    "MCQ-FAR-01011.mcq-steps": 2
   }
 }

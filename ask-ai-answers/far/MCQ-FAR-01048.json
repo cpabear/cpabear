@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01048.mcq-steps.v1",
+      "id": "MCQ-FAR-01048.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the current assets.** Cash $120,000 + receivables $260,000 + inventory $340,000 = $720,000. The sinking fund is with investments and funds, and the equipment is property, plant, and equipment.\n2. **Add the current liabilities.** Accounts payable $210,000 + wages payable $30,000 + note installment $60,000 = $300,000.\n3. **Leave out the bonds due September 30, Year 3.** The fund will retire them, so they stay noncurrent.\n4. **Divide.** $720,000 ÷ $300,000 = 2.40.\n\nThe current ratio is 2.40. On the exam, ask of any debt due within a year what will pay it: current assets make it current, and a noncurrent fund keeps it noncurrent.",
+      "text": "1. **Current assets.** Cash, receivables, and inventory will be used or turned into cash within the year: $120,000 + $260,000 + $340,000 = $720,000. The sinking fund holds cash too, but it is set aside to retire long-term debt, so it stays in investments and funds. Equipment is noncurrent.\n2. **Payables.** Accounts payable and wages are due soon: $210,000 + $30,000 = $240,000.\n3. **Note installment.** It is due in Year 3 and will be paid from operating cash, a current asset, so it is current: $240,000 + $60,000 = $300,000.\n4. **Bonds.** They are due in Year 3 as well, but a noncurrent fund will pay them in full. Paying them uses no current assets, so the $400,000 stays noncurrent.\n5. **Current ratio.** $720,000 ÷ $300,000 = **2.40**.\n\nThe most common slip is to go by the due date alone and move the bonds into current liabilities: $720,000 ÷ $700,000 = 1.03. Counting the fund as a current asset gives 3.73.",
       "followups": [
         "What if the fund covered only half the bonds?",
         "How does paying accounts payable change the ratio?",
         "How would working capital change if the bonds were current?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01048.mcq-explain-choices": 3,
     "MCQ-FAR-01048.mcq-concept": 3,
-    "MCQ-FAR-01048.mcq-steps": 1
+    "MCQ-FAR-01048.mcq-steps": 2
   }
 }

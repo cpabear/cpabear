@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01210.mcq-steps.v1",
+      "id": "MCQ-FAR-01210.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the standalone selling prices.** $4,500 + $500 = $5,000.\n2. **Allocate the price to the plan.** $4,800 × 500/5,000 = $480 per oven.\n3. **Multiply by the units.** 100 × $480 = $48,000.\n4. **Count the months earned.** July 1 to December 31, Year 1, is 6 of 24 months: $48,000 × 6/24 = $12,000 earned.\n5. **Compute the unearned balance.** $48,000 - $12,000 = $36,000.\n6. **Keep the assurance warranty apart.** Its $6,000 expected cost is a warranty liability, not unearned revenue.\n\nThe answer is $36,000. On the exam, allocate the bundle price by standalone prices before you count months.",
+      "text": "1. **Separate obligation.** Scheduled maintenance does more than assure that the oven works, so it gets its own share of the price. The assurance warranty does not. Its $60 cost is accrued as warranty expense and a warranty liability.\n2. **Total standalone prices.** $4,500 + $500 = $5,000, so the $4,800 price includes a $200 discount.\n3. **Plan's share of the price.** The oven and the plan share the discount in proportion: $4,800 × 500/5,000 = $480.\n4. **All 100 plans.** 100 × $480 = $48,000, all unearned on July 1.\n5. **Earned in Year 1.** July through December is 6 of the 24 months: $48,000 × 6/24 = $12,000.\n6. **Unearned at year-end.** $48,000 - $12,000 = **$36,000**.\n\nThe most common slip is to use the plan's $500 standalone price, which gives the plan none of the discount: 100 × $500 × 18/24 = $37,500. Earning a full year in Year 1 gives $24,000.",
       "followups": [
         "How much revenue does each oven sale produce in Year 1?",
         "What if the maintenance plan were three years long?",
-        "Where does the $6,000 assurance accrual appear?"
+        "How much of the $36,000 is a current liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01210.mcq-explain-choices": 3,
     "MCQ-FAR-01210.mcq-concept": 1,
-    "MCQ-FAR-01210.mcq-steps": 1
+    "MCQ-FAR-01210.mcq-steps": 2
   }
 }

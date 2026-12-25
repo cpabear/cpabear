@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00852.mcq-steps.v1",
+      "id": "MCQ-FAR-00852.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute beginning net PP&E.** $2,000,000 - $800,000 = $1,200,000.\n2. **Compute ending net PP&E.** $2,400,000 - $1,000,000 = $1,400,000.\n3. **Average them.** ($1,200,000 + $1,400,000) ÷ 2 = $1,300,000.\n4. **Divide net sales by the average.** $3,900,000 ÷ $1,300,000 = 3.00 times.\n5. **Set aside the total assets.** Average total assets of $2,600,000 belong in total asset turnover, $3,900,000 ÷ $2,600,000 = 1.50 times. Fixed asset turnover is higher because net PP&E is only part of total assets.\n\nOn the exam, when PP&E at cost and accumulated depreciation are given separately, net each date first, then average the net amounts.",
+      "text": "1. **Beginning net PP&E.** The ratio uses net fixed assets, the cost not yet depreciated: $2,000,000 - $800,000 = $1,200,000.\n2. **Ending net PP&E.** $2,400,000 - $1,000,000 = $1,400,000.\n3. **Average.** The sales were earned over the whole year while the assets were growing, so neither balance alone represents the year: ($1,200,000 + $1,400,000) ÷ 2 = $1,300,000.\n4. **Fixed asset turnover.** $3,900,000 ÷ $1,300,000 = **3.00 times**. Each dollar of net PP&E supported $3 of sales.\n5. **Total assets.** The $2,600,000 stays out. It includes receivables, inventory, and other assets, so it belongs in total asset turnover.\n\nThe most common slip is to skip accumulated depreciation and average the cost, $2,200,000, which gives 1.77 times. Using only the ending net balance gives 2.79 times, and using only the beginning one gives 3.25 times.",
       "followups": [
         "What would Panda's total asset turnover be?",
         "What if accumulated depreciation ended at $1,200,000?",
         "How does a higher turnover affect return on assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00852.mcq-explain-choices": 1,
     "MCQ-FAR-00852.mcq-concept": 3,
-    "MCQ-FAR-00852.mcq-steps": 1
+    "MCQ-FAR-00852.mcq-steps": 2
   }
 }

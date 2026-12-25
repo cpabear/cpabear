@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00621.mcq-steps.v1",
+      "id": "MCQ-FAR-00621.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the consideration.** 60,000 × $25 = $1,500,000.\n2. **Count the noncontrolling shares.** 80,000 - 60,000 = 20,000 shares, or 25% of Polar.\n3. **Value the noncontrolling interest.** At the quoted price of those shares: 20,000 × $21 = $420,000.\n4. **Add the two.** $1,500,000 + $420,000 = $1,920,000, the fair value of 100% of Polar.\n5. **Subtract the fair value of the identifiable net assets.** $1,920,000 - $1,700,000 = $220,000. The $1,400,000 carrying amount is not used.\n\nOn the exam, when the acquirer's price per share and the market price differ, use the market price for the noncontrolling shares. The difference is a control premium.",
+      "text": "1. **Consideration.** 60,000 × $25 = $1,500,000 in cash.\n2. **Noncontrolling shares.** 80,000 - 60,000 = 20,000 shares, or 25% of Polar.\n3. **Noncontrolling interest.** U.S. GAAP measures it at its own fair value on the acquisition date. These shares trade in an active market, so use that price: 20,000 × $21 = $420,000. Bear's $25 includes $4 a share for control, which the other shareholders do not have.\n4. **Polar as a whole.** $1,500,000 + $420,000 = $1,920,000.\n5. **Goodwill.** It is what remains after the fair value of the identifiable net assets: $1,920,000 - $1,700,000 = **$220,000**. The $1,400,000 carrying amount stays out, because Bear records Polar's assets and liabilities at fair value.\n\nThe most common slip is to apply Bear's $25 to all 80,000 shares, which gives $300,000. Another is to value the noncontrolling interest at 25% of the identifiable net assets, $425,000, which gives $225,000.",
       "followups": [
         "What if Bear had paid only $21 per share?",
         "What happens to the $300,000 excess of fair value over book value?",
-        "Would IFRS give a different noncontrolling interest here?"
+        "Would IFRS allow a different noncontrolling interest here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00621.mcq-explain-choices": 1,
     "MCQ-FAR-00621.mcq-concept": 3,
-    "MCQ-FAR-00621.mcq-steps": 1
+    "MCQ-FAR-00621.mcq-steps": 2
   }
 }

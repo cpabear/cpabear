@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01180.mcq-steps.v1",
+      "id": "MCQ-FAR-01180.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set aside the approval date.** Board approval on November 20 creates no liability.\n2. **Termination benefits.** Communicated December 10, Year 1, and employees do not work beyond the minimum retention period: recognize all $360,000.\n3. **Security contract.** The cease-use date is January 31, Year 2, after year-end: $0 at December 31, Year 1.\n4. **Consolidation costs.** Incurred in March, Year 2: $0.\n5. **Add.** $360,000 + $0 + $0 = $360,000.\n\nThe liability is $360,000. Exam habit: list each exit cost with its own recognition date, and keep only those on or before the balance sheet date.",
+      "text": "1. **The rule.** ASC 420 recognizes each exit cost when it is incurred. The board's approval of a plan is only an intention, so it creates no liability.\n2. **Termination benefits.** One-time benefits are incurred when the plan is communicated, December 10. The employees will not work beyond the minimum retention period, so there is no later service to spread the cost over: recognize all $360,000.\n3. **Security contract.** A cost that continues with no benefit is recognized at the cease-use date. That is January 31, Year 2, and Grizzly still uses the services at year-end: $0.\n4. **Consolidation costs.** These are recognized when incurred, in March, Year 2: $0.\n5. **Liability.** Only the benefits count at year-end: $360,000 + $0 + $0 = **$360,000**.\n\nThe most common slip is to add the $50,000 contract because it cannot be cancelled, which gives $410,000. Waiting until the employees leave in January gives $0.",
       "followups": [
-        "When does Grizzly record the $50,000 contract liability?",
+        "How is the contract liability measured at the cease-use date?",
         "What if employees had to stay four months for the benefits?",
         "How is the consolidation cost recorded in March?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01180.mcq-explain-choices": 3,
     "MCQ-FAR-01180.mcq-concept": 3,
-    "MCQ-FAR-01180.mcq-steps": 1
+    "MCQ-FAR-01180.mcq-steps": 2
   }
 }

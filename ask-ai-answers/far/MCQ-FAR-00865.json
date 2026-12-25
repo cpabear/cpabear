@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00865.mcq-steps.v1",
+      "id": "MCQ-FAR-00865.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find earnings available to common shareholders.** $650,000 - $50,000 = $600,000.\n2. **Compute basic EPS.** The 200,000 shares were outstanding all year, so the weighted average is 200,000: $600,000 ÷ 200,000 = $3.00.\n3. **Divide the dividend per share by EPS.** $1.20 ÷ $3.00 = 40.0%.\n4. **Check with totals.** Common dividends are $1.20 × 200,000 = $240,000, and $240,000 ÷ $600,000 = 40.0%. Grizzly kept the other 60%.\n\nThe $45 market price is not used.\n\nOn the exam, any ratio built on EPS needs the preferred dividends subtracted first, so check the stem for preferred stock before you compute EPS.",
+      "text": "1. **Earnings for common shareholders.** The ratio asks what part of their earnings common shareholders were paid. Preferred dividends come out first: $650,000 - $50,000 = $600,000.\n2. **Basic EPS.** The 200,000 shares were outstanding all year, so no weighting is needed: $600,000 ÷ 200,000 = $3.00.\n3. **Dividend payout ratio.** $1.20 ÷ $3.00 = **40.0%**. Grizzly kept the other 60%.\n4. **Check with totals.** Common dividends were $1.20 × 200,000 = $240,000, and $240,000 ÷ $600,000 = 40.0%.\n5. **Market price.** The $45 stays out. The payout ratio compares dividends with earnings, not with what the stock costs.\n\nThe most common slip is to forget the preferred dividends. EPS then comes to $650,000 ÷ 200,000 = $3.25, and the ratio to 36.9%. Dividing the $1.20 by the $45 market price gives 2.7%, which is the dividend yield. Dividing all dividends, preferred included, by net income gives 44.6%.",
       "followups": [
-        "What would Grizzly's dividend yield be?",
         "What would Grizzly's P/E ratio be?",
-        "What if Grizzly had no preferred stock?"
+        "What if Grizzly had no preferred stock?",
+        "What does a high payout ratio suggest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00865.mcq-explain-choices": 1,
     "MCQ-FAR-00865.mcq-concept": 3,
-    "MCQ-FAR-00865.mcq-steps": 1
+    "MCQ-FAR-00865.mcq-steps": 2
   }
 }

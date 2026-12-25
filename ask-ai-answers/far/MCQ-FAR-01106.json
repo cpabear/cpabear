@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01106.mcq-steps.v1",
+      "id": "MCQ-FAR-01106.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find write-offs from the allowance.** $10,000 beginning + $11,000 expense - write-offs = $13,000 ending, so write-offs = $8,000.\n2. **Find collections on account.** $1,190,000 - $40,000 of cash sales = $1,150,000.\n3. **Set up the receivables rollforward.** $210,000 + credit sales - $18,000 - $8,000 - $1,150,000 = $240,000.\n4. **Solve.** Credit sales = $240,000 - $210,000 + $18,000 + $8,000 + $1,150,000 = $1,206,000.\n5. **Answer.** Credit sales were $1,206,000.\n\nExam habit: when two rollforwards share a line, solve the one with a single unknown first, and take cash sales out of collections before using them.",
+      "text": "1. **Write-offs.** The question does not give them, so solve the allowance first. Expense raises the allowance and write-offs use it up: $10,000 + $11,000 - write-offs = $13,000, so write-offs are $8,000.\n2. **Collections on account.** Cash sales never enter receivables, so take them out: $1,190,000 - $40,000 = $1,150,000.\n3. **Receivables rollforward.** Credit sales raise the balance. Credit memos, write-offs, and collections lower it: $210,000 + credit sales - $18,000 - $8,000 - $1,150,000 = $240,000.\n4. **Credit sales.** Sales had to cover the $30,000 growth in the balance ($240,000 - $210,000) and all three decreases: $30,000 + $18,000 + $8,000 + $1,150,000 = **$1,206,000**.\n\nThe most common slip is to use the $11,000 of credit loss expense as the write-offs, which gives $1,209,000. Expense adjusts the allowance, while a write-off removes a customer's account. Using all $1,190,000 of cash collected gives $1,246,000.",
       "followups": [
         "What if Grizzly had recovered $2,000 of written-off accounts?",
         "How would I solve for credit loss expense instead?",
         "Do credit memos ever affect the allowance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01106.mcq-explain-choices": 1,
     "MCQ-FAR-01106.mcq-concept": 1,
-    "MCQ-FAR-01106.mcq-steps": 1
+    "MCQ-FAR-01106.mcq-steps": 2
   }
 }

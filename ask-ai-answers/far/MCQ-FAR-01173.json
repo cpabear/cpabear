@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01173.mcq-steps.v1",
+      "id": "MCQ-FAR-01173.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the base.** 10% of income after deducting the bonus, before deducting taxes. Taxes play no part.\n2. **Write the equation.** B = 0.10 × ($660,000 - B).\n3. **Expand it.** B = $66,000 - 0.10B.\n4. **Collect the bonus terms.** B + 0.10B = $66,000, so 1.1B = $66,000.\n5. **Solve.** B = $66,000 ÷ 1.1 = $60,000.\n6. **Check against the formula.** $660,000 - $60,000 = $600,000, and 10% × $600,000 = $60,000.\n\nBonus payable is $60,000. On the exam, always plug your answer back into the bonus formula; a wrong sign shows up at once.",
+      "text": "1. **Base.** The bonus is 10% of income after deducting the bonus itself. The amount depends on itself, so call it B and write an equation.\n2. **Equation.** B = 10% × ($660,000 - B).\n3. **Expand it.** B = $66,000 - 0.1B.\n4. **Collect the bonus terms.** Add 0.1B to both sides, so 1.1B = $66,000.\n5. **Solve.** $66,000 ÷ 1.1 = **$60,000**.\n6. **Check.** Income after the bonus is $660,000 - $60,000 = $600,000, and 10% × $600,000 = $60,000.\n7. **What stays out.** The 25% tax rate, because the formula stops before income taxes. The February payment date does not matter either: the manager earned the bonus in Year 1, so it is a Year 1 liability.\n\nThe most common slip is to take 10% of $660,000, which gives $66,000 and ignores the words \"after deducting the bonus\". A sign error in step 4 leads to dividing by 0.9 and gives $73,333.",
       "followups": [
         "How would I solve it with taxes deducted too?",
         "What is the journal entry for the accrual?",
         "What if the bonus rate were 5% instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01173.mcq-explain-choices": 3,
     "MCQ-FAR-01173.mcq-concept": 3,
-    "MCQ-FAR-01173.mcq-steps": 1
+    "MCQ-FAR-01173.mcq-steps": 2
   }
 }

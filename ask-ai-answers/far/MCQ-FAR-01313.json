@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01313.mcq-steps.v1",
+      "id": "MCQ-FAR-01313.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Annual depreciation.** $72,000 ÷ 6 = $12,000 a year.\n2. **Year 1 depreciation.** In service from July 1, so 6 months: $12,000 × 6/12 = $6,000.\n3. **Year 2 depreciation.** A full year: $12,000.\n4. **Accumulated depreciation at January 1, Year 3.** $6,000 + $12,000 = $18,000.\n5. **Carrying amount the books are missing.** $72,000 - $18,000 = $54,000.\n6. **Retained earnings adjustment.** Taxes are ignored, so retained earnings increases by $54,000.\n7. **Skip the fair value.** The $58,000 does not enter the correction.\n\nThe answer is $54,000. Exam habit: check the purchase date before counting years of missed depreciation.",
+      "text": "1. **Yearly depreciation.** The machine should have been recorded as an asset and its cost spread over six years: $72,000 ÷ 6 = $12,000 a year.\n2. **Year 1 depreciation.** The machine went into service on July 1, so Year 1 gets only six months: $12,000 × 6/12 = $6,000.\n3. **Accumulated depreciation at January 1, Year 3.** Add a full Year 2: $6,000 + $12,000 = $18,000. Stop there, because Year 3 depreciation belongs in Year 3 income.\n4. **Correction.** Polar expensed $72,000 when only $18,000 should have been expensed by then, so past income is too low by $72,000 - $18,000 = **$54,000**. With taxes ignored, all of it increases retained earnings.\n5. **Fair value.** The $58,000 stays out. The correction restores what the cost records should have shown.\n\nThe most common slip is to give Year 1 a full year of depreciation, which gives $48,000. Leaving Year 1 out altogether gives $60,000.",
       "followups": [
         "What entry records the correction at January 1, Year 3?",
-        "How much depreciation does Polar record for Year 3?",
+        "How would income taxes change the correction?",
         "What if Polar presented comparative statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01313.mcq-explain-choices": 3,
     "MCQ-FAR-01313.mcq-concept": 3,
-    "MCQ-FAR-01313.mcq-steps": 1
+    "MCQ-FAR-01313.mcq-steps": 2
   }
 }

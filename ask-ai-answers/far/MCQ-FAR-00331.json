@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00331.mcq-steps.v1",
+      "id": "MCQ-FAR-00331.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Income tax withheld.** Given: $28,000, owed to the government until remitted.\n2. **Employee FICA withheld.** $200,000 × 7.65% = $15,300.\n3. **Employer FICA.** Kodiak matches: $200,000 × 7.65% = $15,300.\n4. **Unemployment taxes.** Every employee had passed the FUTA and SUTA wage bases, so $0.\n5. **Wages payable.** Net wages were paid December 31, so $0.\n6. **Add the liabilities.** $28,000 + $15,300 + $15,300 = $58,600.\n\nThe answer is $58,600. On the exam, list the withholdings and the employer taxes separately. Both are liabilities until remitted, but only the employer's taxes are payroll tax expense.",
+      "text": "1. **Income tax withheld.** Kodiak took $28,000 out of employees' pay and holds it for the government. It is a liability until remitted, although it is not Kodiak's own tax.\n2. **Employee FICA withheld.** This is held the same way. No employee has reached the Social Security wage base, so the full rate applies: $200,000 × 7.65% = $15,300.\n3. **Employer FICA.** Kodiak matches the employees' share, another $15,300. This part is its own expense as well as a liability.\n4. **FUTA and SUTA.** These taxes stop at a wage base, and every employee had already passed it, so December adds $0.\n5. **Net wages.** Kodiak paid them on December 31, so none are owed.\n6. **Total.** $28,000 + $15,300 + $15,300 = **$58,600**.\n\nThe most common slip is to leave out the employee FICA because it is not Kodiak's cost, which gives $43,300. Adding unemployment taxes at 2.6% of the payroll gives $63,800.",
       "followups": [
         "What if Kodiak hadn't paid the net wages yet?",
         "What if some employees passed the Social Security base?",
         "Would state income tax withheld be added too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00331.mcq-explain-choices": 2,
     "MCQ-FAR-00331.mcq-concept": 1,
-    "MCQ-FAR-00331.mcq-steps": 1
+    "MCQ-FAR-00331.mcq-steps": 2
   }
 }

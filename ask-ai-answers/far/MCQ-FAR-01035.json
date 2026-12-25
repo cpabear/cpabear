@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01035.mcq-steps.v1",
+      "id": "MCQ-FAR-01035.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Isolate the AFS component.** Use only its row; the pension row is a separate component.\n2. **Start with the beginning balance.** $50,000.\n3. **Add the year's OCI before reclassifications.** $50,000 + $12,000 = $62,000.\n4. **Compare with the ending balance.** $62,000 - $34,000 = $28,000 must have left the component.\n5. **Check the direction.** A gain leaving AOCI reduces it, which matches the drop from $62,000 to $34,000.\n\nCub reclassified $28,000, net of tax, into net income. On the exam, write the rollforward for one component and solve for the missing line.",
+      "text": "1. **Right component.** The question asks about the AFS component alone. The pension row has its own OCI and its own reclassification, so using total AOCI would mix the two.\n2. **Beginning balance.** The $50,000 is unrealized gains from earlier periods that have not yet reached net income.\n3. **Before reclassifications.** The year's holding gains add to it: $50,000 + $12,000 = $62,000.\n4. **Reclassified amount.** Only $34,000 is left at year-end, so the rest moved out to net income: $62,000 - $34,000 = **$28,000**.\n5. **Why it moved.** Cub sold some of the securities, so those gains are now realized and in net income. Taking them out of OCI keeps comprehensive income from counting them twice.\n\nThe most common slip is to take only the drop in the balance, $50,000 - $34,000 = $16,000. That misses the $12,000 of gains that came in during the year. Working from total AOCI gives $22,000.",
       "followups": [
         "What would the pension rollforward show for Year 2?",
         "How does the sale's gain appear in net income?",
         "What if the holding gains had been a $12,000 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01035.mcq-explain-choices": 3,
     "MCQ-FAR-01035.mcq-concept": 1,
-    "MCQ-FAR-01035.mcq-steps": 1
+    "MCQ-FAR-01035.mcq-steps": 2
   }
 }

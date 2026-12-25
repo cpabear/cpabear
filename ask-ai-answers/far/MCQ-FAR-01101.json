@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01101.mcq-steps.v1",
+      "id": "MCQ-FAR-01101.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Clean the bank's charges.** Take out the items that are not Panda's checks: $61,540 - $700 NSF check - $40 service charge = $60,800 of checks paid.\n2. **Start from the beginning outstanding checks.** $8,200.\n3. **Add the checks Panda recorded in November.** $8,200 + $64,000 = $72,200.\n4. **Subtract the checks the bank paid.** $72,200 - $60,800 = $11,400.\n5. **Answer.** Outstanding checks at November 30 are $11,400.\n\nExam habit: strip book-side items out of the bank's totals before running either rollforward, and ignore the deposit figures when you are solving for checks.",
+      "text": "1. **Checks the bank paid.** The bank's charges include two items that are not Panda's checks. The NSF check is a customer's deposit taken back, and the service charge is the bank's own fee. Take both out: $61,540 - $700 - $40 = $60,800.\n2. **Checks that could be outstanding.** Any check the bank had not paid by October 31, or that Panda recorded in November, might still be out: $8,200 + $64,000 = $72,200.\n3. **Outstanding at November 30.** Subtract what the bank paid: $72,200 - $60,800 = **$11,400**.\n4. **Deposits.** The $66,500 stays out. It belongs in the separate rollforward that finds deposits in transit.\n\nThe most common slip is to treat every bank charge as a paid check: $72,200 - $61,540 = $10,660. Another is to forget the October 31 checks, which gives $64,000 - $60,800 = $3,200. Those checks reach the bank in November too, so they belong in the computation.",
       "followups": [
         "How would I find November's deposits in transit?",
         "What if an October check never cleared?",
         "Where do the NSF check and service charge go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01101.mcq-explain-choices": 1,
     "MCQ-FAR-01101.mcq-concept": 1,
-    "MCQ-FAR-01101.mcq-steps": 1
+    "MCQ-FAR-01101.mcq-steps": 2
   }
 }

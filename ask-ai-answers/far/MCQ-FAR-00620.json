@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00620.mcq-steps.v1",
+      "id": "MCQ-FAR-00620.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Adjust the identifiable net assets for the reassessment.** $540,000 - $40,000 warranty obligation = $500,000.\n2. **Add up what was given for Sloth.** Consideration of $340,000 + noncontrolling interest at fair value of $85,000 = $425,000.\n3. **Compare.** $425,000 - $500,000 = -$75,000. A negative result means no goodwill: Grizzly has made a bargain purchase.\n4. **Measure the gain.** $500,000 - $425,000 = $75,000, recognized in earnings on January 1, Year 1.\n\nSloth's $380,000 carrying amount is not used anywhere.\n\nOn the exam, when the formula turns negative, look for a reassessment in the stem. Adjust the net assets first, then compute the gain.",
+      "text": "1. **Net assets after the reassessment.** Before recording a bargain, the acquirer must check that it has identified every asset and liability. Grizzly found an unrecorded obligation, which lowers the net assets: $540,000 - $40,000 = $500,000.\n2. **Amount to compare.** The net assets are 100% of Sloth's, so the other side must cover both owner groups. Add the consideration and the noncontrolling interest: $340,000 + $85,000 = $425,000.\n3. **Direction.** The net assets are worth more than that total, so there is no goodwill. This is a bargain purchase.\n4. **Gain.** $500,000 - $425,000 = **$75,000**, recognized in Grizzly's earnings on January 1, Year 1.\n5. **Carrying amount.** Sloth's $380,000 stays out, because the identifiable net assets are measured at their acquisition-date fair value.\n\nThe most common slip is to skip the reassessment and use $540,000, which gives $115,000. Leaving out the noncontrolling interest compares the price of 80% with 100% of the net assets and gives $160,000.",
       "followups": [
         "What would goodwill be if Grizzly had paid $450,000?",
-        "Where is the gain on bargain purchase reported?",
-        "Why isn't Sloth's carrying amount used anywhere?"
+        "What entry would Grizzly make for a bargain purchase?",
+        "What if the reassessment had found an unrecorded patent instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00620.mcq-explain-choices": 3,
     "MCQ-FAR-00620.mcq-concept": 3,
-    "MCQ-FAR-00620.mcq-steps": 1
+    "MCQ-FAR-00620.mcq-steps": 2
   }
 }

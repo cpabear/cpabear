@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01197.mcq-steps.v1",
+      "id": "MCQ-FAR-01197.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Record the fee as a liability.** The $30,000 arm's-length fee is the fair value of the stand-ready obligation.\n2. **Find the yearly release.** $30,000 ÷ 5 years = $6,000 a year.\n3. **Count the time passed.** January 1, Year 1, to December 31, Year 2: two years.\n4. **Compute the liability.** $30,000 - (2 × $6,000) = $18,000.\n5. **Compute Year 2 income.** One year's release: $6,000.\n\nThe answer is $6,000; $18,000. On the exam, write the inception date beside the term and count the months to the balance sheet date before dividing; partial years are where guarantee questions trip candidates.",
+      "text": "1. **Initial liability.** Polar must stand ready to pay for five years, an obligation even though default is remote. The arm's-length fee is its fair value, so the liability starts at $30,000.\n2. **Yearly release.** Time releases Polar from risk, so the liability moves to income evenly: $30,000 ÷ 5 = $6,000 a year.\n3. **Year 2 income.** One year's release, $6,000, is guarantee fee income.\n4. **Liability at December 31, Year 2.** Two years have passed: 2 × $6,000 = $12,000 released, and $30,000 - $12,000 = $18,000 left.\n5. **The loan.** The $600,000 is the most Polar might have to pay. It is disclosed, not used to measure this liability.\n6. **Answer in the order asked.** **$6,000; $18,000**.\n\nThe most common slip is to reduce the liability for Year 2 only and forget the Year 1 release, which gives $6,000; $24,000. Treating the whole fee as income when received gives $0; $0.",
       "followups": [
         "What if the guarantee began on April 1, Year 1?",
-        "What maximum payment does Polar disclose?",
+        "What entry records the Year 2 release?",
         "Does collateral reduce the disclosed maximum?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01197.mcq-explain-choices": 3,
     "MCQ-FAR-01197.mcq-concept": 3,
-    "MCQ-FAR-01197.mcq-steps": 1
+    "MCQ-FAR-01197.mcq-steps": 2
   }
 }

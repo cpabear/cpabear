@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01018.mcq-steps.v1",
+      "id": "MCQ-FAR-01018.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost of goods sold.** $500,000 × 80% = $400,000. The other $100,000 stays in inventory.\n2. **Commissions on Year 2 sales.** $900,000 × 4% = $36,000. The $4,000 on December sales counts, though it is paid in January.\n3. **Check the approach for each cost.** Both are directly linked to sales. Advertising is recognized immediately, so it is left out.\n4. **Add.** $400,000 + $36,000 = $436,000.\n\nThe answer is $436,000. Exam habit: match each cost to the period of the revenue it produced, and never let the payment date decide.",
+      "text": "1. **The test.** Under direct association, a cost tied to particular sales is expensed in the same period as those sales. Ask of each cost whether a Year 2 sale caused it.\n2. **Cost of goods sold.** Kodiak sold 80% of the merchandise: $500,000 × 80% = $400,000. The other $100,000 has produced no sale yet, so it stays in inventory.\n3. **Commissions.** Each sale earns one, so commissions follow the sales: $900,000 × 4% = $36,000. That includes $4,000 on December sales, although Kodiak pays it in January.\n4. **Advertising.** The $15,000 is a Year 2 expense too, but it cannot be traced to particular sales. It is recognized immediately, so it is not part of this amount.\n5. **Total.** $400,000 + $36,000 = **$436,000**.\n\nThe most common slip is to count only the commissions paid in Year 2, 4% × $800,000 = $32,000, which gives $432,000. Expensing all of the merchandise bought gives $536,000.",
       "followups": [
-        "What is Kodiak's ending inventory?",
+        "What is the total of Kodiak's Year 2 expenses listed here?",
         "What if Kodiak had sold 90% of the merchandise?",
         "What entry records the unpaid December commissions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01018.mcq-explain-choices": 3,
     "MCQ-FAR-01018.mcq-concept": 3,
-    "MCQ-FAR-01018.mcq-steps": 1
+    "MCQ-FAR-01018.mcq-steps": 2
   }
 }

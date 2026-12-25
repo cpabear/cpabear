@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00873.mcq-steps.v1",
+      "id": "MCQ-FAR-00873.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Recover current assets.** Current ratio × current liabilities: 2.5 × $200,000 = $500,000.\n2. **Recover quick assets.** Quick ratio × current liabilities: 1.5 × $200,000 = $300,000.\n3. **Find what the quick ratio excludes.** $500,000 - $300,000 = $200,000 of inventory and prepaid expenses.\n4. **Remove the prepaids.** $200,000 - $20,000 = $180,000 of inventory.\n5. **Check.** $300,000 + $180,000 + $20,000 = $500,000, and $500,000 ÷ $200,000 = 2.5.\n\nOn the exam, when a question gives a ratio and asks for a balance, multiply the ratio by its denominator to get the numerator back. Then read the stem's list of assets to see what else sits in the gap.",
+      "text": "1. **Current assets.** The current ratio is current assets divided by current liabilities, so multiply to get the assets back: 2.5 × $200,000 = $500,000.\n2. **Quick assets.** The quick ratio has the same denominator but counts only cash, marketable securities, and receivables: 1.5 × $200,000 = $300,000.\n3. **What the quick ratio leaves out.** The difference is the current assets that are not quick: $500,000 - $300,000 = $200,000. Here that is inventory and prepaid expenses.\n4. **Inventory.** Prepaid expenses will be used up, not turned into cash, so they are part of that difference. Take them out: $200,000 - $20,000 = **$180,000**.\n5. **Check.** $300,000 + $180,000 + $20,000 = $500,000, and $500,000 ÷ $200,000 = 2.5.\n\nThe most common slip is to call the whole difference inventory, which gives $200,000 and forgets the prepaid expenses. Another is to stop at step 2 and report the quick assets, $300,000.",
       "followups": [
         "What is Grizzly's working capital?",
         "What if prepaid expenses were $50,000?",
         "What if the current ratio were 3.0 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00873.mcq-explain-choices": 1,
     "MCQ-FAR-00873.mcq-concept": 1,
-    "MCQ-FAR-00873.mcq-steps": 1
+    "MCQ-FAR-00873.mcq-steps": 2
   }
 }

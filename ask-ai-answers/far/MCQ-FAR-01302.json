@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01302.mcq-steps.v1",
+      "id": "MCQ-FAR-01302.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the current liability.** Income taxes payable for Year 2, after estimated payments: $40,000.\n2. **Check the jurisdiction.** Both deferred balances are federal, and Panda files one federal return, so they are netted.\n3. **Net the deferred balances.** $70,000 - $25,000 = $45,000 deferred tax liability.\n4. **Classify it.** All deferred taxes are noncurrent, so the $45,000 is a noncurrent liability. The amounts reversing in Year 3 do not matter.\n\nThe answer is $40,000 current and $45,000 noncurrent. On the exam, net deferred taxes by component and jurisdiction first, then put the net amount in noncurrent, whatever its timing.",
+      "text": "1. **Current liability.** The $40,000 still owed for Year 2 is payable within a year, so income taxes payable is current.\n2. **Netting test.** Deferred tax assets and liabilities are netted only within the same tax-paying component and tax jurisdiction. Both balances here are federal, and Panda files one federal return, so they are netted.\n3. **Noncurrent liability.** $70,000 - $25,000 = $45,000, a single net deferred tax liability.\n4. **Reversal dates.** The $20,000 and $15,000 that reverse in Year 3 change nothing. All deferred taxes are noncurrent, whatever their timing.\n5. **Answer in the order asked.** Current, then noncurrent: **$40,000; $45,000**.\n\nThe most tempting slip is to split the deferred taxes by when they reverse. That moves $20,000 - $15,000 = $5,000 into current liabilities and gives $45,000; $40,000. Netting the deferred tax asset against the taxes payable gives $15,000; $70,000.",
       "followups": [
         "What if Panda also had a state deferred tax asset?",
-        "Why are the Year 3 reversal amounts ignored?",
+        "What if Panda needed a valuation allowance?",
         "How would Panda present a net deferred tax asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01302.mcq-explain-choices": 3,
     "MCQ-FAR-01302.mcq-concept": 1,
-    "MCQ-FAR-01302.mcq-steps": 1
+    "MCQ-FAR-01302.mcq-steps": 2
   }
 }

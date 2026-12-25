@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01040.mcq-steps.v1",
+      "id": "MCQ-FAR-01040.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the beginning debit balance.** $90,000 + $50,000 = $140,000.\n2. **Remove the prior service cost amortized.** $140,000 - $18,000 = $122,000.\n3. **Remove the net actuarial loss amortized.** $122,000 - $3,000 = $119,000.\n4. **Add the new net actuarial loss.** $119,000 + $12,000 = $131,000.\n5. **Ignore the contribution.** The $70,000 affects plan assets, not AOCI.\n\nThe debit balance is $131,000. On the exam, treat each amortization as an amount leaving AOCI and each new loss as an amount entering it.",
+      "text": "1. **Beginning balance.** The debit balance holds costs that went through OCI earlier and still wait to enter pension expense: $90,000 + $50,000 = $140,000.\n2. **Prior service cost amortized.** Amortization moves part of the cost into pension expense, so it leaves AOCI: $140,000 - $18,000 = $122,000.\n3. **Net actuarial loss amortized.** The same thing happens to part of the loss: $122,000 - $3,000 = $119,000.\n4. **New actuarial loss.** It is not yet in pension expense, so it goes to OCI and adds to the debit balance: $119,000 + $12,000 = **$131,000**.\n5. **Contribution.** The $70,000 stays out. It raises plan assets and lowers cash, which changes the funded status but not AOCI.\n\nThe most common slip is the sign of the new loss. Subtracting it gives $107,000, but a loss is a debit, so it makes a debit balance larger. Leaving out both amortization amounts gives $152,000.",
       "followups": [
         "What pension OCI amount is reported for Year 2?",
         "How does the $21,000 affect Year 2 net income?",
         "What if the new item were a $12,000 actuarial gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01040.mcq-explain-choices": 3,
     "MCQ-FAR-01040.mcq-concept": 1,
-    "MCQ-FAR-01040.mcq-steps": 1
+    "MCQ-FAR-01040.mcq-steps": 2
   }
 }

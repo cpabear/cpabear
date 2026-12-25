@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01294.mcq-steps.v1",
+      "id": "MCQ-FAR-01294.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute taxable income.** Remove the nontaxable interest and the extra tax depreciation: $400,000 - $20,000 - $100,000 = $280,000.\n2. **Compute current tax.** $280,000 × 21% = $58,800.\n3. **Compare with the payments.** $75,000 - $58,800 = $16,200 overpaid.\n4. **Classify it.** Payments above current tax are an income tax receivable.\n5. **Set deferred tax aside.** The $21,000 deferred tax liability ($100,000 × 21%) is part of tax expense but not of the amount due.\n\nThe receivable is $16,200. On the exam, compare estimated payments only with current tax, never with total tax expense.",
+      "text": "1. **Taxable income.** The bond interest is never taxed, and the return deducts $100,000 more depreciation than the books: $400,000 - $20,000 - $100,000 = $280,000.\n2. **Current tax.** This is what Panda owes for Year 1: $280,000 × 21% = $58,800.\n3. **Overpayment.** Estimated payments are made toward current tax, so compare the two: $75,000 - $58,800 = **$16,200** too much paid.\n4. **Classification.** The government owes that amount back to Panda, so it is an asset, an income tax receivable.\n5. **Deferred tax.** The depreciation difference creates a deferred tax liability of $100,000 × 21% = $21,000. It raises total tax expense to $79,800, but it is not owed for Year 1, so it does not touch the receivable.\n\nThe most tempting slip is to compare the payments with the total expense of $79,800. Panda then seems to owe more tax, which leads to $0. Taxing the municipal bond interest gives $12,000.",
       "followups": [
-        "What is Panda's total income tax expense for Year 1?",
-        "How would Panda record the receivable in a journal entry?",
-        "What if tax depreciation were lower than book depreciation?"
+        "What entry records Panda's Year 1 income taxes?",
+        "What if tax depreciation were lower than book depreciation?",
+        "Can the deferred tax liability be netted against the receivable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01294.mcq-explain-choices": 3,
     "MCQ-FAR-01294.mcq-concept": 1,
-    "MCQ-FAR-01294.mcq-steps": 1
+    "MCQ-FAR-01294.mcq-steps": 2
   }
 }

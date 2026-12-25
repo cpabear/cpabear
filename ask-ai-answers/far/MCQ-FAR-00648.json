@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00648.mcq-steps.v1",
+      "id": "MCQ-FAR-00648.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net income attributable to Bear.** $900,000 - $60,000 = $840,000.\n2. **Subtract the preferred dividends.** $840,000 - $40,000 = $800,000 available to common stockholders. Leave the $150,000 of common dividends alone.\n3. **Find the denominator.** Bear's 200,000 common shares, outstanding all year. Polar's 50,000 shares are not Bear's stock.\n4. **Divide.** $800,000 ÷ 200,000 = $4.00.\n\nBear's basic EPS for Year 2 is $4.00.\n\nOn the exam, in a consolidated EPS question, cross out consolidated net income and the subsidiary's share count first. Then compute EPS the usual way from the parent's share of income and the parent's shares.",
+      "text": "1. **Net income attributable to Bear.** EPS is computed for Bear's common stockholders, who have no claim on the noncontrolling interest's share: $900,000 - $60,000 = $840,000.\n2. **Income available to common stockholders.** Preferred stockholders come first, so subtract their dividends: $840,000 - $40,000 = $800,000.\n3. **Common dividends.** The $150,000 stays in. It is paid to the same common stockholders whose earnings are being measured, so it does not reduce those earnings.\n4. **Shares.** Use Bear's 200,000 common shares, outstanding all year. Polar's 50,000 shares are not Bear's stock, so they stay out of the denominator.\n5. **Basic EPS.** $800,000 ÷ 200,000 = **$4.00**.\n\nThe most common slip is to start from consolidated net income, which still includes the noncontrolling interest's $60,000 and gives $4.30. Forgetting the preferred dividends gives $4.20, and subtracting the common dividends as well gives $3.25.",
       "followups": [
-        "What would EPS be if there were no noncontrolling interest?",
+        "What if Bear had not declared the preferred dividends?",
         "How does the income statement show the noncontrolling interest's share?",
-        "Why aren't common dividends subtracted in the numerator?"
+        "What if Bear issued more common shares during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00648.mcq-explain-choices": 1,
     "MCQ-FAR-00648.mcq-concept": 3,
-    "MCQ-FAR-00648.mcq-steps": 1
+    "MCQ-FAR-00648.mcq-steps": 2
   }
 }

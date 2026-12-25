@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01323.mcq-steps.v1",
+      "id": "MCQ-FAR-01323.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each cost.** Ask whether it pays for completing the deal or for issuing the securities.\n2. **Finder's fee, $30,000.** Completing the deal: expense.\n3. **Legal and accounting fees, $45,000.** Completing the deal: expense.\n4. **Due diligence, $25,000.** Completing the deal: expense.\n5. **Registration and issue costs, $20,000.** Issuing the shares: a reduction of additional paid-in capital, not an expense.\n6. **Total the expenses.** $30,000 + $45,000 + $25,000 = $100,000.\n\nYear 1 expense is $100,000. On the exam, split the costs into two piles, doing the deal and issuing the payment, and expense only the first.",
+      "text": "1. **The test.** Costs of completing an acquisition buy services, not a part of Polar, so they are expensed as incurred. The one exception is the cost of issuing the securities used to pay.\n2. **Finder's fee.** The $30,000 went to a third party, not to Polar's owners for their shares: expense.\n3. **Legal and accounting fees.** The $45,000 paid for help in completing the deal: expense.\n4. **Due diligence.** The $25,000 paid for examining Polar before buying it: expense.\n5. **Registration and issue costs.** The $20,000 is a cost of raising capital, so it reduces additional paid-in capital instead of income.\n6. **Total expense.** $30,000 + $45,000 + $25,000 = **$100,000**.\n7. **Shares.** Their $1,600,000 fair value is the consideration, not an expense.\n\nThe most common slip is to expense every cost on the list, which gives $120,000. Treating the finder's fee as part of the price gives $70,000.",
       "followups": [
-        "What amount goes into the investment account here?",
+        "What entry records the $20,000 of issue costs?",
         "What if Bear issued bonds instead of shares?",
-        "Would any of these costs change goodwill?"
+        "When is a cost expensed if the deal closes next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01323.mcq-explain-choices": 3,
     "MCQ-FAR-01323.mcq-concept": 1,
-    "MCQ-FAR-01323.mcq-steps": 1
+    "MCQ-FAR-01323.mcq-steps": 2
   }
 }

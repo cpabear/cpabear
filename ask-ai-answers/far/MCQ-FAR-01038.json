@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01038.mcq-steps.v1",
+      "id": "MCQ-FAR-01038.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute consolidated comprehensive income.** $700,000 + $15,000 = $715,000.\n2. **Find Kodiak's own results.** Net income of $150,000 and OCI of ($20,000), the loss on its AFS securities.\n3. **Compute the NCI's share.** 40% × ($150,000 - $20,000) = $52,000.\n4. **Subtract to get Polar's share.** $715,000 - $52,000 = $663,000.\n5. **Check by component.** Polar's net income is $700,000 - $60,000 = $640,000, and its OCI is $35,000 - $12,000 = $23,000; $640,000 + $23,000 = $663,000.\n6. **Ignore the dividends.** They are distributions to owners.\n\nComprehensive income attributable to Polar is $663,000. On the exam, apply the NCI percentage only to the subsidiary's own amounts.",
+      "text": "1. **Consolidated comprehensive income.** $700,000 + $15,000 = $715,000.\n2. **Kodiak's comprehensive income.** The noncontrolling interest (NCI) owns part of Kodiak only, so separate Kodiak's results: $150,000 - $20,000 = $130,000. Polar's own $35,000 gain is not shared.\n3. **NCI's share.** The other owners hold 40%, and they share in OCI as well as net income: 40% × $130,000 = $52,000.\n4. **Polar's share.** $715,000 - $52,000 = **$663,000**.\n5. **Check by component.** Polar's net income is $700,000 - $60,000 = $640,000, and its OCI is $35,000 - $12,000 = $23,000. Together, $640,000 + $23,000 = $663,000.\n6. **Dividends.** The $30,000 stays out, because dividends distribute income to owners and do not reduce it.\n\nThe most common slip is to give the NCI only its $60,000 of net income, so that Polar absorbs all of Kodiak's OCI loss. That gives $655,000. Giving the NCI 40% of all consolidated OCI gives $649,000.",
       "followups": [
         "What is the NCI's share of OCI alone?",
         "How would 75% ownership change the answer?",
         "Where does Polar's $23,000 of OCI accumulate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01038.mcq-explain-choices": 3,
     "MCQ-FAR-01038.mcq-concept": 1,
-    "MCQ-FAR-01038.mcq-steps": 1
+    "MCQ-FAR-01038.mcq-steps": 2
   }
 }

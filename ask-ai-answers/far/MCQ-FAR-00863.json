@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00863.mcq-steps.v1",
+      "id": "MCQ-FAR-00863.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income.** $300,000.\n2. **Add back interest and taxes to reach EBIT.** $300,000 + $50,000 + $90,000 = $440,000.\n3. **Add back depreciation and amortization.** $70,000 + $30,000 = $100,000, so EBITDA is $440,000 + $100,000 = $540,000.\n4. **Skip the dividends.** The $40,000 of dividends paid never reduced net income, so there is nothing to add back.\n\nOn the exam, go through the letters of the name one at a time, interest, taxes, depreciation, amortization, and match a line from the question to each. Anything left over, such as dividends, is a distractor.",
+      "text": "1. **Starting point.** Net income, $300,000, is what is left after all four items in the name have been deducted. EBITDA puts each one back.\n2. **Interest and taxes.** Interest depends on how the company is financed and taxes on the tax law, not on how well the business runs. Adding them back gives EBIT: $300,000 + $50,000 + $90,000 = $440,000.\n3. **Depreciation and amortization.** Both spread the cost of past purchases and use no cash this year: $440,000 + $70,000 + $30,000 = **$540,000**.\n4. **Dividends.** The $40,000 stays out. Dividends distribute earnings to owners and were never deducted in reaching net income, so there is nothing to put back.\n\nThe most common slip is to stop at EBIT and report $440,000. Another is to miss one of the four letters: leaving out the amortization of intangible assets gives $510,000, and leaving out income tax expense gives $450,000.",
       "followups": [
         "What would Grizzly's times interest earned be?",
         "What if amortization were $60,000 instead?",
-        "Why are dividends never added back to net income?"
+        "Why do lenders look at EBITDA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00863.mcq-explain-choices": 1,
     "MCQ-FAR-00863.mcq-concept": 1,
-    "MCQ-FAR-00863.mcq-steps": 1
+    "MCQ-FAR-00863.mcq-steps": 2
   }
 }

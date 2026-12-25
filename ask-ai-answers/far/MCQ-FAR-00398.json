@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00398.mcq-steps.v1",
+      "id": "MCQ-FAR-00398.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the expected claims on Year 2 sales.** 6,000 scooters × 5% = 300 claims.\n2. **Cost them.** 300 × $120 = $36,000, accrued as warranty expense and added to the liability in Year 2.\n3. **Start from the beginning balance.** $40,000 at January 1, Year 2.\n4. **Add the accrual.** $40,000 + $36,000 = $76,000.\n5. **Subtract claims paid.** $76,000 - $45,000 = $31,000.\n\nThe answer is $31,000. The $900 selling price is not used.\n\nOn the exam, set up a liability rollforward (beginning balance, plus accrual, minus claims paid, equals ending balance) whenever a warranty question gives a beginning balance.",
+      "text": "1. **Expected claims on Year 2 sales.** An assurance-type warranty is accrued when the goods are sold, not when they are repaired, so estimate all claims on this year's sales: 6,000 × 5% = 300 claims.\n2. **Accrual for the year.** 300 × $120 = $36,000. It is warranty expense and an addition to the liability.\n3. **Beginning balance plus accrual.** The $40,000 is still owed on earlier sales, so it carries forward: $40,000 + $36,000 = $76,000.\n4. **Ending liability.** Claims paid settle the liability, whichever year's scooters they repaired, and add no new expense: $76,000 - $45,000 = **$31,000**.\n5. **Selling price.** The $900 stays out, because the accrual depends on the number of claims and their cost.\n\nThe most common slip is to stop at the year's accrual and report $36,000, which leaves out both the opening balance and the payments. Forgetting to subtract the claims paid gives $76,000.",
       "followups": [
-        "How much warranty expense does Grizzly report for Year 2?",
+        "What if the coverage were a service-type warranty?",
         "What if 6% of scooters needed repairs?",
         "What journal entry records the claims paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00398.mcq-explain-choices": 1,
     "MCQ-FAR-00398.mcq-concept": 3,
-    "MCQ-FAR-00398.mcq-steps": 1
+    "MCQ-FAR-00398.mcq-steps": 2
   }
 }

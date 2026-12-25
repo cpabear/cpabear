@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00406.mcq-steps.v1",
+      "id": "MCQ-FAR-00406.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gross sales.** 50,000 × $60 = $3,000,000.\n2. **Rebates expected.** 50,000 × 30% = 15,000.\n3. **Amount of rebates expected.** 15,000 × $12 = $180,000.\n4. **Net sales revenue.** $3,000,000 - $180,000 = $2,820,000.\n5. **Split the expected rebates.** Paid: 9,000 × $12 = $108,000. Still expected: $180,000 - $108,000 = $72,000, a refund liability at December 31, Year 1.\n\nThe answer is $2,820,000. The 9,000 rebates paid affect the refund liability, not revenue.\n\nOn the exam, when an offer gives cash back, reduce revenue; when it gives goods, look for premium expense.",
+      "text": "1. **Gross sales.** 50,000 × $60 = $3,000,000.\n2. **Rebates expected.** A cash rebate gives back part of the price, so the price is variable consideration. Bear estimates at the sale how many buyers will claim: 50,000 × 30% = 15,000 rebates.\n3. **Reduction of revenue.** 15,000 × $12 = $180,000.\n4. **Net sales revenue.** $3,000,000 - $180,000 = **$2,820,000**.\n5. **Rebates paid.** The 9,000 rebates paid, 9,000 × $12 = $108,000, change no revenue. They settle part of the refund liability and leave $180,000 - $108,000 = $72,000 for the 6,000 still expected.\n\nThe most common slip is to deduct only the rebates paid, which gives $2,892,000. That waits for the cash, although Bear already expects the rest when it makes the sale. Another is to treat the rebates as an expense and report the full $3,000,000 as revenue.",
       "followups": [
-        "What is the refund liability at year-end?",
+        "What entry records a rebate when Bear pays it?",
         "What if 40% of buyers were expected to claim?",
-        "Would revenue change if no rebates were paid until Year 2?"
+        "What if Bear changes its estimate in Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00406.mcq-explain-choices": 1,
     "MCQ-FAR-00406.mcq-concept": 3,
-    "MCQ-FAR-00406.mcq-steps": 1
+    "MCQ-FAR-00406.mcq-steps": 2
   }
 }

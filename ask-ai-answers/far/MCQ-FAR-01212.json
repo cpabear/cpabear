@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01212.mcq-steps.v1",
+      "id": "MCQ-FAR-01212.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute gross sales.** 30,000 × $80 = $2,400,000.\n2. **Deduct rebates expected on Year 2 sales.** 30,000 × 20% = 6,000 rebates × $10 = $60,000.\n3. **Find the change for Year 1 sales.** Original estimate 25,000 × 20% = 5,000; new estimate 5,800; increase 800 × $10 = $8,000.\n4. **Deduct the change in Year 2.** A revised estimate adjusts revenue in the period of the change.\n5. **Compute net revenue.** $2,400,000 - $60,000 - $8,000 = $2,332,000.\n6. **Leave payments out.** The 5,000 rebates paid reduce the refund liability, not revenue.\n\nThe answer is $2,332,000. On the exam, deduct rebates expected, never rebates paid.",
+      "text": "1. **Gross sales for Year 2.** 30,000 × $80 = $2,400,000.\n2. **Rebates expected on Year 2 sales.** They refund part of the price, so they reduce revenue at the sale: 30,000 × 20% = 6,000 rebates, and 6,000 × $10 = $60,000.\n3. **Revised estimate for Year 1 sales.** Polar first expected 25,000 × 20% = 5,000 rebates and now expects 5,800. The increase is 800 × $10 = $8,000.\n4. **Where the increase goes.** It comes from new claims data, not an error, so it reduces revenue in Year 2, the period of the change. Year 1 is not restated.\n5. **Net sales revenue.** $2,400,000 - $60,000 - $8,000 = **$2,332,000**.\n6. **Rebates paid.** Payments reduce the refund liability, not revenue, so they stay out.\n\nThe most common slip is to forget the update for Year 1 sales, which gives $2,340,000. Deducting the 5,000 rebates paid in Year 2 instead of those expected gives $2,350,000.",
       "followups": [
         "What refund liability remains at December 31, Year 2?",
         "What if the Year 1 estimate had dropped instead?",
         "How would Year 1 revenue have been reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01212.mcq-explain-choices": 3,
     "MCQ-FAR-01212.mcq-concept": 1,
-    "MCQ-FAR-01212.mcq-steps": 1
+    "MCQ-FAR-01212.mcq-steps": 2
   }
 }

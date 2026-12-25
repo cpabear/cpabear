@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01108.mcq-steps.v1",
+      "id": "MCQ-FAR-01108.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Maturity value.** $60,000 × 12% × 6/12 = $3,600 of interest, so $60,000 + $3,600 = $63,600.\n2. **Bank discount.** August 1 to October 1 is two months, so four months remain: $63,600 × 9% × 4/12 = $1,908.\n3. **Proceeds.** $63,600 - $1,908 = $61,692.\n4. **Carrying amount.** Face plus two months of accrued interest: $60,000 + $60,000 × 12% × 2/12 = $61,200.\n5. **Gain or loss.** $61,692 - $61,200 = $492 gain.\n6. **Answer.** A $492 gain.\n\nExam habit: always compare proceeds with face plus accrued interest, and base the bank's discount on the maturity value for the time remaining.",
+      "text": "1. **Maturity value.** This is what the bank will collect, face plus six months of interest: $60,000 × 12% × 6/12 = $3,600, so $60,000 + $3,600 = $63,600.\n2. **Bank discount.** The bank charges its rate on the maturity value for the four months it must wait: $63,600 × 9% × 4/12 = $1,908.\n3. **Proceeds.** $63,600 - $1,908 = $61,692.\n4. **Carrying amount given up.** Bear has accrued two months of interest, $60,000 × 12% × 2/12 = $1,200, and that receivable leaves the books with the note: $60,000 + $1,200 = $61,200.\n5. **Gain.** The transfer is a sale, so the difference is recognized now: $61,692 - $61,200 = **$492 gain**. A gain makes sense, because the bank's 9% is lower than the note's 12%.\n\nThe most common slip is to compare the proceeds with the face amount alone, which gives a $1,692 gain. Discounting the face amount instead of the maturity value gives a $600 gain.",
       "followups": [
-        "What if Bear had not accrued the interest first?",
+        "What entry records the transfer?",
         "How would a $300 recourse liability change the answer?",
         "What if the bank rate were 18%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01108.mcq-explain-choices": 3,
     "MCQ-FAR-01108.mcq-concept": 1,
-    "MCQ-FAR-01108.mcq-steps": 1
+    "MCQ-FAR-01108.mcq-steps": 2
   }
 }

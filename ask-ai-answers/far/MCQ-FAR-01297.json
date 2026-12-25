@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01297.mcq-steps.v1",
+      "id": "MCQ-FAR-01297.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Roll the liability forward.** $40,000 + $90,000 of expense - $60,000 paid = $70,000.\n2. **Measure the year-end asset.** $70,000 × 21% = $14,700.\n3. **Find the beginning asset.** Given: $8,400 ($40,000 × 21%).\n4. **Take the change.** $14,700 - $8,400 = $6,300 increase.\n5. **Name it.** An increase in a deferred tax asset is a deferred tax benefit, which reduces income tax expense.\n\nThe deferred tax benefit is $6,300. On the exam, roll the balance forward first, then compare the year-end amount with the beginning one.",
+      "text": "1. **Year-end warranty liability.** The deferred tax asset rests on costs in the books but not yet deducted, which is the liability's balance. Expense raises it and payments lower it: $40,000 + $90,000 - $60,000 = $70,000.\n2. **Year-end deferred tax asset.** Polar will deduct that $70,000 when it pays the claims: $70,000 × 21% = $14,700.\n3. **Beginning deferred tax asset.** Given: $8,400, or $40,000 × 21%.\n4. **Deferred tax benefit.** Income tax expense takes the change in the asset, not its balance: $14,700 - $8,400 = **$6,300**. The asset grew, so the change is a benefit that reduces expense.\n5. **Check.** The liability grew by $90,000 - $60,000 = $30,000, and $30,000 × 21% = $6,300.\n6. **Taxable income.** The $500,000 stays out, because it affects only current tax.\n\nThe most common slip is to report the whole year-end asset, $14,700, although $8,400 of it was recorded earlier. Another is to apply the rate to the expense alone, which ignores the payments and gives $18,900.",
       "followups": [
         "What is Polar's current tax expense for Year 2?",
         "How does the asset reverse as warranty costs are paid?",
         "What if the enacted rate for later years were 25%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01297.mcq-explain-choices": 3,
     "MCQ-FAR-01297.mcq-concept": 1,
-    "MCQ-FAR-01297.mcq-steps": 1
+    "MCQ-FAR-01297.mcq-steps": 2
   }
 }

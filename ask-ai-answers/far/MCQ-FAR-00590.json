@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00590.mcq-steps.v1",
+      "id": "MCQ-FAR-00590.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute taxable income.** $1,000,000 - $60,000 (tax-free interest) + $10,000 (nondeductible fines) - $80,000 (extra tax depreciation) = $870,000.\n2. **Compute current tax.** $870,000 × 21% = $182,700.\n3. **Compute deferred tax.** The extra tax depreciation will be taxed later: $80,000 × 21% = $16,800 of deferred tax expense.\n4. **Total the expense.** $182,700 + $16,800 = $199,500.\n5. **Divide by pretax financial income.** $199,500 ÷ $1,000,000 = 19.95%.\n\nA faster route on the exam: with one rate for all years, apply it to book income adjusted for permanent differences only. ($1,000,000 - $60,000 + $10,000) × 21% = $199,500, which gives 19.95% without touching the temporary difference.",
+      "text": "1. **Taxable income.** The municipal bond interest is never taxed, the fines are never deductible, and the return takes $80,000 more depreciation: $1,000,000 - $60,000 + $10,000 - $80,000 = $870,000.\n2. **Current tax.** This is the tax owed for Year 1: $870,000 × 21% = $182,700.\n3. **Deferred tax.** The extra depreciation only postpones tax, so the tax on it is still a Year 1 expense: $80,000 × 21% = $16,800.\n4. **Total tax expense.** The effective rate uses both parts: $182,700 + $16,800 = $199,500.\n5. **Effective rate.** Divide by pretax financial income: $199,500 ÷ $1,000,000 = **19.95%**.\n6. **Shortcut.** The $80,000 lowers current tax and raises deferred tax by the same amount, so it drops out. Only the permanent differences move the rate: ($1,000,000 - $60,000 + $10,000) × 21% = $199,500.\n\nThe usual slip is to stop at current tax, which gives 18.27%. Another is to treat the fines as deductible, which gives 19.74%.",
       "followups": [
         "What if the fines had been $30,000?",
-        "What would Grizzly's income taxes payable be?",
+        "How would the rate reconciliation show these differences?",
         "What if tax depreciation were $80,000 less than book?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00590.mcq-explain-choices": 1,
     "MCQ-FAR-00590.mcq-concept": 3,
-    "MCQ-FAR-00590.mcq-steps": 1
+    "MCQ-FAR-00590.mcq-steps": 2
   }
 }

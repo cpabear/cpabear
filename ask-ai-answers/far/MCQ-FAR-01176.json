@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01176.mcq-steps.v1",
+      "id": "MCQ-FAR-01176.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute employee FICA.** $150,000 × 7.65% = $11,475.\n2. **Add up the withholdings.** $22,000 + $6,000 + $4,500 + $11,475 = $43,975.\n3. **Subtract them from gross pay.** $150,000 - $43,975 = $106,025.\n4. **Leave out the employer's taxes.** Matching FICA ($11,475), FUTA ($150,000 × 0.6% = $900), and SUTA ($150,000 × 2.0% = $3,000) are Grizzly's own cost and do not reduce pay.\n\nNet pay is $106,025. Exam habit: sort every payroll item into \"comes out of the employee's pay\" or \"employer pays on top\" before computing anything.",
+      "text": "1. **Employee FICA.** No employee has reached a wage base, so all of the pay is subject to it: $150,000 × 7.65% = $11,475.\n2. **Total withheld.** Add everything Grizzly takes out of employees' pay, whether it is a tax or not: $22,000 + $6,000 + $4,500 + $11,475 = $43,975. The insurance premiums count, because Grizzly passes them on to the insurer instead of paying them to employees.\n3. **Net pay.** $150,000 - $43,975 = **$106,025**.\n4. **Employer's taxes.** Matching FICA of $11,475, FUTA of $150,000 × 0.6% = $900, and SUTA of $150,000 × 2.0% = $3,000 stay out. Grizzly pays them on top of wages, as its own expense, so they never touch an employee's check.\n\nThe most common slip is to subtract Grizzly's matching FICA as well, which gives $94,550. Another is to leave out the insurance premiums because they are not a tax, which gives $110,525. Leaving out the employee FICA gives $117,500.",
       "followups": [
         "What is the total cost of this payroll to Grizzly?",
         "How much does Grizzly owe the government after paying wages?",
-        "Where do the withheld health insurance premiums go?"
+        "What entry records Grizzly's own payroll taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01176.mcq-explain-choices": 3,
     "MCQ-FAR-01176.mcq-concept": 1,
-    "MCQ-FAR-01176.mcq-steps": 1
+    "MCQ-FAR-01176.mcq-steps": 2
   }
 }

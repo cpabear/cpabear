@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00631.mcq-steps.v1",
+      "id": "MCQ-FAR-00631.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with Bear's own liabilities.** At their carrying amount: $1,100,000.\n2. **Add Polar's accounts payable.** $150,000.\n3. **Add Polar's bonds at fair value.** Market rates have risen, so the bonds are worth $380,000, not their $400,000 carrying amount.\n4. **Include all of Polar's liabilities.** Bear owns 75%, but consolidation includes 100%.\n5. **Total.** $1,100,000 + $150,000 + $380,000 = $1,630,000.\n6. **Leave the noncontrolling interest out.** The $210,000 is equity, not a liability.\n\nOn the exam, remember the direction: when market rates rise, a fixed-rate bond's fair value falls below its carrying amount, and when they fall, it rises above.",
+      "text": "1. **Bear's own liabilities.** These stay at their carrying amount, $1,100,000. The acquisition remeasures only the company that was acquired.\n2. **Polar's accounts payable.** Add all $150,000. Bear controls Polar, so consolidation brings in 100% of its liabilities, although Bear owns 75%.\n3. **Polar's bonds.** Liabilities assumed are measured at acquisition-date fair value. Market rates have risen since the bonds were issued, so their fixed payments are worth less today: use $380,000, not $400,000.\n4. **Total liabilities.** $1,100,000 + $150,000 + $380,000 = **$1,630,000**.\n5. **Noncontrolling interest.** The $210,000 is the ownership stake of Polar's other shareholders, not a debt, so it belongs in equity.\n6. **Price.** The $660,000 was paid in cash, so it adds no liability.\n\nThe most common slip is to carry the bonds at $400,000, which gives $1,650,000. Taking only 75% of Polar's liabilities gives $1,497,500, and counting the noncontrolling interest as a liability gives $1,840,000.",
       "followups": [
         "How does the bond discount affect goodwill here?",
-        "What elimination entry line records the bond discount?",
-        "How is consolidated equity affected by the noncontrolling interest?"
+        "What if market rates had fallen instead?",
+        "What elimination entry line records the bond discount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00631.mcq-explain-choices": 1,
     "MCQ-FAR-00631.mcq-concept": 1,
-    "MCQ-FAR-00631.mcq-steps": 1
+    "MCQ-FAR-00631.mcq-steps": 2
   }
 }

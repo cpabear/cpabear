@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01299.mcq-steps.v1",
+      "id": "MCQ-FAR-01299.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the differences affected.** $100,000 + $40,000 = $140,000.\n2. **Measure the old balance.** $140,000 × 25% = $35,000.\n3. **Measure the new balance.** Both differences reverse in Year 3 or later, at 20%: $140,000 × 20% = $28,000.\n4. **Take the change.** $35,000 - $28,000 = $7,000 decrease in the liability.\n5. **Report it.** The whole effect goes to income tax expense from continuing operations in Year 2, the period of enactment, including the part on the securities.\n\nThe benefit is $7,000. On the exam, remeasure every deferred balance in the year the law is enacted, and send the whole effect to continuing operations.",
+      "text": "1. **Timing.** Deferred taxes are measured at the rates enacted for the years the differences will reverse. The law was enacted in June, Year 2, so the balances change in Year 2, without waiting for the reversals.\n2. **Differences affected.** Both reverse in Year 3 or later, so the new rate applies to both: $100,000 + $40,000 = $140,000.\n3. **Old liability.** $140,000 × 25% = $35,000.\n4. **New liability.** $140,000 × 20% = $28,000.\n5. **Benefit.** Panda will owe less tax, so the liability and income tax expense both fall: $35,000 - $28,000 = **$7,000**.\n6. **Where it goes.** All of it goes to continuing operations, including the $40,000 × 5% = $2,000 on the securities. The deferred tax on them was first recorded in OCI, but the effect of a rate change is not traced back there.\n\nThe most tempting slip is to send that $2,000 to OCI, which leaves $5,000. Waiting until the differences reverse gives $0.",
       "followups": [
-        "What deferred tax liability does Panda report after the change?",
+        "What entry records the effect of the rate change?",
         "What if the new rate applied only from Year 4?",
         "How does a rate change appear in the rate reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01299.mcq-explain-choices": 3,
     "MCQ-FAR-01299.mcq-concept": 1,
-    "MCQ-FAR-01299.mcq-steps": 1
+    "MCQ-FAR-01299.mcq-steps": 2
   }
 }

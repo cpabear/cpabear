@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01453.mcq-steps.v1",
+      "id": "MCQ-FAR-01453.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the monthly amount.** $48,000 ÷ 24 months = $2,000 a month.\n2. **Count the months earned in Year 1.** March 1 to December 31 is ten months.\n3. **Compute the revenue earned.** $2,000 × 10 = $20,000. Debit unearned revenue and credit subscription revenue for $20,000.\n4. **Compute what is left.** $48,000 - $20,000 = $28,000, which is also $2,000 × 14 months still owed.\n5. **Set aside the renewal.** The $45,000 renewal price affects nothing until the customer renews.\n\nUnearned revenue is $28,000. On the exam, check the answer both ways: the months earned plus the months remaining must equal the full term.",
+      "text": "1. **Monthly revenue.** Cub provides the service evenly over the term, so it earns the same amount each month: $48,000 ÷ 24 = $2,000.\n2. **Months earned in Year 1.** The subscription began on March 1, so March counts. March through December is ten months.\n3. **Revenue earned.** $2,000 × 10 = $20,000. Cub credited the whole receipt to unearned revenue, so the year-end entry moves this amount to subscription revenue.\n4. **Unearned revenue.** What remains is the service Cub still owes: $48,000 - $20,000 = **$28,000**.\n5. **Check.** Fourteen of the 24 months are left, and 14 × $2,000 = $28,000.\n6. **Renewal price.** The $45,000 stays out. The customer has not renewed, so Cub owes nothing for that period.\n\nThe most common slip is to report $20,000, the revenue earned, when the question asks for the liability that is left. Another is to start counting in April, which finds only nine months earned and gives $30,000.",
       "followups": [
         "How much of the $48,000 will Cub earn in Year 2?",
-        "What if the subscription had started on April 1?",
-        "Would the entry differ for a one-year subscription?"
+        "What if Cub had credited the receipt to revenue?",
+        "How much of the liability is current at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01453.mcq-explain-choices": 1,
     "MCQ-FAR-01453.mcq-concept": 1,
-    "MCQ-FAR-01453.mcq-steps": 1
+    "MCQ-FAR-01453.mcq-steps": 2
   }
 }

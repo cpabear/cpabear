@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00630.mcq-steps.v1",
+      "id": "MCQ-FAR-00630.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the identifiable net assets at fair value.** Identifiable assets of $1,050,000 less liabilities of $250,000 = $800,000. Leave out Polar's $70,000 of old goodwill, which is not identifiable.\n2. **Find the consideration.** $1,000,000 in cash. The $30,000 of fees is expensed, not added. Bear owns 100%, so there is no noncontrolling interest.\n3. **Compute goodwill.** $1,000,000 - $800,000 = $200,000.\n\nOn the exam, strike out three things that never enter the goodwill formula: the acquiree's carrying amounts, the acquiree's own goodwill, and acquisition-related costs.",
+      "text": "1. **Identifiable assets.** Bear records what it acquired at acquisition-date fair value, so use $1,050,000, not the $900,000 carrying amount.\n2. **Polar's old goodwill.** The $70,000 stays out. It arises from no contract and cannot be sold apart from Polar's business, so it is not identifiable. Whatever value it still has is part of the new goodwill.\n3. **Identifiable net assets.** $1,050,000 - $250,000 of liabilities = $800,000.\n4. **Consideration.** Bear paid Polar's owners $1,000,000. The $30,000 of fees went to lawyers and advisers, so it is expensed. Bear bought 100%, so there is no noncontrolling interest to add.\n5. **Goodwill.** $1,000,000 - $800,000 = **$200,000**.\n\nThe most common slip is to carry over Polar's old goodwill beside the new amount. That counts the same value twice and gives $270,000. Adding the fees to the price gives $230,000, and using the carrying amount of the assets gives $350,000.",
       "followups": [
         "What if Polar's liabilities had a fair value of $300,000?",
-        "How does Bear record the $30,000 of fees?",
+        "What if Polar had an unrecorded patent worth $60,000?",
         "Why is goodwill measured as a residual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00630.mcq-explain-choices": 1,
     "MCQ-FAR-00630.mcq-concept": 3,
-    "MCQ-FAR-00630.mcq-steps": 1
+    "MCQ-FAR-00630.mcq-steps": 2
   }
 }

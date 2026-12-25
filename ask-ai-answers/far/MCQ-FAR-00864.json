@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00864.mcq-steps.v1",
+      "id": "MCQ-FAR-00864.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute EBITDA.** $220,000 + $60,000 + $70,000 + $50,000 = $400,000.\n2. **Pick out the interest-bearing debt.** The current portion of the notes, $100,000, plus the long-term notes, $700,000, is $800,000. Accounts payable and accrued liabilities are operating liabilities, so they stay out.\n3. **Divide.** $800,000 ÷ $400,000 = 2.00.\n4. **Compare with the covenant.** 2.00 is below the 3.0 limit, so Kodiak complies.\n\nOn the exam, read the agreement's definitions first: when the question says what counts as debt, that definition controls. Watch for the current portion of long-term debt, which sits among current liabilities but is still a borrowing.",
+      "text": "1. **EBITDA.** Start with net income and add back taxes, interest, and depreciation and amortization, to get earnings before financing, taxes, and noncash charges: $220,000 + $60,000 + $70,000 + $50,000 = $400,000.\n2. **What counts as debt.** The loan agreement decides: interest-bearing borrowings. Both parts of the notes payable qualify. The current portion sits among the current liabilities, but it is still borrowed money.\n3. **Total debt.** $100,000 + $700,000 = $800,000.\n4. **What stays out.** Accounts payable ($180,000) and accrued liabilities ($80,000) come from running the business and bear no interest.\n5. **Debt-to-EBITDA.** $800,000 ÷ $400,000 = **2.00**. That is below the 3.0 limit, so Kodiak meets the covenant.\n\nThe most common slip is to use only the $700,000 of long-term notes and drop the current portion, which gives 1.75. Using all $1,060,000 of liabilities gives 2.65, and dividing by EBIT instead of EBITDA gives 2.29.",
       "followups": [
         "How far could EBITDA fall before Kodiak breaks the covenant?",
         "What would Kodiak's times interest earned ratio be?",
         "Why is debt measured at year-end but EBITDA for the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00864.mcq-explain-choices": 1,
     "MCQ-FAR-00864.mcq-concept": 3,
-    "MCQ-FAR-00864.mcq-steps": 1
+    "MCQ-FAR-00864.mcq-steps": 2
   }
 }

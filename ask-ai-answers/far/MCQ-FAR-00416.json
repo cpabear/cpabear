@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00416.mcq-steps.v1",
+      "id": "MCQ-FAR-00416.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gross sales.** 100,000 × $4 = $400,000.\n2. **Expected rebates.** 100,000 × 20% = 20,000, at $1 each: $20,000.\n3. **Net sales revenue.** $400,000 - $20,000 = $380,000. The 12,000 rebates paid only reduce the refund liability, leaving $8,000.\n4. **Expected box tops.** 100,000 × 50% = 50,000.\n5. **Expected bowls.** 50,000 ÷ 5 = 10,000.\n6. **Premium expense.** 10,000 × $2 = $20,000.\n7. **Answer in the order asked.** Revenue, then premium expense: $380,000; $20,000.\n\nOn the exam, ask what the customer gets back. Cash reduces revenue; goods create an expense.",
+      "text": "1. **Gross sales.** 100,000 × $4 = $400,000.\n2. **Expected rebates.** Cash back refunds part of the price, so every rebate Panda expects to pay reduces revenue: 100,000 × 20% = 20,000 rebates, or $20,000 at $1 each.\n3. **Net sales revenue.** $400,000 - $20,000 = $380,000. The 12,000 rebates already paid only reduce the refund liability, which stands at $8,000.\n4. **Bowls expected.** The bowls are goods, so their cost is an expense accrued in the period of sale. Panda expects 100,000 × 50% = 50,000 box tops, and five earn one bowl: 50,000 ÷ 5 = 10,000 bowls.\n5. **Premium expense.** 10,000 × $2 = $20,000.\n6. **Answer in the order asked.** Revenue, then expense: **$380,000; $20,000**.\n\nThe most common slip is to forget that a bowl takes five box tops. Charging $2 for each of the 50,000 returned gives $100,000 of premium expense. Deducting only the rebates paid gives revenue of $388,000.",
       "followups": [
-        "What is Panda's refund liability at December 31?",
+        "How is the premium liability measured at year-end?",
         "What if 30% of buyers were expected to claim rebates?",
-        "How is the premium liability measured at year-end?"
+        "What if customers also paid $1 for each bowl?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00416.mcq-explain-choices": 1,
     "MCQ-FAR-00416.mcq-concept": 3,
-    "MCQ-FAR-00416.mcq-steps": 1
+    "MCQ-FAR-00416.mcq-steps": 2
   }
 }

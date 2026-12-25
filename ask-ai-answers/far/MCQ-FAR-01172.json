@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01172.mcq-steps.v1",
+      "id": "MCQ-FAR-01172.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the next installment due within 12 months.** June 30, Year 2: $60,000.\n2. **Split it into interest and principal.** Interest for the year: $500,000 × 6% = $30,000. Principal: $60,000 - $30,000 = $30,000.\n3. **Take the principal as the current portion.** $30,000.\n4. **Classify the rest of the principal.** $500,000 - $30,000 = $470,000 is long-term.\n5. **Report accrued interest separately.** July 1 to December 31: $500,000 × 6% × 6/12 = $15,000 of interest payable.\n\nThe current portion is $30,000. On the exam, when installments include interest, strip out the interest before calling anything the current portion of debt.",
+      "text": "1. **Next installment.** The current portion is the principal due within a year of December 31, Year 1. One payment falls in that time, $60,000 on June 30, Year 2.\n2. **Interest in the installment.** The balance has been $500,000 since the last payment, so a full year of interest comes first: $500,000 × 6% = $30,000.\n3. **Current portion.** Only the rest reduces principal: $60,000 - $30,000 = **$30,000**.\n4. **Noncurrent portion.** $500,000 - $30,000 = $470,000 stays in long-term debt.\n5. **Accrued interest.** July through December has already built up $500,000 × 6% × 6/12 = $15,000. It is a current liability too, but it is reported as interest payable.\n6. **Warehouse.** The $900,000 stays out, because collateral does not change when the debt is due.\n\nThe most common slip is to report the whole $60,000 installment, although half of it is interest. Adding the $15,000 of accrued interest to the current portion gives $45,000.",
       "followups": [
         "What is the principal portion of the Year 3 installment?",
-        "Where is the $15,000 of accrued interest reported?",
+        "What entry records the June 30, Year 2, payment?",
         "What if the next installment were due in 13 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01172.mcq-explain-choices": 3,
     "MCQ-FAR-01172.mcq-concept": 3,
-    "MCQ-FAR-01172.mcq-steps": 1
+    "MCQ-FAR-01172.mcq-steps": 2
   }
 }

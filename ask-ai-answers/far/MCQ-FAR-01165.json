@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01165.mcq-steps.v1",
+      "id": "MCQ-FAR-01165.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the membership cash.** 500 × $600 = $300,000.\n2. **Find the monthly revenue.** $300,000 ÷ 12 = $25,000 a month.\n3. **Count the months performed by year-end.** November and December: $25,000 × 2 = $50,000 earned.\n4. **Compute the unearned fees.** $300,000 - $50,000 = $250,000.\n5. **Add the refundable deposits.** 500 × $50 = $25,000, all still owed.\n6. **Total the liabilities.** $250,000 + $25,000 = $275,000.\n\nPolar reports $275,000. On the exam, sort each customer receipt first, as earned, unearned (an advance), or owed back (a deposit), and set aside facts like the advertising cost that touch neither.",
+      "text": "1. **Fees collected.** 500 × $600 = $300,000, for 12 months of access to the club.\n2. **Fees earned by year-end.** Polar earns the fees as it provides access, not when the cash arrives. That is $300,000 ÷ 12 = $25,000 a month, and November and December make $25,000 × 2 = $50,000.\n3. **Unearned fees.** Polar still owes ten months of access: $300,000 - $50,000 = $250,000.\n4. **Key card deposits.** Providing access never earns these. Polar must return them when the cards come back, so all of them are owed: 500 × $50 = $25,000.\n5. **Total liabilities.** $250,000 + $25,000 = **$275,000**.\n6. **Advertising.** The $40,000 is Polar's own cost, already spent, so it affects neither liability.\n\nThe most common slip is to forget the deposits, which gives $250,000. Another is to leave all $300,000 of the fees unearned, although two months of access have been provided. That gives $325,000.",
       "followups": [
         "What if Polar sold the memberships on December 1?",
         "Would the deposits ever become revenue?",
         "Which part would be noncurrent for three-year memberships?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01165.mcq-explain-choices": 4,
     "MCQ-FAR-01165.mcq-concept": 3,
-    "MCQ-FAR-01165.mcq-steps": 1
+    "MCQ-FAR-01165.mcq-steps": 2
   }
 }
